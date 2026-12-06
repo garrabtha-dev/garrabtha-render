@@ -1,5 +1,9 @@
 # garrabtha render pipeline
 
+<a href="docs/pipeline.png"><img src="docs/pipeline.png" width="900" alt="خط إنتاج «إزاي تختار» بدالك: من اختيار المنتج إلى النشر"></a>
+
+<sub>اضغط على الصورة لعرضها بالحجم الكامل · [docs/pipeline.png](docs/pipeline.png)</sub>
+
 Turns one episode package into the channel's two deliverables, with no human step:
 
 - `ep2_16x9.mp4` — the long video (1920x1080)

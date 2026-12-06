@@ -61,14 +61,20 @@ exists for future episodes that need a real timed caption track (`burn_subtitles
 
 ```
 episodes/<slug>/
+  content.json          the words on every card, slot by slot (one per shape)
+  narration.json        THE lines: the only place the spoken words exist
+  listings.json         every price with its link and what the page says
+  cards.json            the chart cards: the bars, their labels, their order
+  cover.json            the cover: product, two lines, badge, footnote
+  notes.md              the research prose that carries no numbers
+  spoken_shorthand.json deliberate card/voice differences, each with a reason
   episode.json          the timing sheet (below)
-  images/cards_long/    finished 1920x1080 cards
-  images/cards_short/   finished 1080x1920 cards
-  images/product/       product stills, if any scene uses them
-  audio_m4a/            voiceover clips (p01.m4a ... ) or one continuous take
-  covers/               the episode covers (16:9, 9:16, 1:1)
-  fonts/                optional; the repo-level fonts/ is used otherwise
-  subs/                 optional srt/ass + the timings json it came from
+  cards/                finished card PNGs, drawn by the compile step
+  audio/                voiceover clips (01.m4a ...), one per line
+  img/                  product stills and cut-outs the cards draw
+  build/                generated; never committed
+  script_draft.md       generated from the files above; never hand-edited
+  youtube.json          the upload record: id, privacy state as read back
 ```
 
 `episode.json`:
@@ -103,6 +109,47 @@ episodes/<slug>/
 - `subtitles: [{start, end, text}]` + `"burn_subtitles": true` burns a timed Arabic track
   (Cairo, bottom centre). Off by default: the live episodes carry no subtitle track.
 
+## Where the words and the numbers live
+
+`narration.json` is the single source of the spoken words. A price, a wattage or a model
+code is never typed into a line as a literal: it is a field reference into `listings.json`
+(or `cards.json`), expanded at build time through one converter (`tools/arabic_numbers.py`)
+so the words always say what the data says.
+
+```json
+"lines": {
+  "01": "الجهاز ده ليه {fact.offers87} عروض، والفرق بين أرخصهم وأغلاهم {fact.spread} جنيه.",
+  "04": "على أمازون مصر: {listing.listing_amazon1.price} جنيه."
+},
+"facts": {
+  "offers87": 5,
+  "spread": {"expr": "listing_jumia2.price - listing_jumia1.price"}
+}
+```
+
+A `fact` that is an expression is computed from the listings at build time, so a number
+nobody printed on a page is never typed as if it were one.
+
+Four gates run on every episode before the render, and each one fails the build rather
+than warning:
+
+| tool | what it refuses |
+| --- | --- |
+| `tools/expand_lines.py --check` | any number literal in a line that is not a field reference, with the line number |
+| `tools/check_prices.py` | a price on a card that the voice never says, or says differently |
+| `tools/check_cards.py` | a number or model code on a card the line does not say |
+| `tools/gen_script.py --check` | a `script_draft.md` that is not exactly what the files above generate |
+
+`tools/gen_script.py` writes the draft, and the draft opens by saying it is generated and
+from what. The draft is a view of the data, not a second copy of it: it carries each
+price with its link and the page's own note beside the line, so it cannot drift from what
+the build will say.
+
+`spoken_shorthand.json` is for a number a card must print in its real form while the voice
+says it short on purpose. Every entry needs a reason or the build fails, and four entries
+raise a warning. It is never the place to file a wrong number: a failing number gets the
+card fixed or the line re-recorded.
+
 ## Running it
 
 Locally:
@@ -123,7 +170,12 @@ Frames are compared against the source cards with PSNR; the h264 encode sits aro
 42–44 dB against its card, which means the frame *is* the card (no rescale, no crop).
 Anything near 18 dB means the wrong card for that timestamp or a geometry change.
 
-## What is not here yet
+## Upload and publishing
 
-- The YouTube upload step (needs an OAuth consent on the channel's Google account).
-- Publish scheduling: episodes still go out through the existing scheduler.
+The workflow can upload (`upload`, `privacy`, `release` inputs; needs the `YT_*` secrets
+and the channel's OAuth consent) and can post the affiliate links as the first comment.
+Publishing itself stays with the channel's existing scheduler; this pipeline never
+flips an episode public on its own.
+
+The first comment needs a channel grant that carries the comment scope. Without it the
+step reports the refusal in the log and leaves the job green.

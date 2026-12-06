@@ -1,0 +1,206 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": "cards/base_{shape}.png",
+  "voice": [
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a",
+   "audio/51.m4a",
+   "audio/52.m4a",
+   "audio/53.m4a",
+   "audio/54.m4a",
+   "audio/55.m4a",
+   "audio/56.m4a",
+   "audio/57.m4a",
+   "audio/58.m4a",
+   "audio/59.m4a",
+   "audio/60.m4a",
+   "audio/61.m4a",
+   "audio/62.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   {
+    "title": "أنكر 87 وات — 5 عروض النهاردة",
+    "unit": "السعر بالجنيه المصري",
+    "footer": "الأسعار يوم 6 ديسمبر 2026، الساعة 5:06 صباحًا — لحظة قراءة، وبتتغير",
+    "floor": 2100,
+    "series": [
+     {
+      "label": "Jumia (بائع ١)",
+      "value": 2200,
+      "tone": "good"
+     },
+     {
+      "label": "Amazon.eg",
+      "value": 2230
+     },
+     {
+      "label": "2B",
+      "value": 2899
+     },
+     {
+      "label": "Noon",
+      "value": 3059
+     },
+     {
+      "label": "Jumia (بائع ٢)",
+      "value": 3449,
+      "tone": "bad"
+     }
+    ]
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   {
+    "title": "أنكر 30 وات — 4 عروض النهاردة",
+    "unit": "السعر بالجنيه المصري",
+    "footer": "الأسعار يوم 6 ديسمبر 2026، الساعة 5:06 صباحًا — لحظة قراءة، وبتتغير",
+    "floor": 2100,
+    "series": [
+     {
+      "label": "Amazon.eg",
+      "value": 2199,
+      "tone": "good"
+     },
+     {
+      "label": "2B",
+      "value": 2379
+     },
+     {
+      "label": "Jumia",
+      "value": 2399
+     },
+     {
+      "label": "Noon",
+      "value": 2495
+     }
+    ]
+   },
+   null,
+   {
+    "title": "أرخص 87 وات مقابل أرخص 30 وات",
+    "unit": "الفرق جنيه واحد",
+    "footer": "الأسعار يوم 6 ديسمبر 2026، الساعة 5:06 صباحًا — لحظة قراءة، وبتتغير",
+    "floor": 2100,
+    "series": [
+     {
+      "label": "87 وات — Jumia",
+      "value": 2200,
+      "tone": "good"
+     },
+     {
+      "label": "30 وات — Amazon.eg",
+      "value": 2199,
+      "tone": "flat"
+     }
+    ]
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ }
+}

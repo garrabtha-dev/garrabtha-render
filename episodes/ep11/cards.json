@@ -1,0 +1,79 @@
+{
+  "read_at": "2026-12-06T05:06:00+02:00",
+  "footer": "الأسعار يوم 6 ديسمبر 2026، الساعة 5:06 صباحًا — لحظة قراءة، وبتتغير",
+  "cards": [
+    {
+      "id": "card_spread87",
+      "title": "أنكر 87 وات — 5 عروض النهاردة",
+      "unit": "السعر بالجنيه المصري",
+      "series": [
+        {
+          "label": "Jumia (بائع ١)",
+          "value": 2200,
+          "tone": "good"
+        },
+        {
+          "label": "Amazon.eg",
+          "value": 2230
+        },
+        {
+          "label": "2B",
+          "value": 2899
+        },
+        {
+          "label": "Noon",
+          "value": 3059
+        },
+        {
+          "label": "Jumia (بائع ٢)",
+          "value": 3449,
+          "tone": "bad"
+        }
+      ],
+      "floor": 2100
+    },
+    {
+      "id": "card_spread30",
+      "title": "أنكر 30 وات — 4 عروض النهاردة",
+      "unit": "السعر بالجنيه المصري",
+      "series": [
+        {
+          "label": "Amazon.eg",
+          "value": 2199,
+          "tone": "good"
+        },
+        {
+          "label": "2B",
+          "value": 2379
+        },
+        {
+          "label": "Jumia",
+          "value": 2399
+        },
+        {
+          "label": "Noon",
+          "value": 2495
+        }
+      ],
+      "floor": 2100
+    },
+    {
+      "id": "card_headtohead",
+      "title": "أرخص 87 وات مقابل أرخص 30 وات",
+      "unit": "الفرق جنيه واحد",
+      "series": [
+        {
+          "label": "87 وات — Jumia",
+          "value": 2200,
+          "tone": "good"
+        },
+        {
+          "label": "30 وات — Amazon.eg",
+          "value": 2199,
+          "tone": "flat"
+        }
+      ],
+      "floor": 2100
+    }
+  ]
+}

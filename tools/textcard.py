@@ -367,7 +367,7 @@ def compose_quote(card_path, text, out_path, size=(1920, 1080), font_path=FONT_D
 
 def compose_chart(series, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
                   title=None, unit=None, accent=(31, 157, 85), accent_max=(229, 185, 44),
-                  card_path=None):
+                  card_path=None, footer=None, floor=None):
     """Right-to-left bar chart: label on the reading edge, bar grows leftward.
 
     series: [{"label": str, "value": number}] - values are drawn to scale against
@@ -390,6 +390,13 @@ def compose_chart(series, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
     vals = [float(r.get("value") or 0) for r in rows]
     top = max(vals) or 1.0
     imax = vals.index(max(vals))
+    # A price chart that starts at zero hides the whole story: 2,200 and 3,449
+    # draw the same length. `floor` lifts the axis so the differences show, and
+    # every bar still prints its own number so the scale cannot mislead.
+    base = float(floor) if floor is not None else 0.0
+    if base >= top:
+        base = 0.0
+    span = (top - base) or 1.0
 
     pad = int(W * 0.06)
     d.rectangle([0, 0, W, int(H * 0.012)], fill=accent)
@@ -407,6 +414,8 @@ def compose_chart(series, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
 
     area_top = y + int(H * 0.03)
     area_bottom = H - int(H * 0.08)
+    if footer:
+        area_bottom = H - int(H * 0.145)
     gap = int((area_bottom - area_top) / max(1, len(rows)))
     bar_h = int(gap * 0.52)
     label_w = int(W * 0.30)
@@ -416,11 +425,19 @@ def compose_chart(series, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
 
     for i, r in enumerate(rows):
         cy = area_top + gap * i + (gap - bar_h) // 2
-        col = accent_max if i == imax else accent
+        tone = r.get("tone")
+        if tone == "good":
+            col = accent
+        elif tone == "bad":
+            col = (214, 86, 74)
+        elif tone == "flat":
+            col = (96, 104, 116)
+        else:
+            col = accent_max if i == imax else accent
         lab = shape(str(r["label"]))
         d.text((W - pad - d.textlength(lab, font=lf), cy + (bar_h - lf.size) // 2 - int(lf.size * 0.12)),
                lab, font=lf, fill=(255, 255, 255))
-        bw = max(int(bar_area * (vals[i] / top)), int(W * 0.03))
+        bw = max(int(bar_area * ((vals[i] - base) / span)), int(W * 0.03))
         x1 = W - pad - label_w
         x0 = x1 - bw
         d.rounded_rectangle([x0, cy, x1, cy + bar_h], radius=int(bar_h * 0.18),
@@ -432,12 +449,19 @@ def compose_chart(series, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
         s_ = shape(str(val))
         tw = d.textlength(s_, font=vf)
         # the number sits inside the bar so the longest bar can never be clipped
+        ty = cy + (bar_h - vf.size) // 2 - int(vf.size * 0.12)
         if tw + int(W * 0.03) <= bw:
-            d.text((x0 + int(W * 0.015), cy + (bar_h - vf.size) // 2 - int(vf.size * 0.12)),
-                   s_, font=vf, fill=(10, 12, 16))
+            d.text((x0 + int(W * 0.015), ty), s_, font=vf, fill=(255, 255, 255),
+                   stroke_width=max(1, W // 900), stroke_fill=(12, 15, 20))
         else:
-            d.text((x0 - int(W * 0.012) - tw, cy + (bar_h - vf.size) // 2 - int(vf.size * 0.12)),
-                   s_, font=vf, fill=(255, 255, 255))
+            d.text((x0 - int(W * 0.012) - tw, ty), s_, font=vf, fill=(255, 255, 255),
+                   stroke_width=max(1, W // 900), stroke_fill=(12, 15, 20))
+
+    if footer:
+        ff = ImageFont.truetype(str(font_path), max(15, int(W * 0.019)))
+        s_ = shape(str(footer))
+        d.text((W - pad - d.textlength(s_, font=ff), H - int(H * 0.115)),
+               s_, font=ff, fill=(150, 158, 170))
 
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)

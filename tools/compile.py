@@ -99,7 +99,12 @@ def main():
     chart_data = None
     if "chart_data" in slots:
         cd = slots["chart_data"]
-        chart_data = cd if (cd and isinstance(cd[0], list)) else [cd] * len(voice_files)
+        # per-line when every entry is a chart spec (a row list, or a dict with
+        # "series") or an explicit null meaning "this line is a plain card"
+        per_line = bool(cd) and all(
+            e is None or isinstance(e, list) or (isinstance(e, dict) and "series" in e)
+            for e in cd)
+        chart_data = cd if per_line else [cd] * len(voice_files)
     vertical_fill = "vertical_fill" in tpl["primitives"]
     dialogue = "dialogue_split" in tpl["primitives"]
     prof_a = prof_b = None
@@ -133,22 +138,36 @@ def main():
     variants = {}
     for shape in shapes:
         canvas = CANVAS.get(shape, (1920, 1080))
+        # a card slot may name one art file per shape: cards/base_{shape}.png
+        shape_cards = [(c.replace("{shape}", shape) if isinstance(c, str) else c) for c in cards]
+        shape_cards_b = ([(c.replace("{shape}", shape) if isinstance(c, str) else c)
+                          for c in cards_b] if cards_b else None)
         scenes, clips, t = [], [], 0.0
         for i, v in enumerate(voice_files):
             d = durations[i]
-            source = cards[i]
+            source = shape_cards[i]
             if vertical_fill and shape == "9x16":
                 source = "build/%s_vert_%02d.png" % (shape, i)
-                textcard.compose_vertical(pkg / cards[i], pkg / source, size=canvas)
-            elif chart_data:
+                textcard.compose_vertical(pkg / shape_cards[i], pkg / source, size=canvas)
+            elif chart_data and chart_data[i]:
+                spec = chart_data[i]
+                if isinstance(spec, dict) and "series" in spec:
+                    rows = spec["series"]
+                    c_title = spec.get("title", slots.get("chart_title"))
+                    c_unit = spec.get("unit", slots.get("chart_unit"))
+                    c_footer = spec.get("footer", slots.get("chart_footer"))
+                    c_floor = spec.get("floor", slots.get("chart_floor"))
+                else:
+                    rows, c_title, c_unit = spec, slots.get("chart_title"), slots.get("chart_unit")
+                    c_footer, c_floor = slots.get("chart_footer"), slots.get("chart_floor")
                 source = "build/%s_chart_%02d.png" % (shape, i)
-                textcard.compose_chart(chart_data[i], pkg / source, size=canvas, font_path=font,
-                                       title=slots.get("chart_title"),
-                                       unit=slots.get("chart_unit"),
-                                       card_path=(pkg / cards[i]) if cards[i] else None)
+                textcard.compose_chart(rows, pkg / source, size=canvas, font_path=font,
+                                       title=c_title, unit=c_unit, footer=c_footer,
+                                       floor=c_floor,
+                                       card_path=(pkg / shape_cards[i]) if shape_cards[i] else None)
             elif quotes:
                 source = "build/%s_quote_%02d.png" % (shape, i)
-                textcard.compose_quote(pkg / cards[i], str(quotes[i]), pkg / source,
+                textcard.compose_quote(pkg / shape_cards[i], str(quotes[i]), pkg / source,
                                        size=canvas, font_path=font,
                                        attribution=slots.get("attribution")
                                        or content.get("channel_handle"))
@@ -158,13 +177,13 @@ def main():
                                           speaker=speakers[i], size=canvas, font_path=font)
             elif cards_b:
                 source = "build/%s_split_%02d.png" % (shape, i)
-                textcard.compose_split(pkg / cards[i], pkg / cards_b[i], pkg / source,
+                textcard.compose_split(pkg / shape_cards[i], pkg / shape_cards_b[i], pkg / source,
                                        size=canvas, font_path=font,
                                        label_a=slots.get("label_a"), label_b=slots.get("label_b"),
                                        caption=(str(captions[i]) if captions else None))
             elif captions and str(captions[i]).strip():
                 source = "build/%s_cap_%02d.png" % (shape, i)
-                textcard.compose(pkg / cards[i], str(captions[i]), pkg / source,
+                textcard.compose(pkg / shape_cards[i], str(captions[i]), pkg / source,
                                  font_path=font, size=canvas)
             shot_id = tpl["shots"][0]["id"]
             if broll and broll[i]:

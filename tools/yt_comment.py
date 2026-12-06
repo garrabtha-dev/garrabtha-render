@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""Post the first comment on an uploaded video (the affiliate links).
+
+Same OAuth token as the upload. Standard library only.
+
+Usage: python3 tools/yt_comment.py --video VIDEO_ID --text "..." [--dry-run]
+"""
+import argparse
+import json
+import os
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+
+TOKEN_URL = "https://oauth2.googleapis.com/token"
+API = "https://www.googleapis.com/youtube/v3/commentThreads?part=snippet"
+
+
+def die(msg):
+    print("ERROR: " + msg, file=sys.stderr)
+    sys.exit(1)
+
+
+def access_token():
+    body = urllib.parse.urlencode({
+        "client_id": os.environ.get("YT_CLIENT_ID", "").strip(),
+        "client_secret": os.environ.get("YT_CLIENT_SECRET", "").strip(),
+        "refresh_token": os.environ.get("YT_REFRESH_TOKEN", "").strip(),
+        "grant_type": "refresh_token",
+    }).encode()
+    req = urllib.request.Request(
+        TOKEN_URL, data=body, headers={"Content-Type": "application/x-www-form-urlencoded"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            payload = json.load(r)
+    except urllib.error.HTTPError as e:
+        die("token refresh failed: HTTP %s %s" % (e.code, e.read().decode("utf-8", "replace")[:400]))
+    if "access_token" not in payload:
+        die("token refresh returned no access_token")
+    return payload["access_token"]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--video", required=True)
+    ap.add_argument("--text", required=True)
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args()
+
+    body = {"snippet": {"videoId": args.video,
+                        "topLevelComment": {"snippet": {"textOriginal": args.text}}}}
+    if args.dry_run:
+        print(json.dumps(body, ensure_ascii=False, indent=1))
+        return
+    token = access_token()
+    req = urllib.request.Request(
+        API, data=json.dumps(body).encode(),
+        headers={"Authorization": "Bearer " + token,
+                 "Content-Type": "application/json; charset=UTF-8"},
+        method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            res = json.load(r)
+    except urllib.error.HTTPError as e:
+        die("comment failed: HTTP %s %s" % (e.code, e.read().decode("utf-8", "replace")[:600]))
+    print("comment id: %s" % res.get("id", ""))
+    print("video: %s" % res.get("snippet", {}).get("videoId", ""))
+
+
+if __name__ == "__main__":
+    main()

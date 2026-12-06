@@ -11,6 +11,14 @@ on:
         description: "Upload the rendered files to YouTube (needs the YT_* secrets)"
         type: boolean
         default: false
+      privacy:
+        description: "Privacy for the YouTube upload: private, unlisted or public"
+        required: false
+        default: "private"
+      first_comment:
+        description: "Comment to post on the long video after upload (the affiliate links). Empty = none."
+        required: false
+        default: ""
       release:
         description: "Publish the rendered masters as public Release assets (needs MEDIA_TOKEN)"
         type: boolean
@@ -140,21 +148,41 @@ jobs:
           ls -lh out/frames
 
       - name: Upload to YouTube
+        id: upload
         if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.upload == 'true' }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          PRIVACY: ${{ github.event.inputs.privacy || 'private' }}
         run: |
           set -euo pipefail
           pkg="episodes/${{ steps.slug.outputs.name }}"
+          long_id=""
           for f in out/*.mp4; do
             thumb=""
             case "$f" in
               *16x9*) if [ -f "$pkg/cover_16x9.png" ]; then thumb="--thumbnail $pkg/cover_16x9.png"; fi ;;
             esac
-            python3 tools/youtube_upload.py --file "$f" --metadata "$pkg/youtube.json" --privacy private $thumb
+            result=$(python3 tools/youtube_upload.py --file "$f" --metadata "$pkg/youtube.json" --privacy "$PRIVACY" $thumb)
+            printf '%s\n' "$result"
+            id=$(printf '%s\n' "$result" | sed -n 's/^uploaded id: //p' | head -1)
+            case "$f" in *16x9*) long_id="$id" ;; esac
           done
+          echo "long_id=$long_id" >> "$GITHUB_OUTPUT"
+
+      - name: Post the first comment
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.upload == 'true' && github.event.inputs.first_comment != '' }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          FIRST_COMMENT: ${{ github.event.inputs.first_comment }}
+          LONG_ID: ${{ steps.upload.outputs.long_id }}
+        run: |
+          set -euo pipefail
+          if [ -z "$LONG_ID" ]; then echo "no long video id, skipping the comment"; exit 0; fi
+          python3 tools/yt_comment.py --video "$LONG_ID" --text "$FIRST_COMMENT"
 
       - name: Publish master to public release
         if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.release == 'true' }}

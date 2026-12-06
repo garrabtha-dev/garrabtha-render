@@ -289,7 +289,10 @@ def main():
     pkg = ROOT / "episodes" / args.episode
     content = json.loads((pkg / "content.json").read_text(encoding="utf-8"))
     narration = json.loads((pkg / "narration.json").read_text(encoding="utf-8"))
-    lines = narration["lines"]
+    # a line may carry field references; the check reads the words they expand to
+    from expand_lines import expand, load as load_lines
+    _nar, _listings = load_lines(pkg)
+    lines = {k: expand(v, _nar, _listings) for k, v in narration["lines"].items()}
     slots = content["slots"]
     specs = slots.get("card_text") or []
     voices = slots.get("voice") or []

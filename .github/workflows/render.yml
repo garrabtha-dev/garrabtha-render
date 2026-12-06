@@ -92,7 +92,9 @@ jobs:
           set -euo pipefail
           slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
           if [ -f "episodes/$slug/content.json" ]; then
-            python3 tools/compile.py --episode "$slug" --shapes 16x9,9x16
+            shapes=$(python3 -c "import json;c=json.load(open('episodes/$slug/content.json'));print(','.join(c.get('shapes') or ['16x9','9x16']))")
+            echo "shapes: $shapes"
+            python3 tools/compile.py --episode "$slug" --shapes "$shapes"
           else
             echo "no content.json for $slug; rendering the committed episode.json as is"
           fi
@@ -112,6 +114,21 @@ jobs:
           set -euo pipefail
           slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
           python3 tools/check_cards.py --episode "$slug"
+
+      # A number typed by hand into a narration line is what shipped every wrong
+      # price this channel has had. Lines carry field references; this fails the
+      # build on a literal, and reads every spoken price back against the price
+      # it came from.
+      - name: Every spoken price must be the price it came from
+        run: |
+          set -euo pipefail
+          slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
+          if [ ! -f "episodes/$slug/narration.json" ]; then
+            echo "no narration.json for $slug: no spoken price to read back"
+            exit 0
+          fi
+          python3 tools/expand_lines.py --episode "$slug" --check
+          python3 tools/check_prices.py --episode "$slug"
 
       - name: Render
         run: |

@@ -41,7 +41,7 @@ def main():
         label=spec.get("label", "مراجعة مواصفات - مش تجربة عملية"),
         footnote=spec.get("footnote", "دي أرقام الشركة وصفحات المتاجر، مش قياسي"),
     )
-    if args.vertical:
+    if args.vertical or spec.get("shape") == "9x16":
         out = pkg / "cover_9x16.png"
         compose_cover_vertical(pkg / spec.get("image", ""), out, size=(1080, 1920), **kw)
         # the cover is also the Short's first frame, so the two never drift apart

@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 # primitives render/render.py can actually draw today
-RENDERABLE = {"card_hold", "caption_overlay"}
+RENDERABLE = {"card_hold", "caption_overlay", "split_screen"}
 errors, warnings = [], []
 
 
@@ -77,6 +77,12 @@ for tid, t in templates.items():
             errors.append("%s: shot '%s' uses unknown slot '%s'" % (where, sh.get("id"), src))
         if src and "/" in src and not asset_ok(src):
             errors.append("%s: shot '%s' asset missing: %s" % (where, sh.get("id"), src))
+        sb = sh.get("source_b")
+        if sb:
+            if "/" not in sb and sb not in slots:
+                errors.append("%s: shot '%s' uses unknown slot '%s'" % (where, sh.get("id"), sb))
+            if "/" in sb and not asset_ok(sb):
+                errors.append("%s: shot '%s' asset missing: %s" % (where, sh.get("id"), sb))
         tf = sh.get("text_from")
         if tf and tf not in slots:
             errors.append("%s: shot '%s' text_from unknown slot '%s'" % (where, sh.get("id"), tf))

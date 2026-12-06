@@ -53,12 +53,7 @@
   {
    "id": "split",
    "source": "card",
-   "duration": "auto",
-   "motion": "hold"
-  },
-  {
-   "id": "split_b",
-   "source": "card_b",
+   "source_b": "card_b",
    "duration": "auto",
    "motion": "hold"
   },

@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 # primitives render/render.py can actually draw
-RENDERABLE = {"card_hold", "caption_overlay"}
+RENDERABLE = {"card_hold", "caption_overlay", "split_screen"}
 CANVAS = {"16x9": (1920, 1080), "9x16": (1080, 1920), "1x1": (1080, 1080)}
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -82,16 +82,26 @@ def main():
     cards = expand(slots["card"], len(voice_files))
 
     # the shot that carries the caption, if the template has one
-    shot = next((sh for sh in tpl["shots"] if sh.get("text_from")), tpl["shots"][0])
+    shot = (next((sh for sh in tpl["shots"] if sh.get("text_from")), None)
+            or next((sh for sh in tpl["shots"] if sh.get("source_b")), None)
+            or tpl["shots"][0])
     caption_slot = shot.get("text_from")
     captions = expand(slots[caption_slot], len(voice_files)) if caption_slot and caption_slot in slots else None
+    split_slot = shot.get("source_b")
+    cards_b = expand(slots[split_slot], len(voice_files)) if split_slot and split_slot in slots else None
     font = ROOT / "fonts" / tpl.get("style", {}).get("font", "Cairo-ExtraBold.ttf")
 
     scenes, clips, t = [], [], 0.0
     for i, v in enumerate(voice_files):
         d = durations[i]
         source = cards[i]
-        if captions and str(captions[i]).strip():
+        if cards_b:
+            source = "build/split_%02d.png" % i
+            textcard.compose_split(pkg / cards[i], pkg / cards_b[i], pkg / source,
+                                   size=CANVAS.get(args.shape, (1920, 1080)), font_path=font,
+                                   label_a=slots.get("label_a"), label_b=slots.get("label_b"),
+                                   caption=(str(captions[i]) if captions else None))
+        elif captions and str(captions[i]).strip():
             source = "build/cap_%02d.png" % i
             textcard.compose(pkg / cards[i], str(captions[i]), pkg / source,
                              font_path=font, size=CANVAS.get(args.shape, (1920, 1080)))

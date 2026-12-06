@@ -6,7 +6,7 @@
   "en": "comparison: accessories"
  },
  "category": "accessories",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "split_screen"
  ],
@@ -46,12 +46,7 @@
   {
    "id": "split",
    "source": "card",
-   "duration": "auto",
-   "motion": "hold"
-  },
-  {
-   "id": "split_b",
-   "source": "card_b",
+   "source_b": "card_b",
    "duration": "auto",
    "motion": "hold"
   }

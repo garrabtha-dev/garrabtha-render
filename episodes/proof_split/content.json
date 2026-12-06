@@ -1,0 +1,18 @@
+{
+ "template": "phones_compare",
+ "character": "garrabtha_narrator",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "../ep2/images/cards_long/L01a.png"
+  ],
+  "card_b": [
+   "../ep2/images/cards_long/L02a.png"
+  ],
+  "voice": [
+   "../ep2/audio_m4a/p01.m4a",
+   "../ep2/audio_m4a/p02.m4a"
+  ]
+ }
+}

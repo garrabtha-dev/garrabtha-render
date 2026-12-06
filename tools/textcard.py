@@ -115,3 +115,67 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def compose_split(card_a, card_b, out_path, size=(1920, 1080), gap=6,
+                  divider=(255, 255, 255), label_a=None, label_b=None,
+                  font_path=FONT_DEFAULT, label_size_pct=2.6, caption=None,
+                  caption_size_pct=3.4, box=(0, 0, 0, 235)):
+    """Two cards in one frame: side by side for 16:9, stacked for 9:16."""
+    W, H = size
+    img = Image.new("RGB", (W, H), (12, 14, 18))
+    d = ImageDraw.Draw(img, "RGBA")
+    vertical = H > W
+    if vertical:
+        half = (H - gap) // 2
+        box_a = (0, 0, W, half)
+        box_b = (0, half + gap, W, H)
+    else:
+        half = (W - gap) // 2
+        box_a = (0, 0, half, H)
+        box_b = (half + gap, 0, W, H)
+
+    def put(card, box_):
+        # contain, not cover: a 16:9 card in a half frame keeps its own text intact
+        x0, y0, x1, y1 = box_
+        bw, bh = x1 - x0, y1 - y0
+        src = Image.open(card).convert("RGB")
+        scale = min(bw / src.width, bh / src.height)
+        tile = src.resize((max(1, int(src.width * scale)), max(1, int(src.height * scale))), Image.LANCZOS)
+        img.paste(tile, (x0 + (bw - tile.width) // 2, y0 + (bh - tile.height) // 2))
+
+    put(card_a, box_a)
+    put(card_b, box_b)
+    if vertical:
+        d.rectangle([0, half, W, half + gap], fill=divider)
+    else:
+        d.rectangle([half, 0, half + gap, H], fill=divider)
+
+    font = ImageFont.truetype(str(font_path), max(16, int(W * label_size_pct / 100)))
+    for box_, label in ((box_a, label_a), (box_b, label_b)):
+        if not label:
+            continue
+        s_ = shape(label)
+        w = d.textlength(s_, font=font)
+        x = box_[0] + (box_[2] - box_[0] - w) // 2
+        y = box_[1] + int(H * 0.02)
+        d.rectangle([x - 18, y - 8, x + w + 18, y + font.size + 14], fill=(0, 0, 0, 190))
+        d.text((x, y), s_, font=font, fill=(255, 255, 255))
+
+    if caption:
+        cf = ImageFont.truetype(str(font_path), max(18, int(W * caption_size_pct / 100)))
+        lines = wrap(d, caption, cf, W - 2 * int(W * 0.06))
+        band_h = int(H * 0.16)
+        d.rectangle([0, H - band_h, W, H], fill=box)
+        line_h = int(cf.size * 1.35)
+        y = H - band_h + (band_h - line_h * len(lines)) // 2
+        for ln in lines:
+            s_ = shape(ln)
+            w = d.textlength(s_, font=cf)
+            d.text((W - int(W * 0.06) - w, y), s_, font=cf, fill=(255, 255, 255))
+            y += line_h
+
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path)
+    return out_path

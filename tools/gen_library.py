@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 # what render/render.py can actually draw today
-RENDERABLE = {"card_hold", "caption_overlay"}
+RENDERABLE = {"card_hold", "caption_overlay", "split_screen"}
 
 CATEGORIES = [
     ("phones", "موبايلات", "phones"),
@@ -45,13 +45,11 @@ ANGLES = [
      [{"id": "caption", "source": "card", "text_from": "caption", "duration": "auto", "motion": "hold"}]),
     ("compare", "مقارنة", "comparison", ["split_screen"],
      [{"id": "card_b", "kind": "image", "required": True, "role": "second option"}],
-     [{"id": "split", "source": "card", "duration": "auto", "motion": "hold"},
-      {"id": "split_b", "source": "card_b", "duration": "auto", "motion": "hold"}]),
+     [{"id": "split", "source": "card", "source_b": "card_b", "duration": "auto", "motion": "hold"}]),
     ("best_worst", "الأفضل والأسوأ", "best and worst", ["split_screen", "quote"],
      [{"id": "card_b", "kind": "image", "required": True, "role": "second option"},
       {"id": "quote", "kind": "text", "required": False, "max_chars": 120}],
-     [{"id": "split", "source": "card", "duration": "auto", "motion": "hold"},
-      {"id": "split_b", "source": "card_b", "duration": "auto", "motion": "hold"},
+     [{"id": "split", "source": "card", "source_b": "card_b", "duration": "auto", "motion": "hold"},
       {"id": "quote", "source": "card", "text_from": "quote", "duration": "auto", "motion": "hold"}]),
     ("before_after", "قبل وبعد", "before and after", ["broll_cutaway"],
      [{"id": "broll", "kind": "video", "required": False, "role": "real footage"}],

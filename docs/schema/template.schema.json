@@ -137,6 +137,10 @@
               "cut",
               "fade"
             ]
+          },
+          "source_b": {
+            "type": "string",
+            "description": "second picture for a split-screen shot"
           }
         }
       }

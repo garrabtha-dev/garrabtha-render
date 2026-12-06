@@ -13,52 +13,39 @@ The video for all three is `out/ep12_short.mp4` — 52.44 s, 1080x1920. One cut,
 three captions: the edit does not change between platforms, the words and the
 cover do.
 
-## What the machine can do today, per platform
+## How each platform gets posted today
 
-**YouTube — working.** The channel grant lives in this repo's secrets and
-uploads private. The one gap: the grant has no `youtube.readonly`, so a video's
-state cannot be read back after upload (403 `insufficientPermissions`). The
-upload response is all we can show.
+**YouTube — API, working.** The channel grant lives in this repo's secrets and
+uploads private. One gap: no `youtube.readonly`, so a video's state cannot be
+read back after upload (403 `insufficientPermissions`); the upload response is
+all we can show.
 
-**TikTok — blocked, free to close.** The Content Posting API is free: a
-registered app, the Content Posting API product, the `video.publish` scope
-approved, and the account authorising the app. One hard catch: *all content
-posted by unaudited clients is restricted to private viewing until the client
-passes an audit*. So a TikTok post today would go up private, same as YouTube,
-until the audit is done.
-Source: https://developers.tiktok.com/doc/content-posting-api-get-started
+**TikTok — browser, working.** A browser publisher signs into Metricool's free
+tier and schedules the post from `tiktok.json`, with the commercial-content and
+branded-content disclosures set on the post itself. This route has already
+carried a scheduled post end to end.
 
-**Instagram — blocked, free to close, needs an account change first.** The
-Content Publishing API needs an Instagram *professional* account (Business or
-Creator) linked to a Facebook Page, a Meta app with Advanced Access for
-`instagram_content_publish`, Business Login for Instagram, and the media on a
-public URL. Free, but it is app review, not a toggle.
-Source: https://developers.facebook.com/docs/instagram-platform/content-publishing
+**Facebook — browser, working.** Meta Business Suite in the browser publishes
+the Reel from `facebook.json`, with the square cover for a feed post.
 
-**Facebook — same Meta app as Instagram.** A Page, a Page access token and the
-Page publishing permissions; Reels publishing goes through the same Graph
-family. One app review covers both if they are requested together.
+**Instagram — blocked.** No browser route yet (the web app does not render a
+publishable surface), and the API route needs a Meta app. Parked.
 
-**Metricool, Buffer and the like** are commercial schedulers: a paid tier for
-automated posting, plus handing a third party posting rights on the channel.
-They are a shortcut around the app review, not a free one, and they still need
-the same professional accounts underneath. The native APIs above are free and
-are the shorter path.
+## Parked: the API routes
 
-## Smallest plan to close each gap
+Free, but each needs something only Marwan can do, so they are not the path
+today.
 
-1. **TikTok (about a day, no card).** Register an app under the project email,
-   add Content Posting API, request `video.publish`, post one video from the
-   sandbox to prove the flow, submit the audit. Until the audit passes, every
-   post is private.
-2. **Meta, one app for both (about a week, mostly waiting).** Create the Meta
-   app, attach the channel's Instagram professional account and a Facebook
-   Page, request Advanced Access for `instagram_content_publish` and the Page
-   publishing permissions with a screen recording of the flow.
-3. **What only Marwan can do:** the Instagram account has to become
-   professional and be linked to a Page, and the TikTok and Meta apps have to be
-   created under the project's identity. The machine cannot create accounts or
-   accept platform terms on his behalf.
+- **TikTok Content Posting API.** Registered app, Content Posting API product,
+  `video.publish` approved, account authorisation, then an audit: *all content
+  posted by unaudited clients is restricted to private viewing until the client
+  passes an audit*. https://developers.tiktok.com/doc/content-posting-api-get-started
+- **Meta / Instagram Content Publishing.** Instagram *professional* account
+  linked to a Facebook Page, a Meta app with Advanced Access for
+  `instagram_content_publish`, Business Login for Instagram, media on a public
+  URL, app review. https://developers.facebook.com/docs/instagram-platform/content-publishing
+- **Commercial schedulers other than Metricool's free tier** (Buffer and the
+  paid Metricool tiers) add a subscription and give a third party posting
+  rights, without removing any of the above.
 
-Until 1 and 2 are through, the machine's no-human-step part ends at this
-folder: cut, covers and words ready, posting by hand in three places.
+See `docs/publishing-routes.md` for the one-time list.

@@ -9,8 +9,8 @@
     {
      "start": 0.0,
      "end": 37.228,
-     "source": "../ep2/images/cards_short/c01.png",
-     "template": "phones_quick",
+     "source": "build/9x16_vert_00.png",
+     "template": "phones_vertical",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
@@ -18,8 +18,8 @@
     {
      "start": 37.228,
      "end": 73.43,
-     "source": "../ep2/images/cards_short/c02.png",
-     "template": "phones_quick",
+     "source": "build/9x16_vert_01.png",
+     "template": "phones_vertical",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
@@ -27,8 +27,8 @@
     {
      "start": 73.43,
      "end": 105.127,
-     "source": "../ep2/images/cards_short/c03.png",
-     "template": "phones_quick",
+     "source": "build/9x16_vert_02.png",
+     "template": "phones_vertical",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
@@ -36,8 +36,8 @@
     {
      "start": 105.127,
      "end": 130.354,
-     "source": "../ep2/images/cards_short/c04.png",
-     "template": "phones_quick",
+     "source": "build/9x16_vert_03.png",
+     "template": "phones_vertical",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
@@ -45,8 +45,8 @@
     {
      "start": 130.354,
      "end": 157.393,
-     "source": "../ep2/images/cards_short/c05.png",
-     "template": "phones_quick",
+     "source": "build/9x16_vert_04.png",
+     "template": "phones_vertical",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
@@ -54,8 +54,8 @@
     {
      "start": 157.393,
      "end": 166.745,
-     "source": "../ep2/images/cards_short/c06.png",
-     "template": "phones_quick",
+     "source": "build/9x16_vert_05.png",
+     "template": "phones_vertical",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"

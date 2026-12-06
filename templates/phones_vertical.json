@@ -1,0 +1,55 @@
+{
+ "id": "phones_vertical",
+ "version": 1,
+ "title": {
+  "ar": "كارت عمودي ممتلئ — موبايلات",
+  "en": "vertical card, filled frame: phones"
+ },
+ "category": "phones",
+ "status": "defined",
+ "primitives": [
+  "vertical_fill"
+ ],
+ "shapes": [
+  "9x16"
+ ],
+ "fps": 25,
+ "slots": [
+  {
+   "id": "card",
+   "kind": "image",
+   "required": true,
+   "role": "vertical card"
+  },
+  {
+   "id": "voice",
+   "kind": "audio",
+   "required": true,
+   "role": "voiceover"
+  }
+ ],
+ "shots": [
+  {
+   "id": "open",
+   "source": "card",
+   "duration": "auto",
+   "motion": "hold",
+   "transition": "cut"
+  }
+ ],
+ "style": {
+  "font": "Cairo-ExtraBold.ttf",
+  "safe_area_pct": 6,
+  "text_align": "right"
+ },
+ "audio": {
+  "normalize": {
+   "I": -16,
+   "TP": -1.5,
+   "LRA": 11
+  }
+ },
+ "subtitles": {
+  "burn": false
+ }
+}

@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 # primitives render/render.py can actually draw
-RENDERABLE = {"card_hold", "caption_overlay", "split_screen", "dialogue_split", "quote", "chart", "broll_cutaway"}
+RENDERABLE = {"card_hold", "caption_overlay", "split_screen", "dialogue_split", "quote", "chart", "broll_cutaway", "vertical_fill"}
 ROLE_AR = {"reviewer": "مراجع", "advisor": "مستشار", "expert": "خبير",
            "buyer": "مشتري", "seller": "بائع", "presenter": "مقدّم"}
 CANVAS = {"16x9": (1920, 1080), "9x16": (1080, 1920), "1x1": (1080, 1080)}
@@ -100,6 +100,7 @@ def main():
     if "chart_data" in slots:
         cd = slots["chart_data"]
         chart_data = cd if (cd and isinstance(cd[0], list)) else [cd] * len(voice_files)
+    vertical_fill = "vertical_fill" in tpl["primitives"]
     dialogue = "dialogue_split" in tpl["primitives"]
     prof_a = prof_b = None
     if dialogue:
@@ -131,7 +132,10 @@ def main():
         for i, v in enumerate(voice_files):
             d = durations[i]
             source = cards[i]
-            if chart_data:
+            if vertical_fill:
+                source = "build/%s_vert_%02d.png" % (shape, i)
+                textcard.compose_vertical(pkg / cards[i], pkg / source, size=canvas)
+            elif chart_data:
                 source = "build/%s_chart_%02d.png" % (shape, i)
                 textcard.compose_chart(chart_data[i], pkg / source, size=canvas, font_path=font,
                                        title=slots.get("chart_title"),

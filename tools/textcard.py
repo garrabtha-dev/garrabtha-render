@@ -443,3 +443,87 @@ def compose_chart(series, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path)
     return out_path
+
+
+def _bands(img, bg=None, tol=18, min_gap=20, min_band=6):
+    """Split an image into horizontal content bands separated by empty rows."""
+    g = img.convert("RGB")
+    w, h = g.size
+    px = g.load()
+    if bg is None:
+        bg = px[2, 2]
+    rows = []
+    step = max(1, w // 240)
+    for y in range(h):
+        empty = True
+        for x in range(0, w, step):
+            r, gg, b = px[x, y]
+            if abs(r - bg[0]) > tol or abs(gg - bg[1]) > tol or abs(b - bg[2]) > tol:
+                empty = False
+                break
+        rows.append(empty)
+    bands, start, gap = [], None, 0
+    for y, empty in enumerate(rows):
+        if empty:
+            if start is not None:
+                gap += 1
+                if gap >= min_gap:
+                    if y - gap - start >= min_band:
+                        bands.append((start, y - gap))
+                    start, gap = None, 0
+            continue
+        if start is None:
+            start = y
+        gap = 0
+    if start is not None and h - start >= min_band:
+        bands.append((start, h))
+    return bands, bg
+
+
+def compose_vertical(card_path, out_path, size=(1080, 1920), margin_pct=4.0,
+                     min_gap_pct=1.6):
+    """Re-stack a vertical card's content bands so the frame fills top to bottom.
+
+    The card's own elements (badge, headline, visual, CTA) are kept exactly as
+    drawn; only the empty space between them is redistributed, so gaps scale
+    with the content instead of sitting where the designer left them.
+    """
+    src = Image.open(card_path).convert("RGB")
+    W, H = size
+    if src.size != (W, H):
+        src = src.resize((W, H), Image.LANCZOS)
+    bands, bg = _bands(src)
+    out = Image.new("RGB", (W, H), bg)
+    if len(bands) < 2:
+        out.paste(src, (0, 0))
+        out.save(out_path)
+        return out_path
+
+    margin = int(H * margin_pct / 100)
+    heights = [b - a for a, b in bands]
+    content = sum(heights)
+    avail = H - 2 * margin
+    if content >= avail:
+        out.paste(src, (0, 0))
+        out.save(out_path)
+        return out_path
+
+    gaps = len(bands) - 1
+    min_gap = int(H * min_gap_pct / 100)
+    free = avail - content
+    if free < gaps * min_gap:
+        gap_list = [max(0, free // max(1, gaps))] * gaps
+    else:
+        extra = free - gaps * min_gap
+        weight = content or 1
+        gap_list = [min_gap + int(extra * (heights[i] / weight)) for i in range(gaps)]
+        gap_list[-1] += free - min_gap * gaps - sum(int(extra * (heights[i] / weight)) for i in range(gaps))
+
+    y = margin
+    for i, (a, b) in enumerate(bands):
+        out.paste(src.crop((0, a, W, b)), (0, y))
+        y += heights[i] + (gap_list[i] if i < gaps else 0)
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out.save(out_path)
+    return out_path

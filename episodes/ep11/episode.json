@@ -9,7 +9,7 @@
     {
      "start": 0.0,
      "end": 5.24,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_00.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -18,7 +18,7 @@
     {
      "start": 5.24,
      "end": 17.4,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_01.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -27,7 +27,7 @@
     {
      "start": 17.4,
      "end": 24.92,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_02.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -36,7 +36,7 @@
     {
      "start": 24.92,
      "end": 35.6,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_03.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -54,7 +54,7 @@
     {
      "start": 38.6,
      "end": 47.28,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_05.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -108,7 +108,7 @@
     {
      "start": 77.84,
      "end": 81.32,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_11.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -117,7 +117,7 @@
     {
      "start": 81.32,
      "end": 96.6,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_12.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -126,7 +126,7 @@
     {
      "start": 96.6,
      "end": 106.6,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_13.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -135,7 +135,7 @@
     {
      "start": 106.6,
      "end": 113.72,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_14.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -144,7 +144,7 @@
     {
      "start": 113.72,
      "end": 125.92,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_15.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -153,7 +153,7 @@
     {
      "start": 125.92,
      "end": 128.48,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_16.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -162,7 +162,7 @@
     {
      "start": 128.48,
      "end": 136.16,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_17.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -171,7 +171,7 @@
     {
      "start": 136.16,
      "end": 144.48,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_18.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -180,7 +180,7 @@
     {
      "start": 144.48,
      "end": 150.12,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_19.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -189,7 +189,7 @@
     {
      "start": 150.12,
      "end": 157.2,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_20.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -198,7 +198,7 @@
     {
      "start": 157.2,
      "end": 168.2,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_21.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -216,7 +216,7 @@
     {
      "start": 177.04,
      "end": 181.84,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_spec_23.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -251,16 +251,16 @@
     },
     {
      "start": 192.16,
-     "end": 202.32,
-     "source": "cards/product_16x9.png",
+     "end": 202.28,
+     "source": "build/16x9_spec_27.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 202.32,
-     "end": 206.56,
+     "start": 202.28,
+     "end": 206.52,
      "source": "build/16x9_chart_28.png",
      "template": "accessories_price_spread",
      "shot": "open",
@@ -268,297 +268,297 @@
      "motion": "hold"
     },
     {
-     "start": 206.56,
-     "end": 217.76,
-     "source": "cards/product_16x9.png",
+     "start": 206.52,
+     "end": 216.52,
+     "source": "build/16x9_spec_29.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 217.76,
-     "end": 226.56,
-     "source": "cards/product_16x9.png",
+     "start": 216.52,
+     "end": 225.32,
+     "source": "build/16x9_spec_30.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 226.56,
-     "end": 231.08,
-     "source": "cards/product_16x9.png",
+     "start": 225.32,
+     "end": 229.84,
+     "source": "build/16x9_spec_31.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 231.08,
-     "end": 238.12,
-     "source": "cards/product_16x9.png",
+     "start": 229.84,
+     "end": 236.88,
+     "source": "build/16x9_spec_32.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 238.12,
-     "end": 242.56,
-     "source": "cards/product_16x9.png",
+     "start": 236.88,
+     "end": 241.32,
+     "source": "build/16x9_spec_33.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 242.56,
-     "end": 247.76,
-     "source": "cards/product_16x9.png",
+     "start": 241.32,
+     "end": 246.52,
+     "source": "build/16x9_spec_34.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 247.76,
-     "end": 254.16,
-     "source": "cards/product_16x9.png",
+     "start": 246.52,
+     "end": 252.92,
+     "source": "build/16x9_spec_35.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 254.16,
-     "end": 257.84,
-     "source": "cards/product_16x9.png",
+     "start": 252.92,
+     "end": 256.6,
+     "source": "build/16x9_spec_36.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 257.84,
-     "end": 271.56,
-     "source": "cards/product_16x9.png",
+     "start": 256.6,
+     "end": 269.64,
+     "source": "build/16x9_spec_37.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 271.56,
-     "end": 273.64,
-     "source": "cards/product_16x9.png",
+     "start": 269.64,
+     "end": 271.72,
+     "source": "build/16x9_spec_38.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 273.64,
-     "end": 282.56,
-     "source": "cards/product_16x9.png",
+     "start": 271.72,
+     "end": 280.64,
+     "source": "build/16x9_spec_39.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 282.56,
-     "end": 291.32,
-     "source": "cards/product_16x9.png",
+     "start": 280.64,
+     "end": 289.4,
+     "source": "build/16x9_spec_40.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 291.32,
-     "end": 303.28,
-     "source": "cards/product_16x9.png",
+     "start": 289.4,
+     "end": 299.92,
+     "source": "build/16x9_spec_41.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 303.28,
-     "end": 306.56,
-     "source": "cards/product_16x9.png",
+     "start": 299.92,
+     "end": 303.2,
+     "source": "build/16x9_spec_42.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 306.56,
-     "end": 315.24,
-     "source": "cards/product_16x9.png",
+     "start": 303.2,
+     "end": 311.88,
+     "source": "build/16x9_spec_43.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 315.24,
-     "end": 322.32,
-     "source": "cards/product_16x9.png",
+     "start": 311.88,
+     "end": 318.96,
+     "source": "build/16x9_spec_44.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 322.32,
-     "end": 328.44,
-     "source": "cards/product_16x9.png",
+     "start": 318.96,
+     "end": 325.08,
+     "source": "build/16x9_spec_45.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 328.44,
-     "end": 334.28,
-     "source": "cards/product_16x9.png",
+     "start": 325.08,
+     "end": 330.92,
+     "source": "build/16x9_spec_46.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 334.28,
-     "end": 343.44,
-     "source": "cards/product_16x9.png",
+     "start": 330.92,
+     "end": 340.08,
+     "source": "build/16x9_spec_47.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 343.44,
-     "end": 348.36,
-     "source": "cards/product_16x9.png",
+     "start": 340.08,
+     "end": 345.0,
+     "source": "build/16x9_spec_48.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 348.36,
-     "end": 352.48,
-     "source": "cards/product_16x9.png",
+     "start": 345.0,
+     "end": 349.12,
+     "source": "build/16x9_spec_49.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 352.48,
-     "end": 360.88,
-     "source": "cards/product_16x9.png",
+     "start": 349.12,
+     "end": 357.52,
+     "source": "build/16x9_spec_50.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 360.88,
-     "end": 368.36,
-     "source": "cards/product_16x9.png",
+     "start": 357.52,
+     "end": 365.0,
+     "source": "build/16x9_spec_51.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 368.36,
-     "end": 371.96,
-     "source": "cards/product_16x9.png",
+     "start": 365.0,
+     "end": 368.6,
+     "source": "build/16x9_spec_52.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 371.96,
-     "end": 377.08,
-     "source": "cards/product_16x9.png",
+     "start": 368.6,
+     "end": 373.72,
+     "source": "build/16x9_spec_53.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 377.08,
-     "end": 388.56,
-     "source": "cards/product_16x9.png",
+     "start": 373.72,
+     "end": 384.28,
+     "source": "build/16x9_spec_54.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 388.56,
-     "end": 391.48,
-     "source": "cards/product_16x9.png",
+     "start": 384.28,
+     "end": 387.2,
+     "source": "build/16x9_spec_55.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 391.48,
-     "end": 402.6,
-     "source": "cards/product_16x9.png",
+     "start": 387.2,
+     "end": 398.32,
+     "source": "build/16x9_spec_56.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 402.6,
-     "end": 407.72,
-     "source": "cards/product_16x9.png",
+     "start": 398.32,
+     "end": 403.44,
+     "source": "build/16x9_spec_57.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 407.72,
-     "end": 418.08,
-     "source": "cards/product_16x9.png",
+     "start": 403.44,
+     "end": 413.8,
+     "source": "build/16x9_spec_58.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 418.08,
-     "end": 425.24,
-     "source": "cards/product_16x9.png",
+     "start": 413.8,
+     "end": 420.96,
+     "source": "build/16x9_spec_59.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 425.24,
-     "end": 429.08,
-     "source": "cards/product_16x9.png",
+     "start": 420.96,
+     "end": 424.8,
+     "source": "build/16x9_spec_60.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 429.08,
-     "end": 432.96,
-     "source": "cards/product_16x9.png",
+     "start": 424.8,
+     "end": 428.68,
+     "source": "build/16x9_spec_61.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -732,7 +732,7 @@
      {
       "file": "audio/28.m4a",
       "start": 0.0,
-      "end": 10.16,
+      "end": 10.12,
       "character": "garrabtha_narrator"
      },
      {
@@ -744,7 +744,7 @@
      {
       "file": "audio/30.m4a",
       "start": 0.0,
-      "end": 11.2,
+      "end": 10.0,
       "character": "garrabtha_narrator"
      },
      {
@@ -792,7 +792,7 @@
      {
       "file": "audio/38.m4a",
       "start": 0.0,
-      "end": 13.72,
+      "end": 13.04,
       "character": "garrabtha_narrator"
      },
      {
@@ -816,7 +816,7 @@
      {
       "file": "audio/42.m4a",
       "start": 0.0,
-      "end": 11.96,
+      "end": 10.52,
       "character": "garrabtha_narrator"
      },
      {
@@ -894,7 +894,7 @@
      {
       "file": "audio/55.m4a",
       "start": 0.0,
-      "end": 11.48,
+      "end": 10.56,
       "character": "garrabtha_narrator"
      },
      {
@@ -947,7 +947,7 @@
     {
      "start": 0.0,
      "end": 5.24,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_00.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -956,7 +956,7 @@
     {
      "start": 5.24,
      "end": 17.4,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_01.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -965,7 +965,7 @@
     {
      "start": 17.4,
      "end": 24.92,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_02.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -974,7 +974,7 @@
     {
      "start": 24.92,
      "end": 35.6,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_03.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -992,7 +992,7 @@
     {
      "start": 38.6,
      "end": 47.28,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_05.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -1046,7 +1046,7 @@
     {
      "start": 77.84,
      "end": 81.32,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_11.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -1055,7 +1055,7 @@
     {
      "start": 81.32,
      "end": 96.6,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_12.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -1064,7 +1064,7 @@
     {
      "start": 96.6,
      "end": 106.6,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_13.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -1073,7 +1073,7 @@
     {
      "start": 106.6,
      "end": 113.72,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_14.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -1082,7 +1082,7 @@
     {
      "start": 113.72,
      "end": 125.92,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_15.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -1091,7 +1091,7 @@
     {
      "start": 125.92,
      "end": 128.48,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_16.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -1100,7 +1100,7 @@
     {
      "start": 128.48,
      "end": 136.16,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_17.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -1109,7 +1109,7 @@
     {
      "start": 136.16,
      "end": 144.48,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_18.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -1118,7 +1118,7 @@
     {
      "start": 144.48,
      "end": 150.12,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_19.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -1127,7 +1127,7 @@
     {
      "start": 150.12,
      "end": 157.2,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_20.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -1136,7 +1136,7 @@
     {
      "start": 157.2,
      "end": 168.2,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_21.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -1154,7 +1154,7 @@
     {
      "start": 177.04,
      "end": 181.84,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_spec_23.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -1189,16 +1189,16 @@
     },
     {
      "start": 192.16,
-     "end": 202.32,
-     "source": "cards/product_9x16.png",
+     "end": 202.28,
+     "source": "build/9x16_spec_27.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 202.32,
-     "end": 206.56,
+     "start": 202.28,
+     "end": 206.52,
      "source": "build/9x16_chart_28.png",
      "template": "accessories_price_spread",
      "shot": "open",
@@ -1206,297 +1206,297 @@
      "motion": "hold"
     },
     {
-     "start": 206.56,
-     "end": 217.76,
-     "source": "cards/product_9x16.png",
+     "start": 206.52,
+     "end": 216.52,
+     "source": "build/9x16_spec_29.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 217.76,
-     "end": 226.56,
-     "source": "cards/product_9x16.png",
+     "start": 216.52,
+     "end": 225.32,
+     "source": "build/9x16_spec_30.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 226.56,
-     "end": 231.08,
-     "source": "cards/product_9x16.png",
+     "start": 225.32,
+     "end": 229.84,
+     "source": "build/9x16_spec_31.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 231.08,
-     "end": 238.12,
-     "source": "cards/product_9x16.png",
+     "start": 229.84,
+     "end": 236.88,
+     "source": "build/9x16_spec_32.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 238.12,
-     "end": 242.56,
-     "source": "cards/product_9x16.png",
+     "start": 236.88,
+     "end": 241.32,
+     "source": "build/9x16_spec_33.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 242.56,
-     "end": 247.76,
-     "source": "cards/product_9x16.png",
+     "start": 241.32,
+     "end": 246.52,
+     "source": "build/9x16_spec_34.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 247.76,
-     "end": 254.16,
-     "source": "cards/product_9x16.png",
+     "start": 246.52,
+     "end": 252.92,
+     "source": "build/9x16_spec_35.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 254.16,
-     "end": 257.84,
-     "source": "cards/product_9x16.png",
+     "start": 252.92,
+     "end": 256.6,
+     "source": "build/9x16_spec_36.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 257.84,
-     "end": 271.56,
-     "source": "cards/product_9x16.png",
+     "start": 256.6,
+     "end": 269.64,
+     "source": "build/9x16_spec_37.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 271.56,
-     "end": 273.64,
-     "source": "cards/product_9x16.png",
+     "start": 269.64,
+     "end": 271.72,
+     "source": "build/9x16_spec_38.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 273.64,
-     "end": 282.56,
-     "source": "cards/product_9x16.png",
+     "start": 271.72,
+     "end": 280.64,
+     "source": "build/9x16_spec_39.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 282.56,
-     "end": 291.32,
-     "source": "cards/product_9x16.png",
+     "start": 280.64,
+     "end": 289.4,
+     "source": "build/9x16_spec_40.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 291.32,
-     "end": 303.28,
-     "source": "cards/product_9x16.png",
+     "start": 289.4,
+     "end": 299.92,
+     "source": "build/9x16_spec_41.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 303.28,
-     "end": 306.56,
-     "source": "cards/product_9x16.png",
+     "start": 299.92,
+     "end": 303.2,
+     "source": "build/9x16_spec_42.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 306.56,
-     "end": 315.24,
-     "source": "cards/product_9x16.png",
+     "start": 303.2,
+     "end": 311.88,
+     "source": "build/9x16_spec_43.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 315.24,
-     "end": 322.32,
-     "source": "cards/product_9x16.png",
+     "start": 311.88,
+     "end": 318.96,
+     "source": "build/9x16_spec_44.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 322.32,
-     "end": 328.44,
-     "source": "cards/product_9x16.png",
+     "start": 318.96,
+     "end": 325.08,
+     "source": "build/9x16_spec_45.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 328.44,
-     "end": 334.28,
-     "source": "cards/product_9x16.png",
+     "start": 325.08,
+     "end": 330.92,
+     "source": "build/9x16_spec_46.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 334.28,
-     "end": 343.44,
-     "source": "cards/product_9x16.png",
+     "start": 330.92,
+     "end": 340.08,
+     "source": "build/9x16_spec_47.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 343.44,
-     "end": 348.36,
-     "source": "cards/product_9x16.png",
+     "start": 340.08,
+     "end": 345.0,
+     "source": "build/9x16_spec_48.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 348.36,
-     "end": 352.48,
-     "source": "cards/product_9x16.png",
+     "start": 345.0,
+     "end": 349.12,
+     "source": "build/9x16_spec_49.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 352.48,
-     "end": 360.88,
-     "source": "cards/product_9x16.png",
+     "start": 349.12,
+     "end": 357.52,
+     "source": "build/9x16_spec_50.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 360.88,
-     "end": 368.36,
-     "source": "cards/product_9x16.png",
+     "start": 357.52,
+     "end": 365.0,
+     "source": "build/9x16_spec_51.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 368.36,
-     "end": 371.96,
-     "source": "cards/product_9x16.png",
+     "start": 365.0,
+     "end": 368.6,
+     "source": "build/9x16_spec_52.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 371.96,
-     "end": 377.08,
-     "source": "cards/product_9x16.png",
+     "start": 368.6,
+     "end": 373.72,
+     "source": "build/9x16_spec_53.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 377.08,
-     "end": 388.56,
-     "source": "cards/product_9x16.png",
+     "start": 373.72,
+     "end": 384.28,
+     "source": "build/9x16_spec_54.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 388.56,
-     "end": 391.48,
-     "source": "cards/product_9x16.png",
+     "start": 384.28,
+     "end": 387.2,
+     "source": "build/9x16_spec_55.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 391.48,
-     "end": 402.6,
-     "source": "cards/product_9x16.png",
+     "start": 387.2,
+     "end": 398.32,
+     "source": "build/9x16_spec_56.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 402.6,
-     "end": 407.72,
-     "source": "cards/product_9x16.png",
+     "start": 398.32,
+     "end": 403.44,
+     "source": "build/9x16_spec_57.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 407.72,
-     "end": 418.08,
-     "source": "cards/product_9x16.png",
+     "start": 403.44,
+     "end": 413.8,
+     "source": "build/9x16_spec_58.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 418.08,
-     "end": 425.24,
-     "source": "cards/product_9x16.png",
+     "start": 413.8,
+     "end": 420.96,
+     "source": "build/9x16_spec_59.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 425.24,
-     "end": 429.08,
-     "source": "cards/product_9x16.png",
+     "start": 420.96,
+     "end": 424.8,
+     "source": "build/9x16_spec_60.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
      "motion": "hold"
     },
     {
-     "start": 429.08,
-     "end": 432.96,
-     "source": "cards/product_9x16.png",
+     "start": 424.8,
+     "end": 428.68,
+     "source": "build/9x16_spec_61.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -1670,7 +1670,7 @@
      {
       "file": "audio/28.m4a",
       "start": 0.0,
-      "end": 10.16,
+      "end": 10.12,
       "character": "garrabtha_narrator"
      },
      {
@@ -1682,7 +1682,7 @@
      {
       "file": "audio/30.m4a",
       "start": 0.0,
-      "end": 11.2,
+      "end": 10.0,
       "character": "garrabtha_narrator"
      },
      {
@@ -1730,7 +1730,7 @@
      {
       "file": "audio/38.m4a",
       "start": 0.0,
-      "end": 13.72,
+      "end": 13.04,
       "character": "garrabtha_narrator"
      },
      {
@@ -1754,7 +1754,7 @@
      {
       "file": "audio/42.m4a",
       "start": 0.0,
-      "end": 11.96,
+      "end": 10.52,
       "character": "garrabtha_narrator"
      },
      {
@@ -1832,7 +1832,7 @@
      {
       "file": "audio/55.m4a",
       "start": 0.0,
-      "end": 11.48,
+      "end": 10.56,
       "character": "garrabtha_narrator"
      },
      {
@@ -1875,6 +1875,104 @@
       "file": "audio/62.m4a",
       "start": 0.0,
       "end": 3.88,
+      "character": "garrabtha_narrator"
+     }
+    ]
+   }
+  },
+  "short": {
+   "scenes": [
+    {
+     "start": 0.0,
+     "end": 12.16,
+     "source": "build/9x16_spec_01.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 12.16,
+     "end": 17.96,
+     "source": "cards/listing_jumia2_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 17.96,
+     "end": 28.08,
+     "source": "build/9x16_spec_27.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 28.08,
+     "end": 32.32,
+     "source": "build/9x16_chart_28.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 32.32,
+     "end": 41.12,
+     "source": "build/9x16_spec_30.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 41.12,
+     "end": 48.28,
+     "source": "build/9x16_spec_59.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    }
+   ],
+   "audio": {
+    "clips": [
+     {
+      "file": "audio/01.m4a",
+      "start": 0.0,
+      "end": 12.16,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/10.m4a",
+      "start": 0.0,
+      "end": 5.8,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/28.m4a",
+      "start": 0.0,
+      "end": 10.12,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/29.m4a",
+      "start": 0.0,
+      "end": 4.24,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/31.m4a",
+      "start": 0.0,
+      "end": 8.8,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/60.m4a",
+      "start": 0.0,
+      "end": 7.16,
       "character": "garrabtha_narrator"
      }
     ]

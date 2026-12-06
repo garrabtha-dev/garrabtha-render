@@ -99,7 +99,7 @@
     {
      "start": 84.76,
      "end": 96.96,
-     "source": "cards/product_16x9.png",
+     "source": "build/16x9_chart_10.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",
@@ -722,7 +722,7 @@
     {
      "start": 84.76,
      "end": 96.96,
-     "source": "cards/product_9x16.png",
+     "source": "build/9x16_chart_10.png",
      "template": "accessories_price_spread",
      "shot": "open",
      "character": "garrabtha_narrator",

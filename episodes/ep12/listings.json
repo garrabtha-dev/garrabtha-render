@@ -158,7 +158,8 @@
  "charts": {
   "02": "chart_stores",
   "06": "chart_jumia_a",
-  "09": "chart_jumia_b"
+  "09": "chart_jumia_b",
+  "10": "chart_spread"
  },
  "skip_clips": [],
  "groups": [

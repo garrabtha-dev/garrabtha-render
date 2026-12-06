@@ -10,6 +10,8 @@ pictures and voice, and this turns the two into episodes/<ep>/episode.json
 """
 import argparse
 import json
+import os
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -36,16 +38,23 @@ def probe(path):
 
 
 def content_slots_lines(pkg):
-    """The clip keys the package speaks, in order - the same order build_cards.py used."""
-    npath = pkg / "narration.json"
-    if not npath.exists():
+    """The clip keys the package speaks, in scene order.
+
+    Keyed off the voice list, not off narration.json: a package can speak more
+    clips than narration has lines (ep11 has 62 clips and 49 lines), and the
+    Short has to index the scenes the renderer will actually build. The key of
+    audio/07.m4a and audio/00_opening.m4a is "07" and "00".
+    """
+    cpath = pkg / "content.json"
+    if not cpath.exists():
         return []
-    nar = json.loads(npath.read_text(encoding="utf-8"))
-    skip = set()
-    lpath = pkg / "listings.json"
-    if lpath.exists():
-        skip = set(str(s) for s in json.loads(lpath.read_text(encoding="utf-8")).get("skip_clips", []))
-    return [str(k) for k in nar["lines"] if str(k) not in skip]
+    voice = json.loads(cpath.read_text(encoding="utf-8")).get("slots", {}).get("voice") or []
+    keys = []
+    for v in voice:
+        stem = os.path.basename(str(v)).rsplit(".", 1)[0]
+        m = re.match(r"(\d+)", stem)
+        keys.append(m.group(1) if m else stem)
+    return keys
 
 
 def expand(values, n):

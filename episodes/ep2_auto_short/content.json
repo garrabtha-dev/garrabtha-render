@@ -1,0 +1,20 @@
+{
+ "template": "phones_vertical",
+ "channel": "ezaytekhtar",
+ "shape": "9x16",
+ "derived_from": "proof_real",
+ "slots": {
+  "card": [
+   "../ep2/images/cards_short/c01.png",
+   "../ep2/images/cards_short/c02.png",
+   "../ep2/images/cards_short/c03.png",
+   "../ep2/images/cards_short/c04.png"
+  ],
+  "voice": [
+   "../ep2/audio_m4a/p01.m4a",
+   "../ep2/audio_m4a/p10.m4a",
+   "../ep2/audio_m4a/p11.m4a",
+   "../ep2/audio_m4a/p12.m4a"
+  ]
+ }
+}

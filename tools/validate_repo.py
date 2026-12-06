@@ -173,6 +173,9 @@ for ep_path in sorted((ROOT / "episodes").glob("*/episode.json")):
                 errors.append("%s: end must be after start" % sw)
             last = float(sc["end"])
             src = sc.get("source", "")
+            # build/ is written by tools/compile.py at render time, not committed
+            if src.startswith("build/"):
+                continue
             if src and not (pkg / src).exists() and not asset_ok(src):
                 errors.append("%s: source missing: %s" % (sw, src))
             tpl = sc.get("template")

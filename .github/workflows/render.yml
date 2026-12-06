@@ -79,6 +79,16 @@ jobs:
           echo "RENDER_EXTRA=--only 16x9 --segment-minutes 10" >> "$GITHUB_ENV"
           echo "SLUG_OVERRIDE=ep60" >> "$GITHUB_ENV"
 
+      - name: Compile episode
+        run: |
+          set -euo pipefail
+          slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
+          if [ -f "episodes/$slug/content.json" ]; then
+            python3 tools/compile.py --episode "$slug"
+          else
+            echo "no content.json for $slug; rendering the committed episode.json as is"
+          fi
+
       - name: Render
         run: |
           set -euo pipefail

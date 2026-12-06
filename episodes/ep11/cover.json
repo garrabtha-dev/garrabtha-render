@@ -1,11 +1,8 @@
 {
- "_note": "The cover reuses the card template. Numbers here are the two prices and their difference, both said in the episode.",
- "headline": "1,075 جنيه",
- "bullets": [
-  "بين أرخص عرض وأغلاه",
-  "2,200 مقابل 3,275",
-  "نفس اليوم، نفس الموديل"
- ],
+ "_note": "The cover uses the card template's palette, fonts and honesty chip, composed for 168x94. Numbers here are said in the episode.",
+ "product": "أنكر 20,000 مللي أمبير",
+ "line1": "نفس الجهاز",
+ "line2": "فرق 1,075 جنيه",
  "image": "img/jumia1.jpg",
  "badge": "إزاي تختار",
  "label": "مراجعة مواصفات - مش تجربة عملية",

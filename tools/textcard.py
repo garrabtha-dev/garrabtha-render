@@ -764,3 +764,86 @@ def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path)
     return out_path
+
+
+def compose_cover(image_path, out_path, size=(1280, 720), font_path=FONT_DEFAULT,
+                  badge="إزاي تختار", label="مراجعة مواصفات - مش تجربة عملية",
+                  product="", line1="", line2="",
+                  footnote="دي أرقام الشركة وصفحات المتاجر، مش قياسي"):
+    """The episode cover, composed for a thumbnail and not for a card.
+
+    Same palette, same fonts, same honesty chip, same footnote as every card in
+    the episode - but the sizes are chosen for 168x94 in a feed, not for a
+    full-screen hold: two readable lines, the product named small, the product
+    shot big, and nothing else. A card is not a thumbnail; this is the card look
+    at thumbnail scale.
+    """
+    W, H = size
+    DIR = {"direction": "rtl"} if HAVE_RAQM else {}
+    BG, GREEN, WHITE, MUTED = (15, 23, 42), (34, 197, 94), (255, 255, 255), (203, 213, 225)
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img, "RGBA")
+
+    pad = int(W * 0.045)
+    tile = int(H * 0.70)
+    tx0 = W - pad - tile
+    ty0 = int(H * 0.15)
+    col_w = tx0 - pad - int(W * 0.03)
+
+    def fit(text, start, floor, max_w):
+        size_ = start
+        while size_ > floor:
+            f = ImageFont.truetype(str(font_path), size_)
+            if d.textlength(shape(text), font=f, direction=DIR.get("direction")) <= max_w:
+                return f
+            size_ -= 2
+        return ImageFont.truetype(str(font_path), floor)
+
+    f_name = fit(product, int(H * 0.062), int(H * 0.034), col_w)
+    f_l1 = fit(line1, int(H * 0.160), int(H * 0.070), col_w)
+    f_l2 = fit(line2, int(H * 0.200), int(H * 0.080), col_w)
+    f_chip = ImageFont.truetype(str(font_path), max(12, int(H * 0.026)))
+    f_mark = ImageFont.truetype(str(font_path), max(14, int(H * 0.036)))
+    f_foot = ImageFont.truetype(str(font_path), max(11, int(H * 0.022)))
+
+    # honesty chip, top left - brand work, so it stays small
+    lab = shape(str(label))
+    lb = d.textbbox((0, 0), lab, font=f_chip)
+    lw, lh = lb[2] - lb[0], lb[3] - lb[1]
+    cpx, cpy = int(f_chip.size * 0.55), int(f_chip.size * 0.40)
+    d.rounded_rectangle([pad, pad, pad + lw + 2 * cpx, pad + lh + 2 * cpy],
+                        radius=int((lh + 2 * cpy) * 0.30), fill=GREEN)
+    d.text((pad + cpx - lb[0], pad + cpy - lb[1]), lab, font=f_chip, fill=(4, 33, 15), **DIR)
+
+    # product shot: the only thing that says "an object you can buy"
+    d.rounded_rectangle([tx0, ty0, tx0 + tile, ty0 + tile],
+                        radius=int(tile * 0.05), fill=(255, 255, 255))
+    try:
+        art = Image.open(image_path).convert("RGB")
+        inner = int(tile * 0.94)
+        sc = min(inner / art.width, inner / art.height)
+        art = art.resize((max(1, int(art.width * sc)), max(1, int(art.height * sc))), Image.LANCZOS)
+        img.paste(art, (tx0 + (tile - art.width) // 2, ty0 + (tile - art.height) // 2))
+    except Exception:
+        pass
+
+    # the three text lines, optically centred against the product tile
+    gap1, gap2 = int(H * 0.034), int(H * 0.024)
+    block = f_name.size + gap1 + f_l1.size + gap2 + f_l2.size
+    y = ty0 + max(0, (tile - block) // 2)
+
+    d.text((pad, y), shape(product), font=f_name, fill=(226, 232, 240), anchor="la", **DIR)
+    y += f_name.size + gap1
+    d.text((pad, y), shape(line1), font=f_l1, fill=WHITE, anchor="la", **DIR)
+    y += f_l1.size + gap2
+    d.text((pad, y), shape(line2), font=f_l2, fill=GREEN, anchor="la", **DIR)
+
+    d.text((W - pad, H - int(H * 0.045)), shape(str(footnote)), font=f_foot,
+           fill=(140, 150, 168), anchor="ra", **DIR)
+    d.text((W - pad, int(H * 0.030)), shape(str(badge)), font=f_mark, fill=GREEN,
+           anchor="rt", **DIR)
+
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path)
+    return out_path

@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""Make the episode cover (YouTube thumbnail) from the same card template.
+"""Make the episode cover (YouTube thumbnail) in the channel's own look.
 
-The cover is not a new design: it is compose_spec, the function that draws every
-card in the episode, at 1280x720. Same colours, same fonts, same honesty label,
-same footnote - so a viewer who clicks sees the video they were promised.
+Same palette, fonts, honesty chip and footnote as every card in the episode, but
+composed for 168x94 in a feed: two readable lines, the product named small, the
+product shot big, no bullets. See compose_cover in tools/textcard.py.
 
-Every number on the cover has to be one the episode says. Keep it to the two
-prices and their difference.
+Every number on the cover has to be one the episode says.
 
 Usage: python3 tools/make_cover.py --episode ep11
 """
@@ -14,7 +13,7 @@ import argparse
 import json
 from pathlib import Path
 
-from textcard import compose_spec
+from textcard import compose_cover
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -27,12 +26,13 @@ def main():
 
     spec = json.loads((pkg / "cover.json").read_text(encoding="utf-8"))
     out = pkg / "cover_16x9.png"
-    compose_spec(
+    compose_cover(
         pkg / spec.get("image", ""),
         out,
         size=(1280, 720),
-        headline=spec["headline"],
-        bullets=spec.get("bullets") or [],
+        product=spec.get("product", ""),
+        line1=spec["line1"],
+        line2=spec["line2"],
         badge=spec.get("badge", "إزاي تختار"),
         label=spec.get("label", "مراجعة مواصفات - مش تجربة عملية"),
         footnote=spec.get("footnote", "دي أرقام الشركة وصفحات المتاجر، مش قياسي"),

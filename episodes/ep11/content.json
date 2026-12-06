@@ -68,10 +68,10 @@
    "cards/product_{shape}.png"
   ],
   "voice": [
+   "audio/00_opening.m4a",
    "audio/01.m4a",
    "audio/02.m4a",
    "audio/03.m4a",
-   "audio/04.m4a",
    "audio/05.m4a",
    "audio/06.m4a",
    "audio/07.m4a",

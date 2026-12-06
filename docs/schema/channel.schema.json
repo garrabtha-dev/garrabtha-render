@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "channel profile",
+  "description": "channels/<id>.json - one channel's look and upload target. Credentials are never stored here; only the name of the repo secret holding them.",
+  "type": "object",
+  "required": ["id", "version", "name", "look", "upload"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+    "version": {"type": "integer", "minimum": 1},
+    "name": {"type": "string"},
+    "handle": {"type": "string"},
+    "look": {
+      "type": "object",
+      "required": ["font"],
+      "additionalProperties": false,
+      "properties": {
+        "font": {"type": "string"},
+        "logo": {"type": "string", "description": "asset path, must exist"},
+        "cover_16x9": {"type": "string"},
+        "cover_9x16": {"type": "string"},
+        "colors": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}$"}},
+        "default_template": {"type": "string"},
+        "default_character": {"type": "string"}
+      }
+    },
+    "upload": {
+      "type": "object",
+      "required": ["provider", "secret_prefix"],
+      "additionalProperties": false,
+      "properties": {
+        "provider": {"enum": ["youtube"]},
+        "secret_prefix": {"type": "string", "description": "repo secret prefix, e.g. YT_ for YT_REFRESH_TOKEN"},
+        "privacy": {"enum": ["private", "unlisted", "public"]},
+        "category_id": {"type": "string"},
+        "default_language": {"type": "string"}
+      }
+    }
+  }
+}

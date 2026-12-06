@@ -74,7 +74,9 @@ jobs:
             echo "name=${{ github.event.inputs.episode }}" >> "$GITHUB_OUTPUT"
           else
             # newest package touched by the push, fall back to demo
-            name=$(git log -1 --name-only --pretty=format: -- 'episodes/*/episode.json' | head -1 | cut -d/ -f2)
+            # --pretty=format: leaves a blank first line, so drop empty lines before head:
+            # without this every push resolved to "demo" and failed on the missing package
+            name=$(git log -1 --name-only --pretty=format: -- 'episodes/*/episode.json' | sed '/^$/d' | head -1 | cut -d/ -f2)
             echo "name=${name:-demo}" >> "$GITHUB_OUTPUT"
           fi
 

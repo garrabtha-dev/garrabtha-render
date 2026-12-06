@@ -1,0 +1,39 @@
+name: publish-video
+
+# Flip a video that is already on the channel to another privacy state, and
+# write its public metadata at the same time. No render, no upload: this is the
+# publish step on its own, so it takes seconds and cannot touch the files.
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode package whose youtube.json holds the public metadata (e.g. ep12)"
+        required: true
+      ids:
+        description: "shape:videoId pairs, comma separated (e.g. 16x9:abc123,short:def456)"
+        required: true
+      privacy:
+        description: "private, unlisted or public"
+        required: true
+        default: "public"
+      synthetic:
+        description: "Declare the synthetic voice in the video status (true/false)"
+        required: false
+        default: "true"
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set state
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          set -euo pipefail
+          python3 tools/publish_video.py --episode "${{ github.event.inputs.episode }}" \
+            --ids "${{ github.event.inputs.ids }}" \
+            --privacy "${{ github.event.inputs.privacy }}" \
+            --synthetic "${{ github.event.inputs.synthetic }}"

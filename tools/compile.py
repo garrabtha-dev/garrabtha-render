@@ -97,6 +97,12 @@ def main():
     quotes = expand(slots["quote"], len(voice_files)) if "quote" in slots else None
     broll = expand(slots["broll"], len(voice_files)) if "broll" in slots else None
     chart_data = None
+    card_text = None
+    if "card_text" in slots:
+        # one finished card per line, drawn from that line's own words; a null
+        # entry means this line already has a price card or a chart
+        ct = slots["card_text"]
+        card_text = ct if isinstance(ct, list) else [ct] * len(voice_files)
     if "chart_data" in slots:
         cd = slots["chart_data"]
         # per-line when every entry is a chart spec (a row list, or a dict with
@@ -165,6 +171,18 @@ def main():
                                        title=c_title, unit=c_unit, footer=c_footer,
                                        floor=c_floor,
                                        card_path=(pkg / shape_cards[i]) if shape_cards[i] else None)
+            elif card_text and card_text[i]:
+                spec = card_text[i]
+                source = "build/%s_spec_%02d.png" % (shape, i)
+                spec_img = spec.get("image")
+                textcard.compose_spec(
+                    (pkg / spec_img) if spec_img else None,
+                    pkg / source, size=canvas, font_path=font,
+                    headline=spec.get("headline", ""),
+                    bullets=spec.get("bullets") or [],
+                    badge=slots.get("badge") or "إزاي تختار",
+                    label=slots.get("spec_label") or "مراجعة مواصفات - مش تجربة عملية",
+                    footnote=spec.get("footnote") or slots.get("spec_footnote"))
             elif quotes:
                 source = "build/%s_quote_%02d.png" % (shape, i)
                 textcard.compose_quote(pkg / shape_cards[i], str(quotes[i]), pkg / source,

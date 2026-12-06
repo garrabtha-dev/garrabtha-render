@@ -33,12 +33,12 @@ ROOT = Path(__file__).resolve().parents[1]
 FONT_DEFAULT = ROOT / "fonts" / "Cairo-ExtraBold.ttf"
 
 
-def wrap(draw, text, font, max_w):
+def wrap(draw, text, font, max_w, direction=None):
     words = text.split()
     lines, cur = [], ""
     for w in words:
         t = (cur + " " + w).strip()
-        if draw.textlength(shape(t), font=font) <= max_w:
+        if draw.textlength(shape(t), font=font, direction=direction) <= max_w:
             cur = t
         else:
             if cur:
@@ -546,4 +546,221 @@ def compose_vertical(card_path, out_path, size=(1080, 1920), margin_pct=5.0,
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out.save(out_path)
+    return out_path
+
+
+def compose_listing(img_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
+                    store=None, price=None, was=None, host=None, footer=None,
+                    name=None, suffix="EGP", badge=None):
+    """A listing card: the retailer's own product image, its price, and where both came from.
+
+    The image fills a white tile the way the shop shows it; the price, the store
+    and the page host sit beside it. Nothing here is drawn from memory: every
+    number passed in came off that page at a stated read.
+    """
+    W, H = size
+    landscape = W > H
+    img = Image.new("RGB", (W, H), (14, 17, 22))
+    d = ImageDraw.Draw(img, "RGBA")
+    d.rectangle([0, 0, W, int(H * 0.012)], fill=(31, 157, 85))
+
+    pad_edge = int(W * 0.05)
+    tile = int(H * 0.72) if landscape else int(W * 0.78)
+    tx0 = pad_edge if landscape else (W - tile) // 2
+    ty0 = (H - tile) // 2 if landscape else int(H * 0.06)
+    d.rounded_rectangle([tx0, ty0, tx0 + tile, ty0 + tile], radius=int(tile * 0.04),
+                        fill=(255, 255, 255))
+    try:
+        art = Image.open(img_path).convert("RGB")
+    except Exception:
+        art = None
+    if art is not None:
+        inner = int(tile * 0.88)
+        scale = min(inner / art.width, inner / art.height)
+        art = art.resize((max(1, int(art.width * scale)), max(1, int(art.height * scale))),
+                         Image.LANCZOS)
+        img.paste(art, (tx0 + (tile - art.width) // 2, ty0 + (tile - art.height) // 2))
+
+    if landscape:
+        right = W - pad_edge
+        y = ty0 + int(tile * 0.02)
+        f_store = ImageFont.truetype(str(font_path), max(24, int(W * 0.040)))
+        f_price = ImageFont.truetype(str(font_path), max(40, int(W * 0.090)))
+        f_was = ImageFont.truetype(str(font_path), max(18, int(W * 0.030)))
+        f_small = ImageFont.truetype(str(font_path), max(16, int(W * 0.020)))
+    else:
+        right = W - int(W * 0.08)
+        y = ty0 + tile + int(H * 0.030)
+        f_store = ImageFont.truetype(str(font_path), max(26, int(W * 0.062)))
+        f_price = ImageFont.truetype(str(font_path), max(40, int(W * 0.115)))
+        f_was = ImageFont.truetype(str(font_path), max(20, int(W * 0.040)))
+        f_small = ImageFont.truetype(str(font_path), max(16, int(W * 0.030)))
+
+    def put(text, font, fill, gap=1.0, strike=False):
+        nonlocal y
+        s_ = shape(str(text))
+        d.text((right, y), s_, font=font, fill=fill, anchor="ra")
+        box = d.textbbox((right, y), s_, font=font, anchor="ra")
+        if strike:
+            mid = (box[1] + box[3]) // 2
+            d.line([box[0], mid, box[2], mid], fill=fill, width=max(2, font.size // 20))
+        y = box[3] + int(font.size * 0.28 * gap)
+
+    if store:
+        put(store, f_store, (255, 255, 255), 1.0)
+    if name:
+        put(name, f_was, (186, 194, 206), 1.1)
+    if price is not None:
+        # the number and the word are drawn as separate runs: mixing Latin digits
+        # with an Arabic word in one string breaks the joining and the dots
+        put("{:,.0f}".format(price), f_price, (31, 157, 85), 0.35)
+        if suffix:
+            f_suf = ImageFont.truetype(str(font_path), max(16, int(f_price.size * 0.42)))
+            put(suffix, f_suf, (120, 200, 160), 1.0)
+    if was is not None:
+        put("{:,.0f}".format(was), f_was, (140, 148, 160), 1.0, strike=True)
+    if host:
+        put(host, f_small, (150, 158, 170), 1.0)
+
+    if badge and landscape:
+        # the vertical card has no clear corner above the product tile, so the
+        # accent bar alone carries the channel there
+        f_badge = ImageFont.truetype(str(font_path), max(18, int(W * 0.026)))
+        d.text((W - pad_edge, int(H * 0.030)), shape(str(badge)), font=f_badge,
+               fill=(34, 197, 94), anchor="rt",
+               **({"direction": "rtl"} if HAVE_RAQM else {}))
+
+    if footer:
+        f_foot = ImageFont.truetype(str(font_path), max(15, int(W * 0.019)))
+        s_ = shape(str(footer))
+        d.text((W - pad_edge, H - int(H * 0.075)), s_, font=f_foot, fill=(150, 158, 170),
+               anchor="ra")
+
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path)
+    return out_path
+
+
+def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
+                 headline="", bullets=(), badge="إزاي تختار",
+                 label="مراجعة مواصفات - مش تجربة عملية",
+                 footnote="دي أرقام الشركة وصفحات المتاجر، مش قياسي"):
+    """One finished card per line: badge, honesty label, headline, up to four bullets.
+
+    The words come from the line being spoken; nothing here is invented. The card
+    is drawn whole and held for that line's voiceover, which is the channel's
+    card_hold look. image_path may be None for a text-only card, which then sets
+    its type larger so the frame is not half empty.
+    """
+    W, H = size
+    landscape = W > H
+    # an RTL paragraph keeps the first thing said at the right edge: without it a
+    # line that opens with digits ("1,999 بقى 2,200") comes out reversed
+    DIR = {"direction": "rtl"} if HAVE_RAQM else {}
+    BG, GREEN, WHITE, MUTED = (15, 23, 42), (34, 197, 94), (255, 255, 255), (203, 213, 225)
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img, "RGBA")
+
+    has_img = image_path is not None and Path(image_path).exists()
+    pad = int(W * (0.055 if landscape else 0.065))
+
+    def font(frac, floor, mult=1.0):
+        return ImageFont.truetype(str(font_path), max(floor, int(W * frac * mult)))
+
+    f_badge = font(0.030 if landscape else 0.050, 20)
+    f_label = font(0.018 if landscape else 0.029, 15)
+    f_head = font(0.044 if landscape else 0.066, 30, 1.0 if has_img else 1.40)
+    f_bul = font(0.027 if landscape else 0.040, 20, 1.0 if has_img else 1.26)
+    f_foot = font(0.017 if landscape else 0.025, 14)
+
+    def balance(lines):
+        if len(lines) > 1 and len(lines[-1].split()) == 1 and len(lines[-2].split()) > 2:
+            words = lines[-2].split()
+            lines[-2] = " ".join(words[:-1])
+            lines[-1] = words[-1] + " " + lines[-1]
+        return lines
+
+    text_w = (W - 2 * pad) if not landscape else (int(W * 0.44) if has_img else int(W * 0.80))
+    head_lines = balance(wrap(d, str(headline), f_head, text_w, direction=DIR.get("direction")))
+    bul_blocks = [balance(wrap(d, str(b), f_bul, text_w - int(f_bul.size * 1.6),
+                              direction=DIR.get("direction"))) for b in list(bullets)[:4]]
+    line_gap = int(f_head.size * 0.34)
+    bul_gap = int(f_bul.size * 0.62)
+    block_h = len(head_lines) * (f_head.size + line_gap)
+    for bl in bul_blocks:
+        block_h += len(bl) * (f_bul.size + line_gap) + bul_gap
+
+    if landscape:
+        col_right = (W - pad - int(H * 0.56) - int(W * 0.035)) if has_img else (W - pad)
+        top = int(H * 0.215) if has_img else max(int(H * 0.20), int((H - block_h) / 2))
+    else:
+        col_right = W - pad
+        top = int(H * 0.115) + f_label.size * 2
+        if not has_img:
+            top = max(top, int((H * 0.86 - block_h) / 2))
+
+    # honesty label, top left
+    lab = shape(str(label))
+    lb = d.textbbox((0, 0), lab, font=f_label)
+    lw, lh = lb[2] - lb[0], lb[3] - lb[1]
+    cpx, cpy = int(f_label.size * 0.55), int(f_label.size * 0.40)
+    d.rounded_rectangle([pad, pad, pad + lw + 2 * cpx, pad + lh + 2 * cpy],
+                        radius=int((lh + 2 * cpy) * 0.30), fill=GREEN)
+    d.text((pad + cpx - lb[0], pad + cpy - lb[1]), lab, font=f_label, fill=(4, 33, 15), **DIR)
+
+    y = top
+    for ln in head_lines:
+        d.text((col_right, y), shape(ln), font=f_head, fill=WHITE, anchor="ra", **DIR)
+        y += f_head.size + line_gap
+    y += int(f_bul.size * 0.35)
+    for bl in bul_blocks:
+        first = True
+        for ln in bl:
+            d.text((col_right - int(f_bul.size * 1.55), y), shape(ln), font=f_bul, fill=MUTED,
+                   anchor="ra", **DIR)
+            if first:
+                r = max(5, int(f_bul.size * 0.17))
+                cy = y + int(f_bul.size * 0.52)
+                cx = col_right - int(f_bul.size * 0.55)
+                d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=GREEN)
+                first = False
+            y += f_bul.size + line_gap
+        y += bul_gap
+    text_bottom = y
+
+    if has_img:
+        if landscape:
+            tile = int(H * 0.56)
+            tx0, ty0 = W - pad - tile, int(H * 0.17)
+        else:
+            room = int(H * 0.88) - text_bottom - int(H * 0.03)
+            tile = min(int(W * 0.62), room)
+            tx0, ty0 = (W - tile) // 2, text_bottom + int(H * 0.03)
+            if tile < int(W * 0.26):
+                tile = 0
+        if tile:
+            d.rounded_rectangle([tx0, ty0, tx0 + tile, ty0 + tile],
+                                radius=int(tile * 0.045), fill=(255, 255, 255))
+            try:
+                art = Image.open(image_path).convert("RGB")
+                inner = int(tile * 0.86)
+                sc = min(inner / art.width, inner / art.height)
+                art = art.resize((max(1, int(art.width * sc)), max(1, int(art.height * sc))),
+                                 Image.LANCZOS)
+                img.paste(art, (tx0 + (tile - art.width) // 2, ty0 + (tile - art.height) // 2))
+            except Exception:
+                pass
+
+    if footnote:
+        d.text((W - pad, H - int(H * (0.075 if landscape else 0.055))), shape(str(footnote)),
+               font=f_foot, fill=(140, 150, 168), anchor="ra", **DIR)
+
+    # the channel mark goes last so the product tile never clips it
+    d.text((W - pad, int(H * 0.030)), shape(str(badge)), font=f_badge, fill=GREEN,
+           anchor="rt", **DIR)
+
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path)
     return out_path

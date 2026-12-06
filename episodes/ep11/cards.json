@@ -1,6 +1,6 @@
 {
   "read_at": "2026-12-06T05:06:00+02:00",
-  "footer": "الأسعار يوم 6 ديسمبر 2026، الساعة 5:06 صباحًا — لحظة قراءة، وبتتغير",
+  "footer": "الأسعار يوم 6 ديسمبر 2026، الصباح — لحظة قراءة، وبتتغير",
   "cards": [
     {
       "id": "card_spread87",
@@ -8,7 +8,7 @@
       "unit": "السعر بالجنيه المصري",
       "series": [
         {
-          "label": "Jumia (بائع ١)",
+          "label": "Jumia — seller 1",
           "value": 2200,
           "tone": "good"
         },
@@ -25,12 +25,12 @@
           "value": 3059
         },
         {
-          "label": "Jumia (بائع ٢)",
-          "value": 3449,
+          "label": "Jumia — seller 2",
+          "value": 3275,
           "tone": "bad"
         }
       ],
-      "floor": 2100
+      "floor": 0
     },
     {
       "id": "card_spread30",
@@ -55,7 +55,7 @@
           "value": 2495
         }
       ],
-      "floor": 2100
+      "floor": 0
     },
     {
       "id": "card_headtohead",
@@ -73,7 +73,7 @@
           "tone": "flat"
         }
       ],
-      "floor": 2100
+      "floor": 0
     }
   ]
 }

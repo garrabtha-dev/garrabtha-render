@@ -1,29 +1,36 @@
 name: publish-slot
 
-# The clock. 14:00:00Z is 16:00 Cairo, the channel's slot: all four platforms at 4pm.
+# The start gun, not the publish moment.
 #
-# This workflow does not choose an episode. The episode is a repository variable that a
-# person sets (SCHEDULE_EPISODE), and the privacy is another (SCHEDULE_PRIVACY, default
-# private, so a slot that is set up but not armed uploads privately instead of going live).
-# With no episode set the slot does nothing and stays green - the safe default.
+# GitHub's cron is best-effort: the first observed run of this workflow started about
+# 15 minutes after its slot. So the slot fires at 13:30:00Z, the render uploads private,
+# and YouTube is told to publish at 14:00:00Z (16:00 Cairo, the channel's slot). The flip
+# is YouTube's clock, not GitHub's.
 #
-# GitHub's scheduler is best-effort: the first observed run (2026-12-06, no-op) started
-# about 15 minutes after its slot. The slot is the trigger, not a promise about the
-# exact second, so anything that must be live at 16:00 exactly needs slack before it.
+# It never chooses an episode: SCHEDULE_EPISODE names one. With no episode set it does
+# nothing and stays green. A test package (a title marked [TEST]) never carries a publish
+# time, so a probe can be driven through the whole chain and still stay private.
 
 on:
   schedule:
-    - cron: "0 14 * * *"
+    - cron: "30 13 * * *"
   workflow_dispatch:
     inputs:
       episode:
-        description: "Episode package to publish from this slot (overrides the variable)"
+        description: "Episode package for this slot (overrides SCHEDULE_EPISODE)"
         required: false
         default: ""
+      dry_run:
+        description: "Print the plan and dispatch nothing"
+        type: boolean
+        default: false
 
 permissions:
   actions: write
   contents: read
+
+env:
+  SLOT_PUBLISH_UTC: "14:00:00"
 
 jobs:
   slot:
@@ -31,21 +38,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Which episode, and how far is it allowed to go
+      - name: Which episode, when it publishes, and whether it may
         id: slot
         env:
           VAR_EPISODE: ${{ vars.SCHEDULE_EPISODE }}
-          VAR_PRIVACY: ${{ vars.SCHEDULE_PRIVACY }}
           INPUT_EPISODE: ${{ github.event.inputs.episode }}
           EVENT: ${{ github.event_name }}
         run: |
           set -euo pipefail
           ep="${INPUT_EPISODE:-$VAR_EPISODE}"
-          privacy="${VAR_PRIVACY:-private}"
-          case "$privacy" in
-            private|unlisted|public) ;;
-            *) echo "::error::SCHEDULE_PRIVACY must be private, unlisted or public, got '$privacy'"; exit 1 ;;
-          esac
           if [ -z "$ep" ]; then
             echo "No episode set: the repository variable SCHEDULE_EPISODE is empty."
             echo "Nothing to publish this slot, and nothing was dispatched."
@@ -61,27 +62,50 @@ jobs:
             echo "::error::episodes/$ep is not a publishable package (it needs content.json and youtube.json)"
             exit 1
           fi
-          echo "slot: episode=$ep privacy=$privacy event=$EVENT"
+
+          today="$(date -u +%Y-%m-%d)"
+          target="${today}T${SLOT_PUBLISH_UTC}Z"
+          now="$(date -u +%s)"
+          target_epoch="$(date -u -d "$today $SLOT_PUBLISH_UTC" +%s)"
+          pub="$target"
+          missed=""
+
+          # A test package never gets a publish time. It goes up private and stays private.
+          if grep -q '\[TEST\]' "episodes/$ep/youtube.json"; then
+            pub=""
+            echo "test package: no publish time, it uploads private and stays private"
+          elif [ "$now" -ge "$target_epoch" ]; then
+            # Firing late means YouTube would reject a publish time in the past. Upload
+            # private and say so, rather than publish at a moment nobody chose.
+            pub=""
+            missed="1"
+            echo "::warning title=Slot missed::this slot started after ${target}; uploading private with no publish time"
+          fi
+
+          echo "slot: episode=$ep event=$EVENT publish_at=${pub:-none}${missed:+ (slot missed)}"
           {
             echo "## publish-slot"
             echo "- event: $EVENT"
             echo "- episode: $ep"
-            echo "- privacy: $privacy"
+            echo "- upload privacy: private"
+            echo "- publish_at: ${pub:-none}"
+            [ -n "$missed" ] && echo "- slot missed: the run started after ${target}"
           } >> "$GITHUB_STEP_SUMMARY"
           echo "episode=$ep" >> "$GITHUB_OUTPUT"
-          echo "privacy=$privacy" >> "$GITHUB_OUTPUT"
+          echo "publish_at=$pub" >> "$GITHUB_OUTPUT"
 
       - name: Dispatch the render and the upload
-        if: steps.slot.outputs.episode != ''
+        if: steps.slot.outputs.episode != '' && github.event.inputs.dry_run != 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           EP: ${{ steps.slot.outputs.episode }}
-          PRIVACY: ${{ steps.slot.outputs.privacy }}
+          PUB: ${{ steps.slot.outputs.publish_at }}
           REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          echo "dispatching render-episode for $EP with upload=true privacy=$PRIVACY"
-          gh workflow run render.yml --repo "$REPO" \
-            -f episode="$EP" -f upload=true -f privacy="$PRIVACY"
+          args=(-f episode="$EP" -f upload=true -f privacy=private)
+          if [ -n "$PUB" ]; then args+=(-f publish_at="$PUB"); fi
+          echo "dispatching render-episode: ${args[*]}"
+          gh workflow run render.yml --repo "$REPO" "${args[@]}"
           sleep 10
           gh run list --repo "$REPO" --workflow render.yml --limit 1

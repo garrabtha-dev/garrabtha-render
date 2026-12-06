@@ -1,5 +1,5 @@
 {
- "note": "The voice says these numbers as speech, not as a reading of the page: تمانين for the 87W unit and واحد وتلاتين for the 30W unit. The cards carry the real model figures. Each pair below is the only place the checker lets a card number differ from the line, and every use is printed in the build log.",
+ "note": "Every deliberate difference between a card number and what the voice says lives here, and nowhere else. The rules for this file: it stays short; every entry carries a why, in words a person can read; and the whole list is reviewed once per episode, before publish, by reading the REVIEW block that tools/check_cards.py prints at the end of the build. It is not a place to put things so the build passes - the moment it becomes that, it stops catching anything. Two entries is normal. If it grows past a handful, the cards are being written by hand again.",
  "pairs": [
   {
    "card": 87,

@@ -251,6 +251,7 @@ def main():
         pairs = json.loads(sh_path.read_text(encoding="utf-8")).get("pairs") or []
 
     failures, unchecked, relaxed = [], [], []
+    used_pairs = {}
     checked = 0
     for i, spec in enumerate(specs):
         if not spec:
@@ -287,6 +288,9 @@ def main():
                         relaxed.append("clip %s %s: %s accepted as spoken %g (%s)"
                                        % (clip, where, tok, float(ok[0]["spoken"]),
                                           ok[0].get("why", "")))
+                        used_pairs.setdefault(
+                            "card %g / spoken %g" % (float(ok[0]["card"]), float(ok[0]["spoken"])),
+                            ok[0].get("why") or "NO REASON GIVEN - every entry needs one")
                         continue
                     failures.append(
                         "clip %s %s: number %s is not in the line (line says: %s)"
@@ -298,6 +302,16 @@ def main():
         print("  not machine-checkable (name or host, said as words): %s" % u)
     for r in relaxed:
         print("  rounded in the voice, card keeps the model figure: %s" % r)
+    print("")
+    print("REVIEW - deliberate card/voice differences used in this episode, read once before publish:")
+    if used_pairs:
+        for key, why in sorted(used_pairs.items()):
+            print("  %s : %s" % (key, why))
+        if len(used_pairs) > 4:
+            print("  WARNING: %d entries. Past a handful this list stops meaning anything -"
+                  " check the cards are not being written by hand." % len(used_pairs))
+    else:
+        print("  none - every card number is said exactly as printed")
     if failures:
         print("")
         for f in failures:

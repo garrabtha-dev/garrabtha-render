@@ -79,7 +79,7 @@ def variant_key(path):
 
 def build_body(meta, args):
     snippet = {
-        "title": meta["title"][:100],
+        "title": (meta["title"] + getattr(args, "title_suffix", ""))[:100],
         "description": meta.get("description", "")[:4900],
         "categoryId": str(meta.get("categoryId", "22")),
     }
@@ -165,6 +165,9 @@ def main():
     p.add_argument("--privacy", default="private", choices=["private", "unlisted", "public"])
     p.add_argument("--publish-at", default="")
     p.add_argument("--thumbnail", default="", help="image to set as the video thumbnail")
+    p.add_argument("--title-suffix", default="",
+                   help="appended to the title at upload time only, e.g. ' (v2)' for a re-upload; "
+                        "the metadata file stays clean so the suffix cannot leak into a publish")
     p.add_argument("--dry-run", action="store_true")
     args = p.parse_args()
 

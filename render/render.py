@@ -316,7 +316,14 @@ def main():
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     made = []
-    for canvas_name in (["16x9", "9x16"] if not args.only else [args.only]):
+    # only render the shapes this episode actually declares; a vertical-only package
+    # has no 16x9 cut and asking for one used to crash on a missing variant
+    wanted = ["16x9", "9x16"] if not args.only else [args.only]
+    available = [c for c in wanted if c in variants]
+    for c in wanted:
+        if c not in variants:
+            print("skip %s: episode has no %s variant" % (c, c))
+    for canvas_name in available:
         p = out / ("%s_%s.mp4" % (slug, canvas_name))
         ep = dict(episode)
         ep.update(variants.get(canvas_name, {}))

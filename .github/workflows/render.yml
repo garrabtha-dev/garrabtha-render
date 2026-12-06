@@ -11,6 +11,10 @@ on:
         description: "Upload the rendered files to YouTube (needs the YT_* secrets)"
         type: boolean
         default: false
+      long_test_minutes:
+        description: "Build a synthetic episode of N minutes from ep2 and render it (0 = off). Measures long-form time and size."
+        required: false
+        default: "0"
   push:
     paths:
       - "episodes/**"
@@ -24,7 +28,7 @@ concurrency:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
 
@@ -46,11 +50,24 @@ jobs:
             echo "name=${name:-demo}" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Build long test package
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.long_test_minutes != '0' }}
+        run: |
+          set -euo pipefail
+          mins="${{ github.event.inputs.long_test_minutes }}"
+          python3 tools/make_long_test.py --source episodes/ep2 --seconds $((mins * 60)) --out episodes/ep60 --variant 16x9
+          echo "RENDER_EXTRA=--only 16x9 --segment-minutes 10" >> "$GITHUB_ENV"
+          echo "SLUG_OVERRIDE=ep60" >> "$GITHUB_ENV"
+
       - name: Render
         run: |
           set -euo pipefail
-          python3 render/render.py --package "episodes/${{ steps.slug.outputs.name }}" --out out
+          slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
+          t0=$(date +%s)
+          python3 render/render.py --package "episodes/$slug" --out out ${RENDER_EXTRA:-}
+          echo "render wall time: $(( $(date +%s) - t0 ))s"
           ls -lh out
+          du -h out/*.mp4
 
       - name: Sample frames
         run: |

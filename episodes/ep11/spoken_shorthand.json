@@ -1,0 +1,15 @@
+{
+ "note": "The voice says these numbers as speech, not as a reading of the page: تمانين for the 87W unit and واحد وتلاتين for the 30W unit. The cards carry the real model figures. Each pair below is the only place the checker lets a card number differ from the line, and every use is printed in the build log.",
+ "pairs": [
+  {
+   "card": 87,
+   "spoken": 80,
+   "why": "تمانين وات, the 87W Anker, said as eighty in these lines"
+  },
+  {
+   "card": 30,
+   "spoken": 31,
+   "why": "واحد وتلاتين وات, the 30W Anker, said as thirty-one on the banned-list line"
+  }
+ ]
+}

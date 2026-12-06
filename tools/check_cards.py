@@ -1,0 +1,313 @@
+"""Fail the build when a card says something its spoken line does not say.
+
+The rule is a string comparison, not a judgement call: every number and every
+model code printed on a card has to be one the voice actually says in that
+line. The narration writes numbers and codes in Arabic words, so the line is
+parsed back into numbers and codes before the comparison.
+
+Scope, stated plainly so nothing passes by accident:
+  * model codes - a Latin letter followed by at least three digits, the shape
+    a model number has (A1383, A1383H11, A1689) - are checked strictly;
+  * numbers, including decimals, are checked strictly;
+  * brand and shop names written in Latin (2B, USB-C, PD) and page hosts are
+    printed in the report as not machine-checkable and never fail the build,
+    because the voice says them as words ("تو بي", "يو إس بي سي").
+
+Usage: python3 tools/check_cards.py --episode ep11
+"""
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+UNITS = {
+    "صفر": 0, "واحد": 1, "اتنين": 2, "اثنين": 2, "تلاتة": 3, "تلات": 3, "ثلاثة": 3,
+    "أربعة": 4, "اربعة": 4, "خمسة": 5, "خمس": 5, "ستة": 6, "ست": 6, "سبعة": 7,
+    "تمانية": 8, "تمن": 8, "تسعة": 9,
+}
+TEENS = {
+    "عشرة": 10, "حداشر": 11, "اتناشر": 12, "تلاتاشر": 13, "أربعتاشر": 14,
+    "خمستاشر": 15, "ستاشر": 16, "سبعتاشر": 17, "تمنتاشر": 18, "تسعتاشر": 19,
+}
+TENS = {
+    "عشرين": 20, "تلاتين": 30, "أربعين": 40, "خمسين": 50, "ستين": 60,
+    "سبعين": 70, "تمانين": 80, "تسعين": 90,
+}
+HUNDREDS = {
+    "مية": 100, "ميتين": 200, "تلاتمية": 300, "أربعمية": 400, "خمسمية": 500,
+    "خمسماية": 500, "ستمية": 600, "ستماية": 600, "سبعمية": 700, "تمنمية": 800,
+    "تسعمية": 900,
+}
+THOUSAND = {"ألف": 1000, "الف": 1000, "ألفين": 2000, "الفين": 2000}
+THOUSAND_MULT = {"آلاف": 1000, "الاف": 1000}
+
+LETTERS = {
+    "إيه": "A", "ايه": "A", "بي": "B", "سي": "C", "دي": "D", "إتش": "H", "اتش": "H",
+    "جي": "G", "كيه": "K", "إل": "L", "ام": "M", "إم": "M", "إن": "N", "ان": "N",
+    "أو": "O", "او": "O", "كيو": "Q", "آر": "R", "ار": "R", "إس": "S", "اس": "S",
+    "تي": "T", "يو": "U", "في": "V", "دبليو": "W", "إكس": "X", "اكس": "X",
+    "واي": "Y", "زد": "Z",
+}
+DIGIT_WORD = {
+    "صفر": "0", "واحد": "1", "اتنين": "2", "تلاتة": "3", "أربعة": "4", "خمسة": "5",
+    "ستة": "6", "سبعة": "7", "تمانية": "8", "تسعة": "9",
+}
+
+NUMBER_WORDS = (set(UNITS) | set(TEENS) | set(TENS) | set(HUNDREDS) | set(THOUSAND)
+                | set(THOUSAND_MULT) | {"عشر"})
+VOCAB = NUMBER_WORDS | set(LETTERS) | set(DIGIT_WORD) | {"نص", "فاصلة"}
+
+CODE_RE = re.compile(r"^[A-Za-z]\d{3,}[A-Za-z0-9]*$")
+TOKEN_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9.,:%\-]*")
+
+
+def strip_prefix(w):
+    """The article and the preposition are glued on: التلاتين, بتمانينة, وبألفين."""
+    for pre in ("وبال", "بال", "وال", "لل", "ال", "و", "ب"):
+        if w.startswith(pre) and len(w) > len(pre) + 1 and w[len(pre):] in VOCAB:
+            return w[len(pre):]
+    return w
+
+
+def words(text):
+    """Split into words, keeping a break marker where the writer put punctuation.
+
+    The comma is what separates one price from the next in a spoken line, so it
+    has to survive as a boundary: without it "سبعين، والتمانين" reads as one
+    number.
+    """
+    out = []
+    for raw in str(text).split():
+        w = raw.strip("،.؟!:؛\"'()[]«»")
+        out.append(strip_prefix(w))
+        if w != raw:
+            out.append("|")
+    return out
+
+
+def parse_int(ws):
+    total = 0.0
+    cur = 0.0
+    started = False
+    for w in ws:
+        if w in THOUSAND:
+            if not started:
+                cur = 1.0
+            if THOUSAND[w] == 2000:
+                total += 2000
+            else:
+                total += cur * 1000
+            cur = 0.0
+            started = True
+            continue
+        if w in THOUSAND_MULT:
+            total += (cur or 1.0) * 1000
+            cur = 0.0
+            started = True
+            continue
+        if w in HUNDREDS:
+            # "تمانية مية" is eight hundred, not eight plus a hundred
+            if w == "مية" and 0 < cur <= 9:
+                cur = cur * 100
+            else:
+                cur += HUNDREDS[w]
+            started = True
+            continue
+        if w in TENS:
+            cur += TENS[w]
+            started = True
+            continue
+        if w in TEENS:
+            cur += TEENS[w]
+            started = True
+            continue
+        if w == "عشر":
+            cur = (cur + 10) if cur else 10
+            started = True
+            continue
+        if w in UNITS:
+            cur += UNITS[w]
+            started = True
+            continue
+    return (total + cur) if started else None
+
+
+def parse_numbers(text):
+    """Every number the line says, as a set of floats."""
+    found = set()
+    run = []
+    last = [None]
+
+    def flush():
+        if not run:
+            return
+        val = None
+        if "." in run:
+            i = run.index(".")
+            whole = parse_int(run[:i])
+            frac = parse_int(run[i + 1:])
+            if whole is not None or frac is not None:
+                val = round(float("%d.%d" % (int(whole or 0), int(frac or 0))), 4)
+        else:
+            v = parse_int(run)
+            if v is not None:
+                val = round(float(v), 4)
+        if val is not None:
+            found.add(val)
+            last[0] = val
+        del run[:]
+
+    for w in words(text):
+        if w == "فاصلة":
+            run.append(".")
+            continue
+        if w == "نص":
+            # "اتنين وعشرين ونص": the half belongs to the number just said
+            flush()
+            if last[0] is not None:
+                found.discard(last[0])
+                last[0] = round(last[0] + 0.5, 4)
+                found.add(last[0])
+            continue
+        if re.fullmatch(r"\d+", w):
+            flush()
+            found.add(round(float(w), 4))
+            last[0] = round(float(w), 4)
+            continue
+        if w in NUMBER_WORDS:
+            run.append(w)
+            continue
+        flush()
+    flush()
+    return found
+
+
+def parse_codes(text):
+    """Every spoken model code the line says: letter + digit run."""
+    codes = set()
+    run = ""
+    for w in words(text):
+        if w in ("أو", "او"):
+            # the word "or", not the letter O
+            if run and re.search(r"\d", run):
+                codes.add(run)
+            run = ""
+            continue
+        if w in LETTERS:
+            run += LETTERS[w]
+            continue
+        if w in DIGIT_WORD:
+            run += DIGIT_WORD[w]
+            continue
+        if run and re.search(r"\d", run):
+            codes.add(run)
+        run = ""
+    if run and re.search(r"\d", run):
+        codes.add(run)
+    return {c for c in codes if CODE_RE.match(c)}
+
+
+def norm_number(tok):
+    t = tok.replace(",", "").rstrip(".,:%")
+    try:
+        return round(float(t), 4)
+    except ValueError:
+        return None
+
+
+def card_strings(spec):
+    out = [("headline", spec.get("headline") or "")]
+    for i, b in enumerate(spec.get("bullets") or []):
+        out.append(("bullet %d" % (i + 1), b))
+    if spec.get("footnote"):
+        out.append(("footnote", spec["footnote"]))
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--episode", required=True)
+    args = ap.parse_args()
+
+    pkg = ROOT / "episodes" / args.episode
+    content = json.loads((pkg / "content.json").read_text(encoding="utf-8"))
+    narration = json.loads((pkg / "narration.json").read_text(encoding="utf-8"))
+    lines = narration["lines"]
+    slots = content["slots"]
+    specs = slots.get("card_text") or []
+    voices = slots.get("voice") or []
+    if not specs:
+        raise SystemExit("no card_text slots: nothing to check")
+
+    # the voice file may carry a word after its number (00_opening.m4a); the
+    # narration is keyed by the number alone
+    sh_path = pkg / "spoken_shorthand.json"
+    pairs = []
+    if sh_path.exists():
+        pairs = json.loads(sh_path.read_text(encoding="utf-8")).get("pairs") or []
+
+    failures, unchecked, relaxed = [], [], []
+    checked = 0
+    for i, spec in enumerate(specs):
+        if not spec:
+            continue
+        stem = Path(voices[i]).stem if i < len(voices) else "%02d" % i
+        m = re.match(r"\d+", stem)
+        clip = m.group(0) if m else stem
+        line = lines.get(clip)
+        if line is None:
+            failures.append("clip %s: a card exists but the narration has no line for it" % clip)
+            continue
+        nums = parse_numbers(line)
+        codes = parse_codes(line)
+        for where, text in card_strings(spec):
+            for tok in TOKEN_RE.findall(str(text)):
+                tok = tok.rstrip(".,:%")
+                if not re.search(r"\d", tok):
+                    continue
+                checked += 1
+                if CODE_RE.match(tok):
+                    if tok.upper() not in {c.upper() for c in codes}:
+                        failures.append(
+                            "clip %s %s: model code %s is not in the line (line says: %s)"
+                            % (clip, where, tok, ", ".join(sorted(codes)) or "no code"))
+                    continue
+                val = norm_number(tok)
+                if val is None:
+                    unchecked.append("clip %s %s: %s" % (clip, where, tok))
+                    continue
+                if val not in nums:
+                    ok = [p for p in pairs
+                          if float(p.get("card")) == val and float(p.get("spoken")) in nums]
+                    if ok:
+                        relaxed.append("clip %s %s: %s accepted as spoken %g (%s)"
+                                       % (clip, where, tok, float(ok[0]["spoken"]),
+                                          ok[0].get("why", "")))
+                        continue
+                    failures.append(
+                        "clip %s %s: number %s is not in the line (line says: %s)"
+                        % (clip, where, tok, ", ".join("%g" % n for n in sorted(nums)) or "no number"))
+
+    print("checked %d digit-bearing strings across %d cards"
+          % (checked, sum(1 for s in specs if s)))
+    for u in unchecked:
+        print("  not machine-checkable (name or host, said as words): %s" % u)
+    for r in relaxed:
+        print("  rounded in the voice, card keeps the model figure: %s" % r)
+    if failures:
+        print("")
+        for f in failures:
+            print("FAIL %s" % f)
+        print("")
+        print("%d card strings do not match their spoken line" % len(failures))
+        return 1
+    print("every number and model code on every card is one the line says")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

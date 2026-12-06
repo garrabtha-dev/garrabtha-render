@@ -89,6 +89,12 @@ jobs:
             echo "no content.json for $slug; rendering the committed episode.json as is"
           fi
 
+      - name: Check cards against the narration
+        run: |
+          set -euo pipefail
+          slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
+          python3 tools/check_cards.py --episode "$slug"
+
       - name: Render
         run: |
           set -euo pipefail

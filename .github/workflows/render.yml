@@ -220,6 +220,15 @@ jobs:
           python3 tools/check_prices.py --episode "$slug"
           python3 tools/gen_script.py --episode "$slug" --check
 
+      - name: Fact-check gate
+        # Nothing renders that does not carry its own source: every card needs a
+        # url, a host and a price, listings.json needs the moment the prices were
+        # read, and a Short that is only the first clips of the long is refused.
+        run: |
+          set -euo pipefail
+          slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
+          python3 tools/check_facts.py --episode "$slug"
+
       - name: Render
         run: |
           set -euo pipefail

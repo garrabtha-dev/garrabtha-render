@@ -6,7 +6,7 @@
   "en": "Reaction: not worth it, general product"
  },
  "category": "reaction",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway",
   "caption_overlay",

@@ -6,7 +6,7 @@
   "en": "hands on: cars"
  },
  "category": "cars",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway",
   "caption_overlay"

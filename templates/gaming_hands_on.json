@@ -6,7 +6,7 @@
   "en": "hands on: gaming"
  },
  "category": "gaming",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway",
   "caption_overlay"

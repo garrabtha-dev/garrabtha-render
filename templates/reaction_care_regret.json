@@ -6,7 +6,7 @@
   "en": "Reaction: regret, personal care"
  },
  "category": "reaction",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway",
   "caption_overlay",

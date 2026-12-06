@@ -6,7 +6,7 @@
   "en": "hands on: tvs"
  },
  "category": "tvs",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway",
   "caption_overlay"

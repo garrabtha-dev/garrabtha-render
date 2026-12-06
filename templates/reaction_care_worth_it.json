@@ -6,7 +6,7 @@
   "en": "Reaction: worth it, personal care"
  },
  "category": "reaction",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway",
   "caption_overlay",

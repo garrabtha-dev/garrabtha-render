@@ -6,7 +6,7 @@
   "en": "before and after: cars"
  },
  "category": "cars",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway"
  ],

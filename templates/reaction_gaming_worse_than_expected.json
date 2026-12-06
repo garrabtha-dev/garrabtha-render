@@ -6,7 +6,7 @@
   "en": "Reaction: worse than expected, gaming"
  },
  "category": "reaction",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway",
   "caption_overlay",

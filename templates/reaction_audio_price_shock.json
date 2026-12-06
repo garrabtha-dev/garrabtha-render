@@ -6,7 +6,7 @@
   "en": "Reaction: price shock, audio gear"
  },
  "category": "reaction",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway",
   "caption_overlay",

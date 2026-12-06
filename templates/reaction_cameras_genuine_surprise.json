@@ -6,7 +6,7 @@
   "en": "Reaction: genuine surprise, cameras"
  },
  "category": "reaction",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway",
   "caption_overlay",

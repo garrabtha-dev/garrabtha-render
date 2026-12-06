@@ -6,7 +6,7 @@
   "en": "hands on: accessories"
  },
  "category": "accessories",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway",
   "caption_overlay"

@@ -6,7 +6,7 @@
   "en": "Reaction: regret, tvs"
  },
  "category": "reaction",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway",
   "caption_overlay",

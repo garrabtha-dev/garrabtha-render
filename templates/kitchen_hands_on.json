@@ -6,7 +6,7 @@
   "en": "hands on: kitchen tools"
  },
  "category": "kitchen",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway",
   "caption_overlay"

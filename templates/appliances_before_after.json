@@ -6,7 +6,7 @@
   "en": "before and after: home appliances"
  },
  "category": "appliances",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway"
  ],

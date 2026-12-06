@@ -6,7 +6,7 @@
   "en": "hands on: home appliances"
  },
  "category": "appliances",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway",
   "caption_overlay"

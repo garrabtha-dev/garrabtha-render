@@ -6,7 +6,7 @@
   "en": "before and after: cameras"
  },
  "category": "cameras",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "broll_cutaway"
  ],

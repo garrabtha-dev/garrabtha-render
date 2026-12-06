@@ -1249,6 +1249,89 @@
      }
     ]
    }
+  },
+  "short": {
+   "scenes": [
+    {
+     "start": 0.0,
+     "end": 9.72,
+     "source": "build/9x16_spec_01.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 9.72,
+     "end": 18.84,
+     "source": "build/9x16_spec_00.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 18.84,
+     "end": 37.0,
+     "source": "build/9x16_chart_02.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 37.0,
+     "end": 48.0,
+     "source": "build/9x16_spec_21.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 48.0,
+     "end": 52.44,
+     "source": "build/9x16_spec_40.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    }
+   ],
+   "audio": {
+    "clips": [
+     {
+      "file": "audio/01.m4a",
+      "start": 0.0,
+      "end": 9.72,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/00.m4a",
+      "start": 0.0,
+      "end": 9.12,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/02.m4a",
+      "start": 0.0,
+      "end": 18.16,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/21.m4a",
+      "start": 0.0,
+      "end": 11.0,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/40.m4a",
+      "start": 0.0,
+      "end": 4.44,
+      "character": "garrabtha_narrator"
+     }
+    ]
+   }
   }
  }
 }

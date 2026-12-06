@@ -72,6 +72,8 @@ def access_token():
 
 def variant_key(path):
     name = os.path.basename(path)
+    if "short" in name:
+        return "short"
     return "9x16" if "9x16" in name else "16x9"
 
 

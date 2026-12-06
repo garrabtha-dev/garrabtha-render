@@ -31,6 +31,10 @@ on:
         description: "Release tag for the masters (defaults to the episode slug)"
         required: false
         default: ""
+      upload_only:
+        description: "Upload only the files whose name contains this (e.g. short). Empty = upload every rendered file."
+        required: false
+        default: ""
       long_test_minutes:
         description: "Build a synthetic episode of N minutes from ep2 and render it (0 = off). Measures long-form time and size."
         required: false
@@ -244,10 +248,15 @@ jobs:
             echo "::error::a scheduled publish must be private until it goes out; got privacy=$PRIVACY"
             exit 1
           fi
+          ONLY="${{ github.event.inputs.upload_only || '' }}"
           for f in out/*.mp4; do
+            if [ -n "$ONLY" ]; then
+              case "$(basename "$f")" in *"$ONLY"*) ;; *) echo "skip $f (upload_only=$ONLY)"; continue ;; esac
+            fi
             thumb=""
             case "$f" in
               *16x9*) if [ -f "$pkg/cover_16x9.png" ]; then thumb="--thumbnail $pkg/cover_16x9.png"; fi ;;
+              *short*) if [ -f "$pkg/cover_9x16.png" ]; then thumb="--thumbnail $pkg/cover_9x16.png"; fi ;;
               *9x16*) if [ -f "$pkg/cover_9x16.png" ]; then thumb="--thumbnail $pkg/cover_9x16.png"; fi ;;
             esac
             result=$(python3 tools/youtube_upload.py --file "$f" --metadata "$pkg/youtube.json" \

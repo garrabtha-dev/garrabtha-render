@@ -35,6 +35,19 @@ def probe(path):
     return float(out.stdout.strip())
 
 
+def content_slots_lines(pkg):
+    """The clip keys the package speaks, in order - the same order build_cards.py used."""
+    npath = pkg / "narration.json"
+    if not npath.exists():
+        return []
+    nar = json.loads(npath.read_text(encoding="utf-8"))
+    skip = set()
+    lpath = pkg / "listings.json"
+    if lpath.exists():
+        skip = set(str(s) for s in json.loads(lpath.read_text(encoding="utf-8")).get("skip_clips", []))
+    return [str(k) for k in nar["lines"] if str(k) not in skip]
+
+
 def expand(values, n):
     if not isinstance(values, list):
         values = [values]
@@ -238,6 +251,40 @@ def main():
         variants[shape] = {"scenes": scenes, "audio": {"clips": clips}}
         print("template %s -> %d scenes, %.1fs total, shape %s"
               % (template_id, len(scenes), t, shape))
+
+    # ---- the Short: a real cut, not the long video squeezed into a phone.
+    # episodes/<ep>/short.json names the lines it keeps, in order, and the cut is
+    # built out of the 9:16 scenes that already exist for those lines. A Short has
+    # to be short: a 285-second vertical is not a Short, whatever shape it is.
+    short_path = pkg / "short.json"
+    if short_path.exists() and "9x16" in variants:
+        spec = json.loads(short_path.read_text(encoding="utf-8"))
+        keep = [str(c) for c in spec.get("clips") or []]
+        order = sorted(content_slots_lines(pkg),
+                       key=lambda k: int(k) if str(k).isdigit() else 0)
+        base = variants["9x16"]
+        picked_scenes, picked_clips, t2 = [], [], 0.0
+        for key in keep:
+            if key not in order:
+                raise SystemExit("short.json names clip %s and the episode has no such line" % key)
+            i = order.index(key)
+            if i >= len(base["scenes"]):
+                raise SystemExit("short.json clip %s has no scene" % key)
+            sc = dict(base["scenes"][i])
+            dur = float(sc["end"]) - float(sc["start"])
+            sc["start"], sc["end"] = round(t2, 3), round(t2 + dur, 3)
+            picked_scenes.append(sc)
+            cl = dict(base["audio"]["clips"][i])
+            cl["start"], cl["end"] = 0.0, round(dur, 3)
+            picked_clips.append(cl)
+            t2 += dur
+        limit = float(spec.get("max_seconds") or 60)
+        if t2 > limit:
+            print("REFUSING: the Short is %.1fs and the limit is %.0fs - drop a line from short.json"
+                  % (t2, limit))
+            sys.exit(2)
+        variants["short"] = {"scenes": picked_scenes, "audio": {"clips": picked_clips}}
+        print("short cut: %d of %d lines, %.1fs" % (len(keep), len(order), t2))
 
     episode = {"slug": args.episode, "channel": content.get("channel", "ezaytekhtar"),
                "fps": tpl.get("fps", 25), "motion_default": "hold",

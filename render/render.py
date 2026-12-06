@@ -46,6 +46,8 @@ VIDEO_EXT = {".mp4", ".mov", ".m4v", ".webm", ".mkv"}
 CANVASES = {
     "16x9": {"w": 1920, "h": 1080, "font": 52, "outline": 3, "marginv": 56, "marginlr": 120},
     "9x16": {"w": 1080, "h": 1920, "font": 62, "outline": 4, "marginv": 240, "marginlr": 70},
+    # the Short: same vertical canvas, its own shorter cut (see episodes/<ep>/short.json)
+    "short": {"w": 1080, "h": 1920, "font": 62, "outline": 4, "marginv": 240, "marginlr": 70},
 }
 
 
@@ -318,7 +320,7 @@ def main():
     made = []
     # only render the shapes this episode actually declares; a vertical-only package
     # has no 16x9 cut and asking for one used to crash on a missing variant
-    wanted = ["16x9", "9x16"] if not args.only else [args.only]
+    wanted = ["16x9", "9x16", "short"] if not args.only else [args.only]
     available = [c for c in wanted if c in variants]
     for c in wanted:
         if c not in variants:

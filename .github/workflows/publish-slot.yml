@@ -66,16 +66,21 @@ jobs:
             exit 1
           fi
 
-          # the slot belongs to the episode's channel, not to the repository
+          # the slot belongs to the episode's channel, not to the repository, and it
+          # is the minute calendar.json books for this episode: if that minute is not
+          # today, this is not this episode's slot and the run does nothing
           ch=$(python3 -c "import json,sys;print(json.load(open('episodes/%s/content.json' % sys.argv[1],encoding='utf-8')).get('channel') or '')" "$ep")
           slot_utc="$SLOT_PUBLISH_UTC"
-          if [ -n "$ch" ] && [ -f "channels/$ch.json" ]; then
-            slot_utc=$(python3 -c "import json,sys;print(json.load(open('channels/%s.json' % sys.argv[1],encoding='utf-8')).get('upload',{}).get('publish_slot_utc') or sys.argv[2])" "$ch" "$SLOT_PUBLISH_UTC")
-          fi
+          target=$(python3 tools/slot.py --channel "${ch:-ezaytekhtar}" --episode "$ep")
           today="$(date -u +%Y-%m-%d)"
-          target="${today}T${slot_utc}:00Z"
+          if [ "${target%%T*}" != "$today" ]; then
+            echo "::notice title=Not this slot::$ep is booked for $target, not today - nothing dispatched"
+            echo "episode=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          slot_utc="${target#*T}"; slot_utc="${slot_utc%Z}"
           now="$(date -u +%s)"
-          target_epoch="$(date -u -d "$today $slot_utc" +%s)"
+          target_epoch="$(date -u -d "$target" +%s)"
           pub="$target"
           missed=""
 

@@ -1,0 +1,27 @@
+{
+ "note": "Which episode holds which minute. tools/slot.py books a slot here before an episode aims at it, so two agents on one channel cannot collide.",
+ "slots": [
+  {
+   "channel": "ezaytekhtar",
+   "episode": "ep13",
+   "slot": "2026-12-07T14:00:00Z"
+  },
+  {
+   "channel": "ganyahziyada",
+   "episode": "gz1",
+   "slot": "2026-12-07T18:00:00Z"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "episode": "ep3",
+   "slot": "2026-12-09T14:00:00Z",
+   "owner": "other-agent",
+   "note": "pre-built episode from the older hand-built series"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "episode": "ep14",
+   "slot": "2026-12-11T14:00:00Z"
+  }
+ ]
+}

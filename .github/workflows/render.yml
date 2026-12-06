@@ -361,27 +361,23 @@ jobs:
           set -euo pipefail
           slot="$PUBLISH_AT"
           if [ -z "$slot" ]; then
-            # Each channel has its own fixed daily slot in channels/<id>.json, and
-            # staging always aims at the next one that has not started: a slot that
-            # already passed made the entry due on the next cron run, which put the
-            # video live outside any slot.
+            # The channel's own time on its own weekdays, and never a minute another
+            # episode already holds: tools/slot.py reads channels/<id>.json and
+            # calendar.json, books the slot and prints it. Two agents on one channel
+            # cannot collide.
             ch="${CH:-ezaytekhtar}"
-            hhmm=$(python3 -c "import json,sys;print(json.load(open('channels/%s.json' % sys.argv[1])).get('upload',{}).get('publish_slot_utc','14:00'))" "$ch")
-            slot="$(date -u -d "today $hhmm" +%Y-%m-%dT%H:%M:00Z)"
-            if [ "$(date -u +%s)" -ge "$(date -u -d "$slot" +%s)" ]; then
-              slot="$(date -u -d "tomorrow $hhmm" +%Y-%m-%dT%H:%M:00Z)"
-            fi
-            echo "channel $ch publishes at $hhmm UTC; staging for $slot"
+            slot=$(python3 tools/slot.py --channel "$ch" --episode "$SLUG" --book)
+            echo "channel $ch: staging for the next free slot $slot"
           fi
           python3 tools/stage_state.py --episode "$SLUG" --ids-file /tmp/staged_ids.txt --slot "$slot"
           # state/<episode>.json is usually a NEW file, and git diff cannot see an
           # untracked file: this step said "state/ unchanged" and the slot had nothing
           # to flip. Stage it first, then ask git.
-          git add state
-          if git diff --cached --quiet -- state; then echo "state/ unchanged"; exit 0; fi
+          git add state calendar.json
+          if git diff --cached --quiet -- state calendar.json; then echo "state/ unchanged"; exit 0; fi
           git config user.name "garrabtha-dev"
           git config user.email "garrabtha@gmail.com"
-          git commit -m "state: stage $SLUG for the $(date -u +%Y-%m-%d) slot"
+          git commit -m "state: stage $SLUG for its booked slot"
           git pull --rebase --autostash origin main
           git push
 

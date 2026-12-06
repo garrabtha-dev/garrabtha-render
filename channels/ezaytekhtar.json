@@ -16,6 +16,11 @@
     "privacy": "private",
     "category_id": "22",
     "default_language": "ar",
-    "publish_slot_utc": "14:00"
+    "publish_slot_utc": "14:00",
+    "publish_days": [
+      1,
+      3,
+      5
+    ]
   }
 }

@@ -111,6 +111,14 @@ def compose(card_path, text, out_path, font_path=FONT_DEFAULT, position="bottom"
 
     line_h = int(font.size * 1.35)
     total = line_h * len(lines)
+    # shrink the caption before clipping it: a tight band is a font problem, not a reason to fail
+    steps = 0
+    while total > band_h - 8 and steps < 6:
+        font = ImageFont.truetype(str(font_path), max(16, int(font.size * 0.92)))
+        lines = wrap(d, text, font, W - 2 * margin)
+        line_h = int(font.size * 1.35)
+        total = line_h * len(lines)
+        steps += 1
     if total > band_h - 8:
         raise SystemExit("caption needs %d px but the band is %d px" % (total, band_h))
     y = band[1] + (band_h - total) // 2

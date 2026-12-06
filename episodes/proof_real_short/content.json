@@ -1,0 +1,31 @@
+{
+ "template": "phones_quick",
+ "channel": "ezaytekhtar",
+ "shape": "9x16",
+ "slots": {
+  "card": [
+   "../ep2/images/cards_short/c01.png",
+   "../ep2/images/cards_short/c02.png",
+   "../ep2/images/cards_short/c03.png",
+   "../ep2/images/cards_short/c04.png",
+   "../ep2/images/cards_short/c05.png",
+   "../ep2/images/cards_short/c06.png"
+  ],
+  "voice": [
+   "../ep2/audio_m4a/p01.m4a",
+   "../ep2/audio_m4a/p02.m4a",
+   "../ep2/audio_m4a/p03.m4a",
+   "../ep2/audio_m4a/p10.m4a",
+   "../ep2/audio_m4a/p11.m4a",
+   "../ep2/audio_m4a/p12.m4a"
+  ],
+  "caption": [
+   "نفس الجزمة. ألف جنيه فرق. ليه؟",
+   "نفس الموديل، تلات أسعار.",
+   "وليه الفرق ده؟",
+   "الخلاصة: أرخص سعر شفته 2,429 على جوميا، من جوميا نفسها، وأغلى سعر 4,199 من بائع تاني على نفس الصفحة.",
+   "وآخر حاجة: ده مراجعة مواصفات، مش تجربة عملية.",
+   "لو عايز حلقة تانية زي دي، اشترك في القناة وفعل الجرس."
+  ]
+ }
+}

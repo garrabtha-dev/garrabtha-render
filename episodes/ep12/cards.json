@@ -1,0 +1,94 @@
+{
+ "read_at": "2026-12-06T15:10:00+02:00",
+ "footer": "الأسعار يوم 6 ديسمبر 2026، بعد الضهر — لحظة قراءة، وبتتغير",
+ "cards": [
+  {
+   "id": "chart_stores",
+   "title": "أرخص عرض في كل متجر — نفس الموديل",
+   "unit": "السعر بالجنيه المصري",
+   "series": [
+    {
+     "label": "Jumia",
+     "value": 5403,
+     "tone": "good"
+    },
+    {
+     "label": "B.TECH",
+     "value": 5547
+    },
+    {
+     "label": "Noon",
+     "value": 5549
+    },
+    {
+     "label": "2B",
+     "value": 6299,
+     "tone": "bad"
+    }
+   ],
+   "floor": 0
+  },
+  {
+   "id": "chart_jumia_a",
+   "title": "جوميا — العروض الرخيصة",
+   "unit": "السعر بالجنيه المصري",
+   "series": [
+    {
+     "label": "عرض 1",
+     "value": 5403,
+     "tone": "good"
+    },
+    {
+     "label": "عرض 2",
+     "value": 5749
+    },
+    {
+     "label": "عرض 3",
+     "value": 5799
+    },
+    {
+     "label": "عرض 4",
+     "value": 5900
+    },
+    {
+     "label": "عرض 5",
+     "value": 5999
+    },
+    {
+     "label": "عرض 6",
+     "value": 6149
+    }
+   ],
+   "floor": 0
+  },
+  {
+   "id": "chart_jumia_b",
+   "title": "جوميا — العروض الغالية",
+   "unit": "السعر بالجنيه المصري",
+   "series": [
+    {
+     "label": "عرض 7",
+     "value": 6299
+    },
+    {
+     "label": "عرض 8",
+     "value": 6699
+    },
+    {
+     "label": "عرض 9",
+     "value": 6779
+    },
+    {
+     "label": "عرض 10",
+     "value": 7003
+    },
+    {
+     "label": "عرض 11",
+     "value": 8599,
+     "tone": "bad"
+    }
+   ],
+   "floor": 0
+  }
+ ]
+}

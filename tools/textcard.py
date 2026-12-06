@@ -384,9 +384,15 @@ def compose_chart(series, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
         img = Image.new("RGB", (W, H), (14, 17, 22))
     d = ImageDraw.Draw(img, "RGBA")
 
-    rows = [r for r in series if r.get("label") is not None][:6]
+    rows = [r for r in series if r.get("label") is not None]
     if not rows:
         raise SystemExit("chart needs at least one row")
+    # This used to slice to six and say nothing, which draws a chart that is
+    # missing bars while its title still claims to show them all. A series that
+    # does not fit is split into two charts by the episode, not truncated here.
+    if len(rows) > 6:
+        raise SystemExit("chart has %d rows and the primitive draws at most 6: "
+                         "split it into two charts" % len(rows))
     vals = [float(r.get("value") or 0) for r in rows]
     top = max(vals) or 1.0
     imax = vals.index(max(vals))
@@ -399,15 +405,25 @@ def compose_chart(series, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
     span = (top - base) or 1.0
 
     pad = int(W * 0.06)
+    V = 1.0 if W > H else 1.45
     d.rectangle([0, 0, W, int(H * 0.012)], fill=accent)
     y = int(H * 0.10)
     if title:
-        tf = ImageFont.truetype(str(font_path), max(22, int(W * 0.040)))
+        size_px = int(max(22, int(W * 0.040)) * V)
+        # a scaled-up vertical title can outgrow the frame: shrink it until it fits
+        # rather than let it run off the edge
+        while size_px > 18:
+            tf = ImageFont.truetype(str(font_path), size_px)
+            s_ = shape(title)
+            if d.textlength(s_, font=tf) <= W - 2 * pad:
+                break
+            size_px -= 2
+        tf = ImageFont.truetype(str(font_path), size_px)
         s_ = shape(title)
         d.text((W - pad - d.textlength(s_, font=tf), y), s_, font=tf, fill=(255, 255, 255))
         y += int(tf.size * 1.6)
     if unit:
-        uf = ImageFont.truetype(str(font_path), max(16, int(W * 0.020)))
+        uf = ImageFont.truetype(str(font_path), int(max(16, int(W * 0.020)) * V))
         s_ = shape(unit)
         d.text((W - pad - d.textlength(s_, font=uf), y), s_, font=uf, fill=(168, 176, 188))
         y += int(uf.size * 1.5)
@@ -418,10 +434,10 @@ def compose_chart(series, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
         area_bottom = H - int(H * 0.145)
     gap = int((area_bottom - area_top) / max(1, len(rows)))
     bar_h = int(gap * 0.52)
-    label_w = int(W * 0.30)
+    label_w = int(W * (0.30 if W > H else 0.34))
     bar_area = W - 2 * pad - label_w
-    lf = ImageFont.truetype(str(font_path), max(18, int(W * 0.030)))
-    vf = ImageFont.truetype(str(font_path), max(18, int(W * 0.030)))
+    lf = ImageFont.truetype(str(font_path), int(max(18, int(W * 0.030)) * V))
+    vf = ImageFont.truetype(str(font_path), int(max(18, int(W * 0.030)) * V))
 
     for i, r in enumerate(rows):
         cy = area_top + gap * i + (gap - bar_h) // 2
@@ -458,7 +474,7 @@ def compose_chart(series, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
                    stroke_width=max(1, W // 900), stroke_fill=(12, 15, 20))
 
     if footer:
-        ff = ImageFont.truetype(str(font_path), max(15, int(W * 0.019)))
+        ff = ImageFont.truetype(str(font_path), int(max(15, int(W * 0.019)) * V))
         s_ = shape(str(footer))
         d.text((W - pad - d.textlength(s_, font=ff), H - int(H * 0.115)),
                s_, font=ff, fill=(150, 158, 170))

@@ -132,6 +132,19 @@ jobs:
           echo "RENDER_EXTRA=--only 16x9 --segment-minutes 10" >> "$GITHUB_ENV"
           echo "SLUG_OVERRIDE=ep60" >> "$GITHUB_ENV"
 
+      # The listing cards are drawn from listings.json (each store's own product
+      # image, the price read off its page), so a price that moves is one number in
+      # one file and this step redraws it. Nothing here is hand-drawn art.
+      - name: Build the episode's cards
+        run: |
+          set -euo pipefail
+          slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
+          if [ -f "episodes/$slug/listings.json" ]; then
+            python3 tools/build_cards.py --episode "$slug"
+          else
+            echo "no listings.json for $slug: its cards are committed as they are"
+          fi
+
       - name: Compile episode
         run: |
           set -euo pipefail

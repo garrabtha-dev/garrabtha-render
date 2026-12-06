@@ -1,0 +1,190 @@
+{
+ "read_at": "2026-12-06T15:10:00+02:00",
+ "footer": "الأسعار يوم 6 ديسمبر 2026، بعد الضهر — لحظة قراءة، وبتتغير",
+ "hero": "img/jumia2.jpg",
+ "cards": [
+  {
+   "id": "jumia1",
+   "img": "img/jumia1.jpg",
+   "store": "Jumia",
+   "price": 5403,
+   "was": 6999,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html",
+   "note": "أرخص عرض قريته. نفس الموديل، نفس اليوم."
+  },
+  {
+   "id": "jumia2",
+   "img": "img/jumia2.jpg",
+   "store": "Jumia",
+   "price": 5749,
+   "was": 7499,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/blackdecker-digital-air-fryer-8l-1700w-hot-air-fryer-transparent-drawer-healthy-low-fat-cooking-black-model-saf80w-b5-134149772.html",
+   "note": "الصفحة كاتبة No Warranty في خانة الضمان."
+  },
+  {
+   "id": "jumia3",
+   "img": "img/jumia3.jpg",
+   "store": "Jumia",
+   "price": 6779,
+   "was": 8000,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/blackdecker-black-decker-8l-air-fryer-1700w-power-wide-basket-digital-touch-control-7-preset-functions-fast-convection-smokeless-cooking-saf80w-b5-international-warranty-135387471.html",
+   "note": "العنوان كاتب International Warranty."
+  },
+  {
+   "id": "jumia4",
+   "img": "img/jumia4.jpg",
+   "store": "Jumia",
+   "price": 5900,
+   "was": 7499,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-spacious-basket-digital-touch-control-7-preset-functions-rapid-air-convection-perfect-for-large-meals-smokeless-cooking-saf80w-b5-130837986.html",
+   "note": ""
+  },
+  {
+   "id": "jumia5",
+   "img": "img/jumia5.jpg",
+   "store": "Jumia",
+   "price": 6299,
+   "was": 8399,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/blackdecker-air-fryer-digital-8-liter-1700-watt-black-saf80w-b5-135291500.html",
+   "note": "نفس عنوان عرض تو بي بالحرف ونفس السعر بالظبط. الصفحة مش كاتبة اسم البائع، فمش بقول إنه نفس البائع."
+  },
+  {
+   "id": "jumia6",
+   "img": "img/jumia6.jpg",
+   "store": "Jumia",
+   "price": 5999,
+   "was": 6500,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-spacious-basket-digital-touch-control-7-preset-functions-rapid-air-convection-smokeless-cooking-saf80w-b5-135203467.html",
+   "note": ""
+  },
+  {
+   "id": "jumia7",
+   "img": "img/jumia7.jpg",
+   "store": "Jumia",
+   "price": 6699,
+   "was": 8499,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/blackdecker-air-fryer-8l-1700w-digital-touch-control-7-preset-programs-saf80w-b5-134019144.html",
+   "note": ""
+  },
+  {
+   "id": "jumia8",
+   "img": "img/jumia8.jpg",
+   "store": "Jumia",
+   "price": 6149,
+   "was": 9000,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-spacious-basket-digital-touch-control-7-preset-functions-rapid-air-convection-perfect-for-large-meals-smokeless-cooking-saf80w-b5-133574802.html",
+   "note": ""
+  },
+  {
+   "id": "jumia9",
+   "img": "img/jumia9.jpg",
+   "store": "Jumia",
+   "price": 8599,
+   "was": null,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/blackdecker-digital-air-fryer-8l-1700w-with-transparent-viewing-window-7-preset-programs-touch-control-saf80w-b5-135443589.html",
+   "note": "أغلى عرض قريته. الصفحة مش كاتبة سعر قديم، السعر ده وحده."
+  },
+  {
+   "id": "jumia10",
+   "img": "img/jumia10.jpg",
+   "store": "Jumia",
+   "price": 5799,
+   "was": 9999,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/blackdecker-black-decker-air-fryer-8l-1700w-saf80w-b5-black-133553166.html",
+   "note": ""
+  },
+  {
+   "id": "jumia11",
+   "img": "img/jumia11.jpg",
+   "store": "Jumia",
+   "price": 7003,
+   "was": 10400,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/blackdecker-air-fryer-8-liters-1700w-power-black-saf80w-b5-134204887.html",
+   "note": ""
+  },
+  {
+   "id": "btech1",
+   "img": "img/btech.jpg",
+   "store": "B.TECH",
+   "price": 5547,
+   "was": null,
+   "host": "btech.com",
+   "url": "https://btech.com/en/p/black-decker-digital-air-fryer-8l-1700w-black-saf80w-b5",
+   "note": "Sold by NOOR_Marketplace، ضمان 30 يوم، والتوصيل 8 ديسمبر. الصفحة كاتبة كمان أسعار من بائعين تانيين من 5,545."
+  },
+  {
+   "id": "noon1",
+   "img": "img/noon.jpg",
+   "store": "Noon",
+   "price": 5549,
+   "was": 7999,
+   "host": "noon.com",
+   "url": "https://www.noon.com/egypt-en/air-fryer-1700w-8l-large-capacity-digital-touch-control-7-preset-functions-adjustable-temperature-80-200-c-timer-rapid-air-convection-removable-crisper-plate-8-l-1700-w-saf80w-b5-black/N70125692V/p/",
+   "note": "Sold by AL Noor Trade. وصف البائع بيقول ضمان سنتين من الشركة المصنعة، وخانة Know before you buy بتقول No warranty. رقم 1 في Air Fryers."
+  },
+  {
+   "id": "twob1",
+   "img": "img/twob.jpg",
+   "store": "2B",
+   "price": 6299,
+   "was": 8399,
+   "host": "2b.com.eg",
+   "url": "https://2b.com.eg/en/black-decker-air-fryer-digital-8-liter-1700-watt-black-saf80w-b5.html",
+   "note": "SKU BD089، متوفر، والصفحة كاتبة Warranty: Year من غير رقم."
+  }
+ ],
+ "clip_cards": {
+  "04": "jumia1",
+  "05": "jumia2",
+  "07": "jumia8",
+  "08": "jumia7",
+  "12": "btech1",
+  "13": "noon1",
+  "14": "twob1",
+  "16": "jumia5"
+ },
+ "default_card": "product",
+ "charts": {
+  "02": "chart_stores",
+  "06": "chart_jumia_a",
+  "09": "chart_jumia_b"
+ },
+ "skip_clips": [],
+ "groups": [
+  {
+   "title": "١) جوميا — ١١ عرض على نفس الموديل",
+   "cards": [
+    "jumia1",
+    "jumia2",
+    "jumia10",
+    "jumia4",
+    "jumia6",
+    "jumia8",
+    "jumia5",
+    "jumia7",
+    "jumia3",
+    "jumia11",
+    "jumia9"
+   ]
+  },
+  {
+   "title": "٢) المتاجر التانية — أرخص عرض في كل متجر",
+   "cards": [
+    "btech1",
+    "noon1",
+    "twob1"
+   ]
+  }
+ ]
+}

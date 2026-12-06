@@ -49,6 +49,18 @@ def spell_code(code):
     return " ".join(out)
 
 
+def _dotted(node):
+    """listing.jumia9.price is two Attributes deep: flatten it back to the key."""
+    parts = []
+    while isinstance(node, ast.Attribute):
+        parts.append(node.attr)
+        node = node.value
+    if not isinstance(node, ast.Name):
+        return None
+    parts.append(node.id)
+    return ".".join(reversed(parts))
+
+
 def _eval(node, names):
     if isinstance(node, ast.Expression):
         return _eval(node.body, names)
@@ -56,8 +68,10 @@ def _eval(node, names):
         return node.value
     if isinstance(node, ast.Name):
         return names[node.id]
-    if isinstance(node, ast.Attribute) and isinstance(node.value, ast.Name):
-        return names["%s.%s" % (node.value.id, node.attr)]
+    if isinstance(node, ast.Attribute):
+        key = _dotted(node)
+        if key is not None:
+            return names[key]
     if isinstance(node, ast.BinOp) and type(node.op) in OPS:
         return OPS[type(node.op)](_eval(node.left, names), _eval(node.right, names))
     raise ValueError("a fact expression may only add, subtract, multiply or divide prices")
@@ -89,8 +103,17 @@ def resolve(ref, narration, listings):
             raise KeyError("no fact %r in narration.json" % name)
         fact = facts[name]
         if isinstance(fact, dict) and "expr" in fact:
-            names = {"%s.price" % cid: c.get("price") for cid, c in listings.items()}
+            names = {}
+            for cid, c in listings.items():
+                # the expression is written the way a line writes it: listing.<id>.price
+                names["listing.%s.price" % cid] = c.get("price")
+                names["%s.price" % cid] = c.get("price")
             return to_words(_eval(ast.parse(str(fact["expr"]), mode="eval"), names))
+        # a model number is a string of letters and digits, not a quantity: a
+        # fact marked {"spell": "SAF80W-B5"} is read out letter by letter even
+        # when its shape is not the A1234 shape spell_code was first written for
+        if isinstance(fact, dict) and "spell" in fact:
+            return spell_code(str(fact["spell"]))
         if isinstance(fact, str) and CODE_RE.match(fact):
             return spell_code(fact)
         return to_words(fact)

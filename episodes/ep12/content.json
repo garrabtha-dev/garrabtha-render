@@ -1,0 +1,476 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/jumia1_{shape}.png",
+   "cards/jumia2_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/jumia8_{shape}.png",
+   "cards/jumia7_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/btech1_{shape}.png",
+   "cards/noon1_{shape}.png",
+   "cards/twob1_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/jumia5_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   {
+    "title": "أرخص عرض في كل متجر — نفس الموديل",
+    "unit": "السعر بالجنيه المصري",
+    "footer": "الأسعار يوم 6 ديسمبر 2026، بعد الضهر — لحظة قراءة، وبتتغير",
+    "floor": 0,
+    "series": [
+     {
+      "label": "Jumia",
+      "value": 5403,
+      "tone": "good"
+     },
+     {
+      "label": "B.TECH",
+      "value": 5547
+     },
+     {
+      "label": "Noon",
+      "value": 5549
+     },
+     {
+      "label": "2B",
+      "value": 6299,
+      "tone": "bad"
+     }
+    ]
+   },
+   null,
+   null,
+   null,
+   {
+    "title": "جوميا — العروض الرخيصة",
+    "unit": "السعر بالجنيه المصري",
+    "footer": "الأسعار يوم 6 ديسمبر 2026، بعد الضهر — لحظة قراءة، وبتتغير",
+    "floor": 0,
+    "series": [
+     {
+      "label": "عرض 1",
+      "value": 5403,
+      "tone": "good"
+     },
+     {
+      "label": "عرض 2",
+      "value": 5749
+     },
+     {
+      "label": "عرض 3",
+      "value": 5799
+     },
+     {
+      "label": "عرض 4",
+      "value": 5900
+     },
+     {
+      "label": "عرض 5",
+      "value": 5999
+     },
+     {
+      "label": "عرض 6",
+      "value": 6149
+     }
+    ]
+   },
+   null,
+   null,
+   {
+    "title": "جوميا — العروض الغالية",
+    "unit": "السعر بالجنيه المصري",
+    "footer": "الأسعار يوم 6 ديسمبر 2026، بعد الضهر — لحظة قراءة، وبتتغير",
+    "floor": 0,
+    "series": [
+     {
+      "label": "عرض 7",
+      "value": 6299
+     },
+     {
+      "label": "عرض 8",
+      "value": 6699
+     },
+     {
+      "label": "عرض 9",
+      "value": 6779
+     },
+     {
+      "label": "عرض 10",
+      "value": 7003
+     },
+     {
+      "label": "عرض 11",
+      "value": 8599,
+      "tone": "bad"
+     }
+    ]
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس الموديل، فرق كبير",
+    "bullets": [
+     "أرخص عرض وأغلى عرض",
+     "الفرق 3,196 جنيه",
+     "نفس اليوم، نفس البلد"
+    ],
+    "image": "img/jumia2.jpg"
+   },
+   {
+    "headline": "بلاك أند ديكر 8 لتر",
+    "bullets": [
+     "قلاية هوائية",
+     "1700 وات",
+     "موديل SAF80W-B5"
+    ],
+    "image": "img/jumia2.jpg"
+   },
+   null,
+   {
+    "headline": "مش موديلات مختلفة",
+    "bullets": [
+     "نفس النسخة",
+     "ونفس رقم الموديل على كل صفحة"
+    ],
+    "image": "img/jumia2.jpg"
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   {
+    "headline": "الفرق مش في المواصفات",
+    "bullets": [
+     "الفرق في البائع",
+     "وفي الخصم اللي شغال دلوقتي"
+    ],
+    "image": null
+   },
+   null,
+   null,
+   null,
+   {
+    "headline": "أقرب عروض لبعضها",
+    "bullets": [
+     "أرخص 3 عروض: فرق 146 جنيه",
+     "تو بي بعيد بـ896 جنيه"
+    ],
+    "image": null
+   },
+   null,
+   {
+    "headline": "عنوان وسعر متطابقين",
+    "bullets": [
+     "عرض جوميا = عرض تو بي بالحرف",
+     "الصفحة مش كاتبة اسم البائع",
+     "مش بقول إنه نفس البائع"
+    ],
+    "image": null
+   },
+   {
+    "headline": "اللي بيفرق غير السعر",
+    "bullets": [
+     "الضمان",
+     "وأهم حاجة في الحلقة دي"
+    ],
+    "image": null
+   },
+   {
+    "headline": "بي تك: 30 يوم",
+    "bullets": [
+     "ضمان 30 يوم",
+     "البائع: نور ماركت بليس"
+    ],
+    "image": null
+   },
+   {
+    "headline": "تو بي: كلمة سنة",
+    "bullets": [
+     "مكتوب «سنة» بس",
+     "من غير رقم ومن غير تفاصيل"
+    ],
+    "image": null
+   },
+   {
+    "headline": "نون: كلامين على نفس الصفحة",
+    "bullets": [
+     "وصف البائع: ضمان سنتين من الشركة",
+     "«اعرف قبل ما تشتري»: مفيش ضمان"
+    ],
+    "image": null
+   },
+   {
+    "headline": "نفس الصفحة",
+    "bullets": [
+     "نفس الموديل",
+     "كلامين مختلفين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "السعر لوحده مش كفاية",
+    "bullets": [
+     "افتح سطر الضمان",
+     "قبل ما تدفع"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الموديل نفسه",
+    "bullets": [
+     "8 لتر",
+     "1700 وات",
+     "7 برامج جاهزة"
+    ],
+    "image": "img/jumia2.jpg"
+   },
+   {
+    "headline": "الحرارة والوقت",
+    "bullets": [
+     "من 80 لـ200 درجة",
+     "مؤقت لحد 60 دقيقة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "شباك وإضاءة",
+    "bullets": [
+     "بتشوف الأكل",
+     "من غير ما تفتح الدرج"
+    ],
+    "image": "img/jumia2.jpg"
+   },
+   {
+    "headline": "خد بالك من رقم الموديل",
+    "bullets": [
+     "SAF80-B5 من غير حرف الدبليو",
+     "دي نسخة تانية",
+     "ومش هي اللي في الحلقة دي"
+    ],
+    "image": null
+   },
+   {
+    "headline": "أول حاجة",
+    "bullets": [
+     "دور على رقم الموديل على الصفحة",
+     "مش على الصورة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "تاني حاجة",
+    "bullets": [
+     "افتح سطر الضمان",
+     "وشوف مين البائع"
+    ],
+    "image": null
+   },
+   {
+    "headline": "تالت حاجة",
+    "bullets": [
+     "السعر اللي في الإعلان = سعر الصفحة؟",
+     "مش سعر قديم لسه في جوجل"
+    ],
+    "image": null
+   },
+   {
+    "headline": "اللي مش مكتوب",
+    "bullets": [
+     "استهلاك الكهرباء الحقيقي",
+     "الصوت",
+     "جودة التصنيع"
+    ],
+    "image": null
+   },
+   {
+    "headline": "ومدة الطبخ كمان",
+    "bullets": [
+     "كل رقم من صفحة متجر أو من الشركة",
+     "مش قياس مني"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مراجعة مواصفات",
+    "bullets": [
+     "مش تجربة عملية",
+     "مجربتهاش"
+    ],
+    "image": null
+   },
+   {
+    "headline": "لمين",
+    "bullets": [
+     "عيلة كبيرة",
+     "8 لتر تكفي أكتر من شخصين"
+    ],
+    "image": "img/jumia2.jpg"
+   },
+   {
+    "headline": "ومش لمين",
+    "bullets": [
+     "مطبخ صغير",
+     "أو حد عايز حاجة تتحط في درج"
+    ],
+    "image": null
+   },
+   {
+    "headline": "قيس مكانها الأول",
+    "bullets": [
+     "قبل ما تدفع",
+     "قيس مكانها في المطبخ"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الأسعار بتتغير",
+    "bullets": [
+     "في نفس اليوم",
+     "زي الحلقة اللي فاتت"
+    ],
+    "image": null
+   },
+   {
+    "headline": "اللينكات في الوصف",
+    "bullets": [
+     "كل سعر جانبه المتجر",
+     "وتاريخ القراءة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "ده مش إعلان",
+    "bullets": [
+     "مفيش متجر دفعلي حاجة",
+     "مفيش لينك تابع"
+    ],
+    "image": null
+   },
+   {
+    "headline": "حلقة تانية",
+    "bullets": [
+     "اشترك",
+     "وفعّل الجرس"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "إزاي تختار",
+  "spec_label": "مراجعة مواصفات - مش تجربة عملية",
+  "spec_footnote": "دي أرقام الشركة وصفحات المتاجر، مش قياسي"
+ }
+}

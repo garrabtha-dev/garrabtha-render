@@ -1,0 +1,12 @@
+{
+  "id": "garrabtha_narrator",
+  "version": 1,
+  "name": {"ar": "الراوي", "en": "Narrator"},
+  "voice": {"kind": "recorded", "lang": "ar-EG", "speed": 1.0},
+  "look": {"avatar": "episodes/ep2/images/cards_long/L01a.png"},
+  "persona": {
+    "tone": "مصري عامي، مباشر، بيشرح للشخص العادي من غير مبالغة",
+    "banned_phrases": []
+  },
+  "default": true
+}

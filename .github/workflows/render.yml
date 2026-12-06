@@ -94,11 +94,12 @@ jobs:
           set -euo pipefail
           slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
           t0=$(date +%s)
-          if [ "${{ github.event.inputs.release }}" = "true" ]; then
-            # master quality: a release asset is what the publisher downloads, so it must not be soft
-            MASTER="--crf 18 --preset medium --audio-bitrate 256k"
+          if [ "${{ github.event.inputs.long_test_minutes }}" != "0" ]; then
+            # stress test: speed matters more than quality
+            MASTER="--crf 21 --preset veryfast"
           else
-            MASTER=""
+            # real deliverables: 18 keeps text crisp after YouTube re-encodes it
+            MASTER="--crf 18 --preset medium --audio-bitrate 256k"
           fi
           python3 render/render.py --package "episodes/$slug" --out out ${RENDER_EXTRA:-} $MASTER
           echo "render wall time: $(( $(date +%s) - t0 ))s"

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "episode shot list",
+  "description": "episodes/<slug>/episode.json - what this episode is made of. References templates and characters by id.",
+  "type": "object",
+  "required": ["slug", "channel", "variants"],
+  "additionalProperties": false,
+  "properties": {
+    "slug": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+    "channel": {"type": "string", "description": "channels/<id>.json"},
+    "fps": {"type": "integer", "minimum": 1, "maximum": 60},
+    "motion_default": {"enum": ["hold", "zoom_in", "zoom_out", "pan_left", "pan_right"]},
+    "variants": {
+      "type": "object",
+      "description": "one entry per deliverable shape",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["scenes", "audio"],
+        "additionalProperties": false,
+        "properties": {
+          "scenes": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["end", "source"],
+              "additionalProperties": false,
+              "properties": {
+                "start": {"type": "number", "minimum": 0},
+                "end": {"type": "number", "minimum": 0},
+                "source": {"type": "string", "description": "asset path, or asset path built from a template slot"},
+                "template": {"type": "string", "description": "templates/<id>.json this shot came from"},
+                "shot": {"type": "string", "description": "shot id inside that template"},
+                "character": {"type": "string", "description": "characters/<id>.json speaking this shot"},
+                "motion": {"enum": ["hold", "zoom_in", "zoom_out", "pan_left", "pan_right"]}
+              }
+            }
+          },
+          "audio": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "file": {"type": "string"},
+              "clips": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["file", "end"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "file": {"type": "string"},
+                    "start": {"type": "number", "minimum": 0},
+                    "end": {"type": "number", "minimum": 0},
+                    "character": {"type": "string"}
+                  }
+                }
+              }
+            }
+          },
+          "subtitles": {"type": "array"}
+        }
+      }
+    }
+  }
+}

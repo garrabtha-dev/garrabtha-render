@@ -575,368 +575,368 @@
      },
      {
       "file": "audio/01.m4a",
-      "start": 5.24,
-      "end": 16.2,
+      "start": 0.0,
+      "end": 10.96,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/02.m4a",
-      "start": 16.2,
-      "end": 23.72,
+      "start": 0.0,
+      "end": 7.52,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/03.m4a",
-      "start": 23.72,
-      "end": 34.4,
+      "start": 0.0,
+      "end": 10.68,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/05.m4a",
-      "start": 34.4,
-      "end": 37.4,
+      "start": 0.0,
+      "end": 3.0,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/06.m4a",
-      "start": 37.4,
-      "end": 46.08,
+      "start": 0.0,
+      "end": 8.68,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/07.m4a",
-      "start": 46.08,
-      "end": 54.04,
+      "start": 0.0,
+      "end": 7.96,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/08.m4a",
-      "start": 54.04,
-      "end": 62.4,
+      "start": 0.0,
+      "end": 8.36,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/09.m4a",
-      "start": 62.4,
-      "end": 66.12,
+      "start": 0.0,
+      "end": 3.72,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/10.m4a",
-      "start": 66.12,
-      "end": 71.92,
+      "start": 0.0,
+      "end": 5.8,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/11.m4a",
-      "start": 71.92,
-      "end": 76.64,
+      "start": 0.0,
+      "end": 4.72,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/12.m4a",
-      "start": 76.64,
-      "end": 80.12,
+      "start": 0.0,
+      "end": 3.48,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/13.m4a",
-      "start": 80.12,
-      "end": 95.4,
+      "start": 0.0,
+      "end": 15.28,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/14.m4a",
-      "start": 95.4,
-      "end": 105.4,
+      "start": 0.0,
+      "end": 10.0,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/15.m4a",
-      "start": 105.4,
-      "end": 112.52,
+      "start": 0.0,
+      "end": 7.12,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/16.m4a",
-      "start": 112.52,
-      "end": 124.72,
+      "start": 0.0,
+      "end": 12.2,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/17.m4a",
-      "start": 124.72,
-      "end": 127.28,
+      "start": 0.0,
+      "end": 2.56,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/18.m4a",
-      "start": 127.28,
-      "end": 134.96,
+      "start": 0.0,
+      "end": 7.68,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/19.m4a",
-      "start": 134.96,
-      "end": 143.28,
+      "start": 0.0,
+      "end": 8.32,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/20.m4a",
-      "start": 143.28,
-      "end": 148.92,
+      "start": 0.0,
+      "end": 5.64,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/21.m4a",
-      "start": 148.92,
-      "end": 156.0,
+      "start": 0.0,
+      "end": 7.08,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/22.m4a",
-      "start": 156.0,
-      "end": 167.0,
+      "start": 0.0,
+      "end": 11.0,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/23.m4a",
-      "start": 167.0,
-      "end": 175.84,
+      "start": 0.0,
+      "end": 8.84,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/24.m4a",
-      "start": 175.84,
-      "end": 180.64,
+      "start": 0.0,
+      "end": 4.8,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/25.m4a",
-      "start": 180.64,
-      "end": 184.24,
+      "start": 0.0,
+      "end": 3.6,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/26.m4a",
-      "start": 184.24,
-      "end": 187.4,
+      "start": 0.0,
+      "end": 3.16,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/27.m4a",
-      "start": 187.4,
-      "end": 190.96,
+      "start": 0.0,
+      "end": 3.56,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/28.m4a",
-      "start": 190.96,
-      "end": 201.12,
+      "start": 0.0,
+      "end": 10.16,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/29.m4a",
-      "start": 201.12,
-      "end": 205.36,
+      "start": 0.0,
+      "end": 4.24,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/30.m4a",
-      "start": 205.36,
-      "end": 216.56,
+      "start": 0.0,
+      "end": 11.2,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/31.m4a",
-      "start": 216.56,
-      "end": 225.36,
+      "start": 0.0,
+      "end": 8.8,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/32.m4a",
-      "start": 225.36,
-      "end": 229.88,
+      "start": 0.0,
+      "end": 4.52,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/33.m4a",
-      "start": 229.88,
-      "end": 236.92,
+      "start": 0.0,
+      "end": 7.04,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/34.m4a",
-      "start": 236.92,
-      "end": 241.36,
+      "start": 0.0,
+      "end": 4.44,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/35.m4a",
-      "start": 241.36,
-      "end": 246.56,
+      "start": 0.0,
+      "end": 5.2,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/36.m4a",
-      "start": 246.56,
-      "end": 252.96,
+      "start": 0.0,
+      "end": 6.4,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/37.m4a",
-      "start": 252.96,
-      "end": 256.64,
+      "start": 0.0,
+      "end": 3.68,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/38.m4a",
-      "start": 256.64,
-      "end": 270.36,
+      "start": 0.0,
+      "end": 13.72,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/39.m4a",
-      "start": 270.36,
-      "end": 272.44,
+      "start": 0.0,
+      "end": 2.08,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/40.m4a",
-      "start": 272.44,
-      "end": 281.36,
+      "start": 0.0,
+      "end": 8.92,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/41.m4a",
-      "start": 281.36,
-      "end": 290.12,
+      "start": 0.0,
+      "end": 8.76,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/42.m4a",
-      "start": 290.12,
-      "end": 302.08,
+      "start": 0.0,
+      "end": 11.96,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/43.m4a",
-      "start": 302.08,
-      "end": 305.36,
+      "start": 0.0,
+      "end": 3.28,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/44.m4a",
-      "start": 305.36,
-      "end": 314.04,
+      "start": 0.0,
+      "end": 8.68,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/45.m4a",
-      "start": 314.04,
-      "end": 321.12,
+      "start": 0.0,
+      "end": 7.08,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/46.m4a",
-      "start": 321.12,
-      "end": 327.24,
+      "start": 0.0,
+      "end": 6.12,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/47.m4a",
-      "start": 327.24,
-      "end": 333.08,
+      "start": 0.0,
+      "end": 5.84,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/48.m4a",
-      "start": 333.08,
-      "end": 342.24,
+      "start": 0.0,
+      "end": 9.16,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/49.m4a",
-      "start": 342.24,
-      "end": 347.16,
+      "start": 0.0,
+      "end": 4.92,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/50.m4a",
-      "start": 347.16,
-      "end": 351.28,
+      "start": 0.0,
+      "end": 4.12,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/51.m4a",
-      "start": 351.28,
-      "end": 359.68,
+      "start": 0.0,
+      "end": 8.4,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/52.m4a",
-      "start": 359.68,
-      "end": 367.16,
+      "start": 0.0,
+      "end": 7.48,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/53.m4a",
-      "start": 367.16,
-      "end": 370.76,
+      "start": 0.0,
+      "end": 3.6,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/54.m4a",
-      "start": 370.76,
-      "end": 375.88,
+      "start": 0.0,
+      "end": 5.12,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/55.m4a",
-      "start": 375.88,
-      "end": 387.36,
+      "start": 0.0,
+      "end": 11.48,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/56.m4a",
-      "start": 387.36,
-      "end": 390.28,
+      "start": 0.0,
+      "end": 2.92,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/57.m4a",
-      "start": 390.28,
-      "end": 402.08,
+      "start": 0.0,
+      "end": 11.8,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/58.m4a",
-      "start": 402.08,
-      "end": 407.2,
+      "start": 0.0,
+      "end": 5.12,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/59.m4a",
-      "start": 407.2,
-      "end": 417.56,
+      "start": 0.0,
+      "end": 10.36,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/60.m4a",
-      "start": 417.56,
-      "end": 424.72,
+      "start": 0.0,
+      "end": 7.16,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/61.m4a",
-      "start": 424.72,
-      "end": 428.56,
+      "start": 0.0,
+      "end": 3.84,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/62.m4a",
-      "start": 428.56,
-      "end": 432.44,
+      "start": 0.0,
+      "end": 3.88,
       "character": "garrabtha_narrator"
      }
     ]
@@ -1513,368 +1513,368 @@
      },
      {
       "file": "audio/01.m4a",
-      "start": 5.24,
-      "end": 16.2,
+      "start": 0.0,
+      "end": 10.96,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/02.m4a",
-      "start": 16.2,
-      "end": 23.72,
+      "start": 0.0,
+      "end": 7.52,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/03.m4a",
-      "start": 23.72,
-      "end": 34.4,
+      "start": 0.0,
+      "end": 10.68,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/05.m4a",
-      "start": 34.4,
-      "end": 37.4,
+      "start": 0.0,
+      "end": 3.0,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/06.m4a",
-      "start": 37.4,
-      "end": 46.08,
+      "start": 0.0,
+      "end": 8.68,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/07.m4a",
-      "start": 46.08,
-      "end": 54.04,
+      "start": 0.0,
+      "end": 7.96,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/08.m4a",
-      "start": 54.04,
-      "end": 62.4,
+      "start": 0.0,
+      "end": 8.36,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/09.m4a",
-      "start": 62.4,
-      "end": 66.12,
+      "start": 0.0,
+      "end": 3.72,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/10.m4a",
-      "start": 66.12,
-      "end": 71.92,
+      "start": 0.0,
+      "end": 5.8,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/11.m4a",
-      "start": 71.92,
-      "end": 76.64,
+      "start": 0.0,
+      "end": 4.72,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/12.m4a",
-      "start": 76.64,
-      "end": 80.12,
+      "start": 0.0,
+      "end": 3.48,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/13.m4a",
-      "start": 80.12,
-      "end": 95.4,
+      "start": 0.0,
+      "end": 15.28,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/14.m4a",
-      "start": 95.4,
-      "end": 105.4,
+      "start": 0.0,
+      "end": 10.0,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/15.m4a",
-      "start": 105.4,
-      "end": 112.52,
+      "start": 0.0,
+      "end": 7.12,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/16.m4a",
-      "start": 112.52,
-      "end": 124.72,
+      "start": 0.0,
+      "end": 12.2,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/17.m4a",
-      "start": 124.72,
-      "end": 127.28,
+      "start": 0.0,
+      "end": 2.56,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/18.m4a",
-      "start": 127.28,
-      "end": 134.96,
+      "start": 0.0,
+      "end": 7.68,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/19.m4a",
-      "start": 134.96,
-      "end": 143.28,
+      "start": 0.0,
+      "end": 8.32,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/20.m4a",
-      "start": 143.28,
-      "end": 148.92,
+      "start": 0.0,
+      "end": 5.64,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/21.m4a",
-      "start": 148.92,
-      "end": 156.0,
+      "start": 0.0,
+      "end": 7.08,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/22.m4a",
-      "start": 156.0,
-      "end": 167.0,
+      "start": 0.0,
+      "end": 11.0,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/23.m4a",
-      "start": 167.0,
-      "end": 175.84,
+      "start": 0.0,
+      "end": 8.84,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/24.m4a",
-      "start": 175.84,
-      "end": 180.64,
+      "start": 0.0,
+      "end": 4.8,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/25.m4a",
-      "start": 180.64,
-      "end": 184.24,
+      "start": 0.0,
+      "end": 3.6,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/26.m4a",
-      "start": 184.24,
-      "end": 187.4,
+      "start": 0.0,
+      "end": 3.16,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/27.m4a",
-      "start": 187.4,
-      "end": 190.96,
+      "start": 0.0,
+      "end": 3.56,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/28.m4a",
-      "start": 190.96,
-      "end": 201.12,
+      "start": 0.0,
+      "end": 10.16,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/29.m4a",
-      "start": 201.12,
-      "end": 205.36,
+      "start": 0.0,
+      "end": 4.24,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/30.m4a",
-      "start": 205.36,
-      "end": 216.56,
+      "start": 0.0,
+      "end": 11.2,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/31.m4a",
-      "start": 216.56,
-      "end": 225.36,
+      "start": 0.0,
+      "end": 8.8,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/32.m4a",
-      "start": 225.36,
-      "end": 229.88,
+      "start": 0.0,
+      "end": 4.52,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/33.m4a",
-      "start": 229.88,
-      "end": 236.92,
+      "start": 0.0,
+      "end": 7.04,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/34.m4a",
-      "start": 236.92,
-      "end": 241.36,
+      "start": 0.0,
+      "end": 4.44,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/35.m4a",
-      "start": 241.36,
-      "end": 246.56,
+      "start": 0.0,
+      "end": 5.2,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/36.m4a",
-      "start": 246.56,
-      "end": 252.96,
+      "start": 0.0,
+      "end": 6.4,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/37.m4a",
-      "start": 252.96,
-      "end": 256.64,
+      "start": 0.0,
+      "end": 3.68,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/38.m4a",
-      "start": 256.64,
-      "end": 270.36,
+      "start": 0.0,
+      "end": 13.72,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/39.m4a",
-      "start": 270.36,
-      "end": 272.44,
+      "start": 0.0,
+      "end": 2.08,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/40.m4a",
-      "start": 272.44,
-      "end": 281.36,
+      "start": 0.0,
+      "end": 8.92,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/41.m4a",
-      "start": 281.36,
-      "end": 290.12,
+      "start": 0.0,
+      "end": 8.76,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/42.m4a",
-      "start": 290.12,
-      "end": 302.08,
+      "start": 0.0,
+      "end": 11.96,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/43.m4a",
-      "start": 302.08,
-      "end": 305.36,
+      "start": 0.0,
+      "end": 3.28,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/44.m4a",
-      "start": 305.36,
-      "end": 314.04,
+      "start": 0.0,
+      "end": 8.68,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/45.m4a",
-      "start": 314.04,
-      "end": 321.12,
+      "start": 0.0,
+      "end": 7.08,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/46.m4a",
-      "start": 321.12,
-      "end": 327.24,
+      "start": 0.0,
+      "end": 6.12,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/47.m4a",
-      "start": 327.24,
-      "end": 333.08,
+      "start": 0.0,
+      "end": 5.84,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/48.m4a",
-      "start": 333.08,
-      "end": 342.24,
+      "start": 0.0,
+      "end": 9.16,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/49.m4a",
-      "start": 342.24,
-      "end": 347.16,
+      "start": 0.0,
+      "end": 4.92,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/50.m4a",
-      "start": 347.16,
-      "end": 351.28,
+      "start": 0.0,
+      "end": 4.12,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/51.m4a",
-      "start": 351.28,
-      "end": 359.68,
+      "start": 0.0,
+      "end": 8.4,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/52.m4a",
-      "start": 359.68,
-      "end": 367.16,
+      "start": 0.0,
+      "end": 7.48,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/53.m4a",
-      "start": 367.16,
-      "end": 370.76,
+      "start": 0.0,
+      "end": 3.6,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/54.m4a",
-      "start": 370.76,
-      "end": 375.88,
+      "start": 0.0,
+      "end": 5.12,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/55.m4a",
-      "start": 375.88,
-      "end": 387.36,
+      "start": 0.0,
+      "end": 11.48,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/56.m4a",
-      "start": 387.36,
-      "end": 390.28,
+      "start": 0.0,
+      "end": 2.92,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/57.m4a",
-      "start": 390.28,
-      "end": 402.08,
+      "start": 0.0,
+      "end": 11.8,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/58.m4a",
-      "start": 402.08,
-      "end": 407.2,
+      "start": 0.0,
+      "end": 5.12,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/59.m4a",
-      "start": 407.2,
-      "end": 417.56,
+      "start": 0.0,
+      "end": 10.36,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/60.m4a",
-      "start": 417.56,
-      "end": 424.72,
+      "start": 0.0,
+      "end": 7.16,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/61.m4a",
-      "start": 424.72,
-      "end": 428.56,
+      "start": 0.0,
+      "end": 3.84,
       "character": "garrabtha_narrator"
      },
      {
       "file": "audio/62.m4a",
-      "start": 428.56,
-      "end": 432.44,
+      "start": 0.0,
+      "end": 3.88,
       "character": "garrabtha_narrator"
      }
     ]

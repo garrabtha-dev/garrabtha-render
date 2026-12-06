@@ -200,7 +200,10 @@ def main():
                 scenes.append({"start": round(t, 3), "end": round(t + d, 3), "source": source,
                                "template": template_id, "shot": shot_id,
                                "character": character, "motion": "hold"})
-            clips.append({"file": v, "start": round(t, 3), "end": round(t + d, 3),
+            # start/end are offsets INSIDE this clip's own file, not positions on
+            # the episode timeline: render.py trims each input with them before
+            # concatenating, so absolute positions would trim the audio to nothing.
+            clips.append({"file": v, "start": 0.0, "end": round(d, 3),
                           "character": character})
             t += d
         variants[shape] = {"scenes": scenes, "audio": {"clips": clips}}

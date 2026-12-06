@@ -11,6 +11,14 @@ on:
         description: "Upload the rendered files to YouTube (needs the YT_* secrets)"
         type: boolean
         default: false
+      release:
+        description: "Publish the rendered masters as public Release assets (needs MEDIA_TOKEN)"
+        type: boolean
+        default: false
+      release_tag:
+        description: "Release tag for the masters (defaults to the episode slug)"
+        required: false
+        default: ""
       long_test_minutes:
         description: "Build a synthetic episode of N minutes from ep2 and render it (0 = off). Measures long-form time and size."
         required: false
@@ -103,6 +111,22 @@ jobs:
           pkg="episodes/${{ steps.slug.outputs.name }}"
           for f in out/*.mp4; do
             python3 tools/youtube_upload.py --file "$f" --metadata "$pkg/youtube.json" --privacy private
+          done
+
+      - name: Publish master to public release
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.release == 'true' }}
+        env:
+          MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+        run: |
+          set -euo pipefail
+          slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
+          tag="${{ github.event.inputs.release_tag }}"
+          tag="${tag:-$slug}"
+          echo "## Masters (public download links)" >> "$GITHUB_STEP_SUMMARY"
+          for f in out/*.mp4; do
+            url=$(python3 tools/publish_master.py --file "$f" --tag "$tag" \
+                  --repo garrabtha-dev/garrabtha-site)
+            echo "$url" | tail -1 | tee -a "$GITHUB_STEP_SUMMARY"
           done
 
       - uses: actions/upload-artifact@v4

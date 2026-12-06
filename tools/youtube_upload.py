@@ -131,12 +131,38 @@ def upload(token, path, body):
         die("upload failed: HTTP %s %s" % (e.code, e.read().decode("utf-8", "replace")[:600]))
 
 
+def set_thumbnail(token, video_id, path):
+    """Attach the episode cover. Needs the channel verified for custom thumbnails."""
+    if not os.path.exists(path):
+        print("thumbnail skipped: no such file %s" % path)
+        return False
+    with open(path, "rb") as fh:
+        data = fh.read()
+    url = ("https://www.googleapis.com/upload/youtube/v3/thumbnails/set"
+           "?videoId=%s&uploadType=media" % urllib.parse.quote(video_id))
+    req = urllib.request.Request(
+        url, data=data,
+        headers={"Authorization": "Bearer " + token,
+                 "Content-Type": "image/png",
+                 "Content-Length": str(len(data))},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            return bool(json.load(r))
+    except urllib.error.HTTPError as e:
+        print("thumbnail failed: HTTP %s %s" % (e.code, e.read().decode("utf-8", "replace")[:400]),
+              file=sys.stderr)
+        return False
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--file", required=True)
     p.add_argument("--metadata", required=True)
     p.add_argument("--privacy", default="private", choices=["private", "unlisted", "public"])
     p.add_argument("--publish-at", default="")
+    p.add_argument("--thumbnail", default="", help="image to set as the video thumbnail")
     p.add_argument("--dry-run", action="store_true")
     args = p.parse_args()
 
@@ -164,6 +190,9 @@ def main():
     print("uploaded id: %s" % vid)
     print("url: https://youtu.be/%s" % vid)
     print("status: %s" % json.dumps(res.get("status", {}), ensure_ascii=False))
+    if args.thumbnail and vid:
+        if set_thumbnail(token, vid, args.thumbnail):
+            print("thumbnail set from %s" % args.thumbnail)
 
 
 if __name__ == "__main__":

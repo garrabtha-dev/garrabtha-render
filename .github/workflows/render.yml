@@ -89,6 +89,16 @@ jobs:
             echo "no content.json for $slug; rendering the committed episode.json as is"
           fi
 
+      - name: Make cover
+        run: |
+          set -euo pipefail
+          slug="${{ steps.slug.outputs.name }}"
+          if [ -f "episodes/$slug/cover.json" ]; then
+            python3 tools/make_cover.py --episode "$slug"
+          else
+            echo "no cover.json for $slug, the upload will go without a thumbnail"
+          fi
+
       - name: Check cards against the narration
         run: |
           set -euo pipefail
@@ -139,7 +149,11 @@ jobs:
           set -euo pipefail
           pkg="episodes/${{ steps.slug.outputs.name }}"
           for f in out/*.mp4; do
-            python3 tools/youtube_upload.py --file "$f" --metadata "$pkg/youtube.json" --privacy private
+            thumb=""
+            case "$f" in
+              *16x9*) if [ -f "$pkg/cover_16x9.png" ]; then thumb="--thumbnail $pkg/cover_16x9.png"; fi ;;
+            esac
+            python3 tools/youtube_upload.py --file "$f" --metadata "$pkg/youtube.json" --privacy private $thumb
           done
 
       - name: Publish master to public release
@@ -164,4 +178,5 @@ jobs:
           path: |
             out/*.mp4
             out/frames/*.jpg
+            episodes/*/cover_16x9.png
           retention-days: 14

@@ -1,0 +1,21 @@
+{
+  "id": "ganyahziyada",
+  "version": 1,
+  "name": "جنيه زيادة",
+  "handle": "@ganyahziyada",
+  "look": {
+    "font": "Cairo-ExtraBold.ttf",
+    "cover_16x9": "episodes/ep2/covers/EP2_COVER_16x9.png",
+    "cover_9x16": "episodes/ep2/covers/EP2_COVER_9x16.png",
+    "default_template": "card_hold",
+    "default_character": "garrabtha_narrator"
+  },
+  "upload": {
+    "provider": "youtube",
+    "secret_prefix": "GZ_",
+    "privacy": "private",
+    "category_id": "22",
+    "default_language": "ar"
+  },
+  "_note": "Second real channel (created 2026-12-06): saving money on home and everyday products, direct short sentences. Its own look and its own grant (GZ_ prefix); it shares the render and publish code with ezaytekhtar."
+}

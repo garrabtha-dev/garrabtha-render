@@ -7,6 +7,10 @@ environment (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN), never from the r
 
   python3 tools/youtube_video.py --state VIDEO_ID
   python3 tools/youtube_video.py --delete VIDEO_ID --confirm VIDEO_ID
+  python3 tools/youtube_video.py --delete VIDEO_ID --confirm VIDEO_ID --force
+
+--force skips the pre-read, for a token that can write but not read. Only for a video
+whose id you already know is a test upload.
 
 --delete refuses a public video, a video with a scheduled publish, and a mismatched
 confirm, and it re-reads after the delete so a delete that did not happen cannot be
@@ -60,6 +64,8 @@ def main():
     p.add_argument("--state", default="")
     p.add_argument("--delete", default="")
     p.add_argument("--confirm", default="")
+    p.add_argument("--force", action="store_true",
+                   help="skip the pre-read; only for a known test upload")
     args = p.parse_args()
 
     token = access_token()
@@ -81,7 +87,11 @@ def main():
     if args.confirm != args.delete:
         print("ERROR: --confirm must repeat the same id as --delete", file=sys.stderr)
         return 2
-    st, err = read(token, args.delete)
+    if args.force:
+        print("force: skipping the pre-read; deleting %s on the caller's word" % args.delete)
+        st, err = {"privacy": "", "publishAt": ""}, None
+    else:
+        st, err = read(token, args.delete)
     if err:
         print("ERROR: cannot read %s before deleting: %s" % (args.delete, err), file=sys.stderr)
         return 1
@@ -97,10 +107,14 @@ def main():
     if err and err[0] != 404:
         print("ERROR: delete failed: HTTP %s %s" % err, file=sys.stderr)
         return 1
+    print("delete call accepted: %s (HTTP %s)" % (args.delete, err[0] if err else 204))
     st2, err2 = read(token, args.delete)
     if err2 == "not found":
         print("deleted: %s is gone (API says not found)" % args.delete)
         return 0
+    if err2:
+        print("delete call accepted but the state cannot be read back: %s" % err2)
+        return 1
     print("ERROR: delete returned but the video is still readable: %s"
           % json.dumps(st2, ensure_ascii=False), file=sys.stderr)
     return 1

@@ -18,6 +18,10 @@ on:
         description: "For delete: repeat the same id. Delete refuses public videos and scheduled publishes."
         required: false
         default: ""
+      force:
+        description: "For delete: skip the pre-read (a token that can write but not read). Only for a known test upload."
+        type: boolean
+        default: false
 
 jobs:
   video:
@@ -35,10 +39,13 @@ jobs:
           ACTION: ${{ github.event.inputs.action }}
           VIDEO_ID: ${{ github.event.inputs.video_id }}
           CONFIRM: ${{ github.event.inputs.confirm }}
+          FORCE: ${{ github.event.inputs.force }}
         run: |
           set -euo pipefail
           case "$ACTION" in
             state)  python3 tools/youtube_video.py --state "$VIDEO_ID" ;;
-            delete) python3 tools/youtube_video.py --delete "$VIDEO_ID" --confirm "$CONFIRM" ;;
+            delete) extra=""
+                    [ "$FORCE" = "true" ] && extra="--force"
+                    python3 tools/youtube_video.py --delete "$VIDEO_ID" --confirm "$CONFIRM" $extra ;;
             *) echo "::error::unknown action $ACTION"; exit 1 ;;
           esac

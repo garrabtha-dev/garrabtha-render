@@ -1,0 +1,1884 @@
+{
+ "slug": "ep11",
+ "channel": "ezaytekhtar",
+ "fps": 25,
+ "motion_default": "hold",
+ "variants": {
+  "16x9": {
+   "scenes": [
+    {
+     "start": 0.0,
+     "end": 5.92,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 5.92,
+     "end": 13.44,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 13.44,
+     "end": 22.4,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 22.4,
+     "end": 27.36,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 27.36,
+     "end": 30.36,
+     "source": "cards/listing_jumia1_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 30.36,
+     "end": 39.04,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 39.04,
+     "end": 47.0,
+     "source": "cards/listing_amazon1_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 47.0,
+     "end": 55.36,
+     "source": "cards/listing_twob1_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 55.36,
+     "end": 59.08,
+     "source": "cards/listing_noon1_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 59.08,
+     "end": 64.88,
+     "source": "cards/listing_jumia2_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 64.88,
+     "end": 69.6,
+     "source": "build/16x9_chart_10.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 69.6,
+     "end": 73.08,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 73.08,
+     "end": 86.52,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 86.52,
+     "end": 96.52,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 96.52,
+     "end": 106.12,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 106.12,
+     "end": 116.76,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 116.76,
+     "end": 119.32,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 119.32,
+     "end": 127.0,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 127.0,
+     "end": 135.32,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 135.32,
+     "end": 140.96,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 140.96,
+     "end": 148.04,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 148.04,
+     "end": 157.84,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 157.84,
+     "end": 166.68,
+     "source": "cards/listing_amazon2_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 166.68,
+     "end": 171.48,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 171.48,
+     "end": 175.08,
+     "source": "cards/listing_twob2_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 175.08,
+     "end": 178.24,
+     "source": "cards/listing_jumia3_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 178.24,
+     "end": 181.8,
+     "source": "build/16x9_chart_26.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 181.8,
+     "end": 191.96,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 191.96,
+     "end": 196.2,
+     "source": "build/16x9_chart_28.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 196.2,
+     "end": 207.4,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 207.4,
+     "end": 216.2,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 216.2,
+     "end": 220.72,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 220.72,
+     "end": 227.76,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 227.76,
+     "end": 232.2,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 232.2,
+     "end": 237.4,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 237.4,
+     "end": 243.8,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 243.8,
+     "end": 247.48,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 247.48,
+     "end": 261.2,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 261.2,
+     "end": 263.28,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 263.28,
+     "end": 270.36,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 270.36,
+     "end": 279.12,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 279.12,
+     "end": 291.08,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 291.08,
+     "end": 294.36,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 294.36,
+     "end": 303.04,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 303.04,
+     "end": 309.0,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 309.0,
+     "end": 315.12,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 315.12,
+     "end": 320.96,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 320.96,
+     "end": 330.12,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 330.12,
+     "end": 335.04,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 335.04,
+     "end": 339.16,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 339.16,
+     "end": 347.56,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 347.56,
+     "end": 355.04,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 355.04,
+     "end": 358.64,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 358.64,
+     "end": 363.76,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 363.76,
+     "end": 375.24,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 375.24,
+     "end": 378.16,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 378.16,
+     "end": 388.0,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 388.0,
+     "end": 393.12,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 393.12,
+     "end": 403.48,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 403.48,
+     "end": 410.64,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 410.64,
+     "end": 414.48,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 414.48,
+     "end": 418.36,
+     "source": "cards/product_16x9.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    }
+   ],
+   "audio": {
+    "clips": [
+     {
+      "file": "audio/01.m4a",
+      "start": 0.0,
+      "end": 5.92,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/02.m4a",
+      "start": 5.92,
+      "end": 13.44,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/03.m4a",
+      "start": 13.44,
+      "end": 22.4,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/04.m4a",
+      "start": 22.4,
+      "end": 27.36,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/05.m4a",
+      "start": 27.36,
+      "end": 30.36,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/06.m4a",
+      "start": 30.36,
+      "end": 39.04,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/07.m4a",
+      "start": 39.04,
+      "end": 47.0,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/08.m4a",
+      "start": 47.0,
+      "end": 55.36,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/09.m4a",
+      "start": 55.36,
+      "end": 59.08,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/10.m4a",
+      "start": 59.08,
+      "end": 64.88,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/11.m4a",
+      "start": 64.88,
+      "end": 69.6,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/12.m4a",
+      "start": 69.6,
+      "end": 73.08,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/13.m4a",
+      "start": 73.08,
+      "end": 86.52,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/14.m4a",
+      "start": 86.52,
+      "end": 96.52,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/15.m4a",
+      "start": 96.52,
+      "end": 106.12,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/16.m4a",
+      "start": 106.12,
+      "end": 116.76,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/17.m4a",
+      "start": 116.76,
+      "end": 119.32,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/18.m4a",
+      "start": 119.32,
+      "end": 127.0,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/19.m4a",
+      "start": 127.0,
+      "end": 135.32,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/20.m4a",
+      "start": 135.32,
+      "end": 140.96,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/21.m4a",
+      "start": 140.96,
+      "end": 148.04,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/22.m4a",
+      "start": 148.04,
+      "end": 157.84,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/23.m4a",
+      "start": 157.84,
+      "end": 166.68,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/24.m4a",
+      "start": 166.68,
+      "end": 171.48,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/25.m4a",
+      "start": 171.48,
+      "end": 175.08,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/26.m4a",
+      "start": 175.08,
+      "end": 178.24,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/27.m4a",
+      "start": 178.24,
+      "end": 181.8,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/28.m4a",
+      "start": 181.8,
+      "end": 191.96,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/29.m4a",
+      "start": 191.96,
+      "end": 196.2,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/30.m4a",
+      "start": 196.2,
+      "end": 207.4,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/31.m4a",
+      "start": 207.4,
+      "end": 216.2,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/32.m4a",
+      "start": 216.2,
+      "end": 220.72,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/33.m4a",
+      "start": 220.72,
+      "end": 227.76,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/34.m4a",
+      "start": 227.76,
+      "end": 232.2,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/35.m4a",
+      "start": 232.2,
+      "end": 237.4,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/36.m4a",
+      "start": 237.4,
+      "end": 243.8,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/37.m4a",
+      "start": 243.8,
+      "end": 247.48,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/38.m4a",
+      "start": 247.48,
+      "end": 261.2,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/39.m4a",
+      "start": 261.2,
+      "end": 263.28,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/40.m4a",
+      "start": 263.28,
+      "end": 270.36,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/41.m4a",
+      "start": 270.36,
+      "end": 279.12,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/42.m4a",
+      "start": 279.12,
+      "end": 291.08,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/43.m4a",
+      "start": 291.08,
+      "end": 294.36,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/44.m4a",
+      "start": 294.36,
+      "end": 303.04,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/45.m4a",
+      "start": 303.04,
+      "end": 309.0,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/46.m4a",
+      "start": 309.0,
+      "end": 315.12,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/47.m4a",
+      "start": 315.12,
+      "end": 320.96,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/48.m4a",
+      "start": 320.96,
+      "end": 330.12,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/49.m4a",
+      "start": 330.12,
+      "end": 335.04,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/50.m4a",
+      "start": 335.04,
+      "end": 339.16,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/51.m4a",
+      "start": 339.16,
+      "end": 347.56,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/52.m4a",
+      "start": 347.56,
+      "end": 355.04,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/53.m4a",
+      "start": 355.04,
+      "end": 358.64,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/54.m4a",
+      "start": 358.64,
+      "end": 363.76,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/55.m4a",
+      "start": 363.76,
+      "end": 375.24,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/56.m4a",
+      "start": 375.24,
+      "end": 378.16,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/57.m4a",
+      "start": 378.16,
+      "end": 388.0,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/58.m4a",
+      "start": 388.0,
+      "end": 393.12,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/59.m4a",
+      "start": 393.12,
+      "end": 403.48,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/60.m4a",
+      "start": 403.48,
+      "end": 410.64,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/61.m4a",
+      "start": 410.64,
+      "end": 414.48,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/62.m4a",
+      "start": 414.48,
+      "end": 418.36,
+      "character": "garrabtha_narrator"
+     }
+    ]
+   }
+  },
+  "9x16": {
+   "scenes": [
+    {
+     "start": 0.0,
+     "end": 5.92,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 5.92,
+     "end": 13.44,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 13.44,
+     "end": 22.4,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 22.4,
+     "end": 27.36,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 27.36,
+     "end": 30.36,
+     "source": "cards/listing_jumia1_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 30.36,
+     "end": 39.04,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 39.04,
+     "end": 47.0,
+     "source": "cards/listing_amazon1_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 47.0,
+     "end": 55.36,
+     "source": "cards/listing_twob1_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 55.36,
+     "end": 59.08,
+     "source": "cards/listing_noon1_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 59.08,
+     "end": 64.88,
+     "source": "cards/listing_jumia2_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 64.88,
+     "end": 69.6,
+     "source": "build/9x16_chart_10.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 69.6,
+     "end": 73.08,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 73.08,
+     "end": 86.52,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 86.52,
+     "end": 96.52,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 96.52,
+     "end": 106.12,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 106.12,
+     "end": 116.76,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 116.76,
+     "end": 119.32,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 119.32,
+     "end": 127.0,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 127.0,
+     "end": 135.32,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 135.32,
+     "end": 140.96,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 140.96,
+     "end": 148.04,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 148.04,
+     "end": 157.84,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 157.84,
+     "end": 166.68,
+     "source": "cards/listing_amazon2_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 166.68,
+     "end": 171.48,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 171.48,
+     "end": 175.08,
+     "source": "cards/listing_twob2_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 175.08,
+     "end": 178.24,
+     "source": "cards/listing_jumia3_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 178.24,
+     "end": 181.8,
+     "source": "build/9x16_chart_26.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 181.8,
+     "end": 191.96,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 191.96,
+     "end": 196.2,
+     "source": "build/9x16_chart_28.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 196.2,
+     "end": 207.4,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 207.4,
+     "end": 216.2,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 216.2,
+     "end": 220.72,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 220.72,
+     "end": 227.76,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 227.76,
+     "end": 232.2,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 232.2,
+     "end": 237.4,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 237.4,
+     "end": 243.8,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 243.8,
+     "end": 247.48,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 247.48,
+     "end": 261.2,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 261.2,
+     "end": 263.28,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 263.28,
+     "end": 270.36,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 270.36,
+     "end": 279.12,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 279.12,
+     "end": 291.08,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 291.08,
+     "end": 294.36,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 294.36,
+     "end": 303.04,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 303.04,
+     "end": 309.0,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 309.0,
+     "end": 315.12,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 315.12,
+     "end": 320.96,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 320.96,
+     "end": 330.12,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 330.12,
+     "end": 335.04,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 335.04,
+     "end": 339.16,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 339.16,
+     "end": 347.56,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 347.56,
+     "end": 355.04,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 355.04,
+     "end": 358.64,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 358.64,
+     "end": 363.76,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 363.76,
+     "end": 375.24,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 375.24,
+     "end": 378.16,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 378.16,
+     "end": 388.0,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 388.0,
+     "end": 393.12,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 393.12,
+     "end": 403.48,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 403.48,
+     "end": 410.64,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 410.64,
+     "end": 414.48,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 414.48,
+     "end": 418.36,
+     "source": "cards/product_9x16.png",
+     "template": "accessories_price_spread",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    }
+   ],
+   "audio": {
+    "clips": [
+     {
+      "file": "audio/01.m4a",
+      "start": 0.0,
+      "end": 5.92,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/02.m4a",
+      "start": 5.92,
+      "end": 13.44,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/03.m4a",
+      "start": 13.44,
+      "end": 22.4,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/04.m4a",
+      "start": 22.4,
+      "end": 27.36,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/05.m4a",
+      "start": 27.36,
+      "end": 30.36,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/06.m4a",
+      "start": 30.36,
+      "end": 39.04,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/07.m4a",
+      "start": 39.04,
+      "end": 47.0,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/08.m4a",
+      "start": 47.0,
+      "end": 55.36,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/09.m4a",
+      "start": 55.36,
+      "end": 59.08,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/10.m4a",
+      "start": 59.08,
+      "end": 64.88,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/11.m4a",
+      "start": 64.88,
+      "end": 69.6,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/12.m4a",
+      "start": 69.6,
+      "end": 73.08,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/13.m4a",
+      "start": 73.08,
+      "end": 86.52,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/14.m4a",
+      "start": 86.52,
+      "end": 96.52,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/15.m4a",
+      "start": 96.52,
+      "end": 106.12,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/16.m4a",
+      "start": 106.12,
+      "end": 116.76,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/17.m4a",
+      "start": 116.76,
+      "end": 119.32,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/18.m4a",
+      "start": 119.32,
+      "end": 127.0,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/19.m4a",
+      "start": 127.0,
+      "end": 135.32,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/20.m4a",
+      "start": 135.32,
+      "end": 140.96,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/21.m4a",
+      "start": 140.96,
+      "end": 148.04,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/22.m4a",
+      "start": 148.04,
+      "end": 157.84,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/23.m4a",
+      "start": 157.84,
+      "end": 166.68,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/24.m4a",
+      "start": 166.68,
+      "end": 171.48,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/25.m4a",
+      "start": 171.48,
+      "end": 175.08,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/26.m4a",
+      "start": 175.08,
+      "end": 178.24,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/27.m4a",
+      "start": 178.24,
+      "end": 181.8,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/28.m4a",
+      "start": 181.8,
+      "end": 191.96,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/29.m4a",
+      "start": 191.96,
+      "end": 196.2,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/30.m4a",
+      "start": 196.2,
+      "end": 207.4,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/31.m4a",
+      "start": 207.4,
+      "end": 216.2,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/32.m4a",
+      "start": 216.2,
+      "end": 220.72,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/33.m4a",
+      "start": 220.72,
+      "end": 227.76,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/34.m4a",
+      "start": 227.76,
+      "end": 232.2,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/35.m4a",
+      "start": 232.2,
+      "end": 237.4,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/36.m4a",
+      "start": 237.4,
+      "end": 243.8,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/37.m4a",
+      "start": 243.8,
+      "end": 247.48,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/38.m4a",
+      "start": 247.48,
+      "end": 261.2,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/39.m4a",
+      "start": 261.2,
+      "end": 263.28,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/40.m4a",
+      "start": 263.28,
+      "end": 270.36,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/41.m4a",
+      "start": 270.36,
+      "end": 279.12,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/42.m4a",
+      "start": 279.12,
+      "end": 291.08,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/43.m4a",
+      "start": 291.08,
+      "end": 294.36,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/44.m4a",
+      "start": 294.36,
+      "end": 303.04,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/45.m4a",
+      "start": 303.04,
+      "end": 309.0,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/46.m4a",
+      "start": 309.0,
+      "end": 315.12,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/47.m4a",
+      "start": 315.12,
+      "end": 320.96,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/48.m4a",
+      "start": 320.96,
+      "end": 330.12,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/49.m4a",
+      "start": 330.12,
+      "end": 335.04,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/50.m4a",
+      "start": 335.04,
+      "end": 339.16,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/51.m4a",
+      "start": 339.16,
+      "end": 347.56,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/52.m4a",
+      "start": 347.56,
+      "end": 355.04,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/53.m4a",
+      "start": 355.04,
+      "end": 358.64,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/54.m4a",
+      "start": 358.64,
+      "end": 363.76,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/55.m4a",
+      "start": 363.76,
+      "end": 375.24,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/56.m4a",
+      "start": 375.24,
+      "end": 378.16,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/57.m4a",
+      "start": 378.16,
+      "end": 388.0,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/58.m4a",
+      "start": 388.0,
+      "end": 393.12,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/59.m4a",
+      "start": 393.12,
+      "end": 403.48,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/60.m4a",
+      "start": 403.48,
+      "end": 410.64,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/61.m4a",
+      "start": 410.64,
+      "end": 414.48,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/62.m4a",
+      "start": 414.48,
+      "end": 418.36,
+      "character": "garrabtha_narrator"
+     }
+    ]
+   }
+  }
+ }
+}

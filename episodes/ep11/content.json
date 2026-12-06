@@ -3,7 +3,70 @@
  "channel": "ezaytekhtar",
  "shape": "16x9",
  "slots": {
-  "card": "cards/base_{shape}.png",
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/listing_jumia1_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/listing_amazon1_{shape}.png",
+   "cards/listing_twob1_{shape}.png",
+   "cards/listing_noon1_{shape}.png",
+   "cards/listing_jumia2_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/listing_amazon2_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/listing_twob2_{shape}.png",
+   "cards/listing_jumia3_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
   "voice": [
    "audio/01.m4a",
    "audio/02.m4a",
@@ -82,11 +145,11 @@
    {
     "title": "أنكر 87 وات — 5 عروض النهاردة",
     "unit": "السعر بالجنيه المصري",
-    "footer": "الأسعار يوم 6 ديسمبر 2026، الساعة 5:06 صباحًا — لحظة قراءة، وبتتغير",
+    "footer": "الأسعار يوم 6 ديسمبر 2026، الصباح — لحظة قراءة، وبتتغير",
     "floor": 2100,
     "series": [
      {
-      "label": "Jumia (بائع ١)",
+      "label": "Jumia — seller 1",
       "value": 2200,
       "tone": "good"
      },
@@ -103,8 +166,8 @@
       "value": 3059
      },
      {
-      "label": "Jumia (بائع ٢)",
-      "value": 3449,
+      "label": "Jumia — seller 2",
+      "value": 3275,
       "tone": "bad"
      }
     ]
@@ -127,7 +190,7 @@
    {
     "title": "أنكر 30 وات — 4 عروض النهاردة",
     "unit": "السعر بالجنيه المصري",
-    "footer": "الأسعار يوم 6 ديسمبر 2026، الساعة 5:06 صباحًا — لحظة قراءة، وبتتغير",
+    "footer": "الأسعار يوم 6 ديسمبر 2026، الصباح — لحظة قراءة، وبتتغير",
     "floor": 2100,
     "series": [
      {
@@ -153,7 +216,7 @@
    {
     "title": "أرخص 87 وات مقابل أرخص 30 وات",
     "unit": "الفرق جنيه واحد",
-    "footer": "الأسعار يوم 6 ديسمبر 2026، الساعة 5:06 صباحًا — لحظة قراءة، وبتتغير",
+    "footer": "الأسعار يوم 6 ديسمبر 2026، الصباح — لحظة قراءة، وبتتغير",
     "floor": 2100,
     "series": [
      {

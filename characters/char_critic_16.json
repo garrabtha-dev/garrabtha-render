@@ -2,15 +2,21 @@
  "id": "char_critic_16",
  "version": 1,
  "name": {
-  "ar": "الناقد 16",
-  "en": "critic 16"
+  "ar": "شيماء زكي",
+  "en": "Shaimaa Zaki"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 41,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة زيتي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-16",
+  "voice_id": "ar-EG-female-critic-16",
   "speed": 1.0
  },
  "look": {

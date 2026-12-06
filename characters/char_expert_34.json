@@ -2,15 +2,21 @@
  "id": "char_expert_34",
  "version": 1,
  "name": {
-  "ar": "الخبير 34",
-  "en": "expert 34"
+  "ar": "كريم عبد الله",
+  "en": "Karim Abdullah"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 40,
+  "gender": "male",
+  "build": "طويل ونحيف",
+  "wardrobe": "قميص كحلي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-34",
+  "voice_id": "ar-EG-male-expert-34",
   "speed": 1.0
  },
  "look": {

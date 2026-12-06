@@ -2,15 +2,21 @@
  "id": "char_casual_20",
  "version": 1,
  "name": {
-  "ar": "المستخدم العادي 20",
-  "en": "casual 20"
+  "ar": "إسلام عوض",
+  "en": "Islam Awad"
  },
  "archetype": "casual",
  "status": "defined",
+ "profile": {
+  "age": 29,
+  "gender": "male",
+  "build": "رياضي البنية",
+  "wardrobe": "هودي رمادي وبنطلون رياضي"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-casual-20",
+  "voice_id": "ar-EG-male-casual-20",
   "speed": 1.0
  },
  "look": {

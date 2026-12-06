@@ -2,15 +2,21 @@
  "id": "char_comparer_09",
  "version": 1,
  "name": {
-  "ar": "المقارن 9",
-  "en": "comparer 9"
+  "ar": "شيماء الطحاوي",
+  "en": "Shaimaa Eltahawy"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 30,
+  "gender": "female",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "جاكيت بيج وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-09",
+  "voice_id": "ar-EG-female-comparer-09",
   "speed": 1.0
  },
  "look": {

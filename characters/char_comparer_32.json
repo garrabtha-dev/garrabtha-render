@@ -2,15 +2,21 @@
  "id": "char_comparer_32",
  "version": 1,
  "name": {
-  "ar": "المقارن 32",
-  "en": "comparer 32"
+  "ar": "رانيا عبد العزيز",
+  "en": "Rania Abdelaziz"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 33,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "قميص مخطط وبنطلون رمادي"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-32",
+  "voice_id": "ar-EG-female-comparer-32",
   "speed": 1.0
  },
  "look": {

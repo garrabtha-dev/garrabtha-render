@@ -2,15 +2,21 @@
  "id": "char_expert_43",
  "version": 1,
  "name": {
-  "ar": "الخبير 43",
-  "en": "expert 43"
+  "ar": "هبة شلبي",
+  "en": "Heba Shalaby"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 37,
+  "gender": "female",
+  "build": "نحيف",
+  "wardrobe": "قميص بني فاتح وبنطلون أسود"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-43",
+  "voice_id": "ar-EG-female-expert-43",
   "speed": 1.0
  },
  "look": {

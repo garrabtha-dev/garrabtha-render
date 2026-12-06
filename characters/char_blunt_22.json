@@ -2,15 +2,21 @@
  "id": "char_blunt_22",
  "version": 1,
  "name": {
-  "ar": "الصريح 22",
-  "en": "blunt 22"
+  "ar": "حسن سليمان",
+  "en": "Hassan Soliman"
  },
  "archetype": "blunt",
  "status": "defined",
+ "profile": {
+  "age": 38,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "جاكيت كحلي وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-blunt-22",
+  "voice_id": "ar-EG-male-blunt-22",
   "speed": 1.0
  },
  "look": {

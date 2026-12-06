@@ -2,15 +2,21 @@
  "id": "char_comparer_50",
  "version": 1,
  "name": {
-  "ar": "المقارن 50",
-  "en": "comparer 50"
+  "ar": "إيمان سليمان",
+  "en": "Eman Soliman"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 27,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة كحلي وبنطلون أبيض"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-50",
+  "voice_id": "ar-EG-female-comparer-50",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_comparer_05",
  "version": 1,
  "name": {
-  "ar": "المقارن 5",
-  "en": "comparer 5"
+  "ar": "نهى سليمان",
+  "en": "Noha Soliman"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 26,
+  "gender": "female",
+  "build": "نحيف",
+  "wardrobe": "جاكيت بيج وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-05",
+  "voice_id": "ar-EG-female-comparer-05",
   "speed": 1.0
  },
  "look": {

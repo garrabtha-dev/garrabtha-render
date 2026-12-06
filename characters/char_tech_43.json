@@ -2,15 +2,21 @@
  "id": "char_tech_43",
  "version": 1,
  "name": {
-  "ar": "المعلّق التقني 43",
-  "en": "tech 43"
+  "ar": "إبراهيم خليل",
+  "en": "Ibrahim Khalil"
  },
  "archetype": "tech",
  "status": "defined",
+ "profile": {
+  "age": 37,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "تي شيرت رمادي وجاكيت جينز"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tech-43",
+  "voice_id": "ar-EG-male-tech-43",
   "speed": 1.0
  },
  "look": {

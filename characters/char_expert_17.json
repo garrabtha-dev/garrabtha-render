@@ -2,15 +2,21 @@
  "id": "char_expert_17",
  "version": 1,
  "name": {
-  "ar": "الخبير 17",
-  "en": "expert 17"
+  "ar": "مينا سالم",
+  "en": "Mina Salem"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 51,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص أبيض وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-17",
+  "voice_id": "ar-EG-male-expert-17",
   "speed": 1.0
  },
  "look": {

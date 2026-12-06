@@ -2,15 +2,21 @@
  "id": "char_critic_07",
  "version": 1,
  "name": {
-  "ar": "الناقد 7",
-  "en": "critic 7"
+  "ar": "أحمد النجار",
+  "en": "Ahmed Elngar"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 48,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص كاروهات وبنطلون شينو"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-07",
+  "voice_id": "ar-EG-male-critic-07",
   "speed": 1.0
  },
  "look": {

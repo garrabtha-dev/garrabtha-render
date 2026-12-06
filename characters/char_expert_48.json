@@ -2,15 +2,21 @@
  "id": "char_expert_48",
  "version": 1,
  "name": {
-  "ar": "الخبير 48",
-  "en": "expert 48"
+  "ar": "زياد عبد الرحمن",
+  "en": "Ziad Abdelrahman"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 38,
+  "gender": "male",
+  "build": "متوسط البنية",
+  "wardrobe": "هودي رمادي وبنطلون رياضي"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-48",
+  "voice_id": "ar-EG-male-expert-48",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_tech_33",
  "version": 1,
  "name": {
-  "ar": "المعلّق التقني 33",
-  "en": "tech 33"
+  "ar": "عمرو منصور",
+  "en": "Amr Mansour"
  },
  "archetype": "tech",
  "status": "defined",
+ "profile": {
+  "age": 44,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص أخضر زيتي وبنطلون أسود"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tech-33",
+  "voice_id": "ar-EG-male-tech-33",
   "speed": 1.0
  },
  "look": {

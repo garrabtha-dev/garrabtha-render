@@ -2,15 +2,21 @@
  "id": "char_comparer_47",
  "version": 1,
  "name": {
-  "ar": "المقارن 47",
-  "en": "comparer 47"
+  "ar": "حسام مرسي",
+  "en": "Hossam Morsi"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 28,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص بيج وبنطلون بني"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-47",
+  "voice_id": "ar-EG-male-comparer-47",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_comparer_37",
  "version": 1,
  "name": {
-  "ar": "المقارن 37",
-  "en": "comparer 37"
+  "ar": "ياسر حجازي",
+  "en": "Yasser Hegazy"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 26,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "جاكيت كحلي وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-37",
+  "voice_id": "ar-EG-male-comparer-37",
   "speed": 1.0
  },
  "look": {

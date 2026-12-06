@@ -2,15 +2,21 @@
  "id": "char_tester_13",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 13",
-  "en": "tester 13"
+  "ar": "ياسر سليمان",
+  "en": "Yasser Soliman"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 25,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص أبيض وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-13",
+  "voice_id": "ar-EG-male-tester-13",
   "speed": 1.0
  },
  "look": {

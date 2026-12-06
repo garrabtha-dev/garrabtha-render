@@ -2,15 +2,21 @@
  "id": "char_tester_33",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 33",
-  "en": "tester 33"
+  "ar": "محمد الجندي",
+  "en": "Mohamed Elgindy"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 23,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "قميص أبيض وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-33",
+  "voice_id": "ar-EG-male-tester-33",
   "speed": 1.0
  },
  "look": {

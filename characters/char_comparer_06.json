@@ -2,15 +2,21 @@
  "id": "char_comparer_06",
  "version": 1,
  "name": {
-  "ar": "المقارن 6",
-  "en": "comparer 6"
+  "ar": "وليد السيد",
+  "en": "Walid Elsayed"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 31,
+  "gender": "male",
+  "build": "رياضي البنية",
+  "wardrobe": "قميص أبيض مفتوح وبنطلون أسود"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-06",
+  "voice_id": "ar-EG-male-comparer-06",
   "speed": 1.0
  },
  "look": {

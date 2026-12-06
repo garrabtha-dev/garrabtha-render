@@ -2,15 +2,21 @@
  "id": "char_blunt_34",
  "version": 1,
  "name": {
-  "ar": "الصريح 34",
-  "en": "blunt 34"
+  "ar": "نهى الطحاوي",
+  "en": "Noha Eltahawy"
  },
  "archetype": "blunt",
  "status": "defined",
+ "profile": {
+  "age": 35,
+  "gender": "female",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "جاكيت بيج وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-blunt-34",
+  "voice_id": "ar-EG-female-blunt-34",
   "speed": 1.0
  },
  "look": {

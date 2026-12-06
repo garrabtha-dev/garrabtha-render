@@ -2,15 +2,21 @@
  "id": "char_blunt_30",
  "version": 1,
  "name": {
-  "ar": "الصريح 30",
-  "en": "blunt 30"
+  "ar": "سارة سليمان",
+  "en": "Sara Soliman"
  },
  "archetype": "blunt",
  "status": "defined",
+ "profile": {
+  "age": 36,
+  "gender": "female",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "جاكيت بيج وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-blunt-30",
+  "voice_id": "ar-EG-female-blunt-30",
   "speed": 1.0
  },
  "look": {

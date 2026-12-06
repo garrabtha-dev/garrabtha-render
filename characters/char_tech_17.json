@@ -2,15 +2,21 @@
  "id": "char_tech_17",
  "version": 1,
  "name": {
-  "ar": "المعلّق التقني 17",
-  "en": "tech 17"
+  "ar": "صفاء مرسي",
+  "en": "Safaa Morsi"
  },
  "archetype": "tech",
  "status": "defined",
+ "profile": {
+  "age": 40,
+  "gender": "female",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "جاكيت كحلي وبلوزة بيضاء"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tech-17",
+  "voice_id": "ar-EG-female-tech-17",
   "speed": 1.0
  },
  "look": {

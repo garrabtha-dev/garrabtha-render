@@ -2,15 +2,21 @@
  "id": "char_expert_25",
  "version": 1,
  "name": {
-  "ar": "الخبير 25",
-  "en": "expert 25"
+  "ar": "فادي سالم",
+  "en": "Fady Salem"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 43,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص أبيض وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-25",
+  "voice_id": "ar-EG-male-expert-25",
   "speed": 1.0
  },
  "look": {

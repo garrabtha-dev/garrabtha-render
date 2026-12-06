@@ -2,15 +2,21 @@
  "id": "char_tech_36",
  "version": 1,
  "name": {
-  "ar": "المعلّق التقني 36",
-  "en": "tech 36"
+  "ar": "نهى فتحي",
+  "en": "Noha Fathy"
  },
  "archetype": "tech",
  "status": "defined",
+ "profile": {
+  "age": 40,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة وردية وجاكيت بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tech-36",
+  "voice_id": "ar-EG-female-tech-36",
   "speed": 1.0
  },
  "look": {

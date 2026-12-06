@@ -2,15 +2,21 @@
  "id": "char_advisor_06",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 6",
-  "en": "advisor 6"
+  "ar": "أميرة فتحي",
+  "en": "Amira Fathy"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 44,
+  "gender": "female",
+  "build": "نحيف",
+  "wardrobe": "بلوزة بيضاء وتنورة زيتي"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-06",
+  "voice_id": "ar-EG-female-advisor-06",
   "speed": 1.0
  },
  "look": {

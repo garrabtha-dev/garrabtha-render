@@ -2,15 +2,21 @@
  "id": "char_casual_44",
  "version": 1,
  "name": {
-  "ar": "المستخدم العادي 44",
-  "en": "casual 44"
+  "ar": "ياسمين عوض",
+  "en": "Yasmine Awad"
  },
  "archetype": "casual",
  "status": "defined",
+ "profile": {
+  "age": 29,
+  "gender": "female",
+  "build": "رياضي البنية",
+  "wardrobe": "بلوزة زيتي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-casual-44",
+  "voice_id": "ar-EG-female-casual-44",
   "speed": 1.0
  },
  "look": {

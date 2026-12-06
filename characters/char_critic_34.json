@@ -2,15 +2,21 @@
  "id": "char_critic_34",
  "version": 1,
  "name": {
-  "ar": "الناقد 34",
-  "en": "critic 34"
+  "ar": "سيد حجازي",
+  "en": "Sayed Hegazy"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 53,
+  "gender": "male",
+  "build": "طويل ونحيف",
+  "wardrobe": "قميص كحلي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-34",
+  "voice_id": "ar-EG-male-critic-34",
   "speed": 1.0
  },
  "look": {

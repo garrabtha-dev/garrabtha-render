@@ -2,15 +2,21 @@
  "id": "char_casual_35",
  "version": 1,
  "name": {
-  "ar": "المستخدم العادي 35",
-  "en": "casual 35"
+  "ar": "هند فتحي",
+  "en": "Hend Fathy"
  },
  "archetype": "casual",
  "status": "defined",
+ "profile": {
+  "age": 20,
+  "gender": "female",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص بني فاتح وبنطلون أسود"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-casual-35",
+  "voice_id": "ar-EG-female-casual-35",
   "speed": 1.0
  },
  "look": {

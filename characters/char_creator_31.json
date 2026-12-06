@@ -2,15 +2,21 @@
  "id": "char_creator_31",
  "version": 1,
  "name": {
-  "ar": "صانع المحتوى 31",
-  "en": "creator 31"
+  "ar": "سلمى الطحاوي",
+  "en": "Salma Eltahawy"
  },
  "archetype": "creator",
  "status": "defined",
+ "profile": {
+  "age": 29,
+  "gender": "female",
+  "build": "رياضي البنية",
+  "wardrobe": "بلوزة وردية وجاكيت بيج"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-creator-31",
+  "voice_id": "ar-EG-female-creator-31",
   "speed": 1.0
  },
  "look": {

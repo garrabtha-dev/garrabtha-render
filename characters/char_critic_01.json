@@ -2,15 +2,21 @@
  "id": "char_critic_01",
  "version": 1,
  "name": {
-  "ar": "الناقد 1",
-  "en": "critic 1"
+  "ar": "هند خليل",
+  "en": "Hend Khalil"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 44,
+  "gender": "female",
+  "build": "نحيف",
+  "wardrobe": "بلوزة سوداء وتنورة كاروهات"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-01",
+  "voice_id": "ar-EG-female-critic-01",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_casual_15",
  "version": 1,
  "name": {
-  "ar": "المستخدم العادي 15",
-  "en": "casual 15"
+  "ar": "نهى حجازي",
+  "en": "Noha Hegazy"
  },
  "archetype": "casual",
  "status": "defined",
+ "profile": {
+  "age": 28,
+  "gender": "female",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "قميص بني فاتح وبنطلون أسود"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-casual-15",
+  "voice_id": "ar-EG-female-casual-15",
   "speed": 1.0
  },
  "look": {

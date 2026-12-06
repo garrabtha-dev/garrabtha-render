@@ -2,15 +2,21 @@
  "id": "char_creator_11",
  "version": 1,
  "name": {
-  "ar": "صانع المحتوى 11",
-  "en": "creator 11"
+  "ar": "علي سليمان",
+  "en": "Ali Soliman"
  },
  "archetype": "creator",
  "status": "defined",
+ "profile": {
+  "age": 27,
+  "gender": "male",
+  "build": "متوسط البنية",
+  "wardrobe": "تي شيرت أسود وجاكيت بومبر"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-creator-11",
+  "voice_id": "ar-EG-male-creator-11",
   "speed": 1.0
  },
  "look": {

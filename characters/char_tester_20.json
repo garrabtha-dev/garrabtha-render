@@ -2,15 +2,21 @@
  "id": "char_tester_20",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 20",
-  "en": "tester 20"
+  "ar": "غادة الحلواني",
+  "en": "Ghada Elhalawany"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 26,
+  "gender": "female",
+  "build": "رياضي البنية",
+  "wardrobe": "بلوزة زيتي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-20",
+  "voice_id": "ar-EG-female-tester-20",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_critic_32",
  "version": 1,
  "name": {
-  "ar": "الناقد 32",
-  "en": "critic 32"
+  "ar": "وفاء الشاذلي",
+  "en": "Wafaa Elshazly"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 43,
+  "gender": "female",
+  "build": "رياضي البنية",
+  "wardrobe": "بلوزة زيتي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-32",
+  "voice_id": "ar-EG-female-critic-32",
   "speed": 1.0
  },
  "look": {

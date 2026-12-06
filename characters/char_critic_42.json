@@ -2,15 +2,21 @@
  "id": "char_critic_42",
  "version": 1,
  "name": {
-  "ar": "الناقد 42",
-  "en": "critic 42"
+  "ar": "وليد حجازي",
+  "en": "Walid Hegazy"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 41,
+  "gender": "male",
+  "build": "متوسط البنية",
+  "wardrobe": "قميص كحلي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-42",
+  "voice_id": "ar-EG-male-critic-42",
   "speed": 1.0
  },
  "look": {

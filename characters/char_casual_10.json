@@ -2,15 +2,21 @@
  "id": "char_casual_10",
  "version": 1,
  "name": {
-  "ar": "المستخدم العادي 10",
-  "en": "casual 10"
+  "ar": "كريم سليمان",
+  "en": "Karim Soliman"
  },
  "archetype": "casual",
  "status": "defined",
+ "profile": {
+  "age": 27,
+  "gender": "male",
+  "build": "طويل ونحيف",
+  "wardrobe": "قميص كحلي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-casual-10",
+  "voice_id": "ar-EG-male-casual-10",
   "speed": 1.0
  },
  "look": {

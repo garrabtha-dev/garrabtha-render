@@ -2,15 +2,21 @@
  "id": "char_critic_25",
  "version": 1,
  "name": {
-  "ar": "الناقد 25",
-  "en": "critic 25"
+  "ar": "باسم خليل",
+  "en": "Bassem Khalil"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 34,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص أبيض وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-25",
+  "voice_id": "ar-EG-male-critic-25",
   "speed": 1.0
  },
  "look": {

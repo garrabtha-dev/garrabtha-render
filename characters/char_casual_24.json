@@ -2,15 +2,21 @@
  "id": "char_casual_24",
  "version": 1,
  "name": {
-  "ar": "المستخدم العادي 24",
-  "en": "casual 24"
+  "ar": "حسام منصور",
+  "en": "Hossam Mansour"
  },
  "archetype": "casual",
  "status": "defined",
+ "profile": {
+  "age": 25,
+  "gender": "male",
+  "build": "متوسط البنية",
+  "wardrobe": "هودي رمادي وبنطلون رياضي"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-casual-24",
+  "voice_id": "ar-EG-male-casual-24",
   "speed": 1.0
  },
  "look": {

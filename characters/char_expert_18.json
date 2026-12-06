@@ -2,15 +2,21 @@
  "id": "char_expert_18",
  "version": 1,
  "name": {
-  "ar": "الخبير 18",
-  "en": "expert 18"
+  "ar": "مريم عبد الله",
+  "en": "Mariam Abdullah"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 32,
+  "gender": "female",
+  "build": "متوسط البنية",
+  "wardrobe": "بلوزة بنفسجية وجاكيت خفيف"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-18",
+  "voice_id": "ar-EG-female-expert-18",
   "speed": 1.0
  },
  "look": {

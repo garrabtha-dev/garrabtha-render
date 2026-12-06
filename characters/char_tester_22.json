@@ -2,15 +2,21 @@
  "id": "char_tester_22",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 22",
-  "en": "tester 22"
+  "ar": "سلمى عوض",
+  "en": "Salma Awad"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 36,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة بنفسجية وجاكيت خفيف"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-22",
+  "voice_id": "ar-EG-female-tester-22",
   "speed": 1.0
  },
  "look": {

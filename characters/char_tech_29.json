@@ -2,15 +2,21 @@
  "id": "char_tech_29",
  "version": 1,
  "name": {
-  "ar": "المعلّق التقني 29",
-  "en": "tech 29"
+  "ar": "سيد عوض",
+  "en": "Sayed Awad"
  },
  "archetype": "tech",
  "status": "defined",
+ "profile": {
+  "age": 43,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "قميص أخضر زيتي وبنطلون أسود"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tech-29",
+  "voice_id": "ar-EG-male-tech-29",
   "speed": 1.0
  },
  "look": {

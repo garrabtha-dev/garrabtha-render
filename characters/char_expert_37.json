@@ -2,15 +2,21 @@
  "id": "char_expert_37",
  "version": 1,
  "name": {
-  "ar": "الخبير 37",
-  "en": "expert 37"
+  "ar": "منى شعبان",
+  "en": "Mona Shaaban"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 55,
+  "gender": "female",
+  "build": "نحيف",
+  "wardrobe": "بلوزة سوداء وتنورة كاروهات"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-37",
+  "voice_id": "ar-EG-female-expert-37",
   "speed": 1.0
  },
  "look": {

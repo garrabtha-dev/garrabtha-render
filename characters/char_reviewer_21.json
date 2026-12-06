@@ -2,15 +2,21 @@
  "id": "char_reviewer_21",
  "version": 1,
  "name": {
-  "ar": "المراجع 21",
-  "en": "reviewer 21"
+  "ar": "شيماء عبد الله",
+  "en": "Shaimaa Abdullah"
  },
  "archetype": "reviewer",
  "status": "defined",
+ "profile": {
+  "age": 37,
+  "gender": "female",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "جاكيت بيج وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-reviewer-21",
+  "voice_id": "ar-EG-female-reviewer-21",
   "speed": 1.0
  },
  "look": {

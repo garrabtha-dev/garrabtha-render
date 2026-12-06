@@ -2,15 +2,21 @@
  "id": "char_expert_36",
  "version": 1,
  "name": {
-  "ar": "الخبير 36",
-  "en": "expert 36"
+  "ar": "مصطفى الجندي",
+  "en": "Mostafa Elgindy"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 50,
+  "gender": "male",
+  "build": "متوسط البنية",
+  "wardrobe": "هودي رمادي وبنطلون رياضي"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-36",
+  "voice_id": "ar-EG-male-expert-36",
   "speed": 1.0
  },
  "look": {

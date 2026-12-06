@@ -2,12 +2,12 @@
  "id": "garrabtha_narrator",
  "version": 1,
  "name": {
-  "ar": "الراوي",
-  "en": "Narrator"
+  "ar": "مينا قنديل"
  },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
+  "voice_id": "ar-EG-male-reviewer-00",
   "speed": 1.0
  },
  "look": {
@@ -19,5 +19,11 @@
  },
  "default": true,
  "archetype": "reviewer",
- "status": "rendered"
+ "status": "rendered",
+ "profile": {
+  "age": 32,
+  "gender": "male",
+  "build": "متوسط البنية",
+  "wardrobe": "قميص كحلي وبنطلون بيج"
+ }
 }

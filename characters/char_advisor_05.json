@@ -2,15 +2,21 @@
  "id": "char_advisor_05",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 5",
-  "en": "advisor 5"
+  "ar": "باسم سليمان",
+  "en": "Bassem Soliman"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 39,
+  "gender": "male",
+  "build": "متوسط البنية",
+  "wardrobe": "بولو أسود وبنطلون رمادي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-05",
+  "voice_id": "ar-EG-male-advisor-05",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_expert_29",
  "version": 1,
  "name": {
-  "ar": "الخبير 29",
-  "en": "expert 29"
+  "ar": "إبراهيم شعبان",
+  "en": "Ibrahim Shaaban"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 39,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص أبيض وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-29",
+  "voice_id": "ar-EG-male-expert-29",
   "speed": 1.0
  },
  "look": {

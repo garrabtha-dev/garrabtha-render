@@ -2,15 +2,21 @@
  "id": "char_casual_46",
  "version": 1,
  "name": {
-  "ar": "المستخدم العادي 46",
-  "en": "casual 46"
+  "ar": "رانيا خليل",
+  "en": "Rania Khalil"
  },
  "archetype": "casual",
  "status": "defined",
+ "profile": {
+  "age": 27,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة بنفسجية وجاكيت خفيف"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-casual-46",
+  "voice_id": "ar-EG-female-casual-46",
   "speed": 1.0
  },
  "look": {

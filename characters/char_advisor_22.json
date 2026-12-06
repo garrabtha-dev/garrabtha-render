@@ -2,15 +2,21 @@
  "id": "char_advisor_22",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 22",
-  "en": "advisor 22"
+  "ar": "كريم زكي",
+  "en": "Karim Zaki"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 32,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "تي شيرت رمادي وجاكيت جينز"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-22",
+  "voice_id": "ar-EG-male-advisor-22",
   "speed": 1.0
  },
  "look": {

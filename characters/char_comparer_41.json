@@ -2,15 +2,21 @@
  "id": "char_comparer_41",
  "version": 1,
  "name": {
-  "ar": "المقارن 41",
-  "en": "comparer 41"
+  "ar": "نادر فتحي",
+  "en": "Nader Fathy"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 30,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "جاكيت كحلي وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-41",
+  "voice_id": "ar-EG-male-comparer-41",
   "speed": 1.0
  },
  "look": {

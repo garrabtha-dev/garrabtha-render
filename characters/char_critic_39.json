@@ -2,15 +2,21 @@
  "id": "char_critic_39",
  "version": 1,
  "name": {
-  "ar": "الناقد 39",
-  "en": "critic 39"
+  "ar": "دينا عوض",
+  "en": "Dina Awad"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 52,
+  "gender": "female",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "قميص بني فاتح وبنطلون أسود"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-39",
+  "voice_id": "ar-EG-female-critic-39",
   "speed": 1.0
  },
  "look": {

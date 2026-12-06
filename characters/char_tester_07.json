@@ -2,15 +2,21 @@
  "id": "char_tester_07",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 7",
-  "en": "tester 7"
+  "ar": "شريف حجازي",
+  "en": "Sherif Hegazy"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 29,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص كاروهات وبنطلون شينو"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-07",
+  "voice_id": "ar-EG-male-tester-07",
   "speed": 1.0
  },
  "look": {

@@ -271,16 +271,91 @@ def build_reaction_template(cat, angle):
     }
 
 
-def build_character(arch, n):
+
+# --- real Egyptian names, so no character is called "المراجع 3" ---
+MALE_FIRST = [
+    ("محمود", "Mahmoud"), ("سيد", "Sayed"), ("كريم", "Karim"), ("أحمد", "Ahmed"),
+    ("مصطفى", "Mostafa"), ("عمرو", "Amr"), ("شريف", "Sherif"), ("طارق", "Tarek"),
+    ("هشام", "Hesham"), ("وليد", "Walid"), ("رامي", "Ramy"), ("أيمن", "Ayman"),
+    ("خالد", "Khaled"), ("إسلام", "Islam"), ("ياسر", "Yasser"), ("مينا", "Mina"),
+    ("زياد", "Ziad"), ("حسام", "Hossam"), ("نادر", "Nader"), ("عصام", "Essam"),
+    ("مروان", "Marawan"), ("أمير", "Amir"), ("باسم", "Bassem"), ("فادي", "Fady"),
+    ("محمد", "Mohamed"), ("علي", "Ali"), ("حسن", "Hassan"), ("إبراهيم", "Ibrahim"),
+    ("يوسف", "Youssef"), ("عمر", "Omar"), ("سيف", "Seif"), ("أنس", "Anas"),
+]
+FEMALE_FIRST = [
+    ("هالة", "Hala"), ("نيرة", "Naira"), ("سارة", "Sara"), ("منى", "Mona"),
+    ("دينا", "Dina"), ("ياسمين", "Yasmine"), ("نهى", "Noha"), ("رانيا", "Rania"),
+    ("مي", "Mai"), ("هبة", "Heba"), ("شيماء", "Shaimaa"), ("آية", "Aya"),
+    ("نور", "Nour"), ("سلمى", "Salma"), ("مريم", "Mariam"), ("فاطمة", "Fatma"),
+    ("عايدة", "Aida"), ("سماح", "Samah"), ("إيمان", "Eman"), ("غادة", "Ghada"),
+    ("ريم", "Reem"), ("لبنى", "Lobna"), ("أميرة", "Amira"), ("بسنت", "Basant"),
+    ("جيهان", "Gehan"), ("صفاء", "Safaa"), ("هند", "Hend"), ("وفاء", "Wafaa"),
+]
+SURNAMES = [
+    ("عبد الرحمن", "Abdelrahman"), ("السيد", "Elsayed"), ("فتحي", "Fathy"), ("شعبان", "Shaaban"),
+    ("الشرقاوي", "Elsharkawy"), ("منصور", "Mansour"), ("عبد الله", "Abdullah"), ("زكي", "Zaki"),
+    ("الشاذلي", "Elshazly"), ("رمضان", "Ramadan"), ("سليمان", "Soliman"), ("عبد العزيز", "Abdelaziz"),
+    ("الجندي", "Elgindy"), ("مرسي", "Morsi"), ("حجازي", "Hegazy"), ("سالم", "Salem"),
+    ("النجار", "Elngar"), ("عوض", "Awad"), ("بدر", "Badr"), ("الحلواني", "Elhalawany"),
+    ("قنديل", "Kandil"), ("شلبي", "Shalaby"), ("الطحاوي", "Eltahawy"), ("خليل", "Khalil"),
+]
+BUILDS = ["متوسط البنية", "نحيف", "رياضي البنية", "ممتلئ قليلاً", "طويل ونحيف", "قصير وقوي البنية"]
+WARDROBE_MALE = [
+    "قميص كحلي وبنطلون بيج", "تي شيرت رمادي وجاكيت جينز", "قميص أبيض مفتوح وبنطلون أسود",
+    "قميص كاروهات وبنطلون شينو", "تي شيرت أسود وجاكيت بومبر", "قميص بيج وبنطلون بني",
+    "هودي رمادي وبنطلون رياضي", "قميص أخضر زيتي وبنطلون أسود", "جاكيت جلد بني وتي شيرت أبيض",
+    "قميص أبيض وبنطلون كحلي", "بولو أسود وبنطلون رمادي", "جاكيت كحلي وتي شيرت أبيض",
+]
+WARDROBE_FEMALE = [
+    "بلوزة بنفسجية وجاكيت خفيف", "بلوزة بيضاء وتنورة زيتي", "بلوزة كحلي وبنطلون أبيض",
+    "قميص بني فاتح وبنطلون أسود", "بلوزة وردية وجاكيت بيج", "تي شيرت أبيض وتنورة جينز",
+    "بلوزة زيتي وبنطلون بيج", "جاكيت كحلي وبلوزة بيضاء", "قميص مخطط وبنطلون رمادي",
+    "بلوزة سوداء وتنورة كاروهات", "بلوزة سماوي وبنطلون كحلي", "جاكيت بيج وتي شيرت أبيض",
+]
+AGE_RANGE = {
+    "reviewer": (26, 42), "expert": (32, 55), "blunt": (28, 48), "casual": (19, 30),
+    "comparer": (25, 40), "tester": (22, 38), "tech": (27, 45), "advisor": (30, 52),
+    "creator": (21, 34), "critic": (33, 58),
+}
+
+
+def pick_name(n, used):
+    """Deterministic, unique person name for index n."""
+    firsts = MALE_FIRST + FEMALE_FIRST
+    for k in range(len(firsts) * len(SURNAMES)):
+        i = (n * 7 + k) % len(firsts)
+        j = (n * 3 + k // len(firsts) + k) % len(SURNAMES)
+        first, first_en = firsts[i]
+        last, last_en = SURNAMES[j]
+        full = "%s %s" % (first, last)
+        if full not in used:
+            used.add(full)
+            gender = "male" if i < len(MALE_FIRST) else "female"
+            return {"ar": full, "en": "%s %s" % (first_en, last_en)}, gender
+    raise SystemExit("ran out of unique names")
+
+
+def build_character(arch, n, used):
     aid, aar = arch
+    name, gender = pick_name(sum(ord(ch) for ch in aid) + n * 13, used)
+    lo, hi = AGE_RANGE.get(aid, (24, 45))
+    age = lo + ((n * 5 + len(aid)) % (hi - lo + 1))
     return {
         "id": "char_%s_%02d" % (aid, n),
         "version": 1,
-        "name": {"ar": "%s %d" % (aar, n), "en": "%s %d" % (aid, n)},
+        "name": name,
         "archetype": aid,
         "status": "defined",
+        "profile": {
+            "age": age,
+            "gender": gender,
+            "build": BUILDS[(n + len(aid)) % len(BUILDS)],
+            "wardrobe": (WARDROBE_MALE if gender == "male" else WARDROBE_FEMALE)[
+                (n * 3 + len(aid)) % len(WARDROBE_MALE)],
+        },
         "voice": {"kind": "tts" if n % 2 else "recorded", "lang": "ar-EG",
-                  "voice_id": "ar-EG-%s-%02d" % (aid, n), "speed": 1.0},
+                  "voice_id": "ar-EG-%s-%s-%02d" % (gender, aid, n), "speed": 1.0},
         "look": {"avatar": PLACEHOLDER},
         "persona": {"tone": TONES[n % len(TONES)], "banned_phrases": []},
         "default": False,
@@ -302,7 +377,8 @@ def main():
             templates += [build_template(c, a) for a in ANGLES]
     templates += [build_reaction_template(c, a) for c in CATEGORIES if c[0] != "dialogue"
                   for a in REACTION_ANGLES]
-    characters = [build_character(a, n) for a in ARCHETYPES
+    used = set()
+    characters = [build_character(a, n, used) for a in ARCHETYPES
                   for n in range(1, args.characters_per_archetype + 1)]
 
     rendered = sum(1 for t in templates if t["status"] == "rendered")

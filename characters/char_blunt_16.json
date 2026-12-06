@@ -2,15 +2,21 @@
  "id": "char_blunt_16",
  "version": 1,
  "name": {
-  "ar": "الصريح 16",
-  "en": "blunt 16"
+  "ar": "مروان النجار",
+  "en": "Marawan Elngar"
  },
  "archetype": "blunt",
  "status": "defined",
+ "profile": {
+  "age": 29,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "قميص بيج وبنطلون بني"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-blunt-16",
+  "voice_id": "ar-EG-male-blunt-16",
   "speed": 1.0
  },
  "look": {

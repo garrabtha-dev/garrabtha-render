@@ -2,15 +2,21 @@
  "id": "char_advisor_15",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 15",
-  "en": "advisor 15"
+  "ar": "علي الطحاوي",
+  "en": "Ali Eltahawy"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 43,
+  "gender": "male",
+  "build": "طويل ونحيف",
+  "wardrobe": "تي شيرت أسود وجاكيت بومبر"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-15",
+  "voice_id": "ar-EG-male-advisor-15",
   "speed": 1.0
  },
  "look": {

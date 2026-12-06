@@ -2,15 +2,21 @@
  "id": "char_tester_23",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 23",
-  "en": "tester 23"
+  "ar": "زياد الشاذلي",
+  "en": "Ziad Elshazly"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 24,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص كاروهات وبنطلون شينو"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-23",
+  "voice_id": "ar-EG-male-tester-23",
   "speed": 1.0
  },
  "look": {

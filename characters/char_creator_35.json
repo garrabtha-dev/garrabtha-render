@@ -2,15 +2,21 @@
  "id": "char_creator_35",
  "version": 1,
  "name": {
-  "ar": "صانع المحتوى 35",
-  "en": "creator 35"
+  "ar": "سماح سليمان",
+  "en": "Samah Soliman"
  },
  "archetype": "creator",
  "status": "defined",
+ "profile": {
+  "age": 21,
+  "gender": "female",
+  "build": "متوسط البنية",
+  "wardrobe": "بلوزة وردية وجاكيت بيج"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-creator-35",
+  "voice_id": "ar-EG-female-creator-35",
   "speed": 1.0
  },
  "look": {

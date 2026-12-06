@@ -2,15 +2,21 @@
  "id": "char_critic_02",
  "version": 1,
  "name": {
-  "ar": "الناقد 2",
-  "en": "critic 2"
+  "ar": "عمر حجازي",
+  "en": "Omar Hegazy"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 49,
+  "gender": "male",
+  "build": "رياضي البنية",
+  "wardrobe": "قميص كحلي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-02",
+  "voice_id": "ar-EG-male-critic-02",
   "speed": 1.0
  },
  "look": {

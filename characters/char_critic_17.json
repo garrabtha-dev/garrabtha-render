@@ -2,15 +2,21 @@
  "id": "char_critic_17",
  "version": 1,
  "name": {
-  "ar": "الناقد 17",
-  "en": "critic 17"
+  "ar": "إسلام الطحاوي",
+  "en": "Islam Eltahawy"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 46,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص أبيض وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-17",
+  "voice_id": "ar-EG-male-critic-17",
   "speed": 1.0
  },
  "look": {

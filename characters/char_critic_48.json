@@ -2,15 +2,21 @@
  "id": "char_critic_48",
  "version": 1,
  "name": {
-  "ar": "الناقد 48",
-  "en": "critic 48"
+  "ar": "مينا الشاذلي",
+  "en": "Mina Elshazly"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 45,
+  "gender": "male",
+  "build": "متوسط البنية",
+  "wardrobe": "هودي رمادي وبنطلون رياضي"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-48",
+  "voice_id": "ar-EG-male-critic-48",
   "speed": 1.0
  },
  "look": {

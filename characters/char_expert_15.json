@@ -2,15 +2,21 @@
  "id": "char_expert_15",
  "version": 1,
  "name": {
-  "ar": "الخبير 15",
-  "en": "expert 15"
+  "ar": "إسلام رمضان",
+  "en": "Islam Ramadan"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 41,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "قميص كاروهات وبنطلون شينو"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-15",
+  "voice_id": "ar-EG-male-expert-15",
   "speed": 1.0
  },
  "look": {

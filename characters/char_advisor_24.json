@@ -2,15 +2,21 @@
  "id": "char_advisor_24",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 24",
-  "en": "advisor 24"
+  "ar": "مصطفى مرسي",
+  "en": "Mostafa Morsi"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 42,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص أخضر زيتي وبنطلون أسود"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-24",
+  "voice_id": "ar-EG-male-advisor-24",
   "speed": 1.0
  },
  "look": {

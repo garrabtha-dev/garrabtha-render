@@ -2,15 +2,21 @@
  "id": "char_advisor_11",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 11",
-  "en": "advisor 11"
+  "ar": "جيهان الشاذلي",
+  "en": "Gehan Elshazly"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 46,
+  "gender": "female",
+  "build": "متوسط البنية",
+  "wardrobe": "بلوزة وردية وجاكيت بيج"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-11",
+  "voice_id": "ar-EG-female-advisor-11",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_advisor_36",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 36",
-  "en": "advisor 36"
+  "ar": "زياد السيد",
+  "en": "Ziad Elsayed"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 33,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص أخضر زيتي وبنطلون أسود"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-36",
+  "voice_id": "ar-EG-male-advisor-36",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_comparer_31",
  "version": 1,
  "name": {
-  "ar": "المقارن 31",
-  "en": "comparer 31"
+  "ar": "طارق الحلواني",
+  "en": "Tarek Elhalawany"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 28,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "قميص بيج وبنطلون بني"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-31",
+  "voice_id": "ar-EG-male-comparer-31",
   "speed": 1.0
  },
  "look": {

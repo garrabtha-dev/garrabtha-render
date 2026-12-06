@@ -2,15 +2,21 @@
  "id": "char_tech_50",
  "version": 1,
  "name": {
-  "ar": "المعلّق التقني 50",
-  "en": "tech 50"
+  "ar": "مصطفى الشاذلي",
+  "en": "Mostafa Elshazly"
  },
  "archetype": "tech",
  "status": "defined",
+ "profile": {
+  "age": 34,
+  "gender": "male",
+  "build": "متوسط البنية",
+  "wardrobe": "بولو أسود وبنطلون رمادي"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tech-50",
+  "voice_id": "ar-EG-male-tech-50",
   "speed": 1.0
  },
  "look": {

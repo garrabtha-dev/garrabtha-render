@@ -2,15 +2,21 @@
  "id": "char_creator_07",
  "version": 1,
  "name": {
-  "ar": "صانع المحتوى 7",
-  "en": "creator 7"
+  "ar": "أمير الطحاوي",
+  "en": "Amir Eltahawy"
  },
  "archetype": "creator",
  "status": "defined",
+ "profile": {
+  "age": 21,
+  "gender": "male",
+  "build": "رياضي البنية",
+  "wardrobe": "تي شيرت أسود وجاكيت بومبر"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-creator-07",
+  "voice_id": "ar-EG-male-creator-07",
   "speed": 1.0
  },
  "look": {

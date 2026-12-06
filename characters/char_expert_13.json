@@ -2,15 +2,21 @@
  "id": "char_expert_13",
  "version": 1,
  "name": {
-  "ar": "الخبير 13",
-  "en": "expert 13"
+  "ar": "أيمن شعبان",
+  "en": "Ayman Shaaban"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 55,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص أبيض وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-13",
+  "voice_id": "ar-EG-male-expert-13",
   "speed": 1.0
  },
  "look": {

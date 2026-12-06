@@ -2,15 +2,21 @@
  "id": "char_blunt_19",
  "version": 1,
  "name": {
-  "ar": "الصريح 19",
-  "en": "blunt 19"
+  "ar": "لبنى مرسي",
+  "en": "Lobna Morsi"
  },
  "archetype": "blunt",
  "status": "defined",
+ "profile": {
+  "age": 44,
+  "gender": "female",
+  "build": "متوسط البنية",
+  "wardrobe": "بلوزة كحلي وبنطلون أبيض"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-blunt-19",
+  "voice_id": "ar-EG-female-blunt-19",
   "speed": 1.0
  },
  "look": {

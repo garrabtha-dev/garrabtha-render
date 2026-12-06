@@ -2,15 +2,21 @@
  "id": "char_casual_16",
  "version": 1,
  "name": {
-  "ar": "المستخدم العادي 16",
-  "en": "casual 16"
+  "ar": "وليد منصور",
+  "en": "Walid Mansour"
  },
  "archetype": "casual",
  "status": "defined",
+ "profile": {
+  "age": 21,
+  "gender": "male",
+  "build": "طويل ونحيف",
+  "wardrobe": "هودي رمادي وبنطلون رياضي"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-casual-16",
+  "voice_id": "ar-EG-male-casual-16",
   "speed": 1.0
  },
  "look": {

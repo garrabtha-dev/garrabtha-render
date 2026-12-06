@@ -2,15 +2,21 @@
  "id": "char_tech_10",
  "version": 1,
  "name": {
-  "ar": "المعلّق التقني 10",
-  "en": "tech 10"
+  "ar": "أمير منصور",
+  "en": "Amir Mansour"
  },
  "archetype": "tech",
  "status": "defined",
+ "profile": {
+  "age": 43,
+  "gender": "male",
+  "build": "رياضي البنية",
+  "wardrobe": "بولو أسود وبنطلون رمادي"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tech-10",
+  "voice_id": "ar-EG-male-tech-10",
   "speed": 1.0
  },
  "look": {

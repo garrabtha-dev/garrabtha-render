@@ -2,15 +2,21 @@
  "id": "char_critic_12",
  "version": 1,
  "name": {
-  "ar": "الناقد 12",
-  "en": "critic 12"
+  "ar": "نهى الحلواني",
+  "en": "Noha Elhalawany"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 47,
+  "gender": "female",
+  "build": "متوسط البنية",
+  "wardrobe": "بلوزة زيتي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-12",
+  "voice_id": "ar-EG-female-critic-12",
   "speed": 1.0
  },
  "look": {

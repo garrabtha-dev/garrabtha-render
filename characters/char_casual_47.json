@@ -2,15 +2,21 @@
  "id": "char_casual_47",
  "version": 1,
  "name": {
-  "ar": "المستخدم العادي 47",
-  "en": "casual 47"
+  "ar": "رامي حجازي",
+  "en": "Ramy Hegazy"
  },
  "archetype": "casual",
  "status": "defined",
+ "profile": {
+  "age": 20,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص كاروهات وبنطلون شينو"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-casual-47",
+  "voice_id": "ar-EG-male-casual-47",
   "speed": 1.0
  },
  "look": {

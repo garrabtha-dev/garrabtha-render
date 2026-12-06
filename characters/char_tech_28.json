@@ -2,15 +2,21 @@
  "id": "char_tech_28",
  "version": 1,
  "name": {
-  "ar": "المعلّق التقني 28",
-  "en": "tech 28"
+  "ar": "عمر السيد",
+  "en": "Omar Elsayed"
  },
  "archetype": "tech",
  "status": "defined",
+ "profile": {
+  "age": 38,
+  "gender": "male",
+  "build": "رياضي البنية",
+  "wardrobe": "تي شيرت أسود وجاكيت بومبر"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tech-28",
+  "voice_id": "ar-EG-male-tech-28",
   "speed": 1.0
  },
  "look": {

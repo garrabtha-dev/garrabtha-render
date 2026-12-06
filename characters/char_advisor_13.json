@@ -2,15 +2,21 @@
  "id": "char_advisor_13",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 13",
-  "en": "advisor 13"
+  "ar": "فادي النجار",
+  "en": "Fady Elngar"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 33,
+  "gender": "male",
+  "build": "رياضي البنية",
+  "wardrobe": "بولو أسود وبنطلون رمادي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-13",
+  "voice_id": "ar-EG-male-advisor-13",
   "speed": 1.0
  },
  "look": {

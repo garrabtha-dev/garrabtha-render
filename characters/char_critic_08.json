@@ -2,15 +2,21 @@
  "id": "char_critic_08",
  "version": 1,
  "name": {
-  "ar": "الناقد 8",
-  "en": "critic 8"
+  "ar": "سارة زكي",
+  "en": "Sara Zaki"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 53,
+  "gender": "female",
+  "build": "رياضي البنية",
+  "wardrobe": "بلوزة زيتي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-08",
+  "voice_id": "ar-EG-female-critic-08",
   "speed": 1.0
  },
  "look": {

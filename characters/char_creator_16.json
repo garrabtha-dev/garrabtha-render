@@ -2,15 +2,21 @@
  "id": "char_creator_16",
  "version": 1,
  "name": {
-  "ar": "صانع المحتوى 16",
-  "en": "creator 16"
+  "ar": "محمود مرسي",
+  "en": "Mahmoud Morsi"
  },
  "archetype": "creator",
  "status": "defined",
+ "profile": {
+  "age": 24,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص أخضر زيتي وبنطلون أسود"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-creator-16",
+  "voice_id": "ar-EG-male-creator-16",
   "speed": 1.0
  },
  "look": {

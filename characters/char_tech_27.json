@@ -2,15 +2,21 @@
  "id": "char_tech_27",
  "version": 1,
  "name": {
-  "ar": "المعلّق التقني 27",
-  "en": "tech 27"
+  "ar": "هند سليمان",
+  "en": "Hend Soliman"
  },
  "archetype": "tech",
  "status": "defined",
+ "profile": {
+  "age": 33,
+  "gender": "female",
+  "build": "نحيف",
+  "wardrobe": "بلوزة بيضاء وتنورة زيتي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tech-27",
+  "voice_id": "ar-EG-female-tech-27",
   "speed": 1.0
  },
  "look": {

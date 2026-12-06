@@ -2,15 +2,21 @@
  "id": "char_expert_10",
  "version": 1,
  "name": {
-  "ar": "الخبير 10",
-  "en": "expert 10"
+  "ar": "نهى عبد الله",
+  "en": "Noha Abdullah"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 40,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة بنفسجية وجاكيت خفيف"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-10",
+  "voice_id": "ar-EG-female-expert-10",
   "speed": 1.0
  },
  "look": {

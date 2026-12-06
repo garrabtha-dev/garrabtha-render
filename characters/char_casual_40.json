@@ -2,15 +2,21 @@
  "id": "char_casual_40",
  "version": 1,
  "name": {
-  "ar": "المستخدم العادي 40",
-  "en": "casual 40"
+  "ar": "نيرة منصور",
+  "en": "Naira Mansour"
  },
  "archetype": "casual",
  "status": "defined",
+ "profile": {
+  "age": 21,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة زيتي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-casual-40",
+  "voice_id": "ar-EG-female-casual-40",
   "speed": 1.0
  },
  "look": {

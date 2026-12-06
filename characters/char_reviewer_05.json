@@ -2,15 +2,21 @@
  "id": "char_reviewer_05",
  "version": 1,
  "name": {
-  "ar": "المراجع 5",
-  "en": "reviewer 5"
+  "ar": "حسن عبد الله",
+  "en": "Hassan Abdullah"
  },
  "archetype": "reviewer",
  "status": "defined",
+ "profile": {
+  "age": 42,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "جاكيت كحلي وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-reviewer-05",
+  "voice_id": "ar-EG-male-reviewer-05",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_comparer_49",
  "version": 1,
  "name": {
-  "ar": "المقارن 49",
-  "en": "comparer 49"
+  "ar": "عصام الحلواني",
+  "en": "Essam Elhalawany"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 38,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "جاكيت كحلي وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-49",
+  "voice_id": "ar-EG-male-comparer-49",
   "speed": 1.0
  },
  "look": {

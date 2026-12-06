@@ -2,15 +2,21 @@
  "id": "char_comparer_10",
  "version": 1,
  "name": {
-  "ar": "المقارن 10",
-  "en": "comparer 10"
+  "ar": "إسلام مرسي",
+  "en": "Islam Morsi"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 35,
+  "gender": "male",
+  "build": "متوسط البنية",
+  "wardrobe": "قميص أبيض مفتوح وبنطلون أسود"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-10",
+  "voice_id": "ar-EG-male-comparer-10",
   "speed": 1.0
  },
  "look": {

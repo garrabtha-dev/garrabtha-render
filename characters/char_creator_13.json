@@ -2,15 +2,21 @@
  "id": "char_creator_13",
  "version": 1,
  "name": {
-  "ar": "صانع المحتوى 13",
-  "en": "creator 13"
+  "ar": "إبراهيم النجار",
+  "en": "Ibrahim Elngar"
  },
  "archetype": "creator",
  "status": "defined",
+ "profile": {
+  "age": 23,
+  "gender": "male",
+  "build": "رياضي البنية",
+  "wardrobe": "بولو أسود وبنطلون رمادي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-creator-13",
+  "voice_id": "ar-EG-male-creator-13",
   "speed": 1.0
  },
  "look": {

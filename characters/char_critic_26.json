@@ -2,15 +2,21 @@
  "id": "char_critic_26",
  "version": 1,
  "name": {
-  "ar": "الناقد 26",
-  "en": "critic 26"
+  "ar": "لبنى حجازي",
+  "en": "Lobna Hegazy"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 39,
+  "gender": "female",
+  "build": "رياضي البنية",
+  "wardrobe": "بلوزة بنفسجية وجاكيت خفيف"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-26",
+  "voice_id": "ar-EG-female-critic-26",
   "speed": 1.0
  },
  "look": {

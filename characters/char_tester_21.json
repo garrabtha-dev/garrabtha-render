@@ -2,15 +2,21 @@
  "id": "char_tester_21",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 21",
-  "en": "tester 21"
+  "ar": "ياسر فتحي",
+  "en": "Yasser Fathy"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 31,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "قميص أبيض وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-21",
+  "voice_id": "ar-EG-male-tester-21",
   "speed": 1.0
  },
  "look": {

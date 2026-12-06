@@ -2,15 +2,21 @@
  "id": "char_creator_24",
  "version": 1,
  "name": {
-  "ar": "صانع المحتوى 24",
-  "en": "creator 24"
+  "ar": "هشام مرسي",
+  "en": "Hesham Morsi"
  },
  "archetype": "creator",
  "status": "defined",
+ "profile": {
+  "age": 22,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص أخضر زيتي وبنطلون أسود"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-creator-24",
+  "voice_id": "ar-EG-male-creator-24",
   "speed": 1.0
  },
  "look": {

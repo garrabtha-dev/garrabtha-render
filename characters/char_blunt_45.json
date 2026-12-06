@@ -2,15 +2,21 @@
  "id": "char_blunt_45",
  "version": 1,
  "name": {
-  "ar": "الصريح 45",
-  "en": "blunt 45"
+  "ar": "نادر بدر",
+  "en": "Nader Badr"
  },
  "archetype": "blunt",
  "status": "defined",
+ "profile": {
+  "age": 48,
+  "gender": "male",
+  "build": "رياضي البنية",
+  "wardrobe": "جاكيت جلد بني وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-blunt-45",
+  "voice_id": "ar-EG-male-blunt-45",
   "speed": 1.0
  },
  "look": {

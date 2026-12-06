@@ -2,15 +2,21 @@
  "id": "char_comparer_24",
  "version": 1,
  "name": {
-  "ar": "المقارن 24",
-  "en": "comparer 24"
+  "ar": "يوسف الشاذلي",
+  "en": "Youssef Elshazly"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 25,
+  "gender": "male",
+  "build": "رياضي البنية",
+  "wardrobe": "جاكيت جلد بني وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-24",
+  "voice_id": "ar-EG-male-comparer-24",
   "speed": 1.0
  },
  "look": {

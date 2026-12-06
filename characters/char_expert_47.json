@@ -2,15 +2,21 @@
  "id": "char_expert_47",
  "version": 1,
  "name": {
-  "ar": "الخبير 47",
-  "en": "expert 47"
+  "ar": "سلمى رمضان",
+  "en": "Salma Ramadan"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 33,
+  "gender": "female",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص بني فاتح وبنطلون أسود"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-47",
+  "voice_id": "ar-EG-female-expert-47",
   "speed": 1.0
  },
  "look": {

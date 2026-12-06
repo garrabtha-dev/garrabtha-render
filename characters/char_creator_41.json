@@ -2,15 +2,21 @@
  "id": "char_creator_41",
  "version": 1,
  "name": {
-  "ar": "صانع المحتوى 41",
-  "en": "creator 41"
+  "ar": "بسنت الشرقاوي",
+  "en": "Basant Elsharkawy"
  },
  "archetype": "creator",
  "status": "defined",
+ "profile": {
+  "age": 23,
+  "gender": "female",
+  "build": "متوسط البنية",
+  "wardrobe": "بلوزة سماوي وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-creator-41",
+  "voice_id": "ar-EG-female-creator-41",
   "speed": 1.0
  },
  "look": {

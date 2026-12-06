@@ -2,15 +2,21 @@
  "id": "char_blunt_24",
  "version": 1,
  "name": {
-  "ar": "الصريح 24",
-  "en": "blunt 24"
+  "ar": "يوسف النجار",
+  "en": "Youssef Elngar"
  },
  "archetype": "blunt",
  "status": "defined",
+ "profile": {
+  "age": 48,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص بيج وبنطلون بني"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-blunt-24",
+  "voice_id": "ar-EG-male-blunt-24",
   "speed": 1.0
  },
  "look": {

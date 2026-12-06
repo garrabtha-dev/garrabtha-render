@@ -2,15 +2,21 @@
  "id": "char_expert_02",
  "version": 1,
  "name": {
-  "ar": "الخبير 2",
-  "en": "expert 2"
+  "ar": "سيف عبد الله",
+  "en": "Seif Abdullah"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 48,
+  "gender": "male",
+  "build": "رياضي البنية",
+  "wardrobe": "قميص كحلي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-02",
+  "voice_id": "ar-EG-male-expert-02",
   "speed": 1.0
  },
  "look": {

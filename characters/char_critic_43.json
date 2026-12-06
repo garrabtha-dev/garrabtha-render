@@ -2,15 +2,21 @@
  "id": "char_critic_43",
  "version": 1,
  "name": {
-  "ar": "الناقد 43",
-  "en": "critic 43"
+  "ar": "مي منصور",
+  "en": "Mai Mansour"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 46,
+  "gender": "female",
+  "build": "نحيف",
+  "wardrobe": "قميص بني فاتح وبنطلون أسود"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-43",
+  "voice_id": "ar-EG-female-critic-43",
   "speed": 1.0
  },
  "look": {

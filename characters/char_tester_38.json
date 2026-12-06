@@ -2,15 +2,21 @@
  "id": "char_tester_38",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 38",
-  "en": "tester 38"
+  "ar": "محمود النجار",
+  "en": "Mahmoud Elngar"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 31,
+  "gender": "male",
+  "build": "رياضي البنية",
+  "wardrobe": "قميص كحلي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-38",
+  "voice_id": "ar-EG-male-tester-38",
   "speed": 1.0
  },
  "look": {

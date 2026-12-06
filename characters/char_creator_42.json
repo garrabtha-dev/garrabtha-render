@@ -2,15 +2,21 @@
  "id": "char_creator_42",
  "version": 1,
  "name": {
-  "ar": "صانع المحتوى 42",
-  "en": "creator 42"
+  "ar": "حسن الحلواني",
+  "en": "Hassan Elhalawany"
  },
  "archetype": "creator",
  "status": "defined",
+ "profile": {
+  "age": 28,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "تي شيرت رمادي وجاكيت جينز"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-creator-42",
+  "voice_id": "ar-EG-male-creator-42",
   "speed": 1.0
  },
  "look": {

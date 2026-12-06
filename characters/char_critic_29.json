@@ -2,15 +2,21 @@
  "id": "char_critic_29",
  "version": 1,
  "name": {
-  "ar": "الناقد 29",
-  "en": "critic 29"
+  "ar": "حسن عبد العزيز",
+  "en": "Hassan Abdelaziz"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 54,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص أبيض وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-29",
+  "voice_id": "ar-EG-male-critic-29",
   "speed": 1.0
  },
  "look": {

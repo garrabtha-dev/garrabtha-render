@@ -2,15 +2,21 @@
  "id": "char_advisor_40",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 40",
-  "en": "advisor 40"
+  "ar": "مروان مرسي",
+  "en": "Marawan Morsi"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 30,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص أخضر زيتي وبنطلون أسود"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-40",
+  "voice_id": "ar-EG-male-advisor-40",
   "speed": 1.0
  },
  "look": {

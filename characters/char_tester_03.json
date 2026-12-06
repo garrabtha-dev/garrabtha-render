@@ -2,15 +2,21 @@
  "id": "char_tester_03",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 3",
-  "en": "tester 3"
+  "ar": "سيد السيد",
+  "en": "Sayed Elsayed"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 26,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "قميص كاروهات وبنطلون شينو"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-03",
+  "voice_id": "ar-EG-male-tester-03",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_critic_35",
  "version": 1,
  "name": {
-  "ar": "الناقد 35",
-  "en": "critic 35"
+  "ar": "هالة منصور",
+  "en": "Hala Mansour"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 58,
+  "gender": "female",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص بني فاتح وبنطلون أسود"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-35",
+  "voice_id": "ar-EG-female-critic-35",
   "speed": 1.0
  },
  "look": {

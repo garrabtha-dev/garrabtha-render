@@ -2,15 +2,21 @@
  "id": "char_expert_27",
  "version": 1,
  "name": {
-  "ar": "الخبير 27",
-  "en": "expert 27"
+  "ar": "علي شلبي",
+  "en": "Ali Shalaby"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 53,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "قميص كاروهات وبنطلون شينو"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-27",
+  "voice_id": "ar-EG-male-expert-27",
   "speed": 1.0
  },
  "look": {

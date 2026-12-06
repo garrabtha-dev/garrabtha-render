@@ -2,15 +2,21 @@
  "id": "char_tester_37",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 37",
-  "en": "tester 37"
+  "ar": "يوسف عبد الرحمن",
+  "en": "Youssef Abdelrahman"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 26,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص أبيض وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-37",
+  "voice_id": "ar-EG-male-tester-37",
   "speed": 1.0
  },
  "look": {

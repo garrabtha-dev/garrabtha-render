@@ -2,15 +2,21 @@
  "id": "char_tester_10",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 10",
-  "en": "tester 10"
+  "ar": "هبة مرسي",
+  "en": "Heba Morsi"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 27,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة بنفسجية وجاكيت خفيف"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-10",
+  "voice_id": "ar-EG-female-tester-10",
   "speed": 1.0
  },
  "look": {

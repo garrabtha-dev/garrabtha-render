@@ -2,15 +2,21 @@
  "id": "char_critic_19",
  "version": 1,
  "name": {
-  "ar": "الناقد 19",
-  "en": "critic 19"
+  "ar": "زياد منصور",
+  "en": "Ziad Mansour"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 56,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص كاروهات وبنطلون شينو"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-19",
+  "voice_id": "ar-EG-male-critic-19",
   "speed": 1.0
  },
  "look": {

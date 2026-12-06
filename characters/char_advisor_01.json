@@ -2,15 +2,21 @@
  "id": "char_advisor_01",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 1",
-  "en": "advisor 1"
+  "ar": "أيمن الشرقاوي",
+  "en": "Ayman Elsharkawy"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 42,
+  "gender": "male",
+  "build": "رياضي البنية",
+  "wardrobe": "بولو أسود وبنطلون رمادي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-01",
+  "voice_id": "ar-EG-male-advisor-01",
   "speed": 1.0
  },
  "look": {

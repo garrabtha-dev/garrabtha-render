@@ -2,15 +2,21 @@
  "id": "char_expert_46",
  "version": 1,
  "name": {
-  "ar": "الخبير 46",
-  "en": "expert 46"
+  "ar": "ياسر بدر",
+  "en": "Yasser Badr"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 52,
+  "gender": "male",
+  "build": "طويل ونحيف",
+  "wardrobe": "قميص كحلي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-46",
+  "voice_id": "ar-EG-male-expert-46",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_tech_01",
  "version": 1,
  "name": {
-  "ar": "المعلّق التقني 1",
-  "en": "tech 1"
+  "ar": "إيمان الطحاوي",
+  "en": "Eman Eltahawy"
  },
  "archetype": "tech",
  "status": "defined",
+ "profile": {
+  "age": 36,
+  "gender": "female",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "جاكيت كحلي وبلوزة بيضاء"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tech-01",
+  "voice_id": "ar-EG-female-tech-01",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_blunt_08",
  "version": 1,
  "name": {
-  "ar": "الصريح 8",
-  "en": "blunt 8"
+  "ar": "خالد النجار",
+  "en": "Khaled Elngar"
  },
  "archetype": "blunt",
  "status": "defined",
+ "profile": {
+  "age": 31,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص بيج وبنطلون بني"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-blunt-08",
+  "voice_id": "ar-EG-male-blunt-08",
   "speed": 1.0
  },
  "look": {

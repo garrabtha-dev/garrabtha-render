@@ -2,15 +2,21 @@
  "id": "char_advisor_39",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 39",
-  "en": "advisor 39"
+  "ar": "سماح الطحاوي",
+  "en": "Samah Eltahawy"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 48,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة وردية وجاكيت بيج"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-39",
+  "voice_id": "ar-EG-female-advisor-39",
   "speed": 1.0
  },
  "look": {

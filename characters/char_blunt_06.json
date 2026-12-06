@@ -2,15 +2,21 @@
  "id": "char_blunt_06",
  "version": 1,
  "name": {
-  "ar": "الصريح 6",
-  "en": "blunt 6"
+  "ar": "رامي سليمان",
+  "en": "Ramy Soliman"
  },
  "archetype": "blunt",
  "status": "defined",
+ "profile": {
+  "age": 42,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "جاكيت كحلي وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-blunt-06",
+  "voice_id": "ar-EG-male-blunt-06",
   "speed": 1.0
  },
  "look": {

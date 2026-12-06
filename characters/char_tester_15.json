@@ -2,15 +2,21 @@
  "id": "char_tester_15",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 15",
-  "en": "tester 15"
+  "ar": "زياد النجار",
+  "en": "Ziad Elngar"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 35,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "قميص كاروهات وبنطلون شينو"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-15",
+  "voice_id": "ar-EG-male-tester-15",
   "speed": 1.0
  },
  "look": {

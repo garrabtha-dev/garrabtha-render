@@ -2,15 +2,21 @@
  "id": "char_reviewer_10",
  "version": 1,
  "name": {
-  "ar": "المراجع 10",
-  "en": "reviewer 10"
+  "ar": "سيد رمضان",
+  "en": "Sayed Ramadan"
  },
  "archetype": "reviewer",
  "status": "defined",
+ "profile": {
+  "age": 33,
+  "gender": "male",
+  "build": "متوسط البنية",
+  "wardrobe": "قميص أبيض مفتوح وبنطلون أسود"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-reviewer-10",
+  "voice_id": "ar-EG-male-reviewer-10",
   "speed": 1.0
  },
  "look": {

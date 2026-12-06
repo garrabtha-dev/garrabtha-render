@@ -2,15 +2,21 @@
  "id": "char_tester_44",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 44",
-  "en": "tester 44"
+  "ar": "شريف سليمان",
+  "en": "Sherif Soliman"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 27,
+  "gender": "male",
+  "build": "رياضي البنية",
+  "wardrobe": "هودي رمادي وبنطلون رياضي"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-44",
+  "voice_id": "ar-EG-male-tester-44",
   "speed": 1.0
  },
  "look": {

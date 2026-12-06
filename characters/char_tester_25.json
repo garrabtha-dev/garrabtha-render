@@ -2,15 +2,21 @@
  "id": "char_tester_25",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 25",
-  "en": "tester 25"
+  "ar": "نادر حجازي",
+  "en": "Nader Hegazy"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 34,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص أبيض وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-25",
+  "voice_id": "ar-EG-male-tester-25",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_tester_16",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 16",
-  "en": "tester 16"
+  "ar": "فاطمة زكي",
+  "en": "Fatma Zaki"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 23,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة زيتي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-16",
+  "voice_id": "ar-EG-female-tester-16",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_critic_21",
  "version": 1,
  "name": {
-  "ar": "الناقد 21",
-  "en": "critic 21"
+  "ar": "نادر عبد العزيز",
+  "en": "Nader Abdelaziz"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 40,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "قميص أبيض وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-21",
+  "voice_id": "ar-EG-male-critic-21",
   "speed": 1.0
  },
  "look": {

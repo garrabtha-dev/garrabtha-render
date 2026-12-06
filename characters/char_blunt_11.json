@@ -2,15 +2,21 @@
  "id": "char_blunt_11",
  "version": 1,
  "name": {
-  "ar": "الصريح 11",
-  "en": "blunt 11"
+  "ar": "سلمى مرسي",
+  "en": "Salma Morsi"
  },
  "archetype": "blunt",
  "status": "defined",
+ "profile": {
+  "age": 46,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة كحلي وبنطلون أبيض"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-blunt-11",
+  "voice_id": "ar-EG-female-blunt-11",
   "speed": 1.0
  },
  "look": {

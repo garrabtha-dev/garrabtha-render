@@ -2,15 +2,21 @@
  "id": "char_advisor_48",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 48",
-  "en": "advisor 48"
+  "ar": "يوسف مرسي",
+  "en": "Youssef Morsi"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 47,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص أخضر زيتي وبنطلون أسود"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-48",
+  "voice_id": "ar-EG-male-advisor-48",
   "speed": 1.0
  },
  "look": {

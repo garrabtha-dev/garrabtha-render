@@ -2,15 +2,21 @@
  "id": "char_comparer_45",
  "version": 1,
  "name": {
-  "ar": "المقارن 45",
-  "en": "comparer 45"
+  "ar": "مينا زكي",
+  "en": "Mina Zaki"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 34,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "جاكيت كحلي وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-45",
+  "voice_id": "ar-EG-male-comparer-45",
   "speed": 1.0
  },
  "look": {

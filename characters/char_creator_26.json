@@ -2,15 +2,21 @@
  "id": "char_creator_26",
  "version": 1,
  "name": {
-  "ar": "صانع المحتوى 26",
-  "en": "creator 26"
+  "ar": "رامي الحلواني",
+  "en": "Ramy Elhalawany"
  },
  "archetype": "creator",
  "status": "defined",
+ "profile": {
+  "age": 32,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "تي شيرت رمادي وجاكيت جينز"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-creator-26",
+  "voice_id": "ar-EG-male-creator-26",
   "speed": 1.0
  },
  "look": {

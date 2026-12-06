@@ -2,15 +2,21 @@
  "id": "char_casual_23",
  "version": 1,
  "name": {
-  "ar": "المستخدم العادي 23",
-  "en": "casual 23"
+  "ar": "مريم حجازي",
+  "en": "Mariam Hegazy"
  },
  "archetype": "casual",
  "status": "defined",
+ "profile": {
+  "age": 20,
+  "gender": "female",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص بني فاتح وبنطلون أسود"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-casual-23",
+  "voice_id": "ar-EG-female-casual-23",
   "speed": 1.0
  },
  "look": {

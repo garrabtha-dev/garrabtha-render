@@ -2,15 +2,21 @@
  "id": "char_tester_36",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 36",
-  "en": "tester 36"
+  "ar": "صفاء رمضان",
+  "en": "Safaa Ramadan"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 38,
+  "gender": "female",
+  "build": "متوسط البنية",
+  "wardrobe": "بلوزة زيتي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-36",
+  "voice_id": "ar-EG-female-tester-36",
   "speed": 1.0
  },
  "look": {

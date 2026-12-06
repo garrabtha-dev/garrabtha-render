@@ -2,15 +2,21 @@
  "id": "char_tech_49",
  "version": 1,
  "name": {
-  "ar": "المعلّق التقني 49",
-  "en": "tech 49"
+  "ar": "نيرة عوض",
+  "en": "Naira Awad"
  },
  "archetype": "tech",
  "status": "defined",
+ "profile": {
+  "age": 29,
+  "gender": "female",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "جاكيت كحلي وبلوزة بيضاء"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tech-49",
+  "voice_id": "ar-EG-female-tech-49",
   "speed": 1.0
  },
  "look": {

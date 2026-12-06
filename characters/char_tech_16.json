@@ -2,15 +2,21 @@
  "id": "char_tech_16",
  "version": 1,
  "name": {
-  "ar": "المعلّق التقني 16",
-  "en": "tech 16"
+  "ar": "حسن الطحاوي",
+  "en": "Hassan Eltahawy"
  },
  "archetype": "tech",
  "status": "defined",
+ "profile": {
+  "age": 35,
+  "gender": "male",
+  "build": "رياضي البنية",
+  "wardrobe": "تي شيرت أسود وجاكيت بومبر"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tech-16",
+  "voice_id": "ar-EG-male-tech-16",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_tester_17",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 17",
-  "en": "tester 17"
+  "ar": "نادر الطحاوي",
+  "en": "Nader Eltahawy"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 28,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص أبيض وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-17",
+  "voice_id": "ar-EG-male-tester-17",
   "speed": 1.0
  },
  "look": {

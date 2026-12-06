@@ -2,15 +2,21 @@
  "id": "char_critic_28",
  "version": 1,
  "name": {
-  "ar": "الناقد 28",
-  "en": "critic 28"
+  "ar": "بسنت قنديل",
+  "en": "Basant Kandil"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 49,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة زيتي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-28",
+  "voice_id": "ar-EG-female-critic-28",
   "speed": 1.0
  },
  "look": {

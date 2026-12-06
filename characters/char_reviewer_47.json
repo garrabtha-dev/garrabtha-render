@@ -2,15 +2,21 @@
  "id": "char_reviewer_47",
  "version": 1,
  "name": {
-  "ar": "المراجع 47",
-  "en": "reviewer 47"
+  "ar": "هشام الجندي",
+  "en": "Hesham Elgindy"
  },
  "archetype": "reviewer",
  "status": "defined",
+ "profile": {
+  "age": 31,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "قميص بيج وبنطلون بني"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-reviewer-47",
+  "voice_id": "ar-EG-male-reviewer-47",
   "speed": 1.0
  },
  "look": {

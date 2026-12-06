@@ -2,15 +2,21 @@
  "id": "char_blunt_21",
  "version": 1,
  "name": {
-  "ar": "الصريح 21",
-  "en": "blunt 21"
+  "ar": "بسنت الحلواني",
+  "en": "Basant Elhalawany"
  },
  "archetype": "blunt",
  "status": "defined",
+ "profile": {
+  "age": 33,
+  "gender": "female",
+  "build": "رياضي البنية",
+  "wardrobe": "قميص مخطط وبنطلون رمادي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-blunt-21",
+  "voice_id": "ar-EG-female-blunt-21",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_reviewer_14",
  "version": 1,
  "name": {
-  "ar": "المراجع 14",
-  "en": "reviewer 14"
+  "ar": "عمرو شلبي",
+  "en": "Amr Shalaby"
  },
  "archetype": "reviewer",
  "status": "defined",
+ "profile": {
+  "age": 36,
+  "gender": "male",
+  "build": "طويل ونحيف",
+  "wardrobe": "قميص أبيض مفتوح وبنطلون أسود"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-reviewer-14",
+  "voice_id": "ar-EG-male-reviewer-14",
   "speed": 1.0
  },
  "look": {

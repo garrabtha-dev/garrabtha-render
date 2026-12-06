@@ -2,15 +2,21 @@
  "id": "char_tech_30",
  "version": 1,
  "name": {
-  "ar": "المعلّق التقني 30",
-  "en": "tech 30"
+  "ar": "هالة الشاذلي",
+  "en": "Hala Elshazly"
  },
  "archetype": "tech",
  "status": "defined",
+ "profile": {
+  "age": 29,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة سماوي وبنطلون كحلي"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tech-30",
+  "voice_id": "ar-EG-female-tech-30",
   "speed": 1.0
  },
  "look": {

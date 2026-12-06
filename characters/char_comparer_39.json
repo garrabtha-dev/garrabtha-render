@@ -2,15 +2,21 @@
  "id": "char_comparer_39",
  "version": 1,
  "name": {
-  "ar": "المقارن 39",
-  "en": "comparer 39"
+  "ar": "زياد قنديل",
+  "en": "Ziad Kandil"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 36,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص بيج وبنطلون بني"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-39",
+  "voice_id": "ar-EG-male-comparer-39",
   "speed": 1.0
  },
  "look": {

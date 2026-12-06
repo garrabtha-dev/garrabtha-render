@@ -2,15 +2,21 @@
  "id": "char_creator_02",
  "version": 1,
  "name": {
-  "ar": "صانع المحتوى 2",
-  "en": "creator 2"
+  "ar": "مريم الحلواني",
+  "en": "Mariam Elhalawany"
  },
  "archetype": "creator",
  "status": "defined",
+ "profile": {
+  "age": 24,
+  "gender": "female",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "بلوزة بيضاء وتنورة زيتي"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-creator-02",
+  "voice_id": "ar-EG-female-creator-02",
   "speed": 1.0
  },
  "look": {

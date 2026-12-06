@@ -2,15 +2,21 @@
  "id": "char_comparer_08",
  "version": 1,
  "name": {
-  "ar": "المقارن 8",
-  "en": "comparer 8"
+  "ar": "أيمن زكي",
+  "en": "Ayman Zaki"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 25,
+  "gender": "male",
+  "build": "طويل ونحيف",
+  "wardrobe": "جاكيت جلد بني وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-08",
+  "voice_id": "ar-EG-male-comparer-08",
   "speed": 1.0
  },
  "look": {

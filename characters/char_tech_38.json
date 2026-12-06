@@ -2,15 +2,21 @@
  "id": "char_tech_38",
  "version": 1,
  "name": {
-  "ar": "المعلّق التقني 38",
-  "en": "tech 38"
+  "ar": "مي الشاذلي",
+  "en": "Mai Elshazly"
  },
  "archetype": "tech",
  "status": "defined",
+ "profile": {
+  "age": 31,
+  "gender": "female",
+  "build": "متوسط البنية",
+  "wardrobe": "بلوزة سماوي وبنطلون كحلي"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tech-38",
+  "voice_id": "ar-EG-female-tech-38",
   "speed": 1.0
  },
  "look": {

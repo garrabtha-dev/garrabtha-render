@@ -2,15 +2,21 @@
  "id": "char_advisor_27",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 27",
-  "en": "advisor 27"
+  "ar": "ياسمين سليمان",
+  "en": "Yasmine Soliman"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 34,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة وردية وجاكيت بيج"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-27",
+  "voice_id": "ar-EG-female-advisor-27",
   "speed": 1.0
  },
  "look": {

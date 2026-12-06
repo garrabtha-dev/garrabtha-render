@@ -2,15 +2,21 @@
  "id": "char_creator_38",
  "version": 1,
  "name": {
-  "ar": "صانع المحتوى 38",
-  "en": "creator 38"
+  "ar": "باسم زكي",
+  "en": "Bassem Zaki"
  },
  "archetype": "creator",
  "status": "defined",
+ "profile": {
+  "age": 22,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "تي شيرت رمادي وجاكيت جينز"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-creator-38",
+  "voice_id": "ar-EG-male-creator-38",
   "speed": 1.0
  },
  "look": {

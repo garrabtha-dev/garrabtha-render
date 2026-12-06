@@ -2,15 +2,21 @@
  "id": "char_critic_04",
  "version": 1,
  "name": {
-  "ar": "الناقد 4",
-  "en": "critic 4"
+  "ar": "أنس قنديل",
+  "en": "Anas Kandil"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 33,
+  "gender": "male",
+  "build": "طويل ونحيف",
+  "wardrobe": "هودي رمادي وبنطلون رياضي"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-04",
+  "voice_id": "ar-EG-male-critic-04",
   "speed": 1.0
  },
  "look": {

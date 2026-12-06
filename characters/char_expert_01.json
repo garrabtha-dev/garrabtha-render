@@ -2,15 +2,21 @@
  "id": "char_expert_01",
  "version": 1,
  "name": {
-  "ar": "الخبير 1",
-  "en": "expert 1"
+  "ar": "وفاء سالم",
+  "en": "Wafaa Salem"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 43,
+  "gender": "female",
+  "build": "نحيف",
+  "wardrobe": "بلوزة سوداء وتنورة كاروهات"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-01",
+  "voice_id": "ar-EG-female-expert-01",
   "speed": 1.0
  },
  "look": {

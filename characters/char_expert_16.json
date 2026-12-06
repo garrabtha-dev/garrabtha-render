@@ -2,15 +2,21 @@
  "id": "char_expert_16",
  "version": 1,
  "name": {
-  "ar": "الخبير 16",
-  "en": "expert 16"
+  "ar": "نور عبد الرحمن",
+  "en": "Nour Abdelrahman"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 46,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة زيتي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-16",
+  "voice_id": "ar-EG-female-expert-16",
   "speed": 1.0
  },
  "look": {

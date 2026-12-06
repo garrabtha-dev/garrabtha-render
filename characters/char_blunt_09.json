@@ -2,15 +2,21 @@
  "id": "char_blunt_09",
  "version": 1,
  "name": {
-  "ar": "الصريح 9",
-  "en": "blunt 9"
+  "ar": "آية زكي",
+  "en": "Aya Zaki"
  },
  "archetype": "blunt",
  "status": "defined",
+ "profile": {
+  "age": 36,
+  "gender": "female",
+  "build": "رياضي البنية",
+  "wardrobe": "قميص مخطط وبنطلون رمادي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-blunt-09",
+  "voice_id": "ar-EG-female-blunt-09",
   "speed": 1.0
  },
  "look": {

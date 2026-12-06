@@ -2,15 +2,21 @@
  "id": "char_reviewer_11",
  "version": 1,
  "name": {
-  "ar": "المراجع 11",
-  "en": "reviewer 11"
+  "ar": "هالة عبد الرحمن",
+  "en": "Hala Abdelrahman"
  },
  "archetype": "reviewer",
  "status": "defined",
+ "profile": {
+  "age": 38,
+  "gender": "female",
+  "build": "نحيف",
+  "wardrobe": "تي شيرت أبيض وتنورة جينز"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-reviewer-11",
+  "voice_id": "ar-EG-female-reviewer-11",
   "speed": 1.0
  },
  "look": {

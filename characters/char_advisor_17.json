@@ -2,15 +2,21 @@
  "id": "char_advisor_17",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 17",
-  "en": "advisor 17"
+  "ar": "إبراهيم الشرقاوي",
+  "en": "Ibrahim Elsharkawy"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 30,
+  "gender": "male",
+  "build": "متوسط البنية",
+  "wardrobe": "بولو أسود وبنطلون رمادي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-17",
+  "voice_id": "ar-EG-male-advisor-17",
   "speed": 1.0
  },
  "look": {

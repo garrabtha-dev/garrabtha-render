@@ -2,15 +2,21 @@
  "id": "char_advisor_12",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 12",
-  "en": "advisor 12"
+  "ar": "ريم السيد",
+  "en": "Reem Elsayed"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 51,
+  "gender": "female",
+  "build": "نحيف",
+  "wardrobe": "جاكيت كحلي وبلوزة بيضاء"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-12",
+  "voice_id": "ar-EG-female-advisor-12",
   "speed": 1.0
  },
  "look": {

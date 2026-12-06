@@ -2,15 +2,21 @@
  "id": "char_critic_11",
  "version": 1,
  "name": {
-  "ar": "الناقد 11",
-  "en": "critic 11"
+  "ar": "طارق الشرقاوي",
+  "en": "Tarek Elsharkawy"
  },
  "archetype": "critic",
  "status": "defined",
+ "profile": {
+  "age": 42,
+  "gender": "male",
+  "build": "قصير وقوي البنية",
+  "wardrobe": "قميص كاروهات وبنطلون شينو"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-critic-11",
+  "voice_id": "ar-EG-male-critic-11",
   "speed": 1.0
  },
  "look": {

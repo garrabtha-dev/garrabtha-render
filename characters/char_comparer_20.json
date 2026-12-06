@@ -2,15 +2,21 @@
  "id": "char_comparer_20",
  "version": 1,
  "name": {
-  "ar": "المقارن 20",
-  "en": "comparer 20"
+  "ar": "محمد قنديل",
+  "en": "Mohamed Kandil"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 37,
+  "gender": "male",
+  "build": "طويل ونحيف",
+  "wardrobe": "جاكيت جلد بني وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-20",
+  "voice_id": "ar-EG-male-comparer-20",
   "speed": 1.0
  },
  "look": {

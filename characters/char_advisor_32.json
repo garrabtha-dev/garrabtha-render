@@ -2,15 +2,21 @@
  "id": "char_advisor_32",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 32",
-  "en": "advisor 32"
+  "ar": "حسن حجازي",
+  "en": "Hassan Hegazy"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 36,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "قميص أخضر زيتي وبنطلون أسود"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-32",
+  "voice_id": "ar-EG-male-advisor-32",
   "speed": 1.0
  },
  "look": {

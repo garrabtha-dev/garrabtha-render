@@ -2,15 +2,21 @@
  "id": "char_blunt_26",
  "version": 1,
  "name": {
-  "ar": "الصريح 26",
-  "en": "blunt 26"
+  "ar": "سيف الطحاوي",
+  "en": "Seif Eltahawy"
  },
  "archetype": "blunt",
  "status": "defined",
+ "profile": {
+  "age": 37,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "جاكيت كحلي وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-blunt-26",
+  "voice_id": "ar-EG-male-blunt-26",
   "speed": 1.0
  },
  "look": {

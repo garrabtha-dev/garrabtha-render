@@ -2,15 +2,21 @@
  "id": "char_tester_34",
  "version": 1,
  "name": {
-  "ar": "صاحب التجربة 34",
-  "en": "tester 34"
+  "ar": "بسنت شعبان",
+  "en": "Basant Shaaban"
  },
  "archetype": "tester",
  "status": "defined",
+ "profile": {
+  "age": 28,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "بلوزة بنفسجية وجاكيت خفيف"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-tester-34",
+  "voice_id": "ar-EG-female-tester-34",
   "speed": 1.0
  },
  "look": {

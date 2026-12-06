@@ -2,15 +2,21 @@
  "id": "char_casual_03",
  "version": 1,
  "name": {
-  "ar": "المستخدم العادي 3",
-  "en": "casual 3"
+  "ar": "علي السيد",
+  "en": "Ali Elsayed"
  },
  "archetype": "casual",
  "status": "defined",
+ "profile": {
+  "age": 28,
+  "gender": "male",
+  "build": "ممتلئ قليلاً",
+  "wardrobe": "قميص كاروهات وبنطلون شينو"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-casual-03",
+  "voice_id": "ar-EG-male-casual-03",
   "speed": 1.0
  },
  "look": {

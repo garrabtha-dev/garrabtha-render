@@ -2,15 +2,21 @@
  "id": "char_blunt_31",
  "version": 1,
  "name": {
-  "ar": "الصريح 31",
-  "en": "blunt 31"
+  "ar": "عمرو السيد",
+  "en": "Amr Elsayed"
  },
  "archetype": "blunt",
  "status": "defined",
+ "profile": {
+  "age": 41,
+  "gender": "male",
+  "build": "متوسط البنية",
+  "wardrobe": "قميص أبيض مفتوح وبنطلون أسود"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-blunt-31",
+  "voice_id": "ar-EG-male-blunt-31",
   "speed": 1.0
  },
  "look": {

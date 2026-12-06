@@ -2,15 +2,21 @@
  "id": "char_blunt_05",
  "version": 1,
  "name": {
-  "ar": "الصريح 5",
-  "en": "blunt 5"
+  "ar": "رانيا الحلواني",
+  "en": "Rania Elhalawany"
  },
  "archetype": "blunt",
  "status": "defined",
+ "profile": {
+  "age": 37,
+  "gender": "female",
+  "build": "طويل ونحيف",
+  "wardrobe": "قميص مخطط وبنطلون رمادي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-blunt-05",
+  "voice_id": "ar-EG-female-blunt-05",
   "speed": 1.0
  },
  "look": {

@@ -2,15 +2,21 @@
  "id": "char_expert_08",
  "version": 1,
  "name": {
-  "ar": "الخبير 8",
-  "en": "expert 8"
+  "ar": "دينا عبد الرحمن",
+  "en": "Dina Abdelrahman"
  },
  "archetype": "expert",
  "status": "defined",
+ "profile": {
+  "age": 54,
+  "gender": "female",
+  "build": "رياضي البنية",
+  "wardrobe": "بلوزة زيتي وبنطلون بيج"
+ },
  "voice": {
   "kind": "recorded",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-expert-08",
+  "voice_id": "ar-EG-female-expert-08",
   "speed": 1.0
  },
  "look": {

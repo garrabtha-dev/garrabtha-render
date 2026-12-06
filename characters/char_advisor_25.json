@@ -2,15 +2,21 @@
  "id": "char_advisor_25",
  "version": 1,
  "name": {
-  "ar": "مستشار الشراء 25",
-  "en": "advisor 25"
+  "ar": "منى الشرقاوي",
+  "en": "Mona Elsharkawy"
  },
  "archetype": "advisor",
  "status": "defined",
+ "profile": {
+  "age": 47,
+  "gender": "female",
+  "build": "رياضي البنية",
+  "wardrobe": "بلوزة سماوي وبنطلون كحلي"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-advisor-25",
+  "voice_id": "ar-EG-female-advisor-25",
   "speed": 1.0
  },
  "look": {

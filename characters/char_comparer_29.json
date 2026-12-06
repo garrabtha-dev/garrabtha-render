@@ -2,15 +2,21 @@
  "id": "char_comparer_29",
  "version": 1,
  "name": {
-  "ar": "المقارن 29",
-  "en": "comparer 29"
+  "ar": "عمرو مرسي",
+  "en": "Amr Morsi"
  },
  "archetype": "comparer",
  "status": "defined",
+ "profile": {
+  "age": 34,
+  "gender": "male",
+  "build": "نحيف",
+  "wardrobe": "جاكيت كحلي وتي شيرت أبيض"
+ },
  "voice": {
   "kind": "tts",
   "lang": "ar-EG",
-  "voice_id": "ar-EG-comparer-29",
+  "voice_id": "ar-EG-male-comparer-29",
   "speed": 1.0
  },
  "look": {

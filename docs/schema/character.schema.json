@@ -9,6 +9,7 @@
     "name",
     "archetype",
     "status",
+    "profile",
     "voice",
     "look"
   ],
@@ -126,6 +127,35 @@
         "defined",
         "rendered"
       ]
+    },
+    "profile": {
+      "type": "object",
+      "required": [
+        "age",
+        "gender",
+        "build",
+        "wardrobe"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "age": {
+          "type": "integer",
+          "minimum": 16,
+          "maximum": 80
+        },
+        "gender": {
+          "enum": [
+            "male",
+            "female"
+          ]
+        },
+        "build": {
+          "type": "string"
+        },
+        "wardrobe": {
+          "type": "string"
+        }
+      }
     }
   }
 }

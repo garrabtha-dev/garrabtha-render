@@ -24,6 +24,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_cards import parse_numbers  # noqa: E402
+from arabic_numbers import to_words  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -64,7 +65,9 @@ def main():
         said = parse_numbers(line)
         checked += 1
         price = float(card["price"])
-        if price not in said:
+        # parse_numbers is lossy on compounds like "ألف ومية وحداشر" (1111); the
+        # words the price itself generates are the exact form the line must carry
+        if price not in said and to_words(price) not in line:
             failures.append(
                 "clip %s (%s): the line says %s, the page price is %s - %s"
                 % (clip, card_id, ", ".join("%g" % n for n in sorted(said)) or "no number",

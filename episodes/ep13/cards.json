@@ -1,0 +1,50 @@
+{
+ "read_at": "2026-12-06T17:27:00+02:00",
+ "footer": "الأسعار يوم 6 ديسمبر 2026، بعد الضهر — لحظة قراءة، وبتتغير",
+ "cards": [
+  {
+   "id": "chart_stores",
+   "title": "أربع عروض متوفرة — نفس الموديل",
+   "unit": "السعر بالجنيه المصري",
+   "floor": 0,
+   "series": [
+    {
+     "label": "Noon",
+     "value": 777,
+     "tone": "good"
+    },
+    {
+     "label": "Jumia",
+     "value": 1111
+    },
+    {
+     "label": "2B",
+     "value": 1249
+    },
+    {
+     "label": "Jumia",
+     "value": 1255,
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "id": "chart_spread",
+   "title": "أرخص عرض وأغلى عرض، نفس اليوم",
+   "unit": "السعر بالجنيه المصري",
+   "floor": 700,
+   "series": [
+    {
+     "label": "أرخص عرض",
+     "value": 777,
+     "tone": "good"
+    },
+    {
+     "label": "أغلى عرض",
+     "value": 1255,
+     "tone": "bad"
+    }
+   ]
+  }
+ ]
+}

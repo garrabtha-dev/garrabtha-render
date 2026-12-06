@@ -1,0 +1,18 @@
+{
+ "platform": "tiktok",
+ "surface": "reels",
+ "video": "out/ep13_short.mp4",
+ "cover": "",
+ "caption": "نفس السماعة، نفس اليوم: 777 جنيه على نون و1,255 على جوميا. الفرق 478 جنيه. وأرخص عرض فيهم مش كاتب رقم الموديل.",
+ "hashtags": [
+  "#سماعات",
+  "#انكر",
+  "#اسعار_مصر",
+  "#نون",
+  "#جوميا",
+  "#توفير"
+ ],
+ "caption_visible_chars": 150,
+ "caption_source": "episodes/ep13/publish.json",
+ "posts": false
+}

@@ -1,0 +1,241 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/noon2_{shape}.png",
+   "cards/jumia2_{shape}.png",
+   "cards/twob1_{shape}.png",
+   "cards/jumia1_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   {
+    "title": "أربع عروض متوفرة — نفس الموديل",
+    "unit": "السعر بالجنيه المصري",
+    "footer": "الأسعار يوم 6 ديسمبر 2026، بعد الضهر — لحظة قراءة، وبتتغير",
+    "floor": 0,
+    "series": [
+     {
+      "label": "Noon",
+      "value": 777,
+      "tone": "good"
+     },
+     {
+      "label": "Jumia",
+      "value": 1111
+     },
+     {
+      "label": "2B",
+      "value": 1249
+     },
+     {
+      "label": "Jumia",
+      "value": 1255,
+      "tone": "bad"
+     }
+    ]
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   {
+    "title": "أرخص عرض وأغلى عرض، نفس اليوم",
+    "unit": "السعر بالجنيه المصري",
+    "footer": "الأسعار يوم 6 ديسمبر 2026، بعد الضهر — لحظة قراءة، وبتتغير",
+    "floor": 700,
+    "series": [
+     {
+      "label": "أرخص عرض",
+      "value": 777,
+      "tone": "good"
+     },
+     {
+      "label": "أغلى عرض",
+      "value": 1255,
+      "tone": "bad"
+     }
+    ]
+   },
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس السماعة، فرق 478 جنيه",
+    "bullets": [
+     "أرخص عرض 777",
+     "أغلى عرض 1,255",
+     "نفس اليوم، نفس البلد"
+    ],
+    "image": "img/noon1.jpg"
+   },
+   {
+    "headline": "أنكر ساوندكور R50i",
+    "bullets": [
+     "موديل A3949H11",
+     "سماعة بلوتوث",
+     "للمكالمات والمواصلات"
+    ],
+    "image": "img/noon2.jpg"
+   },
+   null,
+   {
+    "headline": "أرخص عرض مش كاتب الموديل",
+    "bullets": [
+     "مكتوب اسم السلسلة وبس",
+     "من غير رقم الموديل"
+    ],
+    "image": null
+   },
+   {
+    "headline": "أغلى عرض كاتب الموديل",
+    "bullets": [
+     "A3949H11 على الصفحة",
+     "الموديل مكتوب"
+    ],
+    "image": null
+   },
+   null,
+   null,
+   null,
+   null,
+   {
+    "headline": "شرف دي جي: 899 جنيه",
+    "bullets": [
+     "أرخص رقم شفته",
+     "بس غير متوفر"
+    ],
+    "image": null
+   },
+   {
+    "headline": "درايفر 10 مللي",
+    "bullets": [
+     "ميكروفونين",
+     "مكالمات"
+    ],
+    "image": null
+   },
+   {
+    "headline": "بلوتوث",
+    "bullets": [
+     "الإصدار مكتوب على تو بي",
+     "مش على كل صفحة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مقاومة مياه IPX5",
+    "bullets": [
+     "مكتوبة على جوميا",
+     "مش للسباحة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "30 ساعة مع العلبة، 10 لوحدها",
+    "bullets": [
+     "الرقمين على صورة العرض",
+     "30 مع علبة الشحن",
+     "10 من غيرها"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الضمان",
+    "bullets": [
+     "تو بي: 18 شهر",
+     "نون: سياسة من غير رقم"
+    ],
+    "image": null
+   },
+   null,
+   {
+    "headline": "لمين؟",
+    "bullets": [
+     "مكالمات ومواصلات",
+     "ميزانية محدودة"
+    ],
+    "image": "img/noon1.jpg"
+   },
+   {
+    "headline": "مش لمين؟",
+    "bullets": [
+     "عايز عزل صوت قوي",
+     "بطارية يومين من غير علبة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الخلاصة",
+    "bullets": [
+     "نفس الموديل، أربع عروض",
+     "أرخص عرض مش كاتب الموديل"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مراجعة مواصفات وأسعار",
+    "bullets": [
+     "مش تجربة عملية",
+     "مجربتهاش"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "إزاي تختار",
+  "spec_label": "مراجعة مواصفات - مش تجربة عملية",
+  "spec_footnote": "دي أرقام الشركة وصفحات المتاجر، مش قياسي"
+ }
+}

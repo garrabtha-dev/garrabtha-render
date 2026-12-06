@@ -1,0 +1,19 @@
+{
+ "platform": "facebook",
+ "surface": "reels",
+ "video": "out/ep13_short.mp4",
+ "cover": "",
+ "caption": "نفس الموديل، نفس اليوم، ونفس البلد: أرخص عرض 777 جنيه وأغلى عرض 1,255 — فرق 478 جنيه.\n\nوالأغرب إن أرخص عرض هو الوحيد اللي مش كاتب رقم الموديل A3949H11. والضمان كمان مختلف: تو بي 18 شهر، ونون سياسة من غير رقم.\n\nمراجعة مواصفات وأسعار، مش تجربة عملية.",
+ "hashtags": [
+  "#سماعات",
+  "#انكر",
+  "#اسعار_مصر",
+  "#نون",
+  "#جوميا",
+  "#توفير"
+ ],
+ "caption_visible_chars": 260,
+ "caption_source": "episodes/ep13/publish.json",
+ "posts": false,
+ "feed_cover": "publish/cover_square_1080x1080.png"
+}

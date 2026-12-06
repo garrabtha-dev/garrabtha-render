@@ -1,0 +1,58 @@
+{
+ "read_at": "2026-12-06T17:27:00+02:00",
+ "footer": "الأسعار يوم 6 ديسمبر 2026، بعد الضهر — لحظة قراءة، وبتتغير",
+ "hero": "img/noon1.jpg",
+ "cards": [
+  {
+   "id": "noon2",
+   "img": "img/noon1.jpg",
+   "store": "Noon",
+   "price": 777,
+   "host": "noon.com",
+   "url": "https://www.noon.com/egypt-en/anker-soundcore-r50i-black/N70066081V/p/",
+   "note": "أرخص عرض متوفر. الصفحة كاتبة R50i من غير رقم الموديل، والبائع Egyptian German."
+  },
+  {
+   "id": "jumia2",
+   "img": "img/noon2.jpg",
+   "store": "Jumia",
+   "price": 1111,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/soundcore-r50i-true-wireless-earbuds-10mm-drivers-with-big-bass-30h-playtime-ipx5-water-resistant-ai-clear-calls-with-2-mics-22-preset-eqs-via-app-black-134446399.html",
+   "note": "عرض على جوميا، ورقم الموديل مكتوب في الصفحة."
+  },
+  {
+   "id": "twob1",
+   "img": "img/noon1.jpg",
+   "store": "2B",
+   "price": 1249,
+   "was": 1999,
+   "host": "2b.com.eg",
+   "url": "https://2b.com.eg/en/anker-soundcore-life-r50i-earphone-tws-a3949h11-black.html",
+   "note": "ضمان 18 شهر مكتوب على الصفحة."
+  },
+  {
+   "id": "jumia1",
+   "img": "img/noon2.jpg",
+   "store": "Jumia",
+   "price": 1255,
+   "was": 2900,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/anker-r50i-true-wireless-earbuds-a3949h11-black-51424826.html",
+   "note": "أغلى عرض قريته، ومكتوب عليه خصم 57% من 2,900."
+  }
+ ],
+ "clip_cards": {
+  "05": "noon2",
+  "06": "jumia2",
+  "07": "twob1",
+  "08": "jumia1"
+ },
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "charts": {
+  "02": "chart_stores",
+  "15": "chart_spread"
+ }
+}

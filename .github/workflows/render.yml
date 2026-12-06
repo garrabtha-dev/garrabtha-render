@@ -73,7 +73,7 @@ jobs:
       - name: Install Python deps
         run: |
           python3 -m pip install --quiet --upgrade pip
-          python3 -m pip install --quiet pillow arabic-reshaper python-bidi
+          python3 -m pip install --quiet pillow arabic-reshaper python-bidi edge-tts
           python3 -c "from PIL import features; print('raqm', features.check('raqm'))"
 
       - name: Validate repo data files
@@ -146,6 +146,20 @@ jobs:
           python3 tools/make_long_test.py --source episodes/ep2 --seconds $((mins * 60)) --out episodes/ep60 --variant 16x9
           echo "RENDER_EXTRA=--only 16x9 --segment-minutes 10" >> "$GITHUB_ENV"
           echo "SLUG_OVERRIDE=ep60" >> "$GITHUB_ENV"
+
+      # The voice is generated, not recorded: narration.json is the script and
+      # tools/make_audio.py turns each expanded line into audio/<clip>.m4a. That is
+      # what makes an episode reproducible from its data files alone - a corrected
+      # price is a corrected clip, and nobody has to re-record anything.
+      - name: Synthesize the narration
+        run: |
+          set -euo pipefail
+          slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
+          if [ -f "episodes/$slug/content.json" ]; then
+            python3 tools/make_audio.py --episode "$slug"
+          else
+            echo "no content.json for $slug: its audio is committed as it is"
+          fi
 
       # The listing cards are drawn from listings.json (each store's own product
       # image, the price read off its page), so a price that moves is one number in

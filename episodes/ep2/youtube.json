@@ -1,0 +1,17 @@
+{
+  "_note": "Per-episode YouTube metadata. Replace the titles/descriptions with the episode's own copy before any real upload. The upload step reads the variant by filename (16x9 or 9x16).",
+  "16x9": {
+    "title": "اختبار خط الإنتاج - النسخة الطويلة",
+    "description": "نسخة تجريبية من خط الإنتاج الآلي. ليست حلقة منشورة.",
+    "tags": ["garrabtha", "pipeline-test"],
+    "categoryId": "22",
+    "madeForKids": false
+  },
+  "9x16": {
+    "title": "اختبار خط الإنتاج - شورت",
+    "description": "نسخة تجريبية من خط الإنتاج الآلي. ليست حلقة منشورة.",
+    "tags": ["garrabtha", "pipeline-test"],
+    "categoryId": "22",
+    "madeForKids": false
+  }
+}

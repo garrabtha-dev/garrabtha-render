@@ -366,7 +366,7 @@ def compose_quote(card_path, text, out_path, size=(1920, 1080), font_path=FONT_D
 
 
 def compose_chart(series, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
-                  title=None, unit=None, accent=(31, 157, 85), accent_max=(229, 185, 44),
+                  title=None, unit=None, accent=(31, 157, 85), accent_max=(214, 86, 74),
                   card_path=None, footer=None, floor=None):
     """Right-to-left bar chart: label on the reading edge, bar grows leftward.
 

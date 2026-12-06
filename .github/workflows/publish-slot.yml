@@ -1,0 +1,87 @@
+name: publish-slot
+
+# The clock. 14:00:00Z is 16:00 Cairo, the channel's slot: all four platforms at 4pm.
+#
+# This workflow does not choose an episode. The episode is a repository variable that a
+# person sets (SCHEDULE_EPISODE), and the privacy is another (SCHEDULE_PRIVACY, default
+# private, so a slot that is set up but not armed uploads privately instead of going live).
+# With no episode set the slot does nothing and stays green - the safe default.
+#
+# GitHub's scheduler can start a few minutes late under load; the slot is the trigger,
+# not a promise about the exact second.
+
+on:
+  schedule:
+    - cron: "0 14 * * *"
+    - cron: "*/5 * * * *"   # TEMPORARY, proving the trigger fires. Removed once proven.
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode package to publish from this slot (overrides the variable)"
+        required: false
+        default: ""
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  slot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Which episode, and how far is it allowed to go
+        id: slot
+        env:
+          VAR_EPISODE: ${{ vars.SCHEDULE_EPISODE }}
+          VAR_PRIVACY: ${{ vars.SCHEDULE_PRIVACY }}
+          INPUT_EPISODE: ${{ github.event.inputs.episode }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          ep="${INPUT_EPISODE:-$VAR_EPISODE}"
+          privacy="${VAR_PRIVACY:-private}"
+          case "$privacy" in
+            private|unlisted|public) ;;
+            *) echo "::error::SCHEDULE_PRIVACY must be private, unlisted or public, got '$privacy'"; exit 1 ;;
+          esac
+          if [ -z "$ep" ]; then
+            echo "No episode set: the repository variable SCHEDULE_EPISODE is empty."
+            echo "Nothing to publish this slot, and nothing was dispatched."
+            {
+              echo "## publish-slot"
+              echo "- event: $EVENT"
+              echo "- no episode set (SCHEDULE_EPISODE is empty): no-op"
+            } >> "$GITHUB_STEP_SUMMARY"
+            echo "episode=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ ! -f "episodes/$ep/content.json" ] || [ ! -f "episodes/$ep/youtube.json" ]; then
+            echo "::error::episodes/$ep is not a publishable package (it needs content.json and youtube.json)"
+            exit 1
+          fi
+          echo "slot: episode=$ep privacy=$privacy event=$EVENT"
+          {
+            echo "## publish-slot"
+            echo "- event: $EVENT"
+            echo "- episode: $ep"
+            echo "- privacy: $privacy"
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "episode=$ep" >> "$GITHUB_OUTPUT"
+          echo "privacy=$privacy" >> "$GITHUB_OUTPUT"
+
+      - name: Dispatch the render and the upload
+        if: steps.slot.outputs.episode != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EP: ${{ steps.slot.outputs.episode }}
+          PRIVACY: ${{ steps.slot.outputs.privacy }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          echo "dispatching render-episode for $EP with upload=true privacy=$PRIVACY"
+          gh workflow run render.yml --repo "$REPO" \
+            -f episode="$EP" -f upload=true -f privacy="$PRIVACY"
+          sleep 10
+          gh run list --repo "$REPO" --workflow render.yml --limit 1

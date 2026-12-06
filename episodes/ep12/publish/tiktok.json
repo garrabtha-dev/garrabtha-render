@@ -1,0 +1,18 @@
+{
+ "platform": "tiktok",
+ "surface": "reels",
+ "video": "out/ep12_short.mp4",
+ "cover": "publish/cover_vertical_1080x1920.png",
+ "caption": "نفس القلاية، نفس اليوم: من 5,403 لـ8,599 جنيه. فرق 3,196 جنيه على نفس الموديل. والأغرب: نون كاتبة ضمان سنتين ومفيش ضمان في نفس الصفحة.",
+ "hashtags": [
+  "#قلاية_هوائية",
+  "#بلاك_اند_ديكر",
+  "#اسعار_مصر",
+  "#مراجعة_مواصفات",
+  "#airfryer",
+  "#egypt"
+ ],
+ "caption_visible_chars": 150,
+ "caption_source": "episodes/ep12/publish.json",
+ "posts": false
+}

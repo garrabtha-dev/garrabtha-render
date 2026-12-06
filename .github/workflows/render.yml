@@ -181,6 +181,12 @@ jobs:
             echo "no cover.json for $slug, the upload will go without a thumbnail"
           fi
 
+      - name: Make the per-platform posting kit
+        run: |
+          set -euo pipefail
+          slug="${{ steps.slug.outputs.name }}"
+          python3 tools/make_publish.py --episode "$slug" || true
+
       - name: Check cards against the narration
         run: |
           set -euo pipefail

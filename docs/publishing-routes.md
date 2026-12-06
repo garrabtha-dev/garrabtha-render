@@ -8,11 +8,24 @@ What posts where today, and the short list of things that need Marwan once.
 |---|---|---|
 | YouTube | YouTube Data API, channel grant in this repo's secrets | `episodes/<ep>/youtube.json` |
 | TikTok | Metricool free tier, driven by a browser publisher | `episodes/<ep>/publish/tiktok.json` |
-| Facebook Reels | Meta Business Suite, driven by a browser publisher | `episodes/<ep>/publish/facebook.json` |
 
-Both browser routes depend on a signed-in session in the cloud browser profile.
-A session that expires or a challenge that appears is the failure mode; the
-publisher re-signs-in and carries on.
+The TikTok browser route depends on a signed-in session in the cloud browser
+profile, and it waits on that login existing. A session that expires or a
+challenge that appears is the failure mode.
+
+## Stopped: nothing drives facebook.com through the browser
+
+Facebook is API-only. No run, agent or workflow may open facebook.com in the
+cloud browser for any reason: no publishing, no Page settings, no Meta Business
+Suite reads. Site guidance warns that automated sessions there can trigger
+checkpoint locks on the account, and the signed-in identity on that browser
+profile could not be verified as the channel's admin account rather than
+Marwan's personal one. His personal account is never touched, so an unverified
+session is a stop. Decided 2026-12-06 by Marwan's instruction via the main agent.
+
+Facebook and Instagram publishing are parked on the Meta Graph API route (app
+registration and review under the project identity). Not started; it will be
+scoped separately.
 
 ## Blocked
 
@@ -24,11 +37,9 @@ Meta app below. Nothing to do until one of those changes.
 1. **TikTok:** the project's TikTok account connected to Metricool's free tier,
    signed in on the browser profile the publisher uses, with the account able to
    post. Nothing else — the disclosures are set per post.
-2. **Facebook:** the channel's Page reachable in Meta Business Suite on the same
-   browser profile, with Reels publishing allowed for the Page.
-3. **Instagram, only if we choose the API route:** make the account a
+2. **Instagram, only if we choose the API route:** make the account a
    professional (Business or Creator) account and link it to the Facebook Page.
    Then the Meta app and its review are ours to do, not his.
 
 Everything else — app creation, audits, reviews — is parked. It is free, it is
-slow, and it buys nothing the browser routes do not already do.
+slow, and it is not started until it is scoped.

@@ -359,12 +359,23 @@ jobs:
         run: |
           set -euo pipefail
           slot="$PUBLISH_AT"
-          if [ -z "$slot" ]; then slot="$(date -u +%Y-%m-%d)T14:00:00Z"; fi
+          if [ -z "$slot" ]; then
+            # The next slot that has not started yet. Staging after today's slot with
+            # today's date made the entry due on the next cron run, which put the
+            # video live outside the slot.
+            slot="$(date -u -d 'today 14:00' +%Y-%m-%dT14:00:00Z)"
+            if [ "$(date -u +%s)" -ge "$(date -u -d "$slot" +%s)" ]; then
+              slot="$(date -u -d 'tomorrow 14:00' +%Y-%m-%dT14:00:00Z)"
+            fi
+          fi
           python3 tools/stage_state.py --episode "$SLUG" --ids-file /tmp/staged_ids.txt --slot "$slot"
-          if git diff --quiet -- state; then echo "state/ unchanged"; exit 0; fi
+          # state/<episode>.json is usually a NEW file, and git diff cannot see an
+          # untracked file: this step said "state/ unchanged" and the slot had nothing
+          # to flip. Stage it first, then ask git.
+          git add state
+          if git diff --cached --quiet -- state; then echo "state/ unchanged"; exit 0; fi
           git config user.name "garrabtha-dev"
           git config user.email "garrabtha@gmail.com"
-          git add state
           git commit -m "state: stage $SLUG for the $(date -u +%Y-%m-%d) slot"
           git pull --rebase --autostash origin main
           git push

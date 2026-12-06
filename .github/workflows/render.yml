@@ -19,6 +19,10 @@ on:
         description: "Comment to post on the long video after upload (the affiliate links). Empty = none."
         required: false
         default: ""
+      publish_at:
+        description: "Scheduled publish time (RFC3339 UTC, e.g. 2026-12-07T14:00:00Z). Empty = publish now at the privacy below. A scheduled publish is always private until then."
+        required: false
+        default: ""
       release:
         description: "Publish the rendered masters as public Release assets (needs MEDIA_TOKEN)"
         type: boolean
@@ -179,18 +183,41 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           PRIVACY: ${{ github.event.inputs.privacy || 'private' }}
+          PUBLISH_AT: ${{ github.event.inputs.publish_at || '' }}
         run: |
           set -euo pipefail
           pkg="episodes/${{ steps.slug.outputs.name }}"
           long_id=""
+          if [ -n "$PUBLISH_AT" ] && [ "$PRIVACY" != "private" ]; then
+            echo "::error::a scheduled publish must be private until it goes out; got privacy=$PRIVACY"
+            exit 1
+          fi
           for f in out/*.mp4; do
             thumb=""
             case "$f" in
               *16x9*) if [ -f "$pkg/cover_16x9.png" ]; then thumb="--thumbnail $pkg/cover_16x9.png"; fi ;;
+              *9x16*) if [ -f "$pkg/cover_9x16.png" ]; then thumb="--thumbnail $pkg/cover_9x16.png"; fi ;;
             esac
-            result=$(python3 tools/youtube_upload.py --file "$f" --metadata "$pkg/youtube.json" --privacy "$PRIVACY" $thumb)
+            result=$(python3 tools/youtube_upload.py --file "$f" --metadata "$pkg/youtube.json" \
+                     --privacy "$PRIVACY" ${PUBLISH_AT:+--publish-at "$PUBLISH_AT"} $thumb)
             printf '%s\n' "$result"
             id=$(printf '%s\n' "$result" | sed -n 's/^uploaded id: //p' | head -1)
+            if [ -z "$id" ]; then echo "no id came back for $f, nothing to verify"; continue; fi
+            # The publish gate: never report a state that was not read back from the API.
+            want="$PRIVACY"; [ -n "$PUBLISH_AT" ] && want="private"
+            got=""
+            for i in $(seq 1 12); do
+              line=$(python3 tools/youtube_video.py --state "$id" || true)
+              printf '%s\n' "$line"
+              got=$(printf '%s' "$line" | sed -n 's/.*"privacy": "\([a-z]*\)".*/\1/p')
+              [ "$got" = "$want" ] && break
+              sleep 5
+            done
+            if [ "$got" != "$want" ]; then
+              echo "::error::read back $got for $id, asked for $want - not reporting this as uploaded"
+              exit 1
+            fi
+            echo "read back: $id is $got${PUBLISH_AT:+ until $PUBLISH_AT}"
             case "$f" in *16x9*) long_id="$id" ;; esac
           done
           echo "long_id=$long_id" >> "$GITHUB_OUTPUT"

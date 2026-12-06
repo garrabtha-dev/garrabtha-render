@@ -1,0 +1,110 @@
+#!/usr/bin/env python3
+"""Read a video's real state from YouTube, or delete a video and prove it is gone.
+
+The publish gate is "do not say it is published until the state has been read back
+from the API". This is that read. Standard library only; credentials come from the
+environment (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN), never from the repo.
+
+  python3 tools/youtube_video.py --state VIDEO_ID
+  python3 tools/youtube_video.py --delete VIDEO_ID --confirm VIDEO_ID
+
+--delete refuses a public video, a video with a scheduled publish, and a mismatched
+confirm, and it re-reads after the delete so a delete that did not happen cannot be
+reported as one.
+"""
+import argparse
+import json
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+
+sys.path.insert(0, __file__.rsplit("/", 1)[0])
+from youtube_upload import access_token  # noqa: E402
+
+API = "https://www.googleapis.com/youtube/v3/videos"
+
+
+def call(token, url, method="GET"):
+    req = urllib.request.Request(url, headers={"Authorization": "Bearer " + token}, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            body = r.read().decode("utf-8", "replace")
+            return (json.loads(body) if body.strip() else {}), None
+    except urllib.error.HTTPError as e:
+        return None, (e.code, e.read().decode("utf-8", "replace")[:600])
+
+
+def read(token, vid):
+    url = "%s?part=snippet,status&id=%s" % (API, urllib.parse.quote(vid))
+    data, err = call(token, url)
+    if err:
+        return None, "HTTP %s %s" % err
+    items = (data or {}).get("items") or []
+    if not items:
+        return None, "not found"
+    it = items[0]
+    st = it.get("status", {})
+    return {
+        "id": it.get("id", vid),
+        "title": it.get("snippet", {}).get("title", ""),
+        "privacy": st.get("privacyStatus", ""),
+        "uploadStatus": st.get("uploadStatus", ""),
+        "publishAt": st.get("publishAt", ""),
+        "madeForKids": st.get("selfDeclaredMadeForKids"),
+    }, None
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--state", default="")
+    p.add_argument("--delete", default="")
+    p.add_argument("--confirm", default="")
+    args = p.parse_args()
+
+    token = access_token()
+    if token is None:
+        print("skipped: YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN not set")
+        return 0
+
+    if args.state:
+        st, err = read(token, args.state)
+        if err:
+            print("state: %s %s" % (args.state, err))
+            return 1
+        print(json.dumps(st, ensure_ascii=False))
+        return 0
+
+    if not args.delete:
+        print("ERROR: nothing to do; pass --state or --delete", file=sys.stderr)
+        return 2
+    if args.confirm != args.delete:
+        print("ERROR: --confirm must repeat the same id as --delete", file=sys.stderr)
+        return 2
+    st, err = read(token, args.delete)
+    if err:
+        print("ERROR: cannot read %s before deleting: %s" % (args.delete, err), file=sys.stderr)
+        return 1
+    if st["privacy"] == "public":
+        print("ERROR: %s is public; refusing to delete a published video" % args.delete,
+              file=sys.stderr)
+        return 1
+    if st.get("publishAt"):
+        print("ERROR: %s has a scheduled publish; refusing" % args.delete, file=sys.stderr)
+        return 1
+    url = "%s?id=%s" % (API, urllib.parse.quote(args.delete))
+    _, err = call(token, url, method="DELETE")
+    if err and err[0] != 404:
+        print("ERROR: delete failed: HTTP %s %s" % err, file=sys.stderr)
+        return 1
+    st2, err2 = read(token, args.delete)
+    if err2 == "not found":
+        print("deleted: %s is gone (API says not found)" % args.delete)
+        return 0
+    print("ERROR: delete returned but the video is still readable: %s"
+          % json.dumps(st2, ensure_ascii=False), file=sys.stderr)
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

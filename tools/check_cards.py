@@ -9,6 +9,10 @@ Scope, stated plainly so nothing passes by accident:
   * model codes - a Latin letter followed by at least three digits, the shape
     a model number has (A1383, A1383H11, A1689) - are checked strictly;
   * numbers, including decimals, are checked strictly;
+  * wattages are checked separately and against the card, because a line can
+    say a number the card prints and still be about the wrong product: a line
+    saying eighty watts for a card that prints eighty-seven fails here even
+    though the digits themselves are not the same fault;
   * brand and shop names written in Latin (2B, USB-C, PD) and page hosts are
     printed in the report as not machine-checkable and never fail the build,
     because the voice says them as words ("تو بي", "يو إس بي سي").
@@ -27,7 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 UNITS = {
     "صفر": 0, "واحد": 1, "اتنين": 2, "اثنين": 2, "تلاتة": 3, "تلات": 3, "ثلاثة": 3,
     "أربعة": 4, "اربعة": 4, "خمسة": 5, "خمس": 5, "ستة": 6, "ست": 6, "سبعة": 7,
-    "تمانية": 8, "تمن": 8, "تسعة": 9,
+    "تمانية": 8, "تمانينة": 8, "تمن": 8, "تسعة": 9,
 }
 TEENS = {
     "عشرة": 10, "حداشر": 11, "اتناشر": 12, "تلاتاشر": 13, "أربعتاشر": 14,
@@ -62,6 +66,16 @@ NUMBER_WORDS = (set(UNITS) | set(TEENS) | set(TENS) | set(HUNDREDS) | set(THOUSA
 VOCAB = NUMBER_WORDS | set(LETTERS) | set(DIGIT_WORD) | {"نص", "فاصلة"}
 
 CODE_RE = re.compile(r"^[A-Za-z]\d{3,}[A-Za-z0-9]*$")
+
+# "وفيها واحد تلاتين وات" is "there is a thirty-watt one": the واحد is the
+# indefinite article, not a one. It only counts as an article when it is glued
+# straight onto a tens or hundreds word with no conjunction, which is exactly
+# how it is written; "واحد وتلاتين" keeps its thirty-one.
+ARTICLE_ONE = re.compile(
+    r"واحد\s+(?=(?:تلاتين|عشرين|أربعين|خمسين|ستين|سبعين|تمانين|تسعين|مية|ميتين|ألف|ألفين)\b)")
+
+WATT_UNITS = ("وات", "واط")
+WATT_RE = re.compile(r"(\d+)\s*(?:وات|واط)")
 TOKEN_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9.,:%\-]*")
 
 
@@ -138,6 +152,7 @@ def parse_int(ws):
 
 def parse_numbers(text):
     """Every number the line says, as a set of floats."""
+    text = ARTICLE_ONE.sub("", str(text))
     found = set()
     run = []
     last = [None]
@@ -184,6 +199,39 @@ def parse_numbers(text):
         flush()
     flush()
     return found
+
+
+def parse_wattages(text):
+    """Every wattage the line says, as a set of ints.
+
+    This is the check the number check cannot make: a line can say a number the
+    card also prints and still be talking about the wrong product. Eighty
+    against a card that says eighty-seven passes the number check on the eighty
+    only if the card prints eighty too - which it never does - so the wattages
+    are compared against the card's own wattages, not against the product.
+    """
+    text = ARTICLE_ONE.sub("", str(text))
+    out = set()
+    run = []
+    for w in words(text):
+        if w in WATT_UNITS:
+            v = parse_int(run)
+            if v is not None:
+                out.add(int(round(v)))
+            run = []
+            continue
+        if w in NUMBER_WORDS:
+            run.append(w)
+            continue
+        run = []
+    return out
+
+
+def card_wattages(spec):
+    txt = " ".join(str(t) for _, t in card_strings(spec))
+    out = set(int(m.group(1)) for m in WATT_RE.finditer(txt))
+    out |= parse_wattages(txt)
+    return out
 
 
 def parse_codes(text):
@@ -250,7 +298,14 @@ def main():
     if sh_path.exists():
         pairs = json.loads(sh_path.read_text(encoding="utf-8")).get("pairs") or []
 
-    failures, unchecked, relaxed = [], [], []
+    failures, unchecked, relaxed, watt_failures = [], [], [], []
+    # every wattage any card in the episode prints - the set the voice is
+    # allowed to name. A wattage said out loud that no card prints is a number
+    # nobody has anchored to a product.
+    episode_w = set()
+    for spec in specs:
+        if spec:
+            episode_w |= card_wattages(spec)
     used_pairs = {}
     checked = 0
     for i, spec in enumerate(specs):
@@ -265,6 +320,18 @@ def main():
             continue
         nums = parse_numbers(line)
         codes = parse_codes(line)
+        line_w = parse_wattages(line)
+        card_w = card_wattages(spec)
+        stray = line_w - episode_w
+        if stray:
+            watt_failures.append(
+                "clip %s: the line says %s watts, and no card in the episode prints that wattage"
+                % (clip, ", ".join(str(x) for x in sorted(stray))))
+        if card_w and line_w - card_w:
+            watt_failures.append(
+                "clip %s: the line says %s watts, the card says %s"
+                % (clip, ", ".join(str(x) for x in sorted(line_w - card_w)),
+                   ", ".join(str(x) for x in sorted(card_w))))
         for where, text in card_strings(spec):
             for tok in TOKEN_RE.findall(str(text)):
                 tok = tok.rstrip(".,:%")
@@ -296,6 +363,8 @@ def main():
                         "clip %s %s: number %s is not in the line (line says: %s)"
                         % (clip, where, tok, ", ".join("%g" % n for n in sorted(nums)) or "no number"))
 
+    for w in watt_failures:
+        print("WATTAGE %s" % w)
     print("checked %d digit-bearing strings across %d cards"
           % (checked, sum(1 for s in specs if s)))
     for u in unchecked:
@@ -312,12 +381,15 @@ def main():
                   " check the cards are not being written by hand." % len(used_pairs))
     else:
         print("  none - every card number is said exactly as printed")
-    if failures:
+    if failures or watt_failures:
         print("")
         for f in failures:
             print("FAIL %s" % f)
         print("")
-        print("%d card strings do not match their spoken line" % len(failures))
+        if failures:
+            print("%d card strings do not match their spoken line" % len(failures))
+        if watt_failures:
+            print("%d wattage problems between the voice and the cards" % len(watt_failures))
         return 1
     print("every number and model code on every card is one the line says")
     return 0

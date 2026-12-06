@@ -1,15 +1,4 @@
 {
- "note": "Every deliberate difference between a card number and what the voice says lives here, and nowhere else. The rules for this file: it stays short; every entry carries a why, in words a person can read; and the whole list is reviewed once per episode, before publish, by reading the REVIEW block that tools/check_cards.py prints at the end of the build. It is not a place to put things so the build passes - the moment it becomes that, it stops catching anything. Two entries is normal. If it grows past a handful, the cards are being written by hand again.",
- "pairs": [
-  {
-   "card": 87,
-   "spoken": 80,
-   "why": "تمانين وات, the 87W Anker, said as eighty in these lines"
-  },
-  {
-   "card": 30,
-   "spoken": 31,
-   "why": "واحد وتلاتين وات, the 30W Anker, said as thirty-one on the banned-list line"
-  }
- ]
+ "note": "Every deliberate difference between a card number and what the voice says lives here, and nowhere else. It is empty in this episode, and empty is the normal state. An entry is only for a number the card must print in its real form while the voice says it in a shortened one on purpose - never for a mistake. Each entry carries a why in plain words, and the whole list is read once per episode before publish from the REVIEW block the build prints. If a number fails the check, the answer is to fix the card or re-record the line, not to add an entry here.",
+ "pairs": []
 }

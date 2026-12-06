@@ -1,0 +1,212 @@
+{
+ "slug": "ep2",
+ "fps": 25,
+ "motion_default": "hold",
+ "variants": {
+  "16x9": {
+   "scenes": [
+    {
+     "start": 0.0,
+     "end": 9.307,
+     "source": "images/cards_long/L01a.png"
+    },
+    {
+     "start": 9.307,
+     "end": 37.227,
+     "source": "images/cards_long/L01b.png"
+    },
+    {
+     "start": 37.227,
+     "end": 53.518,
+     "source": "images/cards_long/L02a.png"
+    },
+    {
+     "start": 53.518,
+     "end": 73.429,
+     "source": "images/cards_long/L02b.png"
+    },
+    {
+     "start": 73.429,
+     "end": 92.447,
+     "source": "images/cards_long/L03a.png"
+    },
+    {
+     "start": 92.447,
+     "end": 105.125,
+     "source": "images/cards_long/L03b.png"
+    },
+    {
+     "start": 105.125,
+     "end": 127.782,
+     "source": "images/cards_long/L04a.png"
+    },
+    {
+     "start": 127.782,
+     "end": 150.438,
+     "source": "images/cards_long/L04b.png"
+    },
+    {
+     "start": 150.438,
+     "end": 169.781,
+     "source": "images/cards_long/L05a.png"
+    },
+    {
+     "start": 169.781,
+     "end": 182.676,
+     "source": "images/cards_long/L05b.png"
+    },
+    {
+     "start": 182.676,
+     "end": 197.205,
+     "source": "images/cards_long/L06a.png"
+    },
+    {
+     "start": 197.205,
+     "end": 211.733,
+     "source": "images/cards_long/L06b.png"
+    },
+    {
+     "start": 211.733,
+     "end": 226.421,
+     "source": "images/cards_long/L07a.png"
+    },
+    {
+     "start": 226.421,
+     "end": 238.439,
+     "source": "images/cards_long/L07b.png"
+    },
+    {
+     "start": 238.439,
+     "end": 259.291,
+     "source": "images/cards_long/L08a.png"
+    },
+    {
+     "start": 259.291,
+     "end": 273.193,
+     "source": "images/cards_long/L08b.png"
+    },
+    {
+     "start": 273.193,
+     "end": 297.505,
+     "source": "images/cards_long/L09a.png"
+    },
+    {
+     "start": 297.505,
+     "end": 313.713,
+     "source": "images/cards_long/L09b.png"
+    },
+    {
+     "start": 313.713,
+     "end": 338.94,
+     "source": "images/cards_long/L10a.png"
+    },
+    {
+     "start": 338.94,
+     "end": 365.979,
+     "source": "images/cards_long/L11a.png"
+    },
+    {
+     "start": 365.979,
+     "end": 375.331,
+     "source": "images/cards_long/L12a.png"
+    }
+   ],
+   "audio": {
+    "clips": [
+     {
+      "file": "audio_m4a/p01.m4a",
+      "start": 0.0,
+      "end": 37.227
+     },
+     {
+      "file": "audio_m4a/p02.m4a",
+      "start": 37.227,
+      "end": 73.429
+     },
+     {
+      "file": "audio_m4a/p03.m4a",
+      "start": 73.429,
+      "end": 105.125
+     },
+     {
+      "file": "audio_m4a/p04.m4a",
+      "start": 105.125,
+      "end": 150.438
+     },
+     {
+      "file": "audio_m4a/p05.m4a",
+      "start": 150.438,
+      "end": 182.676
+     },
+     {
+      "file": "audio_m4a/p06.m4a",
+      "start": 182.676,
+      "end": 211.733
+     },
+     {
+      "file": "audio_m4a/p07.m4a",
+      "start": 211.733,
+      "end": 238.439
+     },
+     {
+      "file": "audio_m4a/p08.m4a",
+      "start": 238.439,
+      "end": 273.193
+     },
+     {
+      "file": "audio_m4a/p09.m4a",
+      "start": 273.193,
+      "end": 313.713
+     },
+     {
+      "file": "audio_m4a/p10.m4a",
+      "start": 313.713,
+      "end": 338.94
+     },
+     {
+      "file": "audio_m4a/p11.m4a",
+      "start": 338.94,
+      "end": 365.979
+     },
+     {
+      "file": "audio_m4a/p12.m4a",
+      "start": 365.979,
+      "end": 375.331
+     }
+    ]
+   }
+  },
+  "9x16": {
+   "scenes": [
+    {
+     "start": 0.0,
+     "end": 8.31,
+     "source": "images/cards_short/c01.png"
+    },
+    {
+     "start": 8.31,
+     "end": 22.372,
+     "source": "images/cards_short/c02.png"
+    },
+    {
+     "start": 22.372,
+     "end": 35.156,
+     "source": "images/cards_short/c03.png"
+    },
+    {
+     "start": 35.156,
+     "end": 47.94,
+     "source": "images/cards_short/c04.png"
+    },
+    {
+     "start": 47.94,
+     "end": 63.92,
+     "source": "images/cards_short/c05.png"
+    }
+   ],
+   "audio": {
+    "file": "audio_m4a/short.m4a"
+   }
+  }
+ }
+}

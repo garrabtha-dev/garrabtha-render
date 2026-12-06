@@ -39,6 +39,10 @@ on:
         description: "Upload only the files whose name contains this (e.g. short). Empty = upload every rendered file."
         required: false
         default: ""
+      go_live:
+        description: "Stage these ids in state/<episode>.json so the 16:00 Cairo slot flips them public with videos.update"
+        type: boolean
+        default: false
       long_test_minutes:
         description: "Build a synthetic episode of N minutes from ep2 and render it (0 = off). Measures long-form time and size."
         required: false
@@ -48,6 +52,9 @@ on:
       - "episodes/**"
       - "render/**"
       - ".github/workflows/render.yml"
+
+permissions:
+  contents: write
 
 concurrency:
   # One render per episode at a time, and never cancel a render that is already
@@ -308,9 +315,36 @@ jobs:
               echo "read back: $id is $got${PUBLISH_AT:+ until $PUBLISH_AT}"
               echo "- $id: uploaded, read back as $got${PUBLISH_AT:+ (publishes $PUBLISH_AT)}" >> "$GITHUB_STEP_SUMMARY"
             fi
-            case "$f" in *16x9*) long_id="$id" ;; esac
+            case "$f" in
+              *16x9*) long_id="$id"; shape=16x9 ;;
+              *9x16*) shape=9x16 ;;
+              *short*) shape=short ;;
+              *) shape="" ;;
+            esac
+            if [ -n "$shape" ]; then echo "$shape $id" >> /tmp/staged_ids.txt; fi
           done
           echo "long_id=$long_id" >> "$GITHUB_OUTPUT"
+
+      - name: Record the ids so the slot can flip them
+        # Only when the run was told to stage. A plain private upload (a re-upload,
+        # a duplicate kept as a backup) must never leave a file that would put it on
+        # the channel at 16:00.
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.upload == 'true' && (github.event.inputs.go_live == 'true' || github.event.inputs.publish_at != '') }}
+        env:
+          SLUG: ${{ steps.slug.outputs.name }}
+          PUBLISH_AT: ${{ github.event.inputs.publish_at || '' }}
+        run: |
+          set -euo pipefail
+          slot="$PUBLISH_AT"
+          if [ -z "$slot" ]; then slot="$(date -u +%Y-%m-%d)T14:00:00Z"; fi
+          python3 tools/stage_state.py --episode "$SLUG" --ids-file /tmp/staged_ids.txt --slot "$slot"
+          if git diff --quiet -- state; then echo "state/ unchanged"; exit 0; fi
+          git config user.name "garrabtha-dev"
+          git config user.email "garrabtha@gmail.com"
+          git add state
+          git commit -m "state: stage $SLUG for the $(date -u +%Y-%m-%d) slot"
+          git pull --rebase --autostash origin main
+          git push
 
       - name: Post the first comment
         # Non-fatal on purpose: the upload has already succeeded by this point, and a

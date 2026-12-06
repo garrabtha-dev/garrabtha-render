@@ -1,0 +1,199 @@
+#!/usr/bin/env python3
+"""Put a staged episode live at the channel's slot with videos.update.
+
+Why this exists. The slot run uploads private and normally lets YouTube's own
+publishAt do the flip: that is exact to the second and does not depend on
+GitHub's cron, which has started this repository's scheduled runs up to 15
+minutes late. Two cases publishAt does not cover, and this script does:
+
+  * a slot that started late. The slot workflow refuses to ask YouTube for a
+    publish time that is already in the past, so that video sits private with
+    no flip scheduled. This flips it.
+  * a correction. Title and description can be rewritten with videos.update
+    right up to the slot, because the video is already on the channel and only
+    its privacy is waiting.
+
+The upload step writes state/<episode>.json:
+
+  {"episode": "ep13", "slot": "2026-12-07T14:00:00Z",
+   "ids": {"16x9": "abc", "9x16": "def", "short": "ghi"}, "published_at": null}
+
+Every call prints the state the API answers with. Nothing is reported as live
+that was not read back.
+
+Usage:
+  python3 tools/go_live.py                     # every entry whose slot has passed
+  python3 tools/go_live.py --episode ep13      # that entry now, whatever its slot
+  python3 tools/go_live.py --dry-run           # print the plan, call nothing
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+STATE_DIR = ROOT / "state"
+
+
+def die(msg):
+    sys.stderr.write(msg + "\n")
+    raise SystemExit(1)
+
+
+def access_token():
+    cid = os.environ.get("YT_CLIENT_ID")
+    secret = os.environ.get("YT_CLIENT_SECRET")
+    refresh = os.environ.get("YT_REFRESH_TOKEN")
+    if not (cid and secret and refresh):
+        die("missing YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN")
+    data = urllib.parse.urlencode({
+        "client_id": cid, "client_secret": secret,
+        "refresh_token": refresh, "grant_type": "refresh_token",
+    }).encode()
+    req = urllib.request.Request("https://oauth2.googleapis.com/token", data=data)
+    with urllib.request.urlopen(req, timeout=60) as r:
+        payload = json.load(r)
+    if "access_token" not in payload:
+        die("token refresh returned no access_token: %s" % json.dumps(payload)[:400])
+    return payload["access_token"]
+
+
+def read_video(token, vid):
+    url = ("https://www.googleapis.com/youtube/v3/videos"
+           "?part=snippet,status&id=" + urllib.parse.quote(vid))
+    req = urllib.request.Request(url, headers={"Authorization": "Bearer " + token})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        payload = json.load(r)
+    items = payload.get("items") or []
+    if not items:
+        return None
+    it = items[0]
+    return {
+        "title": it.get("snippet", {}).get("title"),
+        "privacy": it.get("status", {}).get("privacyStatus"),
+        "uploadStatus": it.get("status", {}).get("uploadStatus"),
+        "publishAt": it.get("status", {}).get("publishAt"),
+        "containsSyntheticMedia": it.get("status", {}).get("containsSyntheticMedia"),
+    }
+
+
+def put_video(token, vid, snippet, status):
+    body = {"id": vid, "snippet": snippet, "status": status}
+    req = urllib.request.Request(
+        "https://www.googleapis.com/youtube/v3/videos?part=snippet,status",
+        data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
+        headers={"Authorization": "Bearer " + token,
+                 "Content-Type": "application/json; charset=UTF-8"},
+        method="PUT")
+    with urllib.request.urlopen(req, timeout=90) as r:
+        return json.load(r)
+
+
+def due(entry, now):
+    slot = entry.get("slot")
+    if not slot:
+        return True
+    try:
+        when = dt.datetime.strptime(slot, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+    except ValueError:
+        die("state file has an unreadable slot: %r" % slot)
+    return now >= when
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--episode", help="only this episode, whatever its slot")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--state-dir", default=str(STATE_DIR))
+    args = ap.parse_args()
+
+    now = dt.datetime.now(dt.timezone.utc)
+    files = sorted(Path(args.state_dir).glob("*.json"))
+    if not files:
+        print("no state files under %s: nothing is waiting to go live" % args.state_dir)
+        return
+    if args.dry_run:
+        token = ""
+    else:
+        token = access_token()
+
+    did_any = False
+    for path in files:
+        entry = json.loads(path.read_text(encoding="utf-8"))
+        ep = entry.get("episode") or path.stem
+        if args.episode and ep != args.episode:
+            continue
+        if entry.get("published_at"):
+            print("== %s already live at %s" % (ep, entry["published_at"]))
+            continue
+        if not args.episode and not due(entry, now):
+            print("== %s not due yet (slot %s)" % (ep, entry.get("slot")))
+            continue
+
+        meta_path = ROOT / "episodes" / ep / "youtube.json"
+        if not meta_path.exists():
+            die("state/%s.json names episode %s but %s is missing" % (ep, ep, meta_path))
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        ids = entry.get("ids") or {}
+        if not ids:
+            die("state/%s.json carries no ids" % ep)
+
+        for shape, vid in ids.items():
+            m = meta.get(shape)
+            if not m:
+                die("episodes/%s/youtube.json has no %r entry" % (ep, shape))
+            snippet = {
+                "title": m["title"][:100],
+                # the description goes out exactly as the episode wrote it: no AI
+                # wording is added here, the channel's own rule is none anywhere
+                "description": (m.get("description") or "").rstrip()[:4900],
+                "categoryId": str(m.get("categoryId", "22")),
+            }
+            if m.get("tags"):
+                snippet["tags"] = m["tags"]
+            status = {
+                "privacyStatus": "public",
+                "selfDeclaredMadeForKids": bool(m.get("madeForKids", False)),
+                "containsSyntheticMedia": bool(m.get("synthetic", True)),
+            }
+            print("== %s %s %s -> public" % (ep, shape, vid))
+            print("   title: %s" % snippet["title"])
+            if args.dry_run:
+                continue
+            before = read_video(token, vid)
+            if before is None:
+                die("%s is not on this channel (videos.list returned no item)" % vid)
+            print("   before: %s" % json.dumps(before, ensure_ascii=False))
+            if before["privacy"] == "public":
+                print("   already public, rewriting the metadata only")
+                # drop publishAt so a stale schedule cannot fight the state
+            try:
+                put_video(token, vid, snippet, status)
+            except urllib.error.HTTPError as e:
+                die("update failed for %s: HTTP %s %s"
+                    % (vid, e.code, e.read().decode("utf-8", "replace")[:600]))
+            after = read_video(token, vid)
+            print("   after:  %s" % json.dumps(after, ensure_ascii=False))
+            if not after or after["privacy"] != "public":
+                die("%s did not read back as public: %s" % (vid, json.dumps(after)))
+            print("   url: https://youtu.be/%s" % vid)
+
+        if args.dry_run:
+            print("== %s: dry run, nothing written" % ep)
+            continue
+        entry["published_at"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        path.write_text(json.dumps(entry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print("== %s: marked published at %s" % (ep, entry["published_at"]))
+        did_any = True
+
+    if not did_any and not args.dry_run:
+        print("nothing was due")
+
+
+if __name__ == "__main__":
+    main()

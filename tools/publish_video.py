@@ -5,9 +5,9 @@ metadata that goes with it.
   python3 tools/publish_video.py --episode ep12 --ids 16x9:4-ShC8HvV_I,short:X6QFKHpKzP0 --privacy public
 
 Why this exists: a re-uploaded video carries a private title suffix that must
-not survive the publish, and the channel's grant has no youtube.readonly, so the
-metadata cannot be read back and patched - it has to be written whole from
-episodes/<ep>/youtube.json.
+not survive the publish, and a partial patch would have to read the current
+metadata first and merge it. Writing the whole snippet from
+episodes/<ep>/youtube.json is one call and cannot leave a half-updated video.
 
 Every number of the run is printed, including the state the API answers with.
 """

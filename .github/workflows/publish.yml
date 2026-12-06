@@ -1,39 +1,101 @@
 name: publish-video
 
-# Flip a video that is already on the channel to another privacy state, and
-# write its public metadata at the same time. No render, no upload: this is the
-# publish step on its own, so it takes seconds and cannot touch the files.
+# The go-live step, and the repair step.
+#
+# An episode is uploaded private and YouTube's own publishAt does the flip at the
+# slot: exact to the second, and independent of GitHub's cron, which has started
+# this repository's scheduled runs up to 15 minutes late. Two things that does not
+# cover, and this workflow does:
+#
+#   * a slot run that started after the slot. It refuses to ask YouTube for a
+#     publish time in the past, so the video sits private with nothing scheduled.
+#     The state file it wrote is picked up here and flipped with videos.update.
+#   * a correction. Title and description are rewritten from episodes/<ep>/
+#     youtube.json right up to the slot, on the same video id. One id per
+#     episode, no second copy.
+#
+# Runs at 14:00:00Z (16:00 Cairo, the channel's slot) and on dispatch. Every call
+# prints the state the API answers with; nothing is called live that was not read
+# back. A dispatch with ids still does the old thing: flip those ids now.
 on:
+  schedule:
+    - cron: "0 14 * * *"
   workflow_dispatch:
     inputs:
       episode:
-        description: "Episode package whose youtube.json holds the public metadata (e.g. ep12)"
-        required: true
+        description: "Episode package whose youtube.json holds the public metadata (e.g. ep12). Empty = use state/*.json"
+        required: false
+        default: ""
       ids:
-        description: "shape:videoId pairs, comma separated (e.g. 16x9:abc123,short:def456)"
-        required: true
+        description: "shape:videoId pairs, comma separated (e.g. 16x9:abc123,short:def456). Empty = flip whatever state/ says is due"
+        required: false
+        default: ""
       privacy:
-        description: "private, unlisted or public"
-        required: true
+        description: "private, unlisted or public (only used with ids)"
+        required: false
         default: "public"
       synthetic:
         description: "Declare the synthetic voice in the video status (true/false)"
         required: false
         default: "true"
+      dry_run:
+        description: "Print the plan and change nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
 
 jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Set state
+
+      - name: Flip the ids named on the dispatch
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.ids != ''
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          EP: ${{ github.event.inputs.episode }}
+          IDS: ${{ github.event.inputs.ids }}
+          PRIVACY: ${{ github.event.inputs.privacy }}
+          SYNTHETIC: ${{ github.event.inputs.synthetic }}
+          DRY: ${{ github.event.inputs.dry_run }}
         run: |
           set -euo pipefail
-          python3 tools/publish_video.py --episode "${{ github.event.inputs.episode }}" \
-            --ids "${{ github.event.inputs.ids }}" \
-            --privacy "${{ github.event.inputs.privacy }}" \
-            --synthetic "${{ github.event.inputs.synthetic }}"
+          if [ -z "$EP" ]; then echo "::error::--ids needs --episode too"; exit 1; fi
+          extra=""
+          [ "$DRY" = "true" ] && extra="--dry-run"
+          python3 tools/publish_video.py --episode "$EP" --ids "$IDS" \
+            --privacy "$PRIVACY" --synthetic "$SYNTHETIC" $extra
+
+      - name: Put live whatever the slot left waiting
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          EP: ${{ github.event.inputs.episode }}
+          DRY: ${{ github.event.inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          args=()
+          [ -n "$EP" ] && args+=(--episode "$EP")
+          [ "$DRY" = "true" ] && args+=(--dry-run)
+          python3 tools/go_live.py "${args[@]+"${args[@]}"}"
+
+      - name: Keep the state file true
+        if: github.event.inputs.dry_run != 'true'
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- state; then
+            echo "state/ unchanged"
+            exit 0
+          fi
+          git config user.name "garrabtha-dev"
+          git config user.email "garrabtha@gmail.com"
+          git add state
+          git commit -m "publish: mark what went live ($(date -u +%Y-%m-%dT%H:%MZ))"
+          git pull --rebase --autostash origin main
+          git push

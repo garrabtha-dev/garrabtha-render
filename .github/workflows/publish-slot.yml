@@ -93,6 +93,10 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
           echo "episode=$ep" >> "$GITHUB_OUTPUT"
           echo "publish_at=$pub" >> "$GITHUB_OUTPUT"
+          # A missed slot is the one case where YouTube's publishAt cannot do the
+          # flip: the time it would be told is already past. That run stages its
+          # ids instead, and publish.yml flips them with videos.update.
+          if [ -n "$missed" ]; then echo "go_live=true" >> "$GITHUB_OUTPUT"; else echo "go_live=" >> "$GITHUB_OUTPUT"; fi
 
       - name: Dispatch the render and the upload
         if: steps.slot.outputs.episode != '' && github.event.inputs.dry_run != 'true'
@@ -100,11 +104,13 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           EP: ${{ steps.slot.outputs.episode }}
           PUB: ${{ steps.slot.outputs.publish_at }}
+          GO_LIVE: ${{ steps.slot.outputs.go_live }}
           REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
           args=(-f episode="$EP" -f upload=true -f privacy=private)
           if [ -n "$PUB" ]; then args+=(-f publish_at="$PUB"); fi
+          if [ "$GO_LIVE" = "true" ]; then args+=(-f go_live=true); fi
           echo "dispatching render-episode: ${args[*]}"
           gh workflow run render.yml --repo "$REPO" "${args[@]}"
           sleep 10

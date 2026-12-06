@@ -172,6 +172,11 @@ jobs:
           echo "long_id=$long_id" >> "$GITHUB_OUTPUT"
 
       - name: Post the first comment
+        # Non-fatal on purpose: the upload has already succeeded by this point, and a
+        # run that published the videos must not turn red over a comment. The channel's
+        # current authorisation cannot post comments at all (it has no comment scope),
+        # so this step will report the refusal in the log and leave the job green.
+        continue-on-error: true
         if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.upload == 'true' && github.event.inputs.first_comment != '' }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -182,7 +187,8 @@ jobs:
         run: |
           set -euo pipefail
           if [ -z "$LONG_ID" ]; then echo "no long video id, skipping the comment"; exit 0; fi
-          python3 tools/yt_comment.py --video "$LONG_ID" --text "$FIRST_COMMENT"
+          python3 tools/yt_comment.py --video "$LONG_ID" --text "$FIRST_COMMENT" \
+            || echo "::warning title=Comment not posted::the video is published; the comment failed (usually a missing comment scope on the channel authorisation). Post it by hand or re-authorise with the comment scope."
 
       - name: Publish master to public release
         if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.release == 'true' }}

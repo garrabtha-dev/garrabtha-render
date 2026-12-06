@@ -1,0 +1,222 @@
+{
+ "long_video_duration": 375.307,
+ "short_video_duration": 63.92,
+ "long_clips": [
+  {
+   "clip": "p01",
+   "start": 0.0,
+   "end": 37.227
+  },
+  {
+   "clip": "p02",
+   "start": 37.227,
+   "end": 73.429
+  },
+  {
+   "clip": "p03",
+   "start": 73.429,
+   "end": 105.125
+  },
+  {
+   "clip": "p04",
+   "start": 105.125,
+   "end": 150.438
+  },
+  {
+   "clip": "p05",
+   "start": 150.438,
+   "end": 182.676
+  },
+  {
+   "clip": "p06",
+   "start": 182.676,
+   "end": 211.733
+  },
+  {
+   "clip": "p07",
+   "start": 211.733,
+   "end": 238.439
+  },
+  {
+   "clip": "p08",
+   "start": 238.439,
+   "end": 273.193
+  },
+  {
+   "clip": "p09",
+   "start": 273.193,
+   "end": 313.713
+  },
+  {
+   "clip": "p10",
+   "start": 313.713,
+   "end": 338.94
+  },
+  {
+   "clip": "p11",
+   "start": 338.94,
+   "end": 365.979
+  },
+  {
+   "clip": "p12",
+   "start": 365.979,
+   "end": 375.331
+  }
+ ],
+ "long_card_windows": [
+  {
+   "clip": "p01",
+   "card": "L01a",
+   "start": 0.0,
+   "end": 9.307
+  },
+  {
+   "clip": "p01",
+   "card": "L01b",
+   "start": 9.307,
+   "end": 37.227
+  },
+  {
+   "clip": "p02",
+   "card": "L02a",
+   "start": 37.227,
+   "end": 53.518
+  },
+  {
+   "clip": "p02",
+   "card": "L02b",
+   "start": 53.518,
+   "end": 73.429
+  },
+  {
+   "clip": "p03",
+   "card": "L03a",
+   "start": 73.429,
+   "end": 92.447
+  },
+  {
+   "clip": "p03",
+   "card": "L03b",
+   "start": 92.447,
+   "end": 105.125
+  },
+  {
+   "clip": "p04",
+   "card": "L04a",
+   "start": 105.125,
+   "end": 127.782
+  },
+  {
+   "clip": "p04",
+   "card": "L04b",
+   "start": 127.782,
+   "end": 150.438
+  },
+  {
+   "clip": "p05",
+   "card": "L05a",
+   "start": 150.438,
+   "end": 169.781
+  },
+  {
+   "clip": "p05",
+   "card": "L05b",
+   "start": 169.781,
+   "end": 182.676
+  },
+  {
+   "clip": "p06",
+   "card": "L06a",
+   "start": 182.676,
+   "end": 197.205
+  },
+  {
+   "clip": "p06",
+   "card": "L06b",
+   "start": 197.205,
+   "end": 211.733
+  },
+  {
+   "clip": "p07",
+   "card": "L07a",
+   "start": 211.733,
+   "end": 226.421
+  },
+  {
+   "clip": "p07",
+   "card": "L07b",
+   "start": 226.421,
+   "end": 238.439
+  },
+  {
+   "clip": "p08",
+   "card": "L08a",
+   "start": 238.439,
+   "end": 259.291
+  },
+  {
+   "clip": "p08",
+   "card": "L08b",
+   "start": 259.291,
+   "end": 273.193
+  },
+  {
+   "clip": "p09",
+   "card": "L09a",
+   "start": 273.193,
+   "end": 297.505
+  },
+  {
+   "clip": "p09",
+   "card": "L09b",
+   "start": 297.505,
+   "end": 313.713
+  },
+  {
+   "clip": "p10",
+   "card": "L10a",
+   "start": 313.713,
+   "end": 338.94
+  },
+  {
+   "clip": "p11",
+   "card": "L11a",
+   "start": 338.94,
+   "end": 365.979
+  },
+  {
+   "clip": "p12",
+   "card": "L12a",
+   "start": 365.979,
+   "end": 375.331
+  }
+ ],
+ "short_card_windows": [
+  {
+   "card": "c01",
+   "start": 0.0,
+   "end": 8.31
+  },
+  {
+   "card": "c02",
+   "start": 8.31,
+   "end": 22.372
+  },
+  {
+   "card": "c03",
+   "start": 22.372,
+   "end": 35.156
+  },
+  {
+   "card": "c04",
+   "start": 35.156,
+   "end": 47.94
+  },
+  {
+   "card": "c05",
+   "start": 47.94,
+   "end": 63.92
+  }
+ ],
+ "notes": "long clip/card windows are exact: derived from audio_slow wav durations and long/build_long_ep2.py fractions, scaled to the final file duration. short card windows exact. short line-level cues in ep2_short_ar_APPROX.srt are estimated by character share, not measured."
+}

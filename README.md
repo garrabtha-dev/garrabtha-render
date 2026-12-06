@@ -179,3 +179,11 @@ flips an episode public on its own.
 
 The first comment needs a channel grant that carries the comment scope. Without it the
 step reports the refusal in the log and leaves the job green.
+
+The channel's current authorisation is upload-only: it can insert a video, and it cannot
+read one back, delete one, or comment (all three return 403 insufficientPermissions).
+So after an upload the step tries to read the privacy state back and, when the read is
+refused, records "uploaded, state NOT verified" instead of claiming a state. Adding
+`youtube.readonly` (and `youtube.force-ssl` for comments and deletes) to the grant is
+what turns the read-back into a real check. `episodes/upload_probe` is the throwaway
+package for testing this path end to end.

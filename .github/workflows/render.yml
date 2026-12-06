@@ -206,18 +206,30 @@ jobs:
             # The publish gate: never report a state that was not read back from the API.
             want="$PRIVACY"; [ -n "$PUBLISH_AT" ] && want="private"
             got=""
+            refused=""
             for i in $(seq 1 12); do
               line=$(python3 tools/youtube_video.py --state "$id" || true)
               printf '%s\n' "$line"
+              case "$line" in
+                *insufficientPermissions*|*"insufficient authentication scopes"*) refused=1 ;;
+              esac
               got=$(printf '%s' "$line" | sed -n 's/.*"privacy": "\([a-z]*\)".*/\1/p')
               [ "$got" = "$want" ] && break
+              [ -n "$refused" ] && break
               sleep 5
             done
-            if [ "$got" != "$want" ]; then
+            if [ -n "$refused" ]; then
+              # The upload worked; the token simply cannot read a video back. Say exactly
+              # that, and do not claim a state that was never seen.
+              echo "::warning title=State not verified::uploaded $id but the channel authorisation cannot read a video back (403 insufficientPermissions). Add youtube.readonly to the channel grant."
+              echo "- $id: uploaded, state NOT verified (the token cannot read)" >> "$GITHUB_STEP_SUMMARY"
+            elif [ "$got" != "$want" ]; then
               echo "::error::read back $got for $id, asked for $want - not reporting this as uploaded"
               exit 1
+            else
+              echo "read back: $id is $got${PUBLISH_AT:+ until $PUBLISH_AT}"
+              echo "- $id: uploaded, read back as $got${PUBLISH_AT:+ (publishes $PUBLISH_AT)}" >> "$GITHUB_STEP_SUMMARY"
             fi
-            echo "read back: $id is $got${PUBLISH_AT:+ until $PUBLISH_AT}"
             case "$f" in *16x9*) long_id="$id" ;; esac
           done
           echo "long_id=$long_id" >> "$GITHUB_OUTPUT"

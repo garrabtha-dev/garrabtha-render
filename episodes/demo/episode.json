@@ -1,0 +1,72 @@
+{
+  "slug": "demo",
+  "title": "مراجعة مواصفات - مش تجربة عملية",
+  "fps": 25,
+  "audio": "voice.mp3",
+  "style": {
+    "font": "Noto Sans Arabic",
+    "bold": true,
+    "primary": "&H00FFFFFF",
+    "outline_colour": "&H00000000",
+    "back_colour": "&H80000000",
+    "shadow": 2
+  },
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "source": "images/scene1.jpg",
+      "motion": "hold",
+      "label": "title card"
+    },
+    {
+      "start": 3.0,
+      "end": 7.5,
+      "source": "images/scene2.jpg",
+      "motion": "zoom_in"
+    },
+    {
+      "start": 7.5,
+      "end": 11.5,
+      "source": "images/scene3.jpg",
+      "motion": "pan_left"
+    },
+    {
+      "start": 11.5,
+      "end": 15.0,
+      "source": "images/scene1.jpg",
+      "motion": "zoom_out"
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.3,
+      "end": 3.0,
+      "text": "مراجعة مواصفات - مش تجربة عملية"
+    },
+    {
+      "start": 3.0,
+      "end": 6.2,
+      "text": "adidas Galaxy 7 موديل ID8757، نفس الجزمة بتلات أسعار"
+    },
+    {
+      "start": 6.2,
+      "end": 9.4,
+      "text": "2,429 جنيه على جوميا، و2,529.45 على أمازون مصر"
+    },
+    {
+      "start": 9.4,
+      "end": 12.2,
+      "text": "و3,449.25 على موقع adidas ومكتوب إنها كانت 4,599"
+    },
+    {
+      "start": 12.2,
+      "end": 15.0,
+      "text": "الوزن 319 جرام على مقاس UK 8.5، فرق النعل 6 مللي"
+    }
+  ],
+  "fit": {
+    "16x9": "cover",
+    "9x16": "contain_blur"
+  }
+}

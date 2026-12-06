@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 # primitives render/render.py can actually draw
-RENDERABLE = {"card_hold", "caption_overlay", "split_screen", "dialogue_split", "quote", "chart"}
+RENDERABLE = {"card_hold", "caption_overlay", "split_screen", "dialogue_split", "quote", "chart", "broll_cutaway"}
 ROLE_AR = {"reviewer": "مراجع", "advisor": "مستشار", "expert": "خبير",
            "buyer": "مشتري", "seller": "بائع", "presenter": "مقدّم"}
 CANVAS = {"16x9": (1920, 1080), "9x16": (1080, 1920), "1x1": (1080, 1080)}
@@ -94,6 +94,7 @@ def main():
     font = ROOT / "fonts" / tpl.get("style", {}).get("font", "Cairo-ExtraBold.ttf")
 
     quotes = expand(slots["quote"], len(voice_files)) if "quote" in slots else None
+    broll = expand(slots["broll"], len(voice_files)) if "broll" in slots else None
     chart_data = None
     if "chart_data" in slots:
         cd = slots["chart_data"]
@@ -154,9 +155,21 @@ def main():
             source = "build/cap_%02d.png" % i
             textcard.compose(pkg / cards[i], str(captions[i]), pkg / source,
                              font_path=font, size=CANVAS.get(args.shape, (1920, 1080)))
-        scenes.append({"start": round(t, 3), "end": round(t + d, 3), "source": source,
-                       "template": template_id, "shot": tpl["shots"][0]["id"],
-                       "character": character, "motion": tpl["shots"][0].get("motion", "hold")})
+        shot_id = tpl["shots"][0]["id"]
+        if broll and broll[i]:
+            # card for the first beat, then the cutaway carries the rest of the line
+            lead = round(min(2.5, max(1.2, d * 0.35)), 3)
+            scenes.append({"start": round(t, 3), "end": round(t + lead, 3), "source": source,
+                           "template": template_id, "shot": shot_id,
+                           "character": character, "motion": "hold"})
+            scenes.append({"start": round(t + lead, 3), "end": round(t + d, 3),
+                           "source": broll[i], "template": template_id,
+                           "shot": shot_id + "_broll", "character": character,
+                           "motion": "hold"})
+        else:
+            scenes.append({"start": round(t, 3), "end": round(t + d, 3), "source": source,
+                           "template": template_id, "shot": shot_id,
+                           "character": character, "motion": "hold"})
         clips.append({"file": v, "start": round(t, 3), "end": round(t + d, 3), "character": character})
         t += d
 

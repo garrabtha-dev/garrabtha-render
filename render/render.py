@@ -198,7 +198,8 @@ def render_variant(package, episode, canvas_name, out_path, fonts_dir):
         dur = sc["end"] - sc["start"]
         frames = max(1, int(round(dur * fps)))
         if src.suffix.lower() in VIDEO_EXT:
-            inputs.append(["-i", str(src)])
+            # loop a b-roll clip that is shorter than its scene so the window is filled
+            inputs.append(["-stream_loop", "-1", "-i", str(src)])
             idx = len(inputs) - 1
             parts.append("[%d:v]fps=%d,scale=%d:%d:force_original_aspect_ratio=increase,"
                          "crop=%d:%d,setsar=1,trim=duration=%.3f,setpts=PTS-STARTPTS[v%d]"

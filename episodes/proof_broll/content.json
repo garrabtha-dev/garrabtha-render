@@ -1,0 +1,28 @@
+{
+ "template": "reaction_phones_not_worth_it",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "presenter": "garrabtha_narrator",
+  "card": [
+   "../ep2/images/cards_long/L01a.png",
+   "../ep2/images/cards_long/L02a.png",
+   "../ep2/images/cards_long/L03a.png"
+  ],
+  "voice": [
+   "../ep2/audio_m4a/p01.m4a",
+   "../ep2/audio_m4a/p02.m4a",
+   "../ep2/audio_m4a/p03.m4a"
+  ],
+  "broll": [
+   null,
+   "build/broll_standin.mp4",
+   "build/broll_standin.mp4"
+  ],
+  "reaction": [
+   "بص على الفرق بنفسك",
+   "السعر بيتغير كل أسبوع",
+   "وده اللي بيخلي المقارنة مهمة"
+  ]
+ }
+}

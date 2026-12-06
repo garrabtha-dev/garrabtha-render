@@ -12,6 +12,36 @@ Turns one episode package into the channel's two deliverables, with no human ste
 Both come out of one GitHub Actions run as workflow artifacts. Free tooling only:
 GitHub free plan, `ffmpeg`, Python standard library. No paid service, no card.
 
+## The repo is the base
+
+Everything the channel runs on lives here and is versioned here. Nothing of it lives
+only on someone's machine.
+
+| path | what it is |
+| --- | --- |
+| `render/render.py` | the renderer: cards + audio -> the two shapes |
+| `templates/<name>.json` | one content type per file |
+| `characters/<id>.json` | one reusable character per file |
+| `channels/<id>.json` | a channel's look and its upload target |
+| `episodes/<ep>/episode.json` | the episode's shot list |
+| `docs/schema/*.json` | the JSON Schema each of those files must follow |
+| `tools/validate_repo.py` | checks every data file and every reference; CI runs it |
+
+Adding a content type or a character means committing one JSON file. No code change:
+a template names its slots and its shots, a character names its voice and its look,
+and an episode references both by id.
+
+```json
+{"id": "garrabtha_narrator", "version": 1,
+ "name": {"ar": "الراوي"},
+ "voice": {"kind": "recorded", "lang": "ar-EG"},
+ "look": {"avatar": "episodes/ep2/images/cards_long/L01a.png"}}
+```
+
+Credentials are never stored in these files. A channel file names the repo secret
+prefix instead (`"secret_prefix": "YT_"`), and the token itself lives only as a
+GitHub secret.
+
 ## How the channel's episodes are built
 
 This matters, because it is not a subtitle pipeline. In ep2 (the reference) the Arabic

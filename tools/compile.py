@@ -171,6 +171,17 @@ def main():
                                        title=c_title, unit=c_unit, footer=c_footer,
                                        floor=c_floor,
                                        card_path=(pkg / shape_cards[i]) if shape_cards[i] else None)
+            elif card_text and card_text[i] and card_text[i].get("kind") == "pairs":
+                spec = card_text[i]
+                source = "build/%s_pairs_%02d.png" % (shape, i)
+                textcard.compose_pairs(
+                    pkg / source, size=canvas, font_path=font,
+                    headline=spec.get("headline", ""),
+                    subtitle=spec.get("subtitle", ""),
+                    items=spec.get("items") or [],
+                    badge=slots.get("badge") or "إزاي تختار",
+                    label=slots.get("spec_label") or "مراجعة مواصفات - مش تجربة عملية",
+                    footnote=spec.get("footnote") or slots.get("spec_footnote"))
             elif card_text and card_text[i]:
                 spec = card_text[i]
                 source = "build/%s_spec_%02d.png" % (shape, i)

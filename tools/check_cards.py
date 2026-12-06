@@ -271,6 +271,11 @@ def card_strings(spec):
     out = [("headline", spec.get("headline") or "")]
     for i, b in enumerate(spec.get("bullets") or []):
         out.append(("bullet %d" % (i + 1), b))
+    for i, it in enumerate(spec.get("items") or []):
+        out.append(("item %d code" % (i + 1), it.get("code") or ""))
+        out.append(("item %d label" % (i + 1), it.get("label") or ""))
+    if spec.get("subtitle"):
+        out.append(("subtitle", spec["subtitle"]))
     if spec.get("footnote"):
         out.append(("footnote", spec["footnote"]))
     return out
@@ -363,6 +368,62 @@ def main():
                         "clip %s %s: number %s is not in the line (line says: %s)"
                         % (clip, where, tok, ", ".join("%g" % n for n in sorted(nums)) or "no number"))
 
+    # ---- cards that are not one line's card -------------------------------
+    # A chart or a cover is held across several lines (or is the whole package),
+    # so its numbers are checked against everything the episode says rather than
+    # against a single line. Only what is actually PRINTED is checked: a bar with
+    # no printed value is not a number on the card.
+    spoken = set()
+    ep_codes = set()
+    for ln in lines.values():
+        spoken |= parse_numbers(ln)
+        ep_codes |= parse_codes(ln)
+
+    ep_hits = []
+
+    def ep_check(where, text):
+        for tok in TOKEN_RE.findall(str(text)):
+            tok = tok.rstrip(".,:%")
+            if not re.search(r"\d", tok):
+                continue
+            ep_hits.append(1)
+            if CODE_RE.match(tok):
+                if tok.upper() not in {c.upper() for c in ep_codes}:
+                    failures.append("%s: model code %s is not said anywhere in the episode"
+                                    % (where, tok))
+                continue
+            val = norm_number(tok)
+            if val is None:
+                unchecked.append("%s: %s" % (where, tok))
+            elif val not in spoken:
+                failures.append("%s: number %s is not said anywhere in the episode"
+                                % (where, tok))
+
+    stamps = []
+    seen_charts = set()
+    for spec in (slots.get("chart_data") or []):
+        if not isinstance(spec, dict) or "series" not in spec:
+            continue
+        key = json.dumps(spec, sort_keys=True, ensure_ascii=False)
+        if key in seen_charts:
+            continue
+        seen_charts.add(key)
+        ep_check("chart title", spec.get("title", ""))
+        for r in spec["series"]:
+            printed = r.get("display") if r.get("display") is not None else r.get("value")
+            ep_check("chart bar %s" % (r.get("label") or ""), printed)
+        if spec.get("footer"):
+            stamps.append("chart footer: %s" % spec["footer"])
+
+    cov_path = pkg / "cover.json"
+    if cov_path.exists():
+        cov = json.loads(cov_path.read_text(encoding="utf-8"))
+        for field in ("product", "line1", "line2", "badge", "label"):
+            ep_check("cover %s" % field, cov.get(field, ""))
+        if cov.get("footnote"):
+            stamps.append("cover footnote: %s" % cov["footnote"])
+    checked += len(ep_hits)
+
     for w in watt_failures:
         print("WATTAGE %s" % w)
     print("checked %d digit-bearing strings across %d cards"
@@ -372,6 +433,8 @@ def main():
     for r in relaxed:
         print("  rounded in the voice, card keeps the model figure: %s" % r)
     print("")
+    for st in stamps:
+        print("  dated stamp, checked against the fetch date and not against the voice: %s" % st)
     print("REVIEW - deliberate card/voice differences used in this episode, read once before publish:")
     if used_pairs:
         for key, why in sorted(used_pairs.items()):

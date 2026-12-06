@@ -847,3 +847,166 @@ def compose_cover(image_path, out_path, size=(1280, 720), font_path=FONT_DEFAULT
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path)
     return out_path
+
+
+def compose_cover_vertical(image_path, out_path, size=(1080, 1920), font_path=FONT_DEFAULT,
+                           badge="إزاي تختار", label="مراجعة مواصفات - مش تجربة عملية",
+                           product="", line1="", line2="",
+                           footnote="دي أرقام الشركة وصفحات المتاجر، مش قياسي"):
+    """The cover, re-stacked for a 9:16 frame.
+
+    Same palette, fonts, honesty chip and footnote as compose_cover - but the
+    bands are stacked instead of split left/right, and the bottom 15% of the
+    frame stays clear because Shorts draws its own controls there.
+    """
+    W, H = size
+    DIR = {"direction": "rtl"} if HAVE_RAQM else {}
+    BG, GREEN, WHITE = (15, 23, 42), (34, 197, 94), (255, 255, 255)
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img, "RGBA")
+    pad = int(W * 0.06)
+
+    def fit(text, start, floor, max_w):
+        size_ = start
+        while size_ > floor:
+            f = ImageFont.truetype(str(font_path), size_)
+            if d.textlength(shape(text), font=f, direction=DIR.get("direction")) <= max_w:
+                return f
+            size_ -= 2
+        return ImageFont.truetype(str(font_path), floor)
+
+    f_name = fit(product, int(H * 0.028), int(H * 0.018), W - 2 * pad)
+    f_l1 = fit(line1, int(H * 0.064), int(H * 0.040), W - 2 * pad)
+    f_l2 = fit(line2, int(H * 0.082), int(H * 0.044), W - 2 * pad)
+    f_chip = ImageFont.truetype(str(font_path), max(18, int(H * 0.013)))
+    f_mark = ImageFont.truetype(str(font_path), max(18, int(H * 0.014)))
+    f_foot = ImageFont.truetype(str(font_path), max(16, int(H * 0.011)))
+
+    # honesty chip top left, badge top right - the same corners as the 16:9 cover
+    lab = shape(str(label))
+    lb = d.textbbox((0, 0), lab, font=f_chip)
+    lw, lh = lb[2] - lb[0], lb[3] - lb[1]
+    cpx, cpy = int(f_chip.size * 0.55), int(f_chip.size * 0.40)
+    d.rounded_rectangle([pad, pad, pad + lw + 2 * cpx, pad + lh + 2 * cpy],
+                        radius=int((lh + 2 * cpy) * 0.30), fill=GREEN)
+    d.text((pad + cpx - lb[0], pad + cpy - lb[1]), lab, font=f_chip, fill=(4, 33, 15), **DIR)
+    d.text((W - pad, pad), shape(str(badge)), font=f_mark, fill=GREEN, anchor="ra", **DIR)
+
+    # the product shot: the only thing that says "an object you can buy"
+    tile = int(W * 0.72)
+    tx0 = (W - tile) // 2
+    ty0 = int(H * 0.09)
+    d.rounded_rectangle([tx0, ty0, tx0 + tile, ty0 + tile], radius=int(tile * 0.06),
+                        fill=(255, 255, 255))
+    try:
+        art = Image.open(image_path).convert("RGB")
+        inner = int(tile * 0.94)
+        sc = min(inner / art.width, inner / art.height)
+        art = art.resize((max(1, int(art.width * sc)), max(1, int(art.height * sc))), Image.LANCZOS)
+        img.paste(art, (tx0 + (tile - art.width) // 2, ty0 + (tile - art.height) // 2))
+    except Exception:
+        pass
+
+    # the three lines, stacked under the shot and centred as one block
+    gap1, gap2 = int(H * 0.020), int(H * 0.014)
+    block = f_name.size + gap1 + f_l1.size + gap2 + f_l2.size
+    top = ty0 + tile
+    bottom = H - int(H * 0.22)
+    y = top + max(int(H * 0.02), (bottom - top - block) // 2)
+    for text, font, fill, gap in ((product, f_name, (226, 232, 240), gap1),
+                                  (line1, f_l1, WHITE, gap2),
+                                  (line2, f_l2, GREEN, gap2)):
+        s_ = shape(text)
+        tw = d.textlength(s_, font=font, direction=DIR.get("direction"))
+        d.text(((W + tw) // 2, y), s_, font=font, fill=fill, anchor="ra", **DIR)
+        y += font.size + gap
+
+    d.text((W - pad, H - int(H * 0.175)), shape(str(footnote)), font=f_foot,
+           fill=(140, 150, 168), anchor="ra", **DIR)
+
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path)
+    return out_path
+
+
+def compose_pairs(out_path, size=(1080, 1920), font_path=FONT_DEFAULT, headline="", subtitle="",
+                  items=(), badge="إزاي تختار", label="مراجعة مواصفات - مش تجربة عملية",
+                  footnote="دي أرقام الشركة وصفحات المتاجر، مش قياسي"):
+    """One comparison in one frame: a headline and two large tiles.
+
+    A bullet list leaves a 9:16 frame half empty when the card's whole point is a
+    pair - which model is banned and which is not, one power bank and where it
+    goes. The tiles carry the words at the size they deserve. Same palette, chip,
+    badge and footnote as compose_spec, and the footnote sits above the bottom
+    band so Shorts' own controls never cover it.
+    """
+    W, H = size
+    DIR = {"direction": "rtl"} if HAVE_RAQM else {}
+    BG, WHITE, MUTED = (15, 23, 42), (255, 255, 255), (203, 213, 225)
+    GREEN, RED, SLATE = (34, 197, 94), (214, 86, 74), (148, 163, 184)
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img, "RGBA")
+    pad = int(W * 0.065)
+    d.rectangle([0, 0, W, int(H * 0.012)], fill=GREEN)
+
+    f_label = ImageFont.truetype(str(font_path), max(15, int(W * 0.029)))
+    f_badge = ImageFont.truetype(str(font_path), max(18, int(W * 0.036)))
+    f_head = ImageFont.truetype(str(font_path), max(30, int(W * 0.075)))
+    f_sub = ImageFont.truetype(str(font_path), max(18, int(W * 0.032)))
+    f_code = ImageFont.truetype(str(font_path), max(40, int(W * 0.135)))
+    f_txt = ImageFont.truetype(str(font_path), max(20, int(W * 0.045)))
+    f_foot = ImageFont.truetype(str(font_path), max(14, int(W * 0.024)))
+
+    # honesty chip top left, badge top right - the same corners as every other card
+    lab = shape(str(label))
+    lb = d.textbbox((0, 0), lab, font=f_label)
+    lw, lh = lb[2] - lb[0], lb[3] - lb[1]
+    cpx, cpy = int(f_label.size * 0.55), int(f_label.size * 0.40)
+    d.rounded_rectangle([pad, pad, pad + lw + 2 * cpx, pad + lh + 2 * cpy],
+                        radius=int((lh + 2 * cpy) * 0.30), fill=GREEN)
+    d.text((pad + cpx - lb[0], pad + cpy - lb[1]), lab, font=f_label, fill=(4, 33, 15), **DIR)
+    d.text((W - pad, pad), shape(str(badge)), font=f_badge, fill=GREEN, anchor="ra", **DIR)
+
+    y = int(H * 0.105)
+    for ln in wrap(d, str(headline), f_head, W - 2 * pad, direction=DIR.get("direction")):
+        d.text((W - pad, y), shape(ln), font=f_head, fill=WHITE, anchor="ra", **DIR)
+        y += int(f_head.size * 1.30)
+    if subtitle:
+        for ln in wrap(d, str(subtitle), f_sub, W - 2 * pad, direction=DIR.get("direction")):
+            d.text((W - pad, y), shape(ln), font=f_sub, fill=MUTED, anchor="ra", **DIR)
+            y += int(f_sub.size * 1.35)
+    y = max(y + int(H * 0.03), int(H * 0.26))
+
+    tiles = list(items)[:2]
+    gap = int(H * 0.030)
+    bottom = int(H * 0.80)
+    tile_h = int((bottom - y - gap * (len(tiles) - 1)) / max(1, len(tiles)))
+    inner = int(W * 0.05)
+    for it in tiles:
+        tone = {"bad": RED, "good": GREEN}.get(it.get("tone"), SLATE)
+        d.rounded_rectangle([pad, y, W - pad, y + tile_h], radius=int(W * 0.035), fill=(26, 34, 51))
+        # the reading edge carries the colour, the way the bullets carry the dot
+        d.rounded_rectangle([W - pad - int(W * 0.012), y + int(tile_h * 0.12),
+                             W - pad, y + tile_h - int(tile_h * 0.12)],
+                            radius=int(W * 0.006), fill=tone)
+        code = str(it.get("code") or "").strip()
+        label_txt = str(it.get("label") or "")
+        cy = y + int(tile_h * 0.15)
+        if code:
+            d.text((W - pad - inner, cy), code, font=f_code, fill=WHITE, anchor="ra")
+            cy += int(f_code.size * 1.18)
+            d.text((W - pad - inner, cy), shape(label_txt), font=f_txt, fill=tone, anchor="ra", **DIR)
+        else:
+            for ln in wrap(d, shape(label_txt), f_code, W - 2 * pad - inner,
+                           direction=DIR.get("direction")):
+                d.text((W - pad - inner, cy), ln, font=f_code, fill=WHITE, anchor="ra", **DIR)
+                cy += int(f_code.size * 1.15)
+        y += tile_h + gap
+
+    d.text((W - pad, H - int(H * 0.175)), shape(str(footnote)), font=f_foot,
+           fill=(140, 150, 168), anchor="ra", **DIR)
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path)
+    return out_path

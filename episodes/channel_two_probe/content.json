@@ -1,0 +1,142 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "channel_two",
+ "shape": "9x16",
+ "_note": "The Short is cut from the long episode's own voice clips, one line per card, so every number it prints is a number it says. The 2B price line is left out: the recorded line says ألفين وتمانية وتسعين (2,890) for a page price of 2,899, so that bar carries no number and the line is not used. The chart and the cover are checked against everything the Short says, not against one line.",
+ "slots": {
+  "card": [
+   "cards/hook_9x16.png",
+   "cards/product_9x16.png",
+   "cards/listing_jumia1_9x16.png",
+   "cards/listing_amazon1_9x16.png",
+   "cards/listing_noon1_9x16.png",
+   "cards/listing_jumia2_9x16.png",
+   "cards/product_9x16.png",
+   "cards/product_9x16.png",
+   "cards/product_9x16.png",
+   "cards/product_9x16.png"
+  ],
+  "voice": [
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a"
+  ],
+  "card_text": [
+   null,
+   {
+    "headline": "أنكر 20,000 مللي أمبير، 87 وات",
+    "bullets": [
+     "الموديل A1383"
+    ],
+    "image": "img/jumia1.jpg"
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   {
+    "kind": "pairs",
+    "headline": "مصر للطيران",
+    "subtitle": "قاعدة الباور بانك في الطيارة",
+    "items": [
+     {
+      "code": "1",
+      "label": "باور بانك للراكب",
+      "tone": "neutral"
+     },
+     {
+      "code": "",
+      "label": "في شنطة اليد",
+      "tone": "good"
+     }
+    ]
+   },
+   {
+    "kind": "pairs",
+    "headline": "قايمة الممنوع",
+    "subtitle": "قايمة موديلات أنكر على صفحة مصر للطيران",
+    "items": [
+     {
+      "code": "A1689",
+      "label": "ممنوع",
+      "tone": "bad"
+     },
+     {
+      "code": "A1383",
+      "label": "مش في القايمة",
+      "tone": "good"
+     }
+    ]
+   },
+   {
+    "headline": "المقارنة الكاملة على القناة",
+    "bullets": [
+     "اللينكات في الوصف",
+     "اشترك وفعل الجرس"
+    ],
+    "image": "img/jumia1.jpg"
+   }
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   {
+    "title": "أنكر 87 وات — 5 عروض النهاردة",
+    "unit": "السعر بالجنيه المصري",
+    "footer": "الأسعار يوم 6 ديسمبر 2026، الصباح — لحظة قراءة، وبتتغير",
+    "floor": 0,
+    "series": [
+     {
+      "label": "Jumia — seller 1",
+      "value": 2200,
+      "tone": "good",
+      "display": null
+     },
+     {
+      "label": "Amazon.eg",
+      "value": 2230,
+      "display": ""
+     },
+     {
+      "label": "2B",
+      "value": 2899,
+      "display": ""
+     },
+     {
+      "label": "Noon",
+      "value": 3059,
+      "display": ""
+     },
+     {
+      "label": "Jumia — seller 2",
+      "value": 3275,
+      "tone": "bad",
+      "display": null
+     }
+    ],
+    "_note": "Only the cheapest and the most expensive bar print a price; the middle offers are bars, not numbers, so nothing is printed that the voice does not say."
+   },
+   null,
+   null,
+   null
+  ],
+  "badge": "إزاي تختار",
+  "spec_label": "مراجعة مواصفات - مش تجربة عملية",
+  "spec_footnote": "دي أرقام الشركة وصفحات المتاجر، مش قياسي"
+ },
+ "shapes": [
+  "9x16"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "channel_two",
+  "version": 1,
+  "name": "قناة تجريبية (اختبار تعدد القنوات)",
+  "handle": "@channel_two_test",
+  "look": {
+    "font": "Cairo-ExtraBold.ttf",
+    "cover_16x9": "episodes/upload_probe/cover_9x16.png",
+    "cover_9x16": "episodes/upload_probe/cover_9x16.png",
+    "default_template": "card_hold",
+    "default_character": "garrabtha_narrator"
+  },
+  "upload": {
+    "provider": "youtube",
+    "secret_prefix": "YT2_",
+    "privacy": "private",
+    "category_id": "22",
+    "default_language": "ar"
+  },
+  "_note": "Test channel. It exists so the pipeline can prove two channels resolve from one repo: its own look, its own secret prefix (YT2_), no OAuth token yet. Nothing is published to it."
+}

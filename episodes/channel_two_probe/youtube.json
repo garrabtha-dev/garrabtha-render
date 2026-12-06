@@ -1,0 +1,17 @@
+{
+ "16x9": {
+  "title": "[TEST] upload probe - pipeline check, deleted at once",
+  "description": "A throwaway upload from the render pipeline's upload step. Private, deleted as soon as its state has been read back. Nothing here is for watching.",
+  "tags": [],
+  "categoryId": "28",
+  "madeForKids": false
+ },
+ "9x16": {
+  "title": "[TEST] upload probe - pipeline check, deleted at once",
+  "description": "A throwaway upload from the render pipeline's upload step. Private, deleted as soon as its state has been read back.",
+  "tags": [],
+  "categoryId": "28",
+  "madeForKids": false,
+  "short": true
+ }
+}

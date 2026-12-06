@@ -84,6 +84,45 @@ jobs:
             echo "name=${name:-demo}" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Resolve the channel this episode belongs to
+        id: channel
+        env:
+          SLUG: ${{ steps.slug.outputs.name }}
+        run: |
+          set -euo pipefail
+          slug="${SLUG_OVERRIDE:-$SLUG}"
+          ch=""
+          for f in "episodes/$slug/content.json" "episodes/$slug/episode.json"; do
+            [ -f "$f" ] || continue
+            ch=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1],encoding='utf-8')).get('channel') or '')" "$f")
+            [ -n "$ch" ] && break
+          done
+          if [ -z "$ch" ]; then
+            echo "no channel on episodes/$slug; defaulting to ezaytekhtar"
+            ch="ezaytekhtar"
+          fi
+          if [ ! -f "channels/$ch.json" ]; then
+            echo "::error::episodes/$slug names channel '$ch' but channels/$ch.json does not exist"
+            exit 1
+          fi
+          prefix=$(python3 -c "import json;print(json.load(open('channels/$ch.json')).get('upload',{}).get('secret_prefix','YT_'))")
+          echo "channel: $ch (secrets prefix $prefix)"
+          echo "id=$ch" >> "$GITHUB_OUTPUT"
+          echo "prefix=$prefix" >> "$GITHUB_OUTPUT"
+
+      - name: Does this channel have its own credentials yet
+        env:
+          PREFIX: ${{ steps.channel.outputs.prefix }}
+          CID: ${{ secrets[format('{0}CLIENT_ID', steps.channel.outputs.prefix)] }}
+          RTOK: ${{ secrets[format('{0}REFRESH_TOKEN', steps.channel.outputs.prefix)] }}
+        run: |
+          set -euo pipefail
+          if [ -n "$CID" ] && [ -n "$RTOK" ]; then
+            echo "credentials for $PREFIX: present"
+          else
+            echo "credentials for $PREFIX: MISSING - this channel renders but cannot upload until it has its own grant"
+          fi
+
       - name: Build long test package
         if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.long_test_minutes != '0' }}
         run: |
@@ -179,9 +218,9 @@ jobs:
         id: upload
         if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.upload == 'true' }}
         env:
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets[format('{0}CLIENT_ID', steps.channel.outputs.prefix)] }}
+          YT_CLIENT_SECRET: ${{ secrets[format('{0}CLIENT_SECRET', steps.channel.outputs.prefix)] }}
+          YT_REFRESH_TOKEN: ${{ secrets[format('{0}REFRESH_TOKEN', steps.channel.outputs.prefix)] }}
           PRIVACY: ${{ github.event.inputs.privacy || 'private' }}
           PUBLISH_AT: ${{ github.event.inputs.publish_at || '' }}
         run: |
@@ -242,9 +281,9 @@ jobs:
         continue-on-error: true
         if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.upload == 'true' && github.event.inputs.first_comment != '' }}
         env:
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets[format('{0}CLIENT_ID', steps.channel.outputs.prefix)] }}
+          YT_CLIENT_SECRET: ${{ secrets[format('{0}CLIENT_SECRET', steps.channel.outputs.prefix)] }}
+          YT_REFRESH_TOKEN: ${{ secrets[format('{0}REFRESH_TOKEN', steps.channel.outputs.prefix)] }}
           FIRST_COMMENT: ${{ github.event.inputs.first_comment }}
           LONG_ID: ${{ steps.upload.outputs.long_id }}
         run: |

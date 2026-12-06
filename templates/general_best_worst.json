@@ -6,7 +6,7 @@
   "en": "best and worst: general product"
  },
  "category": "general",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "split_screen",
   "quote"

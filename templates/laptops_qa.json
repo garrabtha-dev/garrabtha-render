@@ -6,7 +6,7 @@
   "en": "questions and answers: laptops"
  },
  "category": "laptops",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "quote"
  ],

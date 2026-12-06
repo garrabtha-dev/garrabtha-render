@@ -6,7 +6,7 @@
   "en": "best and worst: watches"
  },
  "category": "watches",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "split_screen",
   "quote"

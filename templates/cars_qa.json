@@ -6,7 +6,7 @@
   "en": "questions and answers: cars"
  },
  "category": "cars",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "quote"
  ],

@@ -6,7 +6,7 @@
   "en": "best and worst: personal care"
  },
  "category": "care",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "split_screen",
   "quote"

@@ -6,7 +6,7 @@
   "en": "questions and answers: kitchen tools"
  },
  "category": "kitchen",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "quote"
  ],

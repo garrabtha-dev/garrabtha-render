@@ -6,7 +6,7 @@
   "en": "common mistakes: fashion"
  },
  "category": "fashion",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "caption_overlay",
   "quote"

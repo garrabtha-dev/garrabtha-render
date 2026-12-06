@@ -6,7 +6,7 @@
   "en": "best and worst: gaming"
  },
  "category": "gaming",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "split_screen",
   "quote"

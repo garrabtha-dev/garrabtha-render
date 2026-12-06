@@ -6,7 +6,7 @@
   "en": "best and worst: accessories"
  },
  "category": "accessories",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "split_screen",
   "quote"

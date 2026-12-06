@@ -6,7 +6,7 @@
   "en": "common mistakes: personal care"
  },
  "category": "care",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "caption_overlay",
   "quote"

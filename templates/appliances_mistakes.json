@@ -6,7 +6,7 @@
   "en": "common mistakes: home appliances"
  },
  "category": "appliances",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "caption_overlay",
   "quote"

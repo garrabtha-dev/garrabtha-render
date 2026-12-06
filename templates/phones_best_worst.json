@@ -6,7 +6,7 @@
   "en": "best and worst: phones"
  },
  "category": "phones",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "split_screen",
   "quote"

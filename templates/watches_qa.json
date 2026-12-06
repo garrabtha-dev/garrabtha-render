@@ -6,7 +6,7 @@
   "en": "questions and answers: watches"
  },
  "category": "watches",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "quote"
  ],

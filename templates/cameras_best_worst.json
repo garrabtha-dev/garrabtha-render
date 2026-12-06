@@ -6,7 +6,7 @@
   "en": "best and worst: cameras"
  },
  "category": "cameras",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "split_screen",
   "quote"

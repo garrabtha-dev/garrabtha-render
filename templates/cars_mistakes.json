@@ -6,7 +6,7 @@
   "en": "common mistakes: cars"
  },
  "category": "cars",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "caption_overlay",
   "quote"

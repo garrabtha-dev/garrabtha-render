@@ -308,3 +308,50 @@ def compose_dialogue(profile_a, profile_b, out_path, line, speaker="a",
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path)
     return out_path
+
+
+def compose_quote(card_path, text, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
+                  attribution=None, accent=(229, 185, 44), dim=0.74):
+    """Pull-quote frame: the card dimmed and blurred behind one big quote line."""
+    from PIL import ImageEnhance, ImageFilter
+
+    W, H = size
+    base = cover_fit(Image.open(card_path).convert("RGB"), (W, H))
+    base = base.filter(ImageFilter.GaussianBlur(radius=max(18, W // 55)))
+    base = ImageEnhance.Brightness(base).enhance(1.0 - dim)
+    img = base.convert("RGB")
+    d = ImageDraw.Draw(img, "RGBA")
+
+    # accent rule down the reading edge, then a big quote glyph
+    edge = int(W * 0.055)
+    d.rectangle([W - int(W * 0.045) - 6, int(H * 0.20), W - int(W * 0.045), int(H * 0.80)],
+                fill=accent)
+    qf = ImageFont.truetype(str(font_path), int(H * 0.16))
+    d.text((W - int(W * 0.10) - d.textlength("\u201d", font=qf), int(H * 0.10)),
+           "\u201d", font=qf, fill=accent + (110,))
+
+    cf = ImageFont.truetype(str(font_path), max(20, int(W * 0.052)))
+    lines = wrap(d, text or "", cf, W - 2 * int(W * 0.11))
+    line_h = int(cf.size * 1.34)
+    total = line_h * len(lines)
+    y = (H - total) // 2 - (int(H * 0.05) if attribution else 0)
+    # solid scrim behind the words so the card behind never competes with the quote
+    d.rounded_rectangle([int(W * 0.06), y - int(line_h * 0.45),
+                         W - int(W * 0.04), y + total + int(line_h * 0.35)],
+                        radius=int(W * 0.012), fill=(8, 10, 14, 214))
+    for ln in lines:
+        s_ = shape(ln)
+        d.text((W - int(W * 0.09) - d.textlength(s_, font=cf), y), s_, font=cf,
+               fill=(255, 255, 255))
+        y += line_h
+
+    if attribution:
+        af = ImageFont.truetype(str(font_path), max(16, int(W * 0.022)))
+        s_ = shape(attribution)
+        d.text((W - int(W * 0.09) - d.textlength(s_, font=af), y + int(line_h * 0.45)),
+               s_, font=af, fill=accent)
+
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path)
+    return out_path

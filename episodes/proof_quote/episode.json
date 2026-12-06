@@ -1,0 +1,61 @@
+{
+ "slug": "proof_quote",
+ "channel": "ezaytekhtar",
+ "fps": 25,
+ "motion_default": "hold",
+ "variants": {
+  "16x9": {
+   "scenes": [
+    {
+     "start": 0.0,
+     "end": 36.202,
+     "source": "build/quote_00.png",
+     "template": "audio_qa",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 36.202,
+     "end": 68.44,
+     "source": "build/quote_01.png",
+     "template": "audio_qa",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 68.44,
+     "end": 95.146,
+     "source": "build/quote_02.png",
+     "template": "audio_qa",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    }
+   ],
+   "audio": {
+    "clips": [
+     {
+      "file": "../ep2/audio_m4a/p02.m4a",
+      "start": 0.0,
+      "end": 36.202,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "../ep2/audio_m4a/p05.m4a",
+      "start": 36.202,
+      "end": 68.44,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "../ep2/audio_m4a/p07.m4a",
+      "start": 68.44,
+      "end": 95.146,
+      "character": "garrabtha_narrator"
+     }
+    ]
+   }
+  }
+ }
+}

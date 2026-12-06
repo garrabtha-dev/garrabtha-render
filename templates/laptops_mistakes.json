@@ -6,7 +6,7 @@
   "en": "common mistakes: laptops"
  },
  "category": "laptops",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "caption_overlay",
   "quote"

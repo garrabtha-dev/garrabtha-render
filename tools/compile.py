@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 # primitives render/render.py can actually draw
-RENDERABLE = {"card_hold", "caption_overlay", "split_screen", "dialogue_split"}
+RENDERABLE = {"card_hold", "caption_overlay", "split_screen", "dialogue_split", "quote"}
 ROLE_AR = {"reviewer": "مراجع", "advisor": "مستشار", "expert": "خبير",
            "buyer": "مشتري", "seller": "بائع", "presenter": "مقدّم"}
 CANVAS = {"16x9": (1920, 1080), "9x16": (1080, 1920), "1x1": (1080, 1080)}
@@ -93,6 +93,7 @@ def main():
     cards_b = expand(slots[split_slot], len(voice_files)) if split_slot and split_slot in slots else None
     font = ROOT / "fonts" / tpl.get("style", {}).get("font", "Cairo-ExtraBold.ttf")
 
+    quotes = expand(slots["quote"], len(voice_files)) if "quote" in slots else None
     dialogue = "dialogue_split" in tpl["primitives"]
     prof_a = prof_b = None
     if dialogue:
@@ -120,7 +121,13 @@ def main():
     for i, v in enumerate(voice_files):
         d = durations[i]
         source = cards[i]
-        if dialogue:
+        if quotes:
+            source = "build/quote_%02d.png" % i
+            textcard.compose_quote(pkg / cards[i], str(quotes[i]), pkg / source,
+                                   size=CANVAS.get(args.shape, (1920, 1080)), font_path=font,
+                                   attribution=slots.get("attribution")
+                                   or content.get("channel_handle"))
+        elif dialogue:
             source = "build/dlg_%02d.png" % i
             textcard.compose_dialogue(prof_a, prof_b, pkg / source, str(dlines[i]),
                                       speaker=speakers[i],

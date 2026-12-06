@@ -6,7 +6,7 @@
   "en": "best and worst: fashion"
  },
  "category": "fashion",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "split_screen",
   "quote"

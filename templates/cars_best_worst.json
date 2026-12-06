@@ -6,7 +6,7 @@
   "en": "best and worst: cars"
  },
  "category": "cars",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "split_screen",
   "quote"

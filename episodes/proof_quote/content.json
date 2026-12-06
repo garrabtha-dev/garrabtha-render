@@ -1,0 +1,23 @@
+{
+ "template": "audio_qa",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "channel_handle": "@ezaytekhtar",
+ "slots": {
+  "card": [
+   "../ep2/images/cards_long/L02a.png",
+   "../ep2/images/cards_long/L01b.png",
+   "../ep2/images/cards_long/L03a.png"
+  ],
+  "voice": [
+   "../ep2/audio_m4a/p02.m4a",
+   "../ep2/audio_m4a/p05.m4a",
+   "../ep2/audio_m4a/p07.m4a"
+  ],
+  "quote": [
+   "نفس الموديل، تلات أسعار، والفرق ألف جنيه",
+   "أغلى سعر مش دايمًا أحسن منتج",
+   "قارن رقم المنتج قبل ما تدفع"
+  ]
+ }
+}

@@ -6,7 +6,7 @@
   "en": "best and worst: home appliances"
  },
  "category": "appliances",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "split_screen",
   "quote"

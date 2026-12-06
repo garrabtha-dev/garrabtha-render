@@ -6,7 +6,7 @@
   "en": "best and worst: kitchen tools"
  },
  "category": "kitchen",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "split_screen",
   "quote"

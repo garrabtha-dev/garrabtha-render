@@ -1,0 +1,24 @@
+{
+ "id": "char_tester_28",
+ "version": 1,
+ "name": {
+  "ar": "صاحب التجربة 28",
+  "en": "tester 28"
+ },
+ "archetype": "tester",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-tester-28",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "عملي وسريع، بيوصل للنقطة بسرعة",
+  "banned_phrases": []
+ },
+ "default": false
+}

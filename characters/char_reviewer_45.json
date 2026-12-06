@@ -1,0 +1,24 @@
+{
+ "id": "char_reviewer_45",
+ "version": 1,
+ "name": {
+  "ar": "المراجع 45",
+  "en": "reviewer 45"
+ },
+ "archetype": "reviewer",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-reviewer-45",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "مصري عامي مباشر، بيشرح من غير مبالغة",
+  "banned_phrases": []
+ },
+ "default": false
+}

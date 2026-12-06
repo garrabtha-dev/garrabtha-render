@@ -1,0 +1,24 @@
+{
+ "id": "char_reviewer_03",
+ "version": 1,
+ "name": {
+  "ar": "المراجع 3",
+  "en": "reviewer 3"
+ },
+ "archetype": "reviewer",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-reviewer-03",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "عملي وسريع، بيوصل للنقطة بسرعة",
+  "banned_phrases": []
+ },
+ "default": false
+}

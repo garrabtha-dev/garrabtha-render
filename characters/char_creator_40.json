@@ -1,0 +1,24 @@
+{
+ "id": "char_creator_40",
+ "version": 1,
+ "name": {
+  "ar": "صانع المحتوى 40",
+  "en": "creator 40"
+ },
+ "archetype": "creator",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-creator-40",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "مصري عامي مباشر، بيشرح من غير مبالغة",
+  "banned_phrases": []
+ },
+ "default": false
+}

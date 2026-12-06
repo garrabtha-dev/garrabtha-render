@@ -1,0 +1,24 @@
+{
+ "id": "char_reviewer_10",
+ "version": 1,
+ "name": {
+  "ar": "المراجع 10",
+  "en": "reviewer 10"
+ },
+ "archetype": "reviewer",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-reviewer-10",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "مصري عامي مباشر، بيشرح من غير مبالغة",
+  "banned_phrases": []
+ },
+ "default": false
+}

@@ -1,0 +1,24 @@
+{
+ "id": "char_reviewer_47",
+ "version": 1,
+ "name": {
+  "ar": "المراجع 47",
+  "en": "reviewer 47"
+ },
+ "archetype": "reviewer",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-reviewer-47",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "متحمس بس دقيق في الأرقام",
+  "banned_phrases": []
+ },
+ "default": false
+}

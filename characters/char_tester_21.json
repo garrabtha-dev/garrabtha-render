@@ -1,0 +1,24 @@
+{
+ "id": "char_tester_21",
+ "version": 1,
+ "name": {
+  "ar": "صاحب التجربة 21",
+  "en": "tester 21"
+ },
+ "archetype": "tester",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-tester-21",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "هادئ ومحايد، بيقول الصح حتى لو مش عاجب",
+  "banned_phrases": []
+ },
+ "default": false
+}

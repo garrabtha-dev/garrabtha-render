@@ -3,43 +3,129 @@
   "title": "character record",
   "description": "One reusable character. Adding a file to characters/ adds a character; no code change.",
   "type": "object",
-  "required": ["id", "version", "name", "voice", "look"],
+  "required": [
+    "id",
+    "version",
+    "name",
+    "archetype",
+    "status",
+    "voice",
+    "look"
+  ],
   "additionalProperties": false,
   "properties": {
-    "id": {"type": "string", "pattern": "^[a-z0-9_]+$", "description": "must equal the file name without .json"},
-    "version": {"type": "integer", "minimum": 1},
-    "name": {"type": "object", "required": ["ar"], "additionalProperties": false, "properties": {"ar": {"type": "string"}, "en": {"type": "string"}}},
-    "voice": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$",
+      "description": "must equal the file name without .json"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "name": {
       "type": "object",
-      "required": ["kind", "lang"],
+      "required": [
+        "ar"
+      ],
       "additionalProperties": false,
       "properties": {
-        "kind": {"enum": ["recorded", "tts"]},
-        "lang": {"type": "string"},
-        "voice_id": {"type": "string"},
-        "speed": {"type": "number", "minimum": 0.5, "maximum": 2.0},
-        "sample": {"type": "string"}
+        "ar": {
+          "type": "string"
+        },
+        "en": {
+          "type": "string"
+        }
+      }
+    },
+    "voice": {
+      "type": "object",
+      "required": [
+        "kind",
+        "lang"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "recorded",
+            "tts"
+          ]
+        },
+        "lang": {
+          "type": "string"
+        },
+        "voice_id": {
+          "type": "string"
+        },
+        "speed": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2.0
+        },
+        "sample": {
+          "type": "string"
+        }
       }
     },
     "look": {
       "type": "object",
-      "required": ["avatar"],
+      "required": [
+        "avatar"
+      ],
       "additionalProperties": false,
       "properties": {
-        "avatar": {"type": "string"},
-        "colors": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}$"}},
-        "poses": {"type": "array", "items": {"type": "string"}}
+        "avatar": {
+          "type": "string"
+        },
+        "colors": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          }
+        },
+        "poses": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
       }
     },
     "persona": {
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "tone": {"type": "string"},
-        "banned_phrases": {"type": "array", "items": {"type": "string"}},
-        "signature_lines": {"type": "array", "items": {"type": "string"}}
+        "tone": {
+          "type": "string"
+        },
+        "banned_phrases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "signature_lines": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
       }
     },
-    "default": {"type": "boolean"}
+    "default": {
+      "type": "boolean"
+    },
+    "archetype": {
+      "type": "string",
+      "description": "e.g. reviewer, expert, casual_user"
+    },
+    "status": {
+      "enum": [
+        "defined",
+        "rendered"
+      ]
+    }
   }
 }

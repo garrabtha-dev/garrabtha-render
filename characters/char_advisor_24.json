@@ -1,0 +1,24 @@
+{
+ "id": "char_advisor_24",
+ "version": 1,
+ "name": {
+  "ar": "مستشار الشراء 24",
+  "en": "advisor 24"
+ },
+ "archetype": "advisor",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-advisor-24",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "ودود، بيحكي كأنه بينصح صاحبه",
+  "banned_phrases": []
+ },
+ "default": false
+}

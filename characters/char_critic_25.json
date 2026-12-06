@@ -1,0 +1,24 @@
+{
+ "id": "char_critic_25",
+ "version": 1,
+ "name": {
+  "ar": "الناقد 25",
+  "en": "critic 25"
+ },
+ "archetype": "critic",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-critic-25",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "مصري عامي مباشر، بيشرح من غير مبالغة",
+  "banned_phrases": []
+ },
+ "default": false
+}

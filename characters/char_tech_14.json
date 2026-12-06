@@ -1,0 +1,24 @@
+{
+ "id": "char_tech_14",
+ "version": 1,
+ "name": {
+  "ar": "المعلّق التقني 14",
+  "en": "tech 14"
+ },
+ "archetype": "tech",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-tech-14",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "ودود، بيحكي كأنه بينصح صاحبه",
+  "banned_phrases": []
+ },
+ "default": false
+}

@@ -1,0 +1,24 @@
+{
+ "id": "char_advisor_22",
+ "version": 1,
+ "name": {
+  "ar": "مستشار الشراء 22",
+  "en": "advisor 22"
+ },
+ "archetype": "advisor",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-advisor-22",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "متحمس بس دقيق في الأرقام",
+  "banned_phrases": []
+ },
+ "default": false
+}

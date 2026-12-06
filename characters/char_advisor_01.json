@@ -1,0 +1,24 @@
+{
+ "id": "char_advisor_01",
+ "version": 1,
+ "name": {
+  "ar": "مستشار الشراء 1",
+  "en": "advisor 1"
+ },
+ "archetype": "advisor",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-advisor-01",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "هادئ ومحايد، بيقول الصح حتى لو مش عاجب",
+  "banned_phrases": []
+ },
+ "default": false
+}

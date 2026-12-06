@@ -1,0 +1,24 @@
+{
+ "id": "char_critic_02",
+ "version": 1,
+ "name": {
+  "ar": "الناقد 2",
+  "en": "critic 2"
+ },
+ "archetype": "critic",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-critic-02",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "متحمس بس دقيق في الأرقام",
+  "banned_phrases": []
+ },
+ "default": false
+}

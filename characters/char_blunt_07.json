@@ -1,0 +1,24 @@
+{
+ "id": "char_blunt_07",
+ "version": 1,
+ "name": {
+  "ar": "الصريح 7",
+  "en": "blunt 7"
+ },
+ "archetype": "blunt",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-blunt-07",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "متحمس بس دقيق في الأرقام",
+  "banned_phrases": []
+ },
+ "default": false
+}

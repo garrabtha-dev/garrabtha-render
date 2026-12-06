@@ -1,0 +1,24 @@
+{
+ "id": "char_creator_41",
+ "version": 1,
+ "name": {
+  "ar": "صانع المحتوى 41",
+  "en": "creator 41"
+ },
+ "archetype": "creator",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-creator-41",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "هادئ ومحايد، بيقول الصح حتى لو مش عاجب",
+  "banned_phrases": []
+ },
+ "default": false
+}

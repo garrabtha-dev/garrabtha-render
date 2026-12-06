@@ -1,0 +1,24 @@
+{
+ "id": "char_blunt_16",
+ "version": 1,
+ "name": {
+  "ar": "الصريح 16",
+  "en": "blunt 16"
+ },
+ "archetype": "blunt",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-blunt-16",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "هادئ ومحايد، بيقول الصح حتى لو مش عاجب",
+  "banned_phrases": []
+ },
+ "default": false
+}

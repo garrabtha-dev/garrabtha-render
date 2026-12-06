@@ -1,0 +1,24 @@
+{
+ "id": "char_comparer_11",
+ "version": 1,
+ "name": {
+  "ar": "المقارن 11",
+  "en": "comparer 11"
+ },
+ "archetype": "comparer",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-comparer-11",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "هادئ ومحايد، بيقول الصح حتى لو مش عاجب",
+  "banned_phrases": []
+ },
+ "default": false
+}

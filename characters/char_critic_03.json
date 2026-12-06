@@ -1,0 +1,24 @@
+{
+ "id": "char_critic_03",
+ "version": 1,
+ "name": {
+  "ar": "الناقد 3",
+  "en": "critic 3"
+ },
+ "archetype": "critic",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-critic-03",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "عملي وسريع، بيوصل للنقطة بسرعة",
+  "banned_phrases": []
+ },
+ "default": false
+}

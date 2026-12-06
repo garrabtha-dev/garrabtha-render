@@ -1,0 +1,70 @@
+{
+ "id": "laptops_deep",
+ "version": 1,
+ "title": {
+  "ar": "مراجعة مفصلة — لابتوبات",
+  "en": "deep review: laptops"
+ },
+ "category": "laptops",
+ "status": "defined",
+ "primitives": [
+  "card_hold",
+  "caption_overlay"
+ ],
+ "shapes": [
+  "16x9",
+  "9x16"
+ ],
+ "fps": 25,
+ "slots": [
+  {
+   "id": "card",
+   "kind": "image",
+   "required": true,
+   "role": "card"
+  },
+  {
+   "id": "voice",
+   "kind": "audio",
+   "required": true,
+   "role": "voiceover"
+  },
+  {
+   "id": "caption",
+   "kind": "text",
+   "required": false,
+   "max_chars": 90
+  }
+ ],
+ "shots": [
+  {
+   "id": "open",
+   "source": "card",
+   "duration": "auto",
+   "motion": "hold",
+   "transition": "cut"
+  },
+  {
+   "id": "caption",
+   "source": "card",
+   "text_from": "caption",
+   "duration": "auto",
+   "motion": "hold"
+  }
+ ],
+ "style": {
+  "font": "Cairo-ExtraBold.ttf",
+  "safe_area_pct": 8,
+  "text_align": "right"
+ },
+ "audio": {
+  "normalize": {
+   "I": -16,
+   "TP": -1.5,
+   "LRA": 11
+  }
+ },
+ "subtitles": {
+  "burn": false
+ }
+}

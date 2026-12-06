@@ -1,0 +1,24 @@
+{
+ "id": "char_critic_37",
+ "version": 1,
+ "name": {
+  "ar": "الناقد 37",
+  "en": "critic 37"
+ },
+ "archetype": "critic",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-critic-37",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "متحمس بس دقيق في الأرقام",
+  "banned_phrases": []
+ },
+ "default": false
+}

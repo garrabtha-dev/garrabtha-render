@@ -1,0 +1,24 @@
+{
+ "id": "char_tester_04",
+ "version": 1,
+ "name": {
+  "ar": "صاحب التجربة 4",
+  "en": "tester 4"
+ },
+ "archetype": "tester",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-tester-04",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "ودود، بيحكي كأنه بينصح صاحبه",
+  "banned_phrases": []
+ },
+ "default": false
+}

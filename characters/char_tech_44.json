@@ -1,0 +1,24 @@
+{
+ "id": "char_tech_44",
+ "version": 1,
+ "name": {
+  "ar": "المعلّق التقني 44",
+  "en": "tech 44"
+ },
+ "archetype": "tech",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-tech-44",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "ودود، بيحكي كأنه بينصح صاحبه",
+  "banned_phrases": []
+ },
+ "default": false
+}

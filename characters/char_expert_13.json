@@ -1,0 +1,24 @@
+{
+ "id": "char_expert_13",
+ "version": 1,
+ "name": {
+  "ar": "الخبير 13",
+  "en": "expert 13"
+ },
+ "archetype": "expert",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-expert-13",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "عملي وسريع، بيوصل للنقطة بسرعة",
+  "banned_phrases": []
+ },
+ "default": false
+}

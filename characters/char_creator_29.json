@@ -1,0 +1,24 @@
+{
+ "id": "char_creator_29",
+ "version": 1,
+ "name": {
+  "ar": "صانع المحتوى 29",
+  "en": "creator 29"
+ },
+ "archetype": "creator",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-creator-29",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "ودود، بيحكي كأنه بينصح صاحبه",
+  "banned_phrases": []
+ },
+ "default": false
+}

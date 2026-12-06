@@ -1,0 +1,24 @@
+{
+ "id": "char_critic_26",
+ "version": 1,
+ "name": {
+  "ar": "الناقد 26",
+  "en": "critic 26"
+ },
+ "archetype": "critic",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-critic-26",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "هادئ ومحايد، بيقول الصح حتى لو مش عاجب",
+  "banned_phrases": []
+ },
+ "default": false
+}

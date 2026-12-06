@@ -1,0 +1,24 @@
+{
+ "id": "char_expert_12",
+ "version": 1,
+ "name": {
+  "ar": "الخبير 12",
+  "en": "expert 12"
+ },
+ "archetype": "expert",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-expert-12",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "متحمس بس دقيق في الأرقام",
+  "banned_phrases": []
+ },
+ "default": false
+}

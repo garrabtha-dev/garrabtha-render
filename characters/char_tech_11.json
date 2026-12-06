@@ -1,0 +1,24 @@
+{
+ "id": "char_tech_11",
+ "version": 1,
+ "name": {
+  "ar": "المعلّق التقني 11",
+  "en": "tech 11"
+ },
+ "archetype": "tech",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-tech-11",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "هادئ ومحايد، بيقول الصح حتى لو مش عاجب",
+  "banned_phrases": []
+ },
+ "default": false
+}

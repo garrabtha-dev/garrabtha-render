@@ -1,21 +1,60 @@
 {
-  "id": "card_hold",
-  "version": 1,
-  "title": {"ar": "كارت ثابت مع التعليق الصوتي", "en": "Card held over voiceover"},
-  "description": {
-    "ar": "الشكل الحالي للقناة: كارت جاهز فيه العنوان والنقاط، يفضل ثابت على الشاشة طول مدة المقطع الصوتي.",
-    "en": "The channel's current look: a finished card held for the length of its voiceover clip."
+ "id": "card_hold",
+ "version": 1,
+ "title": {
+  "ar": "كارت ثابت مع التعليق الصوتي",
+  "en": "Card held over voiceover"
+ },
+ "description": {
+  "ar": "الشكل الحالي للقناة: كارت جاهز فيه العنوان والنقاط، يفضل ثابت على الشاشة طول مدة المقطع الصوتي.",
+  "en": "The channel's current look: a finished card held for the length of its voiceover clip."
+ },
+ "shapes": [
+  "16x9",
+  "9x16"
+ ],
+ "fps": 25,
+ "slots": [
+  {
+   "id": "card",
+   "kind": "image",
+   "required": true,
+   "role": "card"
   },
-  "shapes": ["16x9", "9x16"],
-  "fps": 25,
-  "slots": [
-    {"id": "card", "kind": "image", "required": true, "role": "card"},
-    {"id": "voice", "kind": "audio", "required": true, "role": "voiceover"}
-  ],
-  "shots": [
-    {"id": "card_hold", "source": "card", "duration": "auto", "motion": "hold", "transition": "cut"}
-  ],
-  "style": {"font": "Cairo-ExtraBold.ttf", "safe_area_pct": 8, "text_align": "right"},
-  "audio": {"normalize": {"I": -16, "TP": -1.5, "LRA": 11}},
-  "subtitles": {"burn": false}
+  {
+   "id": "voice",
+   "kind": "audio",
+   "required": true,
+   "role": "voiceover"
+  }
+ ],
+ "shots": [
+  {
+   "id": "card_hold",
+   "source": "card",
+   "duration": "auto",
+   "motion": "hold",
+   "transition": "cut"
+  }
+ ],
+ "style": {
+  "font": "Cairo-ExtraBold.ttf",
+  "safe_area_pct": 8,
+  "text_align": "right"
+ },
+ "audio": {
+  "normalize": {
+   "I": -16,
+   "TP": -1.5,
+   "LRA": 11
+  }
+ },
+ "subtitles": {
+  "burn": false
+ },
+ "category": "general",
+ "status": "rendered",
+ "primitives": [
+  "card_hold"
+ ]
 }

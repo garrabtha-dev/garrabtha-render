@@ -1,0 +1,88 @@
+{
+ "id": "audio_best_worst",
+ "version": 1,
+ "title": {
+  "ar": "الأفضل والأسوأ — سماعات",
+  "en": "best and worst: audio gear"
+ },
+ "category": "audio",
+ "status": "defined",
+ "primitives": [
+  "split_screen",
+  "quote"
+ ],
+ "shapes": [
+  "16x9",
+  "9x16"
+ ],
+ "fps": 25,
+ "slots": [
+  {
+   "id": "card",
+   "kind": "image",
+   "required": true,
+   "role": "card"
+  },
+  {
+   "id": "voice",
+   "kind": "audio",
+   "required": true,
+   "role": "voiceover"
+  },
+  {
+   "id": "card_b",
+   "kind": "image",
+   "required": true,
+   "role": "second option"
+  },
+  {
+   "id": "quote",
+   "kind": "text",
+   "required": false,
+   "max_chars": 120
+  }
+ ],
+ "shots": [
+  {
+   "id": "open",
+   "source": "card",
+   "duration": "auto",
+   "motion": "hold",
+   "transition": "cut"
+  },
+  {
+   "id": "split",
+   "source": "card",
+   "duration": "auto",
+   "motion": "hold"
+  },
+  {
+   "id": "split_b",
+   "source": "card_b",
+   "duration": "auto",
+   "motion": "hold"
+  },
+  {
+   "id": "quote",
+   "source": "card",
+   "text_from": "quote",
+   "duration": "auto",
+   "motion": "hold"
+  }
+ ],
+ "style": {
+  "font": "Cairo-ExtraBold.ttf",
+  "safe_area_pct": 8,
+  "text_align": "right"
+ },
+ "audio": {
+  "normalize": {
+   "I": -16,
+   "TP": -1.5,
+   "LRA": 11
+  }
+ },
+ "subtitles": {
+  "burn": false
+ }
+}

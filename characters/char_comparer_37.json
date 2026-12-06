@@ -1,0 +1,24 @@
+{
+ "id": "char_comparer_37",
+ "version": 1,
+ "name": {
+  "ar": "المقارن 37",
+  "en": "comparer 37"
+ },
+ "archetype": "comparer",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-comparer-37",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "متحمس بس دقيق في الأرقام",
+  "banned_phrases": []
+ },
+ "default": false
+}

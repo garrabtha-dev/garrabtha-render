@@ -1,0 +1,24 @@
+{
+ "id": "char_tester_49",
+ "version": 1,
+ "name": {
+  "ar": "صاحب التجربة 49",
+  "en": "tester 49"
+ },
+ "archetype": "tester",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-tester-49",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "ودود، بيحكي كأنه بينصح صاحبه",
+  "banned_phrases": []
+ },
+ "default": false
+}

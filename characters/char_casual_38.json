@@ -1,0 +1,24 @@
+{
+ "id": "char_casual_38",
+ "version": 1,
+ "name": {
+  "ar": "المستخدم العادي 38",
+  "en": "casual 38"
+ },
+ "archetype": "casual",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-casual-38",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "عملي وسريع، بيوصل للنقطة بسرعة",
+  "banned_phrases": []
+ },
+ "default": false
+}

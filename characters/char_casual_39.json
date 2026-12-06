@@ -1,0 +1,24 @@
+{
+ "id": "char_casual_39",
+ "version": 1,
+ "name": {
+  "ar": "المستخدم العادي 39",
+  "en": "casual 39"
+ },
+ "archetype": "casual",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-casual-39",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "ودود، بيحكي كأنه بينصح صاحبه",
+  "banned_phrases": []
+ },
+ "default": false
+}

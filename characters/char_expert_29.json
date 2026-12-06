@@ -1,0 +1,24 @@
+{
+ "id": "char_expert_29",
+ "version": 1,
+ "name": {
+  "ar": "الخبير 29",
+  "en": "expert 29"
+ },
+ "archetype": "expert",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-expert-29",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "ودود، بيحكي كأنه بينصح صاحبه",
+  "banned_phrases": []
+ },
+ "default": false
+}

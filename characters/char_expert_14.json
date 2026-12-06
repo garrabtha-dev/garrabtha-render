@@ -1,0 +1,24 @@
+{
+ "id": "char_expert_14",
+ "version": 1,
+ "name": {
+  "ar": "الخبير 14",
+  "en": "expert 14"
+ },
+ "archetype": "expert",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-expert-14",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "ودود، بيحكي كأنه بينصح صاحبه",
+  "banned_phrases": []
+ },
+ "default": false
+}

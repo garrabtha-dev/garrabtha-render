@@ -3,29 +3,89 @@
   "title": "content template",
   "description": "One content type. Adding a file to templates/ adds a content type; no code change.",
   "type": "object",
-  "required": ["id", "version", "title", "shapes", "slots", "shots", "style"],
+  "required": [
+    "id",
+    "version",
+    "title",
+    "category",
+    "status",
+    "primitives",
+    "shapes",
+    "slots",
+    "shots",
+    "style"
+  ],
   "additionalProperties": false,
   "properties": {
-    "id": {"type": "string", "pattern": "^[a-z0-9_]+$", "description": "must equal the file name without .json"},
-    "version": {"type": "integer", "minimum": 1},
-    "title": {"$ref": "#/$defs/i18n"},
-    "description": {"$ref": "#/$defs/i18n"},
-    "shapes": {"type": "array", "minItems": 1, "items": {"enum": ["16x9", "9x16", "1x1"]}},
-    "fps": {"type": "integer", "minimum": 1, "maximum": 60},
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$",
+      "description": "must equal the file name without .json"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "$ref": "#/$defs/i18n"
+    },
+    "description": {
+      "$ref": "#/$defs/i18n"
+    },
+    "shapes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "16x9",
+          "9x16",
+          "1x1"
+        ]
+      }
+    },
+    "fps": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 60
+    },
     "slots": {
       "type": "array",
       "description": "What an episode must supply for this template",
       "items": {
         "type": "object",
-        "required": ["id", "kind"],
+        "required": [
+          "id",
+          "kind"
+        ],
         "additionalProperties": false,
         "properties": {
-          "id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
-          "kind": {"enum": ["text", "text_list", "image", "video", "audio"]},
-          "required": {"type": "boolean"},
-          "max_chars": {"type": "integer", "minimum": 1},
-          "max_items": {"type": "integer", "minimum": 1},
-          "role": {"type": "string"}
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "kind": {
+            "enum": [
+              "text",
+              "text_list",
+              "image",
+              "video",
+              "audio"
+            ]
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "max_chars": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "max_items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "role": {
+            "type": "string"
+          }
         }
       }
     },
@@ -35,28 +95,81 @@
       "description": "Ordered scenes the renderer builds; timing comes from the episode audio unless fixed",
       "items": {
         "type": "object",
-        "required": ["id", "source"],
+        "required": [
+          "id",
+          "source"
+        ],
         "additionalProperties": false,
         "properties": {
-          "id": {"type": "string"},
-          "source": {"type": "string", "description": "slot id that supplies this shot's picture, or a literal asset path"},
-          "text_from": {"type": "string", "description": "slot id drawn as text over the shot"},
-          "duration": {"enum": ["auto", "fixed"]},
-          "seconds": {"type": "number", "minimum": 0.1},
-          "motion": {"enum": ["hold", "zoom_in", "zoom_out", "pan_left", "pan_right"]},
-          "transition": {"enum": ["cut", "fade"]}
+          "id": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string",
+            "description": "slot id that supplies this shot's picture, or a literal asset path"
+          },
+          "text_from": {
+            "type": "string",
+            "description": "slot id drawn as text over the shot"
+          },
+          "duration": {
+            "enum": [
+              "auto",
+              "fixed"
+            ]
+          },
+          "seconds": {
+            "type": "number",
+            "minimum": 0.1
+          },
+          "motion": {
+            "enum": [
+              "hold",
+              "zoom_in",
+              "zoom_out",
+              "pan_left",
+              "pan_right"
+            ]
+          },
+          "transition": {
+            "enum": [
+              "cut",
+              "fade"
+            ]
+          }
         }
       }
     },
     "style": {
       "type": "object",
-      "required": ["font"],
+      "required": [
+        "font"
+      ],
       "additionalProperties": false,
       "properties": {
-        "font": {"type": "string", "description": "file name under fonts/"},
-        "colors": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}$"}},
-        "safe_area_pct": {"type": "number", "minimum": 0, "maximum": 25},
-        "text_align": {"enum": ["right", "center", "left"]}
+        "font": {
+          "type": "string",
+          "description": "file name under fonts/"
+        },
+        "colors": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          }
+        },
+        "safe_area_pct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 25
+        },
+        "text_align": {
+          "enum": [
+            "right",
+            "center",
+            "left"
+          ]
+        }
       }
     },
     "audio": {
@@ -67,22 +180,73 @@
           "type": "object",
           "additionalProperties": false,
           "properties": {
-            "I": {"type": "number"},
-            "TP": {"type": "number"},
-            "LRA": {"type": "number"}
+            "I": {
+              "type": "number"
+            },
+            "TP": {
+              "type": "number"
+            },
+            "LRA": {
+              "type": "number"
+            }
           }
         },
-        "music_slot": {"type": "string"}
+        "music_slot": {
+          "type": "string"
+        }
       }
     },
-    "subtitles": {"type": "object", "additionalProperties": false, "properties": {"burn": {"type": "boolean"}}}
+    "subtitles": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "burn": {
+          "type": "boolean"
+        }
+      }
+    },
+    "category": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$",
+      "description": "content family, e.g. phones, laptops, kitchen"
+    },
+    "status": {
+      "enum": [
+        "defined",
+        "rendered"
+      ],
+      "description": "defined = described and valid; rendered = the renderer can actually draw it today"
+    },
+    "primitives": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "card_hold",
+          "split_screen",
+          "caption_overlay",
+          "broll_cutaway",
+          "chart",
+          "quote"
+        ]
+      }
+    }
   },
   "$defs": {
     "i18n": {
       "type": "object",
-      "required": ["ar"],
+      "required": [
+        "ar"
+      ],
       "additionalProperties": false,
-      "properties": {"ar": {"type": "string"}, "en": {"type": "string"}}
+      "properties": {
+        "ar": {
+          "type": "string"
+        },
+        "en": {
+          "type": "string"
+        }
+      }
     }
   }
 }

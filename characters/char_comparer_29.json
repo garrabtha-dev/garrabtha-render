@@ -1,0 +1,24 @@
+{
+ "id": "char_comparer_29",
+ "version": 1,
+ "name": {
+  "ar": "المقارن 29",
+  "en": "comparer 29"
+ },
+ "archetype": "comparer",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-comparer-29",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "ودود، بيحكي كأنه بينصح صاحبه",
+  "banned_phrases": []
+ },
+ "default": false
+}

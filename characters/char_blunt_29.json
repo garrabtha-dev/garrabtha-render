@@ -1,0 +1,24 @@
+{
+ "id": "char_blunt_29",
+ "version": 1,
+ "name": {
+  "ar": "الصريح 29",
+  "en": "blunt 29"
+ },
+ "archetype": "blunt",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-blunt-29",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "ودود، بيحكي كأنه بينصح صاحبه",
+  "banned_phrases": []
+ },
+ "default": false
+}

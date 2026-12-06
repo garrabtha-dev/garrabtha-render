@@ -1,0 +1,24 @@
+{
+ "id": "char_creator_38",
+ "version": 1,
+ "name": {
+  "ar": "صانع المحتوى 38",
+  "en": "creator 38"
+ },
+ "archetype": "creator",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-creator-38",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "عملي وسريع، بيوصل للنقطة بسرعة",
+  "banned_phrases": []
+ },
+ "default": false
+}

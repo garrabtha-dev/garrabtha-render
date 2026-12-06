@@ -1,0 +1,24 @@
+{
+ "id": "char_advisor_23",
+ "version": 1,
+ "name": {
+  "ar": "مستشار الشراء 23",
+  "en": "advisor 23"
+ },
+ "archetype": "advisor",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-advisor-23",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "عملي وسريع، بيوصل للنقطة بسرعة",
+  "banned_phrases": []
+ },
+ "default": false
+}

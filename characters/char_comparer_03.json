@@ -1,0 +1,24 @@
+{
+ "id": "char_comparer_03",
+ "version": 1,
+ "name": {
+  "ar": "المقارن 3",
+  "en": "comparer 3"
+ },
+ "archetype": "comparer",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-comparer-03",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "عملي وسريع، بيوصل للنقطة بسرعة",
+  "banned_phrases": []
+ },
+ "default": false
+}

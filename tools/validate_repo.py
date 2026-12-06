@@ -13,6 +13,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+
+# primitives render/render.py can actually draw today
+RENDERABLE = {"card_hold"}
 errors, warnings = [], []
 
 
@@ -77,6 +80,15 @@ for tid, t in templates.items():
         tf = sh.get("text_from")
         if tf and tf not in slots:
             errors.append("%s: shot '%s' text_from unknown slot '%s'" % (where, sh.get("id"), tf))
+    status = t.get("status")
+    if status not in ("defined", "rendered"):
+        errors.append("%s: status must be defined or rendered" % where)
+    prims = t.get("primitives") or []
+    if not prims:
+        errors.append("%s: needs at least one primitive" % where)
+    if status == "rendered" and any(pr not in RENDERABLE for pr in prims):
+        errors.append("%s: marked rendered but uses primitives the renderer does not have: %s"
+                      % (where, ", ".join(pr for pr in prims if pr not in RENDERABLE)))
     style = need(t, "style", dict, where) or {}
     font = style.get("font")
     if font and not ((ROOT / "fonts" / font).exists() or asset_ok(font)):
@@ -93,6 +105,10 @@ for cid, c in characters.items():
     av = look.get("avatar")
     if av and not asset_ok(av):
         errors.append("%s: avatar asset missing: %s" % (where, av))
+
+for cid, c in characters.items():
+    if c.get("status") not in ("defined", "rendered"):
+        errors.append("characters/%s.json: status must be defined or rendered" % cid)
 
 for chid, ch in channels.items():
     where = "channels/%s.json" % chid

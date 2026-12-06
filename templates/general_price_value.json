@@ -1,0 +1,68 @@
+{
+ "id": "general_price_value",
+ "version": 1,
+ "title": {
+  "ar": "السعر مقابل القيمة — منتج عام",
+  "en": "price versus value: general product"
+ },
+ "category": "general",
+ "status": "defined",
+ "primitives": [
+  "chart"
+ ],
+ "shapes": [
+  "16x9",
+  "9x16"
+ ],
+ "fps": 25,
+ "slots": [
+  {
+   "id": "card",
+   "kind": "image",
+   "required": true,
+   "role": "card"
+  },
+  {
+   "id": "voice",
+   "kind": "audio",
+   "required": true,
+   "role": "voiceover"
+  },
+  {
+   "id": "chart",
+   "kind": "image",
+   "required": false,
+   "role": "price chart"
+  }
+ ],
+ "shots": [
+  {
+   "id": "open",
+   "source": "card",
+   "duration": "auto",
+   "motion": "hold",
+   "transition": "cut"
+  },
+  {
+   "id": "chart",
+   "source": "chart",
+   "duration": "auto",
+   "motion": "hold"
+  }
+ ],
+ "style": {
+  "font": "Cairo-ExtraBold.ttf",
+  "safe_area_pct": 8,
+  "text_align": "right"
+ },
+ "audio": {
+  "normalize": {
+   "I": -16,
+   "TP": -1.5,
+   "LRA": 11
+  }
+ },
+ "subtitles": {
+  "burn": false
+ }
+}

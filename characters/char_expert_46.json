@@ -1,0 +1,24 @@
+{
+ "id": "char_expert_46",
+ "version": 1,
+ "name": {
+  "ar": "الخبير 46",
+  "en": "expert 46"
+ },
+ "archetype": "expert",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-expert-46",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "هادئ ومحايد، بيقول الصح حتى لو مش عاجب",
+  "banned_phrases": []
+ },
+ "default": false
+}

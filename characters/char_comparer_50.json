@@ -1,0 +1,24 @@
+{
+ "id": "char_comparer_50",
+ "version": 1,
+ "name": {
+  "ar": "المقارن 50",
+  "en": "comparer 50"
+ },
+ "archetype": "comparer",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-comparer-50",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "مصري عامي مباشر، بيشرح من غير مبالغة",
+  "banned_phrases": []
+ },
+ "default": false
+}

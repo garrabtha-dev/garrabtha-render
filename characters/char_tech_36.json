@@ -1,0 +1,24 @@
+{
+ "id": "char_tech_36",
+ "version": 1,
+ "name": {
+  "ar": "المعلّق التقني 36",
+  "en": "tech 36"
+ },
+ "archetype": "tech",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-tech-36",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "هادئ ومحايد، بيقول الصح حتى لو مش عاجب",
+  "banned_phrases": []
+ },
+ "default": false
+}

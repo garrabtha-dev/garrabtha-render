@@ -1,0 +1,24 @@
+{
+ "id": "char_creator_02",
+ "version": 1,
+ "name": {
+  "ar": "صانع المحتوى 2",
+  "en": "creator 2"
+ },
+ "archetype": "creator",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-creator-02",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "متحمس بس دقيق في الأرقام",
+  "banned_phrases": []
+ },
+ "default": false
+}

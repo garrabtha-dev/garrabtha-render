@@ -1,0 +1,68 @@
+{
+ "id": "watches_before_after",
+ "version": 1,
+ "title": {
+  "ar": "قبل وبعد — ساعات",
+  "en": "before and after: watches"
+ },
+ "category": "watches",
+ "status": "defined",
+ "primitives": [
+  "broll_cutaway"
+ ],
+ "shapes": [
+  "16x9",
+  "9x16"
+ ],
+ "fps": 25,
+ "slots": [
+  {
+   "id": "card",
+   "kind": "image",
+   "required": true,
+   "role": "card"
+  },
+  {
+   "id": "voice",
+   "kind": "audio",
+   "required": true,
+   "role": "voiceover"
+  },
+  {
+   "id": "broll",
+   "kind": "video",
+   "required": false,
+   "role": "real footage"
+  }
+ ],
+ "shots": [
+  {
+   "id": "open",
+   "source": "card",
+   "duration": "auto",
+   "motion": "hold",
+   "transition": "cut"
+  },
+  {
+   "id": "broll",
+   "source": "broll",
+   "duration": "auto",
+   "motion": "hold"
+  }
+ ],
+ "style": {
+  "font": "Cairo-ExtraBold.ttf",
+  "safe_area_pct": 8,
+  "text_align": "right"
+ },
+ "audio": {
+  "normalize": {
+   "I": -16,
+   "TP": -1.5,
+   "LRA": 11
+  }
+ },
+ "subtitles": {
+  "burn": false
+ }
+}

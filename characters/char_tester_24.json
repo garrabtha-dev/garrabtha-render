@@ -1,0 +1,24 @@
+{
+ "id": "char_tester_24",
+ "version": 1,
+ "name": {
+  "ar": "صاحب التجربة 24",
+  "en": "tester 24"
+ },
+ "archetype": "tester",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-tester-24",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "ودود، بيحكي كأنه بينصح صاحبه",
+  "banned_phrases": []
+ },
+ "default": false
+}

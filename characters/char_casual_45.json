@@ -1,0 +1,24 @@
+{
+ "id": "char_casual_45",
+ "version": 1,
+ "name": {
+  "ar": "المستخدم العادي 45",
+  "en": "casual 45"
+ },
+ "archetype": "casual",
+ "status": "defined",
+ "voice": {
+  "kind": "tts",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-casual-45",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "مصري عامي مباشر، بيشرح من غير مبالغة",
+  "banned_phrases": []
+ },
+ "default": false
+}

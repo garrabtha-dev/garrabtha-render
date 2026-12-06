@@ -1,0 +1,24 @@
+{
+ "id": "char_tester_36",
+ "version": 1,
+ "name": {
+  "ar": "صاحب التجربة 36",
+  "en": "tester 36"
+ },
+ "archetype": "tester",
+ "status": "defined",
+ "voice": {
+  "kind": "recorded",
+  "lang": "ar-EG",
+  "voice_id": "ar-EG-tester-36",
+  "speed": 1.0
+ },
+ "look": {
+  "avatar": "assets/placeholder_avatar.png"
+ },
+ "persona": {
+  "tone": "هادئ ومحايد، بيقول الصح حتى لو مش عاجب",
+  "banned_phrases": []
+ },
+ "default": false
+}

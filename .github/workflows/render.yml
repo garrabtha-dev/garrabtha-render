@@ -135,6 +135,7 @@ jobs:
           fi
           python3 tools/expand_lines.py --episode "$slug" --check
           python3 tools/check_prices.py --episode "$slug"
+          python3 tools/gen_script.py --episode "$slug" --check
 
       - name: Render
         run: |

@@ -1,98 +1,137 @@
 {
-  "footer": "الأسعار يوم 6 ديسمبر 2026، الصباح — لحظة قراءة، وبتتغير",
-  "cards": [
-    {
-      "id": "listing_jumia1",
-      "img": "img/jumia1.jpg",
-      "store": "Jumia",
-      "price": 2200,
-      "host": "jumia.com.eg"
-    },
-    {
-      "id": "listing_amazon1",
-      "img": "img/amazon1.jpg",
-      "store": "Amazon.eg",
-      "price": 2230,
-      "host": "amazon.eg"
-    },
-    {
-      "id": "listing_twob1",
-      "img": "img/twob1.jpg",
-      "store": "2B",
-      "price": 2899,
-      "was": 3949,
-      "host": "2b.com.eg"
-    },
-    {
-      "id": "listing_noon1",
-      "img": "img/noon1.jpg",
-      "store": "Noon",
-      "price": 3059,
-      "host": "noon.com"
-    },
-    {
-      "id": "listing_jumia2",
-      "img": "img/jumia2.jpg",
-      "store": "Jumia — seller 2",
-      "price": 3275,
-      "host": "jumia.com.eg"
-    },
-    {
-      "id": "listing_amazon2",
-      "img": "img/amazon2.jpg",
-      "store": "Amazon.eg",
-      "price": 2199,
-      "was": 2777,
-      "host": "amazon.eg"
-    },
-    {
-      "id": "listing_twob2",
-      "img": "img/twob2.jpg",
-      "store": "2B",
-      "price": 2379,
-      "was": 3359,
-      "host": "2b.com.eg"
-    },
-    {
-      "id": "listing_jumia3",
-      "img": "img/jumia3.jpg",
-      "store": "Jumia",
-      "price": 2399,
-      "was": 2759,
-      "host": "jumia.com.eg"
-    },
-    {
-      "id": "listing_noon2",
-      "img": "img/noon2.jpg",
-      "store": "Noon",
-      "price": 2495,
-      "was": 2775,
-      "host": "noon.com"
-    },
-    {
-      "id": "product",
-      "img": "img/jumia1.jpg",
-      "name": "Anker 20000mAh 87W",
-      "host": "jumia.com.eg"
-    }
-  ],
-  "clip_cards": {
-    "5": "listing_jumia1",
-    "7": "listing_amazon1",
-    "8": "listing_twob1",
-    "9": "listing_noon1",
-    "10": "listing_jumia2",
-    "23": "listing_amazon2",
-    "25": "listing_twob2",
-    "26": "listing_jumia3"
+ "footer": "الأسعار يوم 6 ديسمبر 2026، الصباح — لحظة قراءة، وبتتغير",
+ "cards": [
+  {
+   "id": "listing_jumia1",
+   "img": "img/jumia1.jpg",
+   "store": "Jumia",
+   "price": 2200,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/anker-20000mah-87w-usb-c-powerbank-black-a1383-134862622.html",
+   "note": "الخصم اللي كان على الصفحة اتشال، SKU AN169EA210BH7NAFAMZ"
   },
-  "default_card": "product",
-  "charts": {
-    "11": "card_spread87",
-    "27": "card_spread30",
-    "29": "card_headtohead"
+  {
+   "id": "listing_amazon1",
+   "img": "img/amazon1.jpg",
+   "store": "Amazon.eg",
+   "price": 2230,
+   "host": "amazon.eg",
+   "url": "https://www.amazon.eg/-/en/Anker-20000mAh-USB-C-Powerbank-Black-A1383/dp/B0DGTFGHK6?tag=1234560c6b-21",
+   "note": "البائع Accessories.For.All، توصيل من أمازون، متوفر"
   },
-  "skip_clips": [
-    "04"
-  ]
+  {
+   "id": "listing_twob1",
+   "img": "img/twob1.jpg",
+   "store": "2B",
+   "price": 2899,
+   "was": 3949,
+   "host": "2b.com.eg",
+   "url": "https://2b.com.eg/en/anker-power-bank-20000mah-87w-builtin-usbc-cable-a1383h11-black.html",
+   "note": "خصم 27%، SKU MP250، ضمان 18 شهر"
+  },
+  {
+   "id": "listing_noon1",
+   "img": "img/noon1.jpg",
+   "store": "Noon",
+   "price": 3059,
+   "host": "noon.com",
+   "url": "https://www.noon.com/egypt-en/20000-mah-power-bank-20-000-mah-87w-total-output-with-built-in-usb-c-cable-1-usb-c-and-1-usb-a-black/N70098969V/p/",
+   "note": "4.1 من 685 تقييم، وحدتين، الصفحة مش كاتبة رقم الموديل"
+  },
+  {
+   "id": "listing_jumia2",
+   "img": "img/jumia2.jpg",
+   "store": "Jumia — seller 2",
+   "price": 3275,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/anker-anker-power-bank-20k-87w-built-in-usb-c-cable-black-135249825.html",
+   "note": "مكتوب A1383H11 / A1383، وحدتين، SKU AN169EA2J11YLNAFAMZ، شحن 25 جنيه"
+  },
+  {
+   "id": "listing_amazon2",
+   "img": "img/amazon2.jpg",
+   "store": "Amazon.eg",
+   "price": 2199,
+   "was": 2777,
+   "host": "amazon.eg",
+   "url": "https://www.amazon.eg/-/en/Anker-Compatible-iPhones-Macbooks-Smartphones/dp/B0CVX3Y12N?tag=1234560c6b-21",
+   "note": "كان مكتوب غير متوفر الساعة 05:05، وبقى متوفر الساعة 05:06، خصم 21%"
+  },
+  {
+   "id": "listing_twob2",
+   "img": "img/twob2.jpg",
+   "store": "2B",
+   "price": 2379,
+   "was": 3359,
+   "host": "2b.com.eg",
+   "url": "https://2b.com.eg/en/anker-power-bank-20000mah-30w-a1384h11-black.html",
+   "note": "توفير 980، SKU MP330، ضمان 18 شهر"
+  },
+  {
+   "id": "listing_jumia3",
+   "img": "img/jumia3.jpg",
+   "store": "Jumia",
+   "price": 2399,
+   "was": 2759,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/anker-power-bank-20000mah-30w-a1384h11-black-133555271.html",
+   "note": "خصم 13%، SKU AN169EA1XT6Y5NAFAMZ"
+  },
+  {
+   "id": "listing_noon2",
+   "img": "img/noon2.jpg",
+   "store": "Noon",
+   "price": 2495,
+   "was": 2775,
+   "host": "noon.com",
+   "url": "https://www.noon.com/egypt-en/anker-power-bank-20000-mah-with-3-port-30w-max-pd-fast-charge-compatible-iphones-ipads-macbooks-samsung-smartphones-and-other-android-devices-black/N70199760V/p/",
+   "note": "خصم 10%، 5.0 من 8 تقييمات"
+  },
+  {
+   "id": "product",
+   "img": "img/jumia1.jpg",
+   "name": "Anker 20000mAh 87W",
+   "host": "jumia.com.eg"
+  }
+ ],
+ "clip_cards": {
+  "5": "listing_jumia1",
+  "7": "listing_amazon1",
+  "8": "listing_twob1",
+  "9": "listing_noon1",
+  "10": "listing_jumia2",
+  "23": "listing_amazon2",
+  "25": "listing_twob2",
+  "26": "listing_jumia3"
+ },
+ "default_card": "product",
+ "charts": {
+  "11": "card_spread87",
+  "27": "card_spread30",
+  "29": "card_headtohead"
+ },
+ "skip_clips": [
+  "04"
+ ],
+ "groups": [
+  {
+   "title": "١) أسعار A1383 — خمسة عروض على نفس الموديل",
+   "cards": [
+    "listing_jumia1",
+    "listing_amazon1",
+    "listing_twob1",
+    "listing_noon1",
+    "listing_jumia2"
+   ]
+  },
+  {
+   "title": "٢) أسعار A1384 (نفس السعة، 30 وات بدل 87)",
+   "cards": [
+    "listing_twob2",
+    "listing_jumia3",
+    "listing_noon2",
+    "listing_amazon2"
+   ]
+  }
+ ]
 }

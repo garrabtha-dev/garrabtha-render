@@ -1,4 +1,4 @@
 {
- "note": "Every deliberate difference between a card number and what the voice says lives here, and nowhere else. It is empty in this episode, and empty is the normal state. An entry is only for a number the card must print in its real form while the voice says it in a shortened one on purpose - never for a mistake. Each entry carries a why in plain words, and the whole list is read once per episode before publish from the REVIEW block the build prints. If a number fails the check, the answer is to fix the card or re-record the line, not to add an entry here.",
+ "note": "كل فرق متعمد بين رقم على شريحة والرقم اللي الصوت بيقوله بيتكتب هنا، ومكانه غير هنا مفيش. القايمة دي فاضية في الحلقة دي، وفاضية هي الحالة الطبيعية. المدخل مسموح بس لرقم لازم الشريحة تطبعه بشكله الحقيقي والصوت بيقوله مختصر على قصد — مش لغاية غلط. كل مدخل لازم يكون معاه سبب بكلام واضح، والمدخل من غير سبب بيفشل البناء. أربعة مداخل بتطلع تحذير، لأن قايمة طويلة معناها إن الشرائح بتتكتب بإيد. لو رقم فشل الفحص، الحل إن الشريحة تتصلح أو السطر يتسجل تاني، مش مدخل هنا.",
  "pairs": []
 }

@@ -359,13 +359,19 @@ def main():
                 if val not in nums:
                     ok = [p for p in pairs
                           if float(p.get("card")) == val and float(p.get("spoken")) in nums]
+                    if ok and not str(ok[0].get("why") or "").strip():
+                        # an acceptance without a reason is a defect being filed, not a difference
+                        failures.append(
+                            "clip %s %s: the acceptance for %s has no reason - every entry needs one"
+                            % (clip, where, tok))
+                        continue
                     if ok:
                         relaxed.append("clip %s %s: %s accepted as spoken %g (%s)"
                                        % (clip, where, tok, float(ok[0]["spoken"]),
                                           ok[0].get("why", "")))
                         used_pairs.setdefault(
                             "card %g / spoken %g" % (float(ok[0]["card"]), float(ok[0]["spoken"])),
-                            ok[0].get("why") or "NO REASON GIVEN - every entry needs one")
+                            ok[0].get("why"))
                         continue
                     failures.append(
                         "clip %s %s: number %s is not in the line (line says: %s)"
@@ -442,9 +448,10 @@ def main():
     if used_pairs:
         for key, why in sorted(used_pairs.items()):
             print("  %s : %s" % (key, why))
-        if len(used_pairs) > 4:
-            print("  WARNING: %d entries. Past a handful this list stops meaning anything -"
-                  " check the cards are not being written by hand." % len(used_pairs))
+        if len(used_pairs) >= 4:
+            print("  WARNING: %d entries. Four is where this list stops meaning anything -"
+                  " a deliberate difference is rare, and a long list is cards being written"
+                  " by hand. Read every entry before publish." % len(used_pairs))
     else:
         print("  none - every card number is said exactly as printed")
     if failures or watt_failures:

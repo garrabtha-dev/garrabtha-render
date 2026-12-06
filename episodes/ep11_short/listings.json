@@ -5,25 +5,33 @@
    "id": "listing_jumia1",
    "store": "Jumia",
    "price": 2200,
-   "host": "jumia.com.eg"
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/anker-20000mah-87w-usb-c-powerbank-black-a1383-134862622.html",
+   "note": "الخصم اللي كان على الصفحة اتشال"
   },
   {
    "id": "listing_amazon1",
    "store": "Amazon.eg",
    "price": 2230,
-   "host": "amazon.eg"
+   "host": "amazon.eg",
+   "url": "https://www.amazon.eg/-/en/Anker-20000mAh-USB-C-Powerbank-Black-A1383/dp/B0DGTFGHK6?tag=1234560c6b-21",
+   "note": "البائع Accessories.For.All، توصيل من أمازون"
   },
   {
    "id": "listing_noon1",
    "store": "Noon",
    "price": 3059,
-   "host": "noon.com"
+   "host": "noon.com",
+   "url": "https://www.noon.com/egypt-en/20000-mah-power-bank-20-000-mah-87w-total-output-with-built-in-usb-c-cable-1-usb-c-and-1-usb-a-black/N70098969V/p/",
+   "note": "الصفحة مش كاتبة رقم الموديل"
   },
   {
    "id": "listing_jumia2",
    "store": "Jumia — seller 2",
    "price": 3275,
-   "host": "jumia.com.eg"
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/anker-anker-power-bank-20k-87w-built-in-usb-c-cable-black-135249825.html",
+   "note": "مكتوب A1383H11 / A1383، شحن 25 جنيه"
   }
  ],
  "clip_cards": {

@@ -125,6 +125,11 @@ def main():
                              % (len(dlines), len(voice_files)))
 
     shapes = [sh.strip() for sh in (args.shapes or args.shape).split(",") if sh.strip()]
+    declared = tpl.get("shapes") or []
+    if declared:
+        # never build a shape the template does not declare: a vertical card has no 16:9 cut
+        kept = [sh for sh in shapes if sh in declared]
+        shapes = kept or [declared[0]]
     variants = {}
     for shape in shapes:
         canvas = CANVAS.get(shape, (1920, 1080))
@@ -132,7 +137,7 @@ def main():
         for i, v in enumerate(voice_files):
             d = durations[i]
             source = cards[i]
-            if vertical_fill:
+            if vertical_fill and shape == "9x16":
                 source = "build/%s_vert_%02d.png" % (shape, i)
                 textcard.compose_vertical(pkg / cards[i], pkg / source, size=canvas)
             elif chart_data:

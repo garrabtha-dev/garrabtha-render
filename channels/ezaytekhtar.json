@@ -1,0 +1,20 @@
+{
+  "id": "ezaytekhtar",
+  "version": 1,
+  "name": "إزاي تختار",
+  "handle": "@ezaytekhtar",
+  "look": {
+    "font": "Cairo-ExtraBold.ttf",
+    "cover_16x9": "episodes/ep2/covers/EP2_COVER_16x9.png",
+    "cover_9x16": "episodes/ep2/covers/EP2_COVER_9x16.png",
+    "default_template": "card_hold",
+    "default_character": "garrabtha_narrator"
+  },
+  "upload": {
+    "provider": "youtube",
+    "secret_prefix": "YT_",
+    "privacy": "private",
+    "category_id": "22",
+    "default_language": "ar"
+  }
+}

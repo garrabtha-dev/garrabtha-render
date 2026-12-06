@@ -84,7 +84,7 @@ jobs:
           set -euo pipefail
           slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
           if [ -f "episodes/$slug/content.json" ]; then
-            python3 tools/compile.py --episode "$slug"
+            python3 tools/compile.py --episode "$slug" --shapes 16x9,9x16
           else
             echo "no content.json for $slug; rendering the committed episode.json as is"
           fi

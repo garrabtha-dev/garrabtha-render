@@ -48,6 +48,7 @@ def main():
     ap.add_argument("--episode", required=True)
     ap.add_argument("--template", default="")
     ap.add_argument("--shape", default="16x9")
+    ap.add_argument("--shapes", default="", help="comma list, default: --shape only")
     ap.add_argument("--check", action="store_true")
     args = ap.parse_args()
 
@@ -122,62 +123,66 @@ def main():
             raise SystemExit("dialogue needs one voice clip per line (%d lines, %d clips)"
                              % (len(dlines), len(voice_files)))
 
-    scenes, clips, t = [], [], 0.0
-    for i, v in enumerate(voice_files):
-        d = durations[i]
-        source = cards[i]
-        if chart_data:
-            source = "build/chart_%02d.png" % i
-            textcard.compose_chart(chart_data[i], pkg / source,
-                                   size=CANVAS.get(args.shape, (1920, 1080)), font_path=font,
-                                   title=slots.get("chart_title"),
-                                   unit=slots.get("chart_unit"),
-                                   card_path=(pkg / cards[i]) if cards[i] else None)
-        elif quotes:
-            source = "build/quote_%02d.png" % i
-            textcard.compose_quote(pkg / cards[i], str(quotes[i]), pkg / source,
-                                   size=CANVAS.get(args.shape, (1920, 1080)), font_path=font,
-                                   attribution=slots.get("attribution")
-                                   or content.get("channel_handle"))
-        elif dialogue:
-            source = "build/dlg_%02d.png" % i
-            textcard.compose_dialogue(prof_a, prof_b, pkg / source, str(dlines[i]),
-                                      speaker=speakers[i],
-                                      size=CANVAS.get(args.shape, (1920, 1080)),
-                                      font_path=font)
-        elif cards_b:
-            source = "build/split_%02d.png" % i
-            textcard.compose_split(pkg / cards[i], pkg / cards_b[i], pkg / source,
-                                   size=CANVAS.get(args.shape, (1920, 1080)), font_path=font,
-                                   label_a=slots.get("label_a"), label_b=slots.get("label_b"),
-                                   caption=(str(captions[i]) if captions else None))
-        elif captions and str(captions[i]).strip():
-            source = "build/cap_%02d.png" % i
-            textcard.compose(pkg / cards[i], str(captions[i]), pkg / source,
-                             font_path=font, size=CANVAS.get(args.shape, (1920, 1080)))
-        shot_id = tpl["shots"][0]["id"]
-        if broll and broll[i]:
-            # card for the first beat, then the cutaway carries the rest of the line
-            lead = round(min(2.5, max(1.2, d * 0.35)), 3)
-            scenes.append({"start": round(t, 3), "end": round(t + lead, 3), "source": source,
-                           "template": template_id, "shot": shot_id,
-                           "character": character, "motion": "hold"})
-            scenes.append({"start": round(t + lead, 3), "end": round(t + d, 3),
-                           "source": broll[i], "template": template_id,
-                           "shot": shot_id + "_broll", "character": character,
-                           "motion": "hold"})
-        else:
-            scenes.append({"start": round(t, 3), "end": round(t + d, 3), "source": source,
-                           "template": template_id, "shot": shot_id,
-                           "character": character, "motion": "hold"})
-        clips.append({"file": v, "start": round(t, 3), "end": round(t + d, 3), "character": character})
-        t += d
+    shapes = [sh.strip() for sh in (args.shapes or args.shape).split(",") if sh.strip()]
+    variants = {}
+    for shape in shapes:
+        canvas = CANVAS.get(shape, (1920, 1080))
+        scenes, clips, t = [], [], 0.0
+        for i, v in enumerate(voice_files):
+            d = durations[i]
+            source = cards[i]
+            if chart_data:
+                source = "build/%s_chart_%02d.png" % (shape, i)
+                textcard.compose_chart(chart_data[i], pkg / source, size=canvas, font_path=font,
+                                       title=slots.get("chart_title"),
+                                       unit=slots.get("chart_unit"),
+                                       card_path=(pkg / cards[i]) if cards[i] else None)
+            elif quotes:
+                source = "build/%s_quote_%02d.png" % (shape, i)
+                textcard.compose_quote(pkg / cards[i], str(quotes[i]), pkg / source,
+                                       size=canvas, font_path=font,
+                                       attribution=slots.get("attribution")
+                                       or content.get("channel_handle"))
+            elif dialogue:
+                source = "build/%s_dlg_%02d.png" % (shape, i)
+                textcard.compose_dialogue(prof_a, prof_b, pkg / source, str(dlines[i]),
+                                          speaker=speakers[i], size=canvas, font_path=font)
+            elif cards_b:
+                source = "build/%s_split_%02d.png" % (shape, i)
+                textcard.compose_split(pkg / cards[i], pkg / cards_b[i], pkg / source,
+                                       size=canvas, font_path=font,
+                                       label_a=slots.get("label_a"), label_b=slots.get("label_b"),
+                                       caption=(str(captions[i]) if captions else None))
+            elif captions and str(captions[i]).strip():
+                source = "build/%s_cap_%02d.png" % (shape, i)
+                textcard.compose(pkg / cards[i], str(captions[i]), pkg / source,
+                                 font_path=font, size=canvas)
+            shot_id = tpl["shots"][0]["id"]
+            if broll and broll[i]:
+                # card for the first beat, then the cutaway carries the rest of the line
+                lead = round(min(2.5, max(1.2, d * 0.35)), 3)
+                scenes.append({"start": round(t, 3), "end": round(t + lead, 3), "source": source,
+                               "template": template_id, "shot": shot_id,
+                               "character": character, "motion": "hold"})
+                scenes.append({"start": round(t + lead, 3), "end": round(t + d, 3),
+                               "source": broll[i], "template": template_id,
+                               "shot": shot_id + "_broll", "character": character,
+                               "motion": "hold"})
+            else:
+                scenes.append({"start": round(t, 3), "end": round(t + d, 3), "source": source,
+                               "template": template_id, "shot": shot_id,
+                               "character": character, "motion": "hold"})
+            clips.append({"file": v, "start": round(t, 3), "end": round(t + d, 3),
+                          "character": character})
+            t += d
+        variants[shape] = {"scenes": scenes, "audio": {"clips": clips}}
+        print("template %s -> %d scenes, %.1fs total, shape %s"
+              % (template_id, len(scenes), t, shape))
 
     episode = {"slug": args.episode, "channel": content.get("channel", "ezaytekhtar"),
                "fps": tpl.get("fps", 25), "motion_default": "hold",
-               "variants": {args.shape: {"scenes": scenes, "audio": {"clips": clips}}}}
+               "variants": variants}
 
-    print("template %s -> %d scenes, %.1fs total, shape %s" % (template_id, len(scenes), t, args.shape))
     if args.check:
         return
     out = pkg / "episode.json"

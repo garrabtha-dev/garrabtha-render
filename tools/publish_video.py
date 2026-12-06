@@ -4,10 +4,10 @@ metadata that goes with it.
 
   python3 tools/publish_video.py --episode ep12 --ids 16x9:4-ShC8HvV_I,short:X6QFKHpKzP0 --privacy public
 
-Why this exists: a re-uploaded video carries a private title suffix and a
-disclosure line that only belong on the public one, and the channel's grant has
-no youtube.readonly, so the metadata cannot be read back and patched - it has to
-be written whole from episodes/<ep>/youtube.json.
+Why this exists: a re-uploaded video carries a private title suffix that must
+not survive the publish, and the channel's grant has no youtube.readonly, so the
+metadata cannot be read back and patched - it has to be written whole from
+episodes/<ep>/youtube.json.
 
 Every number of the run is printed, including the state the API answers with.
 """
@@ -21,10 +21,6 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-
-DISCLOSURE = ("\n\nملحوظة: التعليق الصوتي في الفيديو ده صوت متولّد بالذكاء الاصطناعي، "
-              "وكل رقم ومعلومة من صفحات المتاجر المذكورة فوق.")
-
 
 def die(msg):
     sys.stderr.write(msg + "\n")
@@ -73,9 +69,10 @@ def main():
 
     for shape, vid in pairs:
         m = meta[shape]
+        # the description goes out exactly as the episode wrote it: the channel's
+        # own rule is no AI wording anywhere on the page, so this step must not
+        # add a line of its own
         desc = (m.get("description") or "").rstrip()
-        if DISCLOSURE.strip() not in desc:
-            desc += DISCLOSURE
         body = {
             "id": vid,
             "snippet": {

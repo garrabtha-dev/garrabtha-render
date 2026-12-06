@@ -1,0 +1,64 @@
+name: render-episode
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode package folder under episodes/ (e.g. ep2)"
+        required: true
+        default: "demo"
+  push:
+    paths:
+      - "episodes/**"
+      - "render/**"
+      - ".github/workflows/render.yml"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -3
+          ffmpeg -hide_banner -filters 2>/dev/null | grep -E " (ass|zoompan|subtitles) " || true
+
+      - name: Resolve episode slug
+        id: slug
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "name=${{ github.event.inputs.episode }}" >> "$GITHUB_OUTPUT"
+          else
+            # newest package touched by the push, fall back to demo
+            name=$(git log -1 --name-only --pretty=format: -- 'episodes/*/episode.json' | head -1 | cut -d/ -f2)
+            echo "name=${name:-demo}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Render
+        run: |
+          set -euo pipefail
+          python3 render/render.py --package "episodes/${{ steps.slug.outputs.name }}" --out out
+          ls -lh out
+
+      - name: Sample frames
+        run: |
+          set -euo pipefail
+          mkdir -p out/frames
+          for f in out/*.mp4; do
+            base=$(basename "$f" .mp4)
+            ffmpeg -v error -y -ss 0.3 -i "$f" -frames:v 1 "out/frames/${base}_00.3s.jpg"
+            ffmpeg -v error -y -ss 5 -i "$f" -frames:v 1 "out/frames/${base}_05s.jpg"
+          done
+          ls -lh out/frames
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: "${{ steps.slug.outputs.name }}-render"
+          path: |
+            out/*.mp4
+            out/frames/*.jpg
+          retention-days: 14

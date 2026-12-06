@@ -32,6 +32,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Validate repo data files
+        run: python3 tools/validate_repo.py
+
       - name: Install ffmpeg
         run: |
           sudo apt-get update -qq

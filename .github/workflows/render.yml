@@ -143,7 +143,13 @@ jobs:
         run: |
           set -euo pipefail
           slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
+          build=1
           if [ -f "episodes/$slug/listings.json" ]; then
+            build=$(python3 -c "import json;print(1 if json.load(open('episodes/$slug/listings.json')).get('build_cards',True) else 0)")
+          fi
+          if [ "$build" = "0" ]; then
+            echo "episodes/$slug/listings.json says build_cards: false - its cards are hand-placed, left as they are"
+          elif [ -f "episodes/$slug/listings.json" ]; then
             python3 tools/build_cards.py --episode "$slug"
           else
             echo "no listings.json for $slug: its cards are committed as they are"

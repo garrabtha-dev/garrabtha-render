@@ -133,5 +133,7 @@
     "listing_amazon2"
    ]
   }
- ]
+ ],
+ "build_cards": false,
+ "build_cards_note": "This episode's cards are hand-placed in content.json (per-listing cards on the offer lines). Do not regenerate them."
 }

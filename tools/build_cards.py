@@ -75,7 +75,15 @@ def main() -> None:
         num = int(re.sub(r"\D", "", str(key)) or 0)
         if str(key) in skip:
             continue
-        voice.append("audio/%02d.%s" % (num, args.audio_ext))
+        # the clip for this line, by the file that is actually in the package:
+        # ep11's opening is audio/00_opening.m4a, and naming audio/00.m4a from
+        # the line key alone made the CI unable to compile that episode at all
+        want = "audio/%02d.%s" % (num, args.audio_ext)
+        if not (ep / want).exists():
+            cands = sorted(x.name for x in (ep / "audio").glob("%02d*%s" % (num, args.audio_ext)))
+            if len(cands) == 1:
+                want = "audio/" + cands[0]
+        voice.append(want)
         cid = clip_cards.get(str(key), default_card)
         cards.append("cards/%s_{shape}.png" % cid)
         chart_id = charts_for.get(str(key))

@@ -6,7 +6,7 @@
   "en": "vertical card, filled frame: phones"
  },
  "category": "phones",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "vertical_fill"
  ],

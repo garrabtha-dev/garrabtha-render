@@ -174,7 +174,8 @@ def concat_parts(parts, out_path):
     return out_path
 
 
-def render_variant(package, episode, canvas_name, out_path, fonts_dir):
+def render_variant(package, episode, canvas_name, out_path, fonts_dir,
+                   crf=21, preset="veryfast", audio_bitrate="192k"):
     c = CANVASES[canvas_name]
     w, h = c["w"], c["h"]
     fps = int(episode.get("fps", FPS_DEFAULT))
@@ -279,9 +280,9 @@ def render_variant(package, episode, canvas_name, out_path, fonts_dir):
         cmd += inp
     cmd += ["-filter_complex_script", "filter.txt", "-map", "[outv]", "-map", "[outa]",
             "-t", "%.3f" % total, "-r", str(fps),
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+            "-c:v", "libx264", "-preset", preset, "-crf", str(crf),
             "-profile:v", "high", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+            "-c:a", "aac", "-b:a", audio_bitrate, "-ar", "48000",
             "-movflags", "+faststart", str(out_path.resolve())]
     print("rendering %s -> %s (%.1fs, %d scenes)" % (canvas_name, out_path, total, len(scenes)),
           flush=True)
@@ -295,6 +296,9 @@ def main():
     ap.add_argument("--out", default="out")
     ap.add_argument("--only", default="")
     ap.add_argument("--range", default="", help="render only start:end seconds (for long episodes)")
+    ap.add_argument("--crf", type=int, default=21, help="lower is better quality; 16-18 for a master")
+    ap.add_argument("--preset", default="veryfast")
+    ap.add_argument("--audio-bitrate", default="192k")
     ap.add_argument("--segment-minutes", type=int, default=0,
                     help="render long episodes in N-minute segments and concat (avoids one huge ffmpeg graph)")
     args = ap.parse_args()
@@ -328,7 +332,8 @@ def main():
                 b = min(a + seg * 60.0, total)
                 pp = out / ("%s_%s_part%02d.mp4" % (slug, canvas_name, i))
                 t0 = time.time()
-                render_variant(package, slice_episode(ep, a, b), canvas_name, pp, fonts_dir)
+                render_variant(package, slice_episode(ep, a, b), canvas_name, pp, fonts_dir,
+                           crf=args.crf, preset=args.preset, audio_bitrate=args.audio_bitrate)
                 print("  segment %d: %.1f-%.1fs  %.1f MB  %.1fs wall"
                       % (i, a, b, pp.stat().st_size / 1e6, time.time() - t0))
                 parts.append(pp)
@@ -337,7 +342,8 @@ def main():
             for pp in parts:
                 pp.unlink()
         else:
-            render_variant(package, ep, canvas_name, p, fonts_dir)
+            render_variant(package, ep, canvas_name, p, fonts_dir,
+                           crf=args.crf, preset=args.preset, audio_bitrate=args.audio_bitrate)
         made.append(p)
     for p in made:
         print("%s  %.2f MB  %.1fs" % (p, p.stat().st_size / 1e6, probe_duration(p)))

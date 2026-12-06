@@ -1,0 +1,90 @@
+# garrabtha render pipeline
+
+Turns one episode package into the channel's two deliverables, with no human step:
+
+- `ep2_16x9.mp4` — the long video (1920x1080)
+- `ep2_9x16.mp4` — the Short / reel (1080x1920)
+
+Both come out of one GitHub Actions run as workflow artifacts. Free tooling only:
+GitHub free plan, `ffmpeg`, Python standard library. No paid service, no card.
+
+## How the channel's episodes are built
+
+This matters, because it is not a subtitle pipeline. In ep2 (the reference) the Arabic
+is **baked into finished card PNGs** — the headline and bullets are part of each card
+image and do not change line by line. The video is those cards, each held for a measured
+window, laid over the voiceover clips. Audio is normalised to `I=-16, TP=-1.5, LRA=11`.
+
+So the render is: cards + audio, in one encode per shape. An optional subtitle burn
+exists for future episodes that need a real timed caption track (`burn_subtitles`).
+
+## Episode package
+
+```
+episodes/<slug>/
+  episode.json          the timing sheet (below)
+  images/cards_long/    finished 1920x1080 cards
+  images/cards_short/   finished 1080x1920 cards
+  images/product/       product stills, if any scene uses them
+  audio_m4a/            voiceover clips (p01.m4a ... ) or one continuous take
+  covers/               the episode covers (16:9, 9:16, 1:1)
+  fonts/                optional; the repo-level fonts/ is used otherwise
+  subs/                 optional srt/ass + the timings json it came from
+```
+
+`episode.json`:
+
+```json
+{
+  "slug": "ep2",
+  "fps": 25,
+  "motion_default": "hold",
+  "variants": {
+    "16x9": {
+      "scenes": [{"start": 0.0, "end": 9.307, "source": "images/cards_long/L01a.png"}],
+      "audio": {"clips": [{"file": "audio_m4a/p01.m4a", "start": 0.0, "end": 37.227}]}
+    },
+    "9x16": {
+      "scenes": [{"start": 0.0, "end": 8.31, "source": "images/cards_short/c01.png"}],
+      "audio": {"file": "audio_m4a/short.m4a"}
+    }
+  }
+}
+```
+
+- `scenes[].start` / `.end` are absolute seconds in the finished video. Cards are held for
+  exactly that window. The last `end` is the video's length.
+- `audio.clips[]` are the same windows over the voiceover clips: each clip is trimmed to
+  `[start, end]` and the pieces are concatenated. Because the windows come from the
+  measured clip durations, the audio stays in sync by construction.
+- `audio.file` (instead of `clips`) takes one continuous take.
+- A scene may add `"motion": "zoom_in" | "zoom_out" | "pan_left" | "pan_right" | "pan_up"`
+  for stills that are not finished cards, and `"fit": "contain_blur"` to letterbox a
+  landscape still inside a 9:16 frame on a blurred fill instead of cropping it.
+- `subtitles: [{start, end, text}]` + `"burn_subtitles": true` burns a timed Arabic track
+  (Cairo, bottom centre). Off by default: the live episodes carry no subtitle track.
+
+## Running it
+
+Locally:
+
+```bash
+python3 render/render.py --package episodes/ep2 --out out
+python3 render/render.py --package episodes/ep2 --out out --only 9x16
+python3 render/render.py --package episodes/ep2 --out out --range 0:211.733   # partial
+```
+
+In Actions: **Actions → render-episode → Run workflow**, with the episode folder name
+(`ep2`). Or push a change under `episodes/` or `render/`, and the newest package touched
+by the push renders. The artifact holds both mp4s plus sample frames.
+
+## Verifying a render
+
+Frames are compared against the source cards with PSNR; the h264 encode sits around
+42–44 dB against its card, which means the frame *is* the card (no rescale, no crop).
+Anything near 18 dB means the wrong card for that timestamp or a geometry change.
+
+## What is not here yet
+
+- The YouTube upload step (needs an OAuth consent on the channel's Google account).
+- Publish scheduling: episodes still go out through the existing scheduler.

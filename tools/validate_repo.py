@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 # primitives render/render.py can actually draw today
-RENDERABLE = {"card_hold", "caption_overlay", "split_screen", "dialogue_split", "quote"}
+RENDERABLE = {"card_hold", "caption_overlay", "split_screen", "dialogue_split", "quote", "chart"}
 errors, warnings = [], []
 
 

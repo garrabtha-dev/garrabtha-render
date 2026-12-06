@@ -37,6 +37,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 FPS_DEFAULT = 25
@@ -164,6 +165,15 @@ def slice_episode(ep, a, b):
     return ep
 
 
+def concat_parts(parts, out_path):
+    """Join rendered segments without re-encoding."""
+    lst = Path(tempfile.mkdtemp(prefix="concat_")) / "list.txt"
+    lst.write_text("".join("file '%s'\n" % p.resolve() for p in parts), encoding="utf-8")
+    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst),
+         "-c", "copy", str(out_path)])
+    return out_path
+
+
 def render_variant(package, episode, canvas_name, out_path, fonts_dir):
     c = CANVASES[canvas_name]
     w, h = c["w"], c["h"]
@@ -284,6 +294,8 @@ def main():
     ap.add_argument("--out", default="out")
     ap.add_argument("--only", default="")
     ap.add_argument("--range", default="", help="render only start:end seconds (for long episodes)")
+    ap.add_argument("--segment-minutes", type=int, default=0,
+                    help="render long episodes in N-minute segments and concat (avoids one huge ffmpeg graph)")
     args = ap.parse_args()
 
     package = Path(args.package).resolve()
@@ -306,7 +318,25 @@ def main():
         if args.range:
             ep = slice_episode(ep, *[float(x) for x in args.range.split(":")])
             p = out / ("%s_%s_%05.1f-%05.1f.mp4" % (slug, canvas_name, float(args.range.split(":")[0]), float(args.range.split(":")[1])))
-        render_variant(package, ep, canvas_name, p, fonts_dir)
+        total = max(float(sc["end"]) for sc in scenes_of(ep)) if not args.range else 0.0
+        seg = args.segment_minutes
+        if seg and not args.range and total > seg * 60:
+            parts, a, i = [], 0.0, 0
+            print("%s: %.1fs in %d-minute segments" % (canvas_name, total, seg))
+            while a < total - 0.5:
+                b = min(a + seg * 60.0, total)
+                pp = out / ("%s_%s_part%02d.mp4" % (slug, canvas_name, i))
+                t0 = time.time()
+                render_variant(package, slice_episode(ep, a, b), canvas_name, pp, fonts_dir)
+                print("  segment %d: %.1f-%.1fs  %.1f MB  %.1fs wall"
+                      % (i, a, b, pp.stat().st_size / 1e6, time.time() - t0))
+                parts.append(pp)
+                a, i = b, i + 1
+            concat_parts(parts, p)
+            for pp in parts:
+                pp.unlink()
+        else:
+            render_variant(package, ep, canvas_name, p, fonts_dir)
         made.append(p)
     for p in made:
         print("%s  %.2f MB  %.1fs" % (p, p.stat().st_size / 1e6, probe_duration(p)))

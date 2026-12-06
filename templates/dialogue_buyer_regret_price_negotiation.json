@@ -1,0 +1,85 @@
+{
+ "id": "dialogue_buyer_regret_price_negotiation",
+ "version": 1,
+ "title": {
+  "ar": "حوار: ندم بعد الشراء — فصال على السعر",
+  "en": "Dialogue: buyer_regret, price negotiation"
+ },
+ "category": "dialogue",
+ "situation": "buyer_regret",
+ "status": "defined",
+ "primitives": [
+  "dialogue_split",
+  "caption_overlay"
+ ],
+ "shapes": [
+  "16x9",
+  "9x16"
+ ],
+ "fps": 25,
+ "slots": [
+  {
+   "id": "speaker_a",
+   "kind": "character",
+   "required": true,
+   "role": "first presenter"
+  },
+  {
+   "id": "speaker_b",
+   "kind": "character",
+   "required": true,
+   "role": "second presenter"
+  },
+  {
+   "id": "lines",
+   "kind": "text_list",
+   "required": true,
+   "max_items": 40,
+   "max_chars": 160
+  },
+  {
+   "id": "voice",
+   "kind": "audio",
+   "required": true,
+   "role": "one clip per line"
+  },
+  {
+   "id": "card",
+   "kind": "image",
+   "required": false,
+   "role": "situation card"
+  }
+ ],
+ "shots": [
+  {
+   "id": "open",
+   "source": "card",
+   "duration": "auto",
+   "motion": "hold",
+   "transition": "cut"
+  },
+  {
+   "id": "exchange",
+   "source": "card",
+   "text_from": "lines",
+   "duration": "auto",
+   "motion": "hold",
+   "transition": "cut"
+  }
+ ],
+ "style": {
+  "font": "Cairo-ExtraBold.ttf",
+  "safe_area_pct": 8,
+  "text_align": "right"
+ },
+ "audio": {
+  "normalize": {
+   "I": -16,
+   "TP": -1.5,
+   "LRA": 11
+  }
+ },
+ "subtitles": {
+  "burn": true
+ }
+}

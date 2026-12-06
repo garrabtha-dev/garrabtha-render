@@ -232,6 +232,11 @@
           "quote"
         ]
       }
+    },
+    "situation": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$",
+      "description": "for dialogue/reaction types: the situation the two people are in"
     }
   },
   "$defs": {

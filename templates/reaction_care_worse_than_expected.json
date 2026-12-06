@@ -1,0 +1,91 @@
+{
+ "id": "reaction_care_worse_than_expected",
+ "version": 1,
+ "title": {
+  "ar": "رد فعل: أوحش من المتوقع — عناية شخصية",
+  "en": "Reaction: worse than expected, personal care"
+ },
+ "category": "reaction",
+ "status": "defined",
+ "primitives": [
+  "broll_cutaway",
+  "caption_overlay",
+  "quote"
+ ],
+ "shapes": [
+  "16x9",
+  "9x16"
+ ],
+ "fps": 25,
+ "slots": [
+  {
+   "id": "presenter",
+   "kind": "character",
+   "required": true,
+   "role": "the person reacting"
+  },
+  {
+   "id": "broll",
+   "kind": "video",
+   "required": false,
+   "role": "the product footage being reacted to"
+  },
+  {
+   "id": "card",
+   "kind": "image",
+   "required": true,
+   "role": "product card"
+  },
+  {
+   "id": "reaction",
+   "kind": "text",
+   "required": true,
+   "max_chars": 140
+  },
+  {
+   "id": "voice",
+   "kind": "audio",
+   "required": true,
+   "role": "reaction voiceover"
+  }
+ ],
+ "shots": [
+  {
+   "id": "product",
+   "source": "card",
+   "duration": "auto",
+   "motion": "hold",
+   "transition": "cut"
+  },
+  {
+   "id": "broll",
+   "source": "broll",
+   "duration": "auto",
+   "motion": "hold",
+   "transition": "cut"
+  },
+  {
+   "id": "reaction",
+   "source": "card",
+   "text_from": "reaction",
+   "duration": "auto",
+   "motion": "hold",
+   "transition": "cut"
+  }
+ ],
+ "style": {
+  "font": "Cairo-ExtraBold.ttf",
+  "safe_area_pct": 8,
+  "text_align": "right"
+ },
+ "audio": {
+  "normalize": {
+   "I": -16,
+   "TP": -1.5,
+   "LRA": 11
+  }
+ },
+ "subtitles": {
+  "burn": true
+ }
+}

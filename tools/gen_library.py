@@ -91,6 +91,44 @@ DIALOGUE_ANGLES = [
     ("regret", "ندم بعد الشراء", "buyer's regret"),
 ]
 
+# situations two people can be in, for the dialogue category
+SITUATIONS = [
+    ("shop_return", "بيرجع منتج في المحل"),
+    ("shop_haggle", "بيفاصل على السعر"),
+    ("shop_warranty", "بيسأل على الضمان"),
+    ("shop_upgrade_pitch", "البيّاع بيقنعه ياخد الأغلى"),
+    ("shop_out_of_stock", "المنتج خلص"),
+    ("home_family_argument", "خلاف في البيت على الشراء"),
+    ("home_budget_talk", "كلام عن الميزانية"),
+    ("home_install_fail", "التركيب مشي غلط"),
+    ("tech_repair_visit", "الفني جه يصلّح"),
+    ("tech_install_visit", "الفني جه يركّب"),
+    ("tech_warranty_claim", "مطالبة ضمان"),
+    ("family_gift_choice", "بيختاروا هدية"),
+    ("family_first_phone", "أول موبايل لابنهم"),
+    ("family_shared_purchase", "شراء مشترك"),
+    ("buyer_first_time", "أول مرة يشتري"),
+    ("buyer_regret", "ندم بعد الشراء"),
+    ("buyer_two_options", "بين اختيارين"),
+    ("friend_recommends", "صاحب بينصح صاحبه"),
+    ("seller_pushes", "بيّاع بيضغط"),
+    ("online_vs_shop", "أونلاين ولا محل"),
+]
+
+# reaction angles: one person reacting, no second presenter
+REACTION_ANGLES = [
+    ("genuine_surprise", "مفاجأة حقيقية", "genuine surprise"),
+    ("disappointment", "خيبة أمل", "disappointment"),
+    ("i_was_wrong", "كنت غلط", "I was wrong"),
+    ("worth_it", "يستاهل", "worth it"),
+    ("not_worth_it", "مش يستاهل", "not worth it"),
+    ("price_shock", "صدمة سعر", "price shock"),
+    ("better_than_expected", "أحسن من المتوقع", "better than expected"),
+    ("worse_than_expected", "أوحش من المتوقع", "worse than expected"),
+    ("relief", "ارتياح", "relief"),
+    ("regret", "ندم", "regret"),
+]
+
 ARCHETYPES = [
     ("reviewer", "المراجع"),
     ("expert", "الخبير"),
@@ -170,6 +208,69 @@ def build_dialogue_template(cat, angle):
     }
 
 
+def build_situation_template(cat, situation, angle):
+    cid, car, cen = cat
+    sid, sar = situation
+    aid, aar, aen = angle
+    return {
+        "id": "%s_%s_%s" % (cid, sid, aid),
+        "version": 1,
+        "title": {"ar": "حوار: %s — %s" % (sar, aar), "en": "Dialogue: %s, %s" % (sid, aen)},
+        "category": cid,
+        "situation": sid,
+        "status": "defined",
+        "primitives": ["dialogue_split", "caption_overlay"],
+        "shapes": ["16x9", "9x16"],
+        "fps": 25,
+        "slots": [
+            {"id": "speaker_a", "kind": "character", "required": True, "role": "first presenter"},
+            {"id": "speaker_b", "kind": "character", "required": True, "role": "second presenter"},
+            {"id": "lines", "kind": "text_list", "required": True, "max_items": 40, "max_chars": 160},
+            {"id": "voice", "kind": "audio", "required": True, "role": "one clip per line"},
+            {"id": "card", "kind": "image", "required": False, "role": "situation card"},
+        ],
+        "shots": [
+            {"id": "open", "source": "card", "duration": "auto", "motion": "hold", "transition": "cut"},
+            {"id": "exchange", "source": "card", "text_from": "lines", "duration": "auto",
+             "motion": "hold", "transition": "cut"},
+        ],
+        "style": {"font": "Cairo-ExtraBold.ttf", "safe_area_pct": 8, "text_align": "right"},
+        "audio": {"normalize": {"I": -16, "TP": -1.5, "LRA": 11}},
+        "subtitles": {"burn": True},
+    }
+
+
+def build_reaction_template(cat, angle):
+    cid, car, cen = cat
+    aid, aar, aen = angle
+    return {
+        "id": "reaction_%s_%s" % (cid, aid),
+        "version": 1,
+        "title": {"ar": "رد فعل: %s — %s" % (aar, car), "en": "Reaction: %s, %s" % (aen, cen)},
+        "category": "reaction",
+        "status": "defined",
+        "primitives": ["broll_cutaway", "caption_overlay", "quote"],
+        "shapes": ["16x9", "9x16"],
+        "fps": 25,
+        "slots": [
+            {"id": "presenter", "kind": "character", "required": True, "role": "the person reacting"},
+            {"id": "broll", "kind": "video", "required": False, "role": "the product footage being reacted to"},
+            {"id": "card", "kind": "image", "required": True, "role": "product card"},
+            {"id": "reaction", "kind": "text", "required": True, "max_chars": 140},
+            {"id": "voice", "kind": "audio", "required": True, "role": "reaction voiceover"},
+        ],
+        "shots": [
+            {"id": "product", "source": "card", "duration": "auto", "motion": "hold", "transition": "cut"},
+            {"id": "broll", "source": "broll", "duration": "auto", "motion": "hold", "transition": "cut"},
+            {"id": "reaction", "source": "card", "text_from": "reaction", "duration": "auto",
+             "motion": "hold", "transition": "cut"},
+        ],
+        "style": {"font": "Cairo-ExtraBold.ttf", "safe_area_pct": 8, "text_align": "right"},
+        "audio": {"normalize": {"I": -16, "TP": -1.5, "LRA": 11}},
+        "subtitles": {"burn": True},
+    }
+
+
 def build_character(arch, n):
     aid, aar = arch
     return {
@@ -195,9 +296,12 @@ def main():
     templates = []
     for c in CATEGORIES:
         if c[0] == "dialogue":
-            templates += [build_dialogue_template(c, a) for a in DIALOGUE_ANGLES]
+            templates += [build_situation_template(c, sit, a)
+                          for sit in SITUATIONS for a in DIALOGUE_ANGLES]
         else:
             templates += [build_template(c, a) for a in ANGLES]
+    templates += [build_reaction_template(c, a) for c in CATEGORIES if c[0] != "dialogue"
+                  for a in REACTION_ANGLES]
     characters = [build_character(a, n) for a in ARCHETYPES
                   for n in range(1, args.characters_per_archetype + 1)]
 

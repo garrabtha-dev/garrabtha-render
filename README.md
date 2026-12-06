@@ -187,3 +187,10 @@ refused, records "uploaded, state NOT verified" instead of claiming a state. Add
 `youtube.readonly` (and `youtube.force-ssl` for comments and deletes) to the grant is
 what turns the read-back into a real check. `episodes/upload_probe` is the throwaway
 package for testing this path end to end.
+
+`publish-slot.yml` is the clock: a scheduled workflow at 14:00:00Z (16:00 Cairo, the
+channel's slot) that dispatches the render and the upload. It never chooses an episode -
+`SCHEDULE_EPISODE` names one, `SCHEDULE_PRIVACY` says how far it may go (default private,
+so an armed slot uploads privately rather than going live), and with no episode set it
+does nothing and stays green. GitHub's scheduler is best-effort and was observed starting
+about 15 minutes after the slot, so the slot is a trigger, not a guarantee of the second.

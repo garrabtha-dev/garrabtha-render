@@ -7,13 +7,13 @@ name: publish-slot
 # private, so a slot that is set up but not armed uploads privately instead of going live).
 # With no episode set the slot does nothing and stays green - the safe default.
 #
-# GitHub's scheduler can start a few minutes late under load; the slot is the trigger,
-# not a promise about the exact second.
+# GitHub's scheduler is best-effort: the first observed run (2026-12-06, no-op) started
+# about 15 minutes after its slot. The slot is the trigger, not a promise about the
+# exact second, so anything that must be live at 16:00 exactly needs slack before it.
 
 on:
   schedule:
     - cron: "0 14 * * *"
-    - cron: "*/5 * * * *"   # TEMPORARY, proving the trigger fires. Removed once proven.
   workflow_dispatch:
     inputs:
       episode:

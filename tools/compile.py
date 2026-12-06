@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Compile a template + episode content into the shot list render.py consumes.
+
+templates/ describe a content type, episodes/<ep>/content.json supplies the words,
+pictures and voice, and this turns the two into episodes/<ep>/episode.json
+(absolute scene times + audio clips) which render.py already renders.
+
+  python3 tools/compile.py --episode proof_quick
+  python3 tools/compile.py --episode proof_quick --check
+"""
+import argparse
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+# primitives render/render.py can actually draw
+RENDERABLE = {"card_hold"}
+
+
+def probe(path):
+    out = subprocess.run(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration",
+         "-of", "default=nw=1:nk=1", str(path)],
+        capture_output=True, text=True)
+    if out.returncode != 0:
+        raise SystemExit("ffprobe failed on %s: %s" % (path, out.stderr.strip()[:200]))
+    return float(out.stdout.strip())
+
+
+def expand(values, n):
+    if not isinstance(values, list):
+        values = [values]
+    if not values:
+        raise SystemExit("empty slot")
+    return [values[min(i, len(values) - 1)] for i in range(n)]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--episode", required=True)
+    ap.add_argument("--template", default="")
+    ap.add_argument("--shape", default="16x9")
+    ap.add_argument("--check", action="store_true")
+    args = ap.parse_args()
+
+    pkg = ROOT / "episodes" / args.episode
+    content_path = pkg / "content.json"
+    if not content_path.exists():
+        raise SystemExit("missing %s" % content_path.relative_to(ROOT))
+    content = json.loads(content_path.read_text(encoding="utf-8"))
+
+    template_id = args.template or content.get("template")
+    tpl_path = ROOT / "templates" / (template_id + ".json")
+    if not tpl_path.exists():
+        raise SystemExit("unknown template: %s" % template_id)
+    tpl = json.loads(tpl_path.read_text(encoding="utf-8"))
+
+    unsupported = [p for p in tpl["primitives"] if p not in RENDERABLE]
+    if unsupported:
+        print("template %s uses primitives the renderer does not have yet: %s"
+              % (template_id, ", ".join(unsupported)))
+        print("refusing to compile something that would not render")
+        sys.exit(2)
+
+    slots = content.get("slots", {})
+    for s in tpl["slots"]:
+        if s.get("required", True) and s["id"] not in slots:
+            raise SystemExit("content is missing required slot '%s'" % s["id"])
+
+    character = content.get("character") or "garrabtha_narrator"
+    if not (ROOT / "characters" / (character + ".json")).exists():
+        raise SystemExit("unknown character: %s" % character)
+
+    voice_files = slots["voice"] if isinstance(slots["voice"], list) else [slots["voice"]]
+    durations = [probe(pkg / v) for v in voice_files]
+    cards = expand(slots["card"], len(voice_files))
+
+    scenes, clips, t = [], [], 0.0
+    for i, v in enumerate(voice_files):
+        d = durations[i]
+        scenes.append({"start": round(t, 3), "end": round(t + d, 3), "source": cards[i],
+                       "template": template_id, "shot": tpl["shots"][0]["id"],
+                       "character": character, "motion": tpl["shots"][0].get("motion", "hold")})
+        clips.append({"file": v, "start": round(t, 3), "end": round(t + d, 3), "character": character})
+        t += d
+
+    episode = {"slug": args.episode, "channel": content.get("channel", "ezaytekhtar"),
+               "fps": tpl.get("fps", 25), "motion_default": "hold",
+               "variants": {args.shape: {"scenes": scenes, "audio": {"clips": clips}}}}
+
+    print("template %s -> %d scenes, %.1fs total, shape %s" % (template_id, len(scenes), t, args.shape))
+    if args.check:
+        return
+    out = pkg / "episode.json"
+    out.write_text(json.dumps(episode, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("wrote %s" % out.relative_to(ROOT))
+
+
+if __name__ == "__main__":
+    main()

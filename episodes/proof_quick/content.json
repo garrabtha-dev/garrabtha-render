@@ -1,0 +1,22 @@
+{
+ "template": "phones_quick",
+ "character": "garrabtha_narrator",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "../ep2/images/cards_long/L01a.png",
+   "../ep2/images/cards_long/L01b.png",
+   "../ep2/images/cards_long/L02a.png",
+   "../ep2/images/cards_long/L02b.png",
+   "../ep2/images/cards_long/L03a.png"
+  ],
+  "voice": [
+   "../ep2/audio_m4a/p01.m4a",
+   "../ep2/audio_m4a/p02.m4a",
+   "../ep2/audio_m4a/p03.m4a",
+   "../ep2/audio_m4a/p04.m4a",
+   "../ep2/audio_m4a/p05.m4a"
+  ]
+ }
+}

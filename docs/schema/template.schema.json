@@ -69,7 +69,8 @@
               "text_list",
               "image",
               "video",
-              "audio"
+              "audio",
+              "character"
             ]
           },
           "required": {
@@ -224,6 +225,7 @@
         "enum": [
           "card_hold",
           "split_screen",
+          "dialogue_split",
           "caption_overlay",
           "broll_cutaway",
           "chart",

@@ -26,6 +26,7 @@ only on someone's machine.
 | `episodes/<ep>/episode.json` | the episode's shot list |
 | `docs/schema/*.json` | the JSON Schema each of those files must follow |
 | `tools/validate_repo.py` | checks every data file and every reference; CI runs it |
+| `tools/compile.py` | turns a template + `episodes/<ep>/content.json` into the shot list the renderer draws |
 
 Adding a content type or a character means committing one JSON file. No code change:
 a template names its slots and its shots, a character names its voice and its look,
@@ -37,6 +38,10 @@ and an episode references both by id.
  "voice": {"kind": "recorded", "lang": "ar-EG"},
  "look": {"avatar": "episodes/ep2/images/cards_long/L01a.png"}}
 ```
+
+The chain is: `templates/<id>.json` + `episodes/<ep>/content.json` -> `tools/compile.py`
+-> `episodes/<ep>/episode.json` -> `render/render.py` -> the two mp4s. `episodes/proof_quick`
+is a worked example: it uses the `phones_quick` template and ep2's real cards and voice.
 
 Credentials are never stored in these files. A channel file names the repo secret
 prefix instead (`"secret_prefix": "YT_"`), and the token itself lives only as a

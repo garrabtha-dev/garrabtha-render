@@ -34,6 +34,7 @@ CATEGORIES = [
     ("care", "عناية شخصية", "personal care"),
     ("fashion", "ملابس وأحذية", "fashion"),
     ("general", "منتج عام", "general product"),
+    ("dialogue", "حوار بين شخصين", "dialogue between two people"),
 ]
 
 # angle -> (ar, en, primitives, extra slots, extra shots)
@@ -74,6 +75,20 @@ ANGLES = [
       {"id": "caption", "kind": "text", "required": False, "max_chars": 90}],
      [{"id": "broll", "source": "broll", "duration": "auto", "motion": "hold"},
       {"id": "cap", "source": "card", "text_from": "caption", "duration": "auto", "motion": "hold"}]),
+]
+
+# dialogue angles: two speakers in a situation, not one narrator
+DIALOGUE_ANGLES = [
+    ("advice", "نصيحة", "advice"),
+    ("argument", "خلاف", "argument"),
+    ("explanation", "شرح", "explanation"),
+    ("complaint_resolved", "شكوى اتحلت", "complaint resolved"),
+    ("price_negotiation", "فصال على السعر", "price negotiation"),
+    ("first_time_buyer", "أول مرة يشتري", "first-time buyer"),
+    ("seller_vs_buyer", "البيّاع والمشتري", "seller versus buyer"),
+    ("skeptic_convinced", "المشكك واقتنع", "skeptic convinced"),
+    ("two_options", "واحد بيختار لواحد", "choosing between two"),
+    ("regret", "ندم بعد الشراء", "buyer's regret"),
 ]
 
 ARCHETYPES = [
@@ -125,6 +140,36 @@ def build_template(cat, angle):
     }
 
 
+def build_dialogue_template(cat, angle):
+    cid, car, cen = cat
+    aid, aar, aen = angle
+    return {
+        "id": "%s_%s" % (cid, aid),
+        "version": 1,
+        "title": {"ar": "حوار: %s — %s" % (aar, car), "en": "Dialogue: %s" % aen},
+        "category": cid,
+        "status": "defined",
+        "primitives": ["dialogue_split", "caption_overlay"],
+        "shapes": ["16x9", "9x16"],
+        "fps": 25,
+        "slots": [
+            {"id": "speaker_a", "kind": "character", "required": True, "role": "first presenter"},
+            {"id": "speaker_b", "kind": "character", "required": True, "role": "second presenter"},
+            {"id": "lines", "kind": "text_list", "required": True, "max_items": 40, "max_chars": 160},
+            {"id": "voice", "kind": "audio", "required": True, "role": "one clip per line"},
+            {"id": "card", "kind": "image", "required": False, "role": "situation card"},
+        ],
+        "shots": [
+            {"id": "open", "source": "card", "duration": "auto", "motion": "hold", "transition": "cut"},
+            {"id": "exchange", "source": "card", "text_from": "lines", "duration": "auto",
+             "motion": "hold", "transition": "cut"},
+        ],
+        "style": {"font": "Cairo-ExtraBold.ttf", "safe_area_pct": 8, "text_align": "right"},
+        "audio": {"normalize": {"I": -16, "TP": -1.5, "LRA": 11}},
+        "subtitles": {"burn": True},
+    }
+
+
 def build_character(arch, n):
     aid, aar = arch
     return {
@@ -147,7 +192,12 @@ def main():
     ap.add_argument("--characters-per-archetype", type=int, default=50)
     args = ap.parse_args()
 
-    templates = [build_template(c, a) for c in CATEGORIES for a in ANGLES]
+    templates = []
+    for c in CATEGORIES:
+        if c[0] == "dialogue":
+            templates += [build_dialogue_template(c, a) for a in DIALOGUE_ANGLES]
+        else:
+            templates += [build_template(c, a) for a in ANGLES]
     characters = [build_character(a, n) for a in ARCHETYPES
                   for n in range(1, args.characters_per_archetype + 1)]
 

@@ -6,7 +6,7 @@
   "en": "price versus value: gaming"
  },
  "category": "gaming",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "chart"
  ],

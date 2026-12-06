@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 # primitives render/render.py can actually draw
-RENDERABLE = {"card_hold", "caption_overlay", "split_screen", "dialogue_split", "quote"}
+RENDERABLE = {"card_hold", "caption_overlay", "split_screen", "dialogue_split", "quote", "chart"}
 ROLE_AR = {"reviewer": "مراجع", "advisor": "مستشار", "expert": "خبير",
            "buyer": "مشتري", "seller": "بائع", "presenter": "مقدّم"}
 CANVAS = {"16x9": (1920, 1080), "9x16": (1080, 1920), "1x1": (1080, 1080)}
@@ -94,6 +94,10 @@ def main():
     font = ROOT / "fonts" / tpl.get("style", {}).get("font", "Cairo-ExtraBold.ttf")
 
     quotes = expand(slots["quote"], len(voice_files)) if "quote" in slots else None
+    chart_data = None
+    if "chart_data" in slots:
+        cd = slots["chart_data"]
+        chart_data = cd if (cd and isinstance(cd[0], list)) else [cd] * len(voice_files)
     dialogue = "dialogue_split" in tpl["primitives"]
     prof_a = prof_b = None
     if dialogue:
@@ -121,7 +125,14 @@ def main():
     for i, v in enumerate(voice_files):
         d = durations[i]
         source = cards[i]
-        if quotes:
+        if chart_data:
+            source = "build/chart_%02d.png" % i
+            textcard.compose_chart(chart_data[i], pkg / source,
+                                   size=CANVAS.get(args.shape, (1920, 1080)), font_path=font,
+                                   title=slots.get("chart_title"),
+                                   unit=slots.get("chart_unit"),
+                                   card_path=(pkg / cards[i]) if cards[i] else None)
+        elif quotes:
             source = "build/quote_%02d.png" % i
             textcard.compose_quote(pkg / cards[i], str(quotes[i]), pkg / source,
                                    size=CANVAS.get(args.shape, (1920, 1080)), font_path=font,

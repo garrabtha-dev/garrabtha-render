@@ -6,7 +6,7 @@
   "en": "price versus value: cars"
  },
  "category": "cars",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "chart"
  ],

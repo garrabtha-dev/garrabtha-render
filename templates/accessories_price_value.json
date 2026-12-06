@@ -6,7 +6,7 @@
   "en": "price versus value: accessories"
  },
  "category": "accessories",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "chart"
  ],

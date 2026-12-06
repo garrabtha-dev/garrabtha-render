@@ -6,7 +6,7 @@
   "en": "price versus value: audio gear"
  },
  "category": "audio",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "chart"
  ],

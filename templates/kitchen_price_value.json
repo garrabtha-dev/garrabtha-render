@@ -6,7 +6,7 @@
   "en": "price versus value: kitchen tools"
  },
  "category": "kitchen",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "chart"
  ],

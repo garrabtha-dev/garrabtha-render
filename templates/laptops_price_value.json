@@ -6,7 +6,7 @@
   "en": "price versus value: laptops"
  },
  "category": "laptops",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "chart"
  ],

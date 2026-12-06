@@ -6,7 +6,7 @@
   "en": "price versus value: phones"
  },
  "category": "phones",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "chart"
  ],

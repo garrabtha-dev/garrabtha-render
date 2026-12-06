@@ -6,7 +6,7 @@
   "en": "price versus value: fashion"
  },
  "category": "fashion",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "chart"
  ],

@@ -6,7 +6,7 @@
   "en": "price versus value: tvs"
  },
  "category": "tvs",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "chart"
  ],

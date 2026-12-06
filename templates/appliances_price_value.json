@@ -6,7 +6,7 @@
   "en": "price versus value: home appliances"
  },
  "category": "appliances",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "chart"
  ],

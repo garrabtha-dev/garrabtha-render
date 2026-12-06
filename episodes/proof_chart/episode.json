@@ -1,0 +1,46 @@
+{
+ "slug": "proof_chart",
+ "channel": "ezaytekhtar",
+ "fps": 25,
+ "motion_default": "hold",
+ "variants": {
+  "16x9": {
+   "scenes": [
+    {
+     "start": 0.0,
+     "end": 36.202,
+     "source": "build/chart_00.png",
+     "template": "fashion_price_value",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 36.202,
+     "end": 62.908,
+     "source": "build/chart_01.png",
+     "template": "fashion_price_value",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    }
+   ],
+   "audio": {
+    "clips": [
+     {
+      "file": "../ep2/audio_m4a/p02.m4a",
+      "start": 0.0,
+      "end": 36.202,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "../ep2/audio_m4a/p07.m4a",
+      "start": 36.202,
+      "end": 62.908,
+      "character": "garrabtha_narrator"
+     }
+    ]
+   }
+  }
+ }
+}

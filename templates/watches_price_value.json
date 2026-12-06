@@ -6,7 +6,7 @@
   "en": "price versus value: watches"
  },
  "category": "watches",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "chart"
  ],

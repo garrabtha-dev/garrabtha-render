@@ -1,0 +1,47 @@
+{
+ "template": "fashion_price_value",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "../ep2/images/cards_long/L02a.png",
+   "../ep2/images/cards_long/L03a.png"
+  ],
+  "voice": [
+   "../ep2/audio_m4a/p02.m4a",
+   "../ep2/audio_m4a/p07.m4a"
+  ],
+  "chart_data": [
+   [
+    {
+     "label": "جوميا مصر",
+     "value": 2429
+    },
+    {
+     "label": "أمازون مصر",
+     "value": 2529.45
+    },
+    {
+     "label": "أديداس موقعه",
+     "value": 3449.25
+    }
+   ],
+   [
+    {
+     "label": "الفرق",
+     "value": 1020
+    },
+    {
+     "label": "الشحن",
+     "value": 85
+    },
+    {
+     "label": "الإجمالي",
+     "value": 1105
+    }
+   ]
+  ],
+  "chart_title": "نفس الموديل — تلات أسعار",
+  "chart_unit": "بالجنيه المصري"
+ }
+}

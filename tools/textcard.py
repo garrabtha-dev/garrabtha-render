@@ -355,3 +355,83 @@ def compose_quote(card_path, text, out_path, size=(1920, 1080), font_path=FONT_D
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path)
     return out_path
+
+
+def compose_chart(series, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
+                  title=None, unit=None, accent=(31, 157, 85), accent_max=(229, 185, 44),
+                  card_path=None):
+    """Right-to-left bar chart: label on the reading edge, bar grows leftward.
+
+    series: [{"label": str, "value": number}] - values are drawn to scale against
+    the largest one. The largest bar is highlighted so the point is obvious.
+    """
+    from PIL import ImageEnhance, ImageFilter
+
+    W, H = size
+    if card_path:
+        base = cover_fit(Image.open(card_path).convert("RGB"), (W, H))
+        base = base.filter(ImageFilter.GaussianBlur(radius=max(16, W // 60)))
+        img = ImageEnhance.Brightness(base).enhance(0.22).convert("RGB")
+    else:
+        img = Image.new("RGB", (W, H), (14, 17, 22))
+    d = ImageDraw.Draw(img, "RGBA")
+
+    rows = [r for r in series if r.get("label") is not None][:6]
+    if not rows:
+        raise SystemExit("chart needs at least one row")
+    vals = [float(r.get("value") or 0) for r in rows]
+    top = max(vals) or 1.0
+    imax = vals.index(max(vals))
+
+    pad = int(W * 0.06)
+    d.rectangle([0, 0, W, int(H * 0.012)], fill=accent)
+    y = int(H * 0.10)
+    if title:
+        tf = ImageFont.truetype(str(font_path), max(22, int(W * 0.040)))
+        s_ = shape(title)
+        d.text((W - pad - d.textlength(s_, font=tf), y), s_, font=tf, fill=(255, 255, 255))
+        y += int(tf.size * 1.6)
+    if unit:
+        uf = ImageFont.truetype(str(font_path), max(16, int(W * 0.020)))
+        s_ = shape(unit)
+        d.text((W - pad - d.textlength(s_, font=uf), y), s_, font=uf, fill=(168, 176, 188))
+        y += int(uf.size * 1.5)
+
+    area_top = y + int(H * 0.03)
+    area_bottom = H - int(H * 0.08)
+    gap = int((area_bottom - area_top) / max(1, len(rows)))
+    bar_h = int(gap * 0.52)
+    label_w = int(W * 0.30)
+    bar_area = W - 2 * pad - label_w
+    lf = ImageFont.truetype(str(font_path), max(18, int(W * 0.030)))
+    vf = ImageFont.truetype(str(font_path), max(18, int(W * 0.030)))
+
+    for i, r in enumerate(rows):
+        cy = area_top + gap * i + (gap - bar_h) // 2
+        col = accent_max if i == imax else accent
+        lab = shape(str(r["label"]))
+        d.text((W - pad - d.textlength(lab, font=lf), cy + (bar_h - lf.size) // 2 - int(lf.size * 0.12)),
+               lab, font=lf, fill=(255, 255, 255))
+        bw = max(int(bar_area * (vals[i] / top)), int(W * 0.03))
+        x1 = W - pad - label_w
+        x0 = x1 - bw
+        d.rounded_rectangle([x0, cy, x1, cy + bar_h], radius=int(bar_h * 0.18),
+                            fill=col + (235,))
+        val = r.get("display")
+        if val is None:
+            v = vals[i]
+            val = ("{:,.0f}".format(v)) if abs(v - round(v)) < 0.005 else ("{:,.2f}".format(v))
+        s_ = shape(str(val))
+        tw = d.textlength(s_, font=vf)
+        # the number sits inside the bar so the longest bar can never be clipped
+        if tw + int(W * 0.03) <= bw:
+            d.text((x0 + int(W * 0.015), cy + (bar_h - vf.size) // 2 - int(vf.size * 0.12)),
+                   s_, font=vf, fill=(10, 12, 16))
+        else:
+            d.text((x0 - int(W * 0.012) - tw, cy + (bar_h - vf.size) // 2 - int(vf.size * 0.12)),
+                   s_, font=vf, fill=(255, 255, 255))
+
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path)
+    return out_path

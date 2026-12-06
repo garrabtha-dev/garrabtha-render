@@ -6,7 +6,7 @@
   "en": "deep review: home appliances"
  },
  "category": "appliances",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "card_hold",
   "caption_overlay"

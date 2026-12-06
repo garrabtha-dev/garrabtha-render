@@ -6,7 +6,7 @@
   "en": "step by step: general product"
  },
  "category": "general",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "caption_overlay"
  ],

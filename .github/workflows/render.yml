@@ -35,6 +35,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Install Python deps
+        run: |
+          python3 -m pip install --quiet --upgrade pip
+          python3 -m pip install --quiet pillow arabic-reshaper python-bidi
+          python3 -c "from PIL import features; print('raqm', features.check('raqm'))"
+
       - name: Validate repo data files
         run: python3 tools/validate_repo.py
 

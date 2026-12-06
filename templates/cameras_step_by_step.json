@@ -6,7 +6,7 @@
   "en": "step by step: cameras"
  },
  "category": "cameras",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "caption_overlay"
  ],

@@ -6,7 +6,7 @@
   "en": "step by step: kitchen tools"
  },
  "category": "kitchen",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "caption_overlay"
  ],

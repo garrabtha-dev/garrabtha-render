@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 # what render/render.py can actually draw today
-RENDERABLE = {"card_hold"}
+RENDERABLE = {"card_hold", "caption_overlay"}
 
 CATEGORIES = [
     ("phones", "موبايلات", "phones"),

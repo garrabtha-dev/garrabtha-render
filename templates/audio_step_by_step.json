@@ -6,7 +6,7 @@
   "en": "step by step: audio gear"
  },
  "category": "audio",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "caption_overlay"
  ],

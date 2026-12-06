@@ -16,7 +16,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 # primitives render/render.py can actually draw
-RENDERABLE = {"card_hold"}
+RENDERABLE = {"card_hold", "caption_overlay"}
+CANVAS = {"16x9": (1920, 1080), "9x16": (1080, 1920), "1x1": (1080, 1080)}
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import textcard  # noqa: E402
 
 
 def probe(path):
@@ -77,10 +81,21 @@ def main():
     durations = [probe(pkg / v) for v in voice_files]
     cards = expand(slots["card"], len(voice_files))
 
+    # the shot that carries the caption, if the template has one
+    shot = next((sh for sh in tpl["shots"] if sh.get("text_from")), tpl["shots"][0])
+    caption_slot = shot.get("text_from")
+    captions = expand(slots[caption_slot], len(voice_files)) if caption_slot and caption_slot in slots else None
+    font = ROOT / "fonts" / tpl.get("style", {}).get("font", "Cairo-ExtraBold.ttf")
+
     scenes, clips, t = [], [], 0.0
     for i, v in enumerate(voice_files):
         d = durations[i]
-        scenes.append({"start": round(t, 3), "end": round(t + d, 3), "source": cards[i],
+        source = cards[i]
+        if captions and str(captions[i]).strip():
+            source = "build/cap_%02d.png" % i
+            textcard.compose(pkg / cards[i], str(captions[i]), pkg / source,
+                             font_path=font, size=CANVAS.get(args.shape, (1920, 1080)))
+        scenes.append({"start": round(t, 3), "end": round(t + d, 3), "source": source,
                        "template": template_id, "shot": tpl["shots"][0]["id"],
                        "character": character, "motion": tpl["shots"][0].get("motion", "hold")})
         clips.append({"file": v, "start": round(t, 3), "end": round(t + d, 3), "character": character})

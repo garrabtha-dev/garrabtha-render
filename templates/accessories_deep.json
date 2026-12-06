@@ -6,7 +6,7 @@
   "en": "deep review: accessories"
  },
  "category": "accessories",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "card_hold",
   "caption_overlay"

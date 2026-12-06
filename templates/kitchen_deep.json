@@ -6,7 +6,7 @@
   "en": "deep review: kitchen tools"
  },
  "category": "kitchen",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "card_hold",
   "caption_overlay"

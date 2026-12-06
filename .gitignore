@@ -1,0 +1,3 @@
+out/
+episodes/*/build/
+__pycache__/

@@ -1,0 +1,23 @@
+{
+ "template": "phones_deep",
+ "character": "garrabtha_narrator",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "../ep2/images/cards_long/L01a.png",
+   "../ep2/images/cards_long/L01b.png",
+   "../ep2/images/cards_long/L02a.png"
+  ],
+  "voice": [
+   "../ep2/audio_m4a/p01.m4a",
+   "../ep2/audio_m4a/p02.m4a",
+   "../ep2/audio_m4a/p03.m4a"
+  ],
+  "caption": [
+   "ألف جنيه فرق على نفس الجزمة",
+   "السعر من صفحة الشركة، مش من فيديو",
+   "الخلاصة: قارن قبل ما تدفع"
+  ]
+ }
+}

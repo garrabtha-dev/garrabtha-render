@@ -6,7 +6,7 @@
   "en": "deep review: tvs"
  },
  "category": "tvs",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "card_hold",
   "caption_overlay"

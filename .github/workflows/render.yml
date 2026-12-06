@@ -7,6 +7,10 @@ on:
         description: "Episode package folder under episodes/ (e.g. ep2)"
         required: true
         default: "demo"
+      upload:
+        description: "Upload the rendered files to YouTube (needs the YT_* secrets)"
+        type: boolean
+        default: false
   push:
     paths:
       - "episodes/**"
@@ -58,6 +62,19 @@ jobs:
             ffmpeg -v error -y -ss 5 -i "$f" -frames:v 1 "out/frames/${base}_05s.jpg"
           done
           ls -lh out/frames
+
+      - name: Upload to YouTube
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.upload == 'true' }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          set -euo pipefail
+          pkg="episodes/${{ steps.slug.outputs.name }}"
+          for f in out/*.mp4; do
+            python3 tools/youtube_upload.py --file "$f" --metadata "$pkg/youtube.json" --privacy private
+          done
 
       - uses: actions/upload-artifact@v4
         with:

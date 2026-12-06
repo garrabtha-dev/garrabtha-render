@@ -65,7 +65,13 @@ def main() -> None:
 
     # ---- content.json, one entry per spoken line, in line order
     skip = set(str(s) for s in listings.get("skip_clips", []))
+    # clip_cards binds a line to the card whose PRICE that line speaks, and
+    # tools/check_prices.py reads it back. line_cards is the visual only: a line
+    # that talks about a product without saying its price still shows that
+    # product's card, and no price check is implied.
     clip_cards = {str(k): v for k, v in listings.get("clip_cards", {}).items()}
+    line_cards = {str(k): v for k, v in listings.get("line_cards", {}).items()}
+    visual_cards = {**line_cards, **clip_cards}
     charts_for = {str(k): v for k, v in listings.get("charts", {}).items()}
     default_card = listings.get("default_card", "product")
 
@@ -84,7 +90,7 @@ def main() -> None:
             if len(cands) == 1:
                 want = "audio/" + cands[0]
         voice.append(want)
-        cid = clip_cards.get(str(key), default_card)
+        cid = visual_cards.get(str(key), default_card)
         cards.append("cards/%s_{shape}.png" % cid)
         chart_id = charts_for.get(str(key))
         if chart_id:
@@ -95,11 +101,14 @@ def main() -> None:
         else:
             chart_data.append(None)
         spec = lines_cards["cards"].get("%02d" % num)
-        card_text.append(spec if (spec and not chart_id and str(key) not in clip_cards) else None)
+        card_text.append(spec if (spec and not chart_id and str(key) not in visual_cards) else None)
 
+    # the channel decides which grant uploads this episode: it comes from the
+    # package, never from a default, or a second channel's episode would upload
+    # with the first channel's credentials
     content = {
-        "template": "accessories_price_spread",
-        "channel": "ezaytekhtar",
+        "template": listings.get("template") or "accessories_price_spread",
+        "channel": listings.get("channel") or "ezaytekhtar",
         "shape": "16x9",
         "slots": {
             "card": cards,

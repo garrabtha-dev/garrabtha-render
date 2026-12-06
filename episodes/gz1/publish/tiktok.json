@@ -1,0 +1,18 @@
+{
+ "platform": "tiktok",
+ "surface": "reels",
+ "video": "out/gz1_short.mp4",
+ "cover": "",
+ "caption": "نفس المسحوق: الكيلو بـ57 في عبوة 9 كجم، وبـ88 في عبوة 2.5 من متجر تاني. والعبوة الصغيرة بـ85 للكيلو.",
+ "hashtags": [
+  "#توفير",
+  "#مسحوق_غسيل",
+  "#اوكسي",
+  "#اسعار_مصر",
+  "#نون",
+  "#جوميا"
+ ],
+ "caption_visible_chars": 150,
+ "caption_source": "episodes/gz1/publish.json",
+ "posts": false
+}

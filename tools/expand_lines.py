@@ -106,8 +106,11 @@ def resolve(ref, narration, listings):
             names = {}
             for cid, c in listings.items():
                 # the expression is written the way a line writes it: listing.<id>.price
-                names["listing.%s.price" % cid] = c.get("price")
-                names["%s.price" % cid] = c.get("price")
+                # any other numeric field (a per-kilo figure, a pack size) works too
+                for field, value in c.items():
+                    if isinstance(value, (int, float)) and not isinstance(value, bool):
+                        names["listing.%s.%s" % (cid, field)] = value
+                        names["%s.%s" % (cid, field)] = value
             return to_words(_eval(ast.parse(str(fact["expr"]), mode="eval"), names))
         # a model number is a string of letters and digits, not a quantity: a
         # fact marked {"spell": "SAF80W-B5"} is read out letter by letter even

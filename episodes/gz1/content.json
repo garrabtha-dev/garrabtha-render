@@ -1,0 +1,200 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/noon9_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/noon1_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/jum25_{shape}.png",
+   "cards/sqw_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/abo_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   {
+    "title": "سعر الكيلو — نفس المسحوق",
+    "unit": "جنيه للكيلو",
+    "footer": "الأسعار يوم 6 ديسمبر 2026، بعد الضهر — لحظة قراءة، وبتتغير",
+    "floor": 0,
+    "series": [
+     {
+      "label": "نون 9 كجم",
+      "value": 57,
+      "tone": "good"
+     },
+     {
+      "label": "أبو سمرة",
+      "value": 69
+     },
+     {
+      "label": "جوميا 2.5",
+      "value": 72
+     },
+     {
+      "label": "نون 1 كجم",
+      "value": 85
+     },
+     {
+      "label": "سوق وفير",
+      "value": 88,
+      "tone": "bad"
+     }
+    ]
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   {
+    "title": "نفس الـ2.5 كيلو، متجرين",
+    "unit": "جنيه للكيلو",
+    "footer": "الأسعار يوم 6 ديسمبر 2026، بعد الضهر — لحظة قراءة، وبتتغير",
+    "floor": 0,
+    "series": [
+     {
+      "label": "جوميا",
+      "value": 72,
+      "tone": "good"
+     },
+     {
+      "label": "سوق وفير",
+      "value": 88,
+      "tone": "bad"
+     }
+    ]
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "سعر الكيلو من 57 لـ88 جنيه",
+    "bullets": [
+     "نفس المسحوق",
+     "نفس الرايحة"
+    ],
+    "image": "img/oxi.jpg"
+   },
+   {
+    "headline": "أوكسي أوتوماتيك شرقي",
+    "bullets": [
+     "عبوات مختلفة",
+     "من الصغير للكبير"
+    ],
+    "image": "img/oxi.jpg"
+   },
+   null,
+   null,
+   {
+    "headline": "كارفور: غير متوفر",
+    "bullets": [
+     "نفس عبوة 9 كجم",
+     "الصفحة كاتبة غير متوفر"
+    ],
+    "image": null
+   },
+   {
+    "headline": "28 جنيه في الكيلو",
+    "bullets": [
+     "الكبير أرخص",
+     "من الصغير"
+    ],
+    "image": null
+   },
+   null,
+   {
+    "headline": "كان 105 قبل الخصم",
+    "bullets": [
+     "خصم على العبوة الصغيرة"
+    ],
+    "image": null
+   },
+   null,
+   null,
+   null,
+   null,
+   {
+    "headline": "الكبير أرخص في الكيلو",
+    "bullets": [
+     "والصغير أسهل في التخزين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "وحدة واحدة بس",
+    "bullets": [
+     "جوميا كاتبة كده",
+     "مش مضمونة تفضل"
+    ],
+    "image": null
+   },
+   {
+    "headline": "لمين؟",
+    "bullets": [
+     "عيلة بتغسل كتير",
+     "الكبير أوفر"
+    ],
+    "image": "img/oxi.jpg"
+   },
+   {
+    "headline": "مش لمين؟",
+    "bullets": [
+     "غسيل قليل",
+     "الصغير أحسن"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مراجعة أسعار",
+    "bullets": [
+     "مش تجربة عملية",
+     "مجربتهاش"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "جنيه زيادة",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام المتاجر لحظة القراءة، والأسعار بتتغير"
+ }
+}

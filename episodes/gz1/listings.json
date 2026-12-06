@@ -1,0 +1,81 @@
+{
+ "read_at": "2026-12-06T18:00:00+02:00",
+ "footer": "الأسعار يوم 6 ديسمبر 2026، بعد الضهر — لحظة قراءة، وبتتغير",
+ "hero": "img/oxi.jpg",
+ "cards": [
+  {
+   "id": "noon9",
+   "img": "img/oxi.jpg",
+   "store": "Noon",
+   "price": 515.95,
+   "host": "noon.com",
+   "name": "9 كجم (8+1)",
+   "per_kg": 57,
+   "url": "https://www.noon.com/egypt-ar/automatic-powder-detergent-oriental-8-1kg-9kg/N52141751A/p/",
+   "note": "الصفحة نفسها كاتبة 57.33 جنيه للكيلو. الأكثر مبيعًا رقم 1 في مساحيق الغسيل."
+  },
+  {
+   "id": "noon1",
+   "img": "img/oxi.jpg",
+   "store": "Noon",
+   "price": 85.22,
+   "was": 105.05,
+   "host": "noon.com",
+   "name": "1 كجم",
+   "per_kg": 85,
+   "url": "https://www.noon.com/egypt-en/detergent-powder-for-automatic-washing-machines-oriental-breeze-1-kg/Z1D1F16D6FC1387445126Z/p/",
+   "note": "الصفحة كاتبة 85.22 جنيه للكيلو، وكان 105.05."
+  },
+  {
+   "id": "jum25",
+   "img": "img/oxi.jpg",
+   "store": "Jumia",
+   "price": 179.0,
+   "was": 281.0,
+   "host": "jumia.com.eg",
+   "name": "2.5 كجم",
+   "per_kg": 72,
+   "url": "https://www.jumia.com.eg/oxi-powder-detergent-oriental-concentrated-automatic-2.5-kg-26970271.html",
+   "note": "خصم 36% من 281، والصفحة كاتبة وحدة واحدة متبقية."
+  },
+  {
+   "id": "sqw",
+   "img": "img/oxi.jpg",
+   "store": "Souqwafeer",
+   "price": 219.45,
+   "host": "souqwafeer.com",
+   "name": "2.5 كجم",
+   "per_kg": 88,
+   "url": "https://souqwafeer.com/product/oxi-automatic-powder-detergent-oriental-2-5-kg",
+   "note": "نفس حجم جوميا بالظبط، وأغلى كيلو في القايمة."
+  },
+  {
+   "id": "abo",
+   "img": "img/oxi.jpg",
+   "store": "Abosamra",
+   "price": 200,
+   "host": "abosamra.net",
+   "name": "2.5 كجم + 400 جم",
+   "per_kg": 69,
+   "url": "https://abosamra.net/product/%d8%a7%d9%88%d9%83%d8%b3%d9%8a-%d9%85%d8%b3%d8%ad%d9%88%d9%82-%d8%a7%d8%aa%d9%88%d9%85%d8%a7%d8%aa%d9%8a%d9%83-2-5%d9%83%d9%8a%d9%84%d9%88-%d8%b9%d8%b1%d8%b6-400%d8%ac%d8%b1%d8%a7%d9%85",
+   "note": "2.5 كيلو و400 جرام هدية، يعني 2.9 كيلو."
+  }
+ ],
+ "clip_cards": {},
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "charts": {
+  "02": "chart_perkg",
+  "10": "chart_two"
+ },
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "line_cards": {
+  "03": "noon9",
+  "06": "noon1",
+  "08": "jum25",
+  "09": "sqw",
+  "11": "abo"
+ }
+}

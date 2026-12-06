@@ -1,0 +1,17 @@
+{
+ "platform": "facebook",
+ "surface": "reels",
+ "video": "out/gz1_short.mp4",
+ "cover": "",
+ "caption": "نفس المسحوق ونفس الرايحة، وسعر الكيلو من 57 لـ88 جنيه.\n\nالعبوة الكبيرة 9 كجم أرخص في الكيلو، والـ1 كجم بـ85 جنيه للكيلو. وكارفور كاتب نفس عبوة الـ9 كجم أغلى من نون بـ54 جنيه.\n\nمراجعة أسعار، مش تجربة عملية.",
+ "hashtags": [
+  "#توفير",
+  "#مسحوق_غسيل",
+  "#اوكسي",
+  "#اسعار_مصر"
+ ],
+ "caption_visible_chars": 260,
+ "caption_source": "episodes/gz1/publish.json",
+ "posts": false,
+ "feed_cover": "publish/cover_square_1080x1080.png"
+}

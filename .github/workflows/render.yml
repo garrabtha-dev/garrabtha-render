@@ -22,8 +22,11 @@ on:
       - ".github/workflows/render.yml"
 
 concurrency:
-  group: render-${{ github.ref }}
-  cancel-in-progress: true
+  # One render per episode at a time, and never cancel a render that is already
+  # running: a 60-minute episode takes longer than any push cadence, and killing it
+  # halfway is worse than queueing the next one.
+  group: render-${{ github.event.inputs.episode || github.ref }}
+  cancel-in-progress: false
 
 jobs:
   render:

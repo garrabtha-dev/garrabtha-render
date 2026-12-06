@@ -7,7 +7,7 @@
  },
  "category": "dialogue",
  "situation": "home_install_fail",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "dialogue_split",
   "caption_overlay"

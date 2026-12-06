@@ -7,7 +7,7 @@
  },
  "category": "dialogue",
  "situation": "friend_recommends",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "dialogue_split",
   "caption_overlay"

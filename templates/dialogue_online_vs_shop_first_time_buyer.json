@@ -7,7 +7,7 @@
  },
  "category": "dialogue",
  "situation": "online_vs_shop",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "dialogue_split",
   "caption_overlay"

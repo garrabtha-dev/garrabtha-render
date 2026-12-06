@@ -7,7 +7,7 @@
  },
  "category": "dialogue",
  "situation": "seller_pushes",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "dialogue_split",
   "caption_overlay"

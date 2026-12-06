@@ -1,0 +1,76 @@
+{
+ "slug": "proof_dialogue",
+ "channel": "ezaytekhtar",
+ "fps": 25,
+ "motion_default": "hold",
+ "variants": {
+  "16x9": {
+   "scenes": [
+    {
+     "start": 0.0,
+     "end": 37.228,
+     "source": "build/dlg_00.png",
+     "template": "dialogue_buyer_regret_complaint_resolved",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 37.228,
+     "end": 73.43,
+     "source": "build/dlg_01.png",
+     "template": "dialogue_buyer_regret_complaint_resolved",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 73.43,
+     "end": 105.127,
+     "source": "build/dlg_02.png",
+     "template": "dialogue_buyer_regret_complaint_resolved",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 105.127,
+     "end": 150.44,
+     "source": "build/dlg_03.png",
+     "template": "dialogue_buyer_regret_complaint_resolved",
+     "shot": "open",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    }
+   ],
+   "audio": {
+    "clips": [
+     {
+      "file": "../ep2/audio_m4a/p01.m4a",
+      "start": 0.0,
+      "end": 37.228,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "../ep2/audio_m4a/p02.m4a",
+      "start": 37.228,
+      "end": 73.43,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "../ep2/audio_m4a/p03.m4a",
+      "start": 73.43,
+      "end": 105.127,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "../ep2/audio_m4a/p04.m4a",
+      "start": 105.127,
+      "end": 150.44,
+      "character": "garrabtha_narrator"
+     }
+    ]
+   }
+  }
+ }
+}

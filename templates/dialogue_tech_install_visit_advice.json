@@ -7,7 +7,7 @@
  },
  "category": "dialogue",
  "situation": "tech_install_visit",
- "status": "defined",
+ "status": "rendered",
  "primitives": [
   "dialogue_split",
   "caption_overlay"

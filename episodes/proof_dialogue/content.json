@@ -1,0 +1,27 @@
+{
+ "template": "dialogue_buyer_regret_complaint_resolved",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "speaker_a": "char_advisor_04",
+  "speaker_b": "char_reviewer_02",
+  "lines": [
+   "اشتريت الجزمة ومندمتش، بس السعر كان أعلى من اللي شوفته",
+   "طيب ليه ما قارنتش قبل ما تدفع؟",
+   "لأني شوفت إعلان واحد وخلاص، مافيش وقت",
+   "ده بالظبط اللي بيخلي الفرق ألف جنيه على نفس المنتج"
+  ],
+  "speakers": [
+   "a",
+   "b",
+   "a",
+   "b"
+  ],
+  "voice": [
+   "../ep2/audio_m4a/p01.m4a",
+   "../ep2/audio_m4a/p02.m4a",
+   "../ep2/audio_m4a/p03.m4a",
+   "../ep2/audio_m4a/p04.m4a"
+  ]
+ }
+}

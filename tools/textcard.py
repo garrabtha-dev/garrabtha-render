@@ -49,6 +49,31 @@ def wrap(draw, text, font, max_w):
     return lines
 
 
+def content_crop(img, tolerance=20, pad_pct=2):
+    """Trim a card's own empty margins so its content fills the space it is given."""
+    from PIL import ImageChops
+
+    small = img.convert("RGB")
+    colours = small.getcolors(maxcolors=1 << 20) or []
+    if not colours:
+        return img
+    _, bg_colour = max(colours, key=lambda c: c[0])
+    bg = Image.new("RGB", small.size, bg_colour)
+    diff = ImageChops.difference(small, bg).convert("L").point(lambda v: 255 if v > tolerance else 0)
+    box = diff.getbbox()
+    if not box:
+        return img
+    pad_x = int(small.width * pad_pct / 100)
+    pad_y = int(small.height * pad_pct / 100)
+    left = max(0, box[0] - pad_x)
+    top = max(0, box[1] - pad_y)
+    right = min(small.width, box[2] + pad_x)
+    bottom = min(small.height, box[3] + pad_y)
+    if (right - left) < small.width * 0.2 or (bottom - top) < small.height * 0.2:
+        return img
+    return img.crop((left, top, right, bottom))
+
+
 def cover_fit(img, size):
     """Scale to fill size and centre-crop, exactly like the renderer does for a card."""
     tw, th = size
@@ -123,7 +148,13 @@ def compose_split(card_a, card_b, out_path, size=(1920, 1080), gap=6,
                   caption_size_pct=3.4, box=(0, 0, 0, 235)):
     """Two cards in one frame: side by side for 16:9, stacked for 9:16."""
     W, H = size
-    img = Image.new("RGB", (W, H), (12, 14, 18))
+    # fill the frame with a blurred, darkened copy of the first card so the halves
+    # never read as empty bands; the real cards sit on top as clean panels
+    from PIL import ImageEnhance, ImageFilter
+
+    base = cover_fit(Image.open(card_a).convert("RGB"), (W, H))
+    img = base.filter(ImageFilter.GaussianBlur(radius=max(8, W // 90)))
+    img = ImageEnhance.Brightness(img).enhance(0.42)
     d = ImageDraw.Draw(img, "RGBA")
     vertical = H > W
     if vertical:
@@ -136,13 +167,15 @@ def compose_split(card_a, card_b, out_path, size=(1920, 1080), gap=6,
         box_b = (half + gap, 0, W, H)
 
     def put(card, box_):
-        # contain, not cover: a 16:9 card in a half frame keeps its own text intact
         x0, y0, x1, y1 = box_
         bw, bh = x1 - x0, y1 - y0
-        src = Image.open(card).convert("RGB")
-        scale = min(bw / src.width, bh / src.height)
+        src = content_crop(Image.open(card).convert("RGB"))
+        scale = min((bw * 0.94) / src.width, (bh * 0.94) / src.height)
         tile = src.resize((max(1, int(src.width * scale)), max(1, int(src.height * scale))), Image.LANCZOS)
-        img.paste(tile, (x0 + (bw - tile.width) // 2, y0 + (bh - tile.height) // 2))
+        px = x0 + (bw - tile.width) // 2
+        py = y0 + (bh - tile.height) // 2
+        d.rectangle([px - 6, py - 6, px + tile.width + 6, py + tile.height + 6], fill=(255, 255, 255))
+        img.paste(tile, (px, py))
 
     put(card_a, box_a)
     put(card_b, box_b)
@@ -174,6 +207,102 @@ def compose_split(card_a, card_b, out_path, size=(1920, 1080), gap=6,
             w = d.textlength(s_, font=cf)
             d.text((W - int(W * 0.06) - w, y), s_, font=cf, fill=(255, 255, 255))
             y += line_h
+
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path)
+    return out_path
+
+
+def _panel(img, d, box_, name, role, accent, active, font_path, W):
+    """One presenter panel: monogram, name plate, role. Dimmed when not speaking."""
+    from PIL import ImageEnhance
+
+    x0, y0, x1, y1 = box_
+    bw, bh = x1 - x0, y1 - y0
+    # active side: accent tinted panel; inactive: flat dark. never a full accent block
+    if active:
+        hi = tuple(int(c * 0.44 + base * 0.56) for c, base in zip(accent, (16, 19, 24)))
+        lo = tuple(int(c * 0.20 + base * 0.80) for c, base in zip(accent, (16, 19, 24)))
+        seed = Image.new("RGB", (1, 2))
+        seed.putpixel((0, 0), hi)
+        seed.putpixel((0, 1), lo)
+        grad = seed.resize((bw, bh), Image.BICUBIC)
+    else:
+        grad = ImageEnhance.Brightness(Image.new("RGB", (bw, bh), (26, 30, 38))).enhance(0.55)
+    d.rectangle([x0, y0, x1, y1], fill=(18, 21, 27))
+    img.paste(grad, (x0, y0))
+    # monogram disc
+    r = int(min(bw, bh) * 0.20)
+    cx, cy = x0 + bw // 2, y0 + int(bh * 0.40)
+    d.ellipse([cx - r, cy - r, cx + r, cy + r],
+              fill=(255, 255, 255) if active else (60, 66, 78))
+    nf = ImageFont.truetype(str(font_path), max(20, int(r * 1.05)))
+    initial = shape((name or "?").strip()[0])
+    w = d.textlength(initial, font=nf)
+    d.text((cx - w // 2, cy - nf.size * 0.62), initial, font=nf,
+           fill=accent if active else (170, 178, 190))
+    # name + role
+    namef = ImageFont.truetype(str(font_path), max(18, int(W * 0.030)))
+    rolef = ImageFont.truetype(str(font_path), max(14, int(W * 0.019)))
+    ns = shape(name or "")
+    w = d.textlength(ns, font=namef)
+    d.text((cx - w // 2, cy + r + int(bh * 0.06)), ns, font=namef,
+           fill=(255, 255, 255) if active else (185, 192, 204))
+    if role:
+        rs = shape(role)
+        w = d.textlength(rs, font=rolef)
+        d.text((cx - w // 2, cy + r + int(bh * 0.06) + namef.size + int(bh * 0.02)), rs,
+               font=rolef, fill=(230, 232, 236) if active else (140, 148, 160))
+    d.rectangle([x0, y0, x1, y1], outline=accent if active else (44, 50, 60),
+                width=8 if active else 3)
+
+
+def compose_dialogue(profile_a, profile_b, out_path, line, speaker="a",
+                     size=(1920, 1080), font_path=FONT_DEFAULT, accent_a=(31, 157, 85),
+                     accent_b=(229, 185, 44), gap=8):
+    """Two presenters on one frame, alternating speech, per-speaker caption.
+
+    profile_a / profile_b: dicts with `name` and `role`. `speaker` is "a" or "b";
+    that side is lit and carries the caption, the other side is dimmed.
+    """
+    W, H = size
+    img = Image.new("RGB", (W, H), (12, 14, 18))
+    d = ImageDraw.Draw(img, "RGBA")
+    vertical = H > W
+    band = int(H * 0.20)
+    if vertical:
+        half = (H - band - gap) // 2
+        box_a = (0, 0, W, half)
+        box_b = (0, half + gap, W, half + gap + half)
+    else:
+        half = (W - gap) // 2
+        box_a = (0, 0, half, H - band)
+        box_b = (half + gap, 0, W, H - band)
+
+    _panel(img, d, box_a, profile_a.get("name"), profile_a.get("role"), accent_a,
+           speaker == "a", font_path, W)
+    _panel(img, d, box_b, profile_b.get("name"), profile_b.get("role"), accent_b,
+           speaker == "b", font_path, W)
+
+    active = profile_a if speaker == "a" else profile_b
+    accent = accent_a if speaker == "a" else accent_b
+    top = H - band
+    d.rectangle([0, top, W, H], fill=(0, 0, 0))
+    d.rectangle([0, top, W, top + 8], fill=accent)
+    namef = ImageFont.truetype(str(font_path), max(16, int(W * 0.022)))
+    cf = ImageFont.truetype(str(font_path), max(18, int(W * 0.034)))
+    ns = shape(active.get("name") or "")
+    d.text((W - int(W * 0.05) - d.textlength(ns, font=namef), top + int(band * 0.12)),
+           ns, font=namef, fill=accent)
+    lines = wrap(d, line or "", cf, W - 2 * int(W * 0.05))
+    line_h = int(cf.size * 1.30)
+    y = top + int(band * 0.34)
+    for ln in lines[:3]:
+        s_ = shape(ln)
+        d.text((W - int(W * 0.05) - d.textlength(s_, font=cf), y), s_, font=cf,
+               fill=(255, 255, 255))
+        y += line_h
 
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)

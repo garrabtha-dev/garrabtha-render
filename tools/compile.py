@@ -16,7 +16,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 # primitives render/render.py can actually draw
-RENDERABLE = {"card_hold", "caption_overlay", "split_screen"}
+RENDERABLE = {"card_hold", "caption_overlay", "split_screen", "dialogue_split"}
+ROLE_AR = {"reviewer": "مراجع", "advisor": "مستشار", "expert": "خبير",
+           "buyer": "مشتري", "seller": "بائع", "presenter": "مقدّم"}
 CANVAS = {"16x9": (1920, 1080), "9x16": (1080, 1920), "1x1": (1080, 1080)}
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -79,7 +81,7 @@ def main():
 
     voice_files = slots["voice"] if isinstance(slots["voice"], list) else [slots["voice"]]
     durations = [probe(pkg / v) for v in voice_files]
-    cards = expand(slots["card"], len(voice_files))
+    cards = expand(slots["card"], len(voice_files)) if "card" in slots else [None] * len(voice_files)
 
     # the shot that carries the caption, if the template has one
     shot = (next((sh for sh in tpl["shots"] if sh.get("text_from")), None)
@@ -91,11 +93,40 @@ def main():
     cards_b = expand(slots[split_slot], len(voice_files)) if split_slot and split_slot in slots else None
     font = ROOT / "fonts" / tpl.get("style", {}).get("font", "Cairo-ExtraBold.ttf")
 
+    dialogue = "dialogue_split" in tpl["primitives"]
+    prof_a = prof_b = None
+    if dialogue:
+        for sid in ("speaker_a", "speaker_b"):
+            if sid not in slots:
+                raise SystemExit("dialogue template needs slot '%s'" % sid)
+        cj = []
+        for sid in ("speaker_a", "speaker_b"):
+            cp = ROOT / "characters" / (str(slots[sid]) + ".json")
+            if not cp.exists():
+                raise SystemExit("unknown character: %s" % slots[sid])
+            c = json.loads(cp.read_text(encoding="utf-8"))
+            cj.append({"name": c.get("name", {}).get("ar", c["id"]),
+                       "role": ROLE_AR.get(c.get("archetype", ""), "")})
+        prof_a, prof_b = cj
+        if "lines" not in slots:
+            raise SystemExit("dialogue template needs a 'lines' slot")
+        dlines = slots["lines"] if isinstance(slots["lines"], list) else [slots["lines"]]
+        speakers = slots.get("speakers") or ["a" if i % 2 == 0 else "b" for i in range(len(dlines))]
+        if len(dlines) != len(voice_files):
+            raise SystemExit("dialogue needs one voice clip per line (%d lines, %d clips)"
+                             % (len(dlines), len(voice_files)))
+
     scenes, clips, t = [], [], 0.0
     for i, v in enumerate(voice_files):
         d = durations[i]
         source = cards[i]
-        if cards_b:
+        if dialogue:
+            source = "build/dlg_%02d.png" % i
+            textcard.compose_dialogue(prof_a, prof_b, pkg / source, str(dlines[i]),
+                                      speaker=speakers[i],
+                                      size=CANVAS.get(args.shape, (1920, 1080)),
+                                      font_path=font)
+        elif cards_b:
             source = "build/split_%02d.png" % i
             textcard.compose_split(pkg / cards[i], pkg / cards_b[i], pkg / source,
                                    size=CANVAS.get(args.shape, (1920, 1080)), font_path=font,

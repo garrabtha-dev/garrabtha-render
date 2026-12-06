@@ -15,6 +15,7 @@
     "secret_prefix": "YT_",
     "privacy": "private",
     "category_id": "22",
-    "default_language": "ar"
+    "default_language": "ar",
+    "publish_slot_utc": "14:00"
   }
 }

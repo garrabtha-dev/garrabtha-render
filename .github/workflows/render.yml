@@ -355,18 +355,23 @@ jobs:
         if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.upload == 'true' && (github.event.inputs.go_live == 'true' || github.event.inputs.publish_at != '') }}
         env:
           SLUG: ${{ steps.slug.outputs.name }}
+          CH: ${{ steps.channel.outputs.id }}
           PUBLISH_AT: ${{ github.event.inputs.publish_at || '' }}
         run: |
           set -euo pipefail
           slot="$PUBLISH_AT"
           if [ -z "$slot" ]; then
-            # The next slot that has not started yet. Staging after today's slot with
-            # today's date made the entry due on the next cron run, which put the
-            # video live outside the slot.
-            slot="$(date -u -d 'today 14:00' +%Y-%m-%dT14:00:00Z)"
+            # Each channel has its own fixed daily slot in channels/<id>.json, and
+            # staging always aims at the next one that has not started: a slot that
+            # already passed made the entry due on the next cron run, which put the
+            # video live outside any slot.
+            ch="${CH:-ezaytekhtar}"
+            hhmm=$(python3 -c "import json,sys;print(json.load(open('channels/%s.json' % sys.argv[1])).get('upload',{}).get('publish_slot_utc','14:00'))" "$ch")
+            slot="$(date -u -d "today $hhmm" +%Y-%m-%dT%H:%M:00Z)"
             if [ "$(date -u +%s)" -ge "$(date -u -d "$slot" +%s)" ]; then
-              slot="$(date -u -d 'tomorrow 14:00' +%Y-%m-%dT14:00:00Z)"
+              slot="$(date -u -d "tomorrow $hhmm" +%Y-%m-%dT%H:%M:00Z)"
             fi
+            echo "channel $ch publishes at $hhmm UTC; staging for $slot"
           fi
           python3 tools/stage_state.py --episode "$SLUG" --ids-file /tmp/staged_ids.txt --slot "$slot"
           # state/<episode>.json is usually a NEW file, and git diff cannot see an

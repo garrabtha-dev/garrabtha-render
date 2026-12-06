@@ -19,7 +19,11 @@ name: publish-video
 # back. A dispatch with ids still does the old thing: flip those ids now.
 on:
   schedule:
+    # one cron per channel slot: 14:00Z is 16:00 Cairo (إزاي تختار), 18:00Z is
+    # 20:00 Cairo (جنيه زيادة). Each channel keeps its own fixed time and never
+    # shares a minute with another.
     - cron: "0 14 * * *"
+    - cron: "0 18 * * *"
   workflow_dispatch:
     inputs:
       episode:
@@ -76,6 +80,9 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GZ_CLIENT_ID: ${{ secrets.GZ_CLIENT_ID }}
+          GZ_CLIENT_SECRET: ${{ secrets.GZ_CLIENT_SECRET }}
+          GZ_REFRESH_TOKEN: ${{ secrets.GZ_REFRESH_TOKEN }}
           EP: ${{ github.event.inputs.episode }}
           DRY: ${{ github.event.inputs.dry_run }}
         run: |
@@ -89,7 +96,8 @@ jobs:
         if: github.event.inputs.dry_run != 'true'
         run: |
           set -euo pipefail
-          if git diff --quiet -- state; then
+          git add state
+          if git diff --cached --quiet -- state; then
             echo "state/ unchanged"
             exit 0
           fi

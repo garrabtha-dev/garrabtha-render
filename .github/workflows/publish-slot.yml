@@ -13,7 +13,10 @@ name: publish-slot
 
 on:
   schedule:
+    # 30 minutes before each channel slot: 13:30Z for the 16:00 Cairo channel,
+    # 17:30Z for the 20:00 Cairo one.
     - cron: "30 13 * * *"
+    - cron: "30 17 * * *"
   workflow_dispatch:
     inputs:
       episode:
@@ -63,10 +66,16 @@ jobs:
             exit 1
           fi
 
+          # the slot belongs to the episode's channel, not to the repository
+          ch=$(python3 -c "import json,sys;print(json.load(open('episodes/%s/content.json' % sys.argv[1],encoding='utf-8')).get('channel') or '')" "$ep")
+          slot_utc="$SLOT_PUBLISH_UTC"
+          if [ -n "$ch" ] && [ -f "channels/$ch.json" ]; then
+            slot_utc=$(python3 -c "import json,sys;print(json.load(open('channels/%s.json' % sys.argv[1],encoding='utf-8')).get('upload',{}).get('publish_slot_utc') or sys.argv[2])" "$ch" "$SLOT_PUBLISH_UTC")
+          fi
           today="$(date -u +%Y-%m-%d)"
-          target="${today}T${SLOT_PUBLISH_UTC}Z"
+          target="${today}T${slot_utc}:00Z"
           now="$(date -u +%s)"
-          target_epoch="$(date -u -d "$today $SLOT_PUBLISH_UTC" +%s)"
+          target_epoch="$(date -u -d "$today $slot_utc" +%s)"
           pub="$target"
           missed=""
 

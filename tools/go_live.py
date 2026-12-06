@@ -45,12 +45,37 @@ def die(msg):
     raise SystemExit(1)
 
 
-def access_token():
-    cid = os.environ.get("YT_CLIENT_ID")
-    secret = os.environ.get("YT_CLIENT_SECRET")
-    refresh = os.environ.get("YT_REFRESH_TOKEN")
+def channel_of(ep):
+    """The channel an episode belongs to, and the secret prefix it uploads with.
+
+    One flip used to mean one grant. With more than one channel in the repo the
+    state file alone is not enough: flipping a ganyahziyada id with the main
+    channel's token answers "not on this channel".
+    """
+    for name in ("content.json", "episode.json"):
+        p = ROOT / "episodes" / ep / name
+        if not p.exists():
+            continue
+        try:
+            ch = json.loads(p.read_text(encoding="utf-8")).get("channel")
+        except ValueError:
+            continue
+        if not ch:
+            continue
+        cfg = ROOT / "channels" / ("%s.json" % ch)
+        prefix = "YT_"
+        if cfg.exists():
+            prefix = json.loads(cfg.read_text(encoding="utf-8")).get("upload", {}).get("secret_prefix", "YT_")
+        return ch, prefix
+    return "", "YT_"
+
+
+def access_token(prefix="YT_"):
+    cid = os.environ.get(prefix + "CLIENT_ID")
+    secret = os.environ.get(prefix + "CLIENT_SECRET")
+    refresh = os.environ.get(prefix + "REFRESH_TOKEN")
     if not (cid and secret and refresh):
-        die("missing YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN")
+        die("missing %sCLIENT_ID / %sCLIENT_SECRET / %sREFRESH_TOKEN" % (prefix, prefix, prefix))
     data = urllib.parse.urlencode({
         "client_id": cid, "client_secret": secret,
         "refresh_token": refresh, "grant_type": "refresh_token",
@@ -117,10 +142,7 @@ def main():
     if not files:
         print("no state files under %s: nothing is waiting to go live" % args.state_dir)
         return
-    if args.dry_run:
-        token = ""
-    else:
-        token = access_token()
+    tokens = {}
 
     did_any = False
     for path in files:
@@ -134,6 +156,14 @@ def main():
         if not args.episode and not due(entry, now):
             print("== %s not due yet (slot %s)" % (ep, entry.get("slot")))
             continue
+        ch, prefix = channel_of(ep)
+        if args.dry_run:
+            token = ""
+        else:
+            if prefix not in tokens:
+                tokens[prefix] = access_token(prefix)
+            token = tokens[prefix]
+        print("== %s channel %s (prefix %s)" % (ep, ch or "unknown", prefix))
 
         meta_path = ROOT / "episodes" / ep / "youtube.json"
         if not meta_path.exists():

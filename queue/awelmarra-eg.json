@@ -1218,7 +1218,61 @@
    "channel": "awelmarra-eg",
    "title": "ليه الرمل بيصفر في الصحرا وبيبيض في الشط؟",
    "hook": "لون الرمل بيتحدد من معدن الصخر اللي اتفتت منه.",
-   "script": null,
+   "script": {
+    "label": "حقائق — مش رأي",
+    "footnote": "المصدر: El-Baz, On the reddening of quartz grains in dune sand — read 2026-12-07",
+    "clips": [
+     {
+      "line": "الرمل في الصحرا بيصفر لأن على حبته طبقة رقيقة من أكسيد حديد.",
+      "headline": "طبقة على الحبة",
+      "bullets": [
+       "أكسيد حديد",
+       "على سطح الحبة"
+      ]
+     },
+     {
+      "line": "واللون مش من الشمس، ده من الطبقة نفسها.",
+      "headline": "مش من الشمس",
+      "bullets": [
+       "الطبقة هي السبب",
+       "مش ضوء الشمس"
+      ]
+     },
+     {
+      "line": "وكل ما الحبة تسافر أبعد، الطبقة تزيد واللون يغمق.",
+      "headline": "المسافة بتغمق",
+      "bullets": [
+       "الحركة بتزود الطبقة",
+       "فاللون يغمق"
+      ]
+     },
+     {
+      "line": "وفي الشواطئ الرمل ممكن يطلع أبيض لو أصله صدف وحجر جيري.",
+      "headline": "أبيض من الصدف",
+      "bullets": [
+       "أصل صدف",
+       "أو حجر جيري"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02"
+    ],
+    "title": "ليه الرمل بيصفر في الصحرا وبيبيض في الشط؟",
+    "description": "لون الرمل بيتحدد من أصله: حبة كوارتز عليها أكسيد حديد بتصفر وتغمق مع المسافة، ورمل أصله صدف وحجر جيري بيطلع أبيض. المصدر: El-Baz, On the reddening of quartz grains in dune sand.",
+    "tags": [
+     "مصر",
+     "رمل",
+     "حقائق"
+    ],
+    "source": {
+     "url": "https://buescholar.bue.edu.eg/farouk_el-baz_library/93/",
+     "read_at": "2026-12-07",
+     "quote": "The reddish component in desert sands has been attributed to the presence of hematite on individual sand grains"
+    }
+   },
    "cards": null,
    "package": null,
    "status": "approved",

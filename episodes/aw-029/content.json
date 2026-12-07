@@ -1,0 +1,58 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "طبقة على الحبة",
+    "bullets": [
+     "أكسيد حديد",
+     "على سطح الحبة"
+    ]
+   },
+   {
+    "headline": "مش من الشمس",
+    "bullets": [
+     "الطبقة هي السبب",
+     "مش ضوء الشمس"
+    ]
+   },
+   {
+    "headline": "المسافة بتغمق",
+    "bullets": [
+     "الحركة بتزود الطبقة",
+     "فاللون يغمق"
+    ]
+   },
+   {
+    "headline": "أبيض من الصدف",
+    "bullets": [
+     "أصل صدف",
+     "أو حجر جيري"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: El-Baz, On the reddening of quartz grains in dune sand — read 2026-12-07"
+ }
+}

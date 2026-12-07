@@ -1,8 +1,8 @@
 {
  "_note": "pre-voted queue: every topic names the product and the store pages whose price must be read live at build time. A topic is buildable only after a 3/3 vote (ChatGPT, Gemini, Meta; grok missing) and a live price read.",
  "channel": "ezaytekhtar",
- "voted_at": null,
- "vote_note": "not voted yet",
+ "voted_at": "2026-12-07T23:05:00Z",
+ "vote_note": "Batch vote 2026-12-07 22:56-23:05 Cairo: ChatGPT, Gemini, Meta each judged every topic in one pass; Grok missing. Conditions verbatim.",
  "topics": [
   {
    "id": "ez-001",
@@ -13,10 +13,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "استبعاد تكرار الباور بانك؛ وإثبات توافق موديل 87W مع اللابتوب وموديل 30W مع الأجهزة المذكورة"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "بشرط تحديد موديلين فعليين بقدرة 87 واط و30 واط من صفحات المتاجر ومقارنة سعرهما ومواصفات الشحن المعلنة فقط دون ادعاءات غير مؤكدة."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "لو بتشحن لابتوب USB-C بيحتاج 45 واط فأكتر، أو بتشحن لابتوب + موبايل مع بعض"
+    },
+    "grok": "missing"
+   },
    "check_urls": "https://2b.com.eg/en/anker-power-bank-20000mah-87w-builtin-usbc-cable-a1383h11-black.html|https://2b.com.eg/en/anker-power-bank-20000mah-30w-a1384h11-black.html",
-   "note": "price read live at build"
+   "note": "rejected: rewrite must meet the dissenting condition exactly, then re-vote.",
+   "voted_at": "2026-12-07T23:05:00Z"
   },
   {
    "id": "ez-002",
@@ -27,10 +42,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "تحديد موديلين ومصدر رسمي يثبت السعة الفعلية والطاقة المتاحة؛ رقم الموديل وحده مش مقياس للسعة المستلمة"
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "الفكرة تعتمد على قاعدة عامة للسعة الفعلية (Wh/mAh) لا تُبنى على سعر لايف من المتاجر، إلا إذا تحول الموضوع لمقارنة سعة الـ Wh المكتوبة في مواصفات موديلين محددين بأسعارهما على المتاجر."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "لو رقم الموديل بيوصل لسعة الخلية بالـ Wh، وتحسب منها الخارج الفعلي بعد فقد التحويل"
+    },
+    "grok": "missing"
+   },
    "check_urls": "https://www.jumia.com.eg/anker-20000mah-87w-usb-c-powerbank-black-a1383-134862622.html|https://2b.com.eg/en/anker-power-bank-20000mah-87w-builtin-usbc-cable-a1383h11-black.html",
-   "note": "price read live at build"
+   "note": "rejected: rewrite must meet the dissenting condition exactly, then re-vote.",
+   "voted_at": "2026-12-07T23:05:00Z"
   },
   {
    "id": "ez-003",
@@ -41,10 +71,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "إثبات أن تلف الكابل المدمج يعطل الباور بانك بالكامل؛ الادعاء بصيغته الحالية غير مؤكد"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "بشرط مقارنة موديل بكابل مدمج مع موديل بدونه من صفحات المتاجر بأسعارهما الفعلية وتجنب الجزم بتلف الجهاز بالكامل عند انقطاع الكابل إذا كان يدعم منافذ أخرى."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "لو الكابل مدمج بس قابل للفك والاستبدال، ولو ثابت يبقى نقطة ضعف"
+    },
+    "grok": "missing"
+   },
    "check_urls": "https://2b.com.eg/en/anker-power-bank-20000mah-87w-builtin-usbc-cable-a1383h11-black.html|https://2b.com.eg/en/anker-power-bank-20000mah-30w-a1384h11-black.html",
-   "note": "price read live at build"
+   "note": "rejected: rewrite must meet the dissenting condition exactly, then re-vote.",
+   "voted_at": "2026-12-07T23:05:00Z"
   },
   {
    "id": "ez-004",
@@ -55,10 +100,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "استبعاد تكرار القلاية؛ استهلاك الكهرباء لازم يتقارن من بيانات القدرة ومدة التشغيل، مش الحجم وحده"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "بشرط عرض قلاية 8 لتر بمواصفاتها وسعرها من صفحات المتاجر مقارنة بحجم أصغر، وحصر المقارنة في السعر والواط والأبعاد المعلنة دون تعميم غير مؤكد عن الاستهلاك."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "لو بتطبخ لشخص أو اتنين وبكميات صغيرة، ومساحة المطبخ محدودة"
+    },
+    "grok": "missing"
+   },
    "check_urls": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html|https://btech.com/en/p/black-decker-digital-air-fryer-8l-1700w-black-saf80w-b5",
-   "note": "price read live at build"
+   "note": "rejected: rewrite must meet the dissenting condition exactly, then re-vote.",
+   "voted_at": "2026-12-07T23:05:00Z"
   },
   {
    "id": "ez-005",
@@ -69,10 +129,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "إثبات تأثير فتح السلة على الحرارة ووجود نافذة في الموديلين محل المقارنة"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "بشرط عرض موديل قلاية بنافذة وموديل بدون نافذة بأسعارهما ومواصفاتهما من صفحات المتاجر دون ادعاءات غير موثقة عن فقدان الحرارة."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "بشرط توضح إن النافذة ميزة راحة مش جودة طبخ، وإن فتح السلة مرة أو مرتين مش بيبوظ الأكل زي ما الناس فاكرة"
+    },
+    "grok": "missing"
+   },
    "check_urls": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html|https://2b.com.eg/en/black-decker-air-fryer-digital-8-liter-1700-watt-black-saf80w-b5.html",
-   "note": "price read live at build"
+   "note": "rejected: rewrite must meet the dissenting condition exactly, then re-vote.",
+   "voted_at": "2026-12-07T23:05:00Z"
   },
   {
    "id": "ez-006",
@@ -83,10 +158,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "قراءة المواصفات الرسمية لكل موديل وعدم تعميم اختلافات القاعدة والقفل والتشغيل التلقائي"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "بشرط مقارنة غلايتين 1.7 لتر من صفحات المتاجر بأسعارهما الفعلية وإبراز الفروقات المذكورة في المواصفات الرسمية فقط (مثل الخامة ونوع القاعدة والإغلاق التلقائي)."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "بشرط ماتقولش إن السعة هي اللي بتحدد السعر، وتقارن القاعدة الـ 360 والقفـل الأمان والتسخين التلقائي والحفاظ على الحرارة، وتقول إمتى كل ميزة فيهم تستاهل تدفع فيها وإمتى لأ"
+    },
+    "grok": "missing"
+   },
    "check_urls": "https://wazen.eg/product/philips-kettle-2200-w-electric-1-7-l-grey|https://www.jumia.com.eg/philips-hd931491-essential-collection-1000-series-kettle-1.7-l-2200-watt-charcoal-135291270.html",
-   "note": "price read live at build"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls.",
+   "voted_at": "2026-12-07T23:05:00Z"
   },
   {
    "id": "ez-007",
@@ -97,10 +187,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "إثبات رسمي أن HD9314 وHD9314/91 نفس الجهاز؛ ممنوع الجزم بأن الاختلاف في التغليف فقط"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "بشرط عرض صفحتي المتجرين لنفس الموديل بالرمزين المختلفين مع السعرين وتوثيق أن المواصفات متطابقة من بيانات المتجر دون الجزم بسبب اختلاف الكود ما لم يُذكر رسميًا."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "بشرط ماتعممش إن كل اختلاف في الرقم هو تغليف بس، وتوضح إن الـ /91 هنا كود منطقة/تغليف لنفس الموديل"
+    },
+    "grok": "missing"
+   },
    "check_urls": "https://www.carrefouregypt.com/mafegy/en/kettle-plastic/philips-kettle-hd9314-912200w-1-7l/p/64|https://www.raneen.com/en/appliances/kitchen-appliances/philips-essential-collection-1000-series-kettle-1-7l-2200w-charcoal",
-   "note": "price read live at build"
+   "note": "rejected: rewrite must meet the dissenting condition exactly, then re-vote.",
+   "voted_at": "2026-12-07T23:05:00Z"
   },
   {
    "id": "ez-008",
@@ -111,10 +216,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "تحديد جرعة الغسلة من تعليمات الشركة لكل مسحوق وحساب تكلفة الغسلة فعليًا"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "بشرط الاعتماد على عدد الغسلات والوزن والسعر المكتوبين صراحة على صفحات المتاجر لحساب سعر الغسلة وتجنب أي حسابات تقديرية غير مذكورة على العبوة."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "بشرط تحسبها بجرعة الغسلة الفعلية مش بالكيلو، وتذكر إن الجرعة بتختلف حسب درجة الاتساخ وعسر المية وحجم الغسالة"
+    },
+    "grok": "missing"
+   },
    "check_urls": "https://www.jumia.com.eg/oxi-powder-detergent-oriental-concentrated-automatic-2.5-kg-26970271.html|https://souqwafeer.com/product/oxi-automatic-powder-detergent-oriental-2-5-kg",
-   "note": "price read live at build"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls.",
+   "voted_at": "2026-12-07T23:05:00Z"
   },
   {
    "id": "ez-009",
@@ -125,10 +245,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "حذف ادعاء أن التخزين والرطوبة بياكلوا التوفير إلا بمصدر يثبت ظروف التخزين وتأثيرها"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "بشرط حساب سعر الكيلو من أسعار العبوة الكبيرة والصغيرة المعروضة لايف في المتاجر وعدم ذكر تأثير الرطوبة والتخزين كحقيقة رقمية غير مؤكدة."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "بشرط تحسبها بالكيلو على نفس النوع وتورّي اختبار التخزين والرطوبة، مش السعر بس"
+    },
+    "grok": "missing"
+   },
    "check_urls": "https://www.noon.com/egypt-ar/automatic-powder-detergent-oriental-8-1kg-9kg/N52141751A/p/|https://www.noon.com/egypt-en/detergent-powder-for-automatic-washing-machines-oriental-breeze-1-kg/N52141751A/p/",
-   "note": "price read live at build"
+   "note": "rejected: rewrite must meet the dissenting condition exactly, then re-vote.",
+   "voted_at": "2026-12-07T23:05:00Z"
   },
   {
    "id": "ez-010",
@@ -139,10 +274,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "توحيد المنتج والتركيز وحساب سعر 100 مل من السعر المقروء لايف"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "بشرط عرض أسعار وأحجام عبوتين من صفحات المتاجر وحساب سعر الـ 100 مل رياضيًا من البيانات المعروضة فقط."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "بشرط تقارن نفس البراند بحجمين مختلفين وتحسب سعر الـ100 مل على الشاشة"
+    },
+    "grok": "missing"
+   },
    "check_urls": "https://www.jumia.com.eg/fairy-ultra-concentrated-original-scent-dish-wash-liquid-620-ml-134220|https://www.noon.com/egypt-en/lemon-scent-dish-wash-liquid-2-l-equals-to-4-l/Z9EBF66EA128DE725A/p/",
-   "note": "price read live at build"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls.",
+   "voted_at": "2026-12-07T23:05:00Z"
   },
   {
    "id": "ez-011",
@@ -153,10 +303,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "إثبات اختلاف التركيز والجرعة من بيانات الشركة؛ كلمة مركز وحدها مش كفاية"
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "الفكرة تعتمد على ادعاء فرق كمية الاستخدام بين المركز والعادي وهو رقم غير مؤكد ما لم يُذكر عدد الغسلات/الاستخدامات صراحة في بيانات المنتج على صفحة المتجر."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "بشرط تقارن تكلفة الغسلة الواحدة مش سعر العبوة، وتثبّت كمية النقط/الضغطة في التجربة"
+    },
+    "grok": "missing"
+   },
    "check_urls": "https://www.amazon.eg/-/en/Fairy-Ultra-Concentrated-Original-Liquid/dp/B09VFKCY35?tag=1234560c6b-21|https://www.carrefouregypt.com/mafegy/en/auto-dishwash-gel/fairy-ultra-dishwashing-orgnl-620ml/p/71",
-   "note": "price read live at build"
+   "note": "rejected: rewrite must meet the dissenting condition exactly, then re-vote.",
+   "voted_at": "2026-12-07T23:05:00Z"
   },
   {
    "id": "ez-012",
@@ -167,10 +332,22 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "إثبات اختلاف النسختين برقم الموديل والمواصفات الرسمية، وعدم افتراض أن NC تعني نفس المزايا في كل إصدار"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "بشرط عرض صفحتي المتاجر للنسختين (R50i و R50i NC) بالأسعار والمواصفات المعلنة لكل نسخة لإثبات فرق السعر والمواصفات."
+    },
+    "meta": "unanswered",
+    "grok": "missing"
+   },
    "check_urls": "https://2b.com.eg/en/anker-soundcore-life-r50i-earphone-tws-a3949h11-black.html|https://www.jumia.com.eg/anker-r50i-true-wireless-earbuds-a3949h11-black-51424826.html",
-   "note": "price read live at build"
+   "note": "rejected: rewrite must meet the dissenting condition exactly, then re-vote.",
+   "voted_at": "2026-12-07T23:05:00Z"
   }
  ]
 }

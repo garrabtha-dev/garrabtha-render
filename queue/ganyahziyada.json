@@ -293,6 +293,71 @@
    "check_urls": "https://www.jumia.com.eg/anker-r50i-true-wireless-earbuds-a3949h11-black-51424826.html|https://2b.com.eg/en/anker-soundcore-life-r50i-earphone-tws-a3949h11-black.html",
    "note": "rejected: rewrite must meet the dissenting condition exactly, then re-vote.",
    "voted_at": "2026-12-07T23:05:00Z"
+  },
+  {
+   "id": "gz-011",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "غسالة 7 كيلو أوتوماتيك: Fresh ولا LG؟",
+   "hook": "نفس السعة، والفرق في الموتور والضمان والخدمة، وده اللي بيتحسب على المدى الطويل.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_revote",
+   "check_urls": "https://www.jumia.com.eg/fresh-smartpro-front-load-automatic-washing-machine-7-kg-capacity-1200-rpm-inverter-motor-steam-wash-diamond-drum-touch-screen-w7bldc1255pc-blds-black-135175970.html|https://www.jumia.com.eg/lg-front-load-washing-machine-7-kg-inverterwi-fi-platinum-silver-f4y2qyg6p-134184191.html",
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
+  },
+  {
+   "id": "gz-012",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "تلفزيون 43 بوصة سمارت: سامسونج ولا توشيبا؟",
+   "hook": "نفس المقاس والدقة، والفرق في النظام والريموت والضمان.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_revote",
+   "check_urls": "https://www.jumia.com.eg/samsung-43-inch-full-hd-smart-led-tv-with-built-in-receiver-black-ua43f6000fuxeg-2025-model-132969901.html|https://www.jumia.com.eg/toshiba-43-inch-smart-tv-fhd-led-built-in-receiver-43v35rp-134929108.html",
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
+  },
+  {
+   "id": "gz-013",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "سخان كهرباء: 30 لتر رقمي ولا 60 لتر؟",
+   "hook": "السعة هي القرار: عدد الأفراد وعدد الحمامات، والسعر بيتبع السعة.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_revote",
+   "check_urls": "https://2b.com.eg/en/olympic-electric-water-heater-digital-display-hero-plus-30-5412.html|https://2b.com.eg/en/tornado-electric-water-heater-digital-smart-60-liter-1800-watt-white-teee-60d1w.html",
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
+  },
+  {
+   "id": "gz-014",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "مكنسة برميل: بوش 2200 واط ولا باناسونيك؟",
+   "hook": "الاتنين بلا كيس. الفرق في قوة الشفط والفلاتر وقطع الغيار.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_revote",
+   "check_urls": "https://www.jumia.com.eg/bosch-2200-watt-bagless-vacuum-cleaner-bgs412234-42213530.html|https://www.jumia.com.eg/panasonic-mc-cl605-bagless-canister-vacuum-cleaner-max-2000w-megacyclone-jet-black-135508431.html",
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
+  },
+  {
+   "id": "gz-015",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "مكواة بخار: تيفال 2200 واط ولا مينتا 2400 واط؟",
+   "hook": "الواط مش كل حاجة: البخار المستمر وسعة الخزان هو اللي بيفرق في المكوى.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_revote",
+   "check_urls": "https://2b.com.eg/en/tefal-express-steam-iron-2200-watt-blue-boreal-fv2831e2.html|https://2b.com.eg/en/mienta-steam-iron-2400-watt-350-ml-blue-si181740a.html",
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
   }
  ]
 }

@@ -1,11 +1,10 @@
 {
   "episode": "gz2",
-  "slot": "2026-12-08T18:00:00Z",
+  "slot": "2026-12-07T18:00:00Z",
   "ids": {
-    "16x9": "PkHOu7C9c3Q",
-    "9x16": "b6Jyaz71-nw",
-    "short": "qhrz41ugBb4"
+    "16x9": "T7Xwo1vppic",
+    "9x16": "QweniYLI8H0",
+    "short": "XyHAa4i8rcs"
   },
-  "published_at": null,
-  "hold": "vote round 2026-12-07 13:07 Cairo: one tool held. Slot moved forward so nothing flips until main decides."
+  "published_at": null
 }

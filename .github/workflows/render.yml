@@ -7,6 +7,10 @@ on:
         description: "Episode package folder under episodes/ (e.g. ep2)"
         required: true
         default: "demo"
+      correlation:
+        description: "Optional caller id, copied into the upload manifest so a chain can prove the ids belong to its own dispatch."
+        required: false
+        default: ""
       audio_run:
         description: "Run id of an audio.yml run whose artifact already holds this episode's clips. Set = this render does not call edge-tts at all."
         required: false
@@ -382,6 +386,38 @@ jobs:
             if [ -n "$shape" ]; then echo "$shape $id" >> /tmp/staged_ids.txt; fi
           done
           echo "long_id=$long_id" >> "$GITHUB_OUTPUT"
+
+      - name: Write the upload manifest
+        # The chain that dispatched this run reads these ids from an artifact named
+        # after nothing but the run itself, so it can never pick up a video that
+        # some other run uploaded at the same moment.
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.upload == 'true' }}
+        run: |
+          set -euo pipefail
+          python3 - "${{ steps.slug.outputs.name }}" "${{ steps.channel.outputs.id }}" \
+                    "${{ github.event.inputs.correlation }}" "${{ github.run_id }}" <<'PY'
+          import json, sys, pathlib
+          ep, ch, corr, run = sys.argv[1:5]
+          ids = []
+          p = pathlib.Path("/tmp/staged_ids.txt")
+          if p.exists():
+              for line in p.read_text().splitlines():
+                  parts = line.split()
+                  if len(parts) == 2:
+                      ids.append({"shape": parts[0], "id": parts[1]})
+          pathlib.Path("manifest.json").write_text(json.dumps(
+              {"episode": ep, "channel": ch, "correlation": corr, "run_id": run,
+               "ids": ids}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+          print(pathlib.Path("manifest.json").read_text())
+          PY
+
+      - name: Attach the manifest to this run
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.upload == 'true' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: upload-manifest
+          path: manifest.json
+          retention-days: 7
 
       - name: Record the ids so the slot can flip them
         # Only when the run was told to stage. A plain private upload (a re-upload,

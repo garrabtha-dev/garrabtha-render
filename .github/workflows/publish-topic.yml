@@ -66,36 +66,34 @@ jobs:
           python3 tools/check_sources.py --episode "$TOPIC" --fetch
           python3 tools/check_distinct.py --channel "$CH" --date "$(TZ=Africa/Cairo date +%F)"
 
-      - name: Synthesize the narration
-        env:
-          TOPIC: ${{ github.event.inputs.topic }}
-        run: python3 tools/make_audio.py --episode "$TOPIC"
-
-      - name: Render
-        env:
-          TOPIC: ${{ github.event.inputs.topic }}
-        run: |
-          set -euo pipefail
-          python3 tools/build_cards.py --episode "$TOPIC" || true
-          python3 tools/compile.py --episode "$TOPIC"
-          ls -la "episodes/$TOPIC" | head
-
-      - name: Dispatch the render with the audio job's clips
+      # The render is not repeated here: render.yml owns cards, audio and compile,
+      # and doing it twice would double the minutes and the ways it can disagree
+      # with itself. This job builds, gates, dispatches, and then only trusts the
+      # manifest that the run it dispatched produced.
+      - name: Dispatch the render, bound to this run
         id: render
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TOPIC: ${{ github.event.inputs.topic }}
+          CH: ${{ github.event.inputs.channel }}
         run: |
           set -euo pipefail
-          gh workflow run render.yml --repo "$GITHUB_REPOSITORY" \
-            -f episode="$TOPIC" -f upload=true -f privacy=private -f upload_only=short
-          sleep 8
-          id=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow render.yml --limit 1 \
-               --json databaseId -q '.[0].databaseId')
-          echo "render run $id"
+          # return_run_details gives us the id of the run this dispatch created.
+          # Picking "the newest render run" instead is what would let a parallel
+          # lane, or a hand upload, get flipped under this episode's name.
+          out=$(gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/render.yml/dispatches" \
+            --input - <<JSON
+          {"ref": "${{ github.ref_name }}", "return_run_details": true,
+           "inputs": {"episode": "$TOPIC", "upload": "true", "privacy": "private",
+                      "upload_only": "short", "correlation": "${{ github.run_id }}"}}
+          JSON
+          )
+          id=$(printf '%s' "$out" | jq -r '.workflow_run_id')
+          [ "$id" != "null" ] && [ -n "$id" ] || { echo "::error::dispatch gave no run id: $out"; exit 1; }
+          echo "render run $id for $TOPIC"
           echo "id=$id" >> "$GITHUB_OUTPUT"
 
-      - name: Wait for the render
+      - name: Wait for that run
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           RUN: ${{ steps.render.outputs.id }}
@@ -105,26 +103,56 @@ jobs:
             st=$(gh run view "$RUN" --repo "$GITHUB_REPOSITORY" --json status,conclusion \
                  -q '"\(.status) \(.conclusion)"')
             case "$st" in
-              completed\ success) echo "render ok"; exit 0 ;;
-              completed*) echo "::error::render finished as: $st"; exit 1 ;;
+              completed\ success) echo "render $RUN ok"; exit 0 ;;
+              completed*) echo "::error::render $RUN finished as: $st"; exit 1 ;;
             esac
             sleep 15
           done
-          echo "::error::render did not finish within 15 minutes"; exit 1
+          echo "::error::render $RUN did not finish within 15 minutes"; exit 1
 
-      - name: Flip public, then comment
+      - name: Read the manifest that run produced
+        id: manifest
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN: ${{ steps.render.outputs.id }}
+          TOPIC: ${{ github.event.inputs.topic }}
+          CH: ${{ github.event.inputs.channel }}
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/m && mkdir -p /tmp/m
+          gh run download "$RUN" --repo "$GITHUB_REPOSITORY" -n upload-manifest -D /tmp/m
+          cat /tmp/m/manifest.json
+          # refuse anything that is not this dispatch's own upload
+          jq -e --arg ep "$TOPIC" --arg ch "$CH" --arg corr "${{ github.run_id }}" \
+             '.episode == $ep and .channel == $ch and .correlation == $corr and (.ids | length) > 0' \
+             /tmp/m/manifest.json > /dev/null \
+            || { echo "::error::the manifest does not match this dispatch (episode/channel/correlation) - refusing to flip anything"; exit 1; }
+          ids=$(jq -r '[.ids[].id] | join(",")' /tmp/m/manifest.json)
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"
+
+      - name: Flip public with the channel's own credential, then comment
         env:
           TOPIC: ${{ github.event.inputs.topic }}
           PRIVACY: ${{ github.event.inputs.privacy }}
           CH: ${{ github.event.inputs.channel }}
+          IDS: ${{ steps.manifest.outputs.ids }}
           AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
           AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
           AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GZ_CLIENT_ID: ${{ secrets.GZ_CLIENT_ID }}
+          GZ_CLIENT_SECRET: ${{ secrets.GZ_CLIENT_SECRET }}
+          GZ_REFRESH_TOKEN: ${{ secrets.GZ_REFRESH_TOKEN }}
         run: |
           set -euo pipefail
-          # the id comes from the channel's own uploads playlist: no id is typed
-          # by hand and no guess is made about what the render produced
-          ids=$(python3 tools/latest_upload.py --prefix AW_ --limit 1 | cut -f1)
-          echo "new upload: $ids"
-          python3 tools/flip_public.py --prefix AW_ --ids "$ids" \
+          # the credential follows the channel, never a default
+          prefix=$(python3 -c "import json;print(json.load(open('channels/$CH.json')).get('upload',{}).get('secret_prefix',''))")
+          [ -n "$prefix" ] || { echo "::error::channels/$CH.json names no secret_prefix"; exit 1; }
+          cid="${prefix}CLIENT_ID"; csec="${prefix}CLIENT_SECRET"; cref="${prefix}REFRESH_TOKEN"
+          [ -n "${!cid:-}" ] && [ -n "${!cref:-}" ] || { echo "::error::no credentials for prefix $prefix"; exit 1; }
+          export AW_CLIENT_ID="${!cid}" AW_CLIENT_SECRET="${!csec}" AW_REFRESH_TOKEN="${!cref}"
+          echo "channel $CH uses prefix $prefix"
+          python3 tools/flip_public.py --prefix AW_ --ids "$IDS" \
             --privacy "$PRIVACY" --episode "$TOPIC"

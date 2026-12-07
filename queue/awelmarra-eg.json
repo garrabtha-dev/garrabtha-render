@@ -1536,7 +1536,62 @@
    "channel": "awelmarra-eg",
    "title": "ليه القمح بيتزرع في الشتاء في مصر؟",
    "hook": "المناخ المصري بيسمح بدورة شتوية للقمح، والحصاد في الربيع.",
-   "script": null,
+   "script": {
+    "label": "حقائق — مش رأي",
+    "footnote": "المصدر: USDA FAS, Grain and Feed Update, Cairo — read 2026-12-07",
+    "clips": [
+     {
+      "line": "القمح في مصر بيتزرع في الشتا، مش في الصيف.",
+      "headline": "محصول شتوي",
+      "bullets": [
+       "بيتزرع في الشتا",
+       "والحصاد في الربيع"
+      ]
+     },
+     {
+      "line": "الزرع بيبدأ في نوفمبر، والحصاد في أبريل.",
+      "headline": "من نوفمبر لأبريل",
+      "bullets": [
+       "الزرع في نوفمبر",
+       "والحصاد في أبريل"
+      ]
+     },
+     {
+      "line": "يعني القمح بيعدّي الشتا في الأرض، والحصاد بيحصل قبل حر الصيف.",
+      "headline": "الحصاد قبل الحر",
+      "bullets": [
+       "الشتا في الأرض",
+       "والحصاد قبل الحر"
+      ]
+     },
+     {
+      "line": "وعشان كده القمح أكبر محصول في موسم الشتا المصري.",
+      "headline": "أكبر محصول شتوي",
+      "bullets": [
+       "أكبر مساحة شتوية",
+       "وبيتزرع في كل المحافظات"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02"
+    ],
+    "title": "ليه القمح بيتزرع في الشتاء في مصر؟",
+    "description": "القمح في مصر محصول شتوي: بيتزرع في نوفمبر وبحصده الفلاحين في أبريل، قبل حر الصيف، وعشان كده هو أكبر محصول في الموسم الشتوي. المصدر: USDA FAS, Grain and Feed Update, Cairo.",
+    "tags": [
+     "مصر",
+     "القمح",
+     "الزراعة",
+     "حقائق"
+    ],
+    "source": {
+     "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Update_Cairo_Egypt_EG2025-0024.pdf",
+     "read_at": "2026-12-07",
+     "quote": "In Egypt, wheat is typically planted in November and harvested in April"
+    }
+   },
    "cards": null,
    "package": null,
    "status": "approved",

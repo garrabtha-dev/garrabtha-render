@@ -8,6 +8,11 @@
   },
   {
    "channel": "ezaytekhtar",
+   "episode": "ep14",
+   "slot": "2026-12-07T14:00:00Z"
+  },
+  {
+   "channel": "ezaytekhtar",
    "episode": "ep3",
    "slot": "2026-12-09T14:00:00Z",
    "owner": "other-agent",

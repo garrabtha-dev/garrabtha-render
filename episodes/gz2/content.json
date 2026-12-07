@@ -1,0 +1,166 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/amazon620_{shape}.png",
+   "cards/carrefour620_{shape}.png",
+   "cards/jumia620_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/noon2l_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   {
+    "title": "سعر 100 مل — نفس عبوة 620 مل",
+    "unit": "جنيه لكل 100 مل",
+    "footer": "الأسعار يوم 7 ديسمبر 2026، الصبح — لحظة قراءة، وبتتغير",
+    "floor": 0,
+    "series": [
+     {
+      "label": "أمازون",
+      "value": 15,
+      "tone": "good"
+     },
+     {
+      "label": "كارفور",
+      "value": 21
+     },
+     {
+      "label": "جوميا",
+      "value": 28,
+      "tone": "bad"
+     }
+    ]
+   },
+   null,
+   null,
+   null,
+   {
+    "title": "نفس العبوة، متجرين",
+    "unit": "جنيه لكل 100 مل",
+    "footer": "الأسعار يوم 7 ديسمبر 2026، الصبح — لحظة قراءة، وبتتغير",
+    "floor": 0,
+    "series": [
+     {
+      "label": "أمازون",
+      "value": 15,
+      "tone": "good"
+     },
+     {
+      "label": "جوميا",
+      "value": 28,
+      "tone": "bad"
+     }
+    ]
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "من 15 لـ28 جنيه",
+    "bullets": [
+     "نفس المنتج",
+     "نفس اليوم"
+    ],
+    "image": "img/fairy.jpg"
+   },
+   {
+    "headline": "فيري ألترا",
+    "bullets": [
+     "من 620 مل لـ2 لتر",
+     "سائل غسيل أطباق"
+    ],
+    "image": "img/fairy.jpg"
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   {
+    "headline": "الكبير أرخص",
+    "bullets": [
+     "الفرق جنيه واحد بس"
+    ],
+    "image": null
+   },
+   {
+    "headline": "كارفور 2 لتر",
+    "bullets": [
+     "الصفحة كاتبة غير متوفر"
+    ],
+    "image": null
+   },
+   {
+    "headline": "لمين؟",
+    "bullets": [
+     "بيت بيغسل كل يوم",
+     "العبوة الكبيرة أوفر"
+    ],
+    "image": "img/fairy.jpg"
+   },
+   {
+    "headline": "مش لمين؟",
+    "bullets": [
+     "مساحة صغيرة",
+     "بيغسل قليل في الشهر"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الخلاصة",
+    "bullets": [
+     "الصغيرة أسعارها بتختلف",
+     "الكبيرة أرخص لكل 100 مل"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مراجعة أسعار",
+    "bullets": [
+     "مش تجربة عملية",
+     "مجربتهاش"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "جنيه زيادة",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام المتاجر لحظة القراءة، والأسعار بتتغير"
+ }
+}

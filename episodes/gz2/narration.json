@@ -1,0 +1,38 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "ml_unit": 100,
+  "size_small_ml": 620,
+  "size_big_l": 2,
+  "gap620": {
+   "expr": "listing.jumia620.per_100ml - listing.amazon620.per_100ml"
+  },
+  "big_vs_small": {
+   "expr": "listing.amazon620.per_100ml - listing.noon2l.per_100ml"
+  }
+ },
+ "lines": {
+  "00": "نفس عبوة فيري، ونفس الـ{fact.ml_unit} مل، ومن {listing.amazon620.per_100ml} جنيه لحد {listing.jumia620.per_100ml} جنيه.",
+  "01": "فيري ألترا، سائل غسيل أطباق، بأحجام من {fact.size_small_ml} مل لحد {fact.size_big_l} لتر.",
+  "02": "كل الأرقام الجاية سعر {fact.ml_unit} مل، مقرب لأقرب جنيه. السعر الكامل والعبوة على الكارت.",
+  "03": "أمازون، عبوة {fact.size_small_ml} مل: {listing.amazon620.per_100ml} جنيه لكل {fact.ml_unit} مل، وكانت {listing.amazon620.was}.",
+  "04": "كارفور، نفس العبوة: {listing.carrefour620.per_100ml} جنيه لكل {fact.ml_unit} مل.",
+  "05": "جوميا، نفس العبوة: {listing.jumia620.per_100ml} جنيه لكل {fact.ml_unit} مل، وكانت {listing.jumia620.was}.",
+  "06": "نفس العبوة بالظبط، والفرق {fact.gap620} جنيه في الـ{fact.ml_unit} مل.",
+  "07": "نون، عبوة {fact.size_big_l} لتر: {listing.noon2l.per_100ml} جنيه لكل {fact.ml_unit} مل، والصفحة نفسها كاتبة السعر ده.",
+  "08": "والكبير أرخص، بس الفرق {fact.big_vs_small} جنيه بس في الـ{fact.ml_unit} مل.",
+  "09": "وكارفور عنده عبوة {fact.size_big_l} لتر كمان، بس الصفحة كاتبة غير متوفر.",
+  "10": "لمين: بيت بيغسل أطباق كل يوم، والعبوة الكبيرة أوفر.",
+  "11": "ومش لمين: حد عنده مساحة صغيرة، أو بيغسل قليل في الشهر.",
+  "12": "الخلاصة: العبوة الصغيرة بتختلف عليها الأسعار، والكبيرة أرخص لكل {fact.ml_unit} مل.",
+  "13": "مراجعة أسعار، مش تجربة عملية. مجربتهاش."
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "read_at": "2026-12-07T07:40:00+02:00",
+ "footer": "الأسعار يوم 7 ديسمبر 2026، الصبح — لحظة قراءة، وبتتغير",
+ "hero": "img/fairy.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {},
+ "charts": {
+  "02": "chart_per100",
+  "06": "chart_two"
+ },
+ "line_cards": {
+  "03": "amazon620",
+  "04": "carrefour620",
+  "05": "jumia620",
+  "07": "noon2l"
+ },
+ "cards": [
+  {
+   "id": "amazon620",
+   "img": "img/fairy.jpg",
+   "store": "Amazon.eg",
+   "price": 92.96,
+   "was": 121,
+   "host": "amazon.eg",
+   "name": "620 مل",
+   "per_100ml": 15,
+   "url": "https://www.amazon.eg/-/en/Fairy-Ultra-Concentrated-Original-Liquid/dp/B09VFKCY35",
+   "note": "خصم 23% من 121 جنيه، والصفحة كاتبة متوفر."
+  },
+  {
+   "id": "carrefour620",
+   "img": "img/fairy.jpg",
+   "store": "Carrefour",
+   "price": 127.99,
+   "host": "carrefouregypt.com",
+   "name": "620 مل",
+   "per_100ml": 21,
+   "url": "https://www.carrefouregypt.com/mafegy/en/auto-dishwash-gel/fairy-ultra-dishwashing-orgnl-620m/p/577813",
+   "note": "نفس عبوة 620 مل، وسعر أعلى من أمازون."
+  },
+  {
+   "id": "jumia620",
+   "img": "img/fairy.jpg",
+   "store": "Jumia",
+   "price": 175.0,
+   "was": 250,
+   "host": "jumia.com.eg",
+   "name": "620 مل",
+   "per_100ml": 28,
+   "url": "https://www.jumia.com.eg/fairy-ultra-concentrated-original-scent-dish-wash-liquid-620-ml-134220222.html",
+   "note": "خصم 30% من 250 جنيه، وأغلى سعر لكل 100 مل في القايمة."
+  },
+  {
+   "id": "noon2l",
+   "img": "img/fairy.jpg",
+   "store": "Noon",
+   "price": 279.1,
+   "host": "noon.com",
+   "name": "2 لتر",
+   "per_100ml": 14,
+   "url": "https://www.noon.com/egypt-en/lemon-scent-dish-wash-liquid-2-l-equals-to-4-l/Z9EBF66EA128DE725A33BZ/p/",
+   "note": "الصفحة نفسها كاتبة 13.96 جنيه لكل 100 مل، وفيه 5 عبوات بس."
+  }
+ ]
+}

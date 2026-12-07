@@ -1,0 +1,217 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/wazen_{shape}.png",
+   "cards/amazon_{shape}.png",
+   "cards/jumia1_{shape}.png",
+   "cards/carrefour_{shape}.png",
+   "cards/raneen_{shape}.png",
+   "cards/jumia2_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   {
+    "title": "خمس عروض متوفرة — نفس الموديل",
+    "unit": "السعر بالجنيه المصري",
+    "footer": "الأسعار يوم 7 ديسمبر 2026، الصبح — لحظة قراءة، وبتتغير",
+    "floor": 1400,
+    "series": [
+     {
+      "label": "وازن",
+      "value": 1530,
+      "tone": "good"
+     },
+     {
+      "label": "أمازون",
+      "value": 1795
+     },
+     {
+      "label": "جوميا",
+      "value": 1899
+     },
+     {
+      "label": "كارفور",
+      "value": 1999
+     },
+     {
+      "label": "جوميا تاني",
+      "value": 2999,
+      "tone": "bad"
+     }
+    ]
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   {
+    "title": "أرخص عرض وأغلى عرض، نفس اليوم",
+    "unit": "السعر بالجنيه المصري",
+    "footer": "الأسعار يوم 7 ديسمبر 2026، الصبح — لحظة قراءة، وبتتغير",
+    "floor": 1400,
+    "series": [
+     {
+      "label": "أرخص عرض",
+      "value": 1530,
+      "tone": "good"
+     },
+     {
+      "label": "أغلى عرض",
+      "value": 2999,
+      "tone": "bad"
+     }
+    ]
+   },
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس الغلاية، فرق 1,469 جنيه",
+    "bullets": [
+     "أرخص عرض 1,530",
+     "أغلى عرض 2,999",
+     "نفس اليوم، نفس الموديل"
+    ],
+    "image": "img/kettle.jpg"
+   },
+   {
+    "headline": "فيليبس 1000 سيريز",
+    "bullets": [
+     "غلاية كهربا للبيت",
+     "موديل من سلسلة 1000"
+    ],
+    "image": "img/kettle.jpg"
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   {
+    "headline": "نسخة تانية على نون",
+    "bullets": [
+     "موديل مختلف عن اللي فوق",
+     "واحدة بس متبقية"
+    ],
+    "image": null
+   },
+   {
+    "headline": "السعة 1700 مللي",
+    "bullets": [
+     "القدرة 2200 وات"
+    ],
+    "image": null
+   },
+   {
+    "headline": "ستانلس ستيل",
+    "bullets": [
+     "عنصر تسخين مسطح"
+    ],
+    "image": null
+   },
+   {
+    "headline": "قاعدة 360 درجة",
+    "bullets": [
+     "إيقاف أوتوماتيك لما تغلي",
+     "قاعدة بتلف 360 درجة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الضمان سنتين",
+    "bullets": [
+     "أمازون",
+     "وازن",
+     "جوميا"
+    ],
+    "image": null
+   },
+   null,
+   {
+    "headline": "لمين؟",
+    "bullets": [
+     "شاي وقهوة كل يوم",
+     "ماركة بضمان وصيانة"
+    ],
+    "image": "img/kettle.jpg"
+   },
+   {
+    "headline": "مش لمين؟",
+    "bullets": [
+     "عايز يظبط درجة حرارة",
+     "التحكم مش مكتوب على أي صفحة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الخلاصة",
+    "bullets": [
+     "نفس الموديل، خمس عروض",
+     "الفرق 1,469 جنيه"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مراجعة مواصفات وأسعار",
+    "bullets": [
+     "مش تجربة عملية",
+     "مجربتهاش"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "إزاي تختار",
+  "spec_label": "مراجعة مواصفات - مش تجربة عملية",
+  "spec_footnote": "دي أرقام صفحات المتاجر، مش قياسي"
+ }
+}

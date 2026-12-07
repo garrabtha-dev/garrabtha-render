@@ -1,0 +1,50 @@
+{
+ "note": "المرجع النهائي هو الصوت المسجل. الملف ده هو النص اللي الصوت بيتولد منه.",
+ "voice": "Achird",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-ShakirNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "model": {
+   "spell": "HD9314/91"
+  },
+  "model90": {
+   "spell": "HD9314/90"
+  },
+  "series": 1000,
+  "capacity_ml": 1700,
+  "watt": 2200,
+  "base_deg": 360,
+  "warranty": 2,
+  "stores": 5,
+  "noon90": 2599,
+  "spread": {
+   "expr": "listing.jumia2.price - listing.wazen.price"
+  }
+ },
+ "lines": {
+  "00": "نفس الغلاية، ونفس الموديل، ونفس اليوم: أرخص عرض قريته {listing.wazen.price} جنيه، وأغلى عرض {listing.jumia2.price}. الفرق {fact.spread} جنيه.",
+  "01": "فيليبس {fact.series} سيريز، موديل {fact.model}. غلاية كهربا للبيت.",
+  "02": "{fact.stores} عروض متوفرة قريتها النهاردة: وازن {listing.wazen.price}، وأمازون {listing.amazon.price}، وجوميا {listing.jumia1.price}، وكارفور {listing.carrefour.price}، وجوميا تاني {listing.jumia2.price}.",
+  "03": "وازن أرخصهم: {listing.wazen.price} جنيه، والموديل مكتوب على الصفحة، وضمان وطني.",
+  "04": "أمازون: {listing.amazon.price} جنيه، والبائع More.offers والتوصيل من أمازون نفسها.",
+  "05": "جوميا: {listing.jumia1.price} جنيه، وكان {listing.jumia1.was}، ومكتوب ضمان سنتين.",
+  "06": "كارفور: {listing.carrefour.price} جنيه.",
+  "07": "رنين كاتب {listing.raneen.price} جنيه، وكان {listing.raneen.was}، بس الصفحة كاتبة غير متوفر.",
+  "08": "وأغلى عرض على جوميا: {listing.jumia2.price} جنيه، وكان {listing.jumia2.was}.",
+  "09": "ونون عنده نسخة تانية، موديل {fact.model90}، بـ{fact.noon90} جنيه، وكاتب إن فيه واحدة بس.",
+  "10": "السعة {fact.capacity_ml} مللي، والقدرة {fact.watt} وات.",
+  "11": "الجسم ستانلس ستيل، وعنصر التسخين مسطح.",
+  "12": "إيقاف أوتوماتيك لما المية تغلي، وقاعدة بتلف {fact.base_deg} درجة.",
+  "13": "الضمان {fact.warranty} سنة، مكتوب على أمازون ووازن وجوميا.",
+  "14": "الحساب بتاعي، مش مكتوب على أي صفحة: {listing.jumia2.price} ناقص {listing.wazen.price} يساوي {fact.spread} جنيه.",
+  "15": "لمين: حد بيشرب شاي وقهوة كل يوم، وعايز ماركة ليها ضمان وصيانة في مصر.",
+  "16": "ومش لمين: حد عايز يظبط درجة حرارة معينة، والتحكم ده مش مكتوب على أي صفحة قريتها.",
+  "17": "الخلاصة: نفس الموديل، {fact.stores} عروض متوفرة، والفرق {fact.spread} جنيه.",
+  "18": "مراجعة مواصفات وأسعار، مش تجربة عملية. مجربتهاش."
+ }
+}

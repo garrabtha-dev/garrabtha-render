@@ -1,0 +1,81 @@
+{
+ "read_at": "2026-12-07T07:35:00+02:00",
+ "footer": "الأسعار يوم 7 ديسمبر 2026، الصبح — لحظة قراءة، وبتتغير",
+ "hero": "img/kettle.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "03": "wazen",
+  "04": "amazon",
+  "05": "jumia1",
+  "06": "carrefour",
+  "07": "raneen",
+  "08": "jumia2"
+ },
+ "charts": {
+  "02": "chart_stores",
+  "14": "chart_spread"
+ },
+ "cards": [
+  {
+   "id": "wazen",
+   "img": "img/kettle.jpg",
+   "store": "Wazen",
+   "price": 1530,
+   "host": "wazen.eg",
+   "url": "https://wazen.eg/product/philips-kettle-2200-w-electric-1-7-l-grey",
+   "note": "الموديل مكتوب HD9314/91، وضمان وطني سنتين، والصفحة كاتبة متوفر."
+  },
+  {
+   "id": "amazon",
+   "img": "img/kettle.jpg",
+   "store": "Amazon.eg",
+   "price": 1795,
+   "host": "amazon.eg",
+   "url": "https://www.amazon.eg/-/en/Philips-Essential-Collection-Kettle-Charcoal/dp/B0DDCDYW45",
+   "note": "البائع More.offers والتوصيل من أمازون، والصفحة كاتبة ضمان سنتين من الشركة."
+  },
+  {
+   "id": "jumia1",
+   "img": "img/kettle.jpg",
+   "store": "Jumia",
+   "price": 1899,
+   "was": 2200,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/philips-essential-collection-1000-series-kettle-1.7-l-2200-w-charcoal-grey-hd931491-2-years-warranty-from-i2-135267959.html",
+   "note": "كاتب ضمان سنتين من I2، وخصم 14% من 2,200."
+  },
+  {
+   "id": "carrefour",
+   "img": "img/kettle.jpg",
+   "store": "Carrefour",
+   "price": 1999,
+   "host": "carrefouregypt.com",
+   "url": "https://www.carrefouregypt.com/mafegy/en/kettle-plastic/philips-kettle-hd9314-912200w-1-7l/p/643384",
+   "note": "الصفحة كاتبة إيقاف أوتوماتيك وقاعدة بتلف 360 درجة."
+  },
+  {
+   "id": "raneen",
+   "img": "img/kettle.jpg",
+   "store": "Raneen",
+   "price": 2019,
+   "was": 3019,
+   "host": "raneen.com",
+   "url": "https://www.raneen.com/en/appliances/kitchen-appliances/philips-essential-collection-1000-series-kettle-1-7-l-2200-w-charcoal-grey-hd9314-91",
+   "note": "الصفحة كاتبة غير متوفر."
+  },
+  {
+   "id": "jumia2",
+   "img": "img/kettle.jpg",
+   "store": "Jumia",
+   "price": 2999,
+   "was": 3999,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/philips-hd931491-essential-collection-1000-series-kettle-1.7-l-2200-watt-charcoal-grey-134681460.html",
+   "note": "أغلى عرض قريته على نفس الموديل، وخصم 25% من 3,999."
+  }
+ ]
+}

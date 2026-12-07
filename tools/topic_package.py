@@ -1,0 +1,224 @@
+#!/usr/bin/env python3
+"""Turn an approved queue topic into a renderable episode package.
+
+The fact channels (أول مرة أعرف, سكينة) have no listings.json and no prices, so
+tools/build_cards.py - which draws retailer cards from listings.json - cannot
+build them. This is the other half: a package whose cards are text, drawn with
+the same primitives and palette as every other card in the repo (textcard.py),
+never a new look.
+
+It writes, under episodes/<slug>/:
+
+  narration.json    one line per clip id, edge-tts voice as every other package
+  lines_cards.json  headline + bullets per clip id, the channel's badge and label
+  cards/<id>_<shape>.png  the same card in 16x9 and 9x16
+  short.json        the clip ids the Short is cut from, in order
+  youtube.json      16x9, 9x16 and short metadata, no AI line anywhere
+  content.json      the slot list tools/compile.py turns into episode.json
+
+Nothing here invents a fact. Every line comes from the topic's own script block
+in queue/<channel>.json, which the three-tool vote approved; a topic with no
+script is refused rather than filled in.
+
+Usage:
+  python3 tools/topic_package.py --channel awelmarra-eg --topic aw-002
+"""
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+FONT = ROOT / "fonts" / "Cairo-ExtraBold.ttf"
+SHAPES = {"16x9": (1920, 1080), "9x16": (1080, 1920)}
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import textcard  # noqa: E402
+
+
+
+def fact_card(out_path, size, font_path, headline, bullets, badge, label, footnote=""):
+    """A text card for a fact line: headline, then up to three bullets, wrapped.
+
+    The same palette, chip, badge and footnote as every other card in the repo.
+    Bullets are wrapped to the frame width and the type size steps down until
+    the block fits, so a long line can never spill over the tile edge.
+    """
+    from PIL import Image, ImageDraw, ImageFont
+    W, H = size
+    DIR = {"direction": "rtl"} if textcard.HAVE_RAQM else {}
+    BG, WHITE, MUTED = (15, 23, 42), (255, 255, 255), (203, 213, 225)
+    GREEN, SLATE = (34, 197, 94), (148, 163, 184)
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img, "RGBA")
+    pad = int(W * 0.065)
+    d.rectangle([0, 0, W, int(H * 0.012)], fill=GREEN)
+
+    f_label = ImageFont.truetype(str(font_path), max(15, int(W * 0.029)))
+    f_badge = ImageFont.truetype(str(font_path), max(18, int(W * 0.036)))
+    f_foot = ImageFont.truetype(str(font_path), max(14, int(W * 0.024)))
+
+    lab = textcard.shape(str(label))
+    lb = d.textbbox((0, 0), lab, font=f_label)
+    lw, lh = lb[2] - lb[0], lb[3] - lb[1]
+    cpx, cpy = int(f_label.size * 0.55), int(f_label.size * 0.40)
+    d.rounded_rectangle([pad, pad, pad + lw + 2 * cpx, pad + lh + 2 * cpy],
+                        radius=int((lh + 2 * cpy) * 0.30), fill=GREEN)
+    d.text((pad + cpx - lb[0], pad + cpy - lb[1]), lab, font=f_label, fill=(4, 33, 15), **DIR)
+    d.text((W - pad, pad), textcard.shape(str(badge)), font=f_badge, fill=GREEN, anchor="ra", **DIR)
+
+    max_w = W - 2 * pad
+    head_size = int(W * 0.075)
+    while head_size > int(W * 0.030):
+        f_head = ImageFont.truetype(str(font_path), head_size)
+        head_lines = textcard.wrap(d, str(headline), f_head, max_w, direction=DIR.get("direction"))
+        if len(head_lines) <= 3:
+            break
+        head_size -= max(2, int(W * 0.004))
+    f_head = ImageFont.truetype(str(font_path), head_size)
+    head_lines = textcard.wrap(d, str(headline), f_head, max_w, direction=DIR.get("direction"))
+    y = int(H * 0.11)
+    for ln in head_lines:
+        d.text((W - pad, y), textcard.shape(ln), font=f_head, fill=WHITE, anchor="ra", **DIR)
+        y += int(f_head.size * 1.28)
+    y += int(H * 0.02)
+
+    bottom = int(H * 0.86)
+    bl = [str(b) for b in bullets if str(b).strip()][:3]
+    if bl:
+        avail = bottom - y
+        size_b = int(W * 0.052)
+        while size_b > int(W * 0.026):
+            f_b = ImageFont.truetype(str(font_path), size_b)
+            wrapped = [textcard.wrap(d, b, f_b, max_w - int(W * 0.05), direction=DIR.get("direction")) for b in bl]
+            need = sum(len(w) * int(f_b.size * 1.35) for w in wrapped) + (len(bl) - 1) * int(f_b.size * 0.8)
+            if need <= avail:
+                break
+            size_b -= max(2, int(W * 0.004))
+        f_b = ImageFont.truetype(str(font_path), size_b)
+        # centre the block in the space under the headline so the frame is not
+        # half empty: the block is measured first, then placed
+        pre = [textcard.wrap(d, b, f_b, max_w - int(W * 0.05), direction=DIR.get("direction")) for b in bl]
+        total = sum(len(w) * int(f_b.size * 1.35) + int(f_b.size * 0.7) for w in pre) + (len(bl) - 1) * int(f_b.size * 0.45)
+        if bottom - y > total:
+            y = y + int((bottom - y - total) * 0.35)
+        for b in bl:
+            lines_b = textcard.wrap(d, b, f_b, max_w - int(W * 0.05), direction=DIR.get("direction"))
+            block_h = len(lines_b) * int(f_b.size * 1.35)
+            d.rounded_rectangle([pad, y, W - pad, y + block_h + int(f_b.size * 0.7)],
+                                radius=int(W * 0.030), fill=(26, 34, 51))
+            d.rounded_rectangle([W - pad - int(W * 0.012), y + int(block_h * 0.15),
+                                 W - pad, y + block_h + int(f_b.size * 0.55)],
+                                radius=int(W * 0.006), fill=SLATE)
+            ty = y + int(f_b.size * 0.32)
+            for ln in lines_b:
+                d.text((W - pad - int(W * 0.045), ty), textcard.shape(ln), font=f_b, fill=WHITE, anchor="ra", **DIR)
+                ty += int(f_b.size * 1.35)
+            y = ty + int(f_b.size * 0.45)
+
+    if footnote:
+        d.text((W - pad, int(H * 0.93)), textcard.shape(str(footnote)), font=f_foot, fill=MUTED, anchor="ra", **DIR)
+    img.save(out_path)
+    return out_path
+
+
+def slug(topic):
+    """A stable folder name from the topic id: aw-002 -> aw-002."""
+    return re.sub(r"[^a-z0-9\-]+", "-", str(topic["id"]).lower()).strip("-")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--channel", required=True)
+    ap.add_argument("--topic", required=True)
+    ap.add_argument("--limit-clips", type=int, default=0,
+                    help="keep only the first N clips (a Short needs 4-6, not a full episode)")
+    args = ap.parse_args()
+
+    qpath = ROOT / "queue" / ("%s.json" % args.channel)
+    queue = json.loads(qpath.read_text(encoding="utf-8"))
+    topic = next((t for t in queue["topics"] if t["id"] == args.topic), None)
+    if topic is None:
+        raise SystemExit("topic %s is not in %s" % (args.topic, qpath))
+
+    if topic.get("status") != "approved":
+        raise SystemExit("topic %s is %r, not approved: it does not publish" % (topic["id"], topic.get("status")))
+
+    script = topic.get("script")
+    if not script:
+        raise SystemExit("topic %s has no script block; refusing to invent one" % topic["id"])
+    clips = script.get("clips") or []
+    if len(clips) < 3:
+        raise SystemExit("topic %s has %d clips; a Short needs at least 3" % (topic["id"], len(clips)))
+    if args.limit_clips:
+        clips = clips[: args.limit_clips]
+
+    cfg = json.loads((ROOT / "channels" / ("%s.json" % args.channel)).read_text(encoding="utf-8"))
+    badge = cfg.get("name") or args.channel
+    label = script.get("label") or "حقائق — مش رأي"
+    footnote = script.get("footnote") or ""
+
+    ep = ROOT / "episodes" / slug(topic)
+    (ep / "cards").mkdir(parents=True, exist_ok=True)
+
+    lines, cards, content = {}, {}, []
+    for i, clip in enumerate(clips):
+        cid = "%02d" % i
+        lines[cid] = clip["line"]
+        cards[cid] = {"headline": clip.get("headline") or clip["line"][:60],
+                      "bullets": clip.get("bullets") or []}
+        for shape, size in SHAPES.items():
+            out = ep / "cards" / ("%s_%s.png" % (cid, shape))
+            fact_card(
+                out, size=size, font_path=FONT,
+                headline=cards[cid]["headline"],
+                bullets=cards[cid]["bullets"],
+                badge=badge, label=label, footnote=footnote,
+            )
+        content.append({"id": cid, "audio": "audio/%s.m4a" % cid,
+                        "cards": {"16x9": "cards/%s_16x9.png" % cid,
+                                  "9x16": "cards/%s_9x16.png" % cid},
+                        "text": clip["line"]})
+
+    narration = {
+        "note": "المرجع النهائي هو الصوت. الملف ده هو النص اللي الصوت بيتولد منه.",
+        "voice": "Achird",
+        "tts": {"engine": "edge-tts", "voice": "ar-EG-ShakirNeural", "rate": "+0%"},
+        "sample_rate": 48000,
+        "unused": [],
+        "facts": script.get("facts") or {},
+        "lines": lines,
+    }
+    (ep / "narration.json").write_text(json.dumps(narration, ensure_ascii=False, indent=1), encoding="utf-8")
+    (ep / "lines_cards.json").write_text(json.dumps(
+        {"note": "كارت لكل سطر منطوق. كل كلمة هنا مأخوذة من السطر في narration.json.",
+         "badge": badge, "label": label, "footnote": footnote, "cards": cards},
+        ensure_ascii=False, indent=1), encoding="utf-8")
+    (ep / "content.json").write_text(json.dumps({"slots": content}, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    short_ids = script.get("short_clips") or [("%02d" % i) for i in range(len(clips))]
+    (ep / "short.json").write_text(json.dumps(
+        {"note": "الشورت قطعة لوحدها: السطور دي بالترتيب من نفس الحلقة.",
+         "max_seconds": 55, "clips": short_ids, "title": topic["title"]},
+        ensure_ascii=False, indent=1), encoding="utf-8")
+
+    title = script.get("title") or topic["title"]
+    desc = script.get("description") or topic.get("hook") or ""
+    tags = script.get("tags") or ["مصر", "حقائق", "أول مرة أعرف"]
+    youtube = {
+        "_note": "%s metadata. مفيش أي سطر عن الذكاء الاصطناعي في الوصف." % topic["id"],
+        "16x9": {"title": title, "description": desc, "tags": tags,
+                 "categoryId": "27", "madeForKids": False},
+        "9x16": {"title": title, "description": desc, "tags": tags,
+                 "categoryId": "27", "madeForKids": False},
+        "short": {"title": title, "description": desc, "tags": tags,
+                  "categoryId": "27", "madeForKids": False},
+    }
+    (ep / "youtube.json").write_text(json.dumps(youtube, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    print("package episodes/%s: %d clips, %d cards" % (slug(topic), len(clips), len(clips) * len(SHAPES)))
+
+
+if __name__ == "__main__":
+    main()

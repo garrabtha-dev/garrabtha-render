@@ -358,9 +358,27 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
+   "status": "approved",
    "check_urls": "https://2b.com.eg/en/anker-soundcore-liberty-5-tws-a3957h31-blue.html|https://2b.com.eg/en/anker-soundcore-liberty-5-pro-earbuds-white.html",
-   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "ممنوع وصف فرق عزل الضوضاء أو جودة الصوت إلا لو مواصفات صفحتي المنتج تثبت الفرق صراحةً."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "الالتزام الحرفي بالمواصفات والأسعار المعلنة على صفحتي 2b.com.eg فقط (مثل عدد الميكروفونات والمستشعرات، ونوع العزل التكيفي، ومدة التشغيل، والسعر الفعلي لحظة البناء) دون أي ادعاء تجربة استماع أو اختبار عملي أو ذكر أي رقم غير موجود نصًا في الصفحتين."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "اذكر رقم الموديل والسعر كما يظهران في صفحتي 2b وقت البناء ولا تنسب أي رقم عزل أو بطارية لغير صفحة المنتج نفسها."
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T22:32:00Z",
+   "condition_met": "pending build: the script must satisfy all three conditions verbatim",
+   "note": "approved 3/3 (grok missing), batch vote 2026-12-08 00:31 Cairo. Build must satisfy every tool condition verbatim."
   },
   {
    "id": "ez-014",
@@ -371,9 +389,27 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
+   "status": "approved",
    "check_urls": "https://2b.com.eg/en/xiaomi-smart-band-8-black.html|https://2b.com.eg/en/xiaomi-smart-band-9-midnight-black.html",
-   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "قارن موديلين محددين، ولا تنسب للجيل التاسع تحسينًا في الحساسات أو الشاشة دون إثبات من صفحتي المنتج."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "المطابقة الحرفية بين النسختين القياسيتين فقط (عدم الخلط مع إصدارات Active)، والالتزام بالأرقام والمواصفات المعلنة نصًا على صفحتي 2b.com.eg لحظة البناء (مقاس الشاشة وسطوعها، الحساسات المدرجة، سعة وعمر البطارية، والسعر الفعلي المتوفر) دون أي ادعاء تجربة ارتداء أو قياس فعلي."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "قارن نفس نسخة البيع على 2b فقط واذكر فرق السطوع والبطارية كما هو مكتوب في صفحتي المنتج ولا تدّعِ تحسّن دقة الحساسات إلا بنص الصفحة."
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T22:32:00Z",
+   "condition_met": "pending build: the script must satisfy all three conditions verbatim",
+   "note": "approved 3/3 (grok missing), batch vote 2026-12-08 00:31 Cairo. Build must satisfy every tool condition verbatim."
   },
   {
    "id": "ez-015",
@@ -384,9 +420,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/philips-hd9280-digital-control-air-fryer-xl-1.2kg-6.2l-black-54358857.html|https://www.jumia.com.eg/philips-airfryer-2000-series-6.2l-1700w-power-cooking-window-rapidair-technology-digital-touch-screen-13-cooking-options-up-to-90-less-fat-black-na23000-135203454.html",
-   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "تأكد أن الموديلين فعلًا بسعة 6.2 لتر، وافصل بين البرامج والتحكم المذكورين في المواصفات فقط."
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "اسم «Airfryer 200» ناقص/غير دقيق (السلسلة اسمها 2000 Series بموديلات مختلفة مثل NA231/09 وNA229/09)، كما أن موديل HD9280 غير ظاهر في نتائج متجر 2B مقارنةً بموديلات أخرى متاحة هناك مثل HD9270/90 أو NA231/09، مما يخالف شرط مطابقة صفحتي متجر فعليتين وموديلين محددين بالاسم الكامل."
+    },
+    "meta": "not_recorded",
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T22:32:00Z",
+   "note": "rejected: Gemini names the wrong series and says HD9280 is not in 2B results; rewrite with two models both live on the same store's product pages."
   },
   {
    "id": "ez-016",
@@ -399,7 +449,17 @@
    "package": null,
    "status": "pending_revote",
    "check_urls": "https://www.jumia.com.eg/hoho-stainless-steel-electric-kettle-1.5-l-102423281.html|https://www.jumia.com.eg/dsp-kk1110-electric-kettle-stainless-steel-2200-watts-135178196.html",
-   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "وضّح أن 1.5 لتر سعة و2200 واط قدرة، وممنوع تقديمهما كبديلين متكافئين للمقارنة."
+    },
+    "gemini": "not_recorded",
+    "meta": "not_recorded",
+    "grok": "missing"
+   },
+   "note": "ChatGPT yes recorded 2026-12-08 00:31 Cairo; Gemini and Meta did not answer this item in the batch pass, so it is not voted yet."
   },
   {
    "id": "ez-017",
@@ -412,7 +472,17 @@
    "package": null,
    "status": "pending_revote",
    "check_urls": "https://2b.com.eg/en/braun-satin-hair-7-hair-dryer-2000-watt-black-hd780.html|https://2b.com.eg/en/vgr-hair-dryer-professional-1600-2000-watt-black-v-400.html",
-   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "ثبّت موديل براون وVGR، ولا تعتبر تساوي القدرة دليلًا على تساوي الأداء."
+    },
+    "gemini": "not_recorded",
+    "meta": "not_recorded",
+    "grok": "missing"
+   },
+   "note": "ChatGPT yes recorded 2026-12-08 00:31 Cairo; Gemini and Meta did not answer this item in the batch pass, so it is not voted yet."
   },
   {
    "id": "ez-018",
@@ -425,7 +495,17 @@
    "package": null,
    "status": "pending_revote",
    "check_urls": "https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html|https://www.jumia.com.eg/fresh-microwave-oven-25l-black-fmw-25kc-bw-135406536.html",
-   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "اختر موديلين محددين متاحين للشراء، وثبّت أن كليهما 25 لتر وبشواية."
+    },
+    "gemini": "not_recorded",
+    "meta": "not_recorded",
+    "grok": "missing"
+   },
+   "note": "ChatGPT yes recorded 2026-12-08 00:31 Cairo; Gemini and Meta did not answer this item in the batch pass, so it is not voted yet."
   },
   {
    "id": "ez-019",
@@ -438,7 +518,17 @@
    "package": null,
    "status": "pending_revote",
    "check_urls": "https://www.jumia.com.eg/asus-eye-care-va249hg-ips-full-hd-monitor-134095042.html|https://www.jumia.com.eg/dell-monitor-frameless-p2425h-24-inch-ips-full-hd-100hz-135049637.html",
-   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "حدّد موديل أسوس وديل، وتأكد من IPS ومعدل التحديث لكل شاشة من صفحتي جوميا."
+    },
+    "gemini": "not_recorded",
+    "meta": "not_recorded",
+    "grok": "missing"
+   },
+   "note": "ChatGPT yes recorded 2026-12-08 00:31 Cairo; Gemini and Meta did not answer this item in the batch pass, so it is not voted yet."
   },
   {
    "id": "ez-020",
@@ -451,7 +541,17 @@
    "package": null,
    "status": "pending_revote",
    "check_urls": "https://2b.com.eg/en/kenwood-blender-1000-watt-blm45-one-year-warranty.html|https://2b.com.eg/en/sokany-3-in-1-blender-1000-watt-1-6-liter-with-chopper-and-grinder-black-sk-178n.html",
-   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "حدّد موديل كينوود وسوكاني، ولا تستخدم وصف «1000 واط» إلا إذا كان الرقم مثبتًا لكل موديل في صفحته."
+    },
+    "gemini": "not_recorded",
+    "meta": "not_recorded",
+    "grok": "missing"
+   },
+   "note": "ChatGPT yes recorded 2026-12-08 00:31 Cairo; Gemini and Meta did not answer this item in the batch pass, so it is not voted yet."
   }
  ]
 }

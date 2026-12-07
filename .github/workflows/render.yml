@@ -163,7 +163,16 @@ jobs:
         run: |
           set -euo pipefail
           slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
-          gh run download "$RUN" -n "audio-$slug" -D "episodes/$slug" --repo "$GITHUB_REPOSITORY"
+          # audio.yml keeps every batch in one artifact, so find this episode's
+          # clips inside it rather than assuming a layout
+          rm -rf /tmp/ab && mkdir -p /tmp/ab
+          gh run download "$RUN" -n "audio-batch" -D /tmp/ab --repo "$GITHUB_REPOSITORY"
+          src=$(dirname "$(find /tmp/ab -name '00.m4a' -path "*$slug*" | head -1)")
+          if [ -z "$src" ] || [ ! -d "$src" ]; then
+            echo "::error::no clips for $slug in audio run $RUN"; exit 1
+          fi
+          mkdir -p "episodes/$slug/audio"
+          cp "$src"/*.m4a "episodes/$slug/audio/"
           ls -l "episodes/$slug/audio" | head
 
       # The voice is generated, not recorded: narration.json is the script and

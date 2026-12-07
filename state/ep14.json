@@ -1,11 +1,10 @@
 {
   "episode": "ep14",
-  "slot": "2026-12-08T14:00:00Z",
+  "slot": "2026-12-07T14:00:00Z",
   "ids": {
-    "16x9": "w7pcmkIQ26Y",
-    "9x16": "hYz0wl8Orvo",
-    "short": "qfHBINUC_-8"
+    "16x9": "QkCmbUIM8gc",
+    "9x16": "hs41Ry8e5Hs",
+    "short": "JaQ6EAxlBNE"
   },
-  "published_at": null,
-  "hold": "vote round 2026-12-07 13:07 Cairo: one tool held. Slot moved forward so nothing flips until main decides."
+  "published_at": null
 }

@@ -36,7 +36,13 @@ jobs:
         run: |
           set -euo pipefail
           python3 -m pip install --quiet edge-tts
-          command -v ffmpeg >/dev/null && ffmpeg -version | head -1
+          # the runner image ships ffmpeg; never let a probe kill the job (pipefail
+          # plus head is a SIGPIPE, which is what failed the first audio run)
+          if command -v ffmpeg >/dev/null 2>&1; then
+            echo "ffmpeg: $(ffmpeg -hide_banner -version 2>/dev/null | sed -n 1p)"
+          else
+            echo "::error::ffmpeg is not on this runner"; exit 1
+          fi
 
       - name: Synthesize each episode, one at a time
         env:

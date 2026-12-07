@@ -1,0 +1,4 @@
+{
+  "_note": "Verses used by سكينة packages, entered from a written mushaf and never from memory. check_religious.py compares every quoted verse against this file character for character; a verse that is not here cannot ship until it is added with its source.",
+  "verses": []
+}

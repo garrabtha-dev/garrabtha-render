@@ -24,6 +24,12 @@ on:
     # shares a minute with another.
     - cron: "0 14 * * *"
     - cron: "0 18 * * *"
+    # The belt. GitHub's schedule has silently skipped a slot entirely (2026-12-07,
+    # the 14:00Z run never started), so ten minutes after each slot this fires
+    # again and flips whatever is still waiting. An entry that already went live
+    # carries published_at and is skipped, so a second run is free.
+    - cron: "10 14 * * *"
+    - cron: "10 18 * * *"
   workflow_dispatch:
     inputs:
       episode:
@@ -93,7 +99,9 @@ jobs:
           python3 tools/go_live.py "${args[@]+"${args[@]}"}"
 
       - name: Keep the state file true
-        if: github.event.inputs.dry_run != 'true'
+        # always(): a partial flip must still be recorded, or the next run has no
+        # way to know which ids are still private
+        if: always() && github.event.inputs.dry_run != 'true'
         run: |
           set -euo pipefail
           git add state

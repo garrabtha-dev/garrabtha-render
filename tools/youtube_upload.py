@@ -90,6 +90,10 @@ def build_body(meta, args):
     status = {
         "privacyStatus": args.privacy,
         "selfDeclaredMadeForKids": bool(meta.get("madeForKids", False)),
+        # the narration is synthetic, so the platform's own disclosure field is
+        # answered yes here, at upload. This is not the on-screen AI label the
+        # channel refused; it is YouTube's status field.
+        "containsSyntheticMedia": True,
     }
     if args.publish_at:
         status["privacyStatus"] = "private"

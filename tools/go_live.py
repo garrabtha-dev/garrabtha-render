@@ -31,6 +31,7 @@ import datetime as dt
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -107,6 +108,25 @@ def read_video(token, vid):
     }
 
 
+def wait_public(token, vid, timeout=60, interval=3):
+    """Read the video back until it answers public, or the timeout runs out.
+
+    videos.update answers 200 before videos.list shows the new state: the first
+    read after a successful flip still says private for a few seconds. Treating
+    that first read as the verdict is what left two of ep14's three ids private
+    on 2026-12-07, so the read is retried instead.
+    """
+    deadline = time.time() + timeout
+    last = None
+    while True:
+        last = read_video(token, vid)
+        if last and last.get("privacy") == "public":
+            return last
+        if time.time() >= deadline:
+            return last
+        time.sleep(interval)
+
+
 def put_video(token, vid, snippet, status):
     body = {"id": vid, "snippet": snippet, "status": status}
     req = urllib.request.Request(
@@ -145,6 +165,7 @@ def main():
     tokens = {}
 
     did_any = False
+    failed = 0
     for path in files:
         entry = json.loads(path.read_text(encoding="utf-8"))
         ep = entry.get("episode") or path.stem
@@ -173,6 +194,8 @@ def main():
         if not ids:
             die("state/%s.json carries no ids" % ep)
 
+        failures = []
+        results = {}
         for shape, vid in ids.items():
             m = meta.get(shape)
             if not m:
@@ -197,7 +220,9 @@ def main():
                 continue
             before = read_video(token, vid)
             if before is None:
-                die("%s is not on this channel (videos.list returned no item)" % vid)
+                failures.append("%s %s: not on this channel" % (shape, vid))
+                results[shape] = {"id": vid, "error": "not on this channel"}
+                continue
             print("   before: %s" % json.dumps(before, ensure_ascii=False))
             if before["privacy"] == "public":
                 print("   already public, rewriting the metadata only")
@@ -205,24 +230,43 @@ def main():
             try:
                 put_video(token, vid, snippet, status)
             except urllib.error.HTTPError as e:
-                die("update failed for %s: HTTP %s %s"
-                    % (vid, e.code, e.read().decode("utf-8", "replace")[:600]))
-            after = read_video(token, vid)
+                failures.append("%s %s: update failed HTTP %s %s"
+                                % (shape, vid, e.code,
+                                   e.read().decode("utf-8", "replace")[:300]))
+                results[shape] = {"id": vid, "error": "HTTP %s" % e.code}
+                continue
+            after = wait_public(token, vid, 60)
             print("   after:  %s" % json.dumps(after, ensure_ascii=False))
+            results[shape] = {"id": vid, "privacy": (after or {}).get("privacy")}
             if not after or after["privacy"] != "public":
-                die("%s did not read back as public: %s" % (vid, json.dumps(after)))
+                failures.append("%s %s: still %s 60s after the update"
+                                % (shape, vid, (after or {}).get("privacy")))
+                continue
             print("   url: https://youtu.be/%s" % vid)
 
         if args.dry_run:
             print("== %s: dry run, nothing written" % ep)
             continue
-        entry["published_at"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        entry["last_flip"] = {"at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "results": results}
+        if failures:
+            entry.pop("published_at", None)
+        else:
+            entry["published_at"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
         path.write_text(json.dumps(entry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        print("== %s: marked published at %s" % (ep, entry["published_at"]))
-        did_any = True
+        if failures:
+            print("== %s: NOT marked published, %d id(s) are not public yet" % (ep, len(failures)))
+            for f in failures:
+                print("   FAIL %s" % f)
+            failed += len(failures)
+        else:
+            print("== %s: marked published at %s" % (ep, entry["published_at"]))
+            did_any = True
 
-    if not did_any and not args.dry_run:
+    if not did_any and not failed and not args.dry_run:
         print("nothing was due")
+    if failed:
+        sys.stderr.write("%d id(s) did not go public: the state file records what happened\n" % failed)
+        sys.exit(1)
 
 
 if __name__ == "__main__":

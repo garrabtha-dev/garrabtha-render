@@ -16,6 +16,8 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 TAG = "tag=1234560c6b-21"
+STORE = "https://www.amazon.eg/?" + TAG
+DISCLOSURE = "اللينكات دي تسويق بالعمولة: لو اشتريت منها، القناة بتاخد عمولة، والسعر اللي بتدفعه مش بيتغير بسببها."
 
 
 def main():
@@ -25,12 +27,16 @@ def main():
     pkg = ROOT / "episodes" / args.episode
     lp = pkg / "listings.json"
     if not lp.exists():
-        return  # nothing to comment; an empty comment is the honest answer
+        # A fact episode has no product to point at, and the parent's rule for
+        # 2026-12-07 is explicit: keep the tagged store link, do not bolt a product
+        # onto a video that has none. The home page with the tag answers HTTP 200.
+        print("لينك أمازون:\n%s\n\n%s" % (STORE, DISCLOSURE))
+        return
     data = json.loads(lp.read_text(encoding="utf-8"))
     amazon = [c for c in (data.get("cards") or []) if "amazon.eg" in (c.get("host") or "")]
     if not amazon:
-        reason = (data.get("no_amazon") or "").strip()
-        print("مفيش عرض أمازون للموديل ده" + (" — " + reason if reason else ""))
+        # listings.json with no Amazon card: still give the tagged store link
+        print("لينك أمازون:\n%s\n\n%s" % (STORE, DISCLOSURE))
         return
     lines = ["لينكات أمازون:"]
     for c in amazon:
@@ -41,7 +47,7 @@ def main():
         label = c.get("label") or c.get("store") or "Amazon.eg"
         lines.append("%s: %s" % (label, url))
     lines.append("")
-    lines.append("اللينكات دي تسويق بالعمولة: لو اشتريت منها، القناة بتاخد عمولة، والسعر اللي بتدفعه مش بيتغير بسببها.")
+    lines.append(DISCLOSURE)
     print("\n".join(lines))
 
 

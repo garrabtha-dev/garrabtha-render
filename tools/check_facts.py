@@ -63,6 +63,32 @@ def main():
             fail("card %s says host %s but its url is on %s" % (cid, c["host"], host))
         prices.add(c["price"])
 
+    # amazon.eg is a required store, not an optional one: Marwan's rule is that
+    # the Amazon link is the thing he cares about most. Either the package
+    # carries the amazon.eg offer for the same model, with the affiliate tag on
+    # its link, or it declares why there is none and the description says so.
+    AMAZON_TAG = "tag=1234560c6b-21"
+    AMAZON_ABSENT = "مفيش عرض أمازون للموديل ده"
+    amazon = [c for c in cards if "amazon.eg" in (c.get("host") or "")]
+    if amazon:
+        for c in amazon:
+            if AMAZON_TAG not in c["url"]:
+                fail("amazon card %s has no affiliate tag (%s) on its link"
+                     % (c.get("id") or "?", AMAZON_TAG))
+    else:
+        reason = (data.get("no_amazon") or "").strip()
+        if not reason:
+            fail("no amazon.eg card and no no_amazon reason: amazon.eg is a "
+                 "required store for every episode")
+        yt = pkg / "youtube.json"
+        if not yt.exists():
+            fail("no youtube.json, so the description cannot say there is no Amazon offer")
+        meta = json.loads(yt.read_text(encoding="utf-8"))
+        descs = [v.get("description") or "" for v in meta.values() if isinstance(v, dict)]
+        if not any(AMAZON_ABSENT in d for d in descs):
+            fail("no amazon.eg card and no description saying so: every description "
+                 "must carry %r" % AMAZON_ABSENT)
+
     for name, chart in (data.get("charts") or {}).items():
         if not isinstance(chart, dict):
             # charts here may name a chart defined in cards.json; those numbers

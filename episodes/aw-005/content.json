@@ -1,0 +1,58 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "اسمه في السوق",
+    "bullets": [
+     "قطن طويل التيلة",
+     "اسم بيتعرف بيه بره مصر"
+    ]
+   },
+   {
+    "headline": "فيه فائق الطول",
+    "bullets": [
+     "تصنيف تاني",
+     "مش نفس الطويل العادي"
+    ]
+   },
+   {
+    "headline": "تصنيف مش دعاية",
+    "bullets": [
+     "بيتقاس بطول التيلة",
+     "ومكتوب في التصنيفات العالمية"
+    ]
+   },
+   {
+    "headline": "اسمه مش بلده بس",
+    "bullets": [
+     "بيتعرف بالتصنيف",
+     "مش باسم بلده بس"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Wikipedia, Egyptian cotton — read 2026-12-07"
+ }
+}

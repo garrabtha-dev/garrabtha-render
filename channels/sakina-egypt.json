@@ -1,0 +1,29 @@
+{
+  "id": "sakina-egypt",
+  "version": 1,
+  "name": "سكينة",
+  "handle": "@sakina-egypt",
+  "look": {
+    "font": "Cairo-ExtraBold.ttf",
+    "default_template": "card_hold",
+    "default_character": "garrabtha_narrator"
+  },
+  "upload": {
+    "provider": "youtube",
+    "secret_prefix": "SK_",
+    "privacy": "private",
+    "category_id": "22",
+    "default_language": "ar",
+    "publish_days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "publish_slot_utc": "20:00",
+    "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00)."
+  }
+}

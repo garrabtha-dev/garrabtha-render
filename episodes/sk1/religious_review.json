@@ -1,0 +1,10 @@
+{
+  "episode": "sk1",
+  "passed": true,
+  "cut": [],
+  "counts": {
+    "quran": 3,
+    "hadith": 1,
+    "dates": 1
+  }
+}

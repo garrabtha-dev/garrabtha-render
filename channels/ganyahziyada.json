@@ -19,9 +19,14 @@
     "publish_slot_utc": "18:00",
     "publish_days": [
       1,
+      2,
       3,
-      5
-    ]
+      4,
+      5,
+      6,
+      7
+    ],
+    "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00)."
   },
   "_note": "Second real channel (created 2026-12-06): saving money on home and everyday products, direct short sentences. Its own look and its own grant (GZ_ prefix); it shares the render and publish code with ezaytekhtar."
 }

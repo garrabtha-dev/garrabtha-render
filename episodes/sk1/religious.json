@@ -1,0 +1,45 @@
+{
+ "episode": "sk1",
+ "quran": [
+  {
+   "line": "01",
+   "surah": 96,
+   "ayah": 1,
+   "text": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  },
+  {
+   "line": "02",
+   "surah": 96,
+   "ayah": 4,
+   "text": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  },
+  {
+   "line": "03",
+   "surah": 96,
+   "ayah": 5,
+   "text": "عَلَّمَ ٱلْإِنسَٰنَ مَا لَمْ يَعْلَمْ",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  }
+ ],
+ "hadith": [
+  {
+   "line": "05",
+   "source": "صحيح البخاري",
+   "number": "3",
+   "book": "كتاب بدء الوحي",
+   "grade": "sahih",
+   "graded_by": "الإمام البخاري",
+   "note": "the account of the first revelation in the cave of Hira; the narration summarises it and does not quote its wording"
+  }
+ ],
+ "dates": [
+  {
+   "line": "05",
+   "event": "بداية نزول الوحي في غار حراء",
+   "source": "صحيح البخاري، كتاب بدء الوحي، حديث 3"
+  }
+ ],
+ "lines": []
+}

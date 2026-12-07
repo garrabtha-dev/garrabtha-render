@@ -1,0 +1,15 @@
+{
+ "id": "sk1",
+ "channel": "sakina-egypt",
+ "shape": "9x16",
+ "format": "short",
+ "title": "أول كلمة نزلت من القرآن",
+ "slot": {
+  "day": "2026-12-09",
+  "time": "22:00",
+  "tz": "Africa/Cairo",
+  "note": "Wednesday slot - first سكينة package, publishes only if check_religious passes"
+ },
+ "status": "draft",
+ "note": "first سكينة package: Quran text copied from references/quran.json, seerah account cited to صحيح البخاري كتاب بدء الوحي. No line here is a guess; anything uncertain is cut rather than written."
+}

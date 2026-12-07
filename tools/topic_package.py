@@ -26,6 +26,7 @@ Usage:
 import argparse
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -228,6 +229,11 @@ def main():
                   "categoryId": "27", "madeForKids": False},
     }
     (ep / "youtube.json").write_text(json.dumps(youtube, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    # the workflow's gen_script --check compares script_draft.md against
+    # narration.json, so the draft is generated here, never typed
+    subprocess.run([sys.executable, str(ROOT / "tools" / "gen_script.py"),
+                    "--episode", slug(topic)], check=True)
 
     print("package episodes/%s: %d clips, %d cards" % (slug(topic), len(clips), len(clips) * len(SHAPES)))
 

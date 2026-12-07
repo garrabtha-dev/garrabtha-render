@@ -1,0 +1,43 @@
+{
+ "template": "card_hold",
+ "channel": "sakina-egypt",
+ "shapes": [
+  "9x16"
+ ],
+ "shape": "9x16",
+ "note": "cards are committed art drawn with textcard.compose_spec: Quran lines in NotoSansArabic-Bold because Cairo drops the Uthmani marks; the rest in the channel font. card_text is null on purpose so compile holds the committed cards instead of redrawing them in Cairo.",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ }
+}

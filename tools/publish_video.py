@@ -80,10 +80,16 @@ def main():
                 "description": desc[:4900],
                 "categoryId": str(m.get("categoryId", "22")),
             },
+            # part=status replaces the whole status object, so every field is
+            # resent: leaving one out sets it back to its default, which once
+            # flipped published videos to non-embeddable with stats hidden
             "status": {
                 "privacyStatus": args.privacy,
                 "selfDeclaredMadeForKids": bool(m.get("madeForKids", False)),
                 "containsSyntheticMedia": args.synthetic == "true",
+                "embeddable": True,
+                "publicStatsViewable": True,
+                "license": "youtube",
             },
         }
         if m.get("tags"):

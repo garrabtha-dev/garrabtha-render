@@ -99,12 +99,34 @@ def read_video(token, vid):
     if not items:
         return None
     it = items[0]
+    st = it.get("status", {})
     return {
         "title": it.get("snippet", {}).get("title"),
-        "privacy": it.get("status", {}).get("privacyStatus"),
-        "uploadStatus": it.get("status", {}).get("uploadStatus"),
-        "publishAt": it.get("status", {}).get("publishAt"),
-        "containsSyntheticMedia": it.get("status", {}).get("containsSyntheticMedia"),
+        "privacy": st.get("privacyStatus"),
+        "uploadStatus": st.get("uploadStatus"),
+        "publishAt": st.get("publishAt"),
+        "containsSyntheticMedia": st.get("containsSyntheticMedia"),
+        "embeddable": st.get("embeddable"),
+        "publicStatsViewable": st.get("publicStatsViewable"),
+        "license": st.get("license"),
+    }
+
+
+def full_status(privacy, made_for_kids, synthetic=True):
+    """The whole status object, not three fields of it.
+
+    videos.update with part=status replaces the status object: anything left
+    out comes back at its default. Sending only privacyStatus flipped ep14 and
+    gz1 public with embeddable and publicStatsViewable quietly false, which is
+    why every flip now resends the lot.
+    """
+    return {
+        "privacyStatus": privacy,
+        "selfDeclaredMadeForKids": bool(made_for_kids),
+        "containsSyntheticMedia": bool(synthetic),
+        "embeddable": True,
+        "publicStatsViewable": True,
+        "license": "youtube",
     }
 
 
@@ -209,11 +231,8 @@ def main():
             }
             if m.get("tags"):
                 snippet["tags"] = m["tags"]
-            status = {
-                "privacyStatus": "public",
-                "selfDeclaredMadeForKids": bool(m.get("madeForKids", False)),
-                "containsSyntheticMedia": bool(m.get("synthetic", True)),
-            }
+            status = full_status("public", m.get("madeForKids", False),
+                                 m.get("synthetic", True))
             print("== %s %s %s -> public" % (ep, shape, vid))
             print("   title: %s" % snippet["title"])
             if args.dry_run:

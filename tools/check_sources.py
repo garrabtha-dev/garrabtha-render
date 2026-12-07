@@ -22,6 +22,7 @@ import argparse
 import json
 import re
 import sys
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -73,7 +74,11 @@ def main() -> None:
             try:
                 req = urllib.request.Request(url, headers={"User-Agent": "garrabtha-render/1.0"})
                 page = urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "replace")
-            except Exception as exc:  # network failure is not proof the source is wrong
+            except urllib.error.HTTPError as exc:
+                # the page answered and said no: a dead or invented source
+                problems.append("%s: %s answered HTTP %s" % (key, url, exc.code))
+                continue
+            except Exception as exc:  # a timeout is not proof the source is wrong
                 print("warn: %s: could not fetch %s (%s)" % (key, url, type(exc).__name__))
                 continue
             flat = re.sub(r"<[^>]+>", " ", page)

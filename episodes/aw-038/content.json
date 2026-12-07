@@ -1,0 +1,58 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "من أكتر البحار ملوحة",
+    "bullets": [
+     "ملوحة عالية",
+     "مقارنة ببحار تانية"
+    ]
+   },
+   {
+    "headline": "شبه مقفول",
+    "bullets": [
+     "مفيش أنهار كبيرة بتصب فيه",
+     "والاتصال بال ocean ضيق"
+    ]
+   },
+   {
+    "headline": "التبخر أكتر",
+    "bullets": [
+     "مطر قليل",
+     "والتبخر أعلى من اللي بيدخل"
+    ]
+   },
+   {
+    "headline": "بتزيد من الجنوب للشمال",
+    "bullets": [
+     "الملوحة بتزيد",
+     "وبتختلف من مكان لمكان"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Wikipedia, Red Sea — read 2026-12-07"
+ }
+}

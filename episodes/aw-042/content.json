@@ -1,0 +1,69 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "الدلتا من فوق",
+    "bullets": [
+     "شكلها قريب من المثلث",
+     "دلتا النيل في شمال مصر"
+    ]
+   },
+   {
+    "headline": "قاعدتها على البحر",
+    "bullets": [
+     "من إسكندرية لبورسعيد",
+     "ساحل بطول حوالي {fact.coast} كيلو"
+    ]
+   },
+   {
+    "headline": "طولها",
+    "bullets": [
+     "حوالي {fact.ns} كيلو من الشمال للجنوب",
+     "من عند القاهرة"
+    ]
+   },
+   {
+    "headline": "فرعين رئيسيين",
+    "bullets": [
+     "دمياط",
+     "ورشد",
+     "وبينزلوا البحر المتوسط"
+    ]
+   },
+   {
+    "headline": "دلتا قوسية",
+    "bullets": [
+     "قوس أو مثلث من فوق",
+     "زي ما قال الوصف العلمي"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Wikipedia, Nile Delta — read 2026-12-07"
+ }
+}

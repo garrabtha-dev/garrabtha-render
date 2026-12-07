@@ -1,0 +1,64 @@
+name: audio
+
+# One sequential audio job for a batch of episodes.
+#
+# edge-tts drops bursts of connections (close code 1006). Measured 2026-12-07: one
+# batch gave 1 of 3 clips, the next gave 4 of 4 a minute later, and a single render
+# died twice on clip 00 with three tries. So the voice step is not put inside the
+# render: it runs here, one clip at a time, with six attempts and a doubling pause,
+# and the clips are saved as an artifact. A render then runs with audio_run set to
+# this run's id and never touches the voice service, so a TTS burst costs one cheap
+# retry here instead of a five minute render.
+#
+# Nothing is parallel here on purpose. The renders are what run in parallel.
+on:
+  workflow_dispatch:
+    inputs:
+      episodes:
+        description: "Comma separated episode slugs (e.g. aw-002,aw-035)"
+        required: true
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install edge-tts and ffmpeg
+        run: |
+          set -euo pipefail
+          python3 -m pip install --quiet edge-tts
+          command -v ffmpeg >/dev/null && ffmpeg -version | head -1
+
+      - name: Synthesize each episode, one at a time
+        env:
+          EPISODES: ${{ github.event.inputs.episodes }}
+        run: |
+          set -euo pipefail
+          IFS=',' read -ra eps <<< "$EPISODES"
+          for ep in "${eps[@]}"; do
+            ep="$(echo "$ep" | tr -d ' ')"
+            [ -z "$ep" ] && continue
+            if [ ! -f "episodes/$ep/content.json" ]; then
+              echo "::warning::$ep has no content.json, skipped"
+              continue
+            fi
+            echo "== $ep"
+            python3 tools/make_audio.py --episode "$ep"
+          done
+
+      - name: Keep the clips as an artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: audio-batch
+          path: episodes/*/audio
+          if-no-files-found: error
+          retention-days: 7

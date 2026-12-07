@@ -7,6 +7,10 @@ on:
         description: "Episode package folder under episodes/ (e.g. ep2)"
         required: true
         default: "demo"
+      audio_run:
+        description: "Run id of an audio.yml run whose artifact already holds this episode's clips. Set = this render does not call edge-tts at all."
+        required: false
+        default: ""
       upload:
         description: "Upload the rendered files to YouTube (needs the YT_* secrets)"
         type: boolean
@@ -151,7 +155,28 @@ jobs:
       # tools/make_audio.py turns each expanded line into audio/<clip>.m4a. That is
       # what makes an episode reproducible from its data files alone - a corrected
       # price is a corrected clip, and nobody has to re-record anything.
+      - name: Take the clips from the audio job
+        if: github.event.inputs.audio_run != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN: ${{ github.event.inputs.audio_run }}
+        run: |
+          set -euo pipefail
+          slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
+          gh run download "$RUN" -n "audio-$slug" -D "episodes/$slug" --repo "$GITHUB_REPOSITORY"
+          ls -l "episodes/$slug/audio" | head
+
+      # The voice is generated, not recorded: narration.json is the script and
+      # tools/make_audio.py turns each expanded line into audio/<clip>.m4a. That is
+      # what makes an episode reproducible from its data files alone - a corrected
+      # price is a corrected clip, and nobody has to re-record anything.
+      #
+      # When audio_run is set the clips come from audio.yml instead: edge-tts drops
+      # bursts of connections (close code 1006, measured 2026-12-07), and a five
+      # minute render should not die on a two second failure. Parallel renders never
+      # call the voice service; one sequential job does.
       - name: Synthesize the narration
+        if: github.event.inputs.audio_run == ''
         run: |
           set -euo pipefail
           slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"

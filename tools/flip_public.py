@@ -52,6 +52,8 @@ def main():
     ap.add_argument("--ids", required=True, help="comma separated video ids")
     ap.add_argument("--privacy", default="public")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--comment-text", default="", help="posted AFTER the video is public")
+    ap.add_argument("--episode", default="", help="build the comment from tools/first_comment.py")
     args = ap.parse_args()
 
     ids = [i.strip() for i in args.ids.split(",") if i.strip()]
@@ -88,6 +90,38 @@ def main():
             st.get("embeddable"), st.get("publicStatsViewable")))
         if st.get("privacyStatus") != args.privacy:
             bad.append(vid)
+            continue
+        # A comment on a private video is refused with 403 forbidden (measured
+        # 2026-12-07 20:21 on this very channel), so the comment goes after the
+        # flip, never before it.
+        text = args.comment_text
+        if not text and args.episode:
+            import subprocess
+            text = subprocess.run([sys.executable, "tools/first_comment.py",
+                                   "--episode", args.episode],
+                                  capture_output=True, text=True).stdout.strip()
+        if text and args.privacy == "public":
+            posted = call("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
+                          token, "POST", {"snippet": {"videoId": vid,
+                                                      "topLevelComment": {"snippet": {"textOriginal": text}}}})
+            cid = posted.get("id")
+            if not cid:
+                reason = posted.get("error", {}).get("error", {}).get("errors", [{}])[0].get("reason", "?")
+                print("%s: comment refused (%s)" % (vid, reason))
+                bad.append(vid + "(comment)")
+            else:
+                # the comment thread takes a few seconds to appear in a read
+                import time
+                got = None
+                for _ in range(4):
+                    back = call("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=" + vid, token)
+                    got = (back.get("items") or [{}])[0].get("id")
+                    if got == cid:
+                        break
+                    time.sleep(4)
+                print("%s: comment %s, read back %s" % (vid, cid, got))
+                if got != cid:
+                    bad.append(vid + "(comment readback)")
 
     if bad:
         print("NOT CONFIRMED: " + ", ".join(bad))

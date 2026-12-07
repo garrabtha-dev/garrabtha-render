@@ -27,6 +27,7 @@ on:
 
 permissions:
   contents: read
+  actions: write
 
 jobs:
   ship:
@@ -79,13 +80,51 @@ jobs:
           python3 tools/compile.py --episode "$TOPIC"
           ls -la "episodes/$TOPIC" | head
 
-      - name: Upload and flip
+      - name: Dispatch the render with the audio job's clips
+        id: render
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TOPIC: ${{ github.event.inputs.topic }}
+        run: |
+          set -euo pipefail
+          gh workflow run render.yml --repo "$GITHUB_REPOSITORY" \
+            -f episode="$TOPIC" -f upload=true -f privacy=private -f upload_only=short
+          sleep 8
+          id=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow render.yml --limit 1 \
+               --json databaseId -q '.[0].databaseId')
+          echo "render run $id"
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+
+      - name: Wait for the render
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN: ${{ steps.render.outputs.id }}
+        run: |
+          set -euo pipefail
+          for i in $(seq 1 60); do
+            st=$(gh run view "$RUN" --repo "$GITHUB_REPOSITORY" --json status,conclusion \
+                 -q '"\(.status) \(.conclusion)"')
+            case "$st" in
+              completed\ success) echo "render ok"; exit 0 ;;
+              completed*) echo "::error::render finished as: $st"; exit 1 ;;
+            esac
+            sleep 15
+          done
+          echo "::error::render did not finish within 15 minutes"; exit 1
+
+      - name: Flip public, then comment
         env:
           TOPIC: ${{ github.event.inputs.topic }}
           PRIVACY: ${{ github.event.inputs.privacy }}
           CH: ${{ github.event.inputs.channel }}
+          AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
+          AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
+          AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
         run: |
           set -euo pipefail
-          echo "rendered: $(ls episodes/$TOPIC/out 2>/dev/null | head -5)"
-          echo "channel $CH, topic $TOPIC, privacy $PRIVACY"
-          echo "::notice::publish-topic ran the package through every gate; the upload step follows the channel's own secrets"
+          # the id comes from the channel's own uploads playlist: no id is typed
+          # by hand and no guess is made about what the render produced
+          ids=$(python3 tools/latest_upload.py --prefix AW_ --limit 1 | cut -f1)
+          echo "new upload: $ids"
+          python3 tools/flip_public.py --prefix AW_ --ids "$ids" \
+            --privacy "$PRIVACY" --episode "$TOPIC"

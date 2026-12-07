@@ -230,6 +230,14 @@ def main():
     }
     (ep / "youtube.json").write_text(json.dumps(youtube, ensure_ascii=False, indent=1), encoding="utf-8")
 
+    # sources.json is what tools/check_sources.py reads: every fact key a line
+    # uses needs a url, a read date and the quote that carries the claim
+    sources = script.get("sources") or {}
+    if not sources and script.get("source"):
+        sources = {"card_source": script["source"]}
+    if sources:
+        (ep / "sources.json").write_text(json.dumps(sources, ensure_ascii=False, indent=1), encoding="utf-8")
+
     # the workflow's gen_script --check compares script_draft.md against
     # narration.json, so the draft is generated here, never typed
     subprocess.run([sys.executable, str(ROOT / "tools" / "gen_script.py"),

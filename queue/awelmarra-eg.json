@@ -86,7 +86,12 @@
      "مصر",
      "الأهرامات",
      "حقائق"
-    ]
+    ],
+    "source": {
+     "url": "https://www.si.edu/spotlight/ancient-egypt/pyramid",
+     "read_at": "2026-12-07",
+     "quote": "Some of the limestone casing was brought from Tura, across the Nile"
+    }
    },
    "cards": null,
    "package": null,
@@ -217,7 +222,12 @@
      "مصر",
      "القطن المصري",
      "حقائق"
-    ]
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Egyptian_cotton",
+     "read_at": "2026-12-07",
+     "quote": "Other names associated with this species include Sea Island, Egyptian, Pima, and extra-long staple (ELS) cotton"
+    }
    },
    "cards": null,
    "package": null,
@@ -673,7 +683,12 @@
      "البحر الأحمر",
      "كورال",
      "حقائق"
-    ]
+    ],
+    "source": {
+     "url": "https://oceanservice.noaa.gov/facts/coral.html",
+     "read_at": "2026-12-07",
+     "quote": "Corals are animals, though, because they do not make their own food, as plants do"
+    }
    },
    "cards": null,
    "package": null,
@@ -912,7 +927,12 @@
      "مصر",
      "البحر المتوسط",
      "حقائق"
-    ]
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Seagrass",
+     "read_at": "2026-12-07",
+     "quote": "Seagrasses are the only embryophytes"
+    }
    },
    "cards": null,
    "package": null,
@@ -1178,7 +1198,12 @@
      "مصر",
      "الأهرامات",
      "حقائق"
-    ]
+    ],
+    "source": {
+     "url": "https://www.si.edu/spotlight/ancient-egypt/pyramid",
+     "read_at": "2026-12-07",
+     "quote": "covered with a limestone casing"
+    }
    },
    "cards": null,
    "package": null,
@@ -1309,7 +1334,12 @@
      "مصر",
      "البحر الأحمر",
      "حقائق"
-    ]
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Red_Sea",
+     "read_at": "2026-12-07",
+     "quote": "The Red Sea is one of the saltiest bodies of water in the world"
+    }
    },
    "cards": null,
    "package": null,

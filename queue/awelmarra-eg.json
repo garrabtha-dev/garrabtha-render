@@ -1,8 +1,8 @@
 {
  "_note": "Topic queue for «أول مرة أعرف». A run draws the next topic for its day instead of picking one at a time; that is what makes ten Shorts a day possible without making them alike. Filled by one batch vote pass over the week's candidate list, then topped up weekly.",
  "channel": "awelmarra-eg",
- "voted_at": "2026-12-07T16:35:00Z",
- "vote_note": "Three-tool batch vote 2026-12-07: ChatGPT, Gemini and Meta each returned موافق/متحفظ on all 40 topics; Grok missing, so the 3-of-4 rule applies. A topic is approved only when all three answering tools said موافق. Approved 15, rejected 25. A rejected topic keeps its conditions and does not publish until the conditions are met and it is re-voted.",
+ "voted_at": "2026-12-07T21:36:00Z",
+ "vote_note": "Batch vote 2026-12-07 21:30-21:36 Cairo: ChatGPT, Gemini, Meta each judged all 20 pending topics in batch; Grok missing. Conditions recorded verbatim per tool.",
  "topics": [
   {
    "id": "aw-001",
@@ -677,25 +677,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
+   "status": "rejected",
    "vote": {
     "chatgpt": {
-     "vote": "no",
-     "condition": "القرويين في فاس، ووصفها كأقدم جامعة محل خلاف"
+     "vote": "yes",
+     "condition": "وضّح إن وصفها بالأقدم محل خلاف، وما تقدّمش اللقب كحقيقة محسومة."
     },
     "gemini": {
-     "vote": "yes",
-     "condition": ""
+     "vote": "no",
+     "condition": "لا تستخدم «أقدم جامعة شغالة في العالم» كحقيقة مؤكدة؛ اذكر أن جامعة القرويين في فاس تُعد من أقدم المؤسسات التعليمية العليا المستمرة مع الإشارة لوجود خلاف تاريخي حول تعريف «الجامعة» وتواريخ التأسيس دون أي أرقام غير موثقة من مصدر معتمد."
     },
     "meta": {
      "vote": "yes",
-     "condition": ""
+     "condition": "اشترط عدم الجزم بأنها الأقدم مطلقًا، وقل «من أقدم الجامعات العاملة» أو «تُوصف بأنها الأقدم حسب بعض المصادر»، واشترط مصدرًا مؤكدًا قبل أي رقم أو تاريخ"
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z",
+   "voted_at": "2026-12-07T21:36:00Z",
    "condition_met": "chatgpt: القرويين في فاس، ووصفها كأقدم جامعة محل خلاف - the rewrite names Al-Qarawiyyin in Fez and states that calling it the oldest is disputed.",
-   "note": "rewritten 2026-12-07 to meet the vote condition; needs a fresh vote before it can be built"
+   "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote."
   },
   {
    "id": "aw-016",
@@ -843,25 +843,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
+   "status": "approved",
    "vote": {
     "chatgpt": {
-     "vote": "no",
-     "condition": "الرمل مش هو السبب الأساسي لفقد الحرارة"
+     "vote": "yes",
+     "condition": "اذكر إن جفاف الهواء وصفاء السماء وقلة السحب عوامل أساسية، مش الرمل وحده."
     },
     "gemini": {
      "vote": "yes",
-     "condition": ""
+     "condition": "-"
     },
     "meta": {
      "vote": "yes",
-     "condition": ""
+     "condition": "اشترط عدم حصر السبب في الرمل وحده، واذكر جفاف الهواء والسما الصافية مع فقدان الرمل للحرارة، بدون أي رقم لدرجات الحرارة"
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z",
+   "voted_at": "2026-12-07T21:36:00Z",
    "condition_met": "chatgpt: الرمل مش السبب الأساسي لفقد الحرارة - the rewrite names the loss of heat after sunset and the clear sky, and says the sand is not the only cause.",
-   "note": "rewritten 2026-12-07 to meet the vote condition; needs a fresh vote before it can be built"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim."
   },
   {
    "id": "aw-020",
@@ -1037,25 +1037,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
+   "status": "approved",
    "vote": {
     "chatgpt": {
      "vote": "yes",
-     "condition": ""
+     "condition": "وضّح إن الرياح بتنقل الرمال والكثبان بتتحرك تدريجيًا، ومش كل الطرق معرضة بنفس الدرجة."
     },
     "gemini": {
-     "vote": "no",
-     "condition": "وضح أن الكثبان الرملية هي التي تزحف وتدفن الطرق، وليس الطريق نفسه يتحرك."
+     "vote": "yes",
+     "condition": "-"
     },
     "meta": {
      "vote": "yes",
-     "condition": ""
+     "condition": "اشترط توضيح أن الكثبان هي المتحركة وليس الطريق، بدون أي رقم لمسافة الزحف أو سرعته"
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z",
+   "voted_at": "2026-12-07T21:36:00Z",
    "condition_met": "gemini: وضح أن الكثبان هي التي تزحف - the title and hook now say the dunes move and bury the road, never that the road moves.",
-   "note": "rewritten 2026-12-07 to meet the vote condition; needs a fresh vote before it can be built"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim."
   },
   {
    "id": "aw-025",
@@ -1897,10 +1897,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "استخدم مصدرًا جغرافيًا موثوقًا يؤكد امتداد بحر الرمال العظيم بين مصر وليبيا."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "اشترط عدم ذكر أي مساحة أو رقم، وقل «بحر رمال» كوصف جغرافي لا بحر ماء، مع تأكيد المصدر قبل النشر"
+    },
+    "grok": "missing"
+   },
    "source_hint": "Wikipedia Great Sand Sea",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-042",
@@ -1911,10 +1926,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "وضّح إن الترسيب والتراكم عبر آلاف السنين شكّلا الدلتا، مش مجرد انقسام النيل وحده."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "اشترط قول «شكله قريب من المثلث» لا مثلث هندسي دقيق، واذكر الفرعين والترسيب بدون أي رقم"
+    },
+    "grok": "missing"
+   },
    "source_hint": "Wikipedia Nile Delta",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-043",
@@ -1925,10 +1955,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "وضّح إن الهضبة صخر جيري طبيعي، وإن تفاصيل تأسيس الهرم تختلف عن مجرد البناء فوق سطح صخري."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "اشترط قول «قاعدة صخرية جيرية» بدون تعميم أن كل الهضبة مستوية أو كل البناء على نفس الصخر، وبدون أي رقم"
+    },
+    "grok": "missing"
+   },
    "source_hint": "Wikipedia Giza plateau / Great Pyramid construction",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-044",
@@ -1939,10 +1984,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "عبارة «عكس معظم الأنهار» تعميم مضلل؛ الأنهار بتجري حسب الانحدار مش حسب الجهات الجغرافية."
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "صحح الادعاء بأن جريان النيل من الجنوب للشمال «عكس معظم الأنهار» أو «حالة نادرة»؛ فالنيل يصب في البحر المتوسط شمالًا بسبب انحدار مجراه، وهو اتجاه شائع في أنهار كثيرة حول العالم وليس استثناءً نادراً لمصر."
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "اشترط حذف ادعاء «عكس معظم الأنهار» لأنه غير دقيق، وقل فقط إن النيل يجري من الجنوب إلى الشمال لأن الأرض تميل شمالًا"
+    },
+    "grok": "missing"
+   },
    "source_hint": "Wikipedia Nile - course",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-045",
@@ -1953,10 +2013,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "وضّح إن مدار القمر مائل بنحو 5 درجات عن مستوى مدار الأرض، وده سبب عدم حدوث الكسوف كل شهر."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "اشترط شرح ميل مدار القمر ببساطة بدون أي رقم للزوايا أو المسافات أو تكرار الكسوف"
+    },
+    "grok": "missing"
+   },
    "source_hint": "NASA eclipse pages",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-046",
@@ -1967,10 +2042,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "وضّح إن القناة ممر ملاحي عند مستوى سطح البحر تقريبًا، من غير أهوسة لرفع السفن وخفضها."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "اشترط قول «من غير أهوسة/رفع للسفن» و«المستوى متقارب تقريبًا» بدون أي رقم لفرق المنسوب أو الطول"
+    },
+    "grok": "missing"
+   },
    "source_hint": "Wikipedia Suez Canal",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-047",
@@ -1981,10 +2071,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "وضّح إن الصحراء الغربية مش كلها بحار رمل، والشرقية مش كلها جبال؛ دي فروق في طبيعة أجزاء واسعة من المنطقتين."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "اشترط عدم التعميم بأن كل الشرقية جبال وكل الغربية رمل، وقل «غالبًا» واذكر اختلاف الجيولوجيا بدون أي رقم"
+    },
+    "grok": "missing"
+   },
    "source_hint": "Wikipedia Eastern Desert / Western Desert",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-048",
@@ -1995,10 +2100,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "وضّح إن تساقط الثلوج على جبل كاترين موسمي ومتقطع، مش غطاء ثلجي دائم."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "قول «أحيانًا في الشتا بيتزلل عليه تلج» من غير ما تقول إنه متغطي على طول ولا أي رقم ارتفاع أو درجة حرارة"
+    },
+    "grok": "missing"
+   },
    "source_hint": "Wikipedia Jabal Katherina",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-049",
@@ -2009,10 +2129,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "التفسير غير دقيق؛ المد والجزر بيتأثروا بشكل الأحواض وعمق المياه وشكل السواحل، مش بمجرد كون البحر شبه مغلق."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "قول «شبه مقفول وفتحته ضيّقة» من غير ما تقول إن فيهاش مد وجزر خالص ولا أي رقم لارتفاع المد"
+    },
+    "grok": "missing"
+   },
    "source_hint": "Wikipedia Mediterranean Sea - tides",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-050",
@@ -2023,10 +2158,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "وضّح إن الإسكندرية كانت عاصمة في العصر البطلمي، وإن القاهرة تأسست لاحقًا، مش إن مصر كلها كان لها مركز واحد دائم."
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "وضح أن الإسكندرية أصبحت عاصمة مصر في العصر البطلمي ثم الروماني والبيزنطي لكونها ميناءً بحرياً ومركزاً تجارياً وثقافياً، وأن القاهرة أُسست لاحقاً (في العصر الفاطمي عام 969م، بعد قرون من تأسيس الإسكندرية) مع الإشارة إلى وجود عواصم أخرى في مصر قبلها وبعدها دون أي أرقام أو تواريخ غير موثقة من مصدر معتمد."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "بشرط ذكر أنها كانت عاصمة في العصر البطلمي والروماني، وليست عاصمة مصر كل تاريخها"
+    },
+    "grok": "missing"
+   },
    "source_hint": "Wikipedia Alexandria - history",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-051",
@@ -2037,10 +2187,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "استخدم بيانات حديثة من USDA تؤكد الإنتاج والاستهلاك والاستيراد، وتجنب أرقامًا غير مؤرخة."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "بشرط ذكر أن الاستيراد لسد فجوة الاستهلاك وليس لعدم وجود إنتاج محلي"
+    },
+    "grok": "missing"
+   },
    "source_hint": "USDA FAS Egypt wheat reports",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-052",
@@ -2051,10 +2216,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "وضّح إن السد العالي نظّم الفيضان وخزّن المياه، لكنه ما ألغاش تدفق النيل أو كل الفيضانات المحتملة."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "بشرط ذكر أن السد العالي خزّن مياه الفيضان ونظّم التصريف، ولم يمنع الفيضان تمامًا كظاهرة طبيعية"
+    },
+    "grok": "missing"
+   },
    "source_hint": "Wikipedia Aswan High Dam",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-053",
@@ -2065,10 +2245,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "أكّد وجود خام الحديد بمصدر جيولوجي موثوق، واحذف ادعاء أنها من أقدم مناطق التعدين دون دليل تاريخي."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "بشرط المصدر خام الحديد الموجود في الواحات البحرية"
+    },
+    "grok": "missing"
+   },
    "source_hint": "Wikipedia Bahariya Oasis",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-054",
@@ -2079,10 +2274,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "وضّح إن فرعي رشيد ودمياط هما المصبان الرئيسيان حاليًا، وإن فروعًا أخرى اندثرت تاريخيًا."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "بشرط المصدر الوضع الحالي، فرعا رشيد ودمياط"
+    },
+    "grok": "missing"
+   },
    "source_hint": "Wikipedia Nile Delta - branches",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-055",
@@ -2093,10 +2303,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "حدّد موقع الغابة المتحجرة، واشرح إن تحجّر الجذوع عملية جيولوجية قديمة، مش مجرد نتيجة سقوط المطر."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "بشرط المصدر الغابة المتحجرة في القاهرة الجديدة، جذوع متحجرة منش غابة حية"
+    },
+    "grok": "missing"
+   },
    "source_hint": "Wikipedia petrified forest Egypt / Cairo petrified forest",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-056",
@@ -2107,10 +2332,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "وضّح إن الإضاءة وزاوية الشمس بتأثر على اللون الظاهر، مع عدم استبعاد اختلاف تركيب الرمل نفسه."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "بشرط ذكر أن اختلاف إعدادات الكاميرا وتوازن اللون الأبيض يؤثر أيضًا بجانب الضوء وزاوية الشمس"
+    },
+    "grok": "missing"
+   },
    "source_hint": "general - no figure",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "voted_at": "2026-12-07T21:36:00Z"
   },
   {
    "id": "aw-057",
@@ -2121,10 +2361,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
-   "vote": {},
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "اسم «بحيرات السدس» غير واضح؛ حدّد البحيرات المقصودة، واستخدم مصدرًا يؤكد ملوحتها قبل اعتماد الفكرة."
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "صحح الإشارة إلى «بحيرات السدس في الفيوم» (الأدق مراجعة الاسم والتسمية المحلية بدقة وتأكيد الملوحة المرتفعة لبحيرة قارون وبحيرات وادي النطرون أو البحيرات الملحية الموثقة في المصدر)، ولا تذكر أي أرقام ملوحة أو نسب غير مؤكدة من مصدر معتمد."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "بشرط تصحيح اسم «بحيرات السدس» إلى بحيرة الريان أو بحيرات سيوة، لأن قارون وحدها هي المؤكدة في الفيوم"
+    },
+    "grok": "missing"
+   },
    "source_hint": "Wikipedia Lake Qarun / Wadi El Natrun",
-   "note": "written 2026-12-07 night; not voted yet, cannot be built until the batch vote records a verdict"
+   "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote.",
+   "voted_at": "2026-12-07T21:36:00Z"
   }
  ],
  "upload_cap": {

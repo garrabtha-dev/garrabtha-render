@@ -75,8 +75,12 @@ def main() -> None:
                 req = urllib.request.Request(url, headers={"User-Agent": "garrabtha-render/1.0"})
                 page = urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "replace")
             except urllib.error.HTTPError as exc:
-                # the page answered and said no: a dead or invented source
-                problems.append("%s: %s answered HTTP %s" % (key, url, exc.code))
+                if exc.code in (404, 410):
+                    # the page answered and said it is gone: a dead or invented source
+                    problems.append("%s: %s answered HTTP %s" % (key, url, exc.code))
+                    continue
+                # 403/429 and friends are the site refusing a robot, not proof of a bad source
+                print("warn: %s: %s answered HTTP %s (not checked)" % (key, url, exc.code))
                 continue
             except Exception as exc:  # a timeout is not proof the source is wrong
                 print("warn: %s: could not fetch %s (%s)" % (key, url, type(exc).__name__))

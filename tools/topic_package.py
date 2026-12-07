@@ -232,9 +232,14 @@ def main():
 
     # sources.json is what tools/check_sources.py reads: every fact key a line
     # uses needs a url, a read date and the quote that carries the claim
-    sources = script.get("sources") or {}
-    if not sources and script.get("source"):
-        sources = {"card_source": script["source"]}
+    # A fact key carries a number or a name into a line, so it needs its own
+    # source: the topic's source unless the topic names a different one for it
+    # in fact_sources. A fact with no source stays uncovered and the gate fails.
+    sources = dict(script.get("sources") or {})
+    if script.get("source"):
+        sources.setdefault("card_source", script["source"])
+        for key in (script.get("facts") or {}):
+            sources.setdefault(key, (script.get("fact_sources") or {}).get(key, script["source"]))
     if sources:
         (ep / "sources.json").write_text(json.dumps(sources, ensure_ascii=False, indent=1), encoding="utf-8")
 

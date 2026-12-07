@@ -1,10 +1,11 @@
 {
   "episode": "gz2",
-  "slot": "gz2 booked for ganyahziyada at 2026-12-07T18:00:00Z",
+  "slot": "2026-12-08T18:00:00Z",
   "ids": {
     "16x9": "PkHOu7C9c3Q",
     "9x16": "b6Jyaz71-nw",
     "short": "qhrz41ugBb4"
   },
-  "published_at": null
+  "published_at": null,
+  "hold": "vote round 2026-12-07 13:07 Cairo: one tool held. Slot moved forward so nothing flips until main decides."
 }

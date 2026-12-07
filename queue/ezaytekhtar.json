@@ -447,7 +447,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/hoho-stainless-steel-electric-kettle-1.5-l-102423281.html|https://www.jumia.com.eg/dsp-kk1110-electric-kettle-stainless-steel-2200-watts-135178196.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
@@ -455,11 +455,18 @@
      "vote": "yes",
      "condition": "وضّح أن 1.5 لتر سعة و2200 واط قدرة، وممنوع تقديمهما كبديلين متكافئين للمقارنة."
     },
-    "gemini": "not_recorded",
-    "meta": "not_recorded",
+    "gemini": {
+     "vote": "no",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "-"
+    },
     "grok": "missing"
    },
-   "note": "ChatGPT yes recorded 2026-12-08 00:31 Cairo; Gemini and Meta did not answer this item in the batch pass, so it is not voted yet."
+   "note": "rejected 2/3 at the 2026-12-08 01:59 Cairo batch vote; see vote for each tool's verdict and condition.",
+   "voted_at": "2026-12-07T23:00:00Z"
   },
   {
    "id": "ez-017",
@@ -470,7 +477,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
+   "status": "rejected",
    "check_urls": "https://2b.com.eg/en/braun-satin-hair-7-hair-dryer-2000-watt-black-hd780.html|https://2b.com.eg/en/vgr-hair-dryer-professional-1600-2000-watt-black-v-400.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
@@ -478,11 +485,18 @@
      "vote": "yes",
      "condition": "ثبّت موديل براون وVGR، ولا تعتبر تساوي القدرة دليلًا على تساوي الأداء."
     },
-    "gemini": "not_recorded",
-    "meta": "not_recorded",
+    "gemini": {
+     "vote": "no",
+     "condition": "-"
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "-"
+    },
     "grok": "missing"
    },
-   "note": "ChatGPT yes recorded 2026-12-08 00:31 Cairo; Gemini and Meta did not answer this item in the batch pass, so it is not voted yet."
+   "note": "rejected 2/3 at the 2026-12-08 01:59 Cairo batch vote; see vote for each tool's verdict and condition.",
+   "voted_at": "2026-12-07T23:00:00Z"
   },
   {
    "id": "ez-018",
@@ -493,7 +507,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html|https://www.jumia.com.eg/fresh-microwave-oven-25l-black-fmw-25kc-bw-135406536.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
@@ -501,11 +515,18 @@
      "vote": "yes",
      "condition": "اختر موديلين محددين متاحين للشراء، وثبّت أن كليهما 25 لتر وبشواية."
     },
-    "gemini": "not_recorded",
-    "meta": "not_recorded",
+    "gemini": {
+     "vote": "yes",
+     "condition": "الالتزام بأن الطرازين متطابقان في سعة 25 لتر وقدرة الميكروويف 850 واط والشواية 1000 واط مع عدم ادعاء أي فرق في القوة الكهربائية."
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "-"
+    },
     "grok": "missing"
    },
-   "note": "ChatGPT yes recorded 2026-12-08 00:31 Cairo; Gemini and Meta did not answer this item in the batch pass, so it is not voted yet."
+   "note": "rejected 1/3 at the 2026-12-08 01:59 Cairo batch vote; see vote for each tool's verdict and condition.",
+   "voted_at": "2026-12-07T23:00:00Z"
   },
   {
    "id": "ez-019",
@@ -516,7 +537,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/asus-eye-care-va249hg-ips-full-hd-monitor-134095042.html|https://www.jumia.com.eg/dell-monitor-frameless-p2425h-24-inch-ips-full-hd-100hz-135049637.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
@@ -524,11 +545,19 @@
      "vote": "yes",
      "condition": "حدّد موديل أسوس وديل، وتأكد من IPS ومعدل التحديث لكل شاشة من صفحتي جوميا."
     },
-    "gemini": "not_recorded",
-    "meta": "not_recorded",
+    "gemini": {
+     "vote": "yes",
+     "condition": "تثبيت رابط صفحة بائع واحدة لكل شاشة على جوميا، لأن Dell P2425H معروضة بأكثر من سعر (7,326 و7,545 و8,492 جنيه)."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "كل رقم وسعر في الفيديو من صفحتي جوميا وقت البناء فقط، مع ذكر أن المقارنة مراجعة مواصفات وليست تجربة عملية."
+    },
     "grok": "missing"
    },
-   "note": "ChatGPT yes recorded 2026-12-08 00:31 Cairo; Gemini and Meta did not answer this item in the batch pass, so it is not voted yet."
+   "note": "approved 3/3 (grok missing), batch vote 2026-12-08 01:59 Cairo. Build must satisfy every tool condition verbatim.",
+   "voted_at": "2026-12-07T23:00:00Z",
+   "condition_met": "pending build: the script must satisfy all three conditions verbatim"
   },
   {
    "id": "ez-020",
@@ -539,7 +568,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
+   "status": "rejected",
    "check_urls": "https://2b.com.eg/en/kenwood-blender-1000-watt-blm45-one-year-warranty.html|https://2b.com.eg/en/sokany-3-in-1-blender-1000-watt-1-6-liter-with-chopper-and-grinder-black-sk-178n.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
@@ -547,11 +576,18 @@
      "vote": "yes",
      "condition": "حدّد موديل كينوود وسوكاني، ولا تستخدم وصف «1000 واط» إلا إذا كان الرقم مثبتًا لكل موديل في صفحته."
     },
-    "gemini": "not_recorded",
-    "meta": "not_recorded",
+    "gemini": {
+     "vote": "yes",
+     "condition": "ذكر أن خلاط كينوود BLM45 سعته 2 لتر بسرعتين وضمان سنة، بينما سوكاني SK-178N سعته 1.6 لتر بـ 5 سرعات ومرفق معه مفرمة 250 مل ومطحنة."
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "-"
+    },
     "grok": "missing"
    },
-   "note": "ChatGPT yes recorded 2026-12-08 00:31 Cairo; Gemini and Meta did not answer this item in the batch pass, so it is not voted yet."
+   "note": "rejected 1/3 at the 2026-12-08 01:59 Cairo batch vote; see vote for each tool's verdict and condition.",
+   "voted_at": "2026-12-07T23:00:00Z"
   }
  ]
 }

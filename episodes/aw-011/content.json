@@ -1,0 +1,58 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "الفيضان مش من مطر مصر",
+    "bullets": [
+     "المطر بيقع بعيد",
+     "والمية بتوصل بعديه"
+    ]
+   },
+   {
+    "headline": "المطر في إثيوبيا",
+    "bullets": [
+     "الهضبة الإثيوبية",
+     "والنيل الأزرق بينقل المية"
+    ]
+   },
+   {
+    "headline": "معظم المية من الأزرق",
+    "bullets": [
+     "النيل الأزرق",
+     "والباقي من روافد تانية"
+    ]
+   },
+   {
+    "headline": "بتوصل متأخرة",
+    "bullets": [
+     "مسافة طويلة",
+     "فالوصول بعد المطر"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Wikipedia, Nile — read 2026-12-07"
+ }
+}

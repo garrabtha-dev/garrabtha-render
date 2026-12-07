@@ -1,0 +1,58 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "مش أول حاجة",
+    "bullets": [
+     "قبلها كان فيه بلدة",
+     "والاسم اتغير"
+    ]
+   },
+   {
+    "headline": "راكوتيس",
+    "bullets": [
+     "بلدة قديمة",
+     "في نفس المكان"
+    ]
+   },
+   {
+    "headline": "اتبنت فوقها",
+    "bullets": [
+     "فوق بلدة قديمة",
+     "مش في أرض فاضية"
+    ]
+   },
+   {
+    "headline": "الاسم القديم في الكتب",
+    "bullets": [
+     "في المصادر القديمة",
+     "مش على اللافتات"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Wikipedia, Alexandria — read 2026-12-07"
+ }
+}

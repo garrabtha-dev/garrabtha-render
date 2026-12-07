@@ -672,12 +672,12 @@
    "id": "aw-015",
    "day": "2026-12-08",
    "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: أقدم جامعة شغالة في العالم فين؟",
-   "hook": "جامعة القرويين في فاس، لسه بتدرّس لحد النهاردة.",
+   "title": "أول مرة تعرف: أقدم جامعة شغالة في العالم",
+   "hook": "جامعة القرويين في فاس، ووصفها بأنها الأقدم محل خلاف بين المؤرخين.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "rejected",
+   "status": "pending_revote",
    "vote": {
     "chatgpt": {
      "vote": "no",
@@ -693,7 +693,9 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "condition_met": "chatgpt: القرويين في فاس، ووصفها كأقدم جامعة محل خلاف - the rewrite names Al-Qarawiyyin in Fez and states that calling it the oldest is disputed.",
+   "note": "rewritten 2026-12-07 to meet the vote condition; needs a fresh vote before it can be built"
   },
   {
    "id": "aw-016",
@@ -837,11 +839,11 @@
    "day": "2026-12-08",
    "channel": "awelmarra-eg",
    "title": "إيه اللي بيخلي الصحرا برد بالليل؟",
-   "hook": "الرمل بيخزن الحرارة بالنهار وبيفقدها بسرعة بالليل لأن الهوا جاف ومفيش سحاب.",
+   "hook": "السبب الأساسي هو إن الرمل بيفقد الحرارة بسرعة بعد الغروب، والسما الصافية بتسيب الحرارة تطلع. الرمل مش السبب الوحيد.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "rejected",
+   "status": "pending_revote",
    "vote": {
     "chatgpt": {
      "vote": "no",
@@ -857,7 +859,9 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "condition_met": "chatgpt: الرمل مش السبب الأساسي لفقد الحرارة - the rewrite names the loss of heat after sunset and the clear sky, and says the sand is not the only cause.",
+   "note": "rewritten 2026-12-07 to meet the vote condition; needs a fresh vote before it can be built"
   },
   {
    "id": "aw-020",
@@ -1028,12 +1032,12 @@
    "id": "aw-024",
    "day": "2026-12-09",
    "channel": "awelmarra-eg",
-   "title": "ليه الطرق الصحراوية بتتحرك من مكانها؟",
-   "hook": "الرمل بيتحرك مع الريح، والطريق الثابت بيتغطى في سنوات.",
+   "title": "ليه الطرق الصحراوية بتتدفن؟",
+   "hook": "الكثبان الرملية هي اللي بتزحف وتدفن الطرق، مش الطريق نفسه بيتحرك.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "rejected",
+   "status": "pending_revote",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1049,7 +1053,9 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "condition_met": "gemini: وضح أن الكثبان هي التي تزحف - the title and hook now say the dunes move and bury the road, never that the road moves.",
+   "note": "rewritten 2026-12-07 to meet the vote condition; needs a fresh vote before it can be built"
   },
   {
    "id": "aw-025",

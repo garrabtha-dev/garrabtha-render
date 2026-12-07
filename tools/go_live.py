@@ -161,6 +161,35 @@ def put_video(token, vid, snippet, status):
         return json.load(r)
 
 
+
+def post_comment(token, vid, text):
+    """Post the first comment on a video that has just gone public.
+
+    A comment on a private video is refused with 403 forbidden (measured
+    2026-12-07 on awelmarra), so this must run after the flip. Returns the
+    comment id, or None with the reason printed.
+    """
+    body = json.dumps({"snippet": {"videoId": vid,
+                                   "topLevelComment": {"snippet": {"textOriginal": text}}}}).encode()
+    req = urllib.request.Request(
+        "https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
+        data=body, method="POST",
+        headers={"Authorization": "Bearer " + token, "Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.load(r).get("id")
+    except urllib.error.HTTPError as e:
+        print("   comment refused HTTP %s: %s" % (e.code, e.read().decode("utf-8", "replace")[:200]))
+        return None
+
+
+def comment_text(ep):
+    """The comment built from the episode's own data, never typed by hand."""
+    import subprocess
+    out = subprocess.run([sys.executable, "tools/first_comment.py", "--episode", ep],
+                         capture_output=True, text=True)
+    return (out.stdout or "").strip()
+
 def due(entry, now):
     slot = entry.get("slot")
     if not slot:
@@ -193,6 +222,7 @@ def main():
         ep = entry.get("episode") or path.stem
         if args.episode and ep != args.episode:
             continue
+        ctext = comment_text(ep)
         if entry.get("published_at"):
             print("== %s already live at %s" % (ep, entry["published_at"]))
             continue
@@ -262,6 +292,15 @@ def main():
                                 % (shape, vid, (after or {}).get("privacy")))
                 continue
             print("   url: https://youtu.be/%s" % vid)
+            # the comment belongs after the flip, and the tag must never depend on
+            # somebody remembering it
+            if not args.dry_run and ctext:
+                cid = post_comment(token, vid, ctext)
+                if cid:
+                    print("   comment: %s" % cid)
+                    results[shape]["comment"] = cid
+                else:
+                    print("   comment: NOT posted on %s" % vid)
 
         if args.dry_run:
             print("== %s: dry run, nothing written" % ep)

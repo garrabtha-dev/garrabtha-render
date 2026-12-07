@@ -33,3 +33,22 @@ The renders, the audio and the clips were fine; the platform refused the upload.
 3. The same page warns that "posting the same content repeatedly across one or more
    channels" delays or restricts feature access. Every Short stays its own idea, and
    the same video is not cross-posted to four channels to fill a quota.
+
+# Which links are actually clickable
+
+From https://support.google.com/youtube/answer/13748639 (read 2026-12-07): "To reduce
+spam and scam attempts, URLs placed in YouTube Shorts comments and Shorts descriptions
+are non-clickable."
+
+| Where the link sits | Clickable |
+| --- | --- |
+| Channel profile links | yes |
+| URLs in long-form video comments and descriptions | yes, and adding external links needs advanced features |
+| URLs in Shorts comments and Shorts descriptions | no |
+| Posts | no |
+| YouTube Shopping affiliate links | yes |
+
+Consequence for this repo: the tagged amazon.eg link in a Short's description or first
+comment is visible and honest, but nobody can tap it. The clickable route is the
+channel profile link (a Studio edit, not an API field) or a long-form video's
+description. Never describe a Short's comment link to Marwan as a purchase path.

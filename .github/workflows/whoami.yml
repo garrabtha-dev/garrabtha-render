@@ -1,0 +1,34 @@
+name: whoami
+on:
+  workflow_dispatch:
+    inputs:
+      prefix:
+        description: "secret prefix to prove, e.g. SK_"
+        required: true
+jobs:
+  whoami:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: exchange the stored token and report the channel it acts as
+        env:
+          PREFIX: ${{ inputs.prefix }}
+          CID: ${{ secrets[format('{0}CLIENT_ID', inputs.prefix)] }}
+          CSEC: ${{ secrets[format('{0}CLIENT_SECRET', inputs.prefix)] }}
+          RTOK: ${{ secrets[format('{0}REFRESH_TOKEN', inputs.prefix)] }}
+        run: |
+          python3 - "$CID" "$CSEC" "$RTOK" <<'PY'
+          import json,sys,urllib.parse,urllib.request
+          cid,csec,rtok=sys.argv[1:4]
+          d=urllib.parse.urlencode({"client_id":cid,"client_secret":csec,"refresh_token":rtok,"grant_type":"refresh_token"}).encode()
+          tok=json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token",data=d))
+          scopes=" ".join(sorted(s.rsplit("/",1)[-1] for s in tok.get("scope","").split()))
+          at=tok["access_token"]
+          ch=json.load(urllib.request.urlopen(urllib.request.Request(
+              "https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true",
+              headers={"Authorization":"Bearer "+at})))
+          it=ch["items"][0]
+          print("CHANNEL_ID="+it["id"])
+          print("CHANNEL_TITLE="+it["snippet"]["title"])
+          print("SCOPES="+scopes)
+          PY

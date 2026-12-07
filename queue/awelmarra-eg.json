@@ -508,7 +508,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -524,7 +524,8 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z"
   },
   {
    "id": "aw-012",
@@ -784,7 +785,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -800,7 +801,8 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z"
   },
   {
    "id": "aw-018",
@@ -1275,7 +1277,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1291,7 +1293,8 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z"
   },
   {
    "id": "aw-030",
@@ -1411,7 +1414,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1427,7 +1430,8 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z"
   },
   {
    "id": "aw-033",
@@ -1872,5 +1876,11 @@
    },
    "voted_at": "2026-12-07T16:35:00Z"
   }
- ]
+ ],
+ "upload_cap": {
+  "observed_at": "2026-12-07T19:00:00Z",
+  "uploads_today": 10,
+  "answer": "HTTP 400 uploadLimitExceeded - The user has exceeded the number of videos they may upload.",
+  "note": "YouTube's own per-channel daily upload cap, not our pipeline. The exact number is not published and moves with channel standing; verification raises it. Retry after the reset, do not hammer."
+ }
 }

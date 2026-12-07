@@ -55,7 +55,21 @@ jobs:
               continue
             fi
             echo "== $ep"
-            python3 tools/make_audio.py --episode "$ep"
+            # A 1006 burst is the voice service refusing this runner's address, and
+            # it outlasted twelve in-process tries at 19:56 on 2026-12-07 (clip 00,
+            # seven minutes, nothing). Retrying the whole batch after a ten minute
+            # pause costs wall clock, not money, and the job has an hour.
+            ok=0
+            for round in 1 2 3; do
+              if python3 tools/make_audio.py --episode "$ep"; then ok=1; break; fi
+              echo "::warning::$ep audio round $round failed, pausing ten minutes before trying again"
+              [ "$round" = "3" ] && break
+              sleep 600
+            done
+            if [ "$ok" != "1" ]; then
+              echo "::error::$ep: the voice service refused three batches over twenty minutes; no clips for this episode"
+              exit 1
+            fi
           done
 
       - name: Keep the clips as an artifact

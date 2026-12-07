@@ -1,8 +1,8 @@
 {
  "_note": "Topic queue for «أول مرة أعرف». A run draws the next topic for its day instead of picking one at a time; that is what makes ten Shorts a day possible without making them alike. Filled by one batch vote pass over the week's candidate list, then topped up weekly.",
  "channel": "awelmarra-eg",
- "voted_at": null,
- "vote_note": "40 topics drafted 2026-12-07 by the pipeline agent; the four-tool batch vote has NOT been run on them yet, so each carries status=drafted, vote=pending. Nothing publishes from a topic that is still pending.",
+ "voted_at": "2026-12-07T16:35:00Z",
+ "vote_note": "Three-tool batch vote 2026-12-07: ChatGPT, Gemini and Meta each returned موافق/متحفظ on all 40 topics; Grok missing, so the 3-of-4 rule applies. A topic is approved only when all three answering tools said موافق. Approved 15, rejected 25. A rejected topic keeps its conditions and does not publish until the conditions are met and it is re-voted.",
  "topics": [
   {
    "id": "aw-001",
@@ -13,8 +13,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "صحّح مدة التوقف لـ 8 سنين مش 7"
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-002",
@@ -25,8 +40,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-003",
@@ -37,8 +67,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "حدّد مصدرًا وترتيبًا رقميًا للزحام"
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "اذكر الترتيب الفعلي برقم موثق حديثًا بدل الاكتفاء بوصفه من الأكبر في أفريقيا."
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "حدّد مصدر ترتيب الزحمة أو احذف الرقم"
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-004",
@@ -49,8 +94,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "صحّح تفسير الملوحة؛ التبخر وحده مش كفاية"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-005",
@@ -61,8 +121,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-006",
@@ -73,8 +148,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "فرّق بين المياه العذبة والمياه الصالحة والمتاحة للشرب"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-007",
@@ -85,8 +175,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-008",
@@ -97,8 +202,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "حدّد المقصود بتأسيس القاهرة والعواصم المقارنة"
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "حدد مقصودك بدقة (مدن مثل لندن وباريس وروما أقدم من القاهرة الفاطمية)."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-009",
@@ -109,8 +229,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "اذكر اسم جبل سانت كاترين وارتفاعه الموثق"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-010",
@@ -121,8 +256,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "مصر محطة مهمة وليست إجبارية لكل الطيور المهاجرة"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-011",
@@ -133,8 +283,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-012",
@@ -145,8 +310,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "صحّح العدد؛ لا تخلط بين المواقع الأثرية وموقع التراث العالمي"
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "صحح المعلومة (الأقصر موقع واحد يضم عدة معابد، وليست ثلاثة مواقع منفصلة على القائمة)."
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "الأقصر موقع يونسكو واحد مش تلاتة"
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-013",
@@ -157,8 +337,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-014",
@@ -169,8 +364,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "صِغها كحقيقة ثقافية وعلمية واضحة بعيدًا عن الانطباع الشخصي في التذوق."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-015",
@@ -181,8 +391,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "القرويين في فاس، ووصفها كأقدم جامعة محل خلاف"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-016",
@@ -193,8 +418,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "استخدم نسبة موثقة ومحددة للسكان والمساحة"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "وضّح أن 8% تقدير تقريبي مش رقم رسمي ثابت"
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-017",
@@ -205,8 +445,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-018",
@@ -217,8 +472,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "اربط الفرق بخط العرض أو ميل محور الأرض صيفًا وشتاءً وليس خط الطول فقط (القاهرة وأسوان متقاربتان في خط الطول)."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-019",
@@ -229,8 +499,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "الرمل مش هو السبب الأساسي لفقد الحرارة"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-020",
@@ -241,8 +526,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-021",
@@ -253,8 +553,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "تجنّب تعميم سبب التخزين على كل الصوامع المصرية القديمة"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "اربط التخزين بأدلة أثرية محددة مش تعميم"
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-022",
@@ -265,8 +580,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "حدّد بحيرة ومصدرًا يثبت التصدير"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-023",
@@ -277,8 +607,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "حدّد عملية جسدية واحدة ورقمًا موثقًا"
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "حدد عملية بيولوجية واحدة بعينها (مثل إنتاج خلايا الدم الحمراء) ليصبح العنوان دقيقًا."
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "حدّد عملية واحدة محددة بدل تعميم عن الجسم"
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-024",
@@ -289,8 +634,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "وضح أن الكثبان الرملية هي التي تزحف وتدفن الطرق، وليس الطريق نفسه يتحرك."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-025",
@@ -301,8 +661,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "سمِّ حيًا مصريًا محددًا وموثقًا"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-026",
@@ -313,8 +688,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "لا تنسب زيادة الحلاوة لفرق حرارة الليل والنهار دون دليل"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-027",
@@ -325,8 +715,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-028",
@@ -337,8 +742,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "ابتعد عن الأسئلة الرقمية التي لا تملك إجابة ثابتة، وركّز على ظاهرة تتابع الأذان بسبب كثافة المساجد."
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "صيغ السؤال عن كثافة المساجد مش عدد مرات الأذان"
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-029",
@@ -349,8 +769,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-030",
@@ -361,8 +796,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "حدّد مراحل توزيع قيمة طن القطن بمثال موثق"
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "ركّز على مراحل التصنيع والقيمة المضافة (الغزل والنسيج) لتجنب الطابع التجاري أو الأسعار."
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "حدّد مرحلة واحدة من سلسلة القطن بدل السؤال العام"
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-031",
@@ -373,8 +823,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "صحّح وصف مصدر مياه الفيوم ومسارها"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-032",
@@ -385,8 +850,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-033",
@@ -397,8 +877,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-034",
@@ -409,8 +904,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "لا تنسب نقص الأسماك للسد وحده"
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "دقق السبب العلمي (حجز الطمي والعناصر الغذائية خلف السد، وتغيّر نوعية الأسماك لا انقراضها)."
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "تجنّب ربط مباشر وحيد بين السد ونقص السمك"
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-035",
@@ -421,8 +931,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-036",
@@ -433,8 +958,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "فرّق بين شدة الإشعاع ودرجة الحرارة"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-037",
@@ -445,8 +985,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-038",
@@ -457,8 +1012,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-039",
@@ -469,8 +1039,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "approved",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   },
   {
    "id": "aw-040",
@@ -481,8 +1066,23 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "drafted",
-   "vote": "pending"
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "تجنّب ادعاء أن لمسة واحدة تزيل طبقة الحماية دائمًا"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": ""
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T16:35:00Z"
   }
  ]
 }

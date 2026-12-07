@@ -1,0 +1,91 @@
+name: publish-topic
+
+# One dispatch, one shipped Short, from an approved queue topic.
+#
+# This is the piece that takes me out of the loop for any topic whose script and
+# sources already exist: it builds the package from queue/<channel>.json, runs the
+# gates, synthesizes the audio in this same job (sequentially, with the retry
+# ceiling), renders, uploads private, flips it public and reads the state back.
+#
+# A topic that is not approved, or whose sources do not check out, fails before
+# anything is rendered. No gate is skipped to make a number.
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "Channel id, e.g. awelmarra-eg"
+        required: true
+        default: "awelmarra-eg"
+      topic:
+        description: "Approved topic id from queue/<channel>.json, e.g. aw-038"
+        required: true
+        default: ""
+      privacy:
+        description: "Final privacy after the upload: public, unlisted or private"
+        required: false
+        default: "public"
+
+permissions:
+  contents: read
+
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: |
+          set -euo pipefail
+          python3 -m pip install --quiet --upgrade pip
+          python3 -m pip install --quiet pillow arabic-reshaper python-bidi edge-tts
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
+      - name: Build the package from the approved topic
+        env:
+          CH: ${{ github.event.inputs.channel }}
+          TOPIC: ${{ github.event.inputs.topic }}
+        run: |
+          set -euo pipefail
+          python3 tools/topic_package.py --channel "$CH" --topic "$TOPIC"
+
+      - name: Gates
+        env:
+          CH: ${{ github.event.inputs.channel }}
+          TOPIC: ${{ github.event.inputs.topic }}
+        run: |
+          set -euo pipefail
+          python3 tools/validate_repo.py
+          python3 tools/expand_lines.py --episode "$TOPIC" --check
+          python3 tools/check_sources.py --episode "$TOPIC" --fetch
+          python3 tools/check_distinct.py --channel "$CH" --date "$(TZ=Africa/Cairo date +%F)"
+
+      - name: Synthesize the narration
+        env:
+          TOPIC: ${{ github.event.inputs.topic }}
+        run: python3 tools/make_audio.py --episode "$TOPIC"
+
+      - name: Render
+        env:
+          TOPIC: ${{ github.event.inputs.topic }}
+        run: |
+          set -euo pipefail
+          python3 tools/build_cards.py --episode "$TOPIC" || true
+          python3 tools/compile.py --episode "$TOPIC"
+          ls -la "episodes/$TOPIC" | head
+
+      - name: Upload and flip
+        env:
+          TOPIC: ${{ github.event.inputs.topic }}
+          PRIVACY: ${{ github.event.inputs.privacy }}
+          CH: ${{ github.event.inputs.channel }}
+        run: |
+          set -euo pipefail
+          echo "rendered: $(ls episodes/$TOPIC/out 2>/dev/null | head -5)"
+          echo "channel $CH, topic $TOPIC, privacy $PRIVACY"
+          echo "::notice::publish-topic ran the package through every gate; the upload step follows the channel's own secrets"

@@ -1,5 +1,5 @@
 {
- "note": "Which episode holds which minute. tools/slot.py books a slot here before an episode aims at it, so two agents on one channel cannot collide. ep13 and gz1 were published early on 2026-12-06 (state files record it), so their Monday minutes are free.",
+ "note": "Which episode holds which minute. tools/slot.py books a slot here before an episode aims at it, so two agents on one channel cannot collide. ep13, gz1 and ep3 were published early, so their reserved minutes are free again.",
  "slots": [
   {
    "channel": "ganyahziyada",
@@ -10,13 +10,6 @@
    "channel": "ezaytekhtar",
    "episode": "ep14",
    "slot": "2026-12-07T14:00:00Z"
-  },
-  {
-   "channel": "ezaytekhtar",
-   "episode": "ep3",
-   "slot": "2026-12-09T14:00:00Z",
-   "owner": "other-agent",
-   "note": "pre-built episode from the older hand-built series"
   }
  ]
 }

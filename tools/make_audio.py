@@ -69,16 +69,18 @@ def main():
             mp3 = Path(td) / "clip.mp3"
             cmd = ["edge-tts", "--voice", tts["voice"], "--rate", tts["rate"],
                    "--text", text, "--write-media", str(mp3)]
-            # the free endpoint drops connections under load; three tries with a
-            # growing pause is cheaper than a failed 20-clip run
-            for attempt in range(3):
+            # the free endpoint drops bursts of connections (close code 1006) for
+            # a few seconds at a time, measured 2026-12-07: one batch gave 1 of 3
+            # and the next gave 4 of 4 within a minute. Six tries with a doubling
+            # pause rides a burst out; a five-minute render should not die on it.
+            for attempt in range(6):
                 r = subprocess.run(cmd, capture_output=True, text=True)
                 if r.returncode == 0 and mp3.exists() and mp3.stat().st_size > 0:
                     break
-                if attempt == 2:
+                if attempt == 5:
                     raise SystemExit("edge-tts failed on clip %s: %s" % (k, (r.stderr or r.stdout)[-400:]))
                 print("  clip %s: retry %d (%s)" % (k, attempt + 1, (r.stderr or r.stdout).strip().splitlines()[-1][:90]))
-                time.sleep(4 * (attempt + 1))
+                time.sleep(min(30, 3 * (2 ** attempt)))
             m4a = outdir / ("%s.m4a" % k)
             r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(mp3),
                                 "-ac", "1", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", str(m4a)],

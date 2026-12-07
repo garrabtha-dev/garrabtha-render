@@ -1,0 +1,63 @@
+name: machine-06
+
+# Machine 06 of 10: one of the ten parallel render lanes.
+#
+# Marwan's instruction, 2026-12-07: ten machines running at the same time, each
+# taking a piece of the work. This lane takes the topics of the day whose global
+# index % 10 == 5, so the ten lanes cover the day between them and no two
+# render the same idea. The gates are identical in all ten: validate_repo,
+# check_facts (amazon.eg and its tag), check_religious for سكينة, and check_distinct
+# per channel. A lane that skips a gate is worse than a lane that does not exist.
+#
+# mode=plan runs the gates and prints the slice (cheap, no render).
+# mode=render also dispatches render-episode for its packages, upload private with
+# publish_at at the channel's own slot - never public from here.
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Day to work (YYYY-MM-DD). Empty = today in Cairo."
+        required: false
+        default: ""
+      mode:
+        description: "plan = gates only, render = gates then dispatch the renders"
+        type: choice
+        options: [plan, render]
+        default: plan
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  # One run per machine at a time. Different machines never share a group, which is
+  # the whole point: 10 lanes, 10 concurrent runs.
+  group: machine-06
+  cancel-in-progress: false
+
+jobs:
+  machine-06:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Resolve the day
+        id: day
+        run: |
+          set -euo pipefail
+          d="${{ github.event.inputs.date }}"
+          if [ -z "$d" ]; then d=$(TZ=Africa/Cairo date +%F); fi
+          echo "date=$d" >> "$GITHUB_OUTPUT"
+          echo "machine 06 working $d in mode ${{ github.event.inputs.mode }}"
+
+      - name: Take this machine's slice and run its gates
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DATE: ${{ steps.day.outputs.date }}
+          MODE: ${{ github.event.inputs.mode }}
+        run: python3 tools/machine_slice.py --machine 6 --date "$DATE" --mode "$MODE"

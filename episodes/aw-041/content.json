@@ -1,0 +1,69 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "بحر من الرمل",
+    "bullets": [
+     "اسمه بحر الرمال العظيم",
+     "في غرب مصر",
+     "اللي فيه رمل مش مياه"
+    ]
+   },
+   {
+    "headline": "المساحة",
+    "bullets": [
+     "حوالي {fact.area} كيلو متر مربع",
+     "من غرب مصر لشرق ليبيا"
+    ]
+   },
+   {
+    "headline": "الطول والعرض",
+    "bullets": [
+     "حوالي {fact.ns_km} كيلو شمال جنوب",
+     "وحوالي {fact.ew_km} كيلو شرق غرب"
+    ]
+   },
+   {
+    "headline": "أغلبه كثبان",
+    "bullets": [
+     "كثبان رمل",
+     "مش أرض مستوية"
+    ]
+   },
+   {
+    "headline": "قد إيه من الصحرا الغربية",
+    "bullets": [
+     "حوالي {fact.pct} بالمئة",
+     "من مساحة الصحرا الغربية"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Wikipedia, Great Sand Sea — read 2026-12-07"
+ }
+}

@@ -89,6 +89,9 @@ jobs:
           GZ_CLIENT_ID: ${{ secrets.GZ_CLIENT_ID }}
           GZ_CLIENT_SECRET: ${{ secrets.GZ_CLIENT_SECRET }}
           GZ_REFRESH_TOKEN: ${{ secrets.GZ_REFRESH_TOKEN }}
+          AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
+          AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
+          AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
           EP: ${{ github.event.inputs.episode }}
           DRY: ${{ github.event.inputs.dry_run }}
         run: |

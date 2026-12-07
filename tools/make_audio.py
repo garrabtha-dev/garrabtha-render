@@ -73,14 +73,17 @@ def main():
             # a few seconds at a time, measured 2026-12-07: one batch gave 1 of 3
             # and the next gave 4 of 4 within a minute. Six tries with a doubling
             # pause rides a burst out; a five-minute render should not die on it.
-            for attempt in range(6):
+            # measured again 2026-12-07 19:32: six tries with a doubling pause all
+            # hit 1006 on clip 00 and cost 2m20s, so a burst can outlast six. Twelve
+            # tries capped at 45s rides out roughly seven minutes of refusal.
+            for attempt in range(12):
                 r = subprocess.run(cmd, capture_output=True, text=True)
                 if r.returncode == 0 and mp3.exists() and mp3.stat().st_size > 0:
                     break
-                if attempt == 5:
+                if attempt == 11:
                     raise SystemExit("edge-tts failed on clip %s: %s" % (k, (r.stderr or r.stdout)[-400:]))
                 print("  clip %s: retry %d (%s)" % (k, attempt + 1, (r.stderr or r.stdout).strip().splitlines()[-1][:90]))
-                time.sleep(min(30, 3 * (2 ** attempt)))
+                time.sleep(min(45, 3 * (2 ** attempt)))
             m4a = outdir / ("%s.m4a" % k)
             r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(mp3),
                                 "-ac", "1", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", str(m4a)],

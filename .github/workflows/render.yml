@@ -431,15 +431,24 @@ jobs:
           LONG_ID: ${{ steps.upload.outputs.long_id }}
         run: |
           set -euo pipefail
-          if [ -z "$LONG_ID" ]; then echo "no long video id, skipping the comment"; exit 0; fi
+          # A Short-only run has no long id, and gating on LONG_ID is why the six
+          # Shorts published on 2026-12-07 went out with no affiliate comment at all.
+          # Comment on every id this run uploaded: /tmp/staged_ids.txt is written by
+          # the upload step as "<shape> <id>" lines.
+          IDS="$(awk '{print $2}' /tmp/staged_ids.txt 2>/dev/null | tr '\n' ' ')"
+          [ -z "$IDS" ] && IDS="$LONG_ID"
+          if [ -z "$IDS" ]; then echo "no uploaded id in this run, skipping the comment"; exit 0; fi
           # the comment is built from listings.json unless one was typed in by hand,
           # so the tagged Amazon link cannot depend on somebody remembering it
           if [ -z "$FIRST_COMMENT" ]; then
             FIRST_COMMENT="$(python3 tools/first_comment.py --episode "${{ github.event.inputs.episode }}")"
           fi
           if [ -z "$FIRST_COMMENT" ]; then echo "no comment text for this episode"; exit 0; fi
-          python3 tools/yt_comment.py --video "$LONG_ID" --text "$FIRST_COMMENT" \
-            || echo "::warning title=Comment not posted::the video is published; the comment failed (usually a missing comment scope on the channel authorisation). Post it by hand or re-authorise with the comment scope."
+          for vid in $IDS; do
+            python3 tools/yt_comment.py --video "$vid" --text "$FIRST_COMMENT" \
+              && echo "commented on $vid" \
+              || echo "::warning title=Comment not posted on $vid::the video is published; the comment failed (usually a missing comment scope on the channel authorisation)."
+          done
 
       - name: Publish master to public release
         if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.release == 'true' }}

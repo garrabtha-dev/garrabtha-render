@@ -1,0 +1,27 @@
+{
+  "id": "awelmarra-eg",
+  "version": 1,
+  "name": "أول مرة أعرف",
+  "handle": "@awelmarra-eg",
+  "look": {
+    "font": "Cairo-ExtraBold.ttf",
+    "cover_16x9": "episodes/ep2/covers/EP2_COVER_16x9.png",
+    "cover_9x16": "episodes/ep2/covers/EP2_COVER_9x16.png",
+    "default_template": "card_hold",
+    "default_character": "garrabtha_narrator"
+  },
+  "upload": {
+    "provider": "youtube",
+    "secret_prefix": "AW_",
+    "privacy": "private",
+    "category_id": "27",
+    "default_language": "ar",
+    "publish_slot_utc": "16:00",
+    "publish_days": [
+      1,
+      3,
+      5
+    ]
+  },
+  "_note": "Fourth channel: short facts about Egypt and the world, no prices, so no price read blocks it. Its own look and its own grant (AW_ prefix); shares the render and publish code with the others. Slot 16:00Z = 18:00 Cairo, chosen so it never shares a minute with ezaytekhtar (14:00Z) or ganyahziyada (18:00Z)."
+}

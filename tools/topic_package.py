@@ -195,7 +195,7 @@ def main():
         {"note": "كارت لكل سطر منطوق. كل كلمة هنا مأخوذة من السطر في narration.json.",
          "badge": badge, "label": label, "footnote": footnote, "cards": cards},
         ensure_ascii=False, indent=1), encoding="utf-8")
-    (ep / "content.json").write_text(json.dumps({"slots": content}, ensure_ascii=False, indent=1), encoding="utf-8")
+    (ep / "content.json").write_text(json.dumps({"channel": args.channel, "slots": content}, ensure_ascii=False, indent=1), encoding="utf-8")
 
     short_ids = script.get("short_clips") or [("%02d" % i) for i in range(len(clips))]
     (ep / "short.json").write_text(json.dumps(

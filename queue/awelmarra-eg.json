@@ -95,7 +95,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -111,7 +111,8 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "note": "package built and gated 2026-12-07; audio and render still to run"
   },
   {
    "id": "aw-003",
@@ -923,7 +924,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -939,7 +940,8 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "note": "package built and gated 2026-12-07; audio and render still to run"
   },
   {
    "id": "aw-021",
@@ -1665,7 +1667,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1681,7 +1683,9 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "video_id": "EseNXJ_PKhU",
+   "published_at": "2026-12-07T18:21:00Z"
   },
   {
    "id": "aw-038",
@@ -1831,7 +1835,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1847,7 +1851,9 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "video_id": "KcWmqKH4ndQ",
+   "published_at": "2026-12-07T18:21:00Z"
   },
   {
    "id": "aw-040",

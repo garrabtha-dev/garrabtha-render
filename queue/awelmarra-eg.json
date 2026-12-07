@@ -231,7 +231,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -247,7 +247,9 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "video_id": "FKvS85_MFe4",
+   "published_at": "2026-12-07T17:46:00Z"
   },
   {
    "id": "aw-006",
@@ -339,7 +341,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -355,7 +357,9 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "video_id": "xSVWoFPYLSw",
+   "published_at": "2026-12-07T17:46:00Z"
   },
   {
    "id": "aw-008",
@@ -558,7 +562,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -574,7 +578,9 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "video_id": "timW27tckr8",
+   "published_at": "2026-12-07T17:46:00Z"
   },
   {
    "id": "aw-014",
@@ -1047,7 +1053,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1063,7 +1069,9 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "video_id": "TfuTI4nfxDo",
+   "published_at": "2026-12-07T17:46:00Z"
   },
   {
    "id": "aw-028",
@@ -1318,7 +1326,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1334,7 +1342,9 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "video_id": "2gkRKT1p1XM",
+   "published_at": "2026-12-07T17:46:00Z"
   },
   {
    "id": "aw-036",
@@ -1512,7 +1522,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1528,7 +1538,9 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "video_id": "4qKNJXFo5wQ",
+   "published_at": "2026-12-07T17:46:00Z"
   },
   {
    "id": "aw-039",

@@ -35,7 +35,7 @@
   "05": "جوميا: {listing.jumia1.price} جنيه، وكان {listing.jumia1.was}، ومكتوب ضمان سنتين.",
   "06": "كارفور: {listing.carrefour.price} جنيه.",
   "07": "رنين كاتب {listing.raneen.price} جنيه، وكان {listing.raneen.was}، بس الصفحة كاتبة غير متوفر.",
-  "08": "وأغلى عرض على جوميا: {listing.jumia2.price} جنيه، وكان {listing.jumia2.was}.",
+  "08": "وأغلى عرض على جوميا: {listing.jumia2.price} جنيه، وكان {listing.jumia2.was}. والعرضين اللي على جوميا دول من بائعين مختلفين، مش سعر واحد متكرر.",
   "09": "ونون عنده نسخة تانية، موديل {fact.model90}، بـ{fact.noon90} جنيه، وكاتب إن فيه واحدة بس.",
   "10": "السعة {fact.capacity_ml} مللي، والقدرة {fact.watt} وات.",
   "11": "الجسم ستانلس ستيل، وعنصر التسخين مسطح.",

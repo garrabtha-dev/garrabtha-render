@@ -176,10 +176,7 @@ def main():
                 bullets=cards[cid]["bullets"],
                 badge=badge, label=label, footnote=footnote,
             )
-        content.append({"id": cid, "audio": "audio/%s.m4a" % cid,
-                        "cards": {"16x9": "cards/%s_16x9.png" % cid,
-                                  "9x16": "cards/%s_9x16.png" % cid},
-                        "text": clip["line"]})
+        content.append({"id": cid, "text": clip["line"]})
 
     narration = {
         "note": "المرجع النهائي هو الصوت. الملف ده هو النص اللي الصوت بيتولد منه.",
@@ -195,7 +192,22 @@ def main():
         {"note": "كارت لكل سطر منطوق. كل كلمة هنا مأخوذة من السطر في narration.json.",
          "badge": badge, "label": label, "footnote": footnote, "cards": cards},
         ensure_ascii=False, indent=1), encoding="utf-8")
-    (ep / "content.json").write_text(json.dumps({"channel": args.channel, "slots": content}, ensure_ascii=False, indent=1), encoding="utf-8")
+    # content.json keeps the shape compile.py already reads: parallel lists under
+    # slots, not one record per clip
+    slots = {
+        "card": ["cards/%s_{shape}.png" % c["id"] for c in content],
+        "voice": ["audio/%s.m4a" % c["id"] for c in content],
+        "chart_data": [None] * len(content),
+        "card_text": [{"headline": cards[c["id"]]["headline"],
+                       "bullets": cards[c["id"]]["bullets"]} for c in content],
+        "badge": badge,
+        "spec_label": label,
+        "spec_footnote": footnote,
+    }
+    (ep / "content.json").write_text(json.dumps(
+        {"template": (cfg.get("look") or {}).get("default_template") or "card_hold",
+         "channel": args.channel, "shape": "16x9", "slots": slots},
+        ensure_ascii=False, indent=1), encoding="utf-8")
 
     short_ids = script.get("short_clips") or [("%02d" % i) for i in range(len(clips))]
     (ep / "short.json").write_text(json.dumps(

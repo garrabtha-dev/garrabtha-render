@@ -1,41 +1,58 @@
 {
+ "template": "card_hold",
  "channel": "awelmarra-eg",
- "slots": [
-  {
-   "id": "00",
-   "audio": "audio/00.m4a",
-   "cards": {
-    "16x9": "cards/00_16x9.png",
-    "9x16": "cards/00_9x16.png"
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "مش تلاتة بس",
+    "bullets": [
+     "التلاتة المشهورين",
+     "وفيه غيرهم"
+    ]
    },
-   "text": "الأهرامات المشهورة تلاتة، بس مش هما كل الأهرامات في مصر."
-  },
-  {
-   "id": "01",
-   "audio": "audio/01.m4a",
-   "cards": {
-    "16x9": "cards/01_16x9.png",
-    "9x16": "cards/01_9x16.png"
+   {
+    "headline": "قبلهم وبعدهم",
+    "bullets": [
+     "أهرامات قبل التلاتة",
+     "وأهرامات بعدهم"
+    ]
    },
-   "text": "فيه أهرامات تانية، منها اللي اتبنى قبلهم ومنها اللي بعدهم."
-  },
-  {
-   "id": "02",
-   "audio": "audio/02.m4a",
-   "cards": {
-    "16x9": "cards/02_16x9.png",
-    "9x16": "cards/02_9x16.png"
+   {
+    "headline": "مش كلها زي بعضها",
+    "bullets": [
+     "بعضها لسه على حاله",
+     "وبعضها اتأثر بالزمن"
+    ]
    },
-   "text": "وبعضها لسه على حاله، وبعضها اتأثر بالزمن."
-  },
-  {
-   "id": "03",
-   "audio": "audio/03.m4a",
-   "cards": {
-    "16x9": "cards/03_16x9.png",
-    "9x16": "cards/03_9x16.png"
-   },
-   "text": "عشان كده الأهرامات في مصر مش مكان واحد ولا شكل واحد."
-  }
- ]
+   {
+    "headline": "مش مكان واحد",
+    "bullets": [
+     "مش شكل واحد",
+     "ولا مكان واحد"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "حقائق عامة عن الأهرامات — read 2026-12-07"
+ }
 }

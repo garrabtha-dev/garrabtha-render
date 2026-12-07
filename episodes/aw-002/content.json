@@ -1,41 +1,58 @@
 {
+ "template": "card_hold",
  "channel": "awelmarra-eg",
- "slots": [
-  {
-   "id": "00",
-   "audio": "audio/00.m4a",
-   "cards": {
-    "16x9": "cards/00_16x9.png",
-    "9x16": "cards/00_9x16.png"
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "مكانتش درجات سلم",
+    "bullets": [
+     "كان ليها غطا حجر جيري أبيض",
+     "الغطا اتشال على مدى قرون"
+    ]
    },
-   "text": "الأهرامات النهاردة درجات سلم، ومش كده كانت في الأصل."
-  },
-  {
-   "id": "01",
-   "audio": "audio/01.m4a",
-   "cards": {
-    "16x9": "cards/01_16x9.png",
-    "9x16": "cards/01_9x16.png"
+   {
+    "headline": "الحجر الأبيض جاي من طرة",
+    "bullets": [
+     "حجر جيري أبيض",
+     "من الناحية التانية من النيل"
+    ]
    },
-   "text": "الغطا كان حجر جيري أبيض، وجزء منه جاي من طرة على الناحية التانية من النيل."
-  },
-  {
-   "id": "02",
-   "audio": "audio/02.m4a",
-   "cards": {
-    "16x9": "cards/02_16x9.png",
-    "9x16": "cards/02_9x16.png"
+   {
+    "headline": "الغطا راح فين؟",
+    "bullets": [
+     "اتشال على مدى قرون",
+     "اتعاد استخدامه في مباني"
+    ]
    },
-   "text": "الغطا اتشال على مدى قرون، والحجر اتعاد استخدامه في مباني تانية."
-  },
-  {
-   "id": "03",
-   "audio": "audio/03.m4a",
-   "cards": {
-    "16x9": "cards/03_16x9.png",
-    "9x16": "cards/03_9x16.png"
-   },
-   "text": "اللي فاضل هو الحجر اللي كان تحته، وده اللي بيدينا شكل الدرج."
-  }
- ]
+   {
+    "headline": "اللي فاضل",
+    "bullets": [
+     "الحجر اللي تحته",
+     "وده شكل الدرج"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Smithsonian, Ancient Egypt — read 2026-12-07"
+ }
 }

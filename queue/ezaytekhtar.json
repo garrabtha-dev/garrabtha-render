@@ -729,10 +729,27 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/braun-breakfast-ht1010wh-toaster-2-slots-8-browning-settings-bun-warmer-900-watts-white-135203476.html|https://www.jumia.com.eg/raf-r.2102-slice-toaster-900-watt-2-slices-133634993.html",
    "source_hint": "أسعار المتطلبات من صفحة المنتج نفسها وقت البناء",
-   "note": "built 2026-12-08 08:00 Cairo. Both jumia pages fetched live, price shown so in stock: Braun HT1010WH EGP 3,150 (900 W, 2 slots, 8 browning settings, bun warmer, removable crumb tray); RAF R.2102 EGP 1,210 (900 W, 2 slices, electronic variable browning control, defrost). Same class, same wattage, same slot count. Castle TS1090-BK held as a backup page (900 W, 7 settings, EGP 2,111)."
+   "note": "approved 3/3 (grok missing) 2026-12-08 08:02 Cairo. Braun HT1010WH: 900 W, 2 slots, 8 browning settings, bun warmer, crumb tray. RAF R.2102: 900 W, 2 slices, defrost, reheat, cancel, high-lift, crumb tray, variable browning control with NO stated number. Braun price read 3,150 at 08:00 and Gemini read 2,825 minutes later: re-read both prices at build and drop any number that moved.",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "التزم بالقول إن الاثنين 900 واط ولفتحتين، لكن براون وحده مذكور له 8 درجات تحميص وسخان للمخبوزات؛ لا تنسب عدد درجات تحميص محددًا إلى RAF، ولا تستنتج تفوقًا في الأداء. الأسعار تُذكر فقط إذا ظلت 3,150 و1,210 جنيه وقت تسجيل الفيديو."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "تحديث سعر براون إلى 2,825 جنيه بدلاً من 3,150 جنيه، والالتزام بذكر وظائف صفحة RAF فقط (فك التجميد، إعادة التسخين، زر الإيقاف، الرفع العالي، صينية الفتات) دون اختراع عدد درجات تحميص له لأنه غير مكتوب في صفحته."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "نقول في الفيديو إن صفحة RAF لا تذكر عدد درجات التحميص بل «تحكّم متغير» فقط، فلا نخترع لها رقمًا، والسعران وقت البناء فقط دون أي حكم على سرعة التحميص أو النتيجة أو الأداء."
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-08T05:02:00Z",
+   "condition_met": "pending build: no invented browning count for RAF, say its page only says variable control; prices re-read at build; no performance claim"
   }
  ]
 }

@@ -719,6 +719,20 @@
    },
    "voted_at": "2026-12-08T04:34:00Z",
    "condition_met": "pending build: quote both seller pages verbatim at build time; price re-read from the page, never carried over from this vote"
+  },
+  {
+   "id": "ez-025",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "توستر فتحتين 900 واط: براون ولا RAF؟",
+   "hook": "مقارنة بين توسترين 900 واط بفتحتين من صفحتي منتج على جوميا: صفحة بائع واحدة مثبتة لكل واحد، والمقارنة في القدرة وعدد الفتحات وعدد درجات التحميص والوظائف (بون وارمر، ديفروست، تجويف الفتات) المكتوبة على الصفحتين فقط. السعر يتقرأ من الصفحتين وقت البناء وممنوع يتنقل لو اتغير، وبدون أي حكم على سرعة التحميص أو النتيجة أو الأداء.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_vote",
+   "check_urls": "https://www.jumia.com.eg/braun-breakfast-ht1010wh-toaster-2-slots-8-browning-settings-bun-warmer-900-watts-white-135203476.html|https://www.jumia.com.eg/raf-r.2102-slice-toaster-900-watt-2-slices-133634993.html",
+   "source_hint": "أسعار المتطلبات من صفحة المنتج نفسها وقت البناء",
+   "note": "built 2026-12-08 08:00 Cairo. Both jumia pages fetched live, price shown so in stock: Braun HT1010WH EGP 3,150 (900 W, 2 slots, 8 browning settings, bun warmer, removable crumb tray); RAF R.2102 EGP 1,210 (900 W, 2 slices, electronic variable browning control, defrost). Same class, same wattage, same slot count. Castle TS1090-BK held as a backup page (900 W, 7 settings, EGP 2,111)."
   }
  ]
 }

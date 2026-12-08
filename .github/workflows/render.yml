@@ -339,6 +339,12 @@ jobs:
             if [ -n "$ONLY" ]; then
               case "$(basename "$f")" in *"$ONLY"*) ;; *) echo "skip $f (upload_only=$ONLY)"; continue ;; esac
             fi
+            # one long video and one Short per episode: when the package rendered a
+            # Short, the 9x16 vertical master is the same content as the long video,
+            # so uploading it too would put a second copy of the episode on the channel
+            if [ -z "$ONLY" ] && compgen -G "out/*short*.mp4" >/dev/null; then
+              case "$(basename "$f")" in *9x16*) echo "skip $f (a Short exists: the 9x16 master is not uploaded)"; continue ;; esac
+            fi
             thumb=""
             case "$f" in
               *16x9*) if [ -f "$pkg/cover_16x9.png" ]; then thumb="--thumbnail $pkg/cover_16x9.png"; fi ;;

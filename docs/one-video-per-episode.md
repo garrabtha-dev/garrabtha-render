@@ -39,3 +39,12 @@ keeps `publishAt` only when `--publish-at` is passed.
 `uploaded id: <id>` for a new upload, `updated id: <id>` for an update, and the
 workflow reads either. The publish gate that follows is unchanged: the privacy
 state is read back from the API before anything is reported.
+
+## The workflow half
+
+`render.yml` uploads every rendered file by default, and a package with 16x9, 9x16
+and short renders three files. Two of them are the same episode. So the upload step
+now skips the 9x16 vertical master whenever the package also rendered a Short: the
+long video and the Short go up, the master stays on disk. An explicit
+`upload_only` input still wins, because that is an operator saying which file they
+mean.

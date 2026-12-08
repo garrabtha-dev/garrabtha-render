@@ -1,0 +1,40 @@
+{
+ "read_at": "2026-12-08T11:00:00+02:00",
+ "footer": "الأسعار يوم 8 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/iron.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {},
+ "charts": {},
+ "line_cards": {
+  "01": "twob",
+  "03": "jumia"
+ },
+ "no_amazon": "نفس الموديل FV2831E2 مش متوفر على أمازون مصر وقت بناء الفيديو: صفحة أمازون بتقول Currently unavailable.",
+ "cards": [
+  {
+   "id": "twob",
+   "img": "img/iron.jpg",
+   "store": "2B",
+   "price": 1699,
+   "was": 1799,
+   "host": "2b.com.eg",
+   "name": "FV2831E2 — 2200 واط",
+   "url": "https://2b.com.eg/en/tefal-express-steam-iron-2200-watt-blue-boreal-fv2831e2.html",
+   "note": "الصفحة كاتبة In Stock، ومكتوب إنها كانت 1,799."
+  },
+  {
+   "id": "jumia",
+   "img": "img/iron.jpg",
+   "store": "Jumia",
+   "price": 1759,
+   "host": "jumia.com.eg",
+   "name": "FV2831E2 — 2200 واط",
+   "url": "https://www.jumia.com.eg/tefal-express-steam-iron-2200w-blue-boreal-fv2831e2-134969246.html",
+   "note": "نفس الموديل ونفس اللون، والسعر اللي على الصفحة وقت القراءة."
+  }
+ ]
+}

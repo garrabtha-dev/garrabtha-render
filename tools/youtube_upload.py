@@ -22,10 +22,16 @@ workflow can run without the upload secret.
 import argparse
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+STATE_PATH = ROOT / "state" / "uploads.json"
+API = "https://www.googleapis.com/youtube/v3"
 
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 UPLOAD_URL = (
@@ -162,6 +168,133 @@ def set_thumbnail(token, video_id, path):
         return False
 
 
+# ---------------------------------------------------------------------------
+# one episode, one video
+#
+# The rule this enforces: an upload for an episode that already exists on the
+# channel updates the existing video instead of creating a second one. Two
+# sources of truth, in order: state/uploads.json (written after every upload
+# this tool makes) and a title scan of the channel's own uploads playlist.
+# A title match has to survive normalization, and the variant has to match, so
+# a Short never overwrites the long video of the same episode.
+# ---------------------------------------------------------------------------
+
+
+def norm_title(text):
+    """Title as compared, not as published: drop a trailing (v2)/(re-upload 2)
+    suffix that this tool itself adds, and collapse whitespace."""
+    t = (text or "").strip()
+    t = re.sub(r"\s*\((?:v|ver|re-?upload)\s*\d*\)\s*$", "", t, flags=re.I)
+    return re.sub(r"\s+", " ", t).strip().casefold()
+
+
+def load_state():
+    try:
+        with open(STATE_PATH, encoding="utf-8") as fh:
+            data = json.load(fh)
+        return data if isinstance(data, dict) else {}
+    except FileNotFoundError:
+        return {}
+    except (json.JSONDecodeError, OSError) as e:
+        print("note: state file unreadable (%s); starting a fresh one" % e)
+        return {}
+
+
+def save_state(state):
+    STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    tmp = STATE_PATH.with_suffix(".json.tmp")
+    with open(tmp, "w", encoding="utf-8") as fh:
+        json.dump(state, fh, ensure_ascii=False, indent=1, sort_keys=True)
+        fh.write("\n")
+    tmp.replace(STATE_PATH)
+
+
+def api_get(token, path, params):
+    url = API + path + "?" + urllib.parse.urlencode(params)
+    req = urllib.request.Request(url, headers={"Authorization": "Bearer " + token})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)
+
+
+def uploads_playlist_id(token):
+    data = api_get(token, "/channels", {"part": "contentDetails", "mine": "true"})
+    items = data.get("items") or []
+    if not items:
+        die("channels.list mine=true returned no channel for this token")
+    return items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+
+
+def channel_videos(token):
+    """Every video on the channel as (id, title, privacyStatus). Costs one unit
+    per fifty items for the playlist and one per fifty for the video details."""
+    playlist = uploads_playlist_id(token)
+    ids, page = [], None
+    while True:
+        params = {"part": "contentDetails", "maxResults": "50", "playlistId": playlist}
+        if page:
+            params["pageToken"] = page
+        data = api_get(token, "/playlistItems", params)
+        ids.extend(i["contentDetails"]["videoId"] for i in data.get("items", []))
+        page = data.get("nextPageToken")
+        if not page:
+            break
+    out = []
+    for k in range(0, len(ids), 50):
+        data = api_get(token, "/videos",
+                       {"part": "snippet,status", "id": ",".join(ids[k:k + 50])})
+        for it in data.get("items", []):
+            out.append((it["id"],
+                        (it.get("snippet") or {}).get("title", ""),
+                        (it.get("status") or {}).get("privacyStatus", "")))
+    return out
+
+
+def find_existing(token, episode, variant, title):
+    """Return (video_id, how) for a video that already carries this episode's
+    variant, or (None, "")."""
+    state = load_state()
+    key = "%s:%s" % (episode, variant)
+    ent = state.get(key) or {}
+    if ent.get("video_id"):
+        return ent["video_id"], "state/%s" % key
+    want = norm_title(title)
+    if not want:
+        return None, ""
+    taken = {v.get("video_id") for k, v in state.items()
+             if k.startswith(episode + ":") and k != key and isinstance(v, dict)}
+    for vid, t, privacy in channel_videos(token):
+        if norm_title(t) == want and vid not in taken:
+            return vid, "title match on %s (%s)" % (vid, privacy or "unknown")
+    return None, ""
+
+
+def update_existing(token, vid, body, publish_at):
+    """Rewrite snippet and status of a video that is already on the channel.
+    part=status replaces the whole status object, so every field this tool cares
+    about is resent rather than left to a default."""
+    status = dict(body["status"])
+    status.setdefault("embeddable", True)
+    status.setdefault("publicStatsViewable", True)
+    status.setdefault("license", "youtube")
+    if publish_at:
+        status["privacyStatus"] = "private"
+        status["publishAt"] = publish_at
+    payload = {"id": vid, "snippet": body["snippet"], "status": status}
+    req = urllib.request.Request(
+        API + "/videos?part=snippet,status",
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Authorization": "Bearer " + token,
+                 "Content-Type": "application/json; charset=UTF-8"},
+        method="PUT",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        die("update of existing video %s failed: HTTP %s %s"
+            % (vid, e.code, e.read().decode("utf-8", "replace")[:600]))
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--file", required=True)
@@ -172,6 +305,11 @@ def main():
     p.add_argument("--title-suffix", default="",
                    help="appended to the title at upload time only, e.g. ' (v2)' for a re-upload; "
                         "the metadata file stays clean so the suffix cannot leak into a publish")
+    p.add_argument("--episode", default="",
+                   help="episode id; defaults to the parent folder of --metadata")
+    p.add_argument("--on-exists", default="update", choices=["update", "skip", "insert"],
+                   help="what to do when this episode's video is already on the channel: "
+                        "update it in place (default), skip, or insert a second one anyway")
     p.add_argument("--dry-run", action="store_true")
     args = p.parse_args()
 
@@ -194,9 +332,32 @@ def main():
     if token is None:
         print("skipped: YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN not set")
         return
-    res = upload(token, args.file, body)
-    vid = res.get("id", "")
-    print("uploaded id: %s" % vid)
+    episode = args.episode or os.path.basename(os.path.dirname(os.path.abspath(args.metadata)))
+    if args.on_exists == "insert":
+        vid, how = None, ""
+    else:
+        vid, how = find_existing(token, episode, key, body["snippet"]["title"])
+    if vid:
+        print("episode %s variant %s already on the channel: %s" % (episode, key, vid))
+        print("found by: %s" % how)
+        if args.on_exists == "skip":
+            print("skipped: --on-exists skip")
+            return
+        res = update_existing(token, vid, body, args.publish_at)
+        print("updated id: %s" % vid)
+        print("no new upload: the existing video was updated in place")
+    else:
+        res = upload(token, args.file, body)
+        vid = res.get("id", "")
+        print("uploaded id: %s" % vid)
+    if vid:
+        state = load_state()
+        state["%s:%s" % (episode, key)] = {
+            "video_id": vid,
+            "title": body["snippet"]["title"],
+            "file": os.path.basename(args.file),
+        }
+        save_state(state)
     print("url: https://youtu.be/%s" % vid)
     print("status: %s" % json.dumps(res.get("status", {}), ensure_ascii=False))
     if args.thumbnail and vid:

@@ -346,9 +346,9 @@ jobs:
               *9x16*) if [ -f "$pkg/cover_9x16.png" ]; then thumb="--thumbnail $pkg/cover_9x16.png"; fi ;;
             esac
             result=$(python3 tools/youtube_upload.py --file "$f" --metadata "$pkg/youtube.json" \
-                     --privacy "$PRIVACY" ${PUBLISH_AT:+--publish-at "$PUBLISH_AT"} ${SUFFIX:+--title-suffix "$SUFFIX"} $thumb)
+                     --episode "$(basename "$pkg")" --privacy "$PRIVACY" ${PUBLISH_AT:+--publish-at "$PUBLISH_AT"} ${SUFFIX:+--title-suffix "$SUFFIX"} $thumb)
             printf '%s\n' "$result"
-            id=$(printf '%s\n' "$result" | sed -n 's/^uploaded id: //p' | head -1)
+            id=$(printf '%s\n' "$result" | sed -n -e 's/^uploaded id: //p' -e 's/^updated id: //p' | head -1)
             if [ -z "$id" ]; then echo "no id came back for $f, nothing to verify"; continue; fi
             # The publish gate: never report a state that was not read back from the API.
             want="$PRIVACY"; [ -n "$PUBLISH_AT" ] && want="private"

@@ -750,6 +750,21 @@
    },
    "voted_at": "2026-12-08T05:02:00Z",
    "condition_met": "pending build: no invented browning count for RAF, say its page only says variable control; prices re-read at build; no performance claim"
+  },
+  {
+   "id": "ez-026",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "أنكر R50i مقابل R50i NC: نفس الاسم، موديلين مختلفين",
+   "hook": "الاتنين على جوميا وبنفس اللون، بس رقم الموديل مختلف: A3949H11 و A3959H11. كل رقم في الفيديو من صفحة المنتج نفسها وقت البناء، والمقارنة في المواصفات المنشورة والسعر بس، ومفيش أي كلام عن جودة الصوت.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_vote",
+   "check_urls": "https://www.jumia.com.eg/anker-r50i-true-wireless-earbuds-a3949h11-black-51424826.html|https://www.jumia.com.eg/anker-soundcore-r50i-nc-wireless-earbuds-a3959h11-black-135205471.html",
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
+   "note": "rewrite of the ez-012 idea, meeting both dissenting conditions: the two versions are shown as two model numbers with their own store pages and published specs (ChatGPT), and no assumption is made about what NC adds beyond what the page states (Gemini). Both pages are Jumia so the voters can open them; 2B is blocked to the voters. Live read 2026-12-08 15:31 Cairo: A3949H11 1,255 (was 2,900), published specs 10H/30H playtime, 2 mics, IPX5; A3959H11 1,699 (was 2,000), published specs adaptive hybrid ANC + transparency, 4 mics, 10H/45H, BT 5.4, IP54. The 444 gap is arithmetic, not a published number. The A3949H11 listing showed a better seller cancellation record than the A3959H11 one, which the build can state as published.",
+   "voted_at": null
   }
  ]
 }

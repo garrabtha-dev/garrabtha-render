@@ -303,26 +303,27 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/fresh-smartpro-front-load-automatic-washing-machine-7-kg-capacity-1200-rpm-inverter-motor-steam-wash-diamond-drum-touch-screen-w7bldc1255pc-blds-black-135175970.html|https://www.jumia.com.eg/lg-front-load-washing-machine-7-kg-inverterwi-fi-platinum-silver-f4y2qyg6p-134184191.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
     "chatgpt": {
-     "vote": "no",
-     "condition": "المقارنة بين غسالتين مختلفتين في الفئة والتحميل الفعلي؛ لا تختزل القرار في السعة والموتور والضمان."
+     "vote": "yes",
+     "condition": "تثبيت صفحة بائع واحدة لكل غسالة، ومقارنة المواصفات المنشورة فقط دون استنتاج أداء الغسيل."
     },
     "gemini": {
      "vote": "yes",
-     "condition": "تثبيت صفحة بائع واحدة لغسالة Fresh SmartPro (لتعدد أسعارها بين 13,999 و14,478 جنيه) والالتزام بأن سرعة دوران LG F4Y2QYG6P المذكورة في مواصفات صفحة جوميا 1400 لفة."
+     "condition": "تثبيت رقم موديل Fresh SmartPro (مثل W7BLDC1255PC-BLDS) وصفحة بائع متاحة وقت البناء لكل غسالة، والالتزام فقط بالأرقام والمواصفات المكتوبة نصًّا على الصفحتين دون إضافة عدد برامج غير مذكور."
     },
     "meta": {
-     "vote": "no",
-     "condition": "-"
+     "vote": "yes",
+     "condition": "الالتزام بصفحة بائع واحدة مثبتة لكل غسالة وعدم الخروج عن الأرقام المكتوبة عليها"
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T23:00:00Z",
-   "note": "rewritten 2026-12-08 to answer ChatGPT's condition (no class-mismatch comparison, not reduced to capacity/motor/warranty) and Gemini's condition (one seller page each, quote LG spin speed from the page)."
+   "voted_at": "2026-12-07T23:02:00Z",
+   "note": "approved 3/3 (grok missing), rewrite vote 2026-12-08 02:02 Cairo.",
+   "condition_met": "pending build: the script must satisfy all three conditions verbatim"
   },
   {
    "id": "gz-012",
@@ -393,26 +394,27 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/bosch-2200-watt-bagless-vacuum-cleaner-bgs412234-42213530.html|https://www.jumia.com.eg/panasonic-mc-cl605-bagless-canister-vacuum-cleaner-max-2000w-megacyclone-jet-black-135508431.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
     "chatgpt": {
-     "vote": "no",
-     "condition": "لا تفترض أن الموديلين بلا كيس أو أن قدرة الموتور تعني شفطًا أقوى دون إثبات من الصفحتين."
+     "vote": "yes",
+     "condition": "تثبيت صفحة بائع واحدة لكل مكنسة، وعدم استنتاج قوة الشفط من الواط أو افتراض نوع الكيس."
     },
     "gemini": {
      "vote": "yes",
-     "condition": "تثبيت صفحة بائع واحدة لكل مكنسة وتوضيح أن بوش BGS412234 بقدرة 2200 واط وباناسونيك MC-CL605 بقدرة 2000 واط مع الالتزام بسعر كل صفحة مختارة."
+     "condition": "تثبيت صفحة بائع واحدة متاحة لكل مكنسة (BGS412234 مقابل MC-CL605) والاكتفاء بالبيانات الموثقة في الصفحة (مثل القدرة والسعة والفلتر) دون اختلاق ملحقات أو تفاصيل غير مكتوبة."
     },
     "meta": {
-     "vote": "no",
-     "condition": "-"
+     "vote": "yes",
+     "condition": "الالتزام بصفحة بائع واحدة مثبتة لكل مكنسة وعدم استنتاج الشفط من الواط"
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T23:00:00Z",
-   "note": "rewritten 2026-12-08 to answer ChatGPT's condition (no bagless assumption, no wattage-to-suction claim) and Gemini's condition (one seller page each, quote each motor wattage)."
+   "voted_at": "2026-12-07T23:02:00Z",
+   "note": "approved 3/3 (grok missing), rewrite vote 2026-12-08 02:02 Cairo.",
+   "condition_met": "pending build: the script must satisfy all three conditions verbatim"
   },
   {
    "id": "gz-015",
@@ -453,9 +455,26 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/toshiba-32-inch-smart-tv-32v35rp-134929127.html|https://www.jumia.com.eg/evolve-32-inch-hd-smart-led-tv-frameless-with-built-in-receiver-vld32sd-134404841.html",
-   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "تثبيت صفحة بائع واحدة لكل تلفزيون، والالتزام بالدقة والمنافذ والنظام المنشورة دون تقييم جودة الصورة."
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "صفحة Evolve VLD32SD على جوميا نفد مخزونها وتحتوي تناقضًا نصيًا في الدقة (HD في العنوان مقابل Real FHD Picture في الوصف)، كما أن صفحة Toshiba 32V35RP يظهر بها نفاد مخزون في أحد الروابط."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "الالتزام بالأرقام المكتوبة على صفحتي المنتج فقط دون أي حكم على جودة الصورة"
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T23:02:00Z",
+   "note": "rejected 1/3 at the 2026-12-08 02:02 Cairo vote: Gemini flagged the store page itself (stock/class), not the wording"
   },
   {
    "id": "gz-017",
@@ -466,9 +485,26 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_revote",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/hoover-h-handy-700-handheld-vacuum-cleaner-3in1-black-hh710t-135395092.html|https://www.jumia.com.eg/kenwood-handheld-bagless-vacuum-cleaner-120w-wet-dry-silver-hvp19.000bw-white-134537939.html",
-   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "تثبيت صفحة بائع واحدة لكل مكنسة، والاقتصار على السعة والقدرة والملحقات المنشورة دون استنتاج قوة الشفط أو تجربة الاستخدام."
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "مكنسة Hoover H-Handy 700 غير متوفرة بصفحة منتج مؤكدة على جوميا مصر (بينما Kenwood HVP19 سلكية 120 واط مقابل هوفر لاسلكية بالبطارية 11.1 فولت، مما يخلق مقارنة غير متكافئة بين سلكية ولاسلكية)."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "الالتزام بالسعة والقدرة والملحقات المكتوبة على صفحتي المنتج فقط دون أي كلام عن الشفط"
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T23:02:00Z",
+   "note": "rejected 1/3 at the 2026-12-08 02:02 Cairo vote: Gemini flagged the store page itself (stock/class), not the wording"
   }
  ]
 }

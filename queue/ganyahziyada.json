@@ -506,6 +506,68 @@
    },
    "voted_at": "2026-12-07T23:02:00Z",
    "note": "rejected 1/3 at the 2026-12-08 02:02 Cairo vote: Gemini flagged the store page itself (stock/class), not the wording"
+  },
+  {
+   "id": "gz-018",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نفس الباور بانك أنكر زولو 20 ألف 22.5 واط: سعره في 2B وسعره على جوميا",
+   "hook": "نفس الموديل بالظبط (A110EH11، 20,000 مللي أمبير، 22.5 واط، كابل USB-C مدمج) معروض في متجرين. الفيديو بياخد السعر من صفحة كل متجر وقت البناء ويحسب الفرق بينهم، ومش بيقول أي متجر أحسن بشكل عام، ومش بيتكلم عن الشحن أو الضمان من غير نص على الصفحة.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://2b.com.eg/en/anker-zolo-power-bank-20000mah-22-5w-built-in-usb-c-cable-a110eh11-black.html|https://www.jumia.com.eg/anker-zolo-power-bank-20000mah-22.5w-built-in-usb-c-cable-black-a110eh11-official-warranty-135208477.html",
+   "source_hint": "سعرين لنفس الموديل من صفحتي المتجرين وقت البناء",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "لازم يظهر رقم الموديل A110EH11 ومواصفاته متطابقة في صفحتي المتجر وقت بناء الفيديو."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "أن يظهر رقم الموديل A110EH11، وسعة 20,000 مللي أمبير، وقدرة 22.5 واط، واللون، وحالة التوفر، وتاريخ/وقت اللقطة بوضوح على صفحتي المتجرين مع الاقتصار على السعر المعروض دون أي تكاليف شحن أو ضمان غير منصوص عليها."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "يُعرض السعران من صفحة 2B وصفحة جوميا كما هما وقت البناء مع إثبات تطابق كود الموديل A110EH11 واللون قبل حساب الفرق."
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T23:10:00Z",
+   "condition_met": "pending build: both store pages must show the same model code and the colour before the gap is computed",
+   "note": "approved 3/3 (grok missing), 2026-12-08 02:10 Cairo - the value-framed shape Gemini asked for."
+  },
+  {
+   "id": "gz-019",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نفس الباور بانك أنكر زولو 20 ألف 45 واط: سعره في 2B وسعره على جوميا",
+   "hook": "نفس الموديل (A110MH22، 20,000 مللي أمبير، 45 واط، كابلين USB-C مدمجين) معروض في متجرين. الفيديو بياخد السعر من صفحة كل متجر وقت البناء ويحسب الفرق، ومش بيقول أي متجر أحسن بشكل عام، ومش بيتكلم عن الشحن أو الضمان من غير نص على الصفحة.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://2b.com.eg/en/anker-zolo-power-bank-20000mah-45w-built-in-dual-usb-c-cables-a110mh22-white.html|https://www.jumia.com.eg/anker-anker-zolo-power-bank-20k-45w-built-in-dual-usb-c-cables-white-135249354.html",
+   "source_hint": "سعرين لنفس الموديل من صفحتي المتجرين وقت البناء",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "لازم يظهر رقم الموديل A110MH22 ومواصفاته متطابقة في صفحتي المتجر وقت بناء الفيديو."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "أن يظهر رقم الموديل A110MH22، وسعة 20,000 مللي أمبير، وقدرة 45 واط، وكابلا USB-C المدمجان، واللون، وحالة التوفر، وتاريخ/وقت اللقطة بوضوح على صفحتي المتجرين مع الاقتصار على السعر المعروض دون أي تكاليف شحن أو ضمان غير منصوص عليها."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "يُعرض السعران من صفحة 2B وصفحة جوميا كما هما وقت البناء مع إثبات تطابق كود الموديل A110MH22 واللون قبل حساب الفرق."
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-07T23:10:00Z",
+   "condition_met": "pending build: both store pages must show the same model code and the colour before the gap is computed",
+   "note": "approved 3/3 (grok missing), 2026-12-08 02:10 Cairo - the value-framed shape Gemini asked for."
   }
  ]
 }

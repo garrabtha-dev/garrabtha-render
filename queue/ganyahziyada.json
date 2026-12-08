@@ -1,8 +1,8 @@
 {
  "_note": "pre-voted queue: every topic names the product and the store pages whose price must be read live at build time. A topic is buildable only after a 3/3 vote (ChatGPT, Gemini, Meta; grok missing) and a live price read.",
  "channel": "ganyahziyada",
- "voted_at": "2026-12-07T23:05:00Z",
- "vote_note": "Batch vote 2026-12-07 22:56-23:05 Cairo: ChatGPT, Gemini, Meta each judged every topic in one pass; Grok missing. Conditions verbatim.",
+ "voted_at": "2026-12-08T14:10:00Z",
+ "vote_note": "Batch vote 2026-12-08 14:03-14:10 Cairo on two new same-model topics. ChatGPT and Gemini both judged; Meta got a truncated message and only answered topic 1. Both topics rejected. New failure mode recorded: 2B product pages are blocked to the voting tools, so a ganyahziyada topic must pair two stores the voters can open (Jumia, Amazon.eg, Noon) rather than 2B-versus-Jumia.",
  "topics": [
   {
    "id": "gz-001",
@@ -609,11 +609,26 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "rejected",
    "check_urls": "https://2b.com.eg/en/philips-electric-kettle-2200-w-plastic-1-7-l-black-hd9318-20.html|https://www.jumia.com.eg/philips-hd931820-electric-kettle-series-3000-1.7l-capacity-2200w-black-135243651.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
-   "note": "added 2026-12-08 14:00 Cairo, not yet voted: needs 3/3 before it can be built. Live read that day: 2B 2,199 (was 3,279, In Stock), Jumia 2,409 (was 3,199). The gap is arithmetic, not a published number. The Jumia page is a marketplace listing, so the build names that seller page, not 'Jumia' in general.",
-   "voted_at": null
+   "note": "rejected 0/2 usable at the 2026-12-08 14:03-14:10 Cairo vote. The pages, not the wording, killed both: 2B blocks the voting tools automatically (Gemini calls it OPT_OUT, Meta's browser refused it), so a 2B page cannot be verified by a voter at all. gz-022 also has a wrong Model field on the 2B page (KHH05.000SI, a Kenwood mixer) that must never reach a card.",
+   "voted_at": "2026-12-08T14:05:00Z",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "صفحة 2B الأصلية غير قابلة للتحقق حاليًا، وقائمة غلايات Philips على 2B لا تعرض منتجًا مطابقًا متاحًا للشراء. صفحة Jumia تعرض HD9318/20 بسعر 2,459 جنيه، ومتبقي وحدتان. بالتالي لا يوجد سعر حالي مؤكد من المتجرين لإجراء المقارنة."
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "صفحة 2B محظورة آليًا (OPT_OUT) فلا يمكن تأكيد السعر أو المخزون عليها؛ وصفحة جوميا تعرض 2,785 جنيه بدل 3,199 مع تبقّي قطعة واحدة وبائع طرف ثالث IQ-STORE. لو اتفتحت صفحة 2B يدويًا وبنفس الموديل: يُشترط ذكر أن سعر جوميا لبائع معيّن مع تبقّي وحدة واحدة وقت التسجيل، وتثبيت توقيت قراءة السعرين."
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "معلّق لحد ما تكمل البيانات: الصفحة التانية مش موجودة في الرسالة، وصفحة 2B منع المتصفح فتحها. الشرط: اللينك التاني لنفس الموديل HD9318/20، والتأكد إن الاتنين نفس رقم الموديل ومتاحين في المخزون، وكل رقم من صفحة المنتج نفسها."
+    },
+    "grok": "missing"
+   }
   },
   {
    "id": "gz-022",
@@ -624,11 +639,26 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "rejected",
    "check_urls": "https://2b.com.eg/en/braun-multiquick-1-hand-blender-450-watt-600-ml-white-mq10-001mwh.html|https://www.jumia.com.eg/braun-multiquick-hand-blender-450-watt-white-mq10.001mwh-135243913.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
-   "note": "added 2026-12-08 14:00 Cairo, not yet voted: needs 3/3 before it can be built. Live read that day: 2B 1,799 (was 2,249, In Stock), Jumia 2,140 (was 2,499). The gap is arithmetic, not a published number. Jumia page is a marketplace listing: the build names that seller page.",
-   "voted_at": null
+   "note": "rejected 0/2 usable at the 2026-12-08 14:03-14:10 Cairo vote. The pages, not the wording, killed both: 2B blocks the voting tools automatically (Gemini calls it OPT_OUT, Meta's browser refused it), so a 2B page cannot be verified by a voter at all. gz-022 also has a wrong Model field on the 2B page (KHH05.000SI, a Kenwood mixer) that must never reach a card.",
+   "voted_at": "2026-12-08T14:05:00Z",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "تثبيت رقم الموديل MQ10.001MWH في المتجرين، وعرض السعرين كما ظهرا وقت بناء الفيديو: 1,799 جنيه على 2B مقابل 1,969 جنيه على Jumia، مع إعادة التحقق من السعر والتوفر قبل التسجيل والنشر، وعدم وصف فرق السعر بأنه دليل على اختلاف الجودة أو الأداء."
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "صفحة جوميا رجعت بخطأ تحميل (MISC_ERROR)، وفي تناقض داخل صفحة 2B: العنوان و MPN يقولون MQ10.001MWH بينما خانة Model في جدول More Information تقول KHH05.000SI (موديل عجان كينوود). الشرط لو اتلقى رابط جوميا شغال: الاعتماد على MPN MQ10.001MWH في عنوان صفحة 2B وعدم عرض جدول More Information في اللقطة."
+    },
+    "meta": {
+     "vote": "not_reached",
+     "condition": "الرسالة وصلت ناقصة (الكومبوزر فقد النص) فمفيش حكم مسجّل على الموضوع 2."
+    },
+    "grok": "missing"
+   }
   }
  ]
 }

@@ -1,7 +1,16 @@
 {
   "episode": "sk1",
-  "passed": true,
-  "cut": [],
+  "passed": false,
+  "cut": [
+    {
+      "line": null,
+      "why": "9x16: the description must name Tanzil Project and link tanzil.net (https://tanzil.net/docs/Text_License)"
+    },
+    {
+      "line": null,
+      "why": "short: the description must name Tanzil Project and link tanzil.net (https://tanzil.net/docs/Text_License)"
+    }
+  ],
   "counts": {
     "quran": 3,
     "hadith": 1,

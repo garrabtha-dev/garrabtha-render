@@ -44,6 +44,36 @@ def fail(msg, cut):
     raise SystemExit(1)
 
 
+CREDIT_SOURCE = "tanzil project"
+CREDIT_LINK = "tanzil.net"
+CREDIT_URL = "https://tanzil.net/docs/Text_License"
+
+
+def check_credit(pkg, data):
+    """Tanzil's text license, as the page states it (read 2026-12-08).
+
+    Two things are required of anything that uses the text: the source (Tanzil
+    Project) is clearly indicated, and a link is made to tanzil.net. The text
+    itself may not be changed, and the copyright notice is reproduced where a
+    substantial portion is carried. A description that says "مصحف Tanzil" with
+    no link does not meet it, which is how sk1 shipped.
+    """
+    if not (data.get("quran") or []):
+        return []
+    yt = pkg / "youtube.json"
+    if not yt.exists():
+        return ["the package quotes Quran but has no youtube.json to check"]
+    bad = []
+    for variant, meta in json.loads(yt.read_text(encoding="utf-8")).items():
+        if not isinstance(meta, dict) or "description" not in meta:
+            continue
+        desc = meta["description"].lower()
+        if CREDIT_SOURCE not in desc or CREDIT_LINK not in desc:
+            bad.append("%s: the description must name Tanzil Project and link tanzil.net (%s)"
+                       % (variant, CREDIT_URL))
+    return bad
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--episode", required=True)
@@ -90,6 +120,8 @@ def main():
     for item in data.get("lines") or []:
         if item.get("unsure"):
             cut.append({"line": item.get("line"), "why": "marked unsure: cut, never guessed"})
+
+    cut += [{"line": None, "why": w} for w in check_credit(pkg, data)]
 
     review = {"episode": args.episode, "passed": not cut, "cut": cut,
               "counts": {"quran": len(data.get("quran") or []),

@@ -599,6 +599,36 @@
    "voted_at": "2026-12-08T01:30:00Z",
    "condition_met": "pending build: both pages must show the same model code and the capture time before the gap is computed",
    "note": "approved 3/3 (grok missing), 2026-12-08 03:30 Cairo."
+  },
+  {
+   "id": "gz-021",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "غلاية فيليبس HD9318/20: نفس الموديل، وسعرين مختلفين",
+   "hook": "نفس الغلاية ونفس رقم الموديل HD9318/20 على متجرين، وكل رقم في الفيديو من صفحة المتجر نفسها وقت البناء، ومفيش أي كلام عن الأداء.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_vote",
+   "check_urls": "https://2b.com.eg/en/philips-electric-kettle-2200-w-plastic-1-7-l-black-hd9318-20.html|https://www.jumia.com.eg/philips-hd931820-electric-kettle-series-3000-1.7l-capacity-2200w-black-135243651.html",
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
+   "note": "added 2026-12-08 14:00 Cairo, not yet voted: needs 3/3 before it can be built. Live read that day: 2B 2,199 (was 3,279, In Stock), Jumia 2,409 (was 3,199). The gap is arithmetic, not a published number. The Jumia page is a marketplace listing, so the build names that seller page, not 'Jumia' in general.",
+   "voted_at": null
+  },
+  {
+   "id": "gz-022",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "هاند بلندر براون MQ10.001MWH: نفس الموديل، وسعرين مختلفين",
+   "hook": "نفس الهاند بلندر ونفس رقم الموديل MQ10.001MWH على متجرين، وكل رقم في الفيديو من صفحة المتجر نفسها وقت البناء، ومفيش أي كلام عن الأداء.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_vote",
+   "check_urls": "https://2b.com.eg/en/braun-multiquick-1-hand-blender-450-watt-600-ml-white-mq10-001mwh.html|https://www.jumia.com.eg/braun-multiquick-hand-blender-450-watt-white-mq10.001mwh-135243913.html",
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
+   "note": "added 2026-12-08 14:00 Cairo, not yet voted: needs 3/3 before it can be built. Live read that day: 2B 1,799 (was 2,249, In Stock), Jumia 2,140 (was 2,499). The gap is arithmetic, not a published number. Jumia page is a marketplace listing: the build names that seller page.",
+   "voted_at": null
   }
  ]
 }

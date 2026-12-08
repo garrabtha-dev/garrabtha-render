@@ -760,28 +760,26 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/anker-r50i-true-wireless-earbuds-a3949h11-black-51424826.html|https://www.jumia.com.eg/anker-soundcore-r50i-nc-wireless-earbuds-a3959h11-black-135205471.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
-   "note": "2/3 at the 2026-12-08 15:31-15:36 Cairo vote: ChatGPT yes, Gemini yes (both opened both Jumia pages and confirmed stock and prices), Meta not reached. Not buildable until Meta's verdict lands; a 3/3 is still the rule. Both conditions bind the build: state both model numbers, keep to published specs, re-read both prices at build, say the comparison is from the store pages and not a hands-on test, and never say NC is better just because ANC exists.",
-   "voted_at": "2026-12-08T15:35:00Z",
-   "vote": [
-    {
-     "chatgpt": {
-      "vote": "yes",
-      "condition": "لازم الفيديو يذكر رقمَي الموديل بوضوح، ويفصل بين المواصفات المنشورة لكل موديل، ويعرض السعرين باعتبارهما سعرَي العرض وقت بناء الفيديو، مع توضيح أن المقارنة من صفحة جوميا وليست اختبارًا عمليًا. لا تستخدم السعرين الحاليين إلا لو ما زالا ظاهرين وقت تسجيل الفيديو، ولا تختزل المقارنة في أن NC أفضل لمجرد وجود ANC."
-     },
-     "gemini": {
-      "vote": "yes",
-      "condition": "موافق على النشر بشرط الفصل الدقيق بين الموديلين: A3949H11 بـ1,255 (بدل 2,900) مقابل A3959H11 بـ1,699 (بدل 2,000) وفرق 444؛ ANC ووضع الشفافية غير مذكور في A3949H11 وموجود في A3959H11؛ البطارية 10/30 ساعة مقابل 10/45؛ ميكروفونان مقابل 4؛ IPX5 مقابل IP54؛ البلوتوث والمزايا الإضافية (Multipoint، Fast charging، Find my buds) غير مذكورة في صفحة A3949H11 ومذكورة في A3959H11؛ الضمان المكتوب 14 يوم في صفحة A3949H11 (بائع Brand Tech) مقابل 18 شهر في صفحة A3959H11 (بائع IQ-STORE). الصفحتان متاحتان والمنتجان في المخزون وقت المراجعة."
-     },
-     "meta": {
-      "vote": "not_reached",
-      "condition": "الكومبوزر فقد أغلب النص (148 حرف من 777) فما اتبعتش الرسالة الكاملة، ومفيش حكم مسجّل."
-     },
-     "grok": "missing"
-    }
-   ]
+   "note": "approved 3/3 at 2026-12-08 15:35 and 17:03 Cairo: ChatGPT yes, Gemini yes, Meta yes. All three opened the two Jumia pages. Binding conditions are recorded verbatim in vote; the build must state both model numbers, keep to the published specs table only, never judge sound, never compare an attribute one page does not publish, re-read both prices at build, and say the 444 gap is the store price at recording time and can change.",
+   "voted_at": "2026-12-08T17:03:00Z",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "لازم الفيديو يذكر رقمَي الموديل بوضوح، ويفصل بين المواصفات المنشورة لكل موديل، ويعرض السعرين باعتبارهما سعرَي العرض وقت بناء الفيديو، مع توضيح أن المقارنة من صفحة جوميا وليست اختبارًا عمليًا. لا تستخدم السعرين الحاليين إلا لو ما زالا ظاهرين وقت تسجيل الفيديو، ولا تختزل المقارنة في أن NC أفضل لمجرد وجود ANC."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "موافق على النشر بشرط الفصل الدقيق بين الموديلين: A3949H11 بـ1,255 (بدل 2,900) مقابل A3959H11 بـ1,699 (بدل 2,000) وفرق 444؛ ANC ووضع الشفافية غير مذكور في A3949H11 وموجود في A3959H11؛ البطارية 10/30 ساعة مقابل 10/45؛ ميكروفونان مقابل 4؛ IPX5 مقابل IP54؛ البلوتوث والمزايا الإضافية (Multipoint، Fast charging، Find my buds) غير مذكورة في صفحة A3949H11 ومذكورة في A3959H11؛ الضمان المكتوب 14 يوم في صفحة A3949H11 (بائع Brand Tech) مقابل 18 شهر في صفحة A3959H11 (بائع IQ-STORE). الصفحتان متاحتان والمنتجان في المخزون وقت المراجعة."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "موافق على النشر بشرط: الفيديو يقول بس اللي مكتوب في صفحتين جوميا، وما يضيفش أي حكم على الصوت ولا أي مواصفة مش مكتوبة في الصفحتين. ممنوع تمامًا عبارات زي: صوته أحلى، الباس أقوى، أنقى، تجربة سمعية أفضل، أو أي تقييم سمعي من أي نوع. وممنوع تقارن في حاجة صفحة من الصفحتين ما ذكرتهاش: صفحة الـ R50i العادي ما ذكرتش إصدار البلوتوث، فمينفعش تقول إن الـ NC بلوتوثه أحدث. المقارنة المسموح بيها: السعر 1,255 مقابل 1,699، الدرايفر 10mm للاتنين، إلغاء الضوضاء مش مذكور مقابل Adaptive Hybrid ANC + Transparency، المكالمات 2 Mic + AI-enhanced مقابل 4 Mics + AI-Noise Reduction، التشغيل 10/30 ساعة مقابل 10/45 ساعة، المقاومة IPX5 مقابل IP54، البلوتوث مش مذكور مقابل Bluetooth 5.4 + SBC & AAC، مميزات إضافية تطبيق soundcore مقابل تطبيق soundcore + شحن سريع + Multipoint + Custom EQ + Find my buds + أزرار قابلة للتخصيص. ولازم يتقال بنفس الصيغة: فرق السعر 444 جنيه وهو السعر المنشور على جوميا وقت تسجيل الفيديو وممكن يتغير؛ وIPX5 وIP54 مش معناهم إن واحد أحسن، الفيديو يذكر الرقمين زي ما هما من غير حكم إن واحد أقوى أو أحسن."
+    },
+    "grok": "missing"
+   }
   }
  ]
 }

@@ -568,6 +568,37 @@
    "voted_at": "2026-12-07T23:10:00Z",
    "condition_met": "pending build: both store pages must show the same model code and the colour before the gap is computed",
    "note": "approved 3/3 (grok missing), 2026-12-08 02:10 Cairo - the value-framed shape Gemini asked for."
+  },
+  {
+   "id": "gz-020",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نفس مكواة تيفال FV2831E2: سعرها في 2B وسعرها على جوميا",
+   "hook": "نفس الموديل بالظبط (Tefal FV2831E2، 2200 واط، Express Steam) معروض في متجرين. الفيديو بياخد السعر من صفحة كل متجر وقت البناء ويحسب الفرق، ومش بيقول أي متجر أحسن بشكل عام، ومش بيتكلم عن الشحن أو الضمان من غير نص على الصفحة.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://2b.com.eg/en/tefal-express-steam-iron-2200-watt-blue-boreal-fv2831e2.html|https://www.jumia.com.eg/tefal-express-steam-iron-2200w-blue-boreal-fv2831e2-134969246.html",
+   "source_hint": "سعرين لنفس الموديل من صفحتي المتجرين وقت البناء",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "التأكد من تطابق رقم الموديل FV2831E2 في المتجرين وقت البناء، وحساب الفرق من السعرين الظاهرين فقط."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "تثبيت رابط بائع واحد محدد لصفحة المنتج على جوميا وقت التصوير مع تطابق اللون ورقم الموديل FV2831E2 بالكامل مع صفحة 2B"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "التقاط سعري 2B وجوميا لنفس الموديل FV2831E2 في نفس جلسة البناء مع إظهار وقت الالتقاط، وحساب الفرق منهما فقط دون أي حكم عام على المتجرين"
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-08T01:30:00Z",
+   "condition_met": "pending build: both pages must show the same model code and the capture time before the gap is computed",
+   "note": "approved 3/3 (grok missing), 2026-12-08 03:30 Cairo."
   }
  ]
 }

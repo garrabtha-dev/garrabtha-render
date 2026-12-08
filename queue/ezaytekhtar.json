@@ -590,6 +590,68 @@
    "note": "approved 3/3 (grok missing), rewrite vote 2026-12-08 02:07 Cairo.",
    "voted_at": "2026-12-07T23:07:00Z",
    "condition_met": "pending build: the script must satisfy all three conditions verbatim"
+  },
+  {
+   "id": "ez-021",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "منقي هواء: LG AS35GGW10 ولا Xiaomi Mi 2H؟",
+   "hook": "مقارنة بين منقّيي هواء من نفس الفئة من صفحتي منتج على 2b.com.eg: صفحة بائع واحدة مثبتة لكل واحد، والمقارنة في المساحة المغطاة ومراحل الفلترة ومستوى الصوت كما هي مكتوبة على الصفحتين فقط، بدون أي حكم على الأداء أو تجربة الاستخدام.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "rejected",
+   "check_urls": "https://2b.com.eg/en/lg-puricaretm-32-aerohit-air-purifier-5-steps-filtration-pm-1-0-sensor-360-purification-white-as35ggw10.html|https://2b.com.eg/en/xiaomi-mi-air-purifier-2h-fjy4026gl.html",
+   "source_hint": "مواصفات من صفحتي المنتج على 2b",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "الالتزام بالمواصفات المكتوبة على الصفحتين فقط، دون استنتاج تفوق أحد الجهازين."
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "استبدال موديل شياومي Mi 2H بموديل منقي هواء متوفر فعليًا على موقع 2b.com.eg"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "استخدام الأرقام المقتبسة حرفيًا من صفحتي 2B المثبتتين وقت البناء فقط، وأي مواصفة غير مذكورة تُعرض «غير مذكورة على الصفحة» بدون تقدير أو استنتاج"
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-08T01:30:00Z",
+   "condition_met": "",
+   "note": "rejected 1/3 at 2026-12-08 03:30: Gemini says the Xiaomi air purifier pages are not currently listed on 2b, so the pair is not buyable today."
+  },
+  {
+   "id": "ez-022",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "منقي هواء شياومي: Mi Air Purifier Pro ولا 2H؟",
+   "hook": "مقارنة بين موديلين من نفس العائلة من صفحتي منتج على 2b.com.eg: صفحة بائع واحدة مثبتة لكل واحد، والمقارنة في المساحة المغطاة ومراحل الفلترة ومستوى الصوت كما هي مكتوبة على الصفحتين فقط، بدون أي حكم على الأداء أو تجربة الاستخدام.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "rejected",
+   "check_urls": "https://2b.com.eg/en/xiaomi-mi-air-purifier-pro-eu-fjy4013gl.html|https://2b.com.eg/en/xiaomi-mi-air-purifier-2h-fjy4026gl.html",
+   "source_hint": "مواصفات من صفحتي المنتج على 2b",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "توضيح أن المقارنة بين موديلين مختلفين، ونقل كل مواصفة من صفحة موديلها دون خلط."
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "اختيار موديلين متوفرين فعليًا على موقع 2b.com.eg (حيث أن موديلي FJY4013GL و FJY4026GL غير مدرجين حاليًا على الموقع)"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "مطابقة كودي الموديلين FJY4013GL وFJY4026GL على صفحتي 2B المثبتتين وقت البناء، والاقتصار على المساحة والفلترة والصوت كما هي مكتوبة عليهما فقط"
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-08T01:30:00Z",
+   "condition_met": "",
+   "note": "rejected 1/3 at 2026-12-08 03:30: Gemini says the Xiaomi air purifier pages are not currently listed on 2b, so the pair is not buyable today."
   }
  ]
 }

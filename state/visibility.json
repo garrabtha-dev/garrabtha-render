@@ -41,13 +41,13 @@
    "episode": "scratch",
    "shape": "test",
    "allowed": "private",
-   "note": "test render found public 2026-12-08 17:19 Cairo, set back to private"
+   "note": "test render found public 2026-12-08 19:19 Cairo (17:19Z), set back to private"
   },
   "6T2OiyHlfI8": {
    "episode": "scratch",
    "shape": "test",
    "allowed": "private",
-   "note": "test render found public 2026-12-08 17:19 Cairo, set back to private"
+   "note": "test render found public 2026-12-08 19:19 Cairo (17:19Z), set back to private"
   },
   "EseNXJ_PKhU": {
    "episode": "awelmarra",
@@ -371,7 +371,7 @@
    "episode": "scratch",
    "shape": "test",
    "allowed": "private",
-   "note": "production-line test video titled \"مسودة خاصة\"; was public since 2026-12-07 15:41, set private 2026-12-08 21:23 Cairo"
+   "note": "production-line test video titled \"مسودة خاصة\"; went public 2026-12-07 17:41 Cairo as collateral of the deliberate 23-video flip that day, set private 2026-12-08 21:23 Cairo"
   }
  }
 }

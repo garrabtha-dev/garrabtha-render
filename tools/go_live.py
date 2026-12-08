@@ -219,6 +219,11 @@ def main():
     failed = 0
     for path in files:
         entry = json.loads(path.read_text(encoding="utf-8"))
+        # state/uploads.json is the upload manifest, not an episode state file; reading
+        # it as one made this step fail on "uploads channel unknown" every run
+        if not isinstance(entry, dict) or "ids" not in entry:
+            print("== %s is not an episode state file, skipped" % path.name)
+            continue
         ep = entry.get("episode") or path.stem
         if args.episode and ep != args.episode:
             continue

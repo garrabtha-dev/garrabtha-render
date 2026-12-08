@@ -1,5 +1,5 @@
 {
-  "_note": "The state of ezaytekhtar as it was when three videos were found public at 17:19 Cairo on 2026-12-08. Read from videos.list with the ezaytekhtar token: privacy public, no publishAt on any of them. Replaying this must flag all three.",
+  "_note": "The state of ezaytekhtar as it was when three videos were found public at 19:19 Cairo on 2026-12-08 (17:19Z). Read from videos.list with the ezaytekhtar token: privacy public, no publishAt on any of them. Replaying this must flag all three.",
   "captured_at": "2026-12-08T17:19:45Z",
   "source": "videos.list part=snippet,status,status.read 2026-12-08 20:04 Cairo, before the ids were set back to private",
   "channels": [

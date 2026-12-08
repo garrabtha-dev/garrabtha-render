@@ -1,10 +1,25 @@
 {
- "episode": "ez-025",
- "slot": "2026-12-08T14:00:00Z",
- "ids": {
-  "16x9": "E7Lmlsi0lhg",
-  "short": "7J03c1YceyE"
- },
- "published_at": null,
- "note": "the 9x16 vertical master is the same content as the long video and stays private; one long and one Short go live at the slot"
+  "episode": "ez-025",
+  "slot": "2026-12-08T14:00:00Z",
+  "ids": {
+    "16x9": "E7Lmlsi0lhg",
+    "short": "7J03c1YceyE"
+  },
+  "published_at": "2026-12-08T14:58:32Z",
+  "note": "the 9x16 vertical master is the same content as the long video and stays private; one long and one Short go live at the slot",
+  "last_flip": {
+    "at": "2026-12-08T14:58:32Z",
+    "results": {
+      "16x9": {
+        "id": "E7Lmlsi0lhg",
+        "privacy": "public",
+        "comment": "UgyGN3rb697VVwBCKB14AaABAg"
+      },
+      "short": {
+        "id": "7J03c1YceyE",
+        "privacy": "public",
+        "comment": "UgyeZ40S_U93SIc-wqx4AaABAg"
+      }
+    }
+  }
 }

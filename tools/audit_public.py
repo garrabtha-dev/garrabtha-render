@@ -1,30 +1,52 @@
 #!/usr/bin/env python3
-"""List what is actually public on a channel, so a leak cannot stay silent.
+"""Compare what a channel really shows against what each video is allowed to be.
 
-Reads each channel's uploads playlist and every video's status, and prints what is
-public with its publish time. A public video published within --since-hours whose id
-is not in state/uploads.json is flagged LEAK.
+The publish gate reads back the ids the pipeline meant to publish. It cannot see a
+video that went public without the pipeline asking. This is that check, and it asks
+two separate questions:
 
-state/uploads.json is only a partial manifest (it lists the recent episodes), so a
-flagged video still needs a look at its title and description: a test-looking title
-or a duplicate master is a leak, while an Arabic episode title from a past slot is a
-real video the manifest simply predates.
+  1. What visibility does this id have in state/visibility.json? public, or
+     private-only (masters and scratch renders), and never a publishAt on a
+     private-only id.
+  2. What does YouTube answer right now?
+
+A contradiction is a finding, whatever state/uploads.json says: that manifest records
+that an upload happened, not what visibility it is allowed to have. An id that is
+public and undeclared is a finding too.
 
   python3 tools/audit_public.py --channel UC... --channel UC...
+  python3 tools/audit_public.py --from-json tests/fixtures/<capture>.json
 
-Standard library only, same OAuth env vars as the rest of the tools.
+--from-json replays a recorded capture instead of reading the API, so a past incident
+can be re-checked against the same rules.
+
+Exit codes: 0 clean, 1 findings, 2 no findings but at least one channel could not be
+read (unverified is not clean). Standard library only, same OAuth env vars as the rest
+of the tools.
 """
 import argparse
+import datetime
 import json
 import os
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from youtube_upload import access_token  # noqa: E402
-
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = "https://www.googleapis.com/youtube/v3"
+
+
+def load_json(path, default):
+    try:
+        with open(path) as fh:
+            return json.load(fh)
+    except (OSError, ValueError):
+        return default
+
+
+def policy():
+    return load_json(os.path.join(ROOT, "state", "visibility.json"), {}).get("videos", {})
 
 
 def get(url, token):
@@ -33,58 +55,125 @@ def get(url, token):
         return json.load(r)
 
 
-def known_ids():
-    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "uploads.json")
-    try:
-        d = json.load(open(path))
-    except (OSError, ValueError):
-        return set()
-    return {v.get("video_id") for v in d.values() if isinstance(v, dict) and v.get("video_id")}
+def channel_videos(channel, token, max_pages):
+    """Every video in the channel's uploads playlist, all pages."""
+    playlist = "UU" + channel[2:]
+    ids, page, pages = [], None, 0
+    while pages < max_pages:
+        params = {"part": "contentDetails", "playlistId": playlist, "maxResults": 50}
+        if page:
+            params["pageToken"] = page
+        body = get(API + "/playlistItems?" + urllib.parse.urlencode(params), token)
+        ids += [i["contentDetails"]["videoId"] for i in body.get("items", [])]
+        page = body.get("nextPageToken")
+        pages += 1
+        if not page:
+            break
+    out = []
+    for i in range(0, len(ids), 50):
+        chunk = ids[i:i + 50]
+        body = get(API + "/videos?" + urllib.parse.urlencode(
+            {"part": "snippet,status", "id": ",".join(chunk)}), token)
+        for v in body.get("items", []):
+            sn, st = v["snippet"], v["status"]
+            out.append({"id": v["id"], "title": sn.get("title", ""),
+                        "privacy": st.get("privacyStatus", ""),
+                        "publishAt": st.get("publishAt") or "",
+                        "publishedAt": sn.get("publishedAt", "")})
+    return out
+
+
+def check(video, rules):
+    """One verdict per video: ok, LEAK, FINDING or UNDECLARED-PUBLIC."""
+    vid = video["id"]
+    rule = rules.get(vid)
+    privacy = video.get("privacy", "")
+    publish_at = video.get("publishAt") or ""
+    if rule is None:
+        if privacy == "public":
+            return "UNDECLARED-PUBLIC", "public with no declared visibility"
+        return "ok", "undeclared but not public"
+    allowed = rule.get("allowed", "")
+    if allowed == "private":
+        if privacy == "public":
+            return "LEAK", "%s/%s must be private-only, reads public" % (
+                rule.get("episode", "?"), rule.get("shape", "?"))
+        if publish_at:
+            return "LEAK", "%s/%s is private-only but carries publishAt %s" % (
+                rule.get("episode", "?"), rule.get("shape", "?"), publish_at)
+        return "ok", "private-only, reads %s" % (privacy or "?")
+    if allowed == "public":
+        if privacy == "public":
+            return "ok", "public as declared"
+        if publish_at:
+            return "ok", "private, scheduled for %s" % publish_at
+        return "FINDING", "declared public but reads %s with no publishAt" % (privacy or "?")
+    return "FINDING", "unknown allowed value %r in state/visibility.json" % allowed
 
 
 def main():
-    p = argparse.ArgumentParser()
-    p.add_argument("--channel", action="append", required=True)
-    p.add_argument("--limit", type=int, default=50)
-    p.add_argument("--since-hours", type=int, default=24,
-                   help="only videos published within this window can be flagged as a leak")
-    a = p.parse_args()
-    token = access_token()
-    known = known_ids()
-    import datetime
-    cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=a.since_hours)
-    leaks = 0
-    for ch in a.channel:
-        print("== channel", ch)
-        playlist = "UU" + ch[2:]
-        url = API + "/playlistItems?" + urllib.parse.urlencode(
-            {"part": "contentDetails", "playlistId": playlist, "maxResults": a.limit})
-        try:
-            items = get(url, token).get("items", [])
-        except Exception as exc:  # noqa: BLE001
-            print("   playlist read failed:", exc)
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--channel", action="append", default=[])
+    ap.add_argument("--from-json", default="")
+    ap.add_argument("--max-pages", type=int, default=20)
+    ap.add_argument("--undeclared-hours", type=int, default=48,
+                    help="an undeclared video that went public longer ago than this is "
+                         "reported as undeclared, not as a fresh finding")
+    a = ap.parse_args()
+    if not a.channel and not a.from_json:
+        ap.error("give --channel (repeatable) or --from-json")
+
+    rules = policy()
+    if a.from_json:
+        capture = load_json(a.from_json, {})
+        channels = [{"channel": c.get("channel", "?"), "videos": c.get("videos", []),
+                     "error": c.get("error", "")} for c in capture.get("channels", [])]
+        print("replaying %s (captured %s)" % (a.from_json, capture.get("captured_at", "?")))
+    else:
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        from youtube_upload import access_token
+        token = access_token()
+        channels = []
+        for ch in a.channel:
+            try:
+                channels.append({"channel": ch, "videos": channel_videos(ch, token, a.max_pages),
+                                 "error": ""})
+            except (urllib.error.HTTPError, urllib.error.URLError, ValueError) as exc:
+                channels.append({"channel": ch, "videos": [], "error": str(exc)})
+
+    findings = 0
+    unverified = []
+    cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=a.undeclared_hours)
+    for c in channels:
+        print("== channel", c["channel"])
+        if c["error"]:
+            unverified.append(c["channel"])
+            print("   UNVERIFIED: could not read this channel (%s)" % c["error"])
             continue
-        ids = [i["contentDetails"]["videoId"] for i in items]
-        for i in range(0, len(ids), 50):
-            chunk = ids[i:i + 50]
-            vurl = API + "/videos?" + urllib.parse.urlencode(
-                {"part": "snippet,status,contentDetails", "id": ",".join(chunk)})
-            for v in get(vurl, token).get("items", []):
-                sn, st = v["snippet"], v["status"]
-                if st.get("privacyStatus") != "public":
-                    continue
-                stamp = sn.get("publishedAt") or ""
+        if not c["videos"]:
+            unverified.append(c["channel"])
+            print("   UNVERIFIED: the channel answered with no videos")
+            continue
+        for v in c["videos"]:
+            verdict, why = check(v, rules)
+            if verdict == "UNDECLARED-PUBLIC":
                 try:
-                    fresh = datetime.datetime.fromisoformat(stamp.replace("Z", "+00:00")) >= cutoff
+                    fresh = datetime.datetime.fromisoformat(
+                        (v.get("publishedAt") or "").replace("Z", "+00:00")) >= cutoff
                 except ValueError:
-                    fresh = False
-                flag = "ok" if (v["id"] in known or not fresh) else "LEAK"
-                if flag == "LEAK":
-                    leaks += 1
-                print("  %-4s %s %s %s %s" % (flag, v["id"], st.get("privacyStatus"),
-                                              sn.get("publishedAt"), sn.get("title")[:70]))
-    print("leaks (public, published in the last %dh, not in state/uploads.json): %d" % (a.since_hours, leaks))
-    return 1 if leaks else 0
+                    fresh = True
+                if not fresh:
+                    verdict, why = "undeclared", why + " (older than %dh, not news)" % a.undeclared_hours
+            if verdict not in ("ok", "undeclared"):
+                findings += 1
+            print("  %-18s %s %-7s %s %s | %s" % (
+                verdict, v["id"], v.get("privacy", "?"), v.get("publishedAt", "")[:19],
+                (v.get("title") or "")[:52], why))
+    print("findings: %d | unverified channels: %s" % (
+        findings, ", ".join(unverified) if unverified else "none"))
+    if findings:
+        return 1
+    return 2 if unverified else 0
 
 
 if __name__ == "__main__":

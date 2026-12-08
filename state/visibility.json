@@ -1,0 +1,377 @@
+{
+ "_note": "What each uploaded video is allowed to be seen as. An id missing here is undeclared: if it reads public that is a finding, not a pass. Masters and scratch renders are private-only and must never carry a publishAt.",
+ "videos": {
+  "E7Lmlsi0lhg": {
+   "episode": "ez-025",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "the long video for the slot"
+  },
+  "7J03c1YceyE": {
+   "episode": "ez-025",
+   "shape": "short",
+   "allowed": "public",
+   "note": "the Short for the slot"
+  },
+  "g2g0FBnofOY": {
+   "episode": "ez-025",
+   "shape": "9x16",
+   "allowed": "private",
+   "note": "vertical master, same content as the long video"
+  },
+  "y63YOdDxg-w": {
+   "episode": "gz-020",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "the long video for the slot"
+  },
+  "TDe4y_AEaYY": {
+   "episode": "gz-020",
+   "shape": "short",
+   "allowed": "public",
+   "note": "the Short for the slot"
+  },
+  "pUmMtv9ipX0": {
+   "episode": "sk1",
+   "shape": "9x16",
+   "allowed": "public",
+   "note": "on سكينة the 9x16 is the episode video itself"
+  },
+  "xfSbEc91yMs": {
+   "episode": "scratch",
+   "shape": "test",
+   "allowed": "private",
+   "note": "test render found public 2026-12-08 17:19 Cairo, set back to private"
+  },
+  "6T2OiyHlfI8": {
+   "episode": "scratch",
+   "shape": "test",
+   "allowed": "private",
+   "note": "test render found public 2026-12-08 17:19 Cairo, set back to private"
+  },
+  "EseNXJ_PKhU": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "KcWmqKH4ndQ": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "xSVWoFPYLSw": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "timW27tckr8": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "4qKNJXFo5wQ": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "FKvS85_MFe4": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "TfuTI4nfxDo": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "2gkRKT1p1XM": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "4g9Lu3i2hBc": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "A-zQO3l7MnQ": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "hYz0wl8Orvo": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "qfHBINUC_-8": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "w7pcmkIQ26Y": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "JaQ6EAxlBNE": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "hs41Ry8e5Hs": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "QkCmbUIM8gc": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "8wUwSzAc52k": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "SWdNxr5W3Xs": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "yfygkXLZRBE": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "zKgf51WRNXE": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "rvyLUEK1Uhs": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "p4ztX9UslqA": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "JFclDeQ7hd4": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "ksvwZQbnUf0": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "1gJ4UsvJYZo": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "bMkvkLErKQs": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "nibaMMiCxdQ": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "o_G6B1aZ0so": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "lNeSJyW4j9w": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "ANH1Dl0ZagM": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "UhLiJTgobsk": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "ghma10qHmCU": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "X6QFKHpKzP0": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "L9tfk_m8wS4": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "pcSwW_uI10s": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "GpooXzOETh4": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "AJTiXDM3xAs": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "DeeRECu4B_w": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "IdL4eW9Llwg": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "dCO29ZBVNVs": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "WcEoTJwAAtk": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "9tOqxtTE6aU": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "n0KorGJ-Z4I": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "6hKoh9DFxT4": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "koTtbn5zNTY": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "VixXMgdU45A": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-05)"
+  },
+  "BRhMhcto73Y": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-05)"
+  },
+  "T7Xwo1vppic": {
+   "episode": "ganyahziyada",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "XyHAa4i8rcs": {
+   "episode": "ganyahziyada",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "QweniYLI8H0": {
+   "episode": "ganyahziyada",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "FsA-gizeYWk": {
+   "episode": "ganyahziyada",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "eWpY8oaHPrY": {
+   "episode": "ganyahziyada",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "JvEc7Pq2MrM": {
+   "episode": "ganyahziyada",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "w5EpbWXvPLY": {
+   "episode": "scratch",
+   "shape": "test",
+   "allowed": "private",
+   "note": "production-line test video titled \"مسودة خاصة\"; was public since 2026-12-07 15:41, set private 2026-12-08 21:23 Cairo"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "_note": "The state of ezaytekhtar as it was when three videos were found public at 17:19 Cairo on 2026-12-08. Read from videos.list with the ezaytekhtar token: privacy public, no publishAt on any of them. Replaying this must flag all three.",
+  "captured_at": "2026-12-08T17:19:45Z",
+  "source": "videos.list part=snippet,status,status.read 2026-12-08 20:04 Cairo, before the ids were set back to private",
+  "channels": [
+    {
+      "channel": "UCdu9fVNfhWCRkqsBrBGvefg",
+      "videos": [
+        {"id": "E7Lmlsi0lhg", "title": "توستر 900 واط: براون بـ3,150 ولا RAF بـ1,210؟", "privacy": "public", "publishAt": "", "publishedAt": "2026-12-08T14:00:12Z"},
+        {"id": "7J03c1YceyE", "title": "توستر 900 واط: براون ولا RAF؟", "privacy": "public", "publishAt": "", "publishedAt": "2026-12-08T14:00:01Z"},
+        {"id": "g2g0FBnofOY", "title": "توستر 900 واط: براون ولا RAF؟", "privacy": "public", "publishAt": "", "publishedAt": "2026-12-08T17:19:45Z"},
+        {"id": "xfSbEc91yMs", "title": "12 s1 price 9x16 080f01d3", "privacy": "public", "publishAt": "", "publishedAt": "2026-12-08T17:19:34Z"},
+        {"id": "6T2OiyHlfI8", "title": "1 s2short", "privacy": "public", "publishAt": "", "publishedAt": "2026-12-08T17:19:27Z"}
+      ]
+    }
+  ]
+}

@@ -299,11 +299,11 @@
    "day": null,
    "channel": "ganyahziyada",
    "title": "غسالة 7 كيلو أوتوماتيك: Fresh ولا LG؟",
-   "hook": "نفس السعة، والفرق في الموتور والضمان والخدمة، وده اللي بيتحسب على المدى الطويل.",
+   "hook": "المقارنة بين غسالتين أوتوماتيك 7 كيلو من نفس الفئة (تحميل أمامي) على جوميا، والقرار مش محصور في السعة والموتور والضمان: الفرق في البرامج وسرعة العصر والحلة زي ما هي مكتوبة على صفحتي المنتج، ومفيش أي حكم على مين بتغسل أحسن.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "rejected",
+   "status": "pending_revote",
    "check_urls": "https://www.jumia.com.eg/fresh-smartpro-front-load-automatic-washing-machine-7-kg-capacity-1200-rpm-inverter-motor-steam-wash-diamond-drum-touch-screen-w7bldc1255pc-blds-black-135175970.html|https://www.jumia.com.eg/lg-front-load-washing-machine-7-kg-inverterwi-fi-platinum-silver-f4y2qyg6p-134184191.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
@@ -322,7 +322,7 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-07T23:00:00Z",
-   "note": "rejected 2/3 at the 2026-12-08 01:59 Cairo batch vote; see vote for each tool's verdict and condition."
+   "note": "rewritten 2026-12-08 to answer ChatGPT's condition (no class-mismatch comparison, not reduced to capacity/motor/warranty) and Gemini's condition (one seller page each, quote LG spin speed from the page)."
   },
   {
    "id": "gz-012",
@@ -389,11 +389,11 @@
    "day": null,
    "channel": "ganyahziyada",
    "title": "مكنسة برميل: بوش 2200 واط ولا باناسونيك؟",
-   "hook": "الاتنين بلا كيس. الفرق في قوة الشفط والفلاتر وقطع الغيار.",
+   "hook": "المقارنة بين مكنستين برميل على جوميا بالأرقام المكتوبة على صفحتي المنتج: القدرة والسعة والفلاتر والملحقات. مفيش افتراض إن الاتنين بلا كيس ومفيش استنتاج إن الواط الأعلى شفط أقوى.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "rejected",
+   "status": "pending_revote",
    "check_urls": "https://www.jumia.com.eg/bosch-2200-watt-bagless-vacuum-cleaner-bgs412234-42213530.html|https://www.jumia.com.eg/panasonic-mc-cl605-bagless-canister-vacuum-cleaner-max-2000w-megacyclone-jet-black-135508431.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
@@ -412,7 +412,7 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-07T23:00:00Z",
-   "note": "rejected 2/3 at the 2026-12-08 01:59 Cairo batch vote; see vote for each tool's verdict and condition."
+   "note": "rewritten 2026-12-08 to answer ChatGPT's condition (no bagless assumption, no wattage-to-suction claim) and Gemini's condition (one seller page each, quote each motor wattage)."
   },
   {
    "id": "gz-015",
@@ -443,6 +443,32 @@
    },
    "voted_at": "2026-12-07T23:00:00Z",
    "note": "rejected 1/3 at the 2026-12-08 01:59 Cairo batch vote; see vote for each tool's verdict and condition."
+  },
+  {
+   "id": "gz-016",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "تلفزيون 32 بوصة: نفس المقاس، والفرق في اللي مكتوب على الصفحة",
+   "hook": "المقارنة بين تلفزيونين 32 بوصة على جوميا، ونفس المقاس مش معناه نفس المواصفات: الدقة والمنافذ والنظام كلها من صفحتي المنتج، وأي رقم في الفيديو بيتسحب من الصفحة وقت البناء.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_revote",
+   "check_urls": "https://www.jumia.com.eg/toshiba-32-inch-smart-tv-32v35rp-134929127.html|https://www.jumia.com.eg/evolve-32-inch-hd-smart-led-tv-frameless-with-built-in-receiver-vld32sd-134404841.html",
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
+  },
+  {
+   "id": "gz-017",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "مكنسة يدوية: هوفر H-Handy 700 ولا كينوود HVP19؟",
+   "hook": "الاتنين مكنسة يدوية على جوميا. المقارنة في السعة والقدرة والملحقات المكتوبة على صفحتي المنتج فقط، ومفيش أي كلام عن قوة الشفط أو تجربة استخدام.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_revote",
+   "check_urls": "https://www.jumia.com.eg/hoover-h-handy-700-handheld-vacuum-cleaner-3in1-black-hh710t-135395092.html|https://www.jumia.com.eg/kenwood-handheld-bagless-vacuum-cleaner-120w-wet-dry-silver-hvp19.000bw-white-134537939.html",
+   "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء"
   }
  ]
 }

@@ -20,6 +20,7 @@ If the credentials are missing the script prints a skip line and exits 0, so the
 workflow can run without the upload secret.
 """
 import argparse
+import datetime as dt
 import json
 import os
 import re
@@ -31,6 +32,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE_PATH = ROOT / "state" / "uploads.json"
+VIS_PATH = ROOT / "state" / "visibility.json"
 API = "https://www.googleapis.com/youtube/v3"
 
 TOKEN_URL = "https://oauth2.googleapis.com/token"
@@ -200,6 +202,43 @@ def load_state():
         return {}
 
 
+def declare_visibility(episode, shape, vid, publish_at):
+    """Record what this id is allowed to be seen as, for tools/audit_public.py.
+
+    A video scheduled with a publishAt is meant to go public at its slot; anything
+    uploaded private with no publishAt is private-only (a master, a scratch render).
+    An id that is missing from state/visibility.json and reads public is a finding, so
+    every upload declares itself here.
+    """
+    try:
+        data = json.loads(VIS_PATH.read_text(encoding="utf-8")) if VIS_PATH.exists() else {}
+    except (OSError, ValueError):
+        data = {}
+    videos = data.setdefault("videos", {})
+    videos[vid] = {
+        "episode": episode,
+        "shape": shape,
+        "allowed": "public" if publish_at else "private",
+        "note": "declared at upload %s UTC: %s" % (
+            dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"),
+            ("scheduled with publishAt " + publish_at) if publish_at else "private, no publishAt"),
+    }
+    data.setdefault("_note", (
+        "What each uploaded video is allowed to be seen as. An id missing here is "
+        "undeclared: if it reads public that is a finding, not a pass. Masters and "
+        "scratch renders are private-only and must never carry a publishAt."))
+    VIS_PATH.parent.mkdir(parents=True, exist_ok=True)
+    tmp = VIS_PATH.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    tmp.replace(VIS_PATH)
+
+
+def read_status(token, vid):
+    body = api_get(token, "/videos", {"part": "status", "id": vid})
+    items = body.get("items") or []
+    return items[0].get("status", {}) if items else {}
+
+
 def save_state(state):
     STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
     tmp = STATE_PATH.with_suffix(".json.tmp")
@@ -358,7 +397,20 @@ def main():
             "file": os.path.basename(args.file),
         }
         save_state(state)
+        declare_visibility(episode, key, vid, args.publish_at)
     print("url: https://youtu.be/%s" % vid)
+    if vid:
+        # Assert the publishAt the API actually holds: an empty one excludes YouTube's
+        # own scheduler as the reason a video changed visibility later.
+        st = read_status(token, vid)
+        got_pa = st.get("publishAt") or ""
+        if args.publish_at and not got_pa:
+            print("::error:: asked for publishAt %s, the API answers none" % args.publish_at)
+            sys.exit(1)
+        if not args.publish_at and got_pa:
+            print("::error:: no publishAt was asked for, the API answers %s" % got_pa)
+            sys.exit(1)
+        print("publishAt: %s" % (got_pa or "(none)"))
     print("status: %s" % json.dumps(res.get("status", {}), ensure_ascii=False))
     if args.thumbnail and vid:
         if set_thumbnail(token, vid, args.thumbnail):

@@ -693,11 +693,27 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/philips-hd931820-electric-kettle-series-3000-1.7l-capacity-2200w-black-135243651.html|https://www.noon.com/egypt-ar/electric-kettle-2200w-1-7-l-water-level-indicator-black-plastic-hd9318-20-1-7-l-2200-w-hd9318-20-black/N70368791V/p/",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
-   "note": "added 2026-12-08 18:33 Cairo, not yet voted. Both pages opened in a real browser and both publish the model code HD9318/20: Jumia 2,459 (was 3,199); Noon Egypt 1,875.25 (was 1,998.96, +20 delivery). The 583.75 gap is arithmetic, not a published number. Jumia and Noon are the two stores because the voters can open both; 2B is blocked to them.",
-   "voted_at": null
+   "note": "added 2026-12-08 18:33 Cairo, not yet voted. Both pages opened in a real browser and both publish the model code HD9318/20: Jumia 2,459 (was 3,199); Noon Egypt 1,875.25 (was 1,998.96, +20 delivery). The 583.75 gap is arithmetic, not a published number. Jumia and Noon are the two stores because the voters can open both; 2B is blocked to them. Voted 2026-12-08 18:45 Cairo: 3/3 yes (chatgpt, gemini, meta; grok missing). Meta's own read at vote time was Jumia 2,459 (was 3,199) and Noon 1,899 (was 1,998.96), so the Noon number moves between reads: the build must read it again, never reuse the vote-time number.",
+   "voted_at": "2026-12-08T16:45:00Z",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "لازم السعرين يتسجلوا من صفحتي جوميا ونون مباشرة وقت بناء الفيديو، مع التأكد إن صفحة نون لسه بتعرض نفس الموديل HD9318/20 والسعر قابل للشراء؛ ممنوع استخدام سعر نون القديم الظاهر في بيانات الصفحة المسترجعة باعتباره سعرًا حاليًا."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "تطابق الموديل HD9318/20 فعليًا في الصفحتين وقت البناء وقراءة السعر المباشر من كل صفحة دون افتراضات؛ المحتوى محصور في فرق السعر ومنع أي كلام عن الأداء أو الغليان أو الجودة أو التقييمات؛ ولا سطر إفصاح عن الذكاء الاصطناعي في الكابشن (توجل المنصة فقط) والالتزام بالإفصاح عن الروابط التابعة."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "الفيديو يقول إن الأسعار دي أسعار البيع المعروضة على صفحتي المنتج وقت التصوير فقط وممكن تتغير، وإن المقارنة لنفس الموديل HD9318/20 فقط؛ ممنوع أي كلام عن الأداء أو الجودة، وممنوع تقديم 3,199 أو 1,998.96 كسعر حالي، وممنوع تقديم الفرق كرقم ثابت، وممنوع تجاهل إن الأسعار قبل التوصيل أو أكواد الخصم."
+    },
+    "grok": "missing"
+   },
+   "condition_met": "pending build: read both prices from the two product pages at build time, same model code on both, and state that they are the displayed prices at capture time and can change"
   }
  ]
 }

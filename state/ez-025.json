@@ -1,10 +1,10 @@
 {
-  "episode": "ez-025",
-  "slot": "2026-12-08T14:00:00Z",
-  "ids": {
-    "16x9": "E7Lmlsi0lhg",
-    "9x16": "g2g0FBnofOY",
-    "short": "7J03c1YceyE"
-  },
-  "published_at": null
+ "episode": "ez-025",
+ "slot": "2026-12-08T14:00:00Z",
+ "ids": {
+  "16x9": "E7Lmlsi0lhg",
+  "short": "7J03c1YceyE"
+ },
+ "published_at": null,
+ "note": "the 9x16 vertical master is the same content as the long video and stays private; one long and one Short go live at the slot"
 }

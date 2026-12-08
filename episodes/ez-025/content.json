@@ -1,0 +1,92 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/braun_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/raf_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس القدرة، سعرين",
+    "bullets": [
+     "نفس القدرة",
+     "ونفس عدد الفتحات"
+    ],
+    "image": "img/braun.jpg"
+   },
+   null,
+   {
+    "headline": "سعر براون",
+    "bullets": [
+     "على جوميا",
+     "3,150 جنيه"
+    ],
+    "image": "img/braun.jpg"
+   },
+   null,
+   {
+    "headline": "صفحة RAF",
+    "bullets": [
+     "تحكّم متغير في التحميص",
+     "من غير رقم للدرجات"
+    ],
+    "image": "img/raf.jpg"
+   },
+   {
+    "headline": "سعر RAF",
+    "bullets": [
+     "على جوميا",
+     "1,210 جنيه"
+    ],
+    "image": "img/raf.jpg"
+   },
+   {
+    "headline": "اللي مكتوب زيادة",
+    "bullets": [
+     "8 درجات وسخان خبز",
+     "مش القدرة ولا الفتحات"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "صفحتي المنتج على جوميا",
+     "والسعرين لحظة الفيديو"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "إزاي تختار",
+  "spec_label": "مقارنة مواصفات من صفحات المتاجر — مش تجربة عملية",
+  "spec_footnote": "الأرقام من صفحتي المنتج على جوميا، 8 ديسمبر 2026"
+ }
+}

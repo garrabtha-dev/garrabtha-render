@@ -1,0 +1,38 @@
+{
+ "read_at": "2026-12-08T10:25:00+02:00",
+ "footer": "الأسعار يوم 8 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/braun.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {},
+ "charts": {},
+ "line_cards": {
+  "01": "braun",
+  "03": "raf"
+ },
+ "cards": [
+  {
+   "id": "braun",
+   "img": "img/braun.jpg",
+   "store": "Jumia",
+   "price": 3150,
+   "host": "jumia.com.eg",
+   "name": "HT1010WH — 900 واط",
+   "url": "https://www.jumia.com.eg/braun-breakfast-ht1010wh-toaster-2-slots-8-browning-settings-bun-warmer-900-watts-white-135203476.html",
+   "note": "فتحتين، 8 درجات تحميص، وسخان خبز — زي ما صفحة المنتج كاتبة."
+  },
+  {
+   "id": "raf",
+   "img": "img/raf.jpg",
+   "store": "Jumia",
+   "price": 1210,
+   "host": "jumia.com.eg",
+   "name": "R.2102 — 900 واط",
+   "url": "https://www.jumia.com.eg/raf-r.2102-slice-toaster-900-watt-2-slices-133634993.html",
+   "note": "فتحتين، ديفروست وإعادة تسخين، وتحميص متغير من غير عدد درجات."
+  }
+ ]
+}

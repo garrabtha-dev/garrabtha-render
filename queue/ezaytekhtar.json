@@ -666,13 +666,28 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "rejected",
    "source_hint": "أسعار المتطلبات من صفحة المنتج نفسها وقت البناء",
    "id": "ez-023",
    "title": "طبّاخة أرز 1.8 لتر: فيليبس 650–775 واط ولا تيفال 540 واط؟",
    "hook": "مقارنة بين طبّاختي أرز من صفحتي منتج على جوميا: صفحة بائع واحدة مثبتة لكل واحدة، والمقارنة في السعة والقدرة وعدد الأكواب ووظائف الطهي المكتوبة على الصفحتين فقط، وبدون أي حكم على سرعة الطهي أو النتيجة أو الأداء.",
    "check_urls": "https://www.jumia.com.eg/philips-rice-cooker-1000-series-1.8l-capacity-3d-heating-system-cooksteamkeep-warm-model-hd300840-134042001.html|https://www.jumia.com.eg/tefal-rk242127-1.8l-electric-rice-cooker-540w-silver-134683981.html",
-   "note": "built 2026-12-08 06:29 Cairo. Both pages fetched live: Philips HD3008/40 EGP 3,869 (1.8 L, up to 10 cups, 650–775 W, 3D heating, cook/steam/keep warm, 4-layer pot, 2375 g); Tefal RK242127 EGP 3,799 (1.8 L, 540 W). Same class, same capacity, both in stock (price shown, no out-of-stock marker)."
+   "note": "two attempts 2026-12-08: Tefal pair and Philips HD4515/55 pair. Both died on Gemini's live page read, not on content: it reported a loading error on the Tefal page, then could not reach the HD4515/55 page at all, while web_fetch reached both from here. Retry later with shorter canonical URLs (e.g. 2b or amazon.eg pages) rather than a third jumia long URL.",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "الالتزام بالأرقام والمعلومات الظاهرة في صفحتي المنتج فقط، مع توضيح اختلاف نطاق القدرة (650–775 واط) دون استنتاج تأثيره على الأداء."
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "استبدال رابط صفحة تيفال برابط يعمل وتظهر عليه المواصفات الكاملة وقت البناء، لأن الصفحة المرفقة لا تفتح حاليًا بخطأ تحميل (محاولة 2: صفحة فيليبس HD4515/55 لم تُقرأ حيًّا أيضًا)."
+    },
+    "meta": {
+     "vote": "no",
+     "condition": "ثبّت رابط صفحة بائع واحدة لفيليبس HD3008/40 على جوميا تُظهر بنفسها 650–775 واط و3,869 جنيه قبل التصوير (محاولة 2 بصفحة HD4515/55: نعم، السعر يُقرأ من الصفحتين وقت البناء فقط)."
+    },
+    "grok": "missing"
+   }
   },
   {
    "day": null,
@@ -680,13 +695,30 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "approved",
    "source_hint": "أسعار المتطلبات من صفحة المنتج نفسها وقت البناء",
    "id": "ez-024",
    "title": "مضرّبة يدوية 300 واط: كينوود ولا مينتا؟",
    "hook": "مقارنة بين مضرّبتين يدويتين 300 واط من صفحتي منتج على جوميا: صفحة بائع واحدة مثبتة لكل واحدة، والمقارنة في القدرة وعدد السرعات ووظيفة التوربو والملحقات والضمان المكتوبة على الصفحتين فقط، وبدون أي حكم على الأداء أو القوة الفعلية.",
    "check_urls": "https://www.jumia.com.eg/kenwood-hand-mixer-300-watts-white-hmp20-133731532.html|https://www.jumia.com.eg/mienta-hm13429a-hand-mixer-300w-28591855.html",
-   "note": "built 2026-12-08 06:29 Cairo. Both pages fetched live: Kenwood HMP20 EGP 1,639 (300 W, 5 speeds, warranty listed as 'No Warranty'); Mienta HM13429A EGP 1,499 (300 W, 5 speeds + turbo, 2-year warranty). Same class, same wattage, both in stock."
+   "note": "approved 3/3 (grok missing) 2026-12-08 06:34 Cairo. Both jumia pages fetched live 06:29: Kenwood HMP20 EGP 1,639 (300 W, 5 speeds, warranty 'No Warranty'); Mienta HM13429A EGP 1,499 at fetch but Gemini read 1,699 on the page, and Meta saw other Kenwood prices (1,495 / 1,379). Price must be re-read at build; if it moved, use the page value or drop the number.",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "ذكر الملحقات والضمان فقط إذا كانا موضحين صراحةً في صفحتي المنتج، دون افتراض أو تعميم."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "الالتزام بالأرقام المعلنة في صفحتي جوميا فقط (القدرة 300 واط، 5 سرعات + توربو، مضارب خفق وخطافات عجن، وضمان السنتين) مع تثبيت السعر الفعلي المعروض وقت النشر (حيث يظهر سعر مينتا HM13429A حالياً عند 1,699 جنيه وليس 1,499 جنيه)."
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "اعرض في الفيديو رابطي صفحتي البائع المثبتتين فقط، وانقل منهما حرفيًا السعر والقدرة والسرعات والتوربو والملحقات والضمان كما هو مكتوب لحظة التصوير، دون أي حكم على الأداء أو القوة الفعلية."
+    },
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-08T04:34:00Z",
+   "condition_met": "pending build: quote both seller pages verbatim at build time; price re-read from the page, never carried over from this vote"
   }
  ]
 }

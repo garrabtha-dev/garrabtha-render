@@ -8,8 +8,9 @@ a quiet window where the vault gating question can be settled without risking a 
 ## What exists today
 
 Four channel refresh tokens as plaintext JSON in `/downloads/.keys` (`tokw_yt.json`
-ezaytekhtar, `tokw_gz.json` ganyahziyada, `sk_token.json` سكينة, `tok_aw.json`
-awelmarra) plus `WID`/`WSEC` in `/downloads/.keys/wc.env`. A run reads them from disk at
+ezaytekhtar and `tokw_gz.json` ganyahziyada live in `/downloads/.keys`, while
+`sk_token.json` سكينة and `tok_aw.json` awelmarra live in the sandbox `/tmp`; the client
+id and secret are `WID`/`WSEC` in `/downloads/.keys/wc.env`. A run reads them from disk at
 start. GitHub Actions holds the same values as encrypted repo secrets (`YT_`, `GZ_`,
 `AW_` prefixes) and that does not change: making the workflow read the vault would mean
 passing a token through dispatch inputs, and run metadata is worse than an encrypted
@@ -29,7 +30,9 @@ secret.
    exists with mode 0600.
 4. Prove each token works from the vault and not from the file: one known video id per
    channel through `tools/youtube_video.py --state`, showing the privacy line it answers.
-5. Only then delete the four token files and the `WID=`/`WSEC=` lines in `wc.env`.
+5. Only then delete the four token files (`/downloads/.keys/tokw_yt.json`,
+   `/downloads/.keys/tokw_gz.json`, `/tmp/sk_token.json`, `/tmp/tok_aw.json`) and the
+   `WID=`/`WSEC=` lines in `wc.env`.
 6. Rewrite every wake prompt that reads those files to fetch from the vault, so no wake
    points at a deleted file.
 7. Run the audit again and report what moved, the four proven fetches, what was deleted

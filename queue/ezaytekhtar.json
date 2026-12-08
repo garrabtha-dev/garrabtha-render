@@ -443,11 +443,11 @@
    "day": null,
    "channel": "ezaytekhtar",
    "title": "غلاية 1.5 لتر ولا 2200 واط: إيه اللي بتدفع فيه؟",
-   "hook": "السعة والقدرة مش نفس الحاجة، والاختيار بيتوقف على عدد الأكواب اللي بتعملها.",
+   "hook": "مقارنة بين غلايتين من صفحتي منتج على جوميا: صفحة بائع واحدة مثبتة لكل واحدة، والمقارنة في السعة والقدرة والمادة وعدد الأكواب المكتوبة على الصفحتين فقط. 1.5 لتر سعة و2200 واط قدرة، ومش بيتقدم أي منهما كبديل متكافئ للتاني، وبدون أي حكم على سرعة الغليان أو الأداء.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "rejected",
+   "status": "pending_source",
    "check_urls": "https://www.jumia.com.eg/hoho-stainless-steel-electric-kettle-1.5-l-102423281.html|https://www.jumia.com.eg/dsp-kk1110-electric-kettle-stainless-steel-2200-watts-135178196.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
@@ -465,8 +465,15 @@
     },
     "grok": "missing"
    },
-   "note": "rejected 2/3 at the 2026-12-08 01:59 Cairo batch vote; see vote for each tool's verdict and condition.",
-   "voted_at": "2026-12-07T23:00:00Z"
+   "note": "hook rewritten 03:31; topic still has no script/clips (no verified in-stock pair), so it is not buildable yet. ChatGPT said yes to the rewritten hook with the condition above, which the hook already states.",
+   "voted_at": "2026-12-07T23:00:00Z",
+   "votes": {
+    "chatgpt": {
+     "at": "2026-12-08T03:31:00+02:00",
+     "verdict": "نعم",
+     "condition": "الالتزام بالمواصفات المكتوبة على صفحتي المنتج فقط، دون استنتاج أن اختلاف القدرة يعني اختلاف سرعة الغليان أو الأداء."
+    }
+   }
   },
   {
    "id": "ez-017",

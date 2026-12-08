@@ -83,6 +83,18 @@ def channel_videos(channel, token, max_pages):
     return out
 
 
+def what(rule):
+    """Plain words for the report: what this video actually is."""
+    shape = (rule or {}).get("shape", "")
+    if shape == "9x16":
+        return "vertical master"
+    if shape in ("test", "scratch"):
+        return "scratch test render"
+    if shape in ("16x9", "short"):
+        return "episode video"
+    return "video"
+
+
 def check(video, rules):
     """One verdict per video: ok, LEAK, FINDING or UNDECLARED-PUBLIC."""
     vid = video["id"]
@@ -96,11 +108,11 @@ def check(video, rules):
     allowed = rule.get("allowed", "")
     if allowed == "private":
         if privacy == "public":
-            return "LEAK", "%s/%s must be private-only, reads public" % (
-                rule.get("episode", "?"), rule.get("shape", "?"))
+            return "LEAK", "%s (%s, %s) must be private-only, reads public" % (
+                rule.get("episode", "?"), rule.get("shape", "?"), what(rule))
         if publish_at:
-            return "LEAK", "%s/%s is private-only but carries publishAt %s" % (
-                rule.get("episode", "?"), rule.get("shape", "?"), publish_at)
+            return "LEAK", "%s (%s, %s) is private-only but carries publishAt %s" % (
+                rule.get("episode", "?"), rule.get("shape", "?"), what(rule), publish_at)
         return "ok", "private-only, reads %s" % (privacy or "?")
     if allowed == "public":
         if privacy == "public":

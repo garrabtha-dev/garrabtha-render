@@ -50,27 +50,37 @@ read public when the audit first ran. It was not a separate mystery: it went pub
 own title says private draft, so it stays declared private-only and was set back to
 private on 2026-12-08 at 21:23 Cairo.
 
-## Root cause of the three: unconfirmed
+## Cause: confirmed
 
-What the evidence rules out:
+Marwan was in YouTube Studio on ezaytekhtar around 19:19 Cairo on 2026-12-08, and the
+three videos went public from that Studio session. That is why nothing else lines up
+with the timestamp: no GitHub Actions run started between 17:00Z and 17:40Z, no commit
+touched them, and no agent transcript row exists between 17:05Z and 17:35Z. A visibility
+change made in Studio leaves no trace in any of those places, and it does not touch
+metadata, which is why the master still carried the pipeline's own metadata and the two
+scratch renders still carried theirs.
 
-- The `publish-video` runs at 14:58Z and 15:14Z did not do it. Their logs show them
-  flipping only `E7Lmlsi0lhg` and `7J03c1YceyE` ("already public, rewriting the metadata
-  only"), then failing on `== uploads channel unknown (prefix YT_)`.
-- No GitHub Actions run started between 17:00Z and 17:40Z, the window the flip falls in.
-- No agent transcript activity exists between 17:05Z and 17:35Z.
-- At 14:13Z this agent read `g2g0FBnofOY` as `privacy: private`, `publishAt: none`, so it
-  was private then and public at 17:19Z: something set visibility between those two
-  reads.
+What the earlier read of the evidence got wrong, kept here so it is not repeated:
 
-A fingerprint that was over-read the first time: the two scratch renders carry category
-28, defaultLanguage en, no tags and file names `12-s1_price_9x16-080f01d3.mp4` and
-`1-s2short.mp4`. That is not evidence of a foreign uploader, because this project's own
-probe packages carry the same fingerprint. The master carries the pipeline's metadata
-(category 22, Arabic tags, ar), which is what an upload through the pipeline looks like.
+- The category-28 / defaultLanguage en / no-tags fingerprint of the two scratch renders
+  is not evidence of a foreign uploader: this project's own probe packages carry the
+  same fingerprint.
+- The flip was at 19:19 Cairo, not 17:19 Cairo. Searches run on the wrong window prove
+  nothing either way.
 
-So the flip is unexplained, and an unexplained actor holding the channel's OAuth token
-can do it again. This check detects it; it does not prevent it.
+One thing the cause does not change: an empty `publishAt` still excludes YouTube's own
+scheduler, which is why the audit keeps asserting it.
+
+## Why the audit still matters
+
+The audit was not built to catch a person, and nothing here is an accusation. It exists
+so that a wrong flip cannot go unnoticed: a master, a scratch render or an extra copy
+that ends up public is a finding within the hour, whoever made it public and wherever
+from. Tonight it is what found the leak in the first place.
+
+The private-only ids are the vertical masters and the scratch renders. When the audit
+flags one, the report names the video and says what it is, so it can be passed on
+plainly: "the vertical master of ez-025 is public" rather than an alarm.
 
 ## The publish belt was failing every run
 

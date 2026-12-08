@@ -11,7 +11,9 @@
  "charts": {},
  "line_cards": {
   "01": "braun",
-  "03": "raf"
+  "03": "amazon_braun",
+  "04": "raf",
+  "06": "raf"
  },
  "cards": [
   {
@@ -23,6 +25,16 @@
    "name": "HT1010WH — 900 واط",
    "url": "https://www.jumia.com.eg/braun-breakfast-ht1010wh-toaster-2-slots-8-browning-settings-bun-warmer-900-watts-white-135203476.html",
    "note": "فتحتين، 8 درجات تحميص، وسخان خبز — زي ما صفحة المنتج كاتبة."
+  },
+  {
+   "id": "amazon_braun",
+   "img": "img/braun.jpg",
+   "store": "Amazon.eg",
+   "price": 2386,
+   "host": "amazon.eg",
+   "name": "HT1010WH — 900 واط",
+   "url": "https://www.amazon.eg/dp/B0926S79HS?tag=1234560c6b-21",
+   "note": "نفس الموديل، ونفس الـ8 درجات وسخان الخبز، بسعر أقل من جوميا."
   },
   {
    "id": "raf",

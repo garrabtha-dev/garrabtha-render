@@ -7,9 +7,10 @@
    "cards/product_{shape}.png",
    "cards/braun_{shape}.png",
    "cards/product_{shape}.png",
+   "cards/amazon_braun_{shape}.png",
    "cards/raf_{shape}.png",
    "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
+   "cards/raf_{shape}.png",
    "cards/product_{shape}.png",
    "cards/product_{shape}.png"
   ],
@@ -21,9 +22,11 @@
    "audio/04.m4a",
    "audio/05.m4a",
    "audio/06.m4a",
-   "audio/07.m4a"
+   "audio/07.m4a",
+   "audio/08.m4a"
   ],
   "chart_data": [
+   null,
    null,
    null,
    null,
@@ -52,6 +55,7 @@
     "image": "img/braun.jpg"
    },
    null,
+   null,
    {
     "headline": "صفحة RAF",
     "bullets": [
@@ -60,14 +64,7 @@
     ],
     "image": "img/raf.jpg"
    },
-   {
-    "headline": "سعر RAF",
-    "bullets": [
-     "على جوميا",
-     "1,210 جنيه"
-    ],
-    "image": "img/raf.jpg"
-   },
+   null,
    {
     "headline": "اللي مكتوب زيادة",
     "bullets": [

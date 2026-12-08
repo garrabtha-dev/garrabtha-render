@@ -5,6 +5,6 @@
   "16x9": "y63YOdDxg-w",
   "short": "TDe4y_AEaYY"
  },
- "published_at": null,
- "note": "one long and one Short go live at the slot; the 9x16 master is the same content as the long video and stays private"
+ "published_at": "2026-12-08T18:00:01Z",
+ "note": "read back from the API 2026-12-08 20:04 Cairo: both ids answer privacy public, publishAt empty; the Short title reads 1,759"
 }

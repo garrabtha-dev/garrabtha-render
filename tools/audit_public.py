@@ -95,6 +95,15 @@ def what(rule):
     return "video"
 
 
+def channel_exists(channel, token):
+    try:
+        body = get(API + "/channels?" + urllib.parse.urlencode(
+            {"part": "id", "id": channel}), token)
+    except (urllib.error.HTTPError, urllib.error.URLError, ValueError):
+        return False
+    return bool(body.get("items"))
+
+
 def check(video, rules):
     """One verdict per video: ok, LEAK, FINDING or UNDECLARED-PUBLIC."""
     vid = video["id"]
@@ -149,9 +158,16 @@ def main():
         for ch in a.channel:
             try:
                 channels.append({"channel": ch, "videos": channel_videos(ch, token, a.max_pages),
-                                 "error": ""})
-            except (urllib.error.HTTPError, urllib.error.URLError, ValueError) as exc:
-                channels.append({"channel": ch, "videos": [], "error": str(exc)})
+                                 "error": "", "empty": False})
+            except urllib.error.HTTPError as exc:
+                # A channel with nothing public answers 404 on its uploads playlist. That
+                # is not unreadable, so check the channel itself before calling it that.
+                if exc.code == 404 and channel_exists(ch, token):
+                    channels.append({"channel": ch, "videos": [], "error": "", "empty": True})
+                else:
+                    channels.append({"channel": ch, "videos": [], "error": str(exc), "empty": False})
+            except (urllib.error.URLError, ValueError) as exc:
+                channels.append({"channel": ch, "videos": [], "error": str(exc), "empty": False})
 
     findings = 0
     unverified = []
@@ -161,6 +177,10 @@ def main():
         if c["error"]:
             unverified.append(c["channel"])
             print("   UNVERIFIED: could not read this channel (%s)" % c["error"])
+            continue
+        if c.get("empty"):
+            print("   EMPTY: the channel exists and has no public videos, so there is "
+                  "nothing to check here")
             continue
         if not c["videos"]:
             unverified.append(c["channel"])

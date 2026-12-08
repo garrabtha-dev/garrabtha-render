@@ -20,9 +20,12 @@ was never declared is `UNDECLARED-PUBLIC`, and that is a finding too unless it w
 public more than `--undeclared-hours` ago.
 
 Exit codes: `0` clean, `1` findings, `2` no findings but a channel could not be read.
-A channel that cannot be read is reported `UNVERIFIED`, never clean: سكينة
-(UCxC-3g835bzMyIvTZ5Ba-Ag) has no readable `UU` uploads playlist from this token, so it
-always answers `UNVERIFIED` and its videos are read by id instead.
+A channel that cannot be read is reported `UNVERIFIED`, never clean.
+
+A 404 on the uploads playlist is not the same as unreadable: a channel with nothing
+public answers 404 there. The audit checks the channel itself before deciding, so
+سكينة read `UNVERIFIED` until sk1 went public at 22:00 Cairo on 2026-12-08 and read `ok`
+from the next run on. A channel that does not exist still reads `UNVERIFIED` and exits 2.
 
 ## The incident it was written for
 

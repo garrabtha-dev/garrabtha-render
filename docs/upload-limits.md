@@ -69,3 +69,28 @@ Consequences:
   the cause has to be read from the project console rather than inferred.
 - `uploadLimitExceeded` is YouTube's per-channel cap and is a separate thing entirely; see
   the top of this file.
+
+## Measured in the project console, 2026-12-08 10:19 Cairo
+
+Project `garrabtha-render`, number 140677909276, YouTube Data API v3, Quotas page,
+read after the Pacific-midnight reset (current usage at that moment was 0% on every row):
+
+| Quota | Limit |
+| --- | --- |
+| Video Uploads per day | 100 |
+| Video Uploads per minute | 100 |
+| Search Queries per day | 100 |
+| Search Queries per minute | 100 |
+| Queries per day (general bucket) | 10,000 |
+| Queries per minute | 1,800,000 |
+| Video Batch Get Stats per day | 10,000 |
+
+So on this project uploads are not the scarce resource: 100 inserts a day against a
+pipeline that renders a handful. The thing that stops an upload here is YouTube's own
+per-channel daily upload cap, which is a platform limit and does not appear in this
+table at all.
+
+Observed on 2026-12-08: awelmarra-eg refused an insert at 10:16 Cairo (00:16 Pacific,
+after the quota reset) with HTTP 400 `uploadLimitExceeded`, "The user has exceeded the
+number of videos they may upload." That is about sixteen hours after the ten uploads of
+2026-12-07, so the channel cap is not tied to the Pacific quota day.

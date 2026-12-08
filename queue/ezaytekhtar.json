@@ -763,8 +763,25 @@
    "status": "pending_vote",
    "check_urls": "https://www.jumia.com.eg/anker-r50i-true-wireless-earbuds-a3949h11-black-51424826.html|https://www.jumia.com.eg/anker-soundcore-r50i-nc-wireless-earbuds-a3959h11-black-135205471.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
-   "note": "rewrite of the ez-012 idea, meeting both dissenting conditions: the two versions are shown as two model numbers with their own store pages and published specs (ChatGPT), and no assumption is made about what NC adds beyond what the page states (Gemini). Both pages are Jumia so the voters can open them; 2B is blocked to the voters. Live read 2026-12-08 15:31 Cairo: A3949H11 1,255 (was 2,900), published specs 10H/30H playtime, 2 mics, IPX5; A3959H11 1,699 (was 2,000), published specs adaptive hybrid ANC + transparency, 4 mics, 10H/45H, BT 5.4, IP54. The 444 gap is arithmetic, not a published number. The A3949H11 listing showed a better seller cancellation record than the A3959H11 one, which the build can state as published.",
-   "voted_at": null
+   "note": "2/3 at the 2026-12-08 15:31-15:36 Cairo vote: ChatGPT yes, Gemini yes (both opened both Jumia pages and confirmed stock and prices), Meta not reached. Not buildable until Meta's verdict lands; a 3/3 is still the rule. Both conditions bind the build: state both model numbers, keep to published specs, re-read both prices at build, say the comparison is from the store pages and not a hands-on test, and never say NC is better just because ANC exists.",
+   "voted_at": "2026-12-08T15:35:00Z",
+   "vote": [
+    {
+     "chatgpt": {
+      "vote": "yes",
+      "condition": "لازم الفيديو يذكر رقمَي الموديل بوضوح، ويفصل بين المواصفات المنشورة لكل موديل، ويعرض السعرين باعتبارهما سعرَي العرض وقت بناء الفيديو، مع توضيح أن المقارنة من صفحة جوميا وليست اختبارًا عمليًا. لا تستخدم السعرين الحاليين إلا لو ما زالا ظاهرين وقت تسجيل الفيديو، ولا تختزل المقارنة في أن NC أفضل لمجرد وجود ANC."
+     },
+     "gemini": {
+      "vote": "yes",
+      "condition": "موافق على النشر بشرط الفصل الدقيق بين الموديلين: A3949H11 بـ1,255 (بدل 2,900) مقابل A3959H11 بـ1,699 (بدل 2,000) وفرق 444؛ ANC ووضع الشفافية غير مذكور في A3949H11 وموجود في A3959H11؛ البطارية 10/30 ساعة مقابل 10/45؛ ميكروفونان مقابل 4؛ IPX5 مقابل IP54؛ البلوتوث والمزايا الإضافية (Multipoint، Fast charging، Find my buds) غير مذكورة في صفحة A3949H11 ومذكورة في A3959H11؛ الضمان المكتوب 14 يوم في صفحة A3949H11 (بائع Brand Tech) مقابل 18 شهر في صفحة A3959H11 (بائع IQ-STORE). الصفحتان متاحتان والمنتجان في المخزون وقت المراجعة."
+     },
+     "meta": {
+      "vote": "not_reached",
+      "condition": "الكومبوزر فقد أغلب النص (148 حرف من 777) فما اتبعتش الرسالة الكاملة، ومفيش حكم مسجّل."
+     },
+     "grok": "missing"
+    }
+   ]
   }
  ]
 }

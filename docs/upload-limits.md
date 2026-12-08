@@ -52,3 +52,20 @@ Consequence for this repo: the tagged amazon.eg link in a Short's description or
 comment is visible and honest, but nobody can tap it. The clickable route is the
 channel profile link (a Studio edit, not an API field) or a long-form video's
 description. Never describe a Short's comment link to Marwan as a purchase path.
+
+## API quota buckets (verified 2026-12-08)
+
+Read from https://developers.google.com/youtube/v3/determine_quota_cost at 2026-12-08
+06:31 Cairo: "The `search.list` and `videos.insert` methods have their own quota buckets.
+Each of these methods has a default daily limit of 100 per day. The quota cost is 1 per
+call."
+
+Consequences:
+- An upload does not draw on the 10,000-unit general bucket. The earlier 1,600-units-per-
+  insert figure is wrong and must not be repeated.
+- `videos.insert` has its own ceiling: default 100 per day per project, 1 per call.
+- `search.list` has its own ceiling too (100/day), so search traffic cannot starve uploads.
+- A `quotaExceeded` on a non-upload call is the general bucket, not the upload bucket, and
+  the cause has to be read from the project console rather than inferred.
+- `uploadLimitExceeded` is YouTube's per-channel cap and is a separate thing entirely; see
+  the top of this file.

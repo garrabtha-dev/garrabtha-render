@@ -29,6 +29,73 @@ from arabic_numbers import to_words  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 
 
+# a model code like FV2831E2 is not a price: the number has to stand alone
+NUM = __import__("re").compile(r"(?<![A-Za-z0-9])\d[\d,]{2,}(?![A-Za-z0-9])")
+
+
+def price_like_numbers(text):
+    """Every number in a title that reads like a price: 1,699, 1699, 60."""
+    out = set()
+    for m in NUM.finditer(text or ""):
+        digits = m.group(0).replace(",", "")
+        if digits.isdigit():
+            out.add(int(digits))
+    return out
+
+
+def check_titles(pkg, listings):
+    """The title is published too. A price in a title has to be a price on a page.
+
+    This is the check that a stale number in youtube.json cannot survive: the
+    titles are written once and the pages are re-read later, so a title can keep
+    a number the pages no longer say (gz-020 shipped a Short titled 1,779 while
+    every card, the voice and the description said 1,759).
+    """
+    cards = [c for c in listings.get("cards", []) if c.get("price") is not None]
+    allowed = set()
+    for c in cards:
+        allowed.add(int(float(c["price"])))
+        if c.get("was") is not None:
+            allowed.add(int(float(c["was"])))
+    prices = sorted(int(float(c["price"])) for c in cards)
+    if len(prices) == 2:
+        allowed.add(abs(prices[1] - prices[0]))
+    # a title also carries specs (900 واط) and was-prices quoted in a note, so a
+    # number counts as grounded when it is written anywhere in the episode's own
+    # page data; a number that is in no file came from memory, not from a page
+    for name in ("listings.json", "sources.json"):
+        f = pkg / name
+        if f.exists():
+            allowed |= price_like_numbers(f.read_text(encoding="utf-8"))
+    titles = []
+    yt = pkg / "youtube.json"
+    if yt.exists():
+        for variant, meta in json.loads(yt.read_text(encoding="utf-8")).items():
+            if isinstance(meta, dict) and meta.get("title"):
+                titles.append(("%s (youtube.json)" % variant, meta["title"]))
+    sh = pkg / "short.json"
+    if sh.exists():
+        t = json.loads(sh.read_text(encoding="utf-8")).get("title")
+        if t:
+            titles.append(("short (short.json)", t))
+    bad = []
+    for where, title in titles:
+        for n in sorted(price_like_numbers(title)):
+            if n not in allowed:
+                bad.append("%s: the title says %s, which is no price on any card (%s)"
+                           % (where, "{:,}".format(n),
+                              ", ".join("{:,}".format(a) for a in sorted(allowed)) or "none"))
+    if bad:
+        for b in bad:
+            print("FAIL %s" % b)
+        print("")
+        print("%d number%s in a title came from nowhere" % (len(bad), "" if len(bad) == 1 else "s"))
+        return 1
+    print("checked %d title%s: every price in a title is a price on a card"
+          % (len(titles), "" if len(titles) == 1 else "s"))
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--episode", required=True)
@@ -90,7 +157,7 @@ def main():
               % (len(failures), "" if len(failures) == 1 else "s"))
         return 1
     print("every spoken price matches the price it came from")
-    return 0
+    return check_titles(pkg, listings)
 
 
 if __name__ == "__main__":

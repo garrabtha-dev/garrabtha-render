@@ -1,9 +1,10 @@
 {
-  "episode": "gz-020",
-  "slot": "2026-12-08T18:00:00Z",
-  "ids": {
-    "16x9": "y63YOdDxg-w",
-    "short": "TDe4y_AEaYY"
-  },
-  "published_at": null
+ "episode": "gz-020",
+ "slot": "2026-12-08T18:00:00Z",
+ "ids": {
+  "16x9": "y63YOdDxg-w",
+  "short": "TDe4y_AEaYY"
+ },
+ "published_at": null,
+ "note": "one long and one Short go live at the slot; the 9x16 master is the same content as the long video and stays private"
 }

@@ -1,2564 +1,2568 @@
 {
- "_note": "Topic queue for «أول مرة أعرف». A run draws the next topic for its day instead of picking one at a time; that is what makes ten Shorts a day possible without making them alike. Filled by one batch vote pass over the week's candidate list, then topped up weekly.",
- "channel": "awelmarra-eg",
- "voted_at": "2026-12-07T21:36:00Z",
- "vote_note": "Batch vote 2026-12-07 21:30-21:36 Cairo: ChatGPT, Gemini, Meta each judged all 20 pending topics in batch; Grok missing. Conditions recorded verbatim per tool.",
- "topics": [
-  {
-   "id": "aw-001",
-   "day": "2026-12-07",
-   "channel": "awelmarra-eg",
-   "title": "ليه ساعة القاهرة اتغيرت مرتين في سنة واحدة؟",
-   "hook": "مصر رجعت التوقيت الصيفي في ٢٠٢٣ بعد سبع سنين وقفة، فبقى عندنا ساعتين في السنة.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
+  "_note": "Topic queue for «أول مرة أعرف». A run draws the next topic for its day instead of picking one at a time; that is what makes ten Shorts a day possible without making them alike. Filled by one batch vote pass over the week's candidate list, then topped up weekly.",
+  "channel": "awelmarra-eg",
+  "voted_at": "2026-12-07T21:36:00Z",
+  "vote_note": "Batch vote 2026-12-07 21:30-21:36 Cairo: ChatGPT, Gemini, Meta each judged all 20 pending topics in batch; Grok missing. Conditions recorded verbatim per tool.",
+  "topics": [
+    {
+      "id": "aw-001",
+      "day": "2026-12-07",
+      "channel": "awelmarra-eg",
+      "title": "ليه ساعة القاهرة اتغيرت مرتين في سنة واحدة؟",
+      "hook": "مصر رجعت التوقيت الصيفي في ٢٠٢٣ بعد سبع سنين وقفة، فبقى عندنا ساعتين في السنة.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "no",
+          "condition": "صحّح مدة التوقف لـ 8 سنين مش 7"
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
     },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
+    {
+      "id": "aw-002",
+      "day": "2026-12-07",
+      "channel": "awelmarra-eg",
+      "title": "أول مرة تعرف: الأهرامات كانت مغطية بالحجر الأبيض",
+      "hook": "الأهرامات النهاردة درجات سلم، لأن الحجر الجيري الأبيض اللي كان بيغطيها اتشال عبر قرون.",
+      "script": {
+        "label": "حقائق — مش رأي",
+        "footnote": "المصدر: Smithsonian, Ancient Egypt — read 2026-12-07",
+        "clips": [
+          {
+            "line": "الأهرامات النهاردة درجات سلم، ومش كده كانت في الأصل.",
+            "headline": "مكانتش درجات سلم",
+            "bullets": [
+              "كان ليها غطا حجر جيري أبيض",
+              "الغطا اتشال على مدى قرون"
+            ]
+          },
+          {
+            "line": "الغطا كان حجر جيري أبيض، وجزء منه جاي من طرة على الناحية التانية من النيل.",
+            "headline": "الحجر الأبيض جاي من طرة",
+            "bullets": [
+              "حجر جيري أبيض",
+              "من الناحية التانية من النيل"
+            ]
+          },
+          {
+            "line": "الغطا اتشال على مدى قرون، والحجر اتعاد استخدامه في مباني تانية.",
+            "headline": "الغطا راح فين؟",
+            "bullets": [
+              "اتشال على مدى قرون",
+              "اتعاد استخدامه في مباني"
+            ]
+          },
+          {
+            "line": "اللي فاضل هو الحجر اللي كان تحته، وده اللي بيدينا شكل الدرج.",
+            "headline": "اللي فاضل",
+            "bullets": [
+              "الحجر اللي تحته",
+              "وده شكل الدرج"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "02",
+          "03"
+        ],
+        "title": "الأهرامات كانت مغطية بالحجر الأبيض",
+        "description": "الأهرامات النهاردة درجات سلم، لأن الغطا الأبيض اللي كان عليها اتشال على مدى قرون والحجر اتعاد استخدامه في مباني تانية. المصدر: Smithsonian, Ancient Egypt.",
+        "tags": [
+          "مصر",
+          "الأهرامات",
+          "حقائق"
+        ],
+        "source": {
+          "url": "https://www.si.edu/spotlight/ancient-egypt/pyramid",
+          "read_at": "2026-12-07",
+          "quote": "Some of the limestone casing was brought from Tura, across the Nile"
+        }
+      },
+      "cards": null,
+      "package": null,
+      "status": "ready_to_upload",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z",
+      "note": "package built and gated 2026-12-07; audio and render still to run"
     },
-    "meta": {
-     "vote": "no",
-     "condition": "صحّح مدة التوقف لـ 8 سنين مش 7"
+    {
+      "id": "aw-003",
+      "day": "2026-12-07",
+      "channel": "awelmarra-eg",
+      "title": "المترو رقم كام في العالم من ناحية الزحمة؟",
+      "hook": "القاهرة من أكبر شبكات المترو في أفريقيا، وده اللي بيخلي الزحمة قصة يومية.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "حدّد مصدرًا وترتيبًا رقميًا للزحام"
+        },
+        "gemini": {
+          "vote": "no",
+          "condition": "اذكر الترتيب الفعلي برقم موثق حديثًا بدل الاكتفاء بوصفه من الأكبر في أفريقيا."
+        },
+        "meta": {
+          "vote": "no",
+          "condition": "حدّد مصدر ترتيب الزحمة أو احذف الرقم"
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
     },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-002",
-   "day": "2026-12-07",
-   "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: الأهرامات كانت مغطية بالحجر الأبيض",
-   "hook": "الأهرامات النهاردة درجات سلم، لأن الحجر الجيري الأبيض اللي كان بيغطيها اتشال عبر قرون.",
-   "script": {
-    "label": "حقائق — مش رأي",
-    "footnote": "المصدر: Smithsonian, Ancient Egypt — read 2026-12-07",
-    "clips": [
-     {
-      "line": "الأهرامات النهاردة درجات سلم، ومش كده كانت في الأصل.",
-      "headline": "مكانتش درجات سلم",
-      "bullets": [
-       "كان ليها غطا حجر جيري أبيض",
-       "الغطا اتشال على مدى قرون"
-      ]
-     },
-     {
-      "line": "الغطا كان حجر جيري أبيض، وجزء منه جاي من طرة على الناحية التانية من النيل.",
-      "headline": "الحجر الأبيض جاي من طرة",
-      "bullets": [
-       "حجر جيري أبيض",
-       "من الناحية التانية من النيل"
-      ]
-     },
-     {
-      "line": "الغطا اتشال على مدى قرون، والحجر اتعاد استخدامه في مباني تانية.",
-      "headline": "الغطا راح فين؟",
-      "bullets": [
-       "اتشال على مدى قرون",
-       "اتعاد استخدامه في مباني"
-      ]
-     },
-     {
-      "line": "اللي فاضل هو الحجر اللي كان تحته، وده اللي بيدينا شكل الدرج.",
-      "headline": "اللي فاضل",
-      "bullets": [
-       "الحجر اللي تحته",
-       "وده شكل الدرج"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "02",
-     "03"
-    ],
-    "title": "الأهرامات كانت مغطية بالحجر الأبيض",
-    "description": "الأهرامات النهاردة درجات سلم، لأن الغطا الأبيض اللي كان عليها اتشال على مدى قرون والحجر اتعاد استخدامه في مباني تانية. المصدر: Smithsonian, Ancient Egypt.",
-    "tags": [
-     "مصر",
-     "الأهرامات",
-     "حقائق"
-    ],
-    "source": {
-     "url": "https://www.si.edu/spotlight/ancient-egypt/pyramid",
-     "read_at": "2026-12-07",
-     "quote": "Some of the limestone casing was brought from Tura, across the Nile"
+    {
+      "id": "aw-004",
+      "day": "2026-12-07",
+      "channel": "awelmarra-eg",
+      "title": "ليه البحر المتوسط بقى مالح أكتر من الأول؟",
+      "hook": "البحر المتوسط شبه مقفول، فالمية اللي بتتبخر منه مش بتتعوض بنفس السرعة.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "صحّح تفسير الملوحة؛ التبخر وحده مش كفاية"
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-005",
+      "day": "2026-12-07",
+      "channel": "awelmarra-eg",
+      "title": "أول مرة تعرف: القطن المصري اسمه في السوق العالمية إيه؟",
+      "hook": "القطن المصري بيتسمى 'قطن طويل التيلة'، وده اللي بيفرق في نعومة القماش.",
+      "script": {
+        "label": "حقائق — مش رأي",
+        "footnote": "المصدر: Wikipedia, Egyptian cotton — read 2026-12-07",
+        "clips": [
+          {
+            "line": "القطن المصري في السوق العالمية اسمه قطن طويل التيلة.",
+            "headline": "اسمه في السوق",
+            "bullets": [
+              "قطن طويل التيلة",
+              "اسم بيتعرف بيه بره مصر"
+            ]
+          },
+          {
+            "line": "وفيه منه نوع اسمه فائق الطول، وده تصنيف مختلف عن الطويل العادي.",
+            "headline": "فيه فائق الطول",
+            "bullets": [
+              "تصنيف تاني",
+              "مش نفس الطويل العادي"
+            ]
+          },
+          {
+            "line": "الاسم ده مش دعاية، ده تصنيف بيتقاس بطول التيلة نفسها.",
+            "headline": "تصنيف مش دعاية",
+            "bullets": [
+              "بيتقاس بطول التيلة",
+              "ومكتوب في التصنيفات العالمية"
+            ]
+          },
+          {
+            "line": "وعشان كده القطن المصري بيتعرف في السوق باسمه ده مش باسم بلده بس.",
+            "headline": "اسمه مش بلده بس",
+            "bullets": [
+              "بيتعرف بالتصنيف",
+              "مش باسم بلده بس"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "02",
+          "03"
+        ],
+        "title": "القطن المصري اسمه في السوق العالمية إيه؟",
+        "description": "القطن المصري بيتصنف في السوق العالمية كقطن طويل التيلة، وفيه منه تصنيف فائق الطول. المصدر: Wikipedia, Egyptian cotton.",
+        "tags": [
+          "مصر",
+          "القطن المصري",
+          "حقائق"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/Egyptian_cotton",
+          "read_at": "2026-12-07",
+          "quote": "Other names associated with this species include Sea Island, Egyptian, Pima, and extra-long staple (ELS) cotton"
+        }
+      },
+      "cards": null,
+      "package": null,
+      "status": "published",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z",
+      "video_id": "FKvS85_MFe4",
+      "published_at": "2026-12-07T17:46:00Z"
+    },
+    {
+      "id": "aw-006",
+      "day": "2026-12-07",
+      "channel": "awelmarra-eg",
+      "title": "كام واحد في المية من مية الأرض صالحة للشرب؟",
+      "hook": "من كل مية على الأرض، نسبة صغيرة جدًا هي اللي عذبة وسهلة الوصول.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "فرّق بين المياه العذبة والمياه الصالحة والمتاحة للشرب"
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-007",
+      "day": "2026-12-07",
+      "channel": "awelmarra-eg",
+      "title": "ليه لون رمل الصحرا الغربية بيختلف عن الشرقية؟",
+      "hook": "الفرق في نوع الصخور والحجر الرملي اللي اتفتت منه الرمل.",
+      "script": {
+        "label": "حقائق — مش رأي",
+        "footnote": "المصدر: El-Baz, On the reddening of quartz grains in dune sand — read 2026-12-07",
+        "clips": [
+          {
+            "line": "لون رمل الصحرا بيتحدد بحاجتين: الصخر اللي اتفتت منه، والطلية اللي على الحبة.",
+            "headline": "اللون من الصخر والطلية",
+            "bullets": [
+              "نوع الصخر الأصلي",
+              "والطلية اللي على كل حبة"
+            ]
+          },
+          {
+            "line": "حبات الرمل في الصحرا الغربية عليها طبقة رقيقة من أكسيد حديد.",
+            "headline": "طبقة أكسيد حديد",
+            "bullets": [
+              "طبقة رقيقة على الحبة",
+              "هي اللي بتدي الاحمرار"
+            ]
+          },
+          {
+            "line": "والطبقة دي بتتكون مع الحركة: كل ما الرمل يسافر أكتر، اللون يغمق.",
+            "headline": "الحركة بتغمق اللون",
+            "bullets": [
+              "الطلية بتتكون في الهوا",
+              "والمسافة بتزود الاحمرار"
+            ]
+          },
+          {
+            "line": "وفي الصحرا الشرقية الصخر مختلف، فالصورة مختلفة.",
+            "headline": "الصخر الشرقي مختلف",
+            "bullets": [
+              "صخور مختلفة",
+              "فاللون مختلف"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "02"
+        ],
+        "title": "ليه لون رمل الصحرا الغربية بيختلف عن الشرقية؟",
+        "description": "لون رمل الصحرا بيتحدد بنوع الصخر اللي اتفتت منه وبطبقة أكسيد الحديد اللي بتتكون على الحبة مع الحركة. المصدر: El-Baz, On the reddening of quartz grains in dune sand.",
+        "tags": [
+          "مصر",
+          "الصحرا الغربية",
+          "حقائق"
+        ],
+        "source": {
+          "url": "https://buescholar.bue.edu.eg/farouk_el-baz_library/93/",
+          "read_at": "2026-12-07",
+          "quote": "The reddish component in desert sands has been attributed to the presence of hematite on individual sand grains"
+        }
+      },
+      "cards": null,
+      "package": null,
+      "status": "published",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z",
+      "video_id": "xSVWoFPYLSw",
+      "published_at": "2026-12-07T17:46:00Z"
+    },
+    {
+      "id": "aw-008",
+      "day": "2026-12-07",
+      "channel": "awelmarra-eg",
+      "title": "أول مرة تعرف: القاهرة أقدم من معظم عواصم أوروبا",
+      "hook": "القاهرة اتأسست في القرن العاشر، قبل كتير من العواصم الأوروبية اللي بنشوفها قديمة.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "حدّد المقصود بتأسيس القاهرة والعواصم المقارنة"
+        },
+        "gemini": {
+          "vote": "no",
+          "condition": "حدد مقصودك بدقة (مدن مثل لندن وباريس وروما أقدم من القاهرة الفاطمية)."
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-009",
+      "day": "2026-12-07",
+      "channel": "awelmarra-eg",
+      "title": "أعلى نقطة في مصر فين؟",
+      "hook": "أعلى قمة مصرية في سيناء، وارتفاعها بيتقاس كل كام سنة بدقة أكتر.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "اذكر اسم جبل سانت كاترين وارتفاعه الموثق"
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-010",
+      "day": "2026-12-07",
+      "channel": "awelmarra-eg",
+      "title": "ليه الطيور المهاجرة بتعدي على مصر كل سنة؟",
+      "hook": "مصر على مسار هجرة بين أوروبا وأفريقيا، وده بيخليها محطة إجبارية.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "مصر محطة مهمة وليست إجبارية لكل الطيور المهاجرة"
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-011",
+      "day": "2026-12-08",
+      "channel": "awelmarra-eg",
+      "title": "ليه النيل بيفيض في سبتمبر مش في يوليو؟",
+      "hook": "الفيضان بيتحدد بموسم الأمطار في الهضبة الإثيوبية، والوقت اللي المية بتاخده للوصول.",
+      "script": {
+        "label": "حقائق — مش رأي",
+        "footnote": "المصدر: Wikipedia, Nile — read 2026-12-07",
+        "clips": [
+          {
+            "line": "فيضان النيل في مصر مش من المطر اللي بيقع في مصر.",
+            "headline": "الفيضان مش من مطر مصر",
+            "bullets": [
+              "المطر بيقع بعيد",
+              "والمية بتوصل بعديه"
+            ]
+          },
+          {
+            "line": "المطر اللي بيعمل الفيضان بيقع في الهضبة الإثيوبية.",
+            "headline": "المطر في إثيوبيا",
+            "bullets": [
+              "الهضبة الإثيوبية",
+              "والنيل الأزرق بينقل المية"
+            ]
+          },
+          {
+            "line": "وقت الفيضان، حوالي {fact.blue} في المية من مياه النيل بتيجي من النيل الأزرق.",
+            "headline": "معظم المية من الأزرق",
+            "bullets": [
+              "النيل الأزرق",
+              "والباقي من روافد تانية"
+            ]
+          },
+          {
+            "line": "والمية بتاخد وقت في السكة، فبتوصل مصر بعد المطر مش معاه.",
+            "headline": "بتوصل متأخرة",
+            "bullets": [
+              "مسافة طويلة",
+              "فالوصول بعد المطر"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "02"
+        ],
+        "title": "ليه النيل بيفيض في سبتمبر مش في يوليو؟",
+        "description": "فيضان النيل في مصر سببه مطر الهضبة الإثيوبية اللي بيوصل عن طريق النيل الأزرق، والمية بتاخد وقت لحد ما توصل مصر، فبتوصل بعد المطر مش معاه. المصدر: Wikipedia, Nile.",
+        "tags": [
+          "مصر",
+          "النيل",
+          "حقائق"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/Nile",
+          "read_at": "2026-12-07",
+          "quote": "During the summer floods, the contributions to the main Nile are about 70% from the Blue Nile"
+        },
+        "facts": {
+          "blue": 70
+        }
+      },
+      "cards": null,
+      "package": null,
+      "status": "ready_to_upload",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z",
+      "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z"
+    },
+    {
+      "id": "aw-012",
+      "day": "2026-12-08",
+      "channel": "awelmarra-eg",
+      "title": "أول مرة تعرف: الأقصر فيها تلت مواقع أثرية على قائمة اليونسكو",
+      "hook": "مصر عندها مواقع تراث عالمي كتير، والأقصر لوحدها بتجمع أكتر من واحد.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "صحّح العدد؛ لا تخلط بين المواقع الأثرية وموقع التراث العالمي"
+        },
+        "gemini": {
+          "vote": "no",
+          "condition": "صحح المعلومة (الأقصر موقع واحد يضم عدة معابد، وليست ثلاثة مواقع منفصلة على القائمة)."
+        },
+        "meta": {
+          "vote": "no",
+          "condition": "الأقصر موقع يونسكو واحد مش تلاتة"
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-013",
+      "day": "2026-12-08",
+      "channel": "awelmarra-eg",
+      "title": "أعمق نقطة في البحر الأحمر كام متر؟",
+      "hook": "البحر الأحمر فيه خنادق عميقة، وعمقه بيتقاس بمسح صوتي مش بحبل.",
+      "script": {
+        "label": "حقائق — مش رأي",
+        "footnote": "المصدر: Britannica, Red Sea — read 2026-12-07",
+        "clips": [
+          {
+            "line": "أعمق نقطة في البحر الأحمر حوالي {fact.depth} متر.",
+            "headline": "أعمق نقطة",
+            "bullets": [
+              "أعمق من جبل ارتفاعه تلات آلاف متر",
+              "والقياس مش بالحبل"
+            ]
+          },
+          {
+            "line": "العمق ده مش في نص البحر، ده في خنادق ضيقة.",
+            "headline": "خنادق ضيقة",
+            "bullets": [
+              "الخنادق هي الأعمق",
+              "ومش منتشرة في كل البحر"
+            ]
+          },
+          {
+            "line": "والقياس بيتم بمسح صوتي: صوت بيروح ويرجع.",
+            "headline": "مسح صوتي",
+            "bullets": [
+              "صوت بيروح ويرجع",
+              "والوقت بيدي العمق"
+            ]
+          },
+          {
+            "line": "عشان كده الأرقام دي بتتصحح كل ما الجهاز يتحسن.",
+            "headline": "أرقام بتتصحح",
+            "bullets": [
+              "الجهاز بيتحسن",
+              "والرقم بيتظبط"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "02"
+        ],
+        "title": "أعمق نقطة في البحر الأحمر كام متر؟",
+        "description": "أعمق نقطة في البحر الأحمر حوالي {fact.depth} متر، والقياس بيتم بمسح صوتي مش بحبل. المصدر: Britannica, Red Sea.",
+        "tags": [
+          "مصر",
+          "البحر الأحمر",
+          "حقائق"
+        ],
+        "source": {
+          "url": "https://kids.britannica.com/scholars/article/Red-Sea/106299",
+          "read_at": "2026-12-07",
+          "quote": "its greatest depth 9,974 feet (3,040 metres)"
+        },
+        "facts": {
+          "depth": 3040
+        }
+      },
+      "cards": null,
+      "package": null,
+      "status": "published",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z",
+      "video_id": "timW27tckr8",
+      "published_at": "2026-12-07T17:46:00Z"
+    },
+    {
+      "id": "aw-014",
+      "day": "2026-12-08",
+      "channel": "awelmarra-eg",
+      "title": "ليه الشاي المصري بيتشرب بلون غامق؟",
+      "hook": "طريقة التحضير مش نوع الورقة بس: مدة الغلي وكمية الشاي هي اللي بتحدد اللون.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "no",
+          "condition": "صِغها كحقيقة ثقافية وعلمية واضحة بعيدًا عن الانطباع الشخصي في التذوق."
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-015",
+      "day": "2026-12-08",
+      "channel": "awelmarra-eg",
+      "title": "أول مرة تعرف: أقدم جامعة شغالة في العالم",
+      "hook": "جامعة القرويين في فاس، ووصفها بأنها الأقدم محل خلاف بين المؤرخين.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "وضّح إن وصفها بالأقدم محل خلاف، وما تقدّمش اللقب كحقيقة محسومة."
+        },
+        "gemini": {
+          "vote": "no",
+          "condition": "لا تستخدم «أقدم جامعة شغالة في العالم» كحقيقة مؤكدة؛ اذكر أن جامعة القرويين في فاس تُعد من أقدم المؤسسات التعليمية العليا المستمرة مع الإشارة لوجود خلاف تاريخي حول تعريف «الجامعة» وتواريخ التأسيس دون أي أرقام غير موثقة من مصدر معتمد."
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "اشترط عدم الجزم بأنها الأقدم مطلقًا، وقل «من أقدم الجامعات العاملة» أو «تُوصف بأنها الأقدم حسب بعض المصادر»، واشترط مصدرًا مؤكدًا قبل أي رقم أو تاريخ"
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T21:36:00Z",
+      "condition_met": "chatgpt: القرويين في فاس، ووصفها كأقدم جامعة محل خلاف - the rewrite names Al-Qarawiyyin in Fez and states that calling it the oldest is disputed.",
+      "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote."
+    },
+    {
+      "id": "aw-016",
+      "day": "2026-12-08",
+      "channel": "awelmarra-eg",
+      "title": "كام نسبة سكان مصر اللي عايشين على ٨٪ من المساحة؟",
+      "hook": "الدلتا ووادي النيل نسبة صغيرة من مساحة مصر، وعليها معظم السكان.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "استخدم نسبة موثقة ومحددة للسكان والمساحة"
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "no",
+          "condition": "وضّح أن 8% تقدير تقريبي مش رقم رسمي ثابت"
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-017",
+      "day": "2026-12-08",
+      "channel": "awelmarra-eg",
+      "title": "ليه بيقولوا إن الإسكندرية بتبني على مدينة تانية؟",
+      "hook": "فيه مدينة قديمة تحت المدينة الحالية، والحفريات بتكشف أجزاء منها.",
+      "script": {
+        "label": "حقائق — مش رأي",
+        "footnote": "المصدر: Wikipedia, Alexandria — read 2026-12-07",
+        "clips": [
+          {
+            "line": "الإسكندرية مش أول حاجة اتبنت في مكانها.",
+            "headline": "مش أول حاجة",
+            "bullets": [
+              "قبلها كان فيه بلدة",
+              "والاسم اتغير"
+            ]
+          },
+          {
+            "line": "قبلها كان فيه بلدة قديمة اسمها راكوتيس.",
+            "headline": "راكوتيس",
+            "bullets": [
+              "بلدة قديمة",
+              "في نفس المكان"
+            ]
+          },
+          {
+            "line": "والإسكندرية اتبنت عليها، مش في مكان فاضي.",
+            "headline": "اتبنت فوقها",
+            "bullets": [
+              "فوق بلدة قديمة",
+              "مش في أرض فاضية"
+            ]
+          },
+          {
+            "line": "والاسم القديم لسه مكتوب في المصادر، مش في اللافتات.",
+            "headline": "الاسم القديم في الكتب",
+            "bullets": [
+              "في المصادر القديمة",
+              "مش على اللافتات"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "02"
+        ],
+        "title": "ليه بيقولوا إن الإسكندرية بتبني على مدينة تانية؟",
+        "description": "مكان الإسكندرية كان فيه بلدة قديمة اسمها راكوتيس، والإسكندرية اتبنت فوقها، والاسم القديم لسه في المصادر. المصدر: Wikipedia, Alexandria.",
+        "tags": [
+          "مصر",
+          "الإسكندرية",
+          "تاريخ",
+          "حقائق"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/Alexandria",
+          "read_at": "2026-12-07",
+          "quote": "the city he founded on Rhacotis"
+        }
+      },
+      "cards": null,
+      "package": null,
+      "status": "ready_to_upload",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z",
+      "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z"
+    },
+    {
+      "id": "aw-018",
+      "day": "2026-12-08",
+      "channel": "awelmarra-eg",
+      "title": "أول مرة تعرف: الشمس بتغيب في أسوان بفارق دقايق عن القاهرة",
+      "hook": "فرق خط الطول بين الشمال والجنوب بيعمل فرق في وقت الغروب.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "no",
+          "condition": "اربط الفرق بخط العرض أو ميل محور الأرض صيفًا وشتاءً وليس خط الطول فقط (القاهرة وأسوان متقاربتان في خط الطول)."
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-019",
+      "day": "2026-12-08",
+      "channel": "awelmarra-eg",
+      "title": "إيه اللي بيخلي الصحرا برد بالليل؟",
+      "hook": "السبب الأساسي هو إن الرمل بيفقد الحرارة بسرعة بعد الغروب، والسما الصافية بتسيب الحرارة تطلع. الرمل مش السبب الوحيد.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "approved",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "اذكر إن جفاف الهواء وصفاء السماء وقلة السحب عوامل أساسية، مش الرمل وحده."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "اشترط عدم حصر السبب في الرمل وحده، واذكر جفاف الهواء والسما الصافية مع فقدان الرمل للحرارة، بدون أي رقم لدرجات الحرارة"
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T21:36:00Z",
+      "condition_met": "chatgpt: الرمل مش السبب الأساسي لفقد الحرارة - the rewrite names the loss of heat after sunset and the clear sky, and says the sand is not the only cause.",
+      "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim."
+    },
+    {
+      "id": "aw-020",
+      "day": "2026-12-08",
+      "channel": "awelmarra-eg",
+      "title": "أول مرة تعرف: فيه كورال في البحر الأحمر",
+      "hook": "الشعاب المرجانية مش حجر ميت، ودي كائنات حية بتكبر سنتيمترات في السنة.",
+      "script": {
+        "label": "حقائق — مش رأي",
+        "footnote": "المصدر: NOAA Ocean Service — read 2026-12-07",
+        "clips": [
+          {
+            "line": "الشعاب المرجانية في البحر الأحمر مش حجر ميت.",
+            "headline": "الكورال مش حجر",
+            "bullets": [
+              "مش حجر ميت",
+              "شكله حجر واسمه حيوان"
+            ]
+          },
+          {
+            "line": "الكورال كائن حي، بيعيش ثابت في مكانه على القاع.",
+            "headline": "الكورال حيوان",
+            "bullets": [
+              "كائن حي",
+              "ثابت في مكانه"
+            ]
+          },
+          {
+            "line": "وبيعمل شراكة مع طحالب دقيقة بتعيش جواه.",
+            "headline": "شراكة مع طحالب",
+            "bullets": [
+              "طحالب دقيقة جواه",
+              "الشراكة دي هي اللي بتديله لونه"
+            ]
+          },
+          {
+            "line": "ولما المية تسخن، الشراكة دي بتتعب، والكورال بيبيض.",
+            "headline": "لما المية تسخن",
+            "bullets": [
+              "الشراكة بتتعب",
+              "والكورال بيبيض"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "02",
+          "03"
+        ],
+        "title": "الكورال في البحر الأحمر كائن حي مش حجر",
+        "description": "الشعاب المرجانية كائنات حية ثابتة في مكانها، وبتعيش في شراكة مع طحالب دقيقة. المصدر: NOAA Ocean Service.",
+        "tags": [
+          "مصر",
+          "البحر الأحمر",
+          "كورال",
+          "حقائق"
+        ],
+        "source": {
+          "url": "https://oceanservice.noaa.gov/facts/coral.html",
+          "read_at": "2026-12-07",
+          "quote": "Corals are animals, though, because they do not make their own food, as plants do"
+        }
+      },
+      "cards": null,
+      "package": null,
+      "status": "ready_to_upload",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z",
+      "note": "package built and gated 2026-12-07; audio and render still to run"
+    },
+    {
+      "id": "aw-021",
+      "day": "2026-12-09",
+      "channel": "awelmarra-eg",
+      "title": "ليه القمح المصري القديم كان بيتخزن في صوامع؟",
+      "hook": "التخزين الجماعي كان بيحمي المحصول من الرطوبة والفئران، وده ظاهر في الآثار.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "تجنّب تعميم سبب التخزين على كل الصوامع المصرية القديمة"
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "no",
+          "condition": "اربط التخزين بأدلة أثرية محددة مش تعميم"
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-022",
+      "day": "2026-12-09",
+      "channel": "awelmarra-eg",
+      "title": "أول مرة تعرف: مصر بتصدّر ملح من بحيرات سيناء",
+      "hook": "الملح بيتستخرج من مياه مالحة بتتبخر في الشمس.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "حدّد بحيرة ومصدرًا يثبت التصدير"
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-023",
+      "day": "2026-12-09",
+      "channel": "awelmarra-eg",
+      "title": "إيه أسرع حاجة بيعملها جسمك كل ثانية؟",
+      "hook": "الجسم بيعمل خلايا جديدة باستمرار، وبعضها بيتغير كل يوم.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "حدّد عملية جسدية واحدة ورقمًا موثقًا"
+        },
+        "gemini": {
+          "vote": "no",
+          "condition": "حدد عملية بيولوجية واحدة بعينها (مثل إنتاج خلايا الدم الحمراء) ليصبح العنوان دقيقًا."
+        },
+        "meta": {
+          "vote": "no",
+          "condition": "حدّد عملية واحدة محددة بدل تعميم عن الجسم"
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-024",
+      "day": "2026-12-09",
+      "channel": "awelmarra-eg",
+      "title": "ليه الطرق الصحراوية بتتدفن؟",
+      "hook": "الكثبان الرملية هي اللي بتزحف وتدفن الطرق، مش الطريق نفسه بيتحرك.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "approved",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "وضّح إن الرياح بتنقل الرمال والكثبان بتتحرك تدريجيًا، ومش كل الطرق معرضة بنفس الدرجة."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "اشترط توضيح أن الكثبان هي المتحركة وليس الطريق، بدون أي رقم لمسافة الزحف أو سرعته"
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T21:36:00Z",
+      "condition_met": "gemini: وضح أن الكثبان هي التي تزحف - the title and hook now say the dunes move and bury the road, never that the road moves.",
+      "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim."
+    },
+    {
+      "id": "aw-025",
+      "day": "2026-12-09",
+      "channel": "awelmarra-eg",
+      "title": "أول مرة تعرف: القاهرة فيها حي اسمه على اسم حرفة",
+      "hook": "أسماء أحياء كتير جاية من حرفة أو سوق كان فيها زمان.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "سمِّ حيًا مصريًا محددًا وموثقًا"
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-026",
+      "day": "2026-12-09",
+      "channel": "awelmarra-eg",
+      "title": "ليه البطيخ المصري حلو أكتر في الصيف؟",
+      "hook": "السكر بيتجمع في الثمرة مع فرق الحرارة بين الليل والنهار.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "لا تنسب زيادة الحلاوة لفرق حرارة الليل والنهار دون دليل"
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-027",
+      "day": "2026-12-09",
+      "channel": "awelmarra-eg",
+      "title": "أول مرة تعرف: فيه غابات تحت البحر المتوسط",
+      "hook": "فيه نبات بحري بيعمل مساحات خضراء تحت السطح، ودوره مهم للأسماك.",
+      "script": {
+        "label": "حقائق — مش رأي",
+        "footnote": "المصدر: Wikipedia, Seagrass — read 2026-12-07",
+        "clips": [
+          {
+            "line": "تحت سطح البحر المتوسط فيه مساحات خضراء، مش طحالب بس.",
+            "headline": "خضرة تحت البحر",
+            "bullets": [
+              "مساحات خضراء",
+              "مش طحالب بس"
+            ]
+          },
+          {
+            "line": "اللي بيعملها نباتات زهرية بتعيش مغمورة في المية المالحة.",
+            "headline": "نباتات زهرية",
+            "bullets": [
+              "نباتات زهرية",
+              "بتعيش مغمورة في المالح"
+            ]
+          },
+          {
+            "line": "ودي الحاجة الوحيدة من نباتات الأرض اللي بتعيش في البحر.",
+            "headline": "حاجة نادرة",
+            "bullets": [
+              "من نباتات الأرض",
+              "وعايشة في البحر"
+            ]
+          },
+          {
+            "line": "وعشان كده بتتسمى مراعي بحرية، وبتشبه الغابة في وظيفتها.",
+            "headline": "مراعي بحرية",
+            "bullets": [
+              "اسمها مراعي بحرية",
+              "وبتشبه الغابة في وظيفتها"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "02",
+          "03"
+        ],
+        "title": "فيه غابات تحت البحر المتوسط",
+        "description": "تحت سطح البحر فيه نباتات زهرية بتعيش مغمورة، وهي الحاجة الوحيدة من نباتات الأرض اللي بتعيش في البحر. المصدر: Wikipedia, Seagrass.",
+        "tags": [
+          "مصر",
+          "البحر المتوسط",
+          "حقائق"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/Seagrass",
+          "read_at": "2026-12-07",
+          "quote": "Seagrasses are the only embryophytes"
+        }
+      },
+      "cards": null,
+      "package": null,
+      "status": "published",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z",
+      "video_id": "TfuTI4nfxDo",
+      "published_at": "2026-12-07T17:46:00Z"
+    },
+    {
+      "id": "aw-028",
+      "day": "2026-12-09",
+      "channel": "awelmarra-eg",
+      "title": "كام مرة بيرتفع الأذان في القاهرة في اليوم؟",
+      "hook": "عدد المساجد وكثافتها في القاهرة بتخلي الأذان بيتسمع أكتر من مرة في نفس الدقيقة.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "no",
+          "condition": "ابتعد عن الأسئلة الرقمية التي لا تملك إجابة ثابتة، وركّز على ظاهرة تتابع الأذان بسبب كثافة المساجد."
+        },
+        "meta": {
+          "vote": "no",
+          "condition": "صيغ السؤال عن كثافة المساجد مش عدد مرات الأذان"
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-029",
+      "day": "2026-12-09",
+      "channel": "awelmarra-eg",
+      "title": "ليه الرمل بيصفر في الصحرا وبيبيض في الشط؟",
+      "hook": "لون الرمل بيتحدد من معدن الصخر اللي اتفتت منه.",
+      "script": {
+        "label": "حقائق — مش رأي",
+        "footnote": "المصدر: El-Baz, On the reddening of quartz grains in dune sand — read 2026-12-07",
+        "clips": [
+          {
+            "line": "الرمل في الصحرا بيصفر لأن على حبته طبقة رقيقة من أكسيد حديد.",
+            "headline": "طبقة على الحبة",
+            "bullets": [
+              "أكسيد حديد",
+              "على سطح الحبة"
+            ]
+          },
+          {
+            "line": "واللون مش من الشمس، ده من الطبقة نفسها.",
+            "headline": "مش من الشمس",
+            "bullets": [
+              "الطبقة هي السبب",
+              "مش ضوء الشمس"
+            ]
+          },
+          {
+            "line": "وكل ما الحبة تسافر أبعد، الطبقة تزيد واللون يغمق.",
+            "headline": "المسافة بتغمق",
+            "bullets": [
+              "الحركة بتزود الطبقة",
+              "فاللون يغمق"
+            ]
+          },
+          {
+            "line": "وفي الشواطئ الرمل ممكن يطلع أبيض لو أصله صدف وحجر جيري.",
+            "headline": "أبيض من الصدف",
+            "bullets": [
+              "أصل صدف",
+              "أو حجر جيري"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "02"
+        ],
+        "title": "ليه الرمل بيصفر في الصحرا وبيبيض في الشط؟",
+        "description": "لون الرمل بيتحدد من أصله: حبة كوارتز عليها أكسيد حديد بتصفر وتغمق مع المسافة، ورمل أصله صدف وحجر جيري بيطلع أبيض. المصدر: El-Baz, On the reddening of quartz grains in dune sand.",
+        "tags": [
+          "مصر",
+          "رمل",
+          "حقائق"
+        ],
+        "source": {
+          "url": "https://buescholar.bue.edu.eg/farouk_el-baz_library/93/",
+          "read_at": "2026-12-07",
+          "quote": "The reddish component in desert sands has been attributed to the presence of hematite on individual sand grains"
+        }
+      },
+      "cards": null,
+      "package": null,
+      "status": "ready_to_upload",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z",
+      "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z"
+    },
+    {
+      "id": "aw-030",
+      "day": "2026-12-09",
+      "channel": "awelmarra-eg",
+      "title": "أول مرة تعرف: القطن بيتحول لفلوس فين؟",
+      "hook": "سلسلة القطن من الحقل للمحل فيها مراحل كتير، والفلوس بتتقسم عليها.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "حدّد مراحل توزيع قيمة طن القطن بمثال موثق"
+        },
+        "gemini": {
+          "vote": "no",
+          "condition": "ركّز على مراحل التصنيع والقيمة المضافة (الغزل والنسيج) لتجنب الطابع التجاري أو الأسعار."
+        },
+        "meta": {
+          "vote": "no",
+          "condition": "حدّد مرحلة واحدة من سلسلة القطن بدل السؤال العام"
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-031",
+      "day": "2026-12-10",
+      "channel": "awelmarra-eg",
+      "title": "ليه الفيوم فيها بحيرة وواحة في نفس المكان؟",
+      "hook": "منخفض الفيوم بيجمع مية من فرع من النيل، فبقى بحيرة وسط الصحرا.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "صحّح وصف مصدر مياه الفيوم ومسارها"
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-032",
+      "day": "2026-12-10",
+      "channel": "awelmarra-eg",
+      "title": "أول مرة تعرف: فيه مدن مصرية أقدم من اسمها الحالي",
+      "hook": "أسماء كتير اتغيرت عبر العصور، والاسم الحالي مش الأول.",
+      "script": {
+        "label": "حقائق — مش رأي",
+        "footnote": "المصدر: Wikipedia, Aswan — read 2026-12-07",
+        "clips": [
+          {
+            "line": "أسماء مدن مصرية كتير اتغيرت، والاسم الحالي مش الاسم الأول.",
+            "headline": "الاسم اتغير",
+            "bullets": [
+              "اسم قديم",
+              "واسم بنقوله دلوقتي"
+            ]
+          },
+          {
+            "line": "أسوان كان اسمها سييني.",
+            "headline": "أسوان = سييني",
+            "bullets": [
+              "سييني",
+              "نفس المدينة"
+            ]
+          },
+          {
+            "line": "والاسمين بيعودوا على نفس المدينة، مش مدينتين.",
+            "headline": "مدينة واحدة",
+            "bullets": [
+              "اسم واحد قديم",
+              "واسم جديد"
+            ]
+          },
+          {
+            "line": "وعشان كده الخريطة القديمة محتاجة تعرف اسمها القديم عشان تفهمها.",
+            "headline": "الخرايط القديمة",
+            "bullets": [
+              "اسم قديم على الخريطة",
+              "ونفس المكان دلوقتي"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "02"
+        ],
+        "title": "فيه مدن مصرية أسماؤها اتغيرت عبر الزمن",
+        "description": "أسماء مدن مصرية كتير اتغيرت عبر الزمن: أسوان كان اسمها سييني، والاسمين على نفس المدينة. المصدر: Wikipedia, Aswan.",
+        "tags": [
+          "مصر",
+          "أسوان",
+          "تاريخ",
+          "حقائق"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/Aswan",
+          "read_at": "2026-12-07",
+          "quote": "later Bishop of Syene (modern-day Aswan)"
+        }
+      },
+      "cards": null,
+      "package": null,
+      "status": "ready_to_upload",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z",
+      "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z"
+    },
+    {
+      "id": "aw-033",
+      "day": "2026-12-10",
+      "channel": "awelmarra-eg",
+      "title": "إيه اللي بيعمل الرطوبة العالية في إسكندرية؟",
+      "hook": "قرب البحر واتجاه الريح بيعملوا رطوبة أعلى من الداخل.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "approved",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-034",
+      "day": "2026-12-10",
+      "channel": "awelmarra-eg",
+      "title": "ليه الأسماك في النيل بتقل قرب السد؟",
+      "hook": "السد بيمنع الفيضان اللي كان بيجدد الغذاء في الأرض والمية.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "لا تنسب نقص الأسماك للسد وحده"
+        },
+        "gemini": {
+          "vote": "no",
+          "condition": "دقق السبب العلمي (حجز الطمي والعناصر الغذائية خلف السد، وتغيّر نوعية الأسماك لا انقراضها)."
+        },
+        "meta": {
+          "vote": "no",
+          "condition": "تجنّب ربط مباشر وحيد بين السد ونقص السمك"
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-035",
+      "day": "2026-12-10",
+      "channel": "awelmarra-eg",
+      "title": "أول مرة تعرف: الأهرامات مش تلاتة بس",
+      "hook": "فيه أهرامات كتير في مصر، والتلاتة المشهورة جزء صغير من العدد.",
+      "script": {
+        "label": "حقائق — مش رأي",
+        "footnote": "حقائق عامة عن الأهرامات — read 2026-12-07",
+        "clips": [
+          {
+            "line": "الأهرامات المشهورة مش كل الأهرامات في مصر.",
+            "headline": "مش كل الأهرامات",
+            "bullets": [
+              "المشهورين مش كل حاجة",
+              "وفيه غيرهم"
+            ]
+          },
+          {
+            "line": "فيه أهرامات تانية، منها اللي اتبنى قبلهم ومنها اللي بعدهم.",
+            "headline": "قبلهم وبعدهم",
+            "bullets": [
+              "أهرامات قبل المشهورين",
+              "وأهرامات بعدهم"
+            ]
+          },
+          {
+            "line": "وبعضها لسه على حاله، وبعضها اتأثر بالزمن.",
+            "headline": "مش كلها زي بعضها",
+            "bullets": [
+              "بعضها لسه على حاله",
+              "وبعضها اتأثر بالزمن"
+            ]
+          },
+          {
+            "line": "عشان كده الأهرامات في مصر مش مكان واحد ولا شكل واحد.",
+            "headline": "مش مكان واحد",
+            "bullets": [
+              "مش شكل واحد",
+              "ولا مكان واحد"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "02",
+          "03"
+        ],
+        "title": "الأهرامات في مصر مش تلاتة بس",
+        "description": "التلاتة المشهورين هما أشهر الأهرامات، بس فيه غيرهم اتبنى قبلهم وبعدهم.",
+        "tags": [
+          "مصر",
+          "الأهرامات",
+          "حقائق"
+        ],
+        "source": {
+          "url": "https://www.si.edu/spotlight/ancient-egypt/pyramid",
+          "read_at": "2026-12-07",
+          "quote": "covered with a limestone casing"
+        }
+      },
+      "cards": null,
+      "package": null,
+      "status": "published",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z",
+      "video_id": "2gkRKT1p1XM",
+      "published_at": "2026-12-07T17:46:00Z"
+    },
+    {
+      "id": "aw-036",
+      "day": "2026-12-10",
+      "channel": "awelmarra-eg",
+      "title": "ليه الشمس في أسوان أقوى من القاهرة؟",
+      "hook": "زاوية الشمس وصفاء الهوا بيفرقوا في كمية الإشعاع اللي بتوصل.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "فرّق بين شدة الإشعاع ودرجة الحرارة"
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-037",
+      "day": "2026-12-10",
+      "channel": "awelmarra-eg",
+      "title": "أول مرة تعرف: فيه عيون مية حلوة في وسط الصحرا الغربية",
+      "hook": "الواحات المصرية فيها عيون طبيعية، وميتها جاية من تحت الأرض.",
+      "script": {
+        "label": "حقائق — مش رأي",
+        "footnote": "المصدر: Wikipedia, Siwa Oasis — read 2026-12-07",
+        "clips": [
+          {
+            "line": "في وسط الصحرا الغربية فيه عيون طالعة من الأرض بطعم حلو، مش سراب.",
+            "headline": "عيون في وسط الرمل",
+            "bullets": [
+              "طالعة من الأرض",
+              "بطعم حلو مش مالح"
+            ]
+          },
+          {
+            "line": "المية دي طالعة من تحت الأرض لوحدها، من غير مضخة.",
+            "headline": "بتطلع لوحدها",
+            "bullets": [
+              "من تحت الأرض",
+              "من غير مضخة"
+            ]
+          },
+          {
+            "line": "في سيوة لوحدها فيه حوالي {fact.springs} عين طبيعية.",
+            "headline": "حوالي {fact.springs} عين",
+            "bullets": [
+              "عيون طبيعية",
+              "وبعضها بيفور لوحده"
+            ]
+          },
+          {
+            "line": "وعشان كده الواحات فيها زرع وعمران وسط الصحرا.",
+            "headline": "زرع وسط الرمل",
+            "bullets": [
+              "العين بتسقي الزرع",
+              "وعمران حوالين العين"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "02"
+        ],
+        "title": "فيه عيون مية حلوة في وسط الصحرا الغربية",
+        "description": "في الصحرا الغربية عيون مياه حلوة طالعة من تحت الأرض لوحدها، وفي سيوة لوحدها حوالي {fact.springs} عين طبيعية. المصدر: Wikipedia, Siwa Oasis.",
+        "tags": [
+          "مصر",
+          "الصحرا الغربية",
+          "سيوة",
+          "حقائق"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/Siwa_Oasis",
+          "read_at": "2026-12-07",
+          "quote": "It is the site of about 200 natural springs"
+        },
+        "facts": {
+          "springs": 200
+        }
+      },
+      "cards": null,
+      "package": null,
+      "status": "published",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z",
+      "video_id": "EseNXJ_PKhU",
+      "published_at": "2026-12-07T18:21:00Z"
+    },
+    {
+      "id": "aw-038",
+      "day": "2026-12-10",
+      "channel": "awelmarra-eg",
+      "title": "إيه الفرق بين البحر الأحمر والبحر المتوسط في الملوحة؟",
+      "hook": "البحر الأحمر أعلى ملوحة لأن التبخر فيه أعلى والمداخل ضيقة.",
+      "script": {
+        "label": "حقائق — مش رأي",
+        "footnote": "المصدر: Wikipedia, Red Sea — read 2026-12-07",
+        "clips": [
+          {
+            "line": "البحر الأحمر من أكتر بحار العالم ملوحة.",
+            "headline": "من أكتر البحار ملوحة",
+            "bullets": [
+              "ملوحة عالية",
+              "مقارنة ببحار تانية"
+            ]
+          },
+          {
+            "line": "والسبب إنه شبه مقفول: مفيش أنهار كبيرة بتصب فيه.",
+            "headline": "شبه مقفول",
+            "bullets": [
+              "مفيش أنهار كبيرة بتصب فيه",
+              "والاتصال بال ocean ضيق"
+            ]
+          },
+          {
+            "line": "ومع قلة المطر، المية اللي بتتبخر أكتر من اللي بتدخل.",
+            "headline": "التبخر أكتر",
+            "bullets": [
+              "مطر قليل",
+              "والتبخر أعلى من اللي بيدخل"
+            ]
+          },
+          {
+            "line": "وعشان كده الملوحة بتزيد، وبتختلف من الجنوب للشمال.",
+            "headline": "بتزيد من الجنوب للشمال",
+            "bullets": [
+              "الملوحة بتزيد",
+              "وبتختلف من مكان لمكان"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "02",
+          "03"
+        ],
+        "title": "إيه الفرق بين البحر الأحمر والبحر المتوسط في الملوحة؟",
+        "description": "البحر الأحمر من أكتر بحار العالم ملوحة، لأن مفيش أنهار كبيرة بتصب فيه والمطر قليل، فالتبخر أعلى من المية اللي بتدخله. المصدر: Wikipedia, Red Sea.",
+        "tags": [
+          "مصر",
+          "البحر الأحمر",
+          "حقائق"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/Red_Sea",
+          "read_at": "2026-12-07",
+          "quote": "The Red Sea is one of the saltiest bodies of water in the world"
+        }
+      },
+      "cards": null,
+      "package": null,
+      "status": "published",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z",
+      "video_id": "4qKNJXFo5wQ",
+      "published_at": "2026-12-07T17:46:00Z"
+    },
+    {
+      "id": "aw-039",
+      "day": "2026-12-10",
+      "channel": "awelmarra-eg",
+      "title": "ليه القمح بيتزرع في الشتاء في مصر؟",
+      "hook": "المناخ المصري بيسمح بدورة شتوية للقمح، والحصاد في الربيع.",
+      "script": {
+        "label": "حقائق — مش رأي",
+        "footnote": "المصدر: USDA FAS, Grain and Feed Update, Cairo — read 2026-12-07",
+        "clips": [
+          {
+            "line": "القمح في مصر بيتزرع في الشتا، مش في الصيف.",
+            "headline": "محصول شتوي",
+            "bullets": [
+              "بيتزرع في الشتا",
+              "والحصاد في الربيع"
+            ]
+          },
+          {
+            "line": "الزرع بيبدأ في نوفمبر، والحصاد في أبريل.",
+            "headline": "من نوفمبر لأبريل",
+            "bullets": [
+              "الزرع في نوفمبر",
+              "والحصاد في أبريل"
+            ]
+          },
+          {
+            "line": "يعني القمح بيعدّي الشتا في الأرض، والحصاد بيحصل قبل حر الصيف.",
+            "headline": "الحصاد قبل الحر",
+            "bullets": [
+              "الشتا في الأرض",
+              "والحصاد قبل الحر"
+            ]
+          },
+          {
+            "line": "وعشان كده القمح أكبر محصول في موسم الشتا المصري.",
+            "headline": "أكبر محصول شتوي",
+            "bullets": [
+              "أكبر مساحة شتوية",
+              "وبيتزرع في كل المحافظات"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "02"
+        ],
+        "title": "ليه القمح بيتزرع في الشتاء في مصر؟",
+        "description": "القمح في مصر محصول شتوي: بيتزرع في نوفمبر وبحصده الفلاحين في أبريل، قبل حر الصيف، وعشان كده هو أكبر محصول في الموسم الشتوي. المصدر: USDA FAS, Grain and Feed Update, Cairo.",
+        "tags": [
+          "مصر",
+          "القمح",
+          "الزراعة",
+          "حقائق"
+        ],
+        "source": {
+          "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Update_Cairo_Egypt_EG2025-0024.pdf",
+          "read_at": "2026-12-07",
+          "quote": "In Egypt, wheat is typically planted in November and harvested in April"
+        }
+      },
+      "cards": null,
+      "package": null,
+      "status": "published",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z",
+      "video_id": "KcWmqKH4ndQ",
+      "published_at": "2026-12-07T18:21:00Z"
+    },
+    {
+      "id": "aw-040",
+      "day": "2026-12-10",
+      "channel": "awelmarra-eg",
+      "title": "أول مرة تعرف: الشعب المرجانية في البحر الأحمر بتتكسر باللمس",
+      "hook": "لمسة واحدة بتشيل طبقة حماية، والمرجان بياخد سنين يبنيها تاني.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "تجنّب ادعاء أن لمسة واحدة تزيل طبقة الحماية دائمًا"
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": ""
+        },
+        "grok": "missing"
+      },
+      "voted_at": "2026-12-07T16:35:00Z"
+    },
+    {
+      "id": "aw-041",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "الصحرا الغربية فيها بحر رمل مش بحر مية",
+      "hook": "بحر الرمال العظيم في مصر والليبي، ورمله بيتحرك مع الريح.",
+      "script": {
+        "facts": {
+          "area": 72000,
+          "ns_km": 650,
+          "ew_km": 300,
+          "pct": 10
+        },
+        "clips": [
+          {
+            "line": "في غرب مصر فيه حاجة اسمها بحر الرمال العظيم، بس اللي فيه رمل مش مياه.",
+            "headline": "بحر من الرمل",
+            "bullets": [
+              "اسمه بحر الرمال العظيم",
+              "في غرب مصر",
+              "اللي فيه رمل مش مياه"
+            ]
+          },
+          {
+            "line": "مساحته حوالي {fact.area} كيلو متر مربع، وممتد من غرب مصر لحد شرق ليبيا.",
+            "headline": "المساحة",
+            "bullets": [
+              "حوالي {fact.area} كيلو متر مربع",
+              "من غرب مصر لشرق ليبيا"
+            ]
+          },
+          {
+            "line": "طوله من الشمال للجنوب حوالي {fact.ns_km} كيلو، وعرضه حوالي {fact.ew_km} كيلو.",
+            "headline": "الطول والعرض",
+            "bullets": [
+              "حوالي {fact.ns_km} كيلو شمال جنوب",
+              "وحوالي {fact.ew_km} كيلو شرق غرب"
+            ]
+          },
+          {
+            "line": "وأغلب المساحة دي مغطاة بكثبان رمل، مش أرض مستوية.",
+            "headline": "أغلبه كثبان",
+            "bullets": [
+              "كثبان رمل",
+              "مش أرض مستوية"
+            ]
+          },
+          {
+            "line": "وكثبان بحر الرمال العظيم بتغطي حوالي {fact.pct} بالمئة من مساحة الصحرا الغربية كلها.",
+            "headline": "قد إيه من الصحرا الغربية",
+            "bullets": [
+              "حوالي {fact.pct} بالمئة",
+              "من مساحة الصحرا الغربية"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "03",
+          "04"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/Great_Sand_Sea",
+          "read_at": "2026-12-07"
+        },
+        "footnote": "المصدر: Wikipedia, Great Sand Sea — read 2026-12-07",
+        "title": "بحر الرمال العظيم: رمل مش مية",
+        "description": "في غرب مصر بحر اسمه بحر الرمال العظيم، مساحته حوالي 72000 كيلو متر مربع وممتد من غرب مصر لشرق ليبيا، وأغلب مساحته كثبان رمل مش أرض مستوية. المصدر: Wikipedia, Great Sand Sea.",
+        "tags": [
+          "مصر",
+          "الصحرا الغربية",
+          "بحر الرمال العظيم",
+          "حقائق"
+        ]
+      },
+      "cards": {
+        "00": {
+          "headline": "بحر من الرمل",
+          "bullets": [
+            "اسمه بحر الرمال العظيم",
+            "في غرب مصر",
+            "اللي فيه رمل مش مية"
+          ]
+        },
+        "01": {
+          "headline": "المساحة",
+          "bullets": [
+            "حوالي {fact.area} كيلو متر مربع",
+            "من غرب مصر لشرق ليبيا"
+          ]
+        },
+        "02": {
+          "headline": "الطول والعرض",
+          "bullets": [
+            "حوالي {fact.ns_km} كيلو من الشمال للجنوب",
+            "وحوالي {fact.ew_km} كيلو من الشرق للغرب"
+          ]
+        },
+        "03": {
+          "headline": "أغلبه كثبان",
+          "bullets": [
+            "مش أرض مستوية",
+            "كثبان رمل على مساحة كبيرة"
+          ]
+        },
+        "04": {
+          "headline": "قد إيه من الصحرا الغربية",
+          "bullets": [
+            "حوالي {fact.pct} بالمئة",
+            "من مساحة الصحرا الغربية"
+          ]
+        }
+      },
+      "package": null,
+      "status": "approved",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "استخدم مصدرًا جغرافيًا موثوقًا يؤكد امتداد بحر الرمال العظيم بين مصر وليبيا."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "اشترط عدم ذكر أي مساحة أو رقم، وقل «بحر رمال» كوصف جغرافي لا بحر ماء، مع تأكيد المصدر قبل النشر"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "Wikipedia Great Sand Sea",
+      "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+      "voted_at": "2026-12-07T21:36:00Z"
+    },
+    {
+      "id": "aw-042",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "ليه الدلتا على شكل مثلث؟",
+      "hook": "النيل بيقسم نفسه لفرعين قبل البحر، والطمي اللي بيترسب بينهم عمل الشكل ده.",
+      "script": {
+        "facts": {
+          "coast": 240,
+          "ns": 160
+        },
+        "clips": [
+          {
+            "line": "لو بصت على دلتا النيل من فوق، هتلاقي شكلها قريب من المثلث.",
+            "headline": "الدلتا من فوق",
+            "bullets": [
+              "شكلها قريب من المثلث",
+              "دلتا النيل في شمال مصر"
+            ]
+          },
+          {
+            "line": "قاعدتها على البحر المتوسط، من إسكندرية لبورسعيد، بطول ساحل حوالي {fact.coast} كيلو.",
+            "headline": "قاعدتها على البحر",
+            "bullets": [
+              "من إسكندرية لبورسعيد",
+              "ساحل بطول حوالي {fact.coast} كيلو"
+            ]
+          },
+          {
+            "line": "وطولها من الشمال للجنوب حوالي {fact.ns} كيلو، وبتدي من عند القاهرة.",
+            "headline": "طولها",
+            "bullets": [
+              "حوالي {fact.ns} كيلو من الشمال للجنوب",
+              "من عند القاهرة"
+            ]
+          },
+          {
+            "line": "والنيل بيقسم فيها لفرعين رئيسيين، دمياط ورشيد، وبينزلوا البحر المتوسط.",
+            "headline": "فرعين رئيسيين",
+            "bullets": [
+              "دمياط",
+              "ورشد",
+              "وبينزلوا البحر المتوسط"
+            ]
+          },
+          {
+            "line": "والوصف العلمي لشكلها إنها دلتا قوسية، يعني شكل قوس أو مثلث لما تتشاف من فوق.",
+            "headline": "دلتا قوسية",
+            "bullets": [
+              "قوس أو مثلث من فوق",
+              "زي ما قال الوصف العلمي"
+            ]
+          }
+        ],
+        "short_clips": [
+          "00",
+          "01",
+          "03",
+          "04"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/Nile_Delta",
+          "read_at": "2026-12-07"
+        },
+        "footnote": "المصدر: Wikipedia, Nile Delta — read 2026-12-07",
+        "title": "ليه دلتا النيل شكلها مثلث؟",
+        "description": "دلتا النيل شكلها قريب من المثلث، قاعدتها على البحر المتوسط من إسكندرية لبورسعيد بطول ساحل حوالي 240 كيلو، وطولها من الشمال للجنوب حوالي 160 كيلو من عند القاهرة، والنيل بيقسم فيها لفرعين رئيسيين دمياط ورشيد. المصدر: Wikipedia, Nile Delta.",
+        "tags": [
+          "مصر",
+          "دلتا النيل",
+          "النيل",
+          "حقائق"
+        ]
+      },
+      "cards": null,
+      "package": null,
+      "status": "published",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "وضّح إن الترسيب والتراكم عبر آلاف السنين شكّلا الدلتا، مش مجرد انقسام النيل وحده."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "اشترط قول «شكله قريب من المثلث» لا مثلث هندسي دقيق، واذكر الفرعين والترسيب بدون أي رقم"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "Wikipedia Nile Delta",
+      "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+      "voted_at": "2026-12-07T21:36:00Z",
+      "published_ids": {
+        "16x9": "4nevQ19RTog",
+        "short": "E6nzpssxre0"
+      }
+    },
+    {
+      "id": "aw-043",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "الأهرامات مبنية على صخر مش على رمل مستوي",
+      "hook": "قاعدة الهضبة صخر جيري، والبناء اتبنى عليها مش على أرض مستوية.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "approved",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "وضّح إن الهضبة صخر جيري طبيعي، وإن تفاصيل تأسيس الهرم تختلف عن مجرد البناء فوق سطح صخري."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "اشترط قول «قاعدة صخرية جيرية» بدون تعميم أن كل الهضبة مستوية أو كل البناء على نفس الصخر، وبدون أي رقم"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "Wikipedia Giza plateau / Great Pyramid construction",
+      "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+      "voted_at": "2026-12-07T21:36:00Z"
+    },
+    {
+      "id": "aw-044",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "النيل بيمشي من الجنوب للشمال، عكس معظم الأنهار",
+      "hook": "مصر حالة نادرة: النهر بيصب في الشمال، والميل هو اللي بيحدد الاتجاه.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "عبارة «عكس معظم الأنهار» تعميم مضلل؛ الأنهار بتجري حسب الانحدار مش حسب الجهات الجغرافية."
+        },
+        "gemini": {
+          "vote": "no",
+          "condition": "صحح الادعاء بأن جريان النيل من الجنوب للشمال «عكس معظم الأنهار» أو «حالة نادرة»؛ فالنيل يصب في البحر المتوسط شمالًا بسبب انحدار مجراه، وهو اتجاه شائع في أنهار كثيرة حول العالم وليس استثناءً نادراً لمصر."
+        },
+        "meta": {
+          "vote": "no",
+          "condition": "اشترط حذف ادعاء «عكس معظم الأنهار» لأنه غير دقيق، وقل فقط إن النيل يجري من الجنوب إلى الشمال لأن الأرض تميل شمالًا"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "Wikipedia Nile - course",
+      "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote.",
+      "voted_at": "2026-12-07T21:36:00Z"
+    },
+    {
+      "id": "aw-045",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "ليه مش كل سنة فيه كسوف كلي؟",
+      "hook": "القمر بيعدّ فوق الشمس أو تحتها في العادة، والظل بيوصل الأرض في حالات قليلة.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "approved",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "وضّح إن مدار القمر مائل بنحو 5 درجات عن مستوى مدار الأرض، وده سبب عدم حدوث الكسوف كل شهر."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "اشترط شرح ميل مدار القمر ببساطة بدون أي رقم للزوايا أو المسافات أو تكرار الكسوف"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "NASA eclipse pages",
+      "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+      "voted_at": "2026-12-07T21:36:00Z"
+    },
+    {
+      "id": "aw-046",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "قناة السويس مش مجرد شق في الرمل",
+      "hook": "القناة بتوصل بحرين من غير ما ترفع السفينة، لأن البحرين في نفس المستوى تقريبًا.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "approved",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "وضّح إن القناة ممر ملاحي عند مستوى سطح البحر تقريبًا، من غير أهوسة لرفع السفن وخفضها."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "اشترط قول «من غير أهوسة/رفع للسفن» و«المستوى متقارب تقريبًا» بدون أي رقم لفرق المنسوب أو الطول"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "Wikipedia Suez Canal",
+      "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+      "voted_at": "2026-12-07T21:36:00Z"
+    },
+    {
+      "id": "aw-047",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "ليه الصحرا الشرقية جبال والغربية رمل؟",
+      "hook": "الاتنين صحرا، بس الجيولوجيا مختلفة: الشرقية صخر وجبال، والغربية بحار رمل.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "approved",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "وضّح إن الصحراء الغربية مش كلها بحار رمل، والشرقية مش كلها جبال؛ دي فروق في طبيعة أجزاء واسعة من المنطقتين."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "اشترط عدم التعميم بأن كل الشرقية جبال وكل الغربية رمل، وقل «غالبًا» واذكر اختلاف الجيولوجيا بدون أي رقم"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "Wikipedia Eastern Desert / Western Desert",
+      "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+      "voted_at": "2026-12-07T21:36:00Z"
+    },
+    {
+      "id": "aw-048",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "فيه جبل في مصر بيغطيه تلج؟",
+      "hook": "جبل كاترين أعلى قمة في مصر، وبيقع عليه تلج في الشتا.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "approved",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "وضّح إن تساقط الثلوج على جبل كاترين موسمي ومتقطع، مش غطاء ثلجي دائم."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "قول «أحيانًا في الشتا بيتزلل عليه تلج» من غير ما تقول إنه متغطي على طول ولا أي رقم ارتفاع أو درجة حرارة"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "Wikipedia Jabal Katherina",
+      "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+      "voted_at": "2026-12-07T21:36:00Z"
+    },
+    {
+      "id": "aw-049",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "ليه البحر المتوسط مدّه وجزره ضعيفين؟",
+      "hook": "البحر شبه مقفول، والمد بيحتاج مساحة مية مفتوحة عشان يبان.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "التفسير غير دقيق؛ المد والجزر بيتأثروا بشكل الأحواض وعمق المياه وشكل السواحل، مش بمجرد كون البحر شبه مغلق."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "قول «شبه مقفول وفتحته ضيّقة» من غير ما تقول إن فيهاش مد وجزر خالص ولا أي رقم لارتفاع المد"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "Wikipedia Mediterranean Sea - tides",
+      "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote.",
+      "voted_at": "2026-12-07T21:36:00Z"
+    },
+    {
+      "id": "aw-050",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "ليه الأسكندرية كانت عاصمة مصر زمان؟",
+      "hook": "الأسكندرية اتأسست على البحر وبقت مركز التجارة، والقاهرة مجتش غير بعدها بقرون.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "وضّح إن الإسكندرية كانت عاصمة في العصر البطلمي، وإن القاهرة تأسست لاحقًا، مش إن مصر كلها كان لها مركز واحد دائم."
+        },
+        "gemini": {
+          "vote": "no",
+          "condition": "وضح أن الإسكندرية أصبحت عاصمة مصر في العصر البطلمي ثم الروماني والبيزنطي لكونها ميناءً بحرياً ومركزاً تجارياً وثقافياً، وأن القاهرة أُسست لاحقاً (في العصر الفاطمي عام 969م، بعد قرون من تأسيس الإسكندرية) مع الإشارة إلى وجود عواصم أخرى في مصر قبلها وبعدها دون أي أرقام أو تواريخ غير موثقة من مصدر معتمد."
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "بشرط ذكر أنها كانت عاصمة في العصر البطلمي والروماني، وليست عاصمة مصر كل تاريخها"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "Wikipedia Alexandria - history",
+      "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote.",
+      "voted_at": "2026-12-07T21:36:00Z"
+    },
+    {
+      "id": "aw-051",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "مصر بتزرع القمح وبتستورد قمح كمان",
+      "hook": "الإنتاج المحلي مش بيغطي الاستهلاك، والفرق بيتجاب من بره.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "approved",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "استخدم بيانات حديثة من USDA تؤكد الإنتاج والاستهلاك والاستيراد، وتجنب أرقامًا غير مؤرخة."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "بشرط ذكر أن الاستيراد لسد فجوة الاستهلاك وليس لعدم وجود إنتاج محلي"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "USDA FAS Egypt wheat reports",
+      "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+      "voted_at": "2026-12-07T21:36:00Z"
+    },
+    {
+      "id": "aw-052",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "ليه النيل مبقاش يفيض بعد السد العالي؟",
+      "hook": "السد نظّم المية، فبقى الفيضان تحت السيطرة بدل ما يغرق الأرض.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "approved",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "وضّح إن السد العالي نظّم الفيضان وخزّن المياه، لكنه ما ألغاش تدفق النيل أو كل الفيضانات المحتملة."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "بشرط ذكر أن السد العالي خزّن مياه الفيضان ونظّم التصريف، ولم يمنع الفيضان تمامًا كظاهرة طبيعية"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "Wikipedia Aswan High Dam",
+      "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+      "voted_at": "2026-12-07T21:36:00Z"
+    },
+    {
+      "id": "aw-053",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "الواحات البحرية فيها حديد",
+      "hook": "جبال البحرية فيها خام حديد، وده من أقدم مناطق التعدين في مصر.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "approved",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "أكّد وجود خام الحديد بمصدر جيولوجي موثوق، واحذف ادعاء أنها من أقدم مناطق التعدين دون دليل تاريخي."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "بشرط المصدر خام الحديد الموجود في الواحات البحرية"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "Wikipedia Bahariya Oasis",
+      "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+      "voted_at": "2026-12-07T21:36:00Z"
+    },
+    {
+      "id": "aw-054",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "النيل بيصب في البحر المتوسط من فرعين",
+      "hook": "رشيد ودمياط، والباقي اتغيّر مساره على مر القرون.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "approved",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "وضّح إن فرعي رشيد ودمياط هما المصبان الرئيسيان حاليًا، وإن فروعًا أخرى اندثرت تاريخيًا."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "بشرط المصدر الوضع الحالي، فرعا رشيد ودمياط"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "Wikipedia Nile Delta - branches",
+      "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+      "voted_at": "2026-12-07T21:36:00Z"
+    },
+    {
+      "id": "aw-055",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "فيه غابة متحجرة في مصر؟",
+      "hook": "فيه مناطق فيها جذوع شجر متحجر من زمن كان فيها مطر.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "approved",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "حدّد موقع الغابة المتحجرة، واشرح إن تحجّر الجذوع عملية جيولوجية قديمة، مش مجرد نتيجة سقوط المطر."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "بشرط المصدر الغابة المتحجرة في القاهرة الجديدة، جذوع متحجرة منش غابة حية"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "Wikipedia petrified forest Egypt / Cairo petrified forest",
+      "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+      "voted_at": "2026-12-07T21:36:00Z"
+    },
+    {
+      "id": "aw-056",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "ليه رمل الصحرا بيصفرّ في الصورة ويبيضّ في التانية؟",
+      "hook": "الضوء وزاوية الشمس بيغيروا اللون اللي العين بتشوفه، مش الرمل نفسه.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "approved",
+      "vote": {
+        "chatgpt": {
+          "vote": "yes",
+          "condition": "وضّح إن الإضاءة وزاوية الشمس بتأثر على اللون الظاهر، مع عدم استبعاد اختلاف تركيب الرمل نفسه."
+        },
+        "gemini": {
+          "vote": "yes",
+          "condition": "-"
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "بشرط ذكر أن اختلاف إعدادات الكاميرا وتوازن اللون الأبيض يؤثر أيضًا بجانب الضوء وزاوية الشمس"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "general - no figure",
+      "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+      "voted_at": "2026-12-07T21:36:00Z"
+    },
+    {
+      "id": "aw-057",
+      "day": null,
+      "channel": "awelmarra-eg",
+      "title": "فيه بحيرات مالحه في مصر غير البحر؟",
+      "hook": "بحيرة قارون وبحيرات السدس في الفيوم، وملوحتها أعلى من مية النيل.",
+      "script": null,
+      "cards": null,
+      "package": null,
+      "status": "rejected",
+      "vote": {
+        "chatgpt": {
+          "vote": "no",
+          "condition": "اسم «بحيرات السدس» غير واضح؛ حدّد البحيرات المقصودة، واستخدم مصدرًا يؤكد ملوحتها قبل اعتماد الفكرة."
+        },
+        "gemini": {
+          "vote": "no",
+          "condition": "صحح الإشارة إلى «بحيرات السدس في الفيوم» (الأدق مراجعة الاسم والتسمية المحلية بدقة وتأكيد الملوحة المرتفعة لبحيرة قارون وبحيرات وادي النطرون أو البحيرات الملحية الموثقة في المصدر)، ولا تذكر أي أرقام ملوحة أو نسب غير مؤكدة من مصدر معتمد."
+        },
+        "meta": {
+          "vote": "yes",
+          "condition": "بشرط تصحيح اسم «بحيرات السدس» إلى بحيرة الريان أو بحيرات سيوة، لأن قارون وحدها هي المؤكدة في الفيوم"
+        },
+        "grok": "missing"
+      },
+      "source_hint": "Wikipedia Lake Qarun / Wadi El Natrun",
+      "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote.",
+      "voted_at": "2026-12-07T21:36:00Z"
     }
-   },
-   "cards": null,
-   "package": null,
-   "status": "ready_to_upload",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z",
-   "note": "package built and gated 2026-12-07; audio and render still to run"
-  },
-  {
-   "id": "aw-003",
-   "day": "2026-12-07",
-   "channel": "awelmarra-eg",
-   "title": "المترو رقم كام في العالم من ناحية الزحمة؟",
-   "hook": "القاهرة من أكبر شبكات المترو في أفريقيا، وده اللي بيخلي الزحمة قصة يومية.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "حدّد مصدرًا وترتيبًا رقميًا للزحام"
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "اذكر الترتيب الفعلي برقم موثق حديثًا بدل الاكتفاء بوصفه من الأكبر في أفريقيا."
-    },
-    "meta": {
-     "vote": "no",
-     "condition": "حدّد مصدر ترتيب الزحمة أو احذف الرقم"
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-004",
-   "day": "2026-12-07",
-   "channel": "awelmarra-eg",
-   "title": "ليه البحر المتوسط بقى مالح أكتر من الأول؟",
-   "hook": "البحر المتوسط شبه مقفول، فالمية اللي بتتبخر منه مش بتتعوض بنفس السرعة.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "صحّح تفسير الملوحة؛ التبخر وحده مش كفاية"
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-005",
-   "day": "2026-12-07",
-   "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: القطن المصري اسمه في السوق العالمية إيه؟",
-   "hook": "القطن المصري بيتسمى 'قطن طويل التيلة'، وده اللي بيفرق في نعومة القماش.",
-   "script": {
-    "label": "حقائق — مش رأي",
-    "footnote": "المصدر: Wikipedia, Egyptian cotton — read 2026-12-07",
-    "clips": [
-     {
-      "line": "القطن المصري في السوق العالمية اسمه قطن طويل التيلة.",
-      "headline": "اسمه في السوق",
-      "bullets": [
-       "قطن طويل التيلة",
-       "اسم بيتعرف بيه بره مصر"
-      ]
-     },
-     {
-      "line": "وفيه منه نوع اسمه فائق الطول، وده تصنيف مختلف عن الطويل العادي.",
-      "headline": "فيه فائق الطول",
-      "bullets": [
-       "تصنيف تاني",
-       "مش نفس الطويل العادي"
-      ]
-     },
-     {
-      "line": "الاسم ده مش دعاية، ده تصنيف بيتقاس بطول التيلة نفسها.",
-      "headline": "تصنيف مش دعاية",
-      "bullets": [
-       "بيتقاس بطول التيلة",
-       "ومكتوب في التصنيفات العالمية"
-      ]
-     },
-     {
-      "line": "وعشان كده القطن المصري بيتعرف في السوق باسمه ده مش باسم بلده بس.",
-      "headline": "اسمه مش بلده بس",
-      "bullets": [
-       "بيتعرف بالتصنيف",
-       "مش باسم بلده بس"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "02",
-     "03"
-    ],
-    "title": "القطن المصري اسمه في السوق العالمية إيه؟",
-    "description": "القطن المصري بيتصنف في السوق العالمية كقطن طويل التيلة، وفيه منه تصنيف فائق الطول. المصدر: Wikipedia, Egyptian cotton.",
-    "tags": [
-     "مصر",
-     "القطن المصري",
-     "حقائق"
-    ],
-    "source": {
-     "url": "https://en.wikipedia.org/wiki/Egyptian_cotton",
-     "read_at": "2026-12-07",
-     "quote": "Other names associated with this species include Sea Island, Egyptian, Pima, and extra-long staple (ELS) cotton"
-    }
-   },
-   "cards": null,
-   "package": null,
-   "status": "published",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z",
-   "video_id": "FKvS85_MFe4",
-   "published_at": "2026-12-07T17:46:00Z"
-  },
-  {
-   "id": "aw-006",
-   "day": "2026-12-07",
-   "channel": "awelmarra-eg",
-   "title": "كام واحد في المية من مية الأرض صالحة للشرب؟",
-   "hook": "من كل مية على الأرض، نسبة صغيرة جدًا هي اللي عذبة وسهلة الوصول.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "فرّق بين المياه العذبة والمياه الصالحة والمتاحة للشرب"
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-007",
-   "day": "2026-12-07",
-   "channel": "awelmarra-eg",
-   "title": "ليه لون رمل الصحرا الغربية بيختلف عن الشرقية؟",
-   "hook": "الفرق في نوع الصخور والحجر الرملي اللي اتفتت منه الرمل.",
-   "script": {
-    "label": "حقائق — مش رأي",
-    "footnote": "المصدر: El-Baz, On the reddening of quartz grains in dune sand — read 2026-12-07",
-    "clips": [
-     {
-      "line": "لون رمل الصحرا بيتحدد بحاجتين: الصخر اللي اتفتت منه، والطلية اللي على الحبة.",
-      "headline": "اللون من الصخر والطلية",
-      "bullets": [
-       "نوع الصخر الأصلي",
-       "والطلية اللي على كل حبة"
-      ]
-     },
-     {
-      "line": "حبات الرمل في الصحرا الغربية عليها طبقة رقيقة من أكسيد حديد.",
-      "headline": "طبقة أكسيد حديد",
-      "bullets": [
-       "طبقة رقيقة على الحبة",
-       "هي اللي بتدي الاحمرار"
-      ]
-     },
-     {
-      "line": "والطبقة دي بتتكون مع الحركة: كل ما الرمل يسافر أكتر، اللون يغمق.",
-      "headline": "الحركة بتغمق اللون",
-      "bullets": [
-       "الطلية بتتكون في الهوا",
-       "والمسافة بتزود الاحمرار"
-      ]
-     },
-     {
-      "line": "وفي الصحرا الشرقية الصخر مختلف، فالصورة مختلفة.",
-      "headline": "الصخر الشرقي مختلف",
-      "bullets": [
-       "صخور مختلفة",
-       "فاللون مختلف"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "02"
-    ],
-    "title": "ليه لون رمل الصحرا الغربية بيختلف عن الشرقية؟",
-    "description": "لون رمل الصحرا بيتحدد بنوع الصخر اللي اتفتت منه وبطبقة أكسيد الحديد اللي بتتكون على الحبة مع الحركة. المصدر: El-Baz, On the reddening of quartz grains in dune sand.",
-    "tags": [
-     "مصر",
-     "الصحرا الغربية",
-     "حقائق"
-    ],
-    "source": {
-     "url": "https://buescholar.bue.edu.eg/farouk_el-baz_library/93/",
-     "read_at": "2026-12-07",
-     "quote": "The reddish component in desert sands has been attributed to the presence of hematite on individual sand grains"
-    }
-   },
-   "cards": null,
-   "package": null,
-   "status": "published",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z",
-   "video_id": "xSVWoFPYLSw",
-   "published_at": "2026-12-07T17:46:00Z"
-  },
-  {
-   "id": "aw-008",
-   "day": "2026-12-07",
-   "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: القاهرة أقدم من معظم عواصم أوروبا",
-   "hook": "القاهرة اتأسست في القرن العاشر، قبل كتير من العواصم الأوروبية اللي بنشوفها قديمة.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "حدّد المقصود بتأسيس القاهرة والعواصم المقارنة"
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "حدد مقصودك بدقة (مدن مثل لندن وباريس وروما أقدم من القاهرة الفاطمية)."
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-009",
-   "day": "2026-12-07",
-   "channel": "awelmarra-eg",
-   "title": "أعلى نقطة في مصر فين؟",
-   "hook": "أعلى قمة مصرية في سيناء، وارتفاعها بيتقاس كل كام سنة بدقة أكتر.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "اذكر اسم جبل سانت كاترين وارتفاعه الموثق"
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-010",
-   "day": "2026-12-07",
-   "channel": "awelmarra-eg",
-   "title": "ليه الطيور المهاجرة بتعدي على مصر كل سنة؟",
-   "hook": "مصر على مسار هجرة بين أوروبا وأفريقيا، وده بيخليها محطة إجبارية.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "مصر محطة مهمة وليست إجبارية لكل الطيور المهاجرة"
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-011",
-   "day": "2026-12-08",
-   "channel": "awelmarra-eg",
-   "title": "ليه النيل بيفيض في سبتمبر مش في يوليو؟",
-   "hook": "الفيضان بيتحدد بموسم الأمطار في الهضبة الإثيوبية، والوقت اللي المية بتاخده للوصول.",
-   "script": {
-    "label": "حقائق — مش رأي",
-    "footnote": "المصدر: Wikipedia, Nile — read 2026-12-07",
-    "clips": [
-     {
-      "line": "فيضان النيل في مصر مش من المطر اللي بيقع في مصر.",
-      "headline": "الفيضان مش من مطر مصر",
-      "bullets": [
-       "المطر بيقع بعيد",
-       "والمية بتوصل بعديه"
-      ]
-     },
-     {
-      "line": "المطر اللي بيعمل الفيضان بيقع في الهضبة الإثيوبية.",
-      "headline": "المطر في إثيوبيا",
-      "bullets": [
-       "الهضبة الإثيوبية",
-       "والنيل الأزرق بينقل المية"
-      ]
-     },
-     {
-      "line": "وقت الفيضان، حوالي {fact.blue} في المية من مياه النيل بتيجي من النيل الأزرق.",
-      "headline": "معظم المية من الأزرق",
-      "bullets": [
-       "النيل الأزرق",
-       "والباقي من روافد تانية"
-      ]
-     },
-     {
-      "line": "والمية بتاخد وقت في السكة، فبتوصل مصر بعد المطر مش معاه.",
-      "headline": "بتوصل متأخرة",
-      "bullets": [
-       "مسافة طويلة",
-       "فالوصول بعد المطر"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "02"
-    ],
-    "title": "ليه النيل بيفيض في سبتمبر مش في يوليو؟",
-    "description": "فيضان النيل في مصر سببه مطر الهضبة الإثيوبية اللي بيوصل عن طريق النيل الأزرق، والمية بتاخد وقت لحد ما توصل مصر، فبتوصل بعد المطر مش معاه. المصدر: Wikipedia, Nile.",
-    "tags": [
-     "مصر",
-     "النيل",
-     "حقائق"
-    ],
-    "source": {
-     "url": "https://en.wikipedia.org/wiki/Nile",
-     "read_at": "2026-12-07",
-     "quote": "During the summer floods, the contributions to the main Nile are about 70% from the Blue Nile"
-    },
-    "facts": {
-     "blue": 70
-    }
-   },
-   "cards": null,
-   "package": null,
-   "status": "ready_to_upload",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z",
-   "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z"
-  },
-  {
-   "id": "aw-012",
-   "day": "2026-12-08",
-   "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: الأقصر فيها تلت مواقع أثرية على قائمة اليونسكو",
-   "hook": "مصر عندها مواقع تراث عالمي كتير، والأقصر لوحدها بتجمع أكتر من واحد.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "صحّح العدد؛ لا تخلط بين المواقع الأثرية وموقع التراث العالمي"
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "صحح المعلومة (الأقصر موقع واحد يضم عدة معابد، وليست ثلاثة مواقع منفصلة على القائمة)."
-    },
-    "meta": {
-     "vote": "no",
-     "condition": "الأقصر موقع يونسكو واحد مش تلاتة"
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-013",
-   "day": "2026-12-08",
-   "channel": "awelmarra-eg",
-   "title": "أعمق نقطة في البحر الأحمر كام متر؟",
-   "hook": "البحر الأحمر فيه خنادق عميقة، وعمقه بيتقاس بمسح صوتي مش بحبل.",
-   "script": {
-    "label": "حقائق — مش رأي",
-    "footnote": "المصدر: Britannica, Red Sea — read 2026-12-07",
-    "clips": [
-     {
-      "line": "أعمق نقطة في البحر الأحمر حوالي {fact.depth} متر.",
-      "headline": "أعمق نقطة",
-      "bullets": [
-       "أعمق من جبل ارتفاعه تلات آلاف متر",
-       "والقياس مش بالحبل"
-      ]
-     },
-     {
-      "line": "العمق ده مش في نص البحر، ده في خنادق ضيقة.",
-      "headline": "خنادق ضيقة",
-      "bullets": [
-       "الخنادق هي الأعمق",
-       "ومش منتشرة في كل البحر"
-      ]
-     },
-     {
-      "line": "والقياس بيتم بمسح صوتي: صوت بيروح ويرجع.",
-      "headline": "مسح صوتي",
-      "bullets": [
-       "صوت بيروح ويرجع",
-       "والوقت بيدي العمق"
-      ]
-     },
-     {
-      "line": "عشان كده الأرقام دي بتتصحح كل ما الجهاز يتحسن.",
-      "headline": "أرقام بتتصحح",
-      "bullets": [
-       "الجهاز بيتحسن",
-       "والرقم بيتظبط"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "02"
-    ],
-    "title": "أعمق نقطة في البحر الأحمر كام متر؟",
-    "description": "أعمق نقطة في البحر الأحمر حوالي {fact.depth} متر، والقياس بيتم بمسح صوتي مش بحبل. المصدر: Britannica, Red Sea.",
-    "tags": [
-     "مصر",
-     "البحر الأحمر",
-     "حقائق"
-    ],
-    "source": {
-     "url": "https://kids.britannica.com/scholars/article/Red-Sea/106299",
-     "read_at": "2026-12-07",
-     "quote": "its greatest depth 9,974 feet (3,040 metres)"
-    },
-    "facts": {
-     "depth": 3040
-    }
-   },
-   "cards": null,
-   "package": null,
-   "status": "published",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z",
-   "video_id": "timW27tckr8",
-   "published_at": "2026-12-07T17:46:00Z"
-  },
-  {
-   "id": "aw-014",
-   "day": "2026-12-08",
-   "channel": "awelmarra-eg",
-   "title": "ليه الشاي المصري بيتشرب بلون غامق؟",
-   "hook": "طريقة التحضير مش نوع الورقة بس: مدة الغلي وكمية الشاي هي اللي بتحدد اللون.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "صِغها كحقيقة ثقافية وعلمية واضحة بعيدًا عن الانطباع الشخصي في التذوق."
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-015",
-   "day": "2026-12-08",
-   "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: أقدم جامعة شغالة في العالم",
-   "hook": "جامعة القرويين في فاس، ووصفها بأنها الأقدم محل خلاف بين المؤرخين.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "وضّح إن وصفها بالأقدم محل خلاف، وما تقدّمش اللقب كحقيقة محسومة."
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "لا تستخدم «أقدم جامعة شغالة في العالم» كحقيقة مؤكدة؛ اذكر أن جامعة القرويين في فاس تُعد من أقدم المؤسسات التعليمية العليا المستمرة مع الإشارة لوجود خلاف تاريخي حول تعريف «الجامعة» وتواريخ التأسيس دون أي أرقام غير موثقة من مصدر معتمد."
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "اشترط عدم الجزم بأنها الأقدم مطلقًا، وقل «من أقدم الجامعات العاملة» أو «تُوصف بأنها الأقدم حسب بعض المصادر»، واشترط مصدرًا مؤكدًا قبل أي رقم أو تاريخ"
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T21:36:00Z",
-   "condition_met": "chatgpt: القرويين في فاس، ووصفها كأقدم جامعة محل خلاف - the rewrite names Al-Qarawiyyin in Fez and states that calling it the oldest is disputed.",
-   "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote."
-  },
-  {
-   "id": "aw-016",
-   "day": "2026-12-08",
-   "channel": "awelmarra-eg",
-   "title": "كام نسبة سكان مصر اللي عايشين على ٨٪ من المساحة؟",
-   "hook": "الدلتا ووادي النيل نسبة صغيرة من مساحة مصر، وعليها معظم السكان.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "استخدم نسبة موثقة ومحددة للسكان والمساحة"
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "no",
-     "condition": "وضّح أن 8% تقدير تقريبي مش رقم رسمي ثابت"
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-017",
-   "day": "2026-12-08",
-   "channel": "awelmarra-eg",
-   "title": "ليه بيقولوا إن الإسكندرية بتبني على مدينة تانية؟",
-   "hook": "فيه مدينة قديمة تحت المدينة الحالية، والحفريات بتكشف أجزاء منها.",
-   "script": {
-    "label": "حقائق — مش رأي",
-    "footnote": "المصدر: Wikipedia, Alexandria — read 2026-12-07",
-    "clips": [
-     {
-      "line": "الإسكندرية مش أول حاجة اتبنت في مكانها.",
-      "headline": "مش أول حاجة",
-      "bullets": [
-       "قبلها كان فيه بلدة",
-       "والاسم اتغير"
-      ]
-     },
-     {
-      "line": "قبلها كان فيه بلدة قديمة اسمها راكوتيس.",
-      "headline": "راكوتيس",
-      "bullets": [
-       "بلدة قديمة",
-       "في نفس المكان"
-      ]
-     },
-     {
-      "line": "والإسكندرية اتبنت عليها، مش في مكان فاضي.",
-      "headline": "اتبنت فوقها",
-      "bullets": [
-       "فوق بلدة قديمة",
-       "مش في أرض فاضية"
-      ]
-     },
-     {
-      "line": "والاسم القديم لسه مكتوب في المصادر، مش في اللافتات.",
-      "headline": "الاسم القديم في الكتب",
-      "bullets": [
-       "في المصادر القديمة",
-       "مش على اللافتات"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "02"
-    ],
-    "title": "ليه بيقولوا إن الإسكندرية بتبني على مدينة تانية؟",
-    "description": "مكان الإسكندرية كان فيه بلدة قديمة اسمها راكوتيس، والإسكندرية اتبنت فوقها، والاسم القديم لسه في المصادر. المصدر: Wikipedia, Alexandria.",
-    "tags": [
-     "مصر",
-     "الإسكندرية",
-     "تاريخ",
-     "حقائق"
-    ],
-    "source": {
-     "url": "https://en.wikipedia.org/wiki/Alexandria",
-     "read_at": "2026-12-07",
-     "quote": "the city he founded on Rhacotis"
-    }
-   },
-   "cards": null,
-   "package": null,
-   "status": "ready_to_upload",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z",
-   "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z"
-  },
-  {
-   "id": "aw-018",
-   "day": "2026-12-08",
-   "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: الشمس بتغيب في أسوان بفارق دقايق عن القاهرة",
-   "hook": "فرق خط الطول بين الشمال والجنوب بيعمل فرق في وقت الغروب.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "اربط الفرق بخط العرض أو ميل محور الأرض صيفًا وشتاءً وليس خط الطول فقط (القاهرة وأسوان متقاربتان في خط الطول)."
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-019",
-   "day": "2026-12-08",
-   "channel": "awelmarra-eg",
-   "title": "إيه اللي بيخلي الصحرا برد بالليل؟",
-   "hook": "السبب الأساسي هو إن الرمل بيفقد الحرارة بسرعة بعد الغروب، والسما الصافية بتسيب الحرارة تطلع. الرمل مش السبب الوحيد.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "اذكر إن جفاف الهواء وصفاء السماء وقلة السحب عوامل أساسية، مش الرمل وحده."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "اشترط عدم حصر السبب في الرمل وحده، واذكر جفاف الهواء والسما الصافية مع فقدان الرمل للحرارة، بدون أي رقم لدرجات الحرارة"
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T21:36:00Z",
-   "condition_met": "chatgpt: الرمل مش السبب الأساسي لفقد الحرارة - the rewrite names the loss of heat after sunset and the clear sky, and says the sand is not the only cause.",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim."
-  },
-  {
-   "id": "aw-020",
-   "day": "2026-12-08",
-   "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: فيه كورال في البحر الأحمر",
-   "hook": "الشعاب المرجانية مش حجر ميت، ودي كائنات حية بتكبر سنتيمترات في السنة.",
-   "script": {
-    "label": "حقائق — مش رأي",
-    "footnote": "المصدر: NOAA Ocean Service — read 2026-12-07",
-    "clips": [
-     {
-      "line": "الشعاب المرجانية في البحر الأحمر مش حجر ميت.",
-      "headline": "الكورال مش حجر",
-      "bullets": [
-       "مش حجر ميت",
-       "شكله حجر واسمه حيوان"
-      ]
-     },
-     {
-      "line": "الكورال كائن حي، بيعيش ثابت في مكانه على القاع.",
-      "headline": "الكورال حيوان",
-      "bullets": [
-       "كائن حي",
-       "ثابت في مكانه"
-      ]
-     },
-     {
-      "line": "وبيعمل شراكة مع طحالب دقيقة بتعيش جواه.",
-      "headline": "شراكة مع طحالب",
-      "bullets": [
-       "طحالب دقيقة جواه",
-       "الشراكة دي هي اللي بتديله لونه"
-      ]
-     },
-     {
-      "line": "ولما المية تسخن، الشراكة دي بتتعب، والكورال بيبيض.",
-      "headline": "لما المية تسخن",
-      "bullets": [
-       "الشراكة بتتعب",
-       "والكورال بيبيض"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "02",
-     "03"
-    ],
-    "title": "الكورال في البحر الأحمر كائن حي مش حجر",
-    "description": "الشعاب المرجانية كائنات حية ثابتة في مكانها، وبتعيش في شراكة مع طحالب دقيقة. المصدر: NOAA Ocean Service.",
-    "tags": [
-     "مصر",
-     "البحر الأحمر",
-     "كورال",
-     "حقائق"
-    ],
-    "source": {
-     "url": "https://oceanservice.noaa.gov/facts/coral.html",
-     "read_at": "2026-12-07",
-     "quote": "Corals are animals, though, because they do not make their own food, as plants do"
-    }
-   },
-   "cards": null,
-   "package": null,
-   "status": "ready_to_upload",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z",
-   "note": "package built and gated 2026-12-07; audio and render still to run"
-  },
-  {
-   "id": "aw-021",
-   "day": "2026-12-09",
-   "channel": "awelmarra-eg",
-   "title": "ليه القمح المصري القديم كان بيتخزن في صوامع؟",
-   "hook": "التخزين الجماعي كان بيحمي المحصول من الرطوبة والفئران، وده ظاهر في الآثار.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "تجنّب تعميم سبب التخزين على كل الصوامع المصرية القديمة"
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "no",
-     "condition": "اربط التخزين بأدلة أثرية محددة مش تعميم"
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-022",
-   "day": "2026-12-09",
-   "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: مصر بتصدّر ملح من بحيرات سيناء",
-   "hook": "الملح بيتستخرج من مياه مالحة بتتبخر في الشمس.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "حدّد بحيرة ومصدرًا يثبت التصدير"
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-023",
-   "day": "2026-12-09",
-   "channel": "awelmarra-eg",
-   "title": "إيه أسرع حاجة بيعملها جسمك كل ثانية؟",
-   "hook": "الجسم بيعمل خلايا جديدة باستمرار، وبعضها بيتغير كل يوم.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "حدّد عملية جسدية واحدة ورقمًا موثقًا"
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "حدد عملية بيولوجية واحدة بعينها (مثل إنتاج خلايا الدم الحمراء) ليصبح العنوان دقيقًا."
-    },
-    "meta": {
-     "vote": "no",
-     "condition": "حدّد عملية واحدة محددة بدل تعميم عن الجسم"
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-024",
-   "day": "2026-12-09",
-   "channel": "awelmarra-eg",
-   "title": "ليه الطرق الصحراوية بتتدفن؟",
-   "hook": "الكثبان الرملية هي اللي بتزحف وتدفن الطرق، مش الطريق نفسه بيتحرك.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "وضّح إن الرياح بتنقل الرمال والكثبان بتتحرك تدريجيًا، ومش كل الطرق معرضة بنفس الدرجة."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "اشترط توضيح أن الكثبان هي المتحركة وليس الطريق، بدون أي رقم لمسافة الزحف أو سرعته"
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T21:36:00Z",
-   "condition_met": "gemini: وضح أن الكثبان هي التي تزحف - the title and hook now say the dunes move and bury the road, never that the road moves.",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim."
-  },
-  {
-   "id": "aw-025",
-   "day": "2026-12-09",
-   "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: القاهرة فيها حي اسمه على اسم حرفة",
-   "hook": "أسماء أحياء كتير جاية من حرفة أو سوق كان فيها زمان.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "سمِّ حيًا مصريًا محددًا وموثقًا"
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-026",
-   "day": "2026-12-09",
-   "channel": "awelmarra-eg",
-   "title": "ليه البطيخ المصري حلو أكتر في الصيف؟",
-   "hook": "السكر بيتجمع في الثمرة مع فرق الحرارة بين الليل والنهار.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "لا تنسب زيادة الحلاوة لفرق حرارة الليل والنهار دون دليل"
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-027",
-   "day": "2026-12-09",
-   "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: فيه غابات تحت البحر المتوسط",
-   "hook": "فيه نبات بحري بيعمل مساحات خضراء تحت السطح، ودوره مهم للأسماك.",
-   "script": {
-    "label": "حقائق — مش رأي",
-    "footnote": "المصدر: Wikipedia, Seagrass — read 2026-12-07",
-    "clips": [
-     {
-      "line": "تحت سطح البحر المتوسط فيه مساحات خضراء، مش طحالب بس.",
-      "headline": "خضرة تحت البحر",
-      "bullets": [
-       "مساحات خضراء",
-       "مش طحالب بس"
-      ]
-     },
-     {
-      "line": "اللي بيعملها نباتات زهرية بتعيش مغمورة في المية المالحة.",
-      "headline": "نباتات زهرية",
-      "bullets": [
-       "نباتات زهرية",
-       "بتعيش مغمورة في المالح"
-      ]
-     },
-     {
-      "line": "ودي الحاجة الوحيدة من نباتات الأرض اللي بتعيش في البحر.",
-      "headline": "حاجة نادرة",
-      "bullets": [
-       "من نباتات الأرض",
-       "وعايشة في البحر"
-      ]
-     },
-     {
-      "line": "وعشان كده بتتسمى مراعي بحرية، وبتشبه الغابة في وظيفتها.",
-      "headline": "مراعي بحرية",
-      "bullets": [
-       "اسمها مراعي بحرية",
-       "وبتشبه الغابة في وظيفتها"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "02",
-     "03"
-    ],
-    "title": "فيه غابات تحت البحر المتوسط",
-    "description": "تحت سطح البحر فيه نباتات زهرية بتعيش مغمورة، وهي الحاجة الوحيدة من نباتات الأرض اللي بتعيش في البحر. المصدر: Wikipedia, Seagrass.",
-    "tags": [
-     "مصر",
-     "البحر المتوسط",
-     "حقائق"
-    ],
-    "source": {
-     "url": "https://en.wikipedia.org/wiki/Seagrass",
-     "read_at": "2026-12-07",
-     "quote": "Seagrasses are the only embryophytes"
-    }
-   },
-   "cards": null,
-   "package": null,
-   "status": "published",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z",
-   "video_id": "TfuTI4nfxDo",
-   "published_at": "2026-12-07T17:46:00Z"
-  },
-  {
-   "id": "aw-028",
-   "day": "2026-12-09",
-   "channel": "awelmarra-eg",
-   "title": "كام مرة بيرتفع الأذان في القاهرة في اليوم؟",
-   "hook": "عدد المساجد وكثافتها في القاهرة بتخلي الأذان بيتسمع أكتر من مرة في نفس الدقيقة.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "ابتعد عن الأسئلة الرقمية التي لا تملك إجابة ثابتة، وركّز على ظاهرة تتابع الأذان بسبب كثافة المساجد."
-    },
-    "meta": {
-     "vote": "no",
-     "condition": "صيغ السؤال عن كثافة المساجد مش عدد مرات الأذان"
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-029",
-   "day": "2026-12-09",
-   "channel": "awelmarra-eg",
-   "title": "ليه الرمل بيصفر في الصحرا وبيبيض في الشط؟",
-   "hook": "لون الرمل بيتحدد من معدن الصخر اللي اتفتت منه.",
-   "script": {
-    "label": "حقائق — مش رأي",
-    "footnote": "المصدر: El-Baz, On the reddening of quartz grains in dune sand — read 2026-12-07",
-    "clips": [
-     {
-      "line": "الرمل في الصحرا بيصفر لأن على حبته طبقة رقيقة من أكسيد حديد.",
-      "headline": "طبقة على الحبة",
-      "bullets": [
-       "أكسيد حديد",
-       "على سطح الحبة"
-      ]
-     },
-     {
-      "line": "واللون مش من الشمس، ده من الطبقة نفسها.",
-      "headline": "مش من الشمس",
-      "bullets": [
-       "الطبقة هي السبب",
-       "مش ضوء الشمس"
-      ]
-     },
-     {
-      "line": "وكل ما الحبة تسافر أبعد، الطبقة تزيد واللون يغمق.",
-      "headline": "المسافة بتغمق",
-      "bullets": [
-       "الحركة بتزود الطبقة",
-       "فاللون يغمق"
-      ]
-     },
-     {
-      "line": "وفي الشواطئ الرمل ممكن يطلع أبيض لو أصله صدف وحجر جيري.",
-      "headline": "أبيض من الصدف",
-      "bullets": [
-       "أصل صدف",
-       "أو حجر جيري"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "02"
-    ],
-    "title": "ليه الرمل بيصفر في الصحرا وبيبيض في الشط؟",
-    "description": "لون الرمل بيتحدد من أصله: حبة كوارتز عليها أكسيد حديد بتصفر وتغمق مع المسافة، ورمل أصله صدف وحجر جيري بيطلع أبيض. المصدر: El-Baz, On the reddening of quartz grains in dune sand.",
-    "tags": [
-     "مصر",
-     "رمل",
-     "حقائق"
-    ],
-    "source": {
-     "url": "https://buescholar.bue.edu.eg/farouk_el-baz_library/93/",
-     "read_at": "2026-12-07",
-     "quote": "The reddish component in desert sands has been attributed to the presence of hematite on individual sand grains"
-    }
-   },
-   "cards": null,
-   "package": null,
-   "status": "ready_to_upload",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z",
-   "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z"
-  },
-  {
-   "id": "aw-030",
-   "day": "2026-12-09",
-   "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: القطن بيتحول لفلوس فين؟",
-   "hook": "سلسلة القطن من الحقل للمحل فيها مراحل كتير، والفلوس بتتقسم عليها.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "حدّد مراحل توزيع قيمة طن القطن بمثال موثق"
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "ركّز على مراحل التصنيع والقيمة المضافة (الغزل والنسيج) لتجنب الطابع التجاري أو الأسعار."
-    },
-    "meta": {
-     "vote": "no",
-     "condition": "حدّد مرحلة واحدة من سلسلة القطن بدل السؤال العام"
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-031",
-   "day": "2026-12-10",
-   "channel": "awelmarra-eg",
-   "title": "ليه الفيوم فيها بحيرة وواحة في نفس المكان؟",
-   "hook": "منخفض الفيوم بيجمع مية من فرع من النيل، فبقى بحيرة وسط الصحرا.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "صحّح وصف مصدر مياه الفيوم ومسارها"
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-032",
-   "day": "2026-12-10",
-   "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: فيه مدن مصرية أقدم من اسمها الحالي",
-   "hook": "أسماء كتير اتغيرت عبر العصور، والاسم الحالي مش الأول.",
-   "script": {
-    "label": "حقائق — مش رأي",
-    "footnote": "المصدر: Wikipedia, Aswan — read 2026-12-07",
-    "clips": [
-     {
-      "line": "أسماء مدن مصرية كتير اتغيرت، والاسم الحالي مش الاسم الأول.",
-      "headline": "الاسم اتغير",
-      "bullets": [
-       "اسم قديم",
-       "واسم بنقوله دلوقتي"
-      ]
-     },
-     {
-      "line": "أسوان كان اسمها سييني.",
-      "headline": "أسوان = سييني",
-      "bullets": [
-       "سييني",
-       "نفس المدينة"
-      ]
-     },
-     {
-      "line": "والاسمين بيعودوا على نفس المدينة، مش مدينتين.",
-      "headline": "مدينة واحدة",
-      "bullets": [
-       "اسم واحد قديم",
-       "واسم جديد"
-      ]
-     },
-     {
-      "line": "وعشان كده الخريطة القديمة محتاجة تعرف اسمها القديم عشان تفهمها.",
-      "headline": "الخرايط القديمة",
-      "bullets": [
-       "اسم قديم على الخريطة",
-       "ونفس المكان دلوقتي"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "02"
-    ],
-    "title": "فيه مدن مصرية أسماؤها اتغيرت عبر الزمن",
-    "description": "أسماء مدن مصرية كتير اتغيرت عبر الزمن: أسوان كان اسمها سييني، والاسمين على نفس المدينة. المصدر: Wikipedia, Aswan.",
-    "tags": [
-     "مصر",
-     "أسوان",
-     "تاريخ",
-     "حقائق"
-    ],
-    "source": {
-     "url": "https://en.wikipedia.org/wiki/Aswan",
-     "read_at": "2026-12-07",
-     "quote": "later Bishop of Syene (modern-day Aswan)"
-    }
-   },
-   "cards": null,
-   "package": null,
-   "status": "ready_to_upload",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z",
-   "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z"
-  },
-  {
-   "id": "aw-033",
-   "day": "2026-12-10",
-   "channel": "awelmarra-eg",
-   "title": "إيه اللي بيعمل الرطوبة العالية في إسكندرية؟",
-   "hook": "قرب البحر واتجاه الريح بيعملوا رطوبة أعلى من الداخل.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-034",
-   "day": "2026-12-10",
-   "channel": "awelmarra-eg",
-   "title": "ليه الأسماك في النيل بتقل قرب السد؟",
-   "hook": "السد بيمنع الفيضان اللي كان بيجدد الغذاء في الأرض والمية.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "لا تنسب نقص الأسماك للسد وحده"
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "دقق السبب العلمي (حجز الطمي والعناصر الغذائية خلف السد، وتغيّر نوعية الأسماك لا انقراضها)."
-    },
-    "meta": {
-     "vote": "no",
-     "condition": "تجنّب ربط مباشر وحيد بين السد ونقص السمك"
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-035",
-   "day": "2026-12-10",
-   "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: الأهرامات مش تلاتة بس",
-   "hook": "فيه أهرامات كتير في مصر، والتلاتة المشهورة جزء صغير من العدد.",
-   "script": {
-    "label": "حقائق — مش رأي",
-    "footnote": "حقائق عامة عن الأهرامات — read 2026-12-07",
-    "clips": [
-     {
-      "line": "الأهرامات المشهورة مش كل الأهرامات في مصر.",
-      "headline": "مش كل الأهرامات",
-      "bullets": [
-       "المشهورين مش كل حاجة",
-       "وفيه غيرهم"
-      ]
-     },
-     {
-      "line": "فيه أهرامات تانية، منها اللي اتبنى قبلهم ومنها اللي بعدهم.",
-      "headline": "قبلهم وبعدهم",
-      "bullets": [
-       "أهرامات قبل المشهورين",
-       "وأهرامات بعدهم"
-      ]
-     },
-     {
-      "line": "وبعضها لسه على حاله، وبعضها اتأثر بالزمن.",
-      "headline": "مش كلها زي بعضها",
-      "bullets": [
-       "بعضها لسه على حاله",
-       "وبعضها اتأثر بالزمن"
-      ]
-     },
-     {
-      "line": "عشان كده الأهرامات في مصر مش مكان واحد ولا شكل واحد.",
-      "headline": "مش مكان واحد",
-      "bullets": [
-       "مش شكل واحد",
-       "ولا مكان واحد"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "02",
-     "03"
-    ],
-    "title": "الأهرامات في مصر مش تلاتة بس",
-    "description": "التلاتة المشهورين هما أشهر الأهرامات، بس فيه غيرهم اتبنى قبلهم وبعدهم.",
-    "tags": [
-     "مصر",
-     "الأهرامات",
-     "حقائق"
-    ],
-    "source": {
-     "url": "https://www.si.edu/spotlight/ancient-egypt/pyramid",
-     "read_at": "2026-12-07",
-     "quote": "covered with a limestone casing"
-    }
-   },
-   "cards": null,
-   "package": null,
-   "status": "published",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z",
-   "video_id": "2gkRKT1p1XM",
-   "published_at": "2026-12-07T17:46:00Z"
-  },
-  {
-   "id": "aw-036",
-   "day": "2026-12-10",
-   "channel": "awelmarra-eg",
-   "title": "ليه الشمس في أسوان أقوى من القاهرة؟",
-   "hook": "زاوية الشمس وصفاء الهوا بيفرقوا في كمية الإشعاع اللي بتوصل.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "فرّق بين شدة الإشعاع ودرجة الحرارة"
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-037",
-   "day": "2026-12-10",
-   "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: فيه عيون مية حلوة في وسط الصحرا الغربية",
-   "hook": "الواحات المصرية فيها عيون طبيعية، وميتها جاية من تحت الأرض.",
-   "script": {
-    "label": "حقائق — مش رأي",
-    "footnote": "المصدر: Wikipedia, Siwa Oasis — read 2026-12-07",
-    "clips": [
-     {
-      "line": "في وسط الصحرا الغربية فيه عيون طالعة من الأرض بطعم حلو، مش سراب.",
-      "headline": "عيون في وسط الرمل",
-      "bullets": [
-       "طالعة من الأرض",
-       "بطعم حلو مش مالح"
-      ]
-     },
-     {
-      "line": "المية دي طالعة من تحت الأرض لوحدها، من غير مضخة.",
-      "headline": "بتطلع لوحدها",
-      "bullets": [
-       "من تحت الأرض",
-       "من غير مضخة"
-      ]
-     },
-     {
-      "line": "في سيوة لوحدها فيه حوالي {fact.springs} عين طبيعية.",
-      "headline": "حوالي {fact.springs} عين",
-      "bullets": [
-       "عيون طبيعية",
-       "وبعضها بيفور لوحده"
-      ]
-     },
-     {
-      "line": "وعشان كده الواحات فيها زرع وعمران وسط الصحرا.",
-      "headline": "زرع وسط الرمل",
-      "bullets": [
-       "العين بتسقي الزرع",
-       "وعمران حوالين العين"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "02"
-    ],
-    "title": "فيه عيون مية حلوة في وسط الصحرا الغربية",
-    "description": "في الصحرا الغربية عيون مياه حلوة طالعة من تحت الأرض لوحدها، وفي سيوة لوحدها حوالي {fact.springs} عين طبيعية. المصدر: Wikipedia, Siwa Oasis.",
-    "tags": [
-     "مصر",
-     "الصحرا الغربية",
-     "سيوة",
-     "حقائق"
-    ],
-    "source": {
-     "url": "https://en.wikipedia.org/wiki/Siwa_Oasis",
-     "read_at": "2026-12-07",
-     "quote": "It is the site of about 200 natural springs"
-    },
-    "facts": {
-     "springs": 200
-    }
-   },
-   "cards": null,
-   "package": null,
-   "status": "published",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z",
-   "video_id": "EseNXJ_PKhU",
-   "published_at": "2026-12-07T18:21:00Z"
-  },
-  {
-   "id": "aw-038",
-   "day": "2026-12-10",
-   "channel": "awelmarra-eg",
-   "title": "إيه الفرق بين البحر الأحمر والبحر المتوسط في الملوحة؟",
-   "hook": "البحر الأحمر أعلى ملوحة لأن التبخر فيه أعلى والمداخل ضيقة.",
-   "script": {
-    "label": "حقائق — مش رأي",
-    "footnote": "المصدر: Wikipedia, Red Sea — read 2026-12-07",
-    "clips": [
-     {
-      "line": "البحر الأحمر من أكتر بحار العالم ملوحة.",
-      "headline": "من أكتر البحار ملوحة",
-      "bullets": [
-       "ملوحة عالية",
-       "مقارنة ببحار تانية"
-      ]
-     },
-     {
-      "line": "والسبب إنه شبه مقفول: مفيش أنهار كبيرة بتصب فيه.",
-      "headline": "شبه مقفول",
-      "bullets": [
-       "مفيش أنهار كبيرة بتصب فيه",
-       "والاتصال بال ocean ضيق"
-      ]
-     },
-     {
-      "line": "ومع قلة المطر، المية اللي بتتبخر أكتر من اللي بتدخل.",
-      "headline": "التبخر أكتر",
-      "bullets": [
-       "مطر قليل",
-       "والتبخر أعلى من اللي بيدخل"
-      ]
-     },
-     {
-      "line": "وعشان كده الملوحة بتزيد، وبتختلف من الجنوب للشمال.",
-      "headline": "بتزيد من الجنوب للشمال",
-      "bullets": [
-       "الملوحة بتزيد",
-       "وبتختلف من مكان لمكان"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "02",
-     "03"
-    ],
-    "title": "إيه الفرق بين البحر الأحمر والبحر المتوسط في الملوحة؟",
-    "description": "البحر الأحمر من أكتر بحار العالم ملوحة، لأن مفيش أنهار كبيرة بتصب فيه والمطر قليل، فالتبخر أعلى من المية اللي بتدخله. المصدر: Wikipedia, Red Sea.",
-    "tags": [
-     "مصر",
-     "البحر الأحمر",
-     "حقائق"
-    ],
-    "source": {
-     "url": "https://en.wikipedia.org/wiki/Red_Sea",
-     "read_at": "2026-12-07",
-     "quote": "The Red Sea is one of the saltiest bodies of water in the world"
-    }
-   },
-   "cards": null,
-   "package": null,
-   "status": "published",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z",
-   "video_id": "4qKNJXFo5wQ",
-   "published_at": "2026-12-07T17:46:00Z"
-  },
-  {
-   "id": "aw-039",
-   "day": "2026-12-10",
-   "channel": "awelmarra-eg",
-   "title": "ليه القمح بيتزرع في الشتاء في مصر؟",
-   "hook": "المناخ المصري بيسمح بدورة شتوية للقمح، والحصاد في الربيع.",
-   "script": {
-    "label": "حقائق — مش رأي",
-    "footnote": "المصدر: USDA FAS, Grain and Feed Update, Cairo — read 2026-12-07",
-    "clips": [
-     {
-      "line": "القمح في مصر بيتزرع في الشتا، مش في الصيف.",
-      "headline": "محصول شتوي",
-      "bullets": [
-       "بيتزرع في الشتا",
-       "والحصاد في الربيع"
-      ]
-     },
-     {
-      "line": "الزرع بيبدأ في نوفمبر، والحصاد في أبريل.",
-      "headline": "من نوفمبر لأبريل",
-      "bullets": [
-       "الزرع في نوفمبر",
-       "والحصاد في أبريل"
-      ]
-     },
-     {
-      "line": "يعني القمح بيعدّي الشتا في الأرض، والحصاد بيحصل قبل حر الصيف.",
-      "headline": "الحصاد قبل الحر",
-      "bullets": [
-       "الشتا في الأرض",
-       "والحصاد قبل الحر"
-      ]
-     },
-     {
-      "line": "وعشان كده القمح أكبر محصول في موسم الشتا المصري.",
-      "headline": "أكبر محصول شتوي",
-      "bullets": [
-       "أكبر مساحة شتوية",
-       "وبيتزرع في كل المحافظات"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "02"
-    ],
-    "title": "ليه القمح بيتزرع في الشتاء في مصر؟",
-    "description": "القمح في مصر محصول شتوي: بيتزرع في نوفمبر وبحصده الفلاحين في أبريل، قبل حر الصيف، وعشان كده هو أكبر محصول في الموسم الشتوي. المصدر: USDA FAS, Grain and Feed Update, Cairo.",
-    "tags": [
-     "مصر",
-     "القمح",
-     "الزراعة",
-     "حقائق"
-    ],
-    "source": {
-     "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Update_Cairo_Egypt_EG2025-0024.pdf",
-     "read_at": "2026-12-07",
-     "quote": "In Egypt, wheat is typically planted in November and harvested in April"
-    }
-   },
-   "cards": null,
-   "package": null,
-   "status": "published",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z",
-   "video_id": "KcWmqKH4ndQ",
-   "published_at": "2026-12-07T18:21:00Z"
-  },
-  {
-   "id": "aw-040",
-   "day": "2026-12-10",
-   "channel": "awelmarra-eg",
-   "title": "أول مرة تعرف: الشعب المرجانية في البحر الأحمر بتتكسر باللمس",
-   "hook": "لمسة واحدة بتشيل طبقة حماية، والمرجان بياخد سنين يبنيها تاني.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "تجنّب ادعاء أن لمسة واحدة تزيل طبقة الحماية دائمًا"
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": ""
-    },
-    "grok": "missing"
-   },
-   "voted_at": "2026-12-07T16:35:00Z"
-  },
-  {
-   "id": "aw-041",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "الصحرا الغربية فيها بحر رمل مش بحر مية",
-   "hook": "بحر الرمال العظيم في مصر والليبي، ورمله بيتحرك مع الريح.",
-   "script": {
-    "facts": {
-     "area": 72000,
-     "ns_km": 650,
-     "ew_km": 300,
-     "pct": 10
-    },
-    "clips": [
-     {
-      "line": "في غرب مصر فيه حاجة اسمها بحر الرمال العظيم، بس اللي فيه رمل مش مياه.",
-      "headline": "بحر من الرمل",
-      "bullets": [
-       "اسمه بحر الرمال العظيم",
-       "في غرب مصر",
-       "اللي فيه رمل مش مياه"
-      ]
-     },
-     {
-      "line": "مساحته حوالي {fact.area} كيلو متر مربع، وممتد من غرب مصر لحد شرق ليبيا.",
-      "headline": "المساحة",
-      "bullets": [
-       "حوالي {fact.area} كيلو متر مربع",
-       "من غرب مصر لشرق ليبيا"
-      ]
-     },
-     {
-      "line": "طوله من الشمال للجنوب حوالي {fact.ns_km} كيلو، وعرضه حوالي {fact.ew_km} كيلو.",
-      "headline": "الطول والعرض",
-      "bullets": [
-       "حوالي {fact.ns_km} كيلو شمال جنوب",
-       "وحوالي {fact.ew_km} كيلو شرق غرب"
-      ]
-     },
-     {
-      "line": "وأغلب المساحة دي مغطاة بكثبان رمل، مش أرض مستوية.",
-      "headline": "أغلبه كثبان",
-      "bullets": [
-       "كثبان رمل",
-       "مش أرض مستوية"
-      ]
-     },
-     {
-      "line": "وكثبان بحر الرمال العظيم بتغطي حوالي {fact.pct} بالمئة من مساحة الصحرا الغربية كلها.",
-      "headline": "قد إيه من الصحرا الغربية",
-      "bullets": [
-       "حوالي {fact.pct} بالمئة",
-       "من مساحة الصحرا الغربية"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "03",
-     "04"
-    ],
-    "source": {
-     "url": "https://en.wikipedia.org/wiki/Great_Sand_Sea",
-     "read_at": "2026-12-07"
-    },
-    "footnote": "المصدر: Wikipedia, Great Sand Sea — read 2026-12-07",
-    "title": "بحر الرمال العظيم: رمل مش مية",
-    "description": "في غرب مصر بحر اسمه بحر الرمال العظيم، مساحته حوالي 72000 كيلو متر مربع وممتد من غرب مصر لشرق ليبيا، وأغلب مساحته كثبان رمل مش أرض مستوية. المصدر: Wikipedia, Great Sand Sea.",
-    "tags": [
-     "مصر",
-     "الصحرا الغربية",
-     "بحر الرمال العظيم",
-     "حقائق"
-    ]
-   },
-   "cards": {
-    "00": {
-     "headline": "بحر من الرمل",
-     "bullets": [
-      "اسمه بحر الرمال العظيم",
-      "في غرب مصر",
-      "اللي فيه رمل مش مية"
-     ]
-    },
-    "01": {
-     "headline": "المساحة",
-     "bullets": [
-      "حوالي {fact.area} كيلو متر مربع",
-      "من غرب مصر لشرق ليبيا"
-     ]
-    },
-    "02": {
-     "headline": "الطول والعرض",
-     "bullets": [
-      "حوالي {fact.ns_km} كيلو من الشمال للجنوب",
-      "وحوالي {fact.ew_km} كيلو من الشرق للغرب"
-     ]
-    },
-    "03": {
-     "headline": "أغلبه كثبان",
-     "bullets": [
-      "مش أرض مستوية",
-      "كثبان رمل على مساحة كبيرة"
-     ]
-    },
-    "04": {
-     "headline": "قد إيه من الصحرا الغربية",
-     "bullets": [
-      "حوالي {fact.pct} بالمئة",
-      "من مساحة الصحرا الغربية"
-     ]
-    }
-   },
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "استخدم مصدرًا جغرافيًا موثوقًا يؤكد امتداد بحر الرمال العظيم بين مصر وليبيا."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "اشترط عدم ذكر أي مساحة أو رقم، وقل «بحر رمال» كوصف جغرافي لا بحر ماء، مع تأكيد المصدر قبل النشر"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "Wikipedia Great Sand Sea",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-042",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "ليه الدلتا على شكل مثلث؟",
-   "hook": "النيل بيقسم نفسه لفرعين قبل البحر، والطمي اللي بيترسب بينهم عمل الشكل ده.",
-   "script": {
-    "facts": {
-     "coast": 240,
-     "ns": 160
-    },
-    "clips": [
-     {
-      "line": "لو بصت على دلتا النيل من فوق، هتلاقي شكلها قريب من المثلث.",
-      "headline": "الدلتا من فوق",
-      "bullets": [
-       "شكلها قريب من المثلث",
-       "دلتا النيل في شمال مصر"
-      ]
-     },
-     {
-      "line": "قاعدتها على البحر المتوسط، من إسكندرية لبورسعيد، بطول ساحل حوالي {fact.coast} كيلو.",
-      "headline": "قاعدتها على البحر",
-      "bullets": [
-       "من إسكندرية لبورسعيد",
-       "ساحل بطول حوالي {fact.coast} كيلو"
-      ]
-     },
-     {
-      "line": "وطولها من الشمال للجنوب حوالي {fact.ns} كيلو، وبتدي من عند القاهرة.",
-      "headline": "طولها",
-      "bullets": [
-       "حوالي {fact.ns} كيلو من الشمال للجنوب",
-       "من عند القاهرة"
-      ]
-     },
-     {
-      "line": "والنيل بيقسم فيها لفرعين رئيسيين، دمياط ورشيد، وبينزلوا البحر المتوسط.",
-      "headline": "فرعين رئيسيين",
-      "bullets": [
-       "دمياط",
-       "ورشد",
-       "وبينزلوا البحر المتوسط"
-      ]
-     },
-     {
-      "line": "والوصف العلمي لشكلها إنها دلتا قوسية، يعني شكل قوس أو مثلث لما تتشاف من فوق.",
-      "headline": "دلتا قوسية",
-      "bullets": [
-       "قوس أو مثلث من فوق",
-       "زي ما قال الوصف العلمي"
-      ]
-     }
-    ],
-    "short_clips": [
-     "00",
-     "01",
-     "03",
-     "04"
-    ],
-    "source": {
-     "url": "https://en.wikipedia.org/wiki/Nile_Delta",
-     "read_at": "2026-12-07"
-    },
-    "footnote": "المصدر: Wikipedia, Nile Delta — read 2026-12-07",
-    "title": "ليه دلتا النيل شكلها مثلث؟",
-    "description": "دلتا النيل شكلها قريب من المثلث، قاعدتها على البحر المتوسط من إسكندرية لبورسعيد بطول ساحل حوالي 240 كيلو، وطولها من الشمال للجنوب حوالي 160 كيلو من عند القاهرة، والنيل بيقسم فيها لفرعين رئيسيين دمياط ورشيد. المصدر: Wikipedia, Nile Delta.",
-    "tags": [
-     "مصر",
-     "دلتا النيل",
-     "النيل",
-     "حقائق"
-    ]
-   },
-   "cards": null,
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "وضّح إن الترسيب والتراكم عبر آلاف السنين شكّلا الدلتا، مش مجرد انقسام النيل وحده."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "اشترط قول «شكله قريب من المثلث» لا مثلث هندسي دقيق، واذكر الفرعين والترسيب بدون أي رقم"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "Wikipedia Nile Delta",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-043",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "الأهرامات مبنية على صخر مش على رمل مستوي",
-   "hook": "قاعدة الهضبة صخر جيري، والبناء اتبنى عليها مش على أرض مستوية.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "وضّح إن الهضبة صخر جيري طبيعي، وإن تفاصيل تأسيس الهرم تختلف عن مجرد البناء فوق سطح صخري."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "اشترط قول «قاعدة صخرية جيرية» بدون تعميم أن كل الهضبة مستوية أو كل البناء على نفس الصخر، وبدون أي رقم"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "Wikipedia Giza plateau / Great Pyramid construction",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-044",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "النيل بيمشي من الجنوب للشمال، عكس معظم الأنهار",
-   "hook": "مصر حالة نادرة: النهر بيصب في الشمال، والميل هو اللي بيحدد الاتجاه.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "عبارة «عكس معظم الأنهار» تعميم مضلل؛ الأنهار بتجري حسب الانحدار مش حسب الجهات الجغرافية."
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "صحح الادعاء بأن جريان النيل من الجنوب للشمال «عكس معظم الأنهار» أو «حالة نادرة»؛ فالنيل يصب في البحر المتوسط شمالًا بسبب انحدار مجراه، وهو اتجاه شائع في أنهار كثيرة حول العالم وليس استثناءً نادراً لمصر."
-    },
-    "meta": {
-     "vote": "no",
-     "condition": "اشترط حذف ادعاء «عكس معظم الأنهار» لأنه غير دقيق، وقل فقط إن النيل يجري من الجنوب إلى الشمال لأن الأرض تميل شمالًا"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "Wikipedia Nile - course",
-   "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-045",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "ليه مش كل سنة فيه كسوف كلي؟",
-   "hook": "القمر بيعدّ فوق الشمس أو تحتها في العادة، والظل بيوصل الأرض في حالات قليلة.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "وضّح إن مدار القمر مائل بنحو 5 درجات عن مستوى مدار الأرض، وده سبب عدم حدوث الكسوف كل شهر."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "اشترط شرح ميل مدار القمر ببساطة بدون أي رقم للزوايا أو المسافات أو تكرار الكسوف"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "NASA eclipse pages",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-046",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "قناة السويس مش مجرد شق في الرمل",
-   "hook": "القناة بتوصل بحرين من غير ما ترفع السفينة، لأن البحرين في نفس المستوى تقريبًا.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "وضّح إن القناة ممر ملاحي عند مستوى سطح البحر تقريبًا، من غير أهوسة لرفع السفن وخفضها."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "اشترط قول «من غير أهوسة/رفع للسفن» و«المستوى متقارب تقريبًا» بدون أي رقم لفرق المنسوب أو الطول"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "Wikipedia Suez Canal",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-047",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "ليه الصحرا الشرقية جبال والغربية رمل؟",
-   "hook": "الاتنين صحرا، بس الجيولوجيا مختلفة: الشرقية صخر وجبال، والغربية بحار رمل.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "وضّح إن الصحراء الغربية مش كلها بحار رمل، والشرقية مش كلها جبال؛ دي فروق في طبيعة أجزاء واسعة من المنطقتين."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "اشترط عدم التعميم بأن كل الشرقية جبال وكل الغربية رمل، وقل «غالبًا» واذكر اختلاف الجيولوجيا بدون أي رقم"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "Wikipedia Eastern Desert / Western Desert",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-048",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "فيه جبل في مصر بيغطيه تلج؟",
-   "hook": "جبل كاترين أعلى قمة في مصر، وبيقع عليه تلج في الشتا.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "وضّح إن تساقط الثلوج على جبل كاترين موسمي ومتقطع، مش غطاء ثلجي دائم."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "قول «أحيانًا في الشتا بيتزلل عليه تلج» من غير ما تقول إنه متغطي على طول ولا أي رقم ارتفاع أو درجة حرارة"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "Wikipedia Jabal Katherina",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-049",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "ليه البحر المتوسط مدّه وجزره ضعيفين؟",
-   "hook": "البحر شبه مقفول، والمد بيحتاج مساحة مية مفتوحة عشان يبان.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "التفسير غير دقيق؛ المد والجزر بيتأثروا بشكل الأحواض وعمق المياه وشكل السواحل، مش بمجرد كون البحر شبه مغلق."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "قول «شبه مقفول وفتحته ضيّقة» من غير ما تقول إن فيهاش مد وجزر خالص ولا أي رقم لارتفاع المد"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "Wikipedia Mediterranean Sea - tides",
-   "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-050",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "ليه الأسكندرية كانت عاصمة مصر زمان؟",
-   "hook": "الأسكندرية اتأسست على البحر وبقت مركز التجارة، والقاهرة مجتش غير بعدها بقرون.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "وضّح إن الإسكندرية كانت عاصمة في العصر البطلمي، وإن القاهرة تأسست لاحقًا، مش إن مصر كلها كان لها مركز واحد دائم."
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "وضح أن الإسكندرية أصبحت عاصمة مصر في العصر البطلمي ثم الروماني والبيزنطي لكونها ميناءً بحرياً ومركزاً تجارياً وثقافياً، وأن القاهرة أُسست لاحقاً (في العصر الفاطمي عام 969م، بعد قرون من تأسيس الإسكندرية) مع الإشارة إلى وجود عواصم أخرى في مصر قبلها وبعدها دون أي أرقام أو تواريخ غير موثقة من مصدر معتمد."
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "بشرط ذكر أنها كانت عاصمة في العصر البطلمي والروماني، وليست عاصمة مصر كل تاريخها"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "Wikipedia Alexandria - history",
-   "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-051",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "مصر بتزرع القمح وبتستورد قمح كمان",
-   "hook": "الإنتاج المحلي مش بيغطي الاستهلاك، والفرق بيتجاب من بره.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "استخدم بيانات حديثة من USDA تؤكد الإنتاج والاستهلاك والاستيراد، وتجنب أرقامًا غير مؤرخة."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "بشرط ذكر أن الاستيراد لسد فجوة الاستهلاك وليس لعدم وجود إنتاج محلي"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "USDA FAS Egypt wheat reports",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-052",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "ليه النيل مبقاش يفيض بعد السد العالي؟",
-   "hook": "السد نظّم المية، فبقى الفيضان تحت السيطرة بدل ما يغرق الأرض.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "وضّح إن السد العالي نظّم الفيضان وخزّن المياه، لكنه ما ألغاش تدفق النيل أو كل الفيضانات المحتملة."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "بشرط ذكر أن السد العالي خزّن مياه الفيضان ونظّم التصريف، ولم يمنع الفيضان تمامًا كظاهرة طبيعية"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "Wikipedia Aswan High Dam",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-053",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "الواحات البحرية فيها حديد",
-   "hook": "جبال البحرية فيها خام حديد، وده من أقدم مناطق التعدين في مصر.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "أكّد وجود خام الحديد بمصدر جيولوجي موثوق، واحذف ادعاء أنها من أقدم مناطق التعدين دون دليل تاريخي."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "بشرط المصدر خام الحديد الموجود في الواحات البحرية"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "Wikipedia Bahariya Oasis",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-054",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "النيل بيصب في البحر المتوسط من فرعين",
-   "hook": "رشيد ودمياط، والباقي اتغيّر مساره على مر القرون.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "وضّح إن فرعي رشيد ودمياط هما المصبان الرئيسيان حاليًا، وإن فروعًا أخرى اندثرت تاريخيًا."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "بشرط المصدر الوضع الحالي، فرعا رشيد ودمياط"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "Wikipedia Nile Delta - branches",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-055",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "فيه غابة متحجرة في مصر؟",
-   "hook": "فيه مناطق فيها جذوع شجر متحجر من زمن كان فيها مطر.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "حدّد موقع الغابة المتحجرة، واشرح إن تحجّر الجذوع عملية جيولوجية قديمة، مش مجرد نتيجة سقوط المطر."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "بشرط المصدر الغابة المتحجرة في القاهرة الجديدة، جذوع متحجرة منش غابة حية"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "Wikipedia petrified forest Egypt / Cairo petrified forest",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-056",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "ليه رمل الصحرا بيصفرّ في الصورة ويبيضّ في التانية؟",
-   "hook": "الضوء وزاوية الشمس بيغيروا اللون اللي العين بتشوفه، مش الرمل نفسه.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
-   "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "وضّح إن الإضاءة وزاوية الشمس بتأثر على اللون الظاهر، مع عدم استبعاد اختلاف تركيب الرمل نفسه."
-    },
-    "gemini": {
-     "vote": "yes",
-     "condition": "-"
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "بشرط ذكر أن اختلاف إعدادات الكاميرا وتوازن اللون الأبيض يؤثر أيضًا بجانب الضوء وزاوية الشمس"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "general - no figure",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
-   "voted_at": "2026-12-07T21:36:00Z"
-  },
-  {
-   "id": "aw-057",
-   "day": null,
-   "channel": "awelmarra-eg",
-   "title": "فيه بحيرات مالحه في مصر غير البحر؟",
-   "hook": "بحيرة قارون وبحيرات السدس في الفيوم، وملوحتها أعلى من مية النيل.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "rejected",
-   "vote": {
-    "chatgpt": {
-     "vote": "no",
-     "condition": "اسم «بحيرات السدس» غير واضح؛ حدّد البحيرات المقصودة، واستخدم مصدرًا يؤكد ملوحتها قبل اعتماد الفكرة."
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "صحح الإشارة إلى «بحيرات السدس في الفيوم» (الأدق مراجعة الاسم والتسمية المحلية بدقة وتأكيد الملوحة المرتفعة لبحيرة قارون وبحيرات وادي النطرون أو البحيرات الملحية الموثقة في المصدر)، ولا تذكر أي أرقام ملوحة أو نسب غير مؤكدة من مصدر معتمد."
-    },
-    "meta": {
-     "vote": "yes",
-     "condition": "بشرط تصحيح اسم «بحيرات السدس» إلى بحيرة الريان أو بحيرات سيوة، لأن قارون وحدها هي المؤكدة في الفيوم"
-    },
-    "grok": "missing"
-   },
-   "source_hint": "Wikipedia Lake Qarun / Wadi El Natrun",
-   "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote.",
-   "voted_at": "2026-12-07T21:36:00Z"
+  ],
+  "upload_cap": {
+    "observed_at": "2026-12-07T19:00:00Z",
+    "uploads_today": 10,
+    "answer": "HTTP 400 uploadLimitExceeded - The user has exceeded the number of videos they may upload.",
+    "note": "YouTube's own per-channel daily upload cap, not our pipeline. The exact number is not published and moves with channel standing; verification raises it. Retry after the reset, do not hammer."
   }
- ],
- "upload_cap": {
-  "observed_at": "2026-12-07T19:00:00Z",
-  "uploads_today": 10,
-  "answer": "HTTP 400 uploadLimitExceeded - The user has exceeded the number of videos they may upload.",
-  "note": "YouTube's own per-channel daily upload cap, not our pipeline. The exact number is not published and moves with channel standing; verification raises it. Retry after the reset, do not hammer."
- }
 }

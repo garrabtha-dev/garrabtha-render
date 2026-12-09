@@ -372,6 +372,18 @@
    "shape": "test",
    "allowed": "private",
    "note": "production-line test video titled \"مسودة خاصة\"; went public 2026-12-07 17:41 Cairo as collateral of the deliberate 23-video flip that day, set private 2026-12-08 21:23 Cairo"
+  },
+  "4nevQ19RTog": {
+   "episode": "aw-042",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-09T14:04 UTC: scheduled with publishAt 2026-12-09T16:00:00Z"
+  },
+  "E6nzpssxre0": {
+   "episode": "aw-042",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-09T14:04 UTC: scheduled with publishAt 2026-12-09T16:00:00Z"
   }
  }
 }

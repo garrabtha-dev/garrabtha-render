@@ -88,9 +88,20 @@ jobs:
         run: python3 tools/validate_repo.py
 
       - name: Install ffmpeg
+        # The runner image usually ships ffmpeg already. On 2026-12-10 21:13Z the
+        # apt step failed with "Unable to locate package ffmpeg" on a runner that
+        # had it installed hours earlier, so the step now prefers whatever the
+        # image already has and only falls back to apt.
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
+          if command -v ffmpeg >/dev/null 2>&1; then
+            echo "ffmpeg already on the runner: $(command -v ffmpeg)"
+          else
+            sudo apt-get update || true
+            sudo apt-get install -y ffmpeg || true
+          fi
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            echo "::error::no ffmpeg on this runner and apt could not install it"; exit 1
+          fi
           ffmpeg -version | head -3
           ffmpeg -hide_banner -filters 2>/dev/null | grep -E " (ass|zoompan|subtitles) " || true
 

@@ -396,6 +396,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-10T11:15 UTC: scheduled with publishAt 2026-12-10T18:00:00Z"
+  },
+  "YLClbCz84R0": {
+   "episode": "ez-024",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T11:17 UTC: scheduled with publishAt 2026-12-10T14:00:00Z"
+  },
+  "cN0pB9YfREg": {
+   "episode": "ez-024",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T11:17 UTC: scheduled with publishAt 2026-12-10T14:00:00Z"
   }
  }
 }

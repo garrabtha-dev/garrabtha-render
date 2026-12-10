@@ -408,6 +408,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-10T11:17 UTC: scheduled with publishAt 2026-12-10T14:00:00Z"
+  },
+  "UWSgc0ncSV0": {
+   "episode": "aw-011",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T14:09 UTC: scheduled with publishAt 2026-12-10T16:00:00Z"
+  },
+  "Uzt3TCjXHX4": {
+   "episode": "aw-011",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T14:09 UTC: scheduled with publishAt 2026-12-10T16:00:00Z"
   }
  }
 }

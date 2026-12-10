@@ -24,6 +24,10 @@ OVERLAP = 0.55
 
 
 def norm(text):
+    # a queue topic's script is a block, not a string: flatten it instead of
+    # calling .lower() on a dict (the crash that took this gate down on 2026-12-10)
+    if isinstance(text, (dict, list)):
+        text = json.dumps(text, ensure_ascii=False)
     text = re.sub(r"[^\w\s]", " ", (text or "").lower())
     return [w for w in text.split() if w]
 

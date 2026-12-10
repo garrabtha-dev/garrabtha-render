@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-11T00:42:00+02:00",
+ "footer": "الأسعار يوم 11 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/powerbank.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "twob",
+  "03": "jumia"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "twob",
+   "img": "img/powerbank.jpg",
+   "store": "2B",
+   "price": 2379,
+   "was": 3359,
+   "host": "2b.com.eg",
+   "name": "20,000 مللي أمبير — 30 واط",
+   "url": "https://2b.com.eg/en/anker-power-bank-20000mah-30w-a1384h11-black.html",
+   "note": "الصفحة كاتبة إنه متوفر في المخزون، والسعر 2,379 بدل 3,359، والمنافذ USB-A وUSB-C."
+  },
+  {
+   "id": "jumia",
+   "img": "img/powerbank.jpg",
+   "store": "Jumia",
+   "price": 2389,
+   "was": 2930,
+   "host": "jumia.com.eg",
+   "name": "20,000 مللي أمبير — 30 واط",
+   "url": "https://www.jumia.com.eg/anker-power-bank-20000mah-30w-a1384h11-black-133555271.html",
+   "note": "الصفحة كاتبة إنه فاضل قطع قليلة، والسعر 2,389 بدل 2,930."
+  }
+ ]
+}

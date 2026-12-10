@@ -1,0 +1,72 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/arion_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/fresh_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس السعة، سعرين",
+    "bullets": [
+     "ميكروويفين",
+     "سعرين مختلفين"
+    ],
+    "image": "img/arion.jpg"
+   },
+   {
+    "headline": "أريون",
+    "bullets": [
+     "850 واط ميكروويف",
+     "شواية 1000 واط",
+     "10 مستويات قدرة"
+    ],
+    "image": "img/arion.jpg"
+   },
+   null,
+   {
+    "headline": "فريش",
+    "bullets": [
+     "850 واط ميكروويف",
+     "11 مستوى قدرة",
+     "مفيش ذكر لشواية"
+    ],
+    "image": "img/fresh.jpg"
+   },
+   null,
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "صفحتين جوميا",
+     "وقت بناء الفيديو"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "سعرين مختلفين",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام المتجرين لحظة القراءة، والأسعار بتتغير"
+ }
+}

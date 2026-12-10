@@ -1,0 +1,29 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "liters": 25,
+  "watts": 850,
+  "grill": 1000,
+  "levels_arion": 10,
+  "levels_fresh": 11,
+  "gap": {
+   "expr": "listing.arion.price - listing.fresh.price"
+  }
+ },
+ "lines": {
+  "00": "ميكروويفين، نفس السعة، وسعرين مختلفين.",
+  "01": "أريون، {fact.liters} لتر، وقدرة الميكروويف {fact.watts} واط، والشواية {fact.grill} واط، و{fact.levels_arion} مستويات قدرة.",
+  "02": "سعره على جوميا {listing.arion.price} جنيه.",
+  "03": "فريش، {fact.liters} لتر، وقدرة الميكروويف {fact.watts} واط، و{fact.levels_fresh} مستوى قدرة، والصفحة مكتوب فيها منيو طبخ أوتوماتيك، ومفيش أي ذكر لشواية.",
+  "04": "سعره {listing.fresh.price} جنيه، والفرق بين السعرين {fact.gap} جنيه، وده حسابي أنا من الرقمين.",
+  "05": "الأرقام من صفحتي المنتج على جوميا وقت بناء الفيديو، ومفيش هنا أي حكم على الأداء."
+ }
+}

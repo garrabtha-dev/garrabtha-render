@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-10T23:15:00+02:00",
+ "footer": "الأسعار يوم 10 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/arion.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "arion",
+  "04": "fresh"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "arion",
+   "img": "img/arion.jpg",
+   "store": "Jumia",
+   "price": 5499,
+   "was": 6099,
+   "host": "jumia.com.eg",
+   "name": "AR-MWD-25 S — 25 لتر",
+   "url": "https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html",
+   "note": "الصفحة كاتبة قدرة ميكروويف 850 واط، وشواية 1000 واط، و10 مستويات قدرة، و8 منيو أوتوماتيك."
+  },
+  {
+   "id": "fresh",
+   "img": "img/fresh.jpg",
+   "store": "Jumia",
+   "price": 5270,
+   "was": 5691.6,
+   "host": "jumia.com.eg",
+   "name": "FMW-25KC-BW — 25 لتر",
+   "url": "https://www.jumia.com.eg/fresh-microwave-oven-25l-black-fmw-25kc-bw-135406536.html",
+   "note": "الصفحة كاتبة قدرة ميكروويف 850 واط، و11 مستوى قدرة، ومنيو طبخ أوتوماتيك، ومفيش أي ذكر لشواية."
+  }
+ ]
+}

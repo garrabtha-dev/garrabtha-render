@@ -513,8 +513,8 @@
    "hook": "مقارنة بين ميكروويفين 25 لتر بالشواية من صفحتي منتج على جوميا: صفحة بائع واحدة مثبتة لكل واحد، والكلام كله على الأرقام المكتوبة على الصفحتين فقط (القدرة وسعة الشواية والبرامج)، بدون أي حكم على الأداء أو تجربة الطبخ.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-018",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html|https://www.jumia.com.eg/fresh-microwave-oven-25l-black-fmw-25kc-bw-135406536.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
@@ -532,7 +532,7 @@
     },
     "grok": "missing"
    },
-   "note": "approved 3/3 (grok missing), rewrite vote 2026-12-08 02:07 Cairo.",
+   "note": "approved 3/3 (grok missing), rewrite vote 2026-12-08 02:07 Cairo. Built 2026-12-10 23:15 Cairo from live browser reads: Arion AR-MWD-25 S 5,499 (was 6,099), 25 L, 850 W microwave, 1000 W grill, 10 power levels, 8 auto menus; Fresh FMW-25KC-BW 5,270 (was 5,691.60), 25 L, 850 W microwave, 11 power levels, auto menu, and the page says nothing about a grill (the video says exactly that, not that it has none). Gap 229 is arithmetic. Amazon state amazon_not_checked.",
    "voted_at": "2026-12-07T23:07:00Z",
    "condition_met": "pending build: the script must satisfy all three conditions verbatim"
   },

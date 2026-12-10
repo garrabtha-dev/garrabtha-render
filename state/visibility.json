@@ -420,6 +420,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-10T14:09 UTC: scheduled with publishAt 2026-12-10T16:00:00Z"
+  },
+  "cisIWIEUfIc": {
+   "episode": "ez-018",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T21:16 UTC: scheduled with publishAt 2026-12-11T14:00:00Z"
+  },
+  "oU-8GolFsYY": {
+   "episode": "ez-018",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T21:16 UTC: scheduled with publishAt 2026-12-11T14:00:00Z"
   }
  }
 }

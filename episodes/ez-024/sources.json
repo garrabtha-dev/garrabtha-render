@@ -1,0 +1,32 @@
+{
+ "card_source": {
+  "url": "https://www.jumia.com.eg/kenwood-hand-mixer-300-watts-white-hmp20-133731532.html",
+  "read_at": "2026-12-10",
+  "quote": "Kenwood Hand Mixer 300 Watts, White - HMP20"
+ },
+ "watts": {
+  "url": "https://www.jumia.com.eg/kenwood-hand-mixer-300-watts-white-hmp20-133731532.html",
+  "read_at": "2026-12-10",
+  "quote": "Power:300 Watts"
+ },
+ "speeds": {
+  "url": "https://www.jumia.com.eg/kenwood-hand-mixer-300-watts-white-hmp20-133731532.html",
+  "read_at": "2026-12-10",
+  "quote": "Speed Settings:5"
+ },
+ "gap": {
+  "url": "https://www.jumia.com.eg/mienta-hm13429a-hand-mixer-300w-28591855.html",
+  "read_at": "2026-12-10",
+  "quote": "Mienta HM13429A - Hand Mixer - 300W"
+ },
+ "price_kenwood": {
+  "url": "https://www.jumia.com.eg/kenwood-hand-mixer-300-watts-white-hmp20-133731532.html",
+  "read_at": "2026-12-10",
+  "quote": "1,639.00"
+ },
+ "price_mienta": {
+  "url": "https://www.jumia.com.eg/mienta-hm13429a-hand-mixer-300w-28591855.html",
+  "read_at": "2026-12-10",
+  "quote": "1,499.00"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/kenwood_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/mienta_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس القدرة، سعرين",
+    "bullets": [
+     "مضرّبتين يدويتين"
+    ],
+    "image": "img/kenwood.jpg"
+   },
+   {
+    "headline": "كينوود",
+    "bullets": [
+     "300 واط",
+     "5 سرعات + تربو",
+     "أدوات عجن"
+    ],
+    "image": "img/kenwood.jpg"
+   },
+   null,
+   {
+    "headline": "مينتا",
+    "bullets": [
+     "300 واط",
+     "5 سرعات + تربو",
+     "خافق استانلس"
+    ],
+    "image": "img/mienta.jpg"
+   },
+   null,
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "صفحتين جوميا",
+     "وقت بناء الفيديو"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "سعرين مختلفين",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام المتاجر لحظة القراءة، والأسعار بتتغير"
+ }
+}

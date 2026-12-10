@@ -1,0 +1,41 @@
+{
+ "read_at": "2026-12-10T13:25:00+02:00",
+ "footer": "الأسعار يوم 10 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/kenwood.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "kenwood",
+  "04": "mienta"
+ },
+ "line_cards": {},
+ "charts": {},
+ "no_amazon": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش عرض أمازون للموديل ده.",
+ "cards": [
+  {
+   "id": "kenwood",
+   "img": "img/kenwood.jpg",
+   "store": "Jumia",
+   "price": 1639,
+   "was": 1699,
+   "host": "jumia.com.eg",
+   "name": "HMP20 — 300 واط",
+   "url": "https://www.jumia.com.eg/kenwood-hand-mixer-300-watts-white-hmp20-133731532.html",
+   "note": "الصفحة كاتبة 300 واط، و5 سرعات، وزر تربو، وأدوات عجن."
+  },
+  {
+   "id": "mienta",
+   "img": "img/mienta.jpg",
+   "store": "Jumia",
+   "price": 1499,
+   "was": 1899,
+   "host": "jumia.com.eg",
+   "name": "HM13429A — 300 واط",
+   "url": "https://www.jumia.com.eg/mienta-hm13429a-hand-mixer-300w-28591855.html",
+   "note": "الصفحة كاتبة 300 واط، و5 سرعات وتربو، وخافق استانلس وخطافات عجن، وزرار فك."
+  }
+ ]
+}

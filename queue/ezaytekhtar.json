@@ -694,14 +694,14 @@
    "channel": "ezaytekhtar",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-024",
+   "status": "ready_to_upload",
    "source_hint": "أسعار المتطلبات من صفحة المنتج نفسها وقت البناء",
    "id": "ez-024",
    "title": "مضرّبة يدوية 300 واط: كينوود ولا مينتا؟",
    "hook": "مقارنة بين مضرّبتين يدويتين 300 واط من صفحتي منتج على جوميا: صفحة بائع واحدة مثبتة لكل واحدة، والمقارنة في القدرة وعدد السرعات ووظيفة التوربو والملحقات والضمان المكتوبة على الصفحتين فقط، وبدون أي حكم على الأداء أو القوة الفعلية.",
    "check_urls": "https://www.jumia.com.eg/kenwood-hand-mixer-300-watts-white-hmp20-133731532.html|https://www.jumia.com.eg/mienta-hm13429a-hand-mixer-300w-28591855.html",
-   "note": "approved 3/3 (grok missing) 2026-12-08 06:34 Cairo. Both jumia pages fetched live 06:29: Kenwood HMP20 EGP 1,639 (300 W, 5 speeds, warranty 'No Warranty'); Mienta HM13429A EGP 1,499 at fetch but Gemini read 1,699 on the page, and Meta saw other Kenwood prices (1,495 / 1,379). Price must be re-read at build; if it moved, use the page value or drop the number.",
+   "note": "approved 3/3 (grok missing) 2026-12-08 06:34 Cairo. Both jumia pages fetched live 06:29: Kenwood HMP20 EGP 1,639 (300 W, 5 speeds, warranty 'No Warranty'); Mienta HM13429A EGP 1,499 at fetch but Gemini read 1,699 on the page, and Meta saw other Kenwood prices (1,495 / 1,379). Price must be re-read at build; if it moved, use the page value or drop the number. Built 2026-12-10 13:25 Cairo from live browser reads (Cairo session): Kenwood HMP20 1,639 (was 1,699), 300 W, 5 speeds + turbo, dough hooks; Mienta HM13429A 1,499 (was 1,899), 300 W, 5 speeds + turbo, stainless whisk + dough hooks + eject button. Gap 140 is arithmetic. Neither page states a warranty, so the video says nothing about warranty. Amazon.eg could not be read (unavailable in the browser), so no Amazon card and every description says مفيش عرض أمازون للموديل ده. Gates passed locally: expand_lines, check_sources, check_prices, check_cards, check_facts, gen_script --check, validate_repo.",
    "vote": {
     "chatgpt": {
      "vote": "yes",

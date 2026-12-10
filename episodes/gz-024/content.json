@@ -1,0 +1,70 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/jumia_{shape}.png",
+   "cards/noon_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس الغلاية، سعرين",
+    "bullets": [
+     "نفس الموديل",
+     "متجرين"
+    ],
+    "image": "img/kettle.jpg"
+   },
+   {
+    "headline": "غلاية فيليبس",
+    "bullets": [
+     "2200 واط",
+     "مؤشر مستوى المية"
+    ],
+    "image": "img/kettle.jpg"
+   },
+   null,
+   null,
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "560 جنيه",
+     "حسابي من السعرين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "صفحتين المتجرين",
+     "وقت بناء الفيديو"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "جنيه زيادة",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام المتاجر لحظة القراءة، والأسعار بتتغير"
+ }
+}

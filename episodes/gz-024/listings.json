@@ -1,0 +1,41 @@
+{
+ "read_at": "2026-12-10T13:20:00+02:00",
+ "footer": "الأسعار يوم 10 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/kettle.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "jumia",
+  "03": "noon"
+ },
+ "line_cards": {},
+ "charts": {},
+ "no_amazon": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش عرض أمازون للموديل ده.",
+ "cards": [
+  {
+   "id": "jumia",
+   "img": "img/kettle.jpg",
+   "store": "Jumia",
+   "price": 2459,
+   "was": 3199,
+   "host": "jumia.com.eg",
+   "name": "HD9318/20 — 2200 واط",
+   "url": "https://www.jumia.com.eg/philips-hd931820-electric-kettle-series-3000-1.7l-capacity-2200w-black-135243651.html",
+   "note": "الصفحة كاتبة 25% خصم، وفاضل قطعتين، والبائع IQ-STORE."
+  },
+  {
+   "id": "noon",
+   "img": "img/kettle.jpg",
+   "store": "Noon",
+   "price": 1899,
+   "was": 1998.96,
+   "host": "noon.com",
+   "name": "HD9318/20 — 2200 واط",
+   "url": "https://www.noon.com/egypt-ar/electric-kettle-2200w-1-7-l-water-level-indicator-black-plastic-hd9318-20-1-7-l-2200-w-hd9318-20-black/N70368791V/p/",
+   "note": "خصم 5%، وفاضل واحدة في المخزون، والتوصيل 11-12 ديسمبر."
+  }
+ ]
+}

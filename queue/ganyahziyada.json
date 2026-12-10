@@ -692,11 +692,11 @@
    "hook": "نفس الغلاية ونفس رقم الموديل HD9318/20 على متجرين، وكل رقم في الفيديو من صفحة المتجر نفسها وقت البناء، ومفيش أي كلام عن الأداء.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/gz-024",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/philips-hd931820-electric-kettle-series-3000-1.7l-capacity-2200w-black-135243651.html|https://www.noon.com/egypt-ar/electric-kettle-2200w-1-7-l-water-level-indicator-black-plastic-hd9318-20-1-7-l-2200-w-hd9318-20-black/N70368791V/p/",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
-   "note": "added 2026-12-08 18:33 Cairo, not yet voted. Both pages opened in a real browser and both publish the model code HD9318/20: Jumia 2,459 (was 3,199); Noon Egypt 1,875.25 (was 1,998.96, +20 delivery). The 583.75 gap is arithmetic, not a published number. Jumia and Noon are the two stores because the voters can open both; 2B is blocked to them. Voted 2026-12-08 18:45 Cairo: 3/3 yes (chatgpt, gemini, meta; grok missing). Meta's own read at vote time was Jumia 2,459 (was 3,199) and Noon 1,899 (was 1,998.96), so the Noon number moves between reads: the build must read it again, never reuse the vote-time number.",
+   "note": "added 2026-12-08 18:33 Cairo, not yet voted. Both pages opened in a real browser and both publish the model code HD9318/20: Jumia 2,459 (was 3,199); Noon Egypt 1,875.25 (was 1,998.96, +20 delivery). The 583.75 gap is arithmetic, not a published number. Jumia and Noon are the two stores because the voters can open both; 2B is blocked to them. Voted 2026-12-08 18:45 Cairo: 3/3 yes (chatgpt, gemini, meta; grok missing). Meta's own read at vote time was Jumia 2,459 (was 3,199) and Noon 1,899 (was 1,998.96), so the Noon number moves between reads: the build must read it again, never reuse the vote-time number. Built 2026-12-10 13:20 Cairo from live browser reads (Cairo session): Jumia 2,459 (was 3,199, 25% off, 2 units left, seller IQ-STORE) and Noon Egypt 1,899 (was 1,998.96, 5% off, 1 unit left, delivery 11-12 Dec). Gap 560 is arithmetic. Amazon.eg could not be read (unavailable in the browser), so the package carries no Amazon card and every description says مفيش عرض أمازون للموديل ده. Gates passed locally: expand_lines, check_sources, check_prices, check_cards, check_facts, gen_script --check, validate_repo.",
    "voted_at": "2026-12-08T16:45:00Z",
    "vote": {
     "chatgpt": {

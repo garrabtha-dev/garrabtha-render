@@ -68,7 +68,15 @@ def main():
     # carries the amazon.eg offer for the same model, with the affiliate tag on
     # its link, or it declares why there is none and the description says so.
     AMAZON_TAG = "tag=1234560c6b-21"
+    # Two different states, and the description has to match the one the package
+    # actually is (main, 2026-12-10: a package may not say there is no Amazon offer
+    # when Amazon was simply never read):
+    #   listing_unavailable - the amazon.eg page was read and it showed the model
+    #                         unavailable, so the description may say so
+    #   amazon_not_checked  - amazon.eg could not be read at all, so the description
+    #                         may only say the offer was not checked
     AMAZON_ABSENT = "مفيش عرض أمازون للموديل ده"
+    AMAZON_NOT_CHECKED = "معرفناش نتحقق من عرض أمازون للموديل ده"
     amazon = [c for c in cards if "amazon.eg" in (c.get("host") or "")]
     if amazon:
         for c in amazon:
@@ -76,18 +84,42 @@ def main():
                 fail("amazon card %s has no affiliate tag (%s) on its link"
                      % (c.get("id") or "?", AMAZON_TAG))
     else:
-        reason = (data.get("no_amazon") or "").strip()
-        if not reason:
-            fail("no amazon.eg card and no no_amazon reason: amazon.eg is a "
-                 "required store for every episode")
+        declared = data.get("amazon") or {}
+        mode = (declared.get("state") or "").strip()
+        if not mode:
+            # legacy packages carry no_amazon instead; that was only ever written
+            # for a page that had been read, so it means listing_unavailable
+            mode = "listing_unavailable" if (data.get("no_amazon") or "").strip() else ""
+        if mode not in ("listing_unavailable", "amazon_not_checked"):
+            fail("no amazon.eg card and no amazon state: set listings.json "
+                 "\"amazon\": {\"state\": \"listing_unavailable\" | \"amazon_not_checked\"}")
+        if mode == "listing_unavailable":
+            if not ((declared.get("reason") or data.get("no_amazon") or "").strip()):
+                fail("amazon state listing_unavailable needs a reason")
+            for field in ("url", "read_at", "quote"):
+                if declared and not (declared.get(field) or "").strip():
+                    fail("amazon state listing_unavailable needs %r: the page that was "
+                         "read has to be named" % field)
         yt = pkg / "youtube.json"
         if not yt.exists():
-            fail("no youtube.json, so the description cannot say there is no Amazon offer")
+            fail("no youtube.json, so the description cannot state the Amazon position")
         meta = json.loads(yt.read_text(encoding="utf-8"))
         descs = [v.get("description") or "" for v in meta.values() if isinstance(v, dict)]
-        if not any(AMAZON_ABSENT in d for d in descs):
-            fail("no amazon.eg card and no description saying so: every description "
-                 "must carry %r" % AMAZON_ABSENT)
+        if mode == "listing_unavailable":
+            if not any(AMAZON_ABSENT in d for d in descs):
+                fail("amazon state listing_unavailable but no description says so: every "
+                     "description must carry %r" % AMAZON_ABSENT)
+            if any(AMAZON_NOT_CHECKED in d for d in descs):
+                fail("a description says the Amazon offer was not checked while the package "
+                     "says the page was read: pick one state")
+        else:
+            if not any(AMAZON_NOT_CHECKED in d for d in descs):
+                fail("amazon state amazon_not_checked but no description says so: every "
+                     "description must carry %r" % AMAZON_NOT_CHECKED)
+            if any(AMAZON_ABSENT in d for d in descs):
+                fail("a description says there is no Amazon offer (%r) while the package "
+                     "says Amazon was never read: that is a claim the build cannot make"
+                     % AMAZON_ABSENT)
 
     for name, chart in (data.get("charts") or {}).items():
         if not isinstance(chart, dict):

@@ -384,6 +384,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-09T14:04 UTC: scheduled with publishAt 2026-12-09T16:00:00Z"
+  },
+  "vgj-7TF-ftw": {
+   "episode": "gz-024",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T11:15 UTC: scheduled with publishAt 2026-12-10T18:00:00Z"
+  },
+  "x5GE8vJtCWU": {
+   "episode": "gz-024",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T11:15 UTC: scheduled with publishAt 2026-12-10T18:00:00Z"
   }
  }
 }

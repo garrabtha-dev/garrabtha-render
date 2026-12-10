@@ -432,6 +432,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-10T21:16 UTC: scheduled with publishAt 2026-12-11T14:00:00Z"
+  },
+  "lV1kt_Lgme4": {
+   "episode": "gz-002",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T22:46 UTC: scheduled with publishAt 2026-12-11T18:00:00Z"
+  },
+  "fscLBaTDQFQ": {
+   "episode": "gz-002",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T22:46 UTC: scheduled with publishAt 2026-12-11T18:00:00Z"
   }
  }
 }

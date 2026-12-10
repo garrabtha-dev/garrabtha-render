@@ -455,8 +455,24 @@ jobs:
           git config user.name "garrabtha-dev"
           git config user.email "garrabtha@gmail.com"
           git commit -m "state: stage $SLUG for its booked slot"
-          git pull --rebase --autostash origin main
-          git push
+          # Two uploads can finish in the same minute and both push state. The rebase
+          # then conflicts on state/visibility.json, which is a map of independent
+          # ids: the fix is to drop our commit, take the fresh base and stage again
+          # on top of it. Without this the upload succeeded and the slot had nothing
+          # to flip (ez-024 and gz-024, 2026-12-10).
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin main; then
+              if git push; then echo "state pushed on attempt $attempt"; exit 0; fi
+            else
+              git rebase --abort || true
+              git reset --hard origin/main
+              python3 tools/stage_state.py --episode "$SLUG" --ids-file /tmp/staged_ids.txt --slot "$slot"
+              git add state calendar.json
+              git diff --cached --quiet -- state calendar.json || git commit -m "state: stage $SLUG for its booked slot"
+            fi
+            sleep 5
+          done
+          echo "::error::could not record the ids for $SLUG after 3 attempts"; exit 1
 
       - name: Post the first comment
         # Non-fatal on purpose: the upload has already succeeded by this point, and a

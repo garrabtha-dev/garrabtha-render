@@ -444,6 +444,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-10T22:46 UTC: scheduled with publishAt 2026-12-11T18:00:00Z"
+  },
+  "0lOF9ewiO3M": {
+   "episode": "aw-017",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-11T14:31 UTC: scheduled with publishAt 2026-12-11T16:00:00Z"
+  },
+  "w3rQQKM8yL0": {
+   "episode": "aw-017",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-11T14:31 UTC: scheduled with publishAt 2026-12-11T16:00:00Z"
   }
  }
 }

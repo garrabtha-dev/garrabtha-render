@@ -1,0 +1,511 @@
+{
+ "channels": {
+  "awelmarra-eg": [
+   {
+    "id": "0lOF9ewiO3M",
+    "title": "ليه بيقولوا إن الإسكندرية بتبني على مدينة تانية؟",
+    "published_at": "2026-12-11T16:00:36Z",
+    "privacy": "public"
+   },
+   {
+    "id": "w3rQQKM8yL0",
+    "title": "راكوتيس: المدينة اللي الإسكندرية اتبنت فوقها",
+    "published_at": "2026-12-11T16:00:33Z",
+    "privacy": "public"
+   },
+   {
+    "id": "Uzt3TCjXHX4",
+    "title": "ليه النيل بيفيض في سبتمبر؟ الحكاية بتبدأ في إثيوبيا",
+    "published_at": "2026-12-10T16:00:12Z",
+    "privacy": "public"
+   },
+   {
+    "id": "UWSgc0ncSV0",
+    "title": "ليه النيل بيفيض في سبتمبر مش في يوليو؟",
+    "published_at": "2026-12-10T16:00:00Z",
+    "privacy": "public"
+   },
+   {
+    "id": "4nevQ19RTog",
+    "title": "ليه دلتا النيل شكلها مثلث؟",
+    "published_at": "2026-12-09T16:00:16Z",
+    "privacy": "public"
+   },
+   {
+    "id": "E6nzpssxre0",
+    "title": "ليه دلتا النيل شكلها مثلث؟",
+    "published_at": "2026-12-09T16:00:08Z",
+    "privacy": "public"
+   },
+   {
+    "id": "EseNXJ_PKhU",
+    "title": "فيه عيون مية حلوة في وسط الصحرا الغربية",
+    "published_at": "2026-12-07T18:21:13Z",
+    "privacy": "public"
+   },
+   {
+    "id": "KcWmqKH4ndQ",
+    "title": "ليه القمح بيتزرع في الشتاء في مصر؟",
+    "published_at": "2026-12-07T18:21:09Z",
+    "privacy": "public"
+   },
+   {
+    "id": "xSVWoFPYLSw",
+    "title": "ليه لون رمل الصحرا الغربية بيختلف عن الشرقية؟",
+    "published_at": "2026-12-07T17:46:19Z",
+    "privacy": "public"
+   },
+   {
+    "id": "timW27tckr8",
+    "title": "أعمق نقطة في البحر الأحمر كام متر؟",
+    "published_at": "2026-12-07T17:46:17Z",
+    "privacy": "public"
+   },
+   {
+    "id": "4qKNJXFo5wQ",
+    "title": "إيه الفرق بين البحر الأحمر والبحر المتوسط في الملوحة؟",
+    "published_at": "2026-12-07T17:26:54Z",
+    "privacy": "public"
+   },
+   {
+    "id": "FKvS85_MFe4",
+    "title": "القطن المصري اسمه في السوق العالمية إيه؟",
+    "published_at": "2026-12-07T17:19:48Z",
+    "privacy": "public"
+   },
+   {
+    "id": "TfuTI4nfxDo",
+    "title": "فيه غابات تحت البحر المتوسط",
+    "published_at": "2026-12-07T17:17:42Z",
+    "privacy": "public"
+   },
+   {
+    "id": "2gkRKT1p1XM",
+    "title": "الأهرامات في مصر مش تلاتة بس",
+    "published_at": "2026-12-07T17:06:54Z",
+    "privacy": "public"
+   },
+   {
+    "id": "4g9Lu3i2hBc",
+    "title": "الأهرامات كانت مغطية بالحجر الأبيض",
+    "published_at": "2026-12-07T17:02:02Z",
+    "privacy": "public"
+   },
+   {
+    "id": "A-zQO3l7MnQ",
+    "title": "الكورال في البحر الأحمر كائن حي مش حجر",
+    "published_at": "2026-12-07T16:48:40Z",
+    "privacy": "public"
+   }
+  ],
+  "ezaytekhtar": [
+   {
+    "id": "3NrhoyNP4Gk",
+    "title": "R50i ولا R50i NC: تدفع 444 زيادة ليه؟",
+    "published_at": "2026-12-11T17:07:46Z",
+    "privacy": "private"
+   },
+   {
+    "id": "HYIhQ6bEL-s",
+    "title": "أنكر R50i ولا R50i NC: نفس الاسم، موديلين وسعرين",
+    "published_at": "2026-12-11T17:07:40Z",
+    "privacy": "private"
+   },
+   {
+    "id": "cisIWIEUfIc",
+    "title": "ميكروويف 25 لتر: أريون بـ5,499 ولا فريش بـ5,270؟",
+    "published_at": "2026-12-11T14:00:36Z",
+    "privacy": "public"
+   },
+   {
+    "id": "oU-8GolFsYY",
+    "title": "ميكروويف 25 لتر: الفرق 229 جنيه",
+    "published_at": "2026-12-11T14:00:35Z",
+    "privacy": "public"
+   },
+   {
+    "id": "cN0pB9YfREg",
+    "title": "مضرّبة 300 واط: كينوود ولا مينتا؟",
+    "published_at": "2026-12-10T14:00:34Z",
+    "privacy": "public"
+   },
+   {
+    "id": "YLClbCz84R0",
+    "title": "مضرّبة كينوود HMP20 ولا مينتا HM13429A: 1,639 ولا 1,499؟",
+    "published_at": "2026-12-10T14:00:07Z",
+    "privacy": "public"
+   },
+   {
+    "id": "g2g0FBnofOY",
+    "title": "توستر 900 واط: براون ولا RAF؟",
+    "published_at": "2026-12-08T17:19:45Z",
+    "privacy": "private"
+   },
+   {
+    "id": "xfSbEc91yMs",
+    "title": "12 s1 price 9x16 080f01d3",
+    "published_at": "2026-12-08T17:19:34Z",
+    "privacy": "private"
+   },
+   {
+    "id": "6T2OiyHlfI8",
+    "title": "1 s2short",
+    "published_at": "2026-12-08T17:19:27Z",
+    "privacy": "private"
+   },
+   {
+    "id": "E7Lmlsi0lhg",
+    "title": "توستر 900 واط: براون بـ3,150 ولا RAF بـ1,210؟",
+    "published_at": "2026-12-08T14:00:12Z",
+    "privacy": "public"
+   },
+   {
+    "id": "7J03c1YceyE",
+    "title": "توستر 900 واط: براون ولا RAF؟",
+    "published_at": "2026-12-08T14:00:01Z",
+    "privacy": "public"
+   },
+   {
+    "id": "w5EpbWXvPLY",
+    "title": "اختبار خط الإنتاج - مسودة خاصة",
+    "published_at": "2026-12-07T15:41:59Z",
+    "privacy": "private"
+   },
+   {
+    "id": "hYz0wl8Orvo",
+    "title": "فرق 1,469 جنيه على نفس الغلاية، في نفس اليوم",
+    "published_at": "2026-12-07T15:41:50Z",
+    "privacy": "public"
+   },
+   {
+    "id": "qfHBINUC_-8",
+    "title": "نفس الغلاية بـ1,530 وبـ2,999 في نفس اليوم",
+    "published_at": "2026-12-07T15:41:40Z",
+    "privacy": "public"
+   },
+   {
+    "id": "w7pcmkIQ26Y",
+    "title": "غلاية فيليبس HD9314/91: نفس الموديل من 1,530 لـ2,999 جنيه",
+    "published_at": "2026-12-07T15:41:18Z",
+    "privacy": "public"
+   },
+   {
+    "id": "JaQ6EAxlBNE",
+    "title": "نفس الغلاية بـ1,530 وبـ2,999 في نفس اليوم",
+    "published_at": "2026-12-07T14:16:47Z",
+    "privacy": "public"
+   },
+   {
+    "id": "hs41Ry8e5Hs",
+    "title": "فرق 1,469 جنيه على نفس الغلاية، في نفس اليوم",
+    "published_at": "2026-12-07T14:16:46Z",
+    "privacy": "public"
+   },
+   {
+    "id": "QkCmbUIM8gc",
+    "title": "غلاية فيليبس HD9314/91: نفس الموديل من 1,530 لـ2,999 جنيه",
+    "published_at": "2026-12-07T14:15:25Z",
+    "privacy": "public"
+   },
+   {
+    "id": "8wUwSzAc52k",
+    "title": "adidas Galaxy 7 #Shorts",
+    "published_at": "2026-12-07T03:10:30Z",
+    "privacy": "public"
+   },
+   {
+    "id": "SWdNxr5W3Xs",
+    "title": "adidas Galaxy 7 | مراجعة مواصفات - مش تجربة عملية",
+    "published_at": "2026-12-07T03:10:29Z",
+    "privacy": "public"
+   },
+   {
+    "id": "yfygkXLZRBE",
+    "title": "Soundcore R50i NC ضد Soundcore R60i NC #Shorts",
+    "published_at": "2026-12-07T03:10:28Z",
+    "privacy": "public"
+   },
+   {
+    "id": "zKgf51WRNXE",
+    "title": "Soundcore R50i NC ضد Soundcore R60i NC | مراجعة مواصفات - مش تجربة عملية",
+    "published_at": "2026-12-07T03:10:27Z",
+    "privacy": "public"
+   },
+   {
+    "id": "rvyLUEK1Uhs",
+    "title": "oraimo Watch 5 Lite ضد Watch 6 Lite #Shorts",
+    "published_at": "2026-12-07T03:10:25Z",
+    "privacy": "public"
+   },
+   {
+    "id": "p4ztX9UslqA",
+    "title": "oraimo Watch 5 Lite ضد Watch 6 Lite | مراجعة مواصفات - مش تجربة عملية",
+    "published_at": "2026-12-07T03:10:24Z",
+    "privacy": "public"
+   },
+   {
+    "id": "JFclDeQ7hd4",
+    "title": "Redmi Buds 8 Active ضد Redmi Buds 6 Play #Shorts",
+    "published_at": "2026-12-07T03:10:22Z",
+    "privacy": "public"
+   },
+   {
+    "id": "ksvwZQbnUf0",
+    "title": "Redmi Buds 8 Active ضد Redmi Buds 6 Play | مراجعة مواصفات - مش تجربة عملية",
+    "published_at": "2026-12-07T03:10:20Z",
+    "privacy": "public"
+   },
+   {
+    "id": "1gJ4UsvJYZo",
+    "title": "Anker Zolo 70W ضد Anker Zolo 1C #Shorts",
+    "published_at": "2026-12-07T03:10:19Z",
+    "privacy": "public"
+   },
+   {
+    "id": "bMkvkLErKQs",
+    "title": "Anker Zolo 70W ضد Anker Zolo 1C | مراجعة مواصفات - مش تجربة عملية",
+    "published_at": "2026-12-07T03:10:18Z",
+    "privacy": "public"
+   },
+   {
+    "id": "nibaMMiCxdQ",
+    "title": "JBL GO 4 ضد Soundcore Select 4 Go #Shorts",
+    "published_at": "2026-12-07T03:10:18Z",
+    "privacy": "public"
+   },
+   {
+    "id": "o_G6B1aZ0so",
+    "title": "JBL GO 4 ضد Soundcore Select 4 Go | مراجعة مواصفات - مش تجربة عملية",
+    "published_at": "2026-12-07T03:10:15Z",
+    "privacy": "public"
+   },
+   {
+    "id": "lNeSJyW4j9w",
+    "title": "Xiaomi Smart Scale S200 ضد Body Composition Scale S400 #Shorts",
+    "published_at": "2026-12-07T03:10:14Z",
+    "privacy": "public"
+   },
+   {
+    "id": "ANH1Dl0ZagM",
+    "title": "Xiaomi Smart Scale S200 ضد Body Composition Scale S400 | مراجعة مواصفات - مش تجربة عملية",
+    "published_at": "2026-12-07T03:10:13Z",
+    "privacy": "public"
+   },
+   {
+    "id": "UhLiJTgobsk",
+    "title": "Anker Zolo 20K 45W ضد UGREEN Nexode 20K 100W #Shorts",
+    "published_at": "2026-12-07T03:10:11Z",
+    "privacy": "public"
+   },
+   {
+    "id": "ghma10qHmCU",
+    "title": "Anker Zolo 20K 45W ضد UGREEN Nexode 20K 100W | مراجعة مواصفات - مش تجربة عملية",
+    "published_at": "2026-12-07T03:10:10Z",
+    "privacy": "public"
+   },
+   {
+    "id": "X6QFKHpKzP0",
+    "title": "قلاية بلاك أند ديكر: من 5,403 لـ8,599 جنيه، والضمان كلامين",
+    "published_at": "2026-12-06T20:14:07Z",
+    "privacy": "public"
+   },
+   {
+    "id": "onu56cZy_4g",
+    "title": "فرق 3,196 جنيه على نفس القلاية، في نفس اليوم",
+    "published_at": "2026-12-06T20:14:05Z",
+    "privacy": "private"
+   },
+   {
+    "id": "4-ShC8HvV_I",
+    "title": "قلاية بلاك أند ديكر 8 لتر: نفس الموديل من 5,403 لـ8,599 جنيه",
+    "published_at": "2026-12-06T20:14:03Z",
+    "privacy": "private"
+   },
+   {
+    "id": "L9tfk_m8wS4",
+    "title": "فرق 3,196 جنيه على نفس القلاية، في نفس اليوم",
+    "published_at": "2026-12-06T20:14:00Z",
+    "privacy": "public"
+   },
+   {
+    "id": "pcSwW_uI10s",
+    "title": "قلاية بلاك أند ديكر 8 لتر: نفس الموديل من 5,403 لـ8,599 جنيه",
+    "published_at": "2026-12-06T20:13:58Z",
+    "privacy": "public"
+   },
+   {
+    "id": "GpooXzOETh4",
+    "title": "أرخص عرض مش كاتب رقم الموديل",
+    "published_at": "2026-12-06T20:12:09Z",
+    "privacy": "public"
+   },
+   {
+    "id": "AJTiXDM3xAs",
+    "title": "فرق 478 جنيه على نفس السماعة، في نفس اليوم",
+    "published_at": "2026-12-06T20:12:07Z",
+    "privacy": "public"
+   },
+   {
+    "id": "DeeRECu4B_w",
+    "title": "أنكر ساوندكور R50i: نفس الموديل من 777 لـ1,255 جنيه",
+    "published_at": "2026-12-06T20:12:05Z",
+    "privacy": "public"
+   },
+   {
+    "id": "IdL4eW9Llwg",
+    "title": "قلاية بلاك أند ديكر: من 5,403 لـ8,599 جنيه، والضمان كلامين",
+    "published_at": "2026-12-06T14:49:20Z",
+    "privacy": "public"
+   },
+   {
+    "id": "dCO29ZBVNVs",
+    "title": "قلاية بلاك أند ديكر 8 لتر: نفس الموديل من 5,403 لـ8,599 جنيه",
+    "published_at": "2026-12-06T14:43:40Z",
+    "privacy": "public"
+   },
+   {
+    "id": "WcEoTJwAAtk",
+    "title": "فرق 1,075 جنيه على نفس الباور بانك، في نفس اليوم",
+    "published_at": "2026-12-06T05:44:51Z",
+    "privacy": "public"
+   },
+   {
+    "id": "9tOqxtTE6aU",
+    "title": "أنكر 20,000 مللي أمبير: نفس الجهاز بـ2,200 وبـ3,275 في نفس اليوم",
+    "published_at": "2026-12-06T05:44:29Z",
+    "privacy": "public"
+   },
+   {
+    "id": "n0KorGJ-Z4I",
+    "title": "أكتر شكوى على Tapo C200: تنبيهات حركة بالليل والبينا فاضي",
+    "published_at": "2026-12-06T04:05:14Z",
+    "privacy": "public"
+   },
+   {
+    "id": "6hKoh9DFxT4",
+    "title": "Tapo C200 بـ1,048 جنيه: المواصفات الكاملة وأرخص وأغلى سعر",
+    "published_at": "2026-12-06T02:50:35Z",
+    "privacy": "public"
+   },
+   {
+    "id": "koTtbn5zNTY",
+    "title": "نفس الكاميرا، تلات أسعار: Tapo C200 من 1,048 لـ1,343 جنيه",
+    "published_at": "2026-12-06T02:50:04Z",
+    "privacy": "public"
+   },
+   {
+    "id": "VixXMgdU45A",
+    "title": "Anker Zolo A110E ضد Oraimo PowerNova L21 | مراجعة مواصفات باور بانك",
+    "published_at": "2026-12-05T18:00:07Z",
+    "privacy": "public"
+   },
+   {
+    "id": "VixXMgdU45A",
+    "title": "Anker Zolo A110E ضد Oraimo PowerNova L21 | مراجعة مواصفات باور بانك",
+    "published_at": "2026-12-05T18:00:07Z",
+    "privacy": "public"
+   }
+  ],
+  "ganyahziyada": [
+   {
+    "id": "lV1kt_Lgme4",
+    "title": "نفس باور بانك أنكر 20,000 مللي أمبير 30 واط: 2,379 في 2B و2,389 على جوميا",
+    "published_at": "2026-12-11T18:00:36Z",
+    "privacy": "public"
+   },
+   {
+    "id": "fscLBaTDQFQ",
+    "title": "نفس الباور بانك: 2,379 ولا 2,389؟",
+    "published_at": "2026-12-11T18:00:01Z",
+    "privacy": "public"
+   },
+   {
+    "id": "vgj-7TF-ftw",
+    "title": "نفس غلاية فيليبس HD9318/20: 2,459 على جوميا و1,899 على نون",
+    "published_at": "2026-12-10T18:00:17Z",
+    "privacy": "public"
+   },
+   {
+    "id": "x5GE8vJtCWU",
+    "title": "نفس الغلاية: 2,459 ولا 1,899؟",
+    "published_at": "2026-12-10T18:00:02Z",
+    "privacy": "public"
+   },
+   {
+    "id": "TDe4y_AEaYY",
+    "title": "نفس مكواة تيفال: 1,699 ولا 1,759؟",
+    "published_at": "2026-12-08T18:00:16Z",
+    "privacy": "public"
+   },
+   {
+    "id": "y63YOdDxg-w",
+    "title": "نفس مكواة تيفال FV2831E2: 1,699 في 2B و1,759 على جوميا",
+    "published_at": "2026-12-08T18:00:01Z",
+    "privacy": "public"
+   },
+   {
+    "id": "T7Xwo1vppic",
+    "title": "فيري 620 مل: سعر الـ100 مل من 15 لـ28 جنيه",
+    "published_at": "2026-12-07T18:00:38Z",
+    "privacy": "public"
+   },
+   {
+    "id": "XyHAa4i8rcs",
+    "title": "نفس العبوة بـ92.96 وبـ175 جنيه",
+    "published_at": "2026-12-07T18:00:04Z",
+    "privacy": "public"
+   },
+   {
+    "id": "QweniYLI8H0",
+    "title": "نفس العبوة: 15 جنيه لكل 100 مل و28 في متجر تاني",
+    "published_at": "2026-12-07T18:00:00Z",
+    "privacy": "public"
+   },
+   {
+    "id": "qhrz41ugBb4",
+    "title": "نفس العبوة بـ92.96 وبـ175 جنيه",
+    "published_at": "2026-12-07T05:43:41Z",
+    "privacy": "private"
+   },
+   {
+    "id": "b6Jyaz71-nw",
+    "title": "نفس العبوة: 15 جنيه لكل 100 مل و28 في متجر تاني",
+    "published_at": "2026-12-07T05:43:39Z",
+    "privacy": "private"
+   },
+   {
+    "id": "PkHOu7C9c3Q",
+    "title": "فيري 620 مل: سعر الـ100 مل من 15 لـ28 جنيه",
+    "published_at": "2026-12-07T05:43:37Z",
+    "privacy": "private"
+   },
+   {
+    "id": "FsA-gizeYWk",
+    "title": "الكيلو بـ57 ولا 88؟ نفس المسحوق",
+    "published_at": "2026-12-06T20:12:33Z",
+    "privacy": "public"
+   },
+   {
+    "id": "eWpY8oaHPrY",
+    "title": "نفس المسحوق، وسعر الكيلو من 57 لـ88 جنيه",
+    "published_at": "2026-12-06T20:12:31Z",
+    "privacy": "public"
+   },
+   {
+    "id": "JvEc7Pq2MrM",
+    "title": "أوكسي أوتوماتيك: سعر الكيلو من 57 لـ88 جنيه في نفس اليوم",
+    "published_at": "2026-12-06T20:12:29Z",
+    "privacy": "public"
+   }
+  ],
+  "sakina-egypt": [
+   {
+    "id": "pUmMtv9ipX0",
+    "title": "أول كلمة نزلت من القرآن",
+    "published_at": "2026-12-08T20:00:16Z",
+    "privacy": "public"
+   }
+  ]
+ },
+ "_note": "Every video the channel has, read from its uploads playlist. Written by tools/sync_public.py; read offline by tools/check_released.py so a build or an upload cannot re-release something that is already out."
+}

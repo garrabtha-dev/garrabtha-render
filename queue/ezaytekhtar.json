@@ -738,11 +738,11 @@
    "hook": "مقارنة بين توسترين 900 واط بفتحتين من صفحتي منتج على جوميا: صفحة بائع واحدة مثبتة لكل واحد، والمقارنة في القدرة وعدد الفتحات وعدد درجات التحميص والوظائف (بون وارمر، ديفروست، تجويف الفتات) المكتوبة على الصفحتين فقط. السعر يتقرأ من الصفحتين وقت البناء وممنوع يتنقل لو اتغير، وبدون أي حكم على سرعة التحميص أو النتيجة أو الأداء.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-025",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/braun-breakfast-ht1010wh-toaster-2-slots-8-browning-settings-bun-warmer-900-watts-white-135203476.html|https://www.jumia.com.eg/raf-r.2102-slice-toaster-900-watt-2-slices-133634993.html",
    "source_hint": "أسعار المتطلبات من صفحة المنتج نفسها وقت البناء",
-   "note": "approved 3/3 (grok missing) 2026-12-08 08:02 Cairo. Braun HT1010WH: 900 W, 2 slots, 8 browning settings, bun warmer, crumb tray. RAF R.2102: 900 W, 2 slices, defrost, reheat, cancel, high-lift, crumb tray, variable browning control with NO stated number. Braun price read 3,150 at 08:00 and Gemini read 2,825 minutes later: re-read both prices at build and drop any number that moved.",
+   "note": "approved 3/3 (grok missing) 2026-12-08 08:02 Cairo. Braun HT1010WH: 900 W, 2 slots, 8 browning settings, bun warmer, crumb tray. RAF R.2102: 900 W, 2 slices, defrost, reheat, cancel, high-lift, crumb tray, variable browning control with NO stated number. Braun price read 3,150 at 08:00 and Gemini read 2,825 minutes later: re-read both prices at build and drop any number that moved. | reconciled 2026-12-11 21:16 Cairo: state/ez-025.json says this published at 2026-12-08T14:58:32Z with ids {\"16x9\": \"E7Lmlsi0lhg\", \"short\": \"7J03c1YceyE\"}.",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -759,7 +759,12 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-08T05:02:00Z",
-   "condition_met": "pending build: no invented browning count for RAF, say its page only says variable control; prices re-read at build; no performance claim"
+   "condition_met": "pending build: no invented browning count for RAF, say its page only says variable control; prices re-read at build; no performance claim",
+   "published_at": "2026-12-08T14:58:32Z",
+   "published_ids": {
+    "16x9": "E7Lmlsi0lhg",
+    "short": "7J03c1YceyE"
+   }
   },
   {
    "id": "ez-026",

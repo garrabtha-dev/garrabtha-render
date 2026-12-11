@@ -582,8 +582,8 @@
    "hook": "نفس الموديل بالظبط (Tefal FV2831E2، 2200 واط، Express Steam) معروض في متجرين. الفيديو بياخد السعر من صفحة كل متجر وقت البناء ويحسب الفرق، ومش بيقول أي متجر أحسن بشكل عام، ومش بيتكلم عن الشحن أو الضمان من غير نص على الصفحة.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/gz-020",
+   "status": "published",
    "check_urls": "https://2b.com.eg/en/tefal-express-steam-iron-2200-watt-blue-boreal-fv2831e2.html|https://www.jumia.com.eg/tefal-express-steam-iron-2200w-blue-boreal-fv2831e2-134969246.html",
    "source_hint": "سعرين لنفس الموديل من صفحتي المتجرين وقت البناء",
    "vote": {
@@ -603,7 +603,12 @@
    },
    "voted_at": "2026-12-08T01:30:00Z",
    "condition_met": "pending build: both pages must show the same model code and the capture time before the gap is computed",
-   "note": "approved 3/3 (grok missing), 2026-12-08 03:30 Cairo."
+   "note": "approved 3/3 (grok missing), 2026-12-08 03:30 Cairo. | reconciled 2026-12-11 21:16 Cairo: state/gz-020.json says this published at 2026-12-08T18:00:01Z with ids {\"16x9\": \"y63YOdDxg-w\", \"short\": \"TDe4y_AEaYY\"}.",
+   "published_at": "2026-12-08T18:00:01Z",
+   "published_ids": {
+    "16x9": "y63YOdDxg-w",
+    "short": "TDe4y_AEaYY"
+   }
   },
   {
    "id": "gz-021",

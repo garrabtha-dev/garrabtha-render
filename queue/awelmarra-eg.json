@@ -95,7 +95,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -112,7 +112,11 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-07T16:35:00Z",
-   "note": "package built and gated 2026-12-07; audio and render still to run"
+   "note": "package built and gated 2026-12-07; audio and render still to run | reconciled 2026-12-11 21:16 Cairo: already public on the channel as 4g9Lu3i2hBc, title matches this package exactly. Do not upload again.",
+   "published_at": "2026-12-07T17:02:02Z",
+   "published_ids": {
+    "4g9Lu3i2hBc": "الأهرامات كانت مغطية بالحجر الأبيض"
+   }
   },
   {
    "id": "aw-003",
@@ -250,7 +254,10 @@
    },
    "voted_at": "2026-12-07T16:35:00Z",
    "video_id": "FKvS85_MFe4",
-   "published_at": "2026-12-07T17:46:00Z"
+   "published_at": "2026-12-07T17:46:00Z",
+   "published_ids": {
+    "FKvS85_MFe4": "القطن المصري اسمه في السوق العالمية إيه؟"
+   }
   },
   {
    "id": "aw-006",
@@ -360,7 +367,10 @@
    },
    "voted_at": "2026-12-07T16:35:00Z",
    "video_id": "xSVWoFPYLSw",
-   "published_at": "2026-12-07T17:46:00Z"
+   "published_at": "2026-12-07T17:46:00Z",
+   "published_ids": {
+    "xSVWoFPYLSw": "ليه لون رمل الصحرا الغربية بيختلف عن الشرقية؟"
+   }
   },
   {
    "id": "aw-008",
@@ -644,7 +654,10 @@
    },
    "voted_at": "2026-12-07T16:35:00Z",
    "video_id": "timW27tckr8",
-   "published_at": "2026-12-07T17:46:00Z"
+   "published_at": "2026-12-07T17:46:00Z",
+   "published_ids": {
+    "timW27tckr8": "أعمق نقطة في البحر الأحمر كام متر؟"
+   }
   },
   {
    "id": "aw-014",
@@ -939,7 +952,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -956,7 +969,11 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-07T16:35:00Z",
-   "note": "package built and gated 2026-12-07; audio and render still to run"
+   "note": "package built and gated 2026-12-07; audio and render still to run | reconciled 2026-12-11 21:16 Cairo: already public on the channel as A-zQO3l7MnQ, title matches this package exactly. Do not upload again.",
+   "published_at": "2026-12-07T16:48:40Z",
+   "published_ids": {
+    "A-zQO3l7MnQ": "الكورال في البحر الأحمر كائن حي مش حجر"
+   }
   },
   {
    "id": "aw-021",
@@ -1204,7 +1221,10 @@
    },
    "voted_at": "2026-12-07T16:35:00Z",
    "video_id": "TfuTI4nfxDo",
-   "published_at": "2026-12-07T17:46:00Z"
+   "published_at": "2026-12-07T17:46:00Z",
+   "published_ids": {
+    "TfuTI4nfxDo": "فيه غابات تحت البحر المتوسط"
+   }
   },
   {
    "id": "aw-028",
@@ -1588,7 +1608,10 @@
    },
    "voted_at": "2026-12-07T16:35:00Z",
    "video_id": "2gkRKT1p1XM",
-   "published_at": "2026-12-07T17:46:00Z"
+   "published_at": "2026-12-07T17:46:00Z",
+   "published_ids": {
+    "2gkRKT1p1XM": "الأهرامات في مصر مش تلاتة بس"
+   }
   },
   {
    "id": "aw-036",
@@ -1702,7 +1725,10 @@
    },
    "voted_at": "2026-12-07T16:35:00Z",
    "video_id": "EseNXJ_PKhU",
-   "published_at": "2026-12-07T18:21:00Z"
+   "published_at": "2026-12-07T18:21:00Z",
+   "published_ids": {
+    "EseNXJ_PKhU": "فيه عيون مية حلوة في وسط الصحرا الغربية"
+   }
   },
   {
    "id": "aw-038",
@@ -1786,7 +1812,10 @@
    },
    "voted_at": "2026-12-07T16:35:00Z",
    "video_id": "4qKNJXFo5wQ",
-   "published_at": "2026-12-07T17:46:00Z"
+   "published_at": "2026-12-07T17:46:00Z",
+   "published_ids": {
+    "4qKNJXFo5wQ": "إيه الفرق بين البحر الأحمر والبحر المتوسط في الملوحة؟"
+   }
   },
   {
    "id": "aw-039",
@@ -1870,7 +1899,10 @@
    },
    "voted_at": "2026-12-07T16:35:00Z",
    "video_id": "KcWmqKH4ndQ",
-   "published_at": "2026-12-07T18:21:00Z"
+   "published_at": "2026-12-07T18:21:00Z",
+   "published_ids": {
+    "KcWmqKH4ndQ": "ليه القمح بيتزرع في الشتاء في مصر؟"
+   }
   },
   {
    "id": "aw-040",

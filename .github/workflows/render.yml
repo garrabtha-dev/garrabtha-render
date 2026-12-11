@@ -327,6 +327,12 @@ jobs:
           done
           ls -lh out/frames
 
+      - name: Refuse an episode that is already out
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.upload == 'true' }}
+        run: |
+          set -euo pipefail
+          python3 tools/check_released.py --episode "${{ steps.slug.outputs.name }}"
+
       - name: Upload to YouTube
         id: upload
         if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.upload == 'true' }}

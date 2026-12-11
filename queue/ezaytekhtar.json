@@ -769,11 +769,11 @@
    "hook": "الاتنين على جوميا وبنفس اللون، بس رقم الموديل مختلف: A3949H11 و A3959H11. كل رقم في الفيديو من صفحة المنتج نفسها وقت البناء، والمقارنة في المواصفات المنشورة والسعر بس، ومفيش أي كلام عن جودة الصوت.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-026",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/anker-r50i-true-wireless-earbuds-a3949h11-black-51424826.html|https://www.jumia.com.eg/anker-soundcore-r50i-nc-wireless-earbuds-a3959h11-black-135205471.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
-   "note": "approved 3/3 at 2026-12-08 15:35 and 17:03 Cairo: ChatGPT yes, Gemini yes, Meta yes. All three opened the two Jumia pages. Binding conditions are recorded verbatim in vote; the build must state both model numbers, keep to the published specs table only, never judge sound, never compare an attribute one page does not publish, re-read both prices at build, and say the 444 gap is the store price at recording time and can change.",
+   "note": "approved 3/3 at 2026-12-08 15:35 and 17:03 Cairo: ChatGPT yes, Gemini yes, Meta yes. All three opened the two Jumia pages. Binding conditions are recorded verbatim in vote; the build must state both model numbers, keep to the published specs table only, never judge sound, never compare an attribute one page does not publish, re-read both prices at build, and say the 444 gap is the store price at recording time and can change. Built 2026-12-11 19:01 Cairo: R50i 1,255 (4 left) vs R50i NC 1,699 (5 left), gap 444 computed; all gates pass.",
    "voted_at": "2026-12-08T17:03:00Z",
    "vote": {
     "chatgpt": {

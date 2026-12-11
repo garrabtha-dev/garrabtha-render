@@ -1,0 +1,30 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "drivers": 10,
+  "playtime": 10,
+  "units_r50i": 4,
+  "mics": 4,
+  "playtime_case": 45,
+  "gap": {
+   "expr": "listing.r50i_nc.price - listing.r50i.price"
+  },
+  "model_number": 50
+ },
+ "lines": {
+  "00": "الاسم شبه بعضه، بس دول موديلين مختلفين، والفرق في السعر مش صغير.",
+  "01": "الاتنين أنكر، والاتنين فيهم {fact.drivers} مللي درايفر، و{fact.playtime} ساعات تشغيل من غير العلبة.",
+  "02": "الموديل الأول اسمه آر {fact.model_number} آي، سعره على جوميا {listing.r50i.price} جنيه، والصفحة كاتبة إنه فاضل {fact.units_r50i} قطع.",
+  "03": "التاني اسمه آر {fact.model_number} آي إن سي، وفيه عزل ضوضاء، و{fact.mics} مايكات، و{fact.playtime_case} ساعة مع العلبة، وسعره {listing.r50i_nc.price} جنيه.",
+  "04": "الفرق بين السعرين {fact.gap} جنيه، وده حسابي أنا من الرقمين اللي على الصفحتين.",
+  "05": "الأسعار دي وقت بناء الفيديو، والفروق دي من الصفحتين نفسهم، ومفيش هنا أي حكم على الصوت."
+ }
+}

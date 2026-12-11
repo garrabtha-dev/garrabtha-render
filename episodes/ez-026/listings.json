@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-11T19:01:00+02:00",
+ "footer": "الأسعار يوم 11 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/r50i.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "r50i",
+  "03": "r50i_nc"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "r50i",
+   "img": "img/r50i.jpg",
+   "store": "Jumia",
+   "price": 1255,
+   "was": 2900,
+   "host": "jumia.com.eg",
+   "name": "R50i — أسود",
+   "url": "https://www.jumia.com.eg/anker-r50i-true-wireless-earbuds-a3949h11-black-51424826.html",
+   "note": "الصفحة كاتبة 10 مللي درايفر، و10 ساعات تشغيل، و30 ساعة مع العلبة، ومايكين، وإنه فاضل 4 قطع."
+  },
+  {
+   "id": "r50i_nc",
+   "img": "img/r50i_nc.jpg",
+   "store": "Jumia",
+   "price": 1699,
+   "was": 2000,
+   "host": "jumia.com.eg",
+   "name": "R50i NC — أسود",
+   "url": "https://www.jumia.com.eg/anker-soundcore-r50i-nc-wireless-earbuds-a3959h11-black-135205471.html",
+   "note": "الصفحة كاتبة عزل ضوضاء تكيفي، و4 مايكات، و10 ساعات للسماعة و45 ساعة مع العلبة، وبلوتوث 5.4، وإنه فاضل 5 قطع."
+  }
+ ]
+}

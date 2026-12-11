@@ -42,7 +42,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-002",
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -59,8 +59,13 @@
     "grok": "missing"
    },
    "check_urls": "https://2b.com.eg/en/anker-power-bank-20000mah-30w-a1384h11-black.html|https://www.jumia.com.eg/anker-power-bank-20000mah-30w-a1384h11-black-133555271.html",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls. Built 2026-12-11: prices read live 11 Dec 00:42 Cairo (2B 2,379 / Jumia 2,389), gap 10 EGP computed; both pages show model A1384H11.",
-   "voted_at": "2026-12-07T23:05:00Z"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls. Built 2026-12-11: prices read live 11 Dec 00:42 Cairo (2B 2,379 / Jumia 2,389), gap 10 EGP computed; both pages show model A1384H11. Published 2026-12-11 20:00 Cairo; both ids read back public at 20:12 Cairo.",
+   "voted_at": "2026-12-07T23:05:00Z",
+   "published_at": "2026-12-11T18:00:36Z",
+   "published_ids": {
+    "16x9": "lV1kt_Lgme4",
+    "short": "fscLBaTDQFQ"
+   }
   },
   {
    "id": "gz-003",

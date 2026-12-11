@@ -793,7 +793,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -810,7 +810,13 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-07T16:35:00Z",
-   "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z"
+   "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z",
+   "published_at": "2026-12-11T16:00:36Z",
+   "published_ids": {
+    "16x9": "0lOF9ewiO3M",
+    "short": "w3rQQKM8yL0"
+   },
+   "note": " Published 2026-12-11 18:00 Cairo; both ids read back public at 18:09 Cairo."
   },
   {
    "id": "aw-018",

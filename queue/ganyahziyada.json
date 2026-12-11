@@ -719,6 +719,131 @@
     "short": "x5GE8vJtCWU"
    },
    "published_at": "2026-12-10T18:00:02Z"
+  },
+  {
+   "id": "gz-025",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نفس قلاية فيليبس HD9252/91: جوميا ونون وسعرين",
+   "hook": "نفس القلاية، ونفس السعة، والفرق في الفاتورة.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_vote",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "Approve only after the Noon page is independently verified to list Philips HD9252/91, 4.1 L, in black."
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "I cannot access the Noon Egypt product page to verify that its model code, capacity, and colour match the Philips HD9252/91 listing on Jumia."
+    },
+    "meta": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/philips-3000-series-airfryer-l-air-fryer-4.1l-0.8kg-digital-hd925291-134019449.html|https://www.noon.com/egypt-en/essential-airfryer-compact-with-rapid-air-technology-4-1-l-hd9252-91-black/N53270132A/p/",
+   "note": "voted 2026-12-11 Cairo: 1 yes / 2 no, and both no's are 'Noon page could not be opened by the voter', not a product mismatch. Needs a re-vote when the Noon pages open for the voters.",
+   "voted_at": "2026-12-11T02:16:00Z"
+  },
+  {
+   "id": "gz-026",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نفس قلاية تيفال إيزي فراي EY201827: جوميا ونون",
+   "hook": "نفس الموديل، ومتجرين، والفرق بيتحسب من الصفحتين.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_vote",
+   "vote": {
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "Both listings must remain Tefal EY201827, 4.2 L, black."
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "I cannot access the Noon Egypt product page to verify that its model code, capacity, and colour match the Tefal EY201827 listing on Jumia."
+    },
+    "meta": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/tefal-easy-fry-classic-air-fryer-4.2l-1500w-with-adjustable-temperature-black-ey201827-135048959.html|https://www.noon.com/egypt-en/easy-fry-classique-oil-less-fryer-4-2-l-ey201827-black/N39944484A/p/",
+   "note": "voted 2026-12-11 Cairo: 1 yes / 2 no, and both no's are 'Noon page could not be opened by the voter', not a product mismatch. Needs a re-vote when the Noon pages open for the voters.",
+   "voted_at": "2026-12-11T02:16:00Z"
+  },
+  {
+   "id": "gz-027",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نفس هيدفون أنكر ساوندكور Q30: جوميا ونون",
+   "hook": "نفس السماعة، ونفس الموديل، وسعرين مختلفين.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_vote",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "Approve only after the Noon page confirms model A3028013, black, matching the Jumia Q30 listing."
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "I cannot access the Noon Egypt product page to verify the model number and colour against the Jumia listing, which is also currently out of stock and omits the colour."
+    },
+    "meta": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/anker-soundcore-headphons-q30-134712066.html|https://www.noon.com/egypt-en/q30-hybrid-active-noise-cancelling-headphones-with-multiple-modes-hi-res-sound-50h-playtime-fast-charge-soft-earcups-bluetooth-headphones-travel-black/N45677408A/p/",
+   "note": "voted 2026-12-11 Cairo: 1 yes / 2 no, and both no's are 'Noon page could not be opened by the voter', not a product mismatch. Needs a re-vote when the Noon pages open for the voters.",
+   "voted_at": "2026-12-11T02:16:00Z"
+  },
+  {
+   "id": "gz-028",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نفس مكواة تيفال FV2831E2: جوميا ونون",
+   "hook": "مكواة واحدة، متجرين، وسعرين.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_vote",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "Approve only after the Noon page confirms FV2831E2, Blue Boreal, 2200 W."
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "Both listings confirm the Tefal Express Steam FV2831E2 2200W in Blue Boreal, though the water tank capacity must be stated consistently since Jumia lists 270 ml while Noon lists 300 ml."
+    },
+    "meta": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/tefal-express-steam-iron-2200w-blue-boreal-fv2831e2-134969246.html|https://www.noon.com/egypt-en/steam-iron-express-steam-plus-35g-min-auto-off-blue-boreal-2200w-fv2831e2-blue-300-ml-2200-w-fv2831e2-blue/N53421184A/p/",
+   "note": "voted 2026-12-11 Cairo: 1 yes / 2 no, and both no's are 'Noon page could not be opened by the voter', not a product mismatch. Needs a re-vote when the Noon pages open for the voters.",
+   "voted_at": "2026-12-11T02:16:00Z"
+  },
+  {
+   "id": "gz-029",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نفس سماعة شاومي ريدمي بادز 4: جوميا ونون",
+   "hook": "نفس السماعة، ومتجرين، والفرق في السعر.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "Approve only after the Noon page confirms Redmi Buds 4 in white, matching the Jumia listing."
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "The Jumia listing is actually for the Xiaomi Redmi Buds 4 Lite (\"Redmi Buds 4 Liter\"), and the Noon Egypt page for the Redmi Buds 4 could not be accessed to verify."
+    },
+    "meta": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/xiaomi-redmi-buds-4-liter-hd-sound-ipx4-water-resistant-bluetooth-5.2-18.5hr-battery-google-fast-pair-ai-call-noise-reduction-touch-controls-white-133594809.html|https://www.noon.com/egypt-en/redmi-buds-4-white/N53378166A/p/",
+   "note": "rejected at the 2026-12-11 Cairo batch vote: the Jumia page is the Redmi Buds 4 LITE, not the Redmi Buds 4, so the two pages are different models. Gemini caught it; do not reuse this pair.",
+   "voted_at": "2026-12-11T02:16:00Z"
   }
  ]
 }

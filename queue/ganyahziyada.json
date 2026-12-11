@@ -799,7 +799,7 @@
    "id": "gz-028",
    "day": null,
    "channel": "ganyahziyada",
-   "title": "نفس مكواة تيفال FV2831E2: جوميا ونون",
+   "title": "نفس مكواة تيفال FV2831E2: جوميا وكارفور",
    "hook": "مكواة واحدة، متجرين، وسعرين.",
    "script": null,
    "cards": null,
@@ -807,18 +807,18 @@
    "status": "pending_vote",
    "vote": {
     "chatgpt": {
-     "vote": "no",
-     "condition": "Approve only after the Noon page confirms FV2831E2, Blue Boreal, 2200 W."
+     "vote": "yes",
+     "condition": "Both pages list Tefal FV2831E2, 2200 W, blue; Carrefour confirms the model and colour, though the specific \"Blue Boreal\" shade name is not explicitly stated."
     },
     "gemini": {
-     "vote": "yes",
-     "condition": "Both listings confirm the Tefal Express Steam FV2831E2 2200W in Blue Boreal, though the water tank capacity must be stated consistently since Jumia lists 270 ml while Noon lists 300 ml."
+     "vote": "no",
+     "condition": "Jumia lists Tefal Express Steam FV2831E2 at 2200W in blue boreal, but the Carrefour Egypt link could not be accessed to verify its listing."
     },
     "meta": "missing"
    },
-   "check_urls": "https://www.jumia.com.eg/tefal-express-steam-iron-2200w-blue-boreal-fv2831e2-134969246.html|https://www.noon.com/egypt-en/steam-iron-express-steam-plus-35g-min-auto-off-blue-boreal-2200w-fv2831e2-blue-300-ml-2200-w-fv2831e2-blue/N53421184A/p/",
-   "note": "voted 2026-12-11 Cairo: 1 yes / 2 no, and both no's are 'Noon page could not be opened by the voter', not a product mismatch. Needs a re-vote when the Noon pages open for the voters.",
-   "voted_at": "2026-12-11T02:16:00Z"
+   "check_urls": "https://www.jumia.com.eg/tefal-express-steam-iron-2200w-blue-boreal-fv2831e2-134969246.html|https://www.carrefouregypt.com/mafegy/en/steam-irons/tefal-iron-steam-fv2831e2-2200w/p/605614?offer=offer_carrefour_&sellerId=0000",
+   "note": "repaired 2026-12-11 03:42 Cairo to Jumia + Carrefour Egypt (Noon is closed to the voters). Both pages opened in our browser and show FV2831E2, 2200 W. Re-vote: ChatGPT yes, Gemini no because it could not open the Carrefour page. 2/3, stays pending.",
+   "voted_at": "2026-12-11T03:44:00Z"
   },
   {
    "id": "gz-029",

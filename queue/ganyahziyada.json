@@ -754,7 +754,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "rejected",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -767,7 +767,7 @@
     "meta": "missing"
    },
    "check_urls": "https://www.jumia.com.eg/tefal-easy-fry-classic-air-fryer-4.2l-1500w-with-adjustable-temperature-black-ey201827-135048959.html|https://www.noon.com/egypt-en/easy-fry-classique-oil-less-fryer-4-2-l-ey201827-black/N39944484A/p/",
-   "note": "voted 2026-12-11 Cairo: 1 yes / 2 no, and both no's are 'Noon page could not be opened by the voter', not a product mismatch. Needs a re-vote when the Noon pages open for the voters.",
+   "note": "rejected 2026-12-11 08:14 Cairo: the Jumia page for this Tefal air fryer reads 'OUT OF STOCK / Sold out' while still printing a price, so it cannot carry a price comparison.",
    "voted_at": "2026-12-11T02:16:00Z"
   },
   {
@@ -779,7 +779,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "rejected",
    "vote": {
     "chatgpt": {
      "vote": "no",
@@ -792,7 +792,7 @@
     "meta": "missing"
    },
    "check_urls": "https://www.jumia.com.eg/anker-soundcore-headphons-q30-134712066.html|https://www.noon.com/egypt-en/q30-hybrid-active-noise-cancelling-headphones-with-multiple-modes-hi-res-sound-50h-playtime-fast-charge-soft-earcups-bluetooth-headphones-travel-black/N45677408A/p/",
-   "note": "voted 2026-12-11 Cairo: 1 yes / 2 no, and both no's are 'Noon page could not be opened by the voter', not a product mismatch. Needs a re-vote when the Noon pages open for the voters.",
+   "note": "rejected 2026-12-11 08:14 Cairo: the Jumia page is out of stock (Gemini flagged it during the vote) and Noon stays closed to the voters. Dead pair.",
    "voted_at": "2026-12-11T02:16:00Z"
   },
   {
@@ -844,6 +844,28 @@
    "check_urls": "https://www.jumia.com.eg/xiaomi-redmi-buds-4-liter-hd-sound-ipx4-water-resistant-bluetooth-5.2-18.5hr-battery-google-fast-pair-ai-call-noise-reduction-touch-controls-white-133594809.html|https://www.noon.com/egypt-en/redmi-buds-4-white/N53378166A/p/",
    "note": "rejected at the 2026-12-11 Cairo batch vote: the Jumia page is the Redmi Buds 4 LITE, not the Redmi Buds 4, so the two pages are different models. Gemini caught it; do not reuse this pair.",
    "voted_at": "2026-12-11T02:16:00Z"
+  },
+  {
+   "id": "gz-030",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "قلاية 4 لتر: فيليبس بـ8,199 ولا تيفال بـ4,199؟",
+   "hook": "نفس الحجم تقريبا، والفرق في السعر كبير.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "rejected",
+   "vote": {
+    "chatgpt": {
+     "vote": "no",
+     "condition": "Tefal EY201827 is currently out of stock, so its listed price cannot be treated as a currently available price comparison."
+    },
+    "gemini": "missing",
+    "meta": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/philips-3000-series-airfryer-l-air-fryer-4.1l-0.8kg-digital-hd925291-134019449.html|https://www.jumia.com.eg/tefal-easy-fry-classic-air-fryer-4.2l-1500w-with-adjustable-temperature-black-ey201827-135048959.html",
+   "note": "rejected 2026-12-11 08:14 Cairo. ChatGPT refused because the Tefal page is sold out, and our own read of the Jumia page confirms it: 'OUT OF STOCK / Sold out' while still printing EGP 4,199. A sold-out price is not a buyable price, so the pair is dead.",
+   "voted_at": "2026-12-11T08:14:00Z"
   }
  ]
 }

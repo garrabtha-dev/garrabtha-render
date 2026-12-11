@@ -209,7 +209,7 @@
     "grok": "missing"
    },
    "check_urls": "https://www.amazon.eg/-/en/Fairy-Ultra-Concentrated-Original-Liquid/dp/B09VFKCY35?tag=1234560c6b-21|https://www.carrefouregypt.com/mafegy/en/auto-dishwash-gel/fairy-ultra-dishwashing-orgnl-620ml/p/71|https://www.jumia.com.eg/fairy-ultra-concentrated-original-scent-dish-wash-liquid-620-ml-134220",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls.",
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls. | checked 2026-12-11 20:30 Cairo: the Jumia URL for the Fairy 620 ml listing answers Not Found, so the topic needs a fresh Jumia link (or Carrefour + another live store) before it can be built.",
    "voted_at": "2026-12-07T23:05:00Z"
   },
   {
@@ -541,7 +541,7 @@
    },
    "voted_at": "2026-12-07T23:10:00Z",
    "condition_met": "pending build: both store pages must show the same model code and the colour before the gap is computed",
-   "note": "approved 3/3 (grok missing), 2026-12-08 02:10 Cairo - the value-framed shape Gemini asked for."
+   "note": "approved 3/3 (grok missing), 2026-12-08 02:10 Cairo - the value-framed shape Gemini asked for. | checked 2026-12-11 20:29 Cairo: 2B page is live and in stock (1,799, was 2,329), but the Jumia page reads 'CURRENTLY OUT OF STOCK / Sold out' at 2,199. Cannot ship as a two-store price comparison while one side is sold out; recheck the Jumia page before building."
   },
   {
    "id": "gz-019",

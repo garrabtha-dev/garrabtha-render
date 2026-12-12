@@ -492,6 +492,12 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-12T14:38 UTC: scheduled with publishAt 2026-12-12T16:00:00Z"
+  },
+  "D8boD07Xh2I": {
+   "episode": "aw-045",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T21:52 UTC: scheduled with publishAt 2026-12-13T06:00:00Z"
   }
  }
 }

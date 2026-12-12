@@ -250,7 +250,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-009",
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -267,8 +267,13 @@
     "grok": "missing"
    },
    "check_urls": "https://www.noon.com/egypt-en/anker-soundcore-r50i-black/N70066081V/p/|https://2b.com.eg/en/anker-soundcore-life-r50i-earphone-tws-a3949h11-black.html|https://www.jumia.com.eg/anker-r50i-true-wireless-earbuds-a3949h11-black-51424826.html",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls. Built 2026-12-12 11:54 Cairo as a two-store episode: the 2B link for this model now answers a search page, so the build uses Jumia (1,255, 4 left) and Noon (1,124, 2 left); gap 131 computed. All gates pass.",
-   "voted_at": "2026-12-07T23:05:00Z"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls. Built 2026-12-12 11:54 Cairo as a two-store episode: the 2B link for this model now answers a search page, so the build uses Jumia (1,255, 4 left) and Noon (1,124, 2 left); gap 131 computed. All gates pass. Published 2026-12-12 20:00 Cairo; both ids read back public at 20:03 Cairo.",
+   "voted_at": "2026-12-07T23:05:00Z",
+   "published_at": "2026-12-12T18:00:33Z",
+   "published_ids": {
+    "16x9": "08u-HhdJmHA",
+    "short": "hMtLAtyYN_c"
+   }
   },
   {
    "id": "gz-010",

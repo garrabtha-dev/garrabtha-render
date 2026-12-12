@@ -510,6 +510,12 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-12T22:00 UTC: scheduled with publishAt 2026-12-12T22:12:00Z"
+  },
+  "TdyfvvXck1U": {
+   "episode": "ez-020",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T22:05 UTC: scheduled with publishAt 2026-12-12T22:13:00Z"
   }
  }
 }

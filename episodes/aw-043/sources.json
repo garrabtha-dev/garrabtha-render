@@ -1,0 +1,22 @@
+{
+ "card_source": {
+  "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+  "read_at": "2026-12-13",
+  "quote": "The lowest was cut into the bedrock, upon which the pyramid was built"
+ },
+ "bedrock": {
+  "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+  "read_at": "2026-12-13",
+  "quote": "The lowest was cut into the bedrock, upon which the pyramid was built"
+ },
+ "limestone": {
+  "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+  "read_at": "2026-12-13",
+  "quote": "primarily local limestone from the Giza Plateau was used for its construction"
+ },
+ "casing": {
+  "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+  "read_at": "2026-12-13",
+  "quote": "white limestone from Tura for the casing, and blocks of granite from Aswan"
+ }
+}

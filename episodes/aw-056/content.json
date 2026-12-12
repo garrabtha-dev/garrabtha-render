@@ -1,0 +1,58 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "لونين لنفس الرمل",
+    "bullets": [
+     "أصفر في صورة",
+     "أبيض في التانية"
+    ]
+   },
+   {
+    "headline": "أصفر من الحديد",
+    "bullets": [
+     "شوايب حديد",
+     "جوه الكوارتز"
+    ]
+   },
+   {
+    "headline": "أبيض من الجيري",
+    "bullets": [
+     "صخور جيرية",
+     "مرجان وصدف"
+    ]
+   },
+   {
+    "headline": "اللون بيقول الأصل",
+    "bullets": [
+     "اللون",
+     "بيفضح الأصل"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Wikipedia, Sand — read 2026-12-13"
+ }
+}

@@ -522,6 +522,12 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-12T22:06 UTC: scheduled with publishAt 2026-12-12T22:20:00Z"
+  },
+  "LCoQ6s7cBDU": {
+   "episode": "aw-029",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T22:46 UTC: scheduled with publishAt 2026-12-12T22:52:00Z"
   }
  }
 }

@@ -2238,8 +2238,8 @@
    "hook": "القمر بيعدّ فوق الشمس أو تحتها في العادة، والظل بيوصل الأرض في حالات قليلة.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/aw-045",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2256,7 +2256,7 @@
     "grok": "missing"
    },
    "source_hint": "NASA eclipse pages",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Solar eclipse: the Moon orbit is tilted about 5 degrees, eclipses only near the nodes, at least 2 and up to 5 a year. Gates pass. Unpublished.",
    "voted_at": "2026-12-07T21:36:00Z"
   },
   {

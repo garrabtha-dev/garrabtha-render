@@ -2267,8 +2267,8 @@
    "hook": "القناة بتوصل بحرين من غير ما ترفع السفينة، لأن البحرين في نفس المستوى تقريبًا.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/aw-046",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2285,7 +2285,7 @@
     "grok": "missing"
    },
    "source_hint": "Wikipedia Suez Canal",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Suez Canal: a sea-level waterway with no locks, about 193 km, opened 1869. Gates pass. Unpublished.",
    "voted_at": "2026-12-07T21:36:00Z"
   },
   {

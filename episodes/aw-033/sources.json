@@ -1,0 +1,17 @@
+{
+ "card_source": {
+  "url": "https://en.wikipedia.org/wiki/Alexandria",
+  "read_at": "2026-12-13",
+  "quote": "Average relative humidity (%) | 69 | 67 | 67 | 65 | 66 | 68 | 71 | 71 | 67 | 68 | 68 | 68 | 67.9"
+ },
+ "rh": {
+  "url": "https://en.wikipedia.org/wiki/Alexandria",
+  "read_at": "2026-12-13",
+  "quote": "Average relative humidity (%) ... 67.9"
+ },
+ "rain": {
+  "url": "https://en.wikipedia.org/wiki/Alexandria",
+  "read_at": "2026-12-13",
+  "quote": "The average annual rainfall is around 211 mm (8.3 in)"
+ }
+}

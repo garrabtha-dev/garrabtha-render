@@ -1573,10 +1573,112 @@
    "channel": "awelmarra-eg",
    "title": "إيه اللي بيعمل الرطوبة العالية في إسكندرية؟",
    "hook": "قرب البحر واتجاه الريح بيعملوا رطوبة أعلى من الداخل.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
+   "script": {
+    "facts": {
+     "rh": 68,
+     "rain": 211
+    },
+    "clips": [
+     {
+      "line": "إسكندرية رطوبتها عالية على طول السنة، والسبب إنها على البحر مباشرة.",
+      "headline": "رطوبة طول السنة",
+      "bullets": [
+       "على البحر مباشرة",
+       "رطوبة عالية"
+      ]
+     },
+     {
+      "line": "متوسط الرطوبة النسبية فيها حوالي {fact.rh} بالمئة على مدار السنة.",
+      "headline": "متوسط الرطوبة",
+      "bullets": [
+       "حوالي {fact.rh} بالمئة",
+       "طول السنة"
+      ]
+     },
+     {
+      "line": "ومتوسط الأمطار حوالي {fact.rain} مللي في السنة.",
+      "headline": "الأمطار",
+      "bullets": [
+       "حوالي {fact.rain} مللي",
+       "في السنة"
+      ]
+     },
+     {
+      "line": "والبحر بيلطف الجو، فالفروق بين الشتا والصيف أقل من المناطق الداخلية.",
+      "headline": "البحر بيلطف",
+      "bullets": [
+       "فروق أقل",
+       "من الداخل"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "03"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Alexandria",
+     "read_at": "2026-12-13"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Alexandria",
+      "read_at": "2026-12-13",
+      "quote": "Average relative humidity (%) | 69 | 67 | 67 | 65 | 66 | 68 | 71 | 71 | 67 | 68 | 68 | 68 | 67.9"
+     },
+     "rh": {
+      "url": "https://en.wikipedia.org/wiki/Alexandria",
+      "read_at": "2026-12-13",
+      "quote": "Average relative humidity (%) ... 67.9"
+     },
+     "rain": {
+      "url": "https://en.wikipedia.org/wiki/Alexandria",
+      "read_at": "2026-12-13",
+      "quote": "The average annual rainfall is around 211 mm (8.3 in)"
+     }
+    },
+    "footnote": "المصدر: Wikipedia, Alexandria — read 2026-12-13",
+    "title": "إيه اللي بيعمل الرطوبة العالية في إسكندرية؟",
+    "description": "إسكندرية على البحر مباشرة، ومتوسط الرطوبة النسبية فيها حوالي 68 بالمئة على مدار السنة، ومتوسط الأمطار حوالي 211 مللي في السنة، والبحر بيلطف الجو فالفروق بين الشتا والصيف أقل من الداخل. المصدر: Wikipedia, Alexandria.",
+    "tags": [
+     "مصر",
+     "إسكندرية",
+     "حقائق"
+    ]
+   },
+   "cards": {
+    "00": {
+     "headline": "رطوبة طول السنة",
+     "bullets": [
+      "على البحر مباشرة",
+      "رطوبة عالية"
+     ]
+    },
+    "01": {
+     "headline": "متوسط الرطوبة",
+     "bullets": [
+      "حوالي {fact.rh} بالمئة",
+      "طول السنة"
+     ]
+    },
+    "02": {
+     "headline": "الأمطار",
+     "bullets": [
+      "حوالي {fact.rain} مللي",
+      "في السنة"
+     ]
+    },
+    "03": {
+     "headline": "البحر بيلطف",
+     "bullets": [
+      "فروق أقل",
+      "من الداخل"
+     ]
+    }
+   },
+   "package": "episodes/aw-033",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1592,7 +1694,8 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-07T16:35:00Z"
+   "voted_at": "2026-12-07T16:35:00Z",
+   "note": "script written 2026-12-13 with per-fact source quotes"
   },
   {
    "id": "aw-034",

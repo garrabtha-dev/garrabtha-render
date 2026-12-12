@@ -2606,6 +2606,766 @@
    "source_hint": "Wikipedia Lake Qarun / Wadi El Natrun",
    "note": "rejected 3/3 vote: rewrite must meet the no-voter condition exactly, then re-vote.",
    "voted_at": "2026-12-07T21:36:00Z"
+  },
+  {
+   "id": "aw-058",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه البحر الأحمر أعمق من البحر المتوسط؟",
+   "hook": "البحر الأحمر شق انفتح بين صفيحتين، وعمقه بيوصل لأكتر من ألفين متر.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Red_Sea",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-059",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه مية النيل بتبان طينية قبل الفيضان؟",
+   "hook": "العوالق والطمي اللي بتيجي من الهضبة الإثيوبية هي اللي بتلوّن المية.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Nile",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-060",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "إيه اللي بيعمل الواحات في وسط الصحرا؟",
+   "hook": "الواحة بتطلع لما المية الجوفية تلاقي طريق للسطح.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Oasis",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-061",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه الصحرا الغربية فيها بحر رمل متحرك؟",
+   "hook": "الريح الشمالية بتزحف الكثبان سنتيمترات كل سنة.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Great_Sand_Sea",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-062",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "فيه براكين في مصر؟",
+   "hook": "فيه حقول بازلت قديمة في الصحرا الغربية وسينا.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Geology_of_Egypt",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-063",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه سينا فيها جبال عالية والباقي منبسط؟",
+   "hook": "سينا جزء من حزام جبلي اتكوّن بالتصادم.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Sinai_Peninsula",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-064",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "إيه اللي بيعمل الدلتا على شكل مثلث؟",
+   "hook": "الطمي بيترسب لما النهر يفقد سرعته عند البحر.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Nile_Delta",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-065",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه الفيوم فيها بحيرة في نص الصحرا؟",
+   "hook": "منخفض الفيوم بيتجمع فيه مية البahr يوسف.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Lake_Qarun",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-066",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "إيه اللي بيخلي الصحرا برد بالليل؟",
+   "hook": "الرمل بيفقد الحرارة بسرعة بعد الغروب.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Desert_climate",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-067",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه الخماسين بتيجي في الربيع؟",
+   "hook": "منخفضات جوية بتمر على الصحرا فتشيل الرمل معاها.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Khamsin",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-068",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "إيه اللي بيعمل الندى على الرمل قبل الشمس؟",
+   "hook": "التبريد الليلي بيوصل لدرجة التكاثف.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Dew",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-069",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه النيل بيلف غرب عند قنا؟",
+   "hook": "النهر بيمشي على خطوط صدوع قديمة في الصخر.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Qena",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-070",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "فيه كهوف تحت الصحرا؟",
+   "hook": "الصخر الجيري بيتحلل بالميه ويكوّن كهوف.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Karst",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-071",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه الأهرامات على هضبة الجيزة بالتحديد؟",
+   "hook": "الصخر هناك صلب وقريب من النيل للنقل.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Giza_plateau",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-072",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "إيه اللي بيعمل الحجر الرملي الأحمر في سينا؟",
+   "hook": "أكاسيد الحديد في الرمل هي اللي بتدي اللون.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Sandstone",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-073",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه مية الآبار في الصحرا بتبقى سخنة؟",
+   "hook": "المية بتيجي من عمق كبير فبتطلع بسخونة الأرض.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Artesian_well",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-074",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "إيه اللي بيخلي السبخات مالحة؟",
+   "hook": "المية المالحة بتتبخر وتسيب الملح.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Sabkha",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-075",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه الشط بيبيض والرمل بيصفر؟",
+   "hook": "نسبة كربونات الكالسيوم في الشط أعلى.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Beach",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-076",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "فيه غابات مانجروف في مصر؟",
+   "hook": "على ساحل البحر الأحمر فيه نباتات بتتحمل الملوحة.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Mangrove",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-077",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه الشعاب المرجانية في البحر الأحمر مشهورة؟",
+   "hook": "المية دافية وصافية والتيار بيجددها.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Red_Sea_coral_reef",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-078",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "إيه اللي بيعمل الحفريات في وادي الحيتان؟",
+   "hook": "بحر قديم غطى المكان وساب حيواناته في الصخر.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Wadi_al-Hitan",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-079",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه سيوة فيها عيون مية سخنة؟",
+   "hook": "الصدوع بتوصل المية الجوفية للسطح.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Siwa_Oasis",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-080",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "إيه اللي بيخلي الملح في بحيرة قارون يزيد؟",
+   "hook": "البخر أعلى من مية النيل الداخلة.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Lake_Qarun",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-081",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه فيه حجر جيري في المقطم؟",
+   "hook": "المكان كان بحر ضحل مليان كائنات بصدفة.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Mokattam",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-082",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "إيه اللي بيعمل الشلالات الصغيرة في وادي الريان؟",
+   "hook": "فرق المنسوب بين البحيرتين هو اللي بيعملها.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-083",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه الصحرا الشرقية جبلية والغربية منبسطة؟",
+   "hook": "الشرقية قريبة من الحركة التكتونية في البحر الأحمر.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Eastern_Desert",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-084",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "فيه زلازل في مصر؟",
+   "hook": "فيه نشاط ضعيف على حدود الصفائح وصدوع محلية.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/List_of_earthquakes_in_Egypt",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-085",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "إيه اللي بيعمل الرطوبة العالية في إسكندرية؟",
+   "hook": "البحر قريب والريح الشمالية بتنقل البخار.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Alexandria",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-086",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه النوبارية فيها زراعة في الصحرا؟",
+   "hook": "مية النيل وصلت بالترع والري بالرش.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Nubaria",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-087",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "إيه اللي بيعمل التربة السوداء في الدلتا؟",
+   "hook": "ترسبات النيل القديمة هي اللي كوّنتها.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Nile_Delta",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-088",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه الشرقية مشهورة بالقطن؟",
+   "hook": "التربة والمناخ والري بالغمر ساعدوا.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Cotton_in_Egypt",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-089",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "إيه اللي بيخلي التمر ينضج في الصحرا؟",
+   "hook": "الشمس القوية والفرق الحراري بين الليل والنهار.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Date_palm",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-090",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه فيه ملاحات على ساحل البحر المتوسط؟",
+   "hook": "البخر في أحواض ضحلة بيسيب الملح.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Salt_evaporation_pond",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-091",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "إيه اللي بيعمل الرمل الأسود على شط رشيد؟",
+   "hook": "معادن ثقيلة جاية مع النيل وبيجمّعها الموج.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Black_sand",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-092",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه البحر المتوسط مالحة أكتر من المتوقع؟",
+   "hook": "البخر أعلى من مية الأنهار الداخلة.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-093",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "فيه عيون كبريتية في حلوان؟",
+   "hook": "المية بتعدي على صخور فيها كبريتات.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Helwan",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-094",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "إيه اللي بيعمل الضباب على الدلتا في الشتا؟",
+   "hook": "تبريد ليلي عالي ورطوبة عالية قريبة من الأرض.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Fog",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-095",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه الطرق الصحراوية بتتدفن بالرمل؟",
+   "hook": "الريح بتنقل الرمل على الطريق لما السرعة تقل.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Sand_drift",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-096",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "إيه اللي بيعمل حفر الدود في الرمل؟",
+   "hook": "كائنات بحرية قديمة سابت آثارها في الصخر.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Trace_fossil",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-097",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "ليه فيه قرى على أطراف الواحات بس؟",
+   "hook": "المية الجوفية هي اللي بتحكم مكان العمران.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "source_hint": "https://en.wikipedia.org/wiki/Oasis",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
   }
  ],
  "upload_cap": {

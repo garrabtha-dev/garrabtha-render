@@ -53,3 +53,25 @@ appears under that channel's name.
 The synthetic-media status field (`containsSyntheticMedia`) stays answered
 truthfully and is never turned off to hide YouTube's own "بالذكاء الاصطناعي"
 label. That label is the platform's disclosure, not text of ours.
+
+## Per-channel route, from 2026-12-13
+
+| channel | grant has youtube.force-ssl | route |
+| --- | --- | --- |
+| ezaytekhtar | no | UI route in the cloud browser, text from `tools/first_comment.py` |
+| ganyahziyada | no | UI route in the cloud browser, text from `tools/first_comment.py` |
+| awelmarra | yes | `tools/yt_comment.py` with that channel's token |
+| سكينة | yes | `tools/yt_comment.py` with that channel's token |
+
+**Timing rule (learned the hard way, 2026-12-13):** post the comment only after
+the video reads `public`. On a scheduled video (`privacyStatus: private` with a
+`publishAt`), `commentThreads.insert` answers HTTP 403 "The comment thread could
+not be created due to insufficient permissions" even on a grant that carries
+`youtube.force-ssl`. The four Shorts staged on the night of 2026-12-12 all hit
+this: aw-045, aw-054, aw-048 and gz-014 uploaded fine and their comment step
+failed with that 403. It is a privacy-state problem, not a scope problem, on the
+awelmarra and سكينة grants. So the comment is a second step, run after the flip,
+never a step of the upload run.
+
+On the UI route the session must be signed into the channel that owns the video,
+and it is switched back and read back afterwards, as above.

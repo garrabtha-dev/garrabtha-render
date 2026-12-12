@@ -800,6 +800,44 @@
     "16x9": "HYIhQ6bEL-s",
     "short": "3NrhoyNP4Gk"
    }
+  },
+  {
+   "id": "ez-027",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "قلاية هوائية: 9.5 لتر أرخص من 8 لتر — السعة مش هي اللي بتحدد السعر",
+   "hook": "سوكاني 9.5 لتر بـ5,499 وكيسلكت 8 لتر بـ7,349: السعة الأكبر بفلوس أقل، والفرق في الواط والبرامج.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_vote",
+   "check_urls": "https://2b.com.eg/en/sokani-digital-air-fryer-9-5-liter-2200-watt-10-programs-black-silver-sk10044.html|https://2b.com.eg/en/kieslect-digital-air-fryer-with-viewing-window-8-liter-2000-watt-black-af800b-ks.html",
+   "note": "written 2026-12-13 00:09 Cairo. Both 2B pages read live at that minute: Sokani 9.5 L 2200 W In Stock EGP 5,499 (was 7,349); Kieslect 8 L 2000 W In Stock EGP 7,349 (was 9,799). Needs a 3/3 vote before it is buildable; prices must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-028",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "قلاية 7 لتر بـ8,769 ولا 7.4 لتر بـ7,499؟ تدفع أكتر لسعة أقل ليه",
+   "hook": "شارب 7 لتر بـ8,769 وتوشيبا 7.4 لتر بـ7,499، والفرق مش في السعة.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_vote",
+   "check_urls": "https://2b.com.eg/en/sharp-air-fryer-7-liter-electronic-touch-screen-glass-panel-stainless-blastic-kf-af70rt-es2.html|https://2b.com.eg/en/toshiba-digital-air-fryer-7-4-liter-1850-watt-black-af74cp1vregh.html",
+   "note": "written 2026-12-13 00:09 Cairo. Both 2B pages read live at that minute: Sharp 7 L In Stock EGP 8,769 (was 11,799); Toshiba 7.4 L 1850 W In Stock EGP 7,499 (was 10,599). Needs a 3/3 vote before it is buildable; prices must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
   }
  ]
 }

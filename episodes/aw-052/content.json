@@ -1,0 +1,68 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "قبل السد",
+    "bullets": [
+     "فيضان كل سنة",
+     "الأرض كانت بتغرق"
+    ]
+   },
+   {
+    "headline": "طول السد",
+    "bullets": [
+     "{fact.height} متر طول",
+     "بحيرة ناصر وراه"
+    ]
+   },
+   {
+    "headline": "بحيرة ناصر",
+    "bullets": [
+     "{fact.capacity} كيلو متر مكعب",
+     "{fact.length} كيلو طول"
+    ]
+   },
+   {
+    "headline": "التخزين",
+    "bullets": [
+     "تخزين على السنة",
+     "مش مرة واحدة"
+    ]
+   },
+   {
+    "headline": "النتيجة",
+    "bullets": [
+     "الفيضان اتغير",
+     "والزراعة اتغيرت"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Wikipedia, Aswan High Dam — read 2026-12-13"
+ }
+}

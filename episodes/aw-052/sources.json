@@ -1,0 +1,21 @@
+{
+ "card_source": {
+  "url": "https://en.wikipedia.org/wiki/Aswan_High_Dam",
+  "read_at": "2026-12-13"
+ },
+ "height": {
+  "url": "https://en.wikipedia.org/wiki/Aswan_High_Dam",
+  "read_at": "2026-12-13",
+  "quote": "Height | 111 m (364 ft)"
+ },
+ "capacity": {
+  "url": "https://en.wikipedia.org/wiki/Aswan_High_Dam",
+  "read_at": "2026-12-13",
+  "quote": "Total capacity | 132 km 3 (107,000,000 acre⋅ft)"
+ },
+ "length": {
+  "url": "https://en.wikipedia.org/wiki/Aswan_High_Dam",
+  "read_at": "2026-12-13",
+  "quote": "Maximum length | 550 km (340 mi)"
+ }
+}

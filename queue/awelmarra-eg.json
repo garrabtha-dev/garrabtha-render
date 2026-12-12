@@ -864,8 +864,97 @@
    "channel": "awelmarra-eg",
    "title": "إيه اللي بيخلي الصحرا برد بالليل؟",
    "hook": "السبب الأساسي هو إن الرمل بيفقد الحرارة بسرعة بعد الغروب، والسما الصافية بتسيب الحرارة تطلع. الرمل مش السبب الوحيد.",
-   "script": null,
-   "cards": null,
+   "script": {
+    "facts": {},
+    "clips": [
+     {
+      "line": "الصحرا بتبقى حرّة جداً بالنهار وباردة بالليل، والسبب مش الشمس لوحدها.",
+      "headline": "حرّ وبرد",
+      "bullets": [
+       "حرّ بالنهار",
+       "برد بالليل"
+      ]
+     },
+     {
+      "line": "الرمل والأرض بيفقدوا حرارتهم بسرعة بعد الغروب، لأن السما فوقهم صافية.",
+      "headline": "فقدان الحرارة",
+      "bullets": [
+       "بعد الغروب",
+       "السما صافية"
+      ]
+     },
+     {
+      "line": "السماء الصافية معناها إن الحرارة بتتشع من الأرض ومفيش سحاب يرجّعها.",
+      "headline": "مفيش سحاب",
+      "bullets": [
+       "الحرارة بتتشع",
+       "مفيش سحاب يرجّعها"
+      ]
+     },
+     {
+      "line": "وعشان كده الليل في الصحرا ممكن يوصل لحد التجميد في الشتا.",
+      "headline": "ليل بارد",
+      "bullets": [
+       "ممكن توصل للتجميد",
+       "في الشتا"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "03"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Desert_climate",
+     "read_at": "2026-12-13"
+    },
+    "footnote": "المصدر: Wikipedia, Desert climate — read 2026-12-13",
+    "title": "إيه اللي بيخلي الصحرا برد بالليل؟",
+    "description": "الصحرا حرّة بالنهار وباردة بالليل. الأرض بتبقى فقدت حرارتها بسرعة بعد الغروب لأن السما صافية ومفيش سحاب يرجّع الحرارة، وعشان كده الليل ممكن يوصل للتجميد في الشتا. المصدر: Wikipedia, Desert climate.",
+    "tags": [
+     "مصر",
+     "الصحرا",
+     "حقائق"
+    ],
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Desert_climate",
+      "read_at": "2026-12-13",
+      "quote": "night-time temperatures can drop to freezing or below due to the exceptional radiation loss under the clear skies"
+     }
+    }
+   },
+   "cards": {
+    "00": {
+     "headline": "حرّ وبرد",
+     "bullets": [
+      "حرّ بالنهار",
+      "برد بالليل"
+     ]
+    },
+    "01": {
+     "headline": "فقدان الحرارة",
+     "bullets": [
+      "بعد الغروب",
+      "السما صافية"
+     ]
+    },
+    "02": {
+     "headline": "مفيش سحاب",
+     "bullets": [
+      "الحرارة بتتشع",
+      "مفيش سحاب يرجّعها"
+     ]
+    },
+    "03": {
+     "headline": "ليل بارد",
+     "bullets": [
+      "ممكن توصل للتجميد",
+      "في الشتا"
+     ]
+    }
+   },
    "package": null,
    "status": "approved",
    "vote": {
@@ -885,7 +974,7 @@
    },
    "voted_at": "2026-12-07T21:36:00Z",
    "condition_met": "chatgpt: الرمل مش السبب الأساسي لفقد الحرارة - the rewrite names the loss of heat after sunset and the clear sky, and says the sand is not the only cause.",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim."
+   "note": "script written 2026-12-13 from the cited source; build with tools/topic_package.py"
   },
   {
    "id": "aw-020",
@@ -2439,8 +2528,133 @@
    "channel": "awelmarra-eg",
    "title": "ليه النيل مبقاش يفيض بعد السد العالي؟",
    "hook": "السد نظّم المية، فبقى الفيضان تحت السيطرة بدل ما يغرق الأرض.",
-   "script": null,
-   "cards": null,
+   "script": {
+    "facts": {
+     "height": 111,
+     "capacity": 132,
+     "length": 550
+    },
+    "clips": [
+     {
+      "line": "قبل السد العالي، النيل كان بيفيض كل سنة ويغرق الأرض، وبعد السد الفيضان بقى محكوم.",
+      "headline": "قبل السد",
+      "bullets": [
+       "فيضان كل سنة",
+       "الأرض كانت بتغرق"
+      ]
+     },
+     {
+      "line": "السد العالي طوله {fact.height} متر، والمية بتتخزن وراه في بحيرة ناصر.",
+      "headline": "طول السد",
+      "bullets": [
+       "{fact.height} متر طول",
+       "بحيرة ناصر وراه"
+      ]
+     },
+     {
+      "line": "سعة بحيرة ناصر حوالي {fact.capacity} كيلو متر مكعب، وطولها حوالي {fact.length} كيلو.",
+      "headline": "بحيرة ناصر",
+      "bullets": [
+       "{fact.capacity} كيلو متر مكعب",
+       "{fact.length} كيلو طول"
+      ]
+     },
+     {
+      "line": "المية بتتخزن وتتوزع على طول السنة، بدل ما تنزل كلها مرة واحدة.",
+      "headline": "التخزين",
+      "bullets": [
+       "تخزين على السنة",
+       "مش مرة واحدة"
+      ]
+     },
+     {
+      "line": "عشان كده الفيضان مبقاش يوصل الأرض بنفس الشكل القديم، والزراعة اتغيرت معاه.",
+      "headline": "النتيجة",
+      "bullets": [
+       "الفيضان اتغير",
+       "والزراعة اتغيرت"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02",
+     "04"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Aswan_High_Dam",
+     "read_at": "2026-12-13"
+    },
+    "footnote": "المصدر: Wikipedia, Aswan High Dam — read 2026-12-13",
+    "title": "ليه النيل مبقاش يفيض بعد السد العالي؟",
+    "description": "قبل السد العالي كان النيل بيفيض كل سنة ويغرق الأرض. السد طوله 111 متر، وبحيرة ناصر سعتها حوالي 132 كيلو متر مكعب وطولها حوالي 550 كيلو، والمية بتتخزن وتتوزع على السنة. المصدر: Wikipedia, Aswan High Dam.",
+    "tags": [
+     "مصر",
+     "النيل",
+     "السد العالي",
+     "حقائق"
+    ],
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Aswan_High_Dam",
+      "read_at": "2026-12-13",
+      "quote": "Aswan High Dam is a rock-fill dam on the Nile in Aswan, Egypt."
+     },
+     "height": {
+      "url": "https://en.wikipedia.org/wiki/Aswan_High_Dam",
+      "read_at": "2026-12-13",
+      "quote": "Height | 111 m (364 ft)"
+     },
+     "capacity": {
+      "url": "https://en.wikipedia.org/wiki/Aswan_High_Dam",
+      "read_at": "2026-12-13",
+      "quote": "Total capacity | 132 km 3 (107,000,000 acre⋅ft)"
+     },
+     "length": {
+      "url": "https://en.wikipedia.org/wiki/Aswan_High_Dam",
+      "read_at": "2026-12-13",
+      "quote": "Maximum length | 550 km (340 mi)"
+     }
+    }
+   },
+   "cards": {
+    "00": {
+     "headline": "قبل السد",
+     "bullets": [
+      "فيضان كل سنة",
+      "الأرض كانت بتغرق"
+     ]
+    },
+    "01": {
+     "headline": "طول السد",
+     "bullets": [
+      "{fact.height} متر طول",
+      "بحيرة ناصر وراه"
+     ]
+    },
+    "02": {
+     "headline": "بحيرة ناصر",
+     "bullets": [
+      "{fact.capacity} كيلو متر مكعب",
+      "{fact.length} كيلو طول"
+     ]
+    },
+    "03": {
+     "headline": "التخزين",
+     "bullets": [
+      "تخزين على السنة",
+      "مش مرة واحدة"
+     ]
+    },
+    "04": {
+     "headline": "النتيجة",
+     "bullets": [
+      "الفيضان اتغير",
+      "والزراعة اتغيرت"
+     ]
+    }
+   },
    "package": null,
    "status": "approved",
    "vote": {
@@ -2459,7 +2673,7 @@
     "grok": "missing"
    },
    "source_hint": "Wikipedia Aswan High Dam",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "note": "script written 2026-12-13 from the cited source; build with tools/topic_package.py",
    "voted_at": "2026-12-07T21:36:00Z"
   },
   {

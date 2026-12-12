@@ -1,0 +1,47 @@
+{
+ "card_source": {
+  "url": "https://www.jumia.com.eg/bosch-2200-watt-bagless-vacuum-cleaner-bgs412234-42213530.html",
+  "read_at": "2026-12-12",
+  "quote": "2200 Watt Bagless Vacuum Cleaner - BGS412234 - Bosch"
+ },
+ "watt_bosch": {
+  "url": "https://www.jumia.com.eg/bosch-2200-watt-bagless-vacuum-cleaner-bgs412234-42213530.html",
+  "read_at": "2026-12-12",
+  "quote": "2200 Watt Bagless Vacuum Cleaner - BGS412234 - Bosch"
+ },
+ "watt_panasonic": {
+  "url": "https://www.jumia.com.eg/panasonic-mc-cl605-bagless-canister-vacuum-cleaner-max-2000w-megacyclone-jet-black-135508431.html",
+  "read_at": "2026-12-12",
+  "quote": "up to 2000W maximum input power"
+ },
+ "price_bosch": {
+  "url": "https://www.jumia.com.eg/bosch-2200-watt-bagless-vacuum-cleaner-bgs412234-42213530.html",
+  "read_at": "2026-12-12",
+  "quote": "EGP 13,000.00"
+ },
+ "was_bosch": {
+  "url": "https://www.jumia.com.eg/bosch-2200-watt-bagless-vacuum-cleaner-bgs412234-42213530.html",
+  "read_at": "2026-12-12",
+  "quote": "EGP 17,999.00"
+ },
+ "price_panasonic": {
+  "url": "https://www.jumia.com.eg/panasonic-mc-cl605-bagless-canister-vacuum-cleaner-max-2000w-megacyclone-jet-black-135508431.html",
+  "read_at": "2026-12-12",
+  "quote": "EGP 8,253.00"
+ },
+ "was_panasonic": {
+  "url": "https://www.jumia.com.eg/panasonic-mc-cl605-bagless-canister-vacuum-cleaner-max-2000w-megacyclone-jet-black-135508431.html",
+  "read_at": "2026-12-12",
+  "quote": "EGP 8,630.00"
+ },
+ "gap": {
+  "url": "https://www.jumia.com.eg/bosch-2200-watt-bagless-vacuum-cleaner-bgs412234-42213530.html",
+  "read_at": "2026-12-12",
+  "quote": "EGP 13,000.00"
+ },
+ "gap2": {
+  "url": "https://www.jumia.com.eg/panasonic-mc-cl605-bagless-canister-vacuum-cleaner-max-2000w-megacyclone-jet-black-135508431.html",
+  "read_at": "2026-12-12",
+  "quote": "EGP 8,253.00"
+ }
+}

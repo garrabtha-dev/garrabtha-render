@@ -1,0 +1,70 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/bosch_{shape}.png",
+   "cards/panasonic_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "مكنستين برميل",
+    "bullets": [
+     "بوش",
+     "باناسونيك"
+    ],
+    "image": "img/bosch.jpg"
+   },
+   {
+    "headline": "بوش BGS412234",
+    "bullets": [
+     "2200 واط",
+     "من غير كيس"
+    ],
+    "image": "img/bosch.jpg"
+   },
+   null,
+   null,
+   {
+    "headline": "الفرق والقدرة",
+    "bullets": [
+     "2000 واط باناسونيك",
+     "فرق 4,747 جنيه"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "صفحتين جوميا",
+     "وقت بناء الفيديو"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "سعرين مختلفين",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير"
+ }
+}

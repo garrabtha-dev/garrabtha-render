@@ -398,14 +398,14 @@
   },
   {
    "id": "gz-014",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ganyahziyada",
    "title": "مكنسة برميل: بوش 2200 واط ولا باناسونيك؟",
    "hook": "المقارنة بين مكنستين برميل على جوميا بالأرقام المكتوبة على صفحتي المنتج: القدرة والسعة والفلاتر والملحقات. مفيش افتراض إن الاتنين بلا كيس ومفيش استنتاج إن الواط الأعلى شفط أقوى.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/gz-014",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/bosch-2200-watt-bagless-vacuum-cleaner-bgs412234-42213530.html|https://www.jumia.com.eg/panasonic-mc-cl605-bagless-canister-vacuum-cleaner-max-2000w-megacyclone-jet-black-135508431.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {

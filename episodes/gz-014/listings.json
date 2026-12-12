@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-12T23:57:00+02:00",
+ "footer": "الأسعار يوم 12 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/bosch.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "bosch",
+  "03": "panasonic"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "bosch",
+   "img": "img/bosch.jpg",
+   "store": "Jumia",
+   "price": 13000,
+   "was": 17999,
+   "host": "jumia.com.eg",
+   "name": "Bosch BGS412234 — أسود",
+   "url": "https://www.jumia.com.eg/bosch-2200-watt-bagless-vacuum-cleaner-bgs412234-42213530.html",
+   "note": "الصفحة كاتبة 2200 واط، وسعة البرميل 2.4 لتر، وفلتر HEPA قابل للغسل، وفرشاة تيربو، وفاضل قطعة واحدة في المخزون."
+  },
+  {
+   "id": "panasonic",
+   "img": "img/panasonic.jpg",
+   "store": "Jumia",
+   "price": 8253,
+   "was": 8630,
+   "host": "jumia.com.eg",
+   "name": "Panasonic MC-CL605 — أسود",
+   "url": "https://www.jumia.com.eg/panasonic-mc-cl605-bagless-canister-vacuum-cleaner-max-2000w-megacyclone-jet-black-135508431.html",
+   "note": "الصفحة كاتبة أقصى قدرة 2000 واط، ونظام فلترة من طبقات متعددة مع فلتر HEPA، وتقنية ميجاسيكلون، وفاضل قطعة واحدة في المخزون."
+  }
+ ]
+}

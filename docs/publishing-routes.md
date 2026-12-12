@@ -43,3 +43,16 @@ Meta app below. Nothing to do until one of those changes.
 
 Everything else — app creation, audits, reviews — is parked. It is free, it is
 slow, and it is not started until it is scoped.
+
+## The vertical MP4 for the social publisher
+
+The Short that goes to YouTube is `out/<slug>_short.mp4` from the episode's render,
+1080x1920. The render lives only in the Actions artifact of the run that uploaded it,
+never in the repo, so to hand a Short to the social publisher:
+
+  gh run download <run_id> -n <slug>-render -D /tmp/dl/<slug>
+  cp /tmp/dl/<slug>/out/<slug>_short.mp4 /downloads/social/<slug>_<videoId>_vertical.mp4
+
+`<slug>_9x16.mp4` is the full vertical master (the whole episode), not the Short: the
+Short is the cut, and it is the one with the `_short` suffix. Give the dimensions and
+the duration from ffprobe next to each file, and never send a YouTube link instead.

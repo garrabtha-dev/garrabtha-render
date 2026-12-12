@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-12T11:53:00+02:00",
+ "footer": "الأسعار يوم 12 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/r50i_jumia.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "jumia",
+  "03": "noon"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "jumia",
+   "img": "img/r50i_jumia.jpg",
+   "store": "Jumia",
+   "price": 1255,
+   "was": 2900,
+   "host": "jumia.com.eg",
+   "name": "R50i — أسود",
+   "url": "https://www.jumia.com.eg/anker-r50i-true-wireless-earbuds-a3949h11-black-51424826.html",
+   "note": "الصفحة كاتبة 10 مللي درايفر، و10 ساعات تشغيل و30 ساعة مع العلبة، وإنه فاضل 4 قطع."
+  },
+  {
+   "id": "noon",
+   "img": "img/r50i_noon.jpg",
+   "store": "Noon",
+   "price": 1124,
+   "was": 1290,
+   "host": "noon.com",
+   "name": "R50i — أسود",
+   "url": "https://www.noon.com/egypt-en/anker-soundcore-r50i-black/N70066081V/p/",
+   "note": "الصفحة كاتبة إنه فاضل قطعتين في المخزون، والتوصيل بحلول 17 ديسمبر."
+  }
+ ]
+}

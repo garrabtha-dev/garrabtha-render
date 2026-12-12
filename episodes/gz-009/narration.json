@@ -1,0 +1,30 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "model_number": 50,
+  "drivers": 10,
+  "playtime": 10,
+  "playtime_case": 30,
+  "units_jumia": 4,
+  "units_noon": 2,
+  "gap": {
+   "expr": "listing.jumia.price - listing.noon.price"
+  }
+ },
+ "lines": {
+  "00": "نفس السماعة، ونفس الموديل، على متجرين، والفرق بينهم {fact.gap} جنيه.",
+  "01": "أنكر آر {fact.model_number} آي، وصفحة جوميا كاتبة درايفر {fact.drivers} مللي، و{fact.playtime} ساعات تشغيل، و{fact.playtime_case} ساعة مع العلبة.",
+  "02": "على جوميا سعره {listing.jumia.price} جنيه، وكان {listing.jumia.was}، وفاضل {fact.units_jumia} قطع.",
+  "03": "وعلى نون نفس الموديل بـ {listing.noon.price} جنيه، وكان {listing.noon.was}، وفاضل قطعتين.",
+  "04": "الفرق بين السعرين {fact.gap} جنيه، وده حسابي أنا من الرقمين اللي على الصفحتين.",
+  "05": "الأسعار دي وقت بناء الفيديو، ومفيش هنا أي حكم على إن متجر أحسن من التاني."
+ }
+}

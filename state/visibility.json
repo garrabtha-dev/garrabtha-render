@@ -534,6 +534,30 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-12T23:15 UTC: scheduled with publishAt 2026-12-12T23:25:00Z"
+  },
+  "PBGY_QVBV0E": {
+   "episode": "aw-054",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "the long video, publishAt 2026-12-12T23:17Z"
+  },
+  "2a3tQawg5iY": {
+   "episode": "aw-048",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "the long video, publishAt 2026-12-12T23:07Z"
+  },
+  "JlN4iIO7M2Y": {
+   "episode": "aw-046",
+   "shape": "short",
+   "allowed": "public",
+   "note": "the Short-only upload, publishAt 2026-12-12T22:30Z"
+  },
+  "zeqeJ7bfBXs": {
+   "episode": "aw-048",
+   "shape": "short",
+   "allowed": "public",
+   "note": "the Short-only upload, publishAt 2026-12-13T10:00Z"
   }
  }
 }

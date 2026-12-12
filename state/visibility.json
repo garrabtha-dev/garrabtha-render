@@ -480,6 +480,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-12T09:57 UTC: scheduled with publishAt 2026-12-12T18:00:00Z"
+  },
+  "GvuB7vaK0WI": {
+   "episode": "aw-032",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T14:38 UTC: scheduled with publishAt 2026-12-12T16:00:00Z"
+  },
+  "uMGohAveepc": {
+   "episode": "aw-032",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T14:38 UTC: scheduled with publishAt 2026-12-12T16:00:00Z"
   }
  }
 }

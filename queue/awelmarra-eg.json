@@ -2325,8 +2325,8 @@
    "hook": "جبل كاترين أعلى قمة في مصر، وبيقع عليه تلج في الشتا.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/aw-048",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2343,7 +2343,7 @@
     "grok": "missing"
    },
    "source_hint": "Wikipedia Jabal Katherina",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Mount Catherine: highest mountain in Egypt, occasional snowfall on the summit, average minimum about -3 C in winter. Gates pass. Unpublished.",
    "voted_at": "2026-12-07T21:36:00Z"
   },
   {

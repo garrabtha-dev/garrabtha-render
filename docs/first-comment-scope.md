@@ -75,3 +75,28 @@ never a step of the upload run.
 
 On the UI route the session must be signed into the channel that owns the video,
 and it is switched back and read back afterwards, as above.
+
+## The link goes in the description AND the first comment (2026-12-13)
+
+Marwan's instruction, verbatim: «واهم حاجة رابط المنتج من الافلييت» then «اول كومنت ووصف».
+This replaces the older "comment only, never in the caption" rule.
+
+1. The link is the **product's own amazon.eg page** with `tag=1234560c6b-21`, not the
+   amazon.eg home page, whenever the product has a listing.
+2. It goes in **both** places: every description variant (16x9, 9x16, short) and the
+   first comment, with the disclosure line.
+3. Where the product genuinely has no Amazon listing, the tagged link still goes in and
+   the description keeps the neutral "معرفناش نتحقق من عرض أمازون للموديل ده" sentence.
+4. `tools/first_comment.py` builds the block (listings.json `amazon_links` first, then an
+   Amazon card, then the tagged home page) and refuses any url without the tag.
+   `tools/affiliate_link.py --episode X --check` fails when a description lacks it;
+   `--write` adds it. Run `--check` as part of the gates and before an upload.
+5. The comment is still posted only after the video reads public, and `commentCount` plus
+   the comment text are read back afterwards. An upload with no confirmed comment is a
+   failure to report the same day, never something to leave silent.
+
+**Amazon is readable through the crawler, not the browser.** On 2026-12-13 the Anker A1383
+product page returned "EGP2,230.00 ... In Stock" through `tools web_fetch` while the cloud
+browser still could not open amazon.eg. So product links are obtainable: read the product
+page with the crawler, take its `/dp/<ASIN>` url, and append the tag. The older note that
+"amazon.eg is unreachable" was true of the browser only.

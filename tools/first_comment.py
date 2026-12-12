@@ -1,10 +1,20 @@
 #!/usr/bin/env python3
-"""Build the first comment from listings.json, so the affiliate tag cannot be
-forgotten by whoever types the workflow input.
+"""Build the affiliate block from listings.json, so the tag cannot be forgotten
+by whoever types the workflow input.
 
-The comment is where the affiliate links belong (Marwan's rule: the link goes in
-the first comment, never inside the caption text). The tagged url is the one in
-listings.json, which check_facts.py already refuses to pass untagged.
+Marwan's rule changed on 2026-12-13: the affiliate product link goes in the
+description AND in the first comment (before that it was the comment only). The
+link must be the product's own amazon.eg page when the product has one, not the
+amazon.eg home page. Order of preference:
+
+  1. listings.json "amazon_links": [{"label": ..., "url": ...}] - the exact
+     product pages, tag already on them;
+  2. an Amazon card in listings.json "cards" (host amazon.eg);
+  3. the tagged amazon.eg home page, only for a product with no Amazon listing
+     and for a fact episode with no product at all.
+
+Every url must carry tag=1234560c6b-21 or this exits 1: a link without the tag
+earns nothing and is worse than no link.
 
 Usage:
   python3 tools/first_comment.py --episode ep14
@@ -33,6 +43,19 @@ def main():
         print("لينك أمازون:\n%s\n\n%s" % (STORE, DISCLOSURE))
         return
     data = json.loads(lp.read_text(encoding="utf-8"))
+    links = data.get("amazon_links") or []
+    if links:
+        out = ["لينكات أمازون:"]
+        for l in links:
+            url = l.get("url") or ""
+            if TAG not in url:
+                sys.stderr.write("FIRST COMMENT: %s has no %s\n" % (url, TAG))
+                raise SystemExit(1)
+            out.append("%s: %s" % (l.get("label") or "Amazon.eg", url))
+        out.append("")
+        out.append(DISCLOSURE)
+        print("\n".join(out))
+        return
     amazon = [c for c in (data.get("cards") or []) if "amazon.eg" in (c.get("host") or "")]
     if not amazon:
         # listings.json with no Amazon card: still give the tagged store link

@@ -955,8 +955,8 @@
      ]
     }
    },
-   "package": null,
-   "status": "approved",
+   "package": "episodes/aw-019",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2140,8 +2140,8 @@
      ]
     }
    },
-   "package": null,
-   "status": "approved",
+   "package": "episodes/aw-041",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2391,8 +2391,8 @@
      ]
     }
    },
-   "package": null,
-   "status": "approved",
+   "package": "episodes/aw-043",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2777,8 +2777,8 @@
      ]
     }
    },
-   "package": null,
-   "status": "approved",
+   "package": "episodes/aw-052",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2955,8 +2955,8 @@
      ]
     }
    },
-   "package": null,
-   "status": "approved",
+   "package": "episodes/aw-055",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -3084,8 +3084,8 @@
      ]
     }
    },
-   "package": null,
-   "status": "approved",
+   "package": "episodes/aw-056",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",

@@ -2470,8 +2470,8 @@
    "hook": "جبال البحرية فيها خام حديد، وده من أقدم مناطق التعدين في مصر.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/aw-053",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2488,7 +2488,7 @@
     "grok": "missing"
    },
    "source_hint": "Wikipedia Bahariya Oasis",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Bahariya Oasis: iron ore mining is one of the main sectors, and dinosaur fossils in the Bahariya Formation date to about 100 to 95 million years ago. Gates pass. Unpublished.",
    "voted_at": "2026-12-07T21:36:00Z"
   },
   {

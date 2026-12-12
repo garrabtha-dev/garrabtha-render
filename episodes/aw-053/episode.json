@@ -1,0 +1,197 @@
+{
+ "slug": "aw-053",
+ "channel": "awelmarra-eg",
+ "fps": 25,
+ "motion_default": "hold",
+ "variants": {
+  "16x9": {
+   "scenes": [
+    {
+     "start": 0.0,
+     "end": 5.232,
+     "source": "build/16x9_spec_00.png",
+     "template": "card_hold",
+     "shot": "card_hold",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 5.232,
+     "end": 9.456,
+     "source": "build/16x9_spec_01.png",
+     "template": "card_hold",
+     "shot": "card_hold",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 9.456,
+     "end": 14.52,
+     "source": "build/16x9_spec_02.png",
+     "template": "card_hold",
+     "shot": "card_hold",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 14.52,
+     "end": 20.256,
+     "source": "build/16x9_spec_03.png",
+     "template": "card_hold",
+     "shot": "card_hold",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    }
+   ],
+   "audio": {
+    "clips": [
+     {
+      "file": "audio/00.m4a",
+      "start": 0.0,
+      "end": 5.232,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/01.m4a",
+      "start": 0.0,
+      "end": 4.224,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/02.m4a",
+      "start": 0.0,
+      "end": 5.064,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/03.m4a",
+      "start": 0.0,
+      "end": 5.736,
+      "character": "garrabtha_narrator"
+     }
+    ]
+   }
+  },
+  "9x16": {
+   "scenes": [
+    {
+     "start": 0.0,
+     "end": 5.232,
+     "source": "build/9x16_spec_00.png",
+     "template": "card_hold",
+     "shot": "card_hold",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 5.232,
+     "end": 9.456,
+     "source": "build/9x16_spec_01.png",
+     "template": "card_hold",
+     "shot": "card_hold",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 9.456,
+     "end": 14.52,
+     "source": "build/9x16_spec_02.png",
+     "template": "card_hold",
+     "shot": "card_hold",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 14.52,
+     "end": 20.256,
+     "source": "build/9x16_spec_03.png",
+     "template": "card_hold",
+     "shot": "card_hold",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    }
+   ],
+   "audio": {
+    "clips": [
+     {
+      "file": "audio/00.m4a",
+      "start": 0.0,
+      "end": 5.232,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/01.m4a",
+      "start": 0.0,
+      "end": 4.224,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/02.m4a",
+      "start": 0.0,
+      "end": 5.064,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/03.m4a",
+      "start": 0.0,
+      "end": 5.736,
+      "character": "garrabtha_narrator"
+     }
+    ]
+   }
+  },
+  "short": {
+   "scenes": [
+    {
+     "start": 0.0,
+     "end": 5.232,
+     "source": "build/9x16_spec_00.png",
+     "template": "card_hold",
+     "shot": "card_hold",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 5.232,
+     "end": 9.456,
+     "source": "build/9x16_spec_01.png",
+     "template": "card_hold",
+     "shot": "card_hold",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    },
+    {
+     "start": 9.456,
+     "end": 14.52,
+     "source": "build/9x16_spec_02.png",
+     "template": "card_hold",
+     "shot": "card_hold",
+     "character": "garrabtha_narrator",
+     "motion": "hold"
+    }
+   ],
+   "audio": {
+    "clips": [
+     {
+      "file": "audio/00.m4a",
+      "start": 0.0,
+      "end": 5.232,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/01.m4a",
+      "start": 0.0,
+      "end": 4.224,
+      "character": "garrabtha_narrator"
+     },
+     {
+      "file": "audio/02.m4a",
+      "start": 0.0,
+      "end": 5.064,
+      "character": "garrabtha_narrator"
+     }
+    ]
+   }
+  }
+ }
+}

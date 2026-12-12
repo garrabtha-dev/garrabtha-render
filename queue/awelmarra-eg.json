@@ -1452,7 +1452,7 @@
     }
    },
    "cards": null,
-   "package": null,
+   "package": "episodes/aw-032",
    "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
@@ -1470,7 +1470,8 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-07T16:35:00Z",
-   "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z"
+   "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z",
+   "note": " Uploading for the 2026-12-12 16:00Z slot; Short given its own title \"أسوان كان اسمها سييني\" before upload."
   },
   {
    "id": "aw-033",

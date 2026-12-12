@@ -881,6 +881,44 @@
    "check_urls": "https://www.jumia.com.eg/philips-3000-series-airfryer-l-air-fryer-4.1l-0.8kg-digital-hd925291-134019449.html|https://www.jumia.com.eg/tefal-easy-fry-classic-air-fryer-4.2l-1500w-with-adjustable-temperature-black-ey201827-135048959.html",
    "note": "rejected 2026-12-11 08:14 Cairo. ChatGPT refused because the Tefal page is sold out, and our own read of the Jumia page confirms it: 'OUT OF STOCK / Sold out' while still printing EGP 4,199. A sold-out price is not a buyable price, so the pair is dead.",
    "voted_at": "2026-12-11T08:14:00Z"
+  },
+  {
+   "id": "gz-031",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "قلاية هوائية 9 لتر ولا 7.5 لتر: السعة بضغف السعر",
+   "hook": "فريش 9 لتر بـ6,649 والدس بي 7.5 لتر بـ3,389: لتر ونص زيادة بـ3,260 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_vote",
+   "check_urls": "https://www.jumia.com.eg/fresh-digital-air-fryer-9-liters-dual-basket-2400w-134793789.html|https://www.jumia.com.eg/dsp-air-fryer-1600w-7.5l-kb2139-134768666.html",
+   "note": "written 2026-12-13 00:10 Cairo. Both Jumia pages read live at that minute: Fresh 9 L dual-basket 2400 W in stock EGP 6,649 (was 9,999), units left; DSP 7.5 L 1600 W in stock EGP 3,389 (was 4,348), units left. Needs 3/3 vote; prices re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-032",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نفس السعر تقريباً: 7.5 لتر بـ3,389 ولا 5 لتر بـ3,145؟",
+   "hook": "فرق 244 جنيه بس، والسعة بتفرق لترين ونص.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_vote",
+   "check_urls": "https://www.jumia.com.eg/dsp-air-fryer-1600w-7.5l-kb2139-134768666.html|https://www.jumia.com.eg/fresh-faf-d1500b-air-fryer-digital-5-liter-1500-watt-black-135110037.html",
+   "note": "written 2026-12-13 00:10 Cairo. Both Jumia pages read live at that minute: DSP 7.5 L 1600 W in stock EGP 3,389 (was 4,348); Fresh FAF-D1500B 5 L 1500 W in stock EGP 3,145 (was 4,493). Needs 3/3 vote; prices re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
   }
  ]
 }

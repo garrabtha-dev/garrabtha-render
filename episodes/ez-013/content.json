@@ -1,0 +1,77 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/liberty5_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "Liberty ولا برو",
+    "bullets": [
+     "أنكر",
+     "سعرين"
+    ],
+    "image": "img/liberty5.jpg"
+   },
+   {
+    "headline": "Liberty",
+    "bullets": [
+     "48 ساعة تشغيل",
+     "بلوتوث أحدث إصدار"
+    ],
+    "image": "img/liberty5.jpg"
+   },
+   null,
+   {
+    "headline": "Liberty برو",
+    "bullets": [
+     "11,999 جنيه",
+     "28 ساعة تشغيل"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "7,700 جنيه",
+     "حسابي من السعرين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الزيادة عشان إيه",
+    "bullets": [
+     "عزل صوت أقوى",
+     "مش البطارية"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "سعرين مختلفين",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير"
+ }
+}

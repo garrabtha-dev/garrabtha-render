@@ -351,14 +351,14 @@
   },
   {
    "id": "ez-013",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ezaytekhtar",
    "title": "سماعات Liberty 5 ولا Liberty 5 Pro: الفرق الحقيقي في إيه؟",
    "hook": "الاسم قريب والسعر مختلف. الفرق في اللي بتدفع فيه فعلًا: عزل الضوضاء وجودة الصوت، مش الشكل.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-013",
+   "status": "ready_to_upload",
    "check_urls": "https://2b.com.eg/en/anker-soundcore-liberty-5-tws-a3957h31-blue.html|https://2b.com.eg/en/anker-soundcore-liberty-5-pro-earbuds-white.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {

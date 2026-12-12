@@ -26,6 +26,36 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 MIN_GAP = 0.12
+MAX_GAP = 1.6          # a gap bigger than the cheaper price is not a comparison
+MIN_PRICE = 200.0      # below this the numbers are noise
+BAD_WORDS = ("new arrivals", "extra ", "%off", "off -", "promo", "bundle", "generic")
+
+
+def junk(name):
+    n = (name or "").lower()
+    if len(n) < 12:
+        return True
+    return any(b in n for b in BAD_WORDS)
+
+
+TYPE_WORDS = ("blender", "kettle", "iron", "fan", "microwave", "headphone", "earbud",
+              "earphone", "headset", "speaker", "tablet", "printer", "keyboard", "monitor",
+              "watch", "vacuum", "cleaner", "juicer", "toaster", "coffee", "dispenser",
+              "heater", "processor", "mixer", "fryer", "sandwich", "shaver", "straightener")
+
+
+def types(name):
+    n = (name or "").lower()
+    return {w for w in TYPE_WORDS if w in n}
+
+
+def clean(name):
+    n = re.split(r"\s*EGP|\s*\|", name or "")[0]
+    return " ".join(n.split())[:80]
+
+
+def tokens(name):
+    return {w for w in re.split(r"[^a-z0-9]+", (name or "").lower()) if len(w) >= 3}
 
 
 def money(s):
@@ -92,16 +122,25 @@ def main():
                     continue
                 if family(x["name"]) == family(y["name"]):
                     continue
+                if junk(x["name"]) or junk(y["name"]):
+                    continue
+                if x["price"] < MIN_PRICE:
+                    continue
+                tx, ty = types(x["name"]), types(y["name"])
+                if not tx or not (tx & ty):
+                    continue
                 gap = y["price"] - x["price"]
                 if gap <= 0 or gap / max(x["price"], 1) < MIN_GAP:
+                    continue
+                if gap / max(x["price"], 1) > MAX_GAP:
                     continue
                 tid = "%s-%03d" % (prefix, nxt)
                 nxt += 1
                 topic = {
                     "id": tid, "day": None, "channel": a.channel,
-                    "title": "%s ولا %s: فرق %s جنيه" % (x["name"][:38], y["name"][:38], int(gap)),
+                    "title": "%s ولا %s: فرق %s جنيه" % (clean(x["name"])[:38], clean(y["name"])[:38], int(gap)),
                     "hook": "%s بـ%s و%s بـ%s، والفرق %s جنيه." % (
-                        x["name"][:30], int(x["price"]), y["name"][:30], int(y["price"]), int(gap)),
+                        clean(x["name"])[:30], int(x["price"]), clean(y["name"])[:30], int(y["price"]), int(gap)),
                     "script": None, "cards": None, "package": None, "status": "candidate",
                     "check_urls": x["url"] + "|" + y["url"],
                     "note": "harvested %s 2026-12-13 from a live category page: %s %s EGP, %s %s EGP. "

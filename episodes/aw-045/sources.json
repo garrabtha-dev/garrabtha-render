@@ -1,0 +1,22 @@
+{
+ "card_source": {
+  "url": "https://en.wikipedia.org/wiki/Solar_eclipse",
+  "read_at": "2026-12-12",
+  "quote": "because the Moon's orbit is tilted at about 5 degrees to Earth's orbit, its shadow usually misses Earth"
+ },
+ "tilt": {
+  "url": "https://en.wikipedia.org/wiki/Solar_eclipse",
+  "read_at": "2026-12-12",
+  "quote": "The Moon's orbit around Earth is inclined at an angle of just over 5 degrees to the plane of Earth's orbit around the Sun"
+ },
+ "min_year": {
+  "url": "https://en.wikipedia.org/wiki/Solar_eclipse",
+  "read_at": "2026-12-12",
+  "quote": "resulting in at least two, and up to five, solar eclipses each year"
+ },
+ "max_year": {
+  "url": "https://en.wikipedia.org/wiki/Solar_eclipse",
+  "read_at": "2026-12-12",
+  "quote": "there can be as many as five"
+ }
+}

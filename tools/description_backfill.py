@@ -62,6 +62,8 @@ def main():
     ap.add_argument("--episode", required=True)
     ap.add_argument("--video", required=True)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--force", action="store_true",
+                    help="rewrite the description even when it already carries a tag")
     a = ap.parse_args()
     token = access_token(a.token_file)
     q = urllib.parse.urlencode({"part": "snippet,status", "id": a.video})
@@ -73,11 +75,13 @@ def main():
     sn = it["snippet"]
     desc = sn.get("description") or ""
     print("%s %s | %s | privacy %s" % (a.video, a.episode, sn.get("title"), it["status"]["privacyStatus"]))
-    if TAG in desc:
+    if TAG in desc and not a.force:
         print("  already carries the tag, nothing to do")
         return
     blk = affiliate_block(a.episode)
-    new_desc = desc.rstrip() + "\n\n" + blk
+    import re as _re
+    head = _re.split(r"\n\s*\n\s*(?:لينك أمازون:|لينكات أمازون:)", desc)[0].rstrip() if a.force else desc.rstrip()
+    new_desc = head + "\n\n" + blk
     print("  description %d -> %d chars" % (len(desc), len(new_desc)))
     if a.dry_run:
         print("  dry run, not written")

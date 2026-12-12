@@ -36,6 +36,8 @@ def main():
     ap.add_argument("--episode", required=True)
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--write", action="store_true")
+    ap.add_argument("--rewrite", action="store_true",
+                    help="replace an existing affiliate block with the current one (for a product link)")
     a = ap.parse_args()
     yp = ROOT / "episodes" / a.episode / "youtube.json"
     if not yp.exists():
@@ -56,6 +58,22 @@ def main():
           % (a.episode, present or "none", missing or "none"))
     if a.check:
         raise SystemExit(1 if missing else 0)
+    if a.rewrite:
+        import re as _re
+        changed = []
+        for key, meta in data.items():
+            if not isinstance(meta, dict) or "description" not in meta:
+                continue
+            desc = meta["description"] or ""
+            head = _re.split(r"\n\s*\n\s*(?:لينك أمازون:|لينكات أمازون:)", desc)[0].rstrip()
+            new = head + "\n\n" + blk
+            if new != desc:
+                meta["description"] = new
+                changed.append(key)
+        if changed:
+            yp.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+            print("rewrote %s: %s" % (a.episode, changed))
+        return
     if a.write and missing:
         for key in missing:
             desc = data[key]["description"] or ""

@@ -1453,7 +1453,7 @@
    },
    "cards": null,
    "package": "episodes/aw-032",
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1471,7 +1471,12 @@
    },
    "voted_at": "2026-12-07T16:35:00Z",
    "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z",
-   "note": " Uploading for the 2026-12-12 16:00Z slot; Short given its own title \"أسوان كان اسمها سييني\" before upload."
+   "note": " Uploading for the 2026-12-12 16:00Z slot; Short given its own title \"أسوان كان اسمها سييني\" before upload. Published 2026-12-12 18:00 Cairo; both ids read back public at 18:07 Cairo.",
+   "published_at": "2026-12-12T16:00:19Z",
+   "published_ids": {
+    "16x9": "GvuB7vaK0WI",
+    "short": "uMGohAveepc"
+   }
   },
   {
    "id": "aw-033",

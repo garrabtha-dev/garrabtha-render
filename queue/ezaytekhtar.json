@@ -775,10 +775,10 @@
    "script": null,
    "cards": null,
    "package": "episodes/ez-026",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/anker-r50i-true-wireless-earbuds-a3949h11-black-51424826.html|https://www.jumia.com.eg/anker-soundcore-r50i-nc-wireless-earbuds-a3959h11-black-135205471.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
-   "note": "approved 3/3 at 2026-12-08 15:35 and 17:03 Cairo: ChatGPT yes, Gemini yes, Meta yes. All three opened the two Jumia pages. Binding conditions are recorded verbatim in vote; the build must state both model numbers, keep to the published specs table only, never judge sound, never compare an attribute one page does not publish, re-read both prices at build, and say the 444 gap is the store price at recording time and can change. Built 2026-12-11 19:01 Cairo: R50i 1,255 (4 left) vs R50i NC 1,699 (5 left), gap 444 computed; all gates pass.",
+   "note": "approved 3/3 at 2026-12-08 15:35 and 17:03 Cairo: ChatGPT yes, Gemini yes, Meta yes. All three opened the two Jumia pages. Binding conditions are recorded verbatim in vote; the build must state both model numbers, keep to the published specs table only, never judge sound, never compare an attribute one page does not publish, re-read both prices at build, and say the 444 gap is the store price at recording time and can change. Built 2026-12-11 19:01 Cairo: R50i 1,255 (4 left) vs R50i NC 1,699 (5 left), gap 444 computed; all gates pass. Published 2026-12-12 16:00 Cairo; both ids read back public at 16:08 Cairo.",
    "voted_at": "2026-12-08T17:03:00Z",
    "vote": {
     "chatgpt": {
@@ -794,6 +794,11 @@
      "condition": "موافق على النشر بشرط: الفيديو يقول بس اللي مكتوب في صفحتين جوميا، وما يضيفش أي حكم على الصوت ولا أي مواصفة مش مكتوبة في الصفحتين. ممنوع تمامًا عبارات زي: صوته أحلى، الباس أقوى، أنقى، تجربة سمعية أفضل، أو أي تقييم سمعي من أي نوع. وممنوع تقارن في حاجة صفحة من الصفحتين ما ذكرتهاش: صفحة الـ R50i العادي ما ذكرتش إصدار البلوتوث، فمينفعش تقول إن الـ NC بلوتوثه أحدث. المقارنة المسموح بيها: السعر 1,255 مقابل 1,699، الدرايفر 10mm للاتنين، إلغاء الضوضاء مش مذكور مقابل Adaptive Hybrid ANC + Transparency، المكالمات 2 Mic + AI-enhanced مقابل 4 Mics + AI-Noise Reduction، التشغيل 10/30 ساعة مقابل 10/45 ساعة، المقاومة IPX5 مقابل IP54، البلوتوث مش مذكور مقابل Bluetooth 5.4 + SBC & AAC، مميزات إضافية تطبيق soundcore مقابل تطبيق soundcore + شحن سريع + Multipoint + Custom EQ + Find my buds + أزرار قابلة للتخصيص. ولازم يتقال بنفس الصيغة: فرق السعر 444 جنيه وهو السعر المنشور على جوميا وقت تسجيل الفيديو وممكن يتغير؛ وIPX5 وIP54 مش معناهم إن واحد أحسن، الفيديو يذكر الرقمين زي ما هما من غير حكم إن واحد أقوى أو أحسن."
     },
     "grok": "missing"
+   },
+   "published_at": "2026-12-12T14:00:01Z",
+   "published_ids": {
+    "16x9": "HYIhQ6bEL-s",
+    "short": "3NrhoyNP4Gk"
    }
   }
  ]

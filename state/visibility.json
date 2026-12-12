@@ -528,6 +528,12 @@
    "shape": "16x9",
    "allowed": "public",
    "note": "declared at upload 2026-12-12T22:46 UTC: scheduled with publishAt 2026-12-12T22:52:00Z"
+  },
+  "itgHMUex-OM": {
+   "episode": "ez-013",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T23:15 UTC: scheduled with publishAt 2026-12-12T23:25:00Z"
   }
  }
 }

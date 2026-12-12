@@ -574,14 +574,14 @@
   },
   {
    "id": "ez-020",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ezaytekhtar",
    "title": "خلاط 1000 واط: كينوود ولا سوكاني؟",
    "hook": "مقارنة بين خلاطين من صفحتي منتج على 2b.com.eg: صفحة بائع واحدة مثبتة لكل واحد، والمقارنة في القدرة وسعة الوعاء والسرعات والملحقات المكتوبة على الصفحتين فقط، بدون أي حكم على الأداء أو تجربة الاستخدام.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-020",
+   "status": "ready_to_upload",
    "check_urls": "https://2b.com.eg/en/kenwood-blender-1000-watt-blm45-one-year-warranty.html|https://2b.com.eg/en/sokany-3-in-1-blender-1000-watt-1-6-liter-with-chopper-and-grinder-black-sk-178n.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {

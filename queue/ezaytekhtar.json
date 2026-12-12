@@ -1598,6 +1598,1849 @@
     "meta": null,
     "grok": "missing"
    }
+  },
+  {
+   "id": "ez-069",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "G-Tab T9 Pro 10.1 Inch 12GB RAM 128GB  ولا Lenovo Tab One Tablet Single SIM, 128G: فرق 1191 جنيه",
+   "hook": "G-Tab T9 Pro 10.1 Inch 12GB RA بـ6469 وLenovo Tab One Tablet Single S بـ7660، والفرق 1191 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html|https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: G-Tab T9 Pro 10.1 Inch 12GB RAM 128GB An 6469 EGP, Lenovo Tab One Tablet Single SIM, 128GB, 7660 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-070",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Lenovo Lenovo- Tab One 4Gb 128 4G Clea ولا Honor honor-pad-x7-tablet-128gb-4gb-ra: فرق 986 جنيه",
+   "hook": "Lenovo Lenovo- Tab One 4Gb 128 بـ6999 وHonor honor-pad-x7-tablet-128g بـ7985، والفرق 986 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/lenovo-lenovo-tab-one-4gb-128-4g-clear-case-135178708.html|https://www.jumia.com.eg/honor-honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133980803.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Lenovo Lenovo- Tab One 4Gb 128 4G Clear  6999 EGP, Honor honor-pad-x7-tablet-128gb-4gb-ram- 7985 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-071",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Lenovo Tab One Tablet Single SIM, 128G ولا Honor Pad X7 Single SIM, 128GB, 4GB RA: فرق 1262 جنيه",
+   "hook": "Lenovo Tab One Tablet Single S بـ7728 وHonor Pad X7 Single SIM, 128GB بـ8990، والفرق 1262 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958087.html|https://www.jumia.com.eg/honor-pad-x7-single-sim-128gb-4gb-ram-4g-lte-grey-134043894.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Lenovo Tab One Tablet Single SIM, 128GB, 7728 EGP, Honor Pad X7 Single SIM, 128GB, 4GB RAM, 8990 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-072",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Honor Pad X7 Tablet, 128GB, 4GB RAM, W ولا Samsung Galaxy Tab A11 4G Gray 4GB RAM: فرق 1135 جنيه",
+   "hook": "Honor Pad X7 Tablet, 128GB, 4G بـ7990 وSamsung Galaxy Tab A11 4G Gray بـ9125، والفرق 1135 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html|https://www.jumia.com.eg/samsung-galaxy-tab-a11-4g-gray-4gb-ram-64gb-middle-east-version-135490549.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Honor Pad X7 Tablet, 128GB, 4GB RAM, Wi- 7990 EGP, Samsung Galaxy Tab A11 4G Gray 4GB RAM 6 9125 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-073",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Lenovo Tab One Tablet Single SIM, 64GB ولا Infinix XPAD 30E 4/128GB - 4G SIM card: فرق 1305 جنيه",
+   "hook": "Lenovo Tab One Tablet Single S بـ8350 وInfinix XPAD 30E 4/128GB - 4G  بـ9655، والفرق 1305 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html|https://www.jumia.com.eg/infinix-xpad-30e-4128gb-4g-sim-card-forest-green-134219548.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Lenovo Tab One Tablet Single SIM, 64GB,  8350 EGP, Infinix XPAD 30E 4/128GB - 4G SIM card F 9655 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-074",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Samsung Galaxy Tab A11 4G Silver 4GB R ولا Honor Pad X8b Kids Edition 4GB RAM 128: فرق 2474 جنيه",
+   "hook": "Samsung Galaxy Tab A11 4G Silv بـ9125 وHonor Pad X8b Kids Edition 4GB بـ11599، والفرق 2474 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/samsung-galaxy-tab-a11-4g-silver-4gb-ram-64gb-middle-east-version-135491082.html|https://www.jumia.com.eg/honor-pad-x8b-kids-edition-4gb-ram-128gb-wifi-with-kids-protective-cover-space-grey-134515544.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Samsung Galaxy Tab A11 4G Silver 4GB RAM 9125 EGP, Honor Pad X8b Kids Edition 4GB RAM 128GB 11599 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-075",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Infinix XPAD 30E Tablet ,128 GB ,4 GB  ولا Lenovo Tab Single SIM, 128GB, 4GB RAM,: فرق 2467 جنيه",
+   "hook": "Infinix XPAD 30E Tablet ,128 G بـ9333 وLenovo Tab Single SIM, 128GB,  بـ11800، والفرق 2467 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/infinix-xpad-30e-tablet-128-gb-4-gb-4g-single-sim-forest-green-135231266.html|https://www.jumia.com.eg/lenovo-tab-single-sim-128gb-4gb-ram-4g-lte-luna-grey-134133219.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Infinix XPAD 30E Tablet ,128 GB ,4 GB ,4 9333 EGP, Lenovo Tab Single SIM, 128GB, 4GB RAM, 4 11800 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-076",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Infinix XPAD 30E Tablet ,128 GB ,4 GB  ولا Huawei Matepad 11 Se Tablet Wi-Fi Only: فرق 3157 جنيه",
+   "hook": "Infinix XPAD 30E Tablet ,128 G بـ9333 وHuawei Matepad 11 Se Tablet Wi بـ12490، والفرق 3157 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/infinix-xpad-30e-tablet-128-gb-4-gb-4g-single-sim-dreamy-purple-135229596.html|https://www.jumia.com.eg/huawei-matepad-11-se-tablet-wi-fi-only-128gb-4gb-ram-nubela-grey-134423871.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Infinix XPAD 30E Tablet ,128 GB ,4 GB ,4 9333 EGP, Huawei Matepad 11 Se Tablet Wi-Fi Only,  12490 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-077",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Honor Pad X9a 11.5 Inch 128GB 8GB RAM  ولا Lenovo Idea Tab 5G 8GB RAM 128GB Folio: فرق 3244 جنيه",
+   "hook": "Honor Pad X9a 11.5 Inch 128GB  بـ15555 وLenovo Idea Tab 5G 8GB RAM 128 بـ18799، والفرق 3244 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/honor-pad-x9a-11.5-inch-128gb-8gb-ram-single-4g-gray-with-flip-cover-133525578.html|https://www.jumia.com.eg/lenovo-idea-tab-5g-8gb-ram-128gb-folio-case-pen-lte-luna-grey-135525466.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Honor Pad X9a 11.5 Inch 128GB 8GB RAM ,S 15555 EGP, Lenovo Idea Tab 5G 8GB RAM 128GB Folio C 18799 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-078",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Honor Pad X9a Tablet, 11.5 Inch, 128GB ولا Lenovo Idea Tab Tablet, 128GB, 8GB RAM: فرق 3325 جنيه",
+   "hook": "Honor Pad X9a Tablet, 11.5 Inc بـ15555 وLenovo Idea Tab Tablet, 128GB, بـ18880، والفرق 3325 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/honor-pad-x9a-tablet-11.5-inch-128gb-8gb-ram-wi-fi-only-grey-133601449.html|https://www.jumia.com.eg/lenovo-idea-tab-tablet-128gb-8gb-ram-wi-fi-only-luna-grey-134101613.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Honor Pad X9a Tablet, 11.5 Inch, 128GB,  15555 EGP, Lenovo Idea Tab Tablet, 128GB, 8GB RAM,  18880 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-079",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Samsung Galaxy Tab A11 Plus Single SIM ولا Lenovo Idea Tab Single SIM, 128GB, 8GB: فرق 2991 جنيه",
+   "hook": "Samsung Galaxy Tab A11 Plus Si بـ15999 وLenovo Idea Tab Single SIM, 12 بـ18990، والفرق 2991 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/samsung-galaxy-tab-a11-plus-single-sim-128gb-6gb-ram-5g-silver-135301909.html|https://www.jumia.com.eg/lenovo-idea-tab-single-sim-128gb-8gb-ram-5g-luna-grey-134172388.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Samsung Galaxy Tab A11 Plus Single SIM,  15999 EGP, Lenovo Idea Tab Single SIM, 128GB, 8GB R 18990 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-080",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Samsung Pad X9a Tablet ,128 GB ,8 GB , ولا Xiaomi Redmi Pad 2 8GB Ram, 256GB -Min: فرق 3471 جنيه",
+   "hook": "Samsung Pad X9a Tablet ,128 GB بـ15999 وXiaomi Redmi Pad 2 8GB Ram, 25 بـ19470، والفرق 3471 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/samsung-pad-x9a-tablet-128-gb-8-gb-wifi-single-sim-gray-135255432.html|https://www.jumia.com.eg/xiaomi-redmi-pad-2-8gb-ram-256gb-mint-green-133850973.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Samsung Pad X9a Tablet ,128 GB ,8 GB ,Wi 15999 EGP, Xiaomi Redmi Pad 2 8GB Ram, 256GB -Mint  19470 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-081",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Honor Pad X9a - 128GB/8GB (LTE) - Grey ولا Lenovo Idea Tab Single SIM, 256GB, 8GB: فرق 3975 جنيه",
+   "hook": "Honor Pad X9a - 128GB/8GB (LTE بـ16015 وLenovo Idea Tab Single SIM, 25 بـ19990، والفرق 3975 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/honor-pad-x9a-128gb8gb-lte-grey-flip-cover-134225162.html|https://www.jumia.com.eg/lenovo-idea-tab-single-sim-256gb-8gb-ram-5g-luna-grey-134172386.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Honor Pad X9a - 128GB/8GB (LTE) - Grey + 16015 EGP, Lenovo Idea Tab Single SIM, 256GB, 8GB R 19990 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-082",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Huawei MatePad SE 11 Tablet, 8GB RAM,  ولا Honor Pad 20 12.1 inch - 6GB RAM - 256: فرق 9850 جنيه",
+   "hook": "Huawei MatePad SE 11 Tablet, 8 بـ16649 وHonor Pad 20 12.1 inch - 6GB R بـ26499، والفرق 9850 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/huawei-matepad-se-11-tablet-8gb-ram-128gb-7700mah-22.5w-fast-charging-crystal-blue-135233020.html|https://www.jumia.com.eg/honor-pad-20-12.1-inch-6gb-ram-256gb-wifi-uk-charger-keyboard-pen-inbox-gray-135489309.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Huawei MatePad SE 11 Tablet, 8GB RAM, 12 16649 EGP, Honor Pad 20 12.1 inch - 6GB RAM - 256GB 26499 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-083",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Honor Pad X9a Single SIM Tablet, 11.5  ولا Apple 11-inch iPad A16 chip with Wi-Fi: فرق 10228 جنيه",
+   "hook": "Honor Pad X9a Single SIM Table بـ16660 وApple 11-inch iPad A16 chip wi بـ26888، والفرق 10228 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/honor-pad-x9a-single-sim-tablet-11.5-inch-128gb-8gb-ram-4g-lte-grey-133601453.html|https://www.jumia.com.eg/apple-11-inch-ipad-a16-chip-with-wi-fi-128gb-blue-middle-east-version-133599026.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Honor Pad X9a Single SIM Tablet, 11.5 In 16660 EGP, Apple 11-inch iPad A16 chip with Wi-Fi - 26888 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-084",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Xiaomi TABLET PAD Redmi SE 8GB RAM 256 ولا Apple 11-inch iPad A16 chip with Wi-Fi: فرق 10201 جنيه",
+   "hook": "Xiaomi TABLET PAD Redmi SE 8GB بـ16687 وApple 11-inch iPad A16 chip wi بـ26888، والفرق 10201 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/xiaomi-tablet-pad-redmi-se-8gb-ram-256gb-rom-graphite-grey-80865149.html|https://www.jumia.com.eg/apple-11-inch-ipad-a16-chip-with-wi-fi-128gb-silver-middle-east-version-133599028.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Xiaomi TABLET PAD Redmi SE 8GB RAM 256GB 16687 EGP, Apple 11-inch iPad A16 chip with Wi-Fi - 26888 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-085",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Apple iPad (A16) 10.86-Inch - 128GB -  ولا Apple 11-inch iPad A16 chip with Wi-Fi: فرق 6841 جنيه",
+   "hook": "Apple iPad (A16) 10.86-Inch -  بـ26999 وApple 11-inch iPad A16 chip wi بـ33840، والفرق 6841 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/apple-ipad-a16-10.86-inch-128gb-wi-fi-pink-134614079.html|https://www.jumia.com.eg/apple-11-inch-ipad-a16-chip-with-wi-fi-256gb-silver-middle-east-version-133599003.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Apple iPad (A16) 10.86-Inch - 128GB - Wi 26999 EGP, Apple 11-inch iPad A16 chip with Wi-Fi - 33840 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-086",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Honor Pad 10 Tablet, 12.1 Inch - 256GB ولا Apple 11-inch iPad A16 chip with Wi-Fi: فرق 4360 جنيه",
+   "hook": "Honor Pad 10 Tablet, 12.1 Inch بـ29480 وApple 11-inch iPad A16 chip wi بـ33840، والفرق 4360 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/honor-pad-10-tablet-12.1-inch-256gb8gb-wi-fi-grey-134352278.html|https://www.jumia.com.eg/apple-11-inch-ipad-a16-chip-with-wi-fi-256gb-blue-middle-east-version-133598992.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Honor Pad 10 Tablet, 12.1 Inch - 256GB/8 29480 EGP, Apple 11-inch iPad A16 chip with Wi-Fi - 33840 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-087",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Honor Pad 20 12.1 inch 5G - 8GB RAM -  ولا Apple iPad 2025 (11th Generation) A16 : فرق 4212 جنيه",
+   "hook": "Honor Pad 20 12.1 inch 5G - 8G بـ29899 وApple iPad 2025 (11th Generati بـ34111، والفرق 4212 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/honor-pad-20-12.1-inch-5g-8gb-ram-256gb-uk-charger-keyboard-pen-inbox-gray-135489311.html|https://www.jumia.com.eg/apple-ipad-2025-11th-generation-a16-11-inch-wi-fi-256gb-pink-international-version-133598953.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Honor Pad 20 12.1 inch 5G - 8GB RAM - 25 29899 EGP, Apple iPad 2025 (11th Generation) A16 11 34111 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-088",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Apple iPad 2025 (11th Generation) A16  ولا Apple 11-inch iPad Pro M5 chip Wi-Fi 2: فرق 46800 جنيه",
+   "hook": "Apple iPad 2025 (11th Generati بـ30700 وApple 11-inch iPad Pro M5 chip بـ77500، والفرق 46800 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/apple-ipad-2025-11th-generation-a16-11-inch-wi-fi-128gb-silver-international-version-134664204.html|https://www.jumia.com.eg/apple-11-inch-ipad-pro-m5-chip-wi-fi-256gb-with-oled-space-black-135466977.html",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Apple iPad 2025 (11th Generation) A16 11 30700 EGP, Apple 11-inch iPad Pro M5 chip Wi-Fi 256 77500 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-089",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Mini Speaker Speaker USB 2.0 Mini Digi ولا Bdt Portable Bluetooth Speaker – Power: فرق 60 جنيه",
+   "hook": "Mini Speaker Speaker USB 2.0 M بـ189 وBdt Portable Bluetooth Speaker بـ250، والفرق 60 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/mini-speaker-speaker-usb-2.0-mini-digital-133386116.html|https://www.jumia.com.eg/portable-bluetooth-speaker-powerful-bass-hi-fi-sound-bass-boost-feature-usb-connectivity-built-in-active-music-player-portable-design-bdt-mpg3972628.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: Mini Speaker Speaker USB 2.0 Mini Digita 189 EGP, Bdt Portable Bluetooth Speaker – Powerfu 250 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-090",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Computer Speakers, 2.0 Mini USB Speake ولا Point PT-350 Multimedia USB Soundbar S: فرق 71 جنيه",
+   "hook": "Computer Speakers, 2.0 Mini US بـ199 وPoint PT-350 Multimedia USB So بـ270، والفرق 71 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-computer-speakers-2.0-mini-usb-speaker-for-pc-laptop-compact-design-plug-and-play-desktop-speaker-134654016.html|https://www.jumia.com.eg/point-pt-350-multimedia-usb-soundbar-speaker-6w-stereo-sound-for-pc-laptop-134634514.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: Computer Speakers, 2.0 Mini USB Speaker  199 EGP, Point PT-350 Multimedia USB Soundbar Spe 270 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-091",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Share this product Wireless Bluetooth  ولا RGB Wired Desktop Speakers with USB Po: فرق 170 جنيه",
+   "hook": "Share this product Wireless Bl بـ299 وRGB Wired Desktop Speakers wit بـ469، والفرق 170 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/share-this-product-wireless-bluetooth-touch-lamp-speaker-led-light-white-generic-mpg3968522.html|https://www.jumia.com.eg/generic-rgb-wired-desktop-speakers-with-usb-power-colorful-breathing-light-3.5mm-jack-online-volume-control-portable-pc-laptop-speakers-133940684.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: Share this product Wireless Bluetooth To 299 EGP, RGB Wired Desktop Speakers with USB Powe 469 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-092",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "DS-QAE0206G1-V - Analog Ceiling Speake ولا ZeroTech Ceiling speaker, 3-inch, 6-wa: فرق 85 جنيه",
+   "hook": "DS-QAE0206G1-V - Analog Ceilin بـ490 وZeroTech Ceiling speaker, 3-in بـ575، والفرق 85 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-ds-qae0206g1-v-analog-ceiling-speaker-6w-134491231.html|https://www.jumia.com.eg/zerotech-ceiling-speaker-3-inch-6-watt-frameless-design-with-very-clear-high-quality-sound-134335867.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: DS-QAE0206G1-V - Analog Ceiling Speaker  490 EGP, ZeroTech Ceiling speaker, 3-inch, 6-watt 575 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-093",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Motorcycle Bluetooth Subwoofer Powerfu ولا Bazooka Speaker – Bluetooth / Memory C: فرق 117 جنيه",
+   "hook": "Motorcycle Bluetooth Subwoofer بـ548 وBazooka Speaker – Bluetooth /  بـ665، والفرق 117 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-motorcycle-bluetooth-subwoofer-powerful-sound-with-deep-bass-2-years-warranty-134147136.html|https://www.jumia.com.eg/generic-bazooka-speaker-bluetooth-memory-card-zr5-distinctive-design-delivers-powerful-and-clear-sound-with-support-for-multiple-playback-options-suitable-for-use-inside-the-car-or-during-trips.-134064065.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: Motorcycle Bluetooth Subwoofer Powerful  548 EGP, Bazooka Speaker – Bluetooth / Memory Car 665 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-094",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Fantech HG13 CHIEF Gaming Headset – Bl ولا Uni Tex Megaphone Tex Speaker- YC-148\n: فرق 261 جنيه",
+   "hook": "Fantech HG13 CHIEF Gaming Head بـ699 وUni Tex Megaphone Tex Speaker- بـ960، والفرق 261 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/fantech-hg13-chief-gaming-headset-black-108386887.html|https://www.jumia.com.eg/uni-tex-megaphone-tex-speaker-yc-148-39688763.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: Fantech HG13 CHIEF Gaming Headset – Blac 699 EGP, Uni Tex Megaphone Tex Speaker- YC-148\nEG 960 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-095",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "ZeroTech Ceiling speaker, 6.5-inch, 6W ولا ZeroTech Speaker(zero mini purble) - Z: فرق 264 جنيه",
+   "hook": "ZeroTech Ceiling speaker, 6.5- بـ735 وZeroTech Speaker(zero mini pur بـ999، والفرق 264 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/zerotech-ceiling-speaker-6.5-inch-6w-decorative-design-very-clear-sound-compatible-with-all-types-of-amplifiers-134335870.html|https://www.jumia.com.eg/zerotech-speakerzero-mini-purble-zpcs-p225pe-135055947.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: ZeroTech Ceiling speaker, 6.5-inch, 6W,  735 EGP, ZeroTech Speaker(zero mini purble) - ZPC 999 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-096",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Master Sound System MT118\nEGP 1,000.00 ولا Bosch LC3-UC06E Ceiling Speaker 6 Watt: فرق 195 جنيه",
+   "hook": "Master Sound System MT118\nEGP  بـ1000 وBosch LC3-UC06E Ceiling Speake بـ1195، والفرق 195 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/master-sound-system-mt118-135119225.html|https://www.jumia.com.eg/bosch-lc3-uc06e-ceiling-speaker-6-watt-clear-sound-for-music-indoor-announcements-white-en54-24-certified-134506912.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: Master Sound System MT118\nEGP 1,000.00\nL 1000 EGP, Bosch LC3-UC06E Ceiling Speaker 6 Watt - 1195 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-097",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "VESTAFUTURE sub vestafuture-fus-A428BA ولا Platinum SUB/Platinum/AH-4001 2.1 Blue: فرق 450 جنيه",
+   "hook": "VESTAFUTURE sub vestafuture-fu بـ1200 وPlatinum SUB/Platinum/AH-4001  بـ1650، والفرق 450 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/vestafuture-sub-vestafuture-fus-a428ban-134460706.html|https://www.jumia.com.eg/platinum-subplatinumah-4001-2.1-bluetooth-subwoofer-system-129187469.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: VESTAFUTURE sub vestafuture-fus-A428BAN\n 1200 EGP, Platinum SUB/Platinum/AH-4001 2.1 Blueto 1650 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-098",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Bosch LHM0606/10 Ceiling Speaker – 6W  ولا Hollyland Wireless Microphone Lark A1 : فرق 924 جنيه",
+   "hook": "Bosch LHM0606/10 Ceiling Speak بـ1325 وHollyland Wireless Microphone  بـ2249، والفرق 924 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/bosch-lhm060610-ceiling-speaker-6w-professional-in-ceiling-loudspeaker-for-100v-sound-systems-offices-retail-stores-restaurants-134175406.html|https://www.jumia.com.eg/hollyland-wireless-microphone-lark-a1-duo-type-c-black-134492466.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: Bosch LHM0606/10 Ceiling Speaker – 6W Pr 1325 EGP, Hollyland Wireless Microphone Lark A1 Du 2249 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-099",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Recci Portable Wireless Speaker RSK-W4 ولا Inter Sound Sound System 4 Ceiling Spe: فرق 579 جنيه",
+   "hook": "Recci Portable Wireless Speake بـ2500 وInter Sound Sound System 4 Cei بـ3079، والفرق 579 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/recci-portable-wireless-speaker-rsk-w43-131484174.html|https://www.jumia.com.eg/inter-sound-sound-system-4-ceiling-speakers-30-watt-amplifier-131467598.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: Recci Portable Wireless Speaker RSK-W43\n 2500 EGP, Inter Sound Sound System 4 Ceiling Speak 3079 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-100",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Kisonli K12\nEGP 2,500.00 ولا ZERO Built-in battery-powered speaker : فرق 1050 جنيه",
+   "hook": "Kisonli K12\nEGP 2,500.00 بـ2500 وZERO Built-in battery-powered  بـ3550، والفرق 1050 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/kisonli-k12-135227330.html|https://www.jumia.com.eg/zero-built-in-battery-powered-speaker-with-bluetooth-connectivity-memory-card-slot-usb-port-microphone-input-microphone-included-rgb-lighting-subwoofer-134919929.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: Kisonli K12\nEGP 2,500.00 2500 EGP, ZERO Built-in battery-powered speaker wi 3550 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-101",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Jbl GO 5 - Red\nEGP 2,699.00\nEGP 2,970. ولا ZeroTech (5) 6.5-inch ceiling speakers: فرق 981 جنيه",
+   "hook": "Jbl GO 5 - Red\nEGP 2,699.00\nEG بـ2699 وZeroTech (5) 6.5-inch ceiling  بـ3680، والفرق 981 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/jbl-go-5-red-135356001.html|https://www.jumia.com.eg/zerotech-5-6.5-inch-ceiling-speakers-6w-each-decorative-design-very-clear-sound-compatible-with-all-types-of-amplifiers-134341098.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: Jbl GO 5 - Red\nEGP 2,699.00\nEGP 2,970.00 2699 EGP, ZeroTech (5) 6.5-inch ceiling speakers,  3680 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-102",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "ZeroTech speaker ZPCS-P35BK-Black\nEGP  ولا Hollyland Wireless Microphone Lark M2 : فرق 2300 جنيه",
+   "hook": "ZeroTech speaker ZPCS-P35BK-Bl بـ2699 وHollyland Wireless Microphone  بـ4999، والفرق 2300 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/zerotech-speaker-zpcs-p35bk-black-135055944.html|https://www.jumia.com.eg/hollyland-wireless-microphone-lark-m2-duo-combo-black-134492265.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: ZeroTech speaker ZPCS-P35BK-Black\nEGP 2, 2699 EGP, Hollyland Wireless Microphone Lark M2 Du 4999 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-103",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "ZeroTech Speaker(zero vibe green) - ZP ولا Feelworld FW759 IPS 7 HDMI 4K Monitor\n: فرق 2300 جنيه",
+   "hook": "ZeroTech Speaker(zero vibe gre بـ2699 وFeelworld FW759 IPS 7 HDMI 4K  بـ4999، والفرق 2300 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/zerotech-speakerzero-vibe-green-zpcs-p35gn-135055948.html|https://www.jumia.com.eg/feelworld-fw759-ips-7-hdmi-4k-monitor-134597520.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: ZeroTech Speaker(zero vibe green) - ZPCS 2699 EGP, Feelworld FW759 IPS 7 HDMI 4K Monitor\nEG 4999 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-104",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "ZeroTech speaker 6.5\"ZPCS-P6D\nEGP 5,74 ولا Dob X1 Sound Bar B.T,AUX,USB,Optical,5: فرق 917 جنيه",
+   "hook": "ZeroTech speaker 6.5\"ZPCS-P6D\n بـ5749 وDob X1 Sound Bar B.T,AUX,USB,O بـ6666، والفرق 917 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/zerotech-speaker-6.5zpcs-p6d-135055946.html|https://www.jumia.com.eg/dob-x1-sound-bar-b.tauxusboptical50w-119622575.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: ZeroTech speaker 6.5\"ZPCS-P6D\nEGP 5,749. 5749 EGP, Dob X1 Sound Bar B.T,AUX,USB,Optical,50W 6666 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-105",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Recci Phantom Wireless RGB Speaker RSK ولا VESTAFUTURE 5-in-1 Home Theater\n5\n (1): فرق 1200 جنيه",
+   "hook": "Recci Phantom Wireless RGB Spe بـ6000 وVESTAFUTURE 5-in-1 Home Theate بـ7200، والفرق 1200 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/recci-phantom-wireless-rgb-speaker-rsk-w40-131484172.html|https://www.jumia.com.eg/vestafuture-5-in-1-home-theater-134517322.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: Recci Phantom Wireless RGB Speaker RSK-W 6000 EGP, VESTAFUTURE 5-in-1 Home Theater\n5\n (1)\nE 7200 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-106",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Jbl Harman Flip 7 - Black\n5\n (1)\nEGP 6 ولا ZeroTech speaker 8\"-P8D ZPCS-P8D\nEGP 9: فرق 2909 جنيه",
+   "hook": "Jbl Harman Flip 7 - Black\n5\n ( بـ6290 وZeroTech speaker 8\"-P8D ZPCS-P بـ9199، والفرق 2909 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/jbl-harman-flip-7-black-133585029.html|https://www.jumia.com.eg/zerotech-speaker-8-p8d-zpcs-p8d-135055945.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: Jbl Harman Flip 7 - Black\n5\n (1)\nEGP 6,2 6290 EGP, ZeroTech speaker 8\"-P8D ZPCS-P8D\nEGP 9,1 9199 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-107",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Hollyland Wireless Microphone Lark MAX ولا Jbl PARTY BOX Encore Essential 2 - Bla: فرق 7778 جنيه",
+   "hook": "Hollyland Wireless Microphone  بـ9999 وJbl PARTY BOX Encore Essential بـ17777، والفرق 7778 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/hollyland-wireless-microphone-lark-max-2-ultimate-combo-134492482.html|https://www.jumia.com.eg/jbl-party-box-encore-essential-2-black-133824459.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: Hollyland Wireless Microphone Lark MAX 2 9999 EGP, Jbl PARTY BOX Encore Essential 2 - Black 17777 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-108",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "ZeroTech speaker 8\" trolley-P8DT ZPCS- ولا Jbl Boom box 4 – Most Powerful Portabl: فرق 16581 جنيه",
+   "hook": "ZeroTech speaker 8\" trolley-P8 بـ10299 وJbl Boom box 4 – Most Powerful بـ26880، والفرق 16581 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/zerotech-speaker-8-trolley-p8dt-zpcs-p8dt-135055943.html|https://www.jumia.com.eg/jbl-boom-box-4-most-powerful-portable-waterproof-blue-133928341.html",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: ZeroTech speaker 8\" trolley-P8DT ZPCS-P8 10299 EGP, Jbl Boom box 4 – Most Powerful Portable  26880 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-109",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "WiFi Router Wall Mount Storage Box for ولا 9 PCS WebCam Cover Shutter Magnet Slid: فرق 37 جنيه",
+   "hook": "WiFi Router Wall Mount Storage بـ137 و9 PCS WebCam Cover Shutter Mag بـ175، والفرق 37 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-wifi-router-wall-mount-storage-box-for-wifi-router-wifi-router-cable-box-for-wall-modem-holder-135136150.html|https://www.jumia.com.eg/generic-9-pcs-webcam-cover-shutter-magnet-slider-for-iphone-pc-laptops-and-mobile-phones-generic-53266322.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: WiFi Router Wall Mount Storage Box for W 137 EGP, 9 PCS WebCam Cover Shutter Magnet Slider 175 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-110",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Double-Sided WiFi Router Storage Box\n4 ولا Tablet Stand Desktop , 360 Rotating Ba: فرق 38 جنيه",
+   "hook": "Double-Sided WiFi Router Stora بـ141 وTablet Stand Desktop , 360 Rot بـ180، والفرق 38 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-double-sided-wifi-router-storage-box-134011861.html|https://www.jumia.com.eg/generic-tablet-stand-desktop-360-rotating-base-metal-stand-holder-foldable-with-high-stability-strong-load-bearing-compatible-with-ipad-tablet-mobile-e-reader-silver-134354189.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: Double-Sided WiFi Router Storage Box\n4\n  141 EGP, Tablet Stand Desktop , 360 Rotating Base 180 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-111",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "A stylish and versatile bag for small  ولا 15.6 Inch Waterproof Laptop Sleeve - V: فرق 30 جنيه",
+   "hook": "A stylish and versatile bag fo بـ189 و15.6 Inch Waterproof Laptop Sl بـ220، والفرق 30 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-a-stylish-and-versatile-bag-for-small-laptops-and-documents-equipped-with-133564448.html|https://www.jumia.com.eg/generic-15.6-inch-waterproof-laptop-sleeve-voya-protective-case-deep-blue-134006571.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: A stylish and versatile bag for small la 189 EGP, 15.6 Inch Waterproof Laptop Sleeve - VOY 220 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-112",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "USB 3.0 Flash Drive TransMemory USB Ty ولا A stylish and versatile bag for small : فرق 38 جنيه",
+   "hook": "USB 3.0 Flash Drive TransMemor بـ199 وA stylish and versatile bag fo بـ237، والفرق 38 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-usb-3.0-flash-drive-transmemory-usb-type-a-portable-memory-stick-high-speed-fast-data-transmission-storage-drive-windows-mac-os-computer-file-transfer-135052186.html|https://www.jumia.com.eg/generic-a-stylish-and-versatile-bag-for-small-laptops-and-documents-with-a-lock.-133564446.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: USB 3.0 Flash Drive TransMemory USB Type 199 EGP, A stylish and versatile bag for small la 237 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-113",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "15.6 Inch Waterproof Laptop Sleeve - V ولا Plan A 15.6 Inch Laptop Sleeve Case Fi: فرق 48 جنيه",
+   "hook": "15.6 Inch Waterproof Laptop Sl بـ199 وPlan A 15.6 Inch Laptop Sleeve بـ247، والفرق 48 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-15.6-inch-waterproof-laptop-sleeve-voya-protective-case-black-134006569.html|https://www.jumia.com.eg/plan-a-15.6-inch-laptop-sleeve-case-fits-15.3-inch-tablet-macbook-shockproof-water-resistant-slim-portable-laptop-sleeve-with-zipper-pockets-perfect-for-travel-and-daily-use-blue-133886165.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: 15.6 Inch Waterproof Laptop Sleeve - VOY 199 EGP, Plan A 15.6 Inch Laptop Sleeve Case Fits 247 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-114",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "15.6 Inch Waterproof Laptop Sleeve - V ولا USB WiFi Antenna with Wireless Adapter: فرق 50 جنيه",
+   "hook": "15.6 Inch Waterproof Laptop Sl بـ199 وUSB WiFi Antenna with Wireless بـ249، والفرق 50 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-15.6-inch-waterproof-laptop-sleeve-voya-protective-case-kashmir-134006887.html|https://www.jumia.com.eg/generic-usb-wifi-antenna-with-wireless-adapter-for-laptop-receivers-black-130252810.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: 15.6 Inch Waterproof Laptop Sleeve - VOY 199 EGP, USB WiFi Antenna with Wireless Adapter f 249 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-115",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "15.6 Inch Waterproof Laptop Sleeve - V ولا Plan A 15.6 Inch Laptop Sleeve Case Fi: فرق 76 جنيه",
+   "hook": "15.6 Inch Waterproof Laptop Sl بـ199 وPlan A 15.6 Inch Laptop Sleeve بـ275، والفرق 76 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-15.6-inch-waterproof-laptop-sleeve-voya-protective-case-grey-134006579.html|https://www.jumia.com.eg/plan-a-15.6-inch-laptop-sleeve-case-fits-15.3-inch-tablet-and-macbook-shockproof-and-water-resistant-slim-portable-laptop-sleeve-with-zipper-pockets-perfect-for-travel-and-daily-use-black-133880600.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: 15.6 Inch Waterproof Laptop Sleeve - VOY 199 EGP, Plan A 15.6 Inch Laptop Sleeve Case Fits 275 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-116",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Laptop Cooling Fan Cooler, High-Speed  ولا GtyGo Aluminum 7 in 1 USB C Hub with U: فرق 81 جنيه",
+   "hook": "Laptop Cooling Fan Cooler, Hig بـ283 وGtyGo Aluminum 7 in 1 USB C Hu بـ365، والفرق 81 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-laptop-cooling-fan-cooler-high-speed-side-suction-usb-radiator-with-adjustable-speed-low-noise-external-cooling-system-for-notebook-computers-133944137.html|https://www.jumia.com.eg/gtygo-aluminum-7-in-1-usb-c-hub-with-usb-3.0-usb-c-4k-hdmi-pd-100w-usb-3.0-type-c-data-sdtf-card-reader-adapter-134017071.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: Laptop Cooling Fan Cooler, High-Speed Si 283 EGP, GtyGo Aluminum 7 in 1 USB C Hub with USB 365 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-117",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Cat Smart travel bag with water-resist ولا SHEIN -Extra 20% Off -JF\nSHEIN Women's: فرق 75 جنيه",
+   "hook": "Cat Smart travel bag with wate بـ300 وSHEIN -Extra 20% Off -JF\nSHEIN بـ375، والفرق 75 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/cat-smart-travel-bag-with-water-resistant-material-and-versatile-carrying-options-for-chest-shoulder-or-back.-multiple-pockets-keep-essentials-organized-for-travel-and-adventures.-135187342.html|https://www.jumia.com.eg/shein-womens-fashion-topstitching-crossbody-bag-shoulder-bag-clutch-envelope-bag-134175457.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: Cat Smart travel bag with water-resistan 300 EGP, SHEIN -Extra 20% Off -JF\nSHEIN Women's F 375 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-118",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Force Basic Unisex Backpack Blue Linen ولا Dipelle UltraSlim 13 Inch Laptop Sleev: فرق 71 جنيه",
+   "hook": "Force Basic Unisex Backpack Bl بـ389 وDipelle UltraSlim 13 Inch Lapt بـ460، والفرق 71 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/force-basic-unisex-backpack-blue-linen-134094439.html|https://www.jumia.com.eg/dipelle-ultraslim-13-inch-laptop-sleeve-case-felt-pu-leather-macbook-pro-13-m2m1-13-macbook-air-13.3-ipad-pro-12.9-surface-pro-98-13-134381810.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: Force Basic Unisex Backpack Blue Linen\n5 389 EGP, Dipelle UltraSlim 13 Inch Laptop Sleeve  460 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-119",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Dipelle Professional Felt Laptop Sleev ولا Dipelle UltraSlim 15 Inch Laptop Sleev: فرق 61 جنيه",
+   "hook": "Dipelle Professional Felt Lapt بـ399 وDipelle UltraSlim 15 Inch Lapt بـ460، والفرق 61 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/dipelle-professional-felt-laptop-sleevecase-bag-for-a-royal-look-compatible-with-all-devices-laptop-sleeve-case-storage-bag-felt-portable-notebook-tablet-pc-case-protective-bag-gray-15-inch-134381682.html|https://www.jumia.com.eg/dipelle-ultraslim-15-inch-laptop-sleeve-case-compatible-with-macbook-air-15.3-2024-2023-m3m2-a3114-a2941-surface-laptop-15-hazel-15.6-134381600.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: Dipelle Professional Felt Laptop Sleeve& 399 EGP, Dipelle UltraSlim 15 Inch Laptop Sleeve  460 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-120",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Dipelle Professional Felt Laptop Sleev ولا Dipelle UltraSlim 14 Inch Laptop Sleev: فرق 61 جنيه",
+   "hook": "Dipelle Professional Felt Lapt بـ399 وDipelle UltraSlim 14 Inch Lapt بـ460، والفرق 61 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/dipelle-professional-felt-laptop-sleevecase-bag-for-a-royal-look-compatible-with-all-devices-laptop-sleeve-case-storage-bag-felt-portable-notebook-tablet-pc-case-protective-bag-gray-13-inch-134381591.html|https://www.jumia.com.eg/dipelle-ultraslim-14-inch-laptop-sleeve-case-compatible-with-huawei-matebook-14-hp-chromebook-14-dell-latitude-14-surface-laptop.-brown-14.6-134381792.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: Dipelle Professional Felt Laptop Sleeve& 399 EGP, Dipelle UltraSlim 14 Inch Laptop Sleeve  460 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-121",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Dipelle UltraSlim 11 Inch Laptop Sleev ولا Dipelle DEBEELLE Premium PU Leather & : فرق 60 جنيه",
+   "hook": "Dipelle UltraSlim 11 Inch Lapt بـ460 وDipelle DEBEELLE Premium PU Le بـ520، والفرق 60 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/dipelle-ultraslim-11-inch-laptop-sleeve-case-felt-pu-leather-compatible-with-ipad-air-11-m2-ipad-pro-11-m4-2024-ipad-air-54-10.9-ipad-10.2-10.9-hazel-11-134381737.html|https://www.jumia.com.eg/dipelle-debeelle-premium-pu-leather-soft-felt-laptop-sleeve-case-compatible-with-macbook-airpro-hp-dell-acer-asus-note-all-devices-black-13-inch-134381813.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: Dipelle UltraSlim 11 Inch Laptop Sleeve  460 EGP, Dipelle DEBEELLE Premium PU Leather & So 520 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-122",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Dipelle UltraSlim 15 Inch Laptop Sleev ولا Standard ICE-02 Laptop Cooling Pad wit: فرق 61 جنيه",
+   "hook": "Dipelle UltraSlim 15 Inch Lapt بـ460 وStandard ICE-02 Laptop Cooling بـ521، والفرق 61 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/dipelle-ultraslim-15-inch-laptop-sleeve-case-compatible-with-macbook-air-15.3-2024-2023-m3m2-a3114-a2941-surface-laptop-15-7-3-macbook-pro-15-a1990-a1707-black-15.6-134381808.html|https://www.jumia.com.eg/standard-ice-02-laptop-cooling-pad-with-dual-125mm-blue-led-fans-5-level-adjustable-stand-dual-usb-ports-mobile-holder-134969806.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: Dipelle UltraSlim 15 Inch Laptop Sleeve  460 EGP, Standard ICE-02 Laptop Cooling Pad with  521 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-123",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "GtyGo Foldable Portable Metal Laptop S ولا Force 14\" Laptop Backpack – Diamond Le: فرق 69 جنيه",
+   "hook": "GtyGo Foldable Portable Metal  بـ470 وForce 14\" Laptop Backpack – Di بـ539، والفرق 69 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/gtygo-foldable-portable-metal-laptop-stand-with-detachable-fan-134016949.html|https://www.jumia.com.eg/force-14-laptop-backpack-diamond-leaf-print-echo-leaf-134916573.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: GtyGo Foldable Portable Metal Laptop Sta 470 EGP, Force 14\" Laptop Backpack – Diamond Leaf 539 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-124",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "EAGEAT Pen Flash Drive 3.0 128GB - Met ولا Force Backpack New Edition – Red - Al : فرق 118 جنيه",
+   "hook": "EAGEAT Pen Flash Drive 3.0 128 بـ480 وForce Backpack New Edition – R بـ599، والفرق 118 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/eageat-pen-flash-drive-3.0-128gb-metal-otg-micro-usb-type-c-134489271.html|https://www.jumia.com.eg/force-backpack-new-edition-red-al-ahly-print-2025-134916226.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: EAGEAT Pen Flash Drive 3.0 128GB - Metal 480 EGP, Force Backpack New Edition – Red - Al Ah 599 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-125",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Dipelle Premium Cobra PU Leather Lapto ولا Havit HV-F2069 Laptop Cooling Pad for : فرق 264 جنيه",
+   "hook": "Dipelle Premium Cobra PU Leath بـ650 وHavit HV-F2069 Laptop Cooling  بـ914، والفرق 264 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/dipelle-premium-cobra-pu-leather-laptop-sleeve-with-front-zipper-pocket-and-adjustable-strap-compatible-with-all-devices-measuring-13-13.6-inches-black-13.6-134381619.html|https://www.jumia.com.eg/havit-hv-f2069-laptop-cooling-pad-for-up-to-17-inch-laptops-with-4-fans-led-light-black-blue-29632964.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: Dipelle Premium Cobra PU Leather Laptop  650 EGP, Havit HV-F2069 Laptop Cooling Pad for Up 914 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-126",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Dipelle Premium Cobra PU Leather Lapto ولا Dipelle Slim E*pandable Laptop Backpac: فرق 349 جنيه",
+   "hook": "Dipelle Premium Cobra PU Leath بـ650 وDipelle Slim E*pandable Laptop بـ999، والفرق 349 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/dipelle-premium-cobra-pu-leather-laptop-sleeve-with-front-zipper-pocket-and-adjustable-strap-compatible-with-all-devices-measuring-14-14.6-inches-black-14.6-134381587.html|https://www.jumia.com.eg/dipelle-slim-epandable-laptop-backpack-water-resistant-travel-school-bag-fits-macbook-airpro-13-16.2-dell-hp-lenovo-most-13-15.5-notebooks-stylish-for-work-commute-dark-gray-15.6-134381744.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: Dipelle Premium Cobra PU Leather Laptop  650 EGP, Dipelle Slim E*pandable Laptop Backpack  999 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-127",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Standard ICE-06N Laptop Cooling Pad wi ولا Dipelle Slim E*pandable Laptop Backpac: فرق 309 جنيه",
+   "hook": "Standard ICE-06N Laptop Coolin بـ690 وDipelle Slim E*pandable Laptop بـ999، والفرق 309 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/standard-ice-06n-laptop-cooling-pad-with-6-high-speed-70mm-fans-led-lighting-6-adjustable-speed-levels-dual-usb-ports-134969812.html|https://www.jumia.com.eg/dipelle-slim-epandable-laptop-backpack-water-resistant-travel-school-bag-fits-macbook-airpro-13-16.2-dell-hp-lenovo-most-13-15.5-notebooks-stylish-for-work-commute-dark-gray-15.6-134381741.html",
+   "note": "harvested e2_computer accessories 2026-12-13 from a live category page: Standard ICE-06N Laptop Cooling Pad with 690 EGP, Dipelle Slim E*pandable Laptop Backpack  999 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-128",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Mini Stand Holder Compatible With All  ولا Mini Holder Mobile Phone Desk Stand, A: فرق 4 جنيه",
+   "hook": "Mini Stand Holder Compatible W بـ34 وMini Holder Mobile Phone Desk  بـ39، والفرق 4 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-mini-stand-holder-compatible-with-all-smart-phones-white-60801294.html|https://www.jumia.com.eg/generic-mini-holder-mobile-phone-desk-stand-adjustable-4-levelbusiness-creative-folding-card-buckle-portable-support-black-96756766.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: Mini Stand Holder Compatible With All Sm 34 EGP, Mini Holder Mobile Phone Desk Stand, Adj 39 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-129",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Mini Phone Stand Holder – Universal Ad ولا Phone Stand 360° Rotating – Foldable D: فرق 13 جنيه",
+   "hook": "Mini Phone Stand Holder – Univ بـ35 وPhone Stand 360° Rotating – Fo بـ49، والفرق 13 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-mini-phone-stand-holder-universal-adjustable-mobile-stand-compatible-with-all-smartphones-compact-foldable-desk-holder-blue-135136465.html|https://www.jumia.com.eg/generic-phone-stand-360-rotating-foldable-desk-phone-holder-for-office-kitchen-home-color-may-vary-134138574.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: Mini Phone Stand Holder – Universal Adju 35 EGP, Phone Stand 360° Rotating – Foldable Des 49 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-130",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Mini Phone Stand Holder – Universal Ad ولا Vidvie VIDVIE-VI-C510 Fast Charging Ca: فرق 35 جنيه",
+   "hook": "Mini Phone Stand Holder – Univ بـ44 وVidvie VIDVIE-VI-C510 Fast Cha بـ79، والفرق 35 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-mini-phone-stand-holder-universal-adjustable-mobile-stand-compatible-with-all-smartphones-compact-foldable-desk-holder-pink-133936375.html|https://www.jumia.com.eg/vidvie-vidvie-vi-c510-fast-charging-cable-micro-usb-android-charger-data-sync-3.1a-heavy-duty-nylon-metal-spring-durable-phone-charging-cord-134193606.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: Mini Phone Stand Holder – Universal Adju 44 EGP, Vidvie VIDVIE-VI-C510 Fast Charging Cabl 79 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-131",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Charging Cable 3 In 1 (Type-C, Lightni ولا USB C EarPods Wired Headphones Clear S: فرق 29 جنيه",
+   "hook": "Charging Cable 3 In 1 (Type-C, بـ79 وUSB C EarPods Wired Headphones بـ109، والفرق 29 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-charging-cable-3-in-1-type-c-lightning-and-micro-usb-104964030.html|https://www.jumia.com.eg/generic-usb-c-earpods-wired-headphones-clear-sound-deep-bass-noise-isolation-mic-control-134070940.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: Charging Cable 3 In 1 (Type-C, Lightning 79 EGP, USB C EarPods Wired Headphones Clear Sou 109 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-132",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Vidvie Type-C Fast Original Cable 3.1A ولا Celebrat G6 Original - High Fidelity S: فرق 21 جنيه",
+   "hook": "Vidvie Type-C Fast Original Ca بـ89 وCelebrat G6 Original - High Fi بـ110، والفرق 21 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/vidvie-type-c-fast-original-cable-3.1a-with-auto-id-100cm-vi-c510-106663379.html|https://www.jumia.com.eg/g6-high-fidelity-stereo-sound-earphones-white-celebrat-mpg774973.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: Vidvie Type-C Fast Original Cable 3.1A W 89 EGP, Celebrat G6 Original - High Fidelity Ste 110 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-133",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "3-in-1 USB Charging Cable 2m, Multi Co ولا 6-in-1 Wireless Bluetooth Selfie Stick: فرق 26 جنيه",
+   "hook": "3-in-1 USB Charging Cable 2m,  بـ112 و6-in-1 Wireless Bluetooth Self بـ139، والفرق 26 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-3-in-1-usb-charging-cable-2m-multi-connector-charger-cord-with-type-c-micro-usb-and-lightning-compatible-connectors-for-smartphones-tablets-and-more-orange-133940512.html|https://www.jumia.com.eg/generic-6-in-1-wireless-bluetooth-selfie-stick-tripod-with-detachable-remote-control-extendable-phone-stand-for-iphone-and-smartphones-black-133940431.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: 3-in-1 USB Charging Cable 2m, Multi Conn 112 EGP, 6-in-1 Wireless Bluetooth Selfie Stick T 139 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-134",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Go Shopping for Samsung Galaxy A17 Cle ولا Silicone Buckle Band 22MM Strap For Xi: فرق 36 جنيه",
+   "hook": "Go Shopping for Samsung Galaxy بـ114 وSilicone Buckle Band 22MM Stra بـ150، والفرق 36 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-go-shopping-for-samsung-galaxy-a17-clear-case-non-yellowing-anti-drop-and-shockproof-compatible-with-magsafe-magnetic-slim-phone-cover-for-samsung-a17-5g-clear-133918049.html|https://www.jumia.com.eg/generic-silicone-buckle-band-22mm-strap-for-xiaomi-redmi-watch-5-active5-litesamsung-galaxy-watch-3-45mmwatch-46mmgear-s3for-huawei-watch-gt5-gt4-gt3-gt2-gt-46mmgt2egt2-progt-3-progt5-pro-black-134999357.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: Go Shopping for Samsung Galaxy A17 Clear 114 EGP, Silicone Buckle Band 22MM Strap For Xiao 150 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-135",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "3-in-1 USB Charging Cable 1.2m, Multi  ولا Soft Elastic Nylon Watch Strap for Hua: فرق 49 جنيه",
+   "hook": "3-in-1 USB Charging Cable 1.2m بـ120 وSoft Elastic Nylon Watch Strap بـ170، والفرق 49 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-3-in-1-usb-charging-cable-1.2m-multi-connector-charger-cord-with-type-c-micro-usb-and-lightning-compatible-connectors-for-smartphones-tablets-and-more-orange-133940507.html|https://www.jumia.com.eg/generic-soft-elastic-nylon-watch-strap-for-huawei-watch-fit-4-pro-and-fit-3-black-135187161.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: 3-in-1 USB Charging Cable 1.2m, Multi Co 120 EGP, Soft Elastic Nylon Watch Strap for Huawe 170 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-136",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "MEMO Original Sarah Fox Gaming Finger  ولا Clear Magnetic Phone Case Compatible w: فرق 45 جنيه",
+   "hook": "MEMO Original Sarah Fox Gaming بـ125 وClear Magnetic Phone Case Comp بـ170، والفرق 45 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/memo-original-sarah-fox-gaming-finger-sleeves-mobile-gaming-finger-covers-sweat-proof-fabric-2-pack-pubg-finger-sleeves-134967609.html|https://www.jumia.com.eg/generic-clear-magnetic-phone-case-compatible-with-magsafe-for-infinix-note-edge-clear-135239683.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: MEMO Original Sarah Fox Gaming Finger Sl 125 EGP, Clear Magnetic Phone Case Compatible wit 170 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-137",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Bracelet Compatible With Huawei Band 6 ولا Bluetooth 5.3 Wireless Earbuds with Du: فرق 74 جنيه",
+   "hook": "Bracelet Compatible With Huawe بـ125 وBluetooth 5.3 Wireless Earbuds بـ199، والفرق 74 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-bracelet-compatible-with-huawei-band-6honor-band-6band-6-proband-6-nfc-wristbands-for-men-women-silicone-strap-waterproof-sports-replacement-straps-beige-135020366.html|https://www.jumia.com.eg/generic-bluetooth-5.3-wireless-earbuds-with-dual-led-display-in-ear-headphones-with-slide-charging-case-touch-control-for-music-calls-and-sports-133944133.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: Bracelet Compatible With Huawei Band 6/H 125 EGP, Bluetooth 5.3 Wireless Earbuds with Dual 199 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-138",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Universal 8X Telephoto Lens for Smartp ولا Bluetooth 5.0 Car FM Transmitter with : فرق 60 جنيه",
+   "hook": "Universal 8X Telephoto Lens fo بـ199 وBluetooth 5.0 Car FM Transmitt بـ259، والفرق 60 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-universal-8x-telephoto-lens-for-smartphone-clip-on-mobile-phone-camera-zoom-lens-monocular-telescope-lens-for-photography-travel-and-concert-viewing-133943515.html|https://www.jumia.com.eg/generic-bluetooth-5.0-car-fm-transmitter-with-dual-usb-charging-ports-hands-free-calling-wireless-music-adapter-for-car-audio-system-133940691.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: Universal 8X Telephoto Lens for Smartpho 199 EGP, Bluetooth 5.0 Car FM Transmitter with Du 259 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-139",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "EAGEAT Air Wireless Bluetooth 5.3 In E ولا GtyGo Bluetooth 5.4 Wireless Headphone: فرق 90 جنيه",
+   "hook": "EAGEAT Air Wireless Bluetooth  بـ219 وGtyGo Bluetooth 5.4 Wireless H بـ310، والفرق 90 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/eageat-air-wireless-bluetooth-5.3-in-ear-transparent-earphones-134489673.html|https://www.jumia.com.eg/gtygo-bluetooth-5.4-wireless-headphones-earphones-sport-earbuds-headset-led-display-beige-colour-134019538.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: EAGEAT Air Wireless Bluetooth 5.3 In Ear 219 EGP, GtyGo Bluetooth 5.4 Wireless Headphones  310 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-140",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "NoteFace Super Fast Charger 67W GaN PD ولا GaN IQ Charger 80W PD Fast Charging Ty: فرق 74 جنيه",
+   "hook": "NoteFace Super Fast Charger 67 بـ319 وGaN IQ Charger 80W PD Fast Cha بـ394، والفرق 74 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-noteface-super-fast-charger-67w-gan-pd-qc-fast-charger-usb-c-usb-a-wall-charger-power-adapter-type-c-fast-charging-adapter-with-type-c-cable-134920612.html|https://www.jumia.com.eg/generic-gan-iq-charger-80w-pd-fast-charging-type-c-usb-super-fast-wall-adapter-dual-port-with-usb-c-cable-and-type-c-to-type-c-pd-cable-134236855.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: NoteFace Super Fast Charger 67W GaN PD Q 319 EGP, GaN IQ Charger 80W PD Fast Charging Type 394 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-141",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "LDNIO Universal 360° Rotation Car Phon ولا Nillkin Apple iPhone 16 Pro Max CamShi: فرق 100 جنيه",
+   "hook": "LDNIO Universal 360° Rotation  بـ349 وNillkin Apple iPhone 16 Pro Ma بـ449، والفرق 100 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/ldnio-universal-360-rotation-car-phone-holder-gravity-sensor-automatic-tightening-mg10-45357673.html|https://www.jumia.com.eg/nillkin-apple-iphone-16-pro-max-camshield-pro-case-black-114941199.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: LDNIO Universal 360° Rotation Car Phone  349 EGP, Nillkin Apple iPhone 16 Pro Max CamShiel 449 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-142",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Earldom PB41 Power Bank 10000mAh LED D ولا Joy Room JR-QP191 Power Bank 10000mAh : فرق 339 جنيه",
+   "hook": "Earldom PB41 Power Bank 10000m بـ459 وJoy Room JR-QP191 Power Bank 1 بـ799، والفرق 339 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/earldom-pb41-power-bank-10000mah-led-display-quick-charge-built-in-3-wires-mobile-phone-bracket-portable-charger-compatible-with-all-smartphones-134011615.html|https://www.jumia.com.eg/joy-room-jr-qp191-power-bank-10000mah-fast-charging-22.5w-pd3.0-qc3.0-afc-huawei-scpfcp-16903098.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: Earldom PB41 Power Bank 10000mAh LED Dis 459 EGP, Joy Room JR-QP191 Power Bank 10000mAh Fa 799 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-143",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Joy Room JOYROOM-45W Super Car Charger ولا Soundcore R50i Black True Wireless Ear: فرق 374 جنيه",
+   "hook": "Joy Room JOYROOM-45W Super Car بـ480 وSoundcore R50i Black True Wire بـ855، والفرق 374 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/joy-room-joyroom-45w-super-car-charger-45w-dual-port-usb-pd-fast-safe-black-compact-design-universal-compatibility-21096046.html|https://www.jumia.com.eg/soundcore-r50i-black-true-wireless-earbuds-with-10mm-drivers-big-bass-bluetooth-5.3-30h-playtime-ipx5-water-resistant-ai-clear-calls-2-mics-black-134548637.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: Joy Room JOYROOM-45W Super Car Charger 4 480 EGP, Soundcore R50i Black True Wireless Earbu 855 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-144",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Honor Choice Earbuds X7 Lite ANC - Whi ولا Anker R60i NC, 6-Mics, Real-Time (ANC): فرق 201 جنيه",
+   "hook": "Honor Choice Earbuds X7 Lite A بـ1399 وAnker R60i NC, 6-Mics, Real-Ti بـ1600، والفرق 201 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/honor-choice-earbuds-x7-lite-anc-white-131336692.html|https://www.jumia.com.eg/anker-r60i-nc-6-mics-real-time-anc-adaptive-noise-cancelling-hi-res-sound-wireless-bluetooth-earbuds-translation-earbuds-50h-playtime-black-134696537.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: Honor Choice Earbuds X7 Lite ANC - White 1399 EGP, Anker R60i NC, 6-Mics, Real-Time (ANC) A 1600 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-145",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Anker R60i NC, 6-Mics, Real-Time (ANC) ولا JOYROOM ROOM J-Head Series JR-JH1 Wire: فرق 370 جنيه",
+   "hook": "Anker R60i NC, 6-Mics, Real-Ti بـ1630 وJOYROOM ROOM J-Head Series JR- بـ2000، والفرق 370 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/anker-r60i-nc-6-mics-real-time-anc-adaptive-noise-cancelling-hi-res-sound-wireless-bluetooth-earbuds-translation-earbuds-50h-playtime-134750535.html|https://www.jumia.com.eg/joyroom-room-j-head-series-jr-jh1-wireless-headphones-with-anc-bluetooth-black-131432427.html",
+   "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: Anker R60i NC, 6-Mics, Real-Time (ANC) A 1630 EGP, JOYROOM ROOM J-Head Series JR-JH1 Wirele 2000 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-146",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Braun Basherat CitrusQuick 5 CJ 5050 j ولا Juicer Citrus Lemon Squeezer, New Upgr: فرق 73 جنيه",
+   "hook": "Braun Basherat CitrusQuick 5 C بـ1 وJuicer Citrus Lemon Squeezer,  بـ74، والفرق 73 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/braun-basherat-citrusquick-5-cj-5050-juicer-equipped-with-a-drip-free-spout-automatic-onoff-function-easy-to-clean-direct-feed-with-a-protective-cover-60w-black-color-60w-cj5050bk-silverblack-134633329.html|https://www.jumia.com.eg/generic-juicer-citrus-lemon-squeezer-new-upgrade-fruit-juicer-with-rotation-button-rotating-for-more-professional-hand-juicer-kitchen-tool-blue-133647446.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: Braun Basherat CitrusQuick 5 CJ 5050 jui 1 EGP, Juicer Citrus Lemon Squeezer, New Upgrad 74 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-147",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Dual-Action Citrus Press Lemon Lime Or ولا Stainless Steel Manual Lemon Juicer\nEG: فرق 186 جنيه",
+   "hook": "Dual-Action Citrus Press Lemon بـ74 وStainless Steel Manual Lemon J بـ260، والفرق 186 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-dual-action-citrus-press-lemon-lime-orange-juicer-no-pulp-or-seeds-heavy-duty-manual-hand-juicer-press-fruit-squeezer-blue-or-yellow-133647780.html|https://www.jumia.com.eg/generic-stainless-steel-manual-lemon-juicer-135134036.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: Dual-Action Citrus Press Lemon Lime Oran 74 EGP, Stainless Steel Manual Lemon Juicer\nEGP  260 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-148",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Manual fruit juicer made of rust-resis ولا SILVER LOVE JU-5000 Portable Juicer & : فرق 100 جنيه",
+   "hook": "Manual fruit juicer made of ru بـ299 وSILVER LOVE JU-5000 Portable J بـ399، والفرق 100 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-manual-fruit-juicer-made-of-rust-resistant-aluminum-for-citrus-fruits-and-lemons-135245748.html|https://www.jumia.com.eg/silver-love-ju-5000-portable-juicer-personal-blender-300ml-rechargeable-wireless-electric-fruit-juicer-for-smoothies-travel-gym-135248368.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: Manual fruit juicer made of rust-resista 299 EGP, SILVER LOVE JU-5000 Portable Juicer & Pe 399 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-149",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "General Portable Electric Citrus Juice ولا Citrus Juicer, Electric Orange Juicer : فرق 150 جنيه",
+   "hook": "General Portable Electric Citr بـ500 وCitrus Juicer, Electric Orange بـ650، والفرق 150 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/general-portable-electric-citrus-juicer-automatic-electric-orange-juicer-for-home-use-usb-rechargeable-suitable-for-oranges-lemons-grapefruits-ideal-for-all-types-of-juices-durable-extraction-material-134490289.html|https://www.jumia.com.eg/citrus-juicer-electric-orange-juicer-machine-rechargeable-portable-wireless-orange-squeezer-with-usb-charging-cable-easy-to-use-clean-fruit-press-for-orange-lemon-grapefruit-generic-mpg3909702.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: General Portable Electric Citrus Juicer  500 EGP, Citrus Juicer, Electric Orange Juicer Ma 650 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-150",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Japanese citrus juicer, green and whit ولا Sokany Orange & Citrus Juicer (WK-725): فرق 150 جنيه",
+   "hook": "Japanese citrus juicer, green  بـ510 وSokany Orange & Citrus Juicer  بـ660، والفرق 150 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-japanese-citrus-juicer-green-and-white-coating-400-ml-with-a-transparent-measuring-cup-17.5-x-11.5-cm-134795115.html|https://www.jumia.com.eg/sokany-orange-citrus-juicer-wk-725-64386920.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: Japanese citrus juicer, green and white  510 EGP, Sokany Orange & Citrus Juicer (WK-725)\n3 660 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-151",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Electric Juicer Blender USB Mini Juice ولا Electric manual or automatic citrus ju: فرق 125 جنيه",
+   "hook": "Electric Juicer Blender USB Mi بـ555 وElectric manual or automatic c بـ680، والفرق 125 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-electric-juicer-blender-usb-mini-juicer-mixer-134220081.html|https://www.jumia.com.eg/electric-manual-or-automatic-citrus-juicer-for-the-kitchen-to-juice-oranges-and-lemons-rechargeable-and-hands-free-with-a-usb-cable-generic-mpg3948984.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: Electric Juicer Blender USB Mini Juicer  555 EGP, Electric manual or automatic citrus juic 680 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-152",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "JAMAKY Electric Citrus Juicer 40W with ولا Sokany Orange & Citrus Juicer - 45 W /: فرق 250 جنيه",
+   "hook": "JAMAKY Electric Citrus Juicer  بـ738 وSokany Orange & Citrus Juicer  بـ989، والفرق 250 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/jamaky-electric-citrus-juicer-40w-with-dual-rotation-700ml-135293443.html|https://www.jumia.com.eg/orange-citrus-juicer-45-w-700-ml-je-623d-sokany-mpg885961.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: JAMAKY Electric Citrus Juicer 40W with D 738 EGP, Sokany Orange & Citrus Juicer - 45 W / 7 989 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-153",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Mienta Citrus Press 1L, 40W, White - C ولا Media Tech MT-J02 Citrus Juicer, 40W, : فرق 210 جنيه",
+   "hook": "Mienta Citrus Press 1L, 40W, W بـ789 وMedia Tech MT-J02 Citrus Juice بـ999، والفرق 210 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/mienta-citrus-press-1l-40w-white-cp103-132479208.html|https://www.jumia.com.eg/mt-j02-citrus-juicer-40w-1l-white.-media-tech-mpg3841312.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: Mienta Citrus Press 1L, 40W, White - CP1 789 EGP, Media Tech MT-J02 Citrus Juicer, 40W, 1L 999 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-154",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Kenwood Juice Extractor – JE290, White ولا Fresh Orange Juicer 1litter Black - 35: فرق 251 جنيه",
+   "hook": "Kenwood Juice Extractor – JE29 بـ1249 وFresh Orange Juicer 1litter Bl بـ1500، والفرق 251 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/kenwood-juice-extractor-je290-white-133890292.html|https://www.jumia.com.eg/fresh-orange-juicer-1litter-black-35-watt-134320537.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: Kenwood Juice Extractor – JE290, White\n5 1249 EGP, Fresh Orange Juicer 1litter Black - 35 W 1500 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-155",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Kenwood Juice Extractor - JE290, White ولا Kenwood Citrus Juicer 40W – 1 Liter Ca: فرق 300 جنيه",
+   "hook": "Kenwood Juice Extractor - JE29 بـ1299 وKenwood Citrus Juicer 40W – 1  بـ1599، والفرق 300 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/kenwood-juice-extractor-je290-white-132048260.html|https://www.jumia.com.eg/kenwood-citrus-juicer-40w-1-liter-capacity-dual-rotation-system-whiteclear-model-je280a-134145289.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: Kenwood Juice Extractor - JE290, White\n4 1299 EGP, Kenwood Citrus Juicer 40W – 1 Liter Capa 1599 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-156",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "SILVER LOVE SC-411B Multi-Purpose Elec ولا Sokany Stainless Steel Citrus Juicer 4: فرق 349 جنيه",
+   "hook": "SILVER LOVE SC-411B Multi-Purp بـ1350 وSokany Stainless Steel Citrus  بـ1699، والفرق 349 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/silver-love-sc-411b-multi-purpose-electric-juice-extractor-high-performance-motor-stainless-steel-filter-blades-fast-centrifugal-juicer-black-silver-135254063.html|https://www.jumia.com.eg/sokany-stainless-steel-citrus-juicer-400ml-350w-je-651e-silverblack-131896835.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: SILVER LOVE SC-411B Multi-Purpose Electr 1350 EGP, Sokany Stainless Steel Citrus Juicer 400 1699 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-157",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Citrus Juicer 40W, White – JE280\nEGP 1 ولا Sokani Fruit Juicer 500W 2 Speeds Easy: فرق 239 جنيه",
+   "hook": "Citrus Juicer 40W, White – JE2 بـ1699 وSokani Fruit Juicer 500W 2 Spe بـ1938، والفرق 239 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-citrus-juicer-40w-white-je280-134057703.html|https://www.jumia.com.eg/sokani-fruit-juicer-500w-2-speeds-easy-clean-sk-jb-175-134498623.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: Citrus Juicer 40W, White – JE280\nEGP 1,6 1699 EGP, Sokani Fruit Juicer 500W 2 Speeds Easy C 1938 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-158",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Sokany Citrus Juicer – SK-01018 – 800  ولا Sokany Electric Juicer With Stainless : فرق 245 جنيه",
+   "hook": "Sokany Citrus Juicer – SK-0101 بـ1745 وSokany Electric Juicer With St بـ1990، والفرق 245 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sokany-citrus-juicer-sk-01018-800-watt-capacity-350ml-134148614.html|https://www.jumia.com.eg/sokany-electric-juicer-with-stainless-steel-housing-800ml800w-sk-4001-133633946.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: Sokany Citrus Juicer – SK-01018 – 800 wa 1745 EGP, Sokany Electric Juicer With Stainless St 1990 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-159",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Sokany SK-01018 Juicer, 2*1 charging,  ولا Braun CitrusQuick 5 CJ 5050, Direct Ci: فرق 250 جنيه",
+   "hook": "Sokany SK-01018 Juicer, 2*1 ch بـ1749 وBraun CitrusQuick 5 CJ 5050, D بـ1999، والفرق 250 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sokany-sk-01018-juicer-21-charging-800-watts-350-ml-134158313.html|https://www.jumia.com.eg/braun-citrusquick-5-cj-5050-direct-citrus-juicer-drip-proof-spout-automatic-startstop-easy-to-clean-direct-service-system-with-protective-cover-60-w-black-133541198.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: Sokany SK-01018 Juicer, 2*1 charging, 80 1749 EGP, Braun CitrusQuick 5 CJ 5050, Direct Citr 1999 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-160",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Sokany Stainless Steel Citrus Juicer 4 ولا Sokany Fruit Juicer Extractor 800W, 2 : فرق 219 جنيه",
+   "hook": "Sokany Stainless Steel Citrus  بـ1780 وSokany Fruit Juicer Extractor  بـ1999، والفرق 219 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sokany-stainless-steel-citrus-juicer-400ml-350w-je-651e-133586990.html|https://www.jumia.com.eg/sokany-fruit-juicer-extractor-800w-2-speeds-stainless-steel-red-model-sk-4001-134055995.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: Sokany Stainless Steel Citrus Juicer 400 1780 EGP, Sokany Fruit Juicer Extractor 800W, 2 Sp 1999 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-161",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "WINNING STAR Juicer Extractor\nEGP 1,94 ولا LEXICAL Electric Orange & Citrus Juice: فرق 356 جنيه",
+   "hook": "WINNING STAR Juicer Extractor\n بـ1942 وLEXICAL Electric Orange & Citr بـ2299، والفرق 356 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/winning-star-juicer-extractor-131355809.html|https://www.jumia.com.eg/electric-orange-citrus-juicerauto-startanti-dripstainless-filter2-cones500-ml650wlcj-2140-lexical-mpg3971408.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: WINNING STAR Juicer Extractor\nEGP 1,942. 1942 EGP, LEXICAL Electric Orange & Citrus Juicer/ 2299 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-162",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Sokany Electric Orange Juicer (SK-4001 ولا Sokany 500W Stainless Steel Juicer For: فرق 489 جنيه",
+   "hook": "Sokany Electric Orange Juicer  بـ2000 وSokany 500W Stainless Steel Ju بـ2489، والفرق 489 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sokany-electric-orange-juicer-sk-4001-54238929.html|https://www.jumia.com.eg/sokany-500w-stainless-steel-juicer-for-fruits-and-vegetables-with-65mm-large-filling-hole-450ml-juice-container-and-2-speed-levels-blackstainless-steel-sk-175-80848989.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: Sokany Electric Orange Juicer (SK-4001)\n 2000 EGP, Sokany 500W Stainless Steel Juicer For F 2489 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-163",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Sokany Juice Extractor 500 Watt stainl ولا Sokany SK-03014 - Stainless Steel Juic: فرق 695 جنيه",
+   "hook": "Sokany Juice Extractor 500 Wat بـ2804 وSokany SK-03014 - Stainless St بـ3500، والفرق 695 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sokany-juice-extractor-500-watt-stainless-steel-sk-jb-175-134595406.html|https://www.jumia.com.eg/sokany-sk-03014-stainless-steel-juicer-machine-1200w-multicolor-134498277.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: Sokany Juice Extractor 500 Watt stainles 2804 EGP, Sokany SK-03014 - Stainless Steel Juicer 3500 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-164",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Kenwood Centrigugal Juicer, 800W JEP02 ولا Sokany Orange & Citrus Juicer SK-01009: فرق 1146 جنيه",
+   "hook": "Kenwood Centrigugal Juicer, 80 بـ3749 وSokany Orange & Citrus Juicer  بـ4895، والفرق 1146 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/kenwood-centrigugal-juicer-800w-jep02.aowh-white-121176816.html|https://www.jumia.com.eg/sokany-orange-citrus-juicer-sk-01009-juicer-800-watt-133659559.html",
+   "note": "harvested g3_juicers 2026-12-13 from a live category page: Kenwood Centrigugal Juicer, 800W JEP02.A 3749 EGP, Sokany Orange & Citrus Juicer SK-01009 J 4895 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-165",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Chip More MC-G02 (Sponge + Chip) For C ولا Hp LaserJet Pro 4103fdn Multifunction : فرق 21602 جنيه",
+   "hook": "Chip More MC-G02 (Sponge + Chi بـ475 وHp LaserJet Pro 4103fdn Multif بـ22077، والفرق 21602 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/chip-more-mc-g02-sponge-chip-for-canon-g3420-g2420-g3460-g540-g640-134353818.html|https://www.jumia.com.eg/hp-laserjet-pro-4103fdn-multifunction-printer-86556707.html",
+   "note": "harvested e_printers 2026-12-13 from a live category page: Chip More MC-G02 (Sponge + Chip) For Can 475 EGP, Hp LaserJet Pro 4103fdn Multifunction Pr 22077 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
   }
  ]
 }

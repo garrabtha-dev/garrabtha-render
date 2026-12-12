@@ -2740,8 +2740,99 @@
    "channel": "awelmarra-eg",
    "title": "فيه غابة متحجرة في مصر؟",
    "hook": "فيه مناطق فيها جذوع شجر متحجر من زمن كان فيها مطر.",
-   "script": null,
-   "cards": null,
+   "script": {
+    "facts": {},
+    "clips": [
+     {
+      "line": "فيه في مصر غابة متحجرة، الخشب اللي فيها اتحول لحجر.",
+      "headline": "غابة متحجرة",
+      "bullets": [
+       "في مصر",
+       "الخشب بقى حجر"
+      ]
+     },
+     {
+      "line": "الحكاية إن الخشب اتدفن في الرمل زمان، والسيلكا دخلت في خلاياه بدل المادة العضوية.",
+      "headline": "إزاي بقى حجر",
+      "bullets": [
+       "اندفن في الرمل",
+       "السيلكا دخلت مكان الخشب"
+      ]
+     },
+     {
+      "line": "فيه مواقع في مصر اتعلنت محمية طبيعية، منها حاجات قريبة من القاهرة الجديدة والمعادي والفرفرة.",
+      "headline": "مواقع في مصر",
+      "bullets": [
+       "محمية طبيعية",
+       "القاهرة الجديدة والمعادي",
+       "والفرفرة"
+      ]
+     },
+     {
+      "line": "وعشان كده اللي بتشوفه مش خشب، ده حجر محتفظ بشكل الخشب.",
+      "headline": "شكله خشب",
+      "bullets": [
+       "مش خشب",
+       "حجر بشكل خشب"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "03"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Petrified_forest",
+     "read_at": "2026-12-13"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Petrified_forest",
+      "read_at": "2026-12-13",
+      "quote": "declared a national protectorate by the ministry of environment, also in the area of New Cairo at the Extension of Nasr City, El Qattamiyya, near El Maadi district, and Al Farafra oasis"
+     }
+    },
+    "footnote": "المصدر: Wikipedia, Petrified forest — read 2026-12-13",
+    "title": "فيه غابة متحجرة في مصر؟",
+    "description": "في مصر مواقع لغابة متحجرة، الخشب فيها اندفن في الرمل والسيلكا دخلت في خلاياه فبقى حجر بشكل خشب. فيه مواقع اتعلنت محمية طبيعية، منها حاجات قريبة من القاهرة الجديدة والمعادي والفرفرة. المصدر: Wikipedia, Petrified forest.",
+    "tags": [
+     "مصر",
+     "جيولوجيا",
+     "حقائق"
+    ]
+   },
+   "cards": {
+    "00": {
+     "headline": "غابة متحجرة",
+     "bullets": [
+      "في مصر",
+      "الخشب بقى حجر"
+     ]
+    },
+    "01": {
+     "headline": "إزاي بقى حجر",
+     "bullets": [
+      "اندفن في الرمل",
+      "السيلكا دخلت مكان الخشب"
+     ]
+    },
+    "02": {
+     "headline": "مواقع في مصر",
+     "bullets": [
+      "محمية طبيعية",
+      "القاهرة الجديدة والمعادي",
+      "والفرفرة"
+     ]
+    },
+    "03": {
+     "headline": "شكله خشب",
+     "bullets": [
+      "مش خشب",
+      "حجر بشكل خشب"
+     ]
+    }
+   },
    "package": null,
    "status": "approved",
    "vote": {
@@ -2760,7 +2851,7 @@
     "grok": "missing"
    },
    "source_hint": "Wikipedia petrified forest Egypt / Cairo petrified forest",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "note": "script written 2026-12-13 with source quotes; build with tools/topic_package.py",
    "voted_at": "2026-12-07T21:36:00Z"
   },
   {

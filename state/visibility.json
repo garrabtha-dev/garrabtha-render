@@ -468,6 +468,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-11T17:07 UTC: scheduled with publishAt 2026-12-12T14:00:00Z"
+  },
+  "08u-HhdJmHA": {
+   "episode": "gz-009",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T09:56 UTC: scheduled with publishAt 2026-12-12T18:00:00Z"
+  },
+  "hMtLAtyYN_c": {
+   "episode": "gz-009",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T09:57 UTC: scheduled with publishAt 2026-12-12T18:00:00Z"
   }
  }
 }

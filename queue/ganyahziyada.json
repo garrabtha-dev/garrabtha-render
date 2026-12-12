@@ -919,6 +919,766 @@
     "meta": null,
     "grok": "missing"
    }
+  },
+  {
+   "id": "gz-033",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "7-speed electric hand mixer 260 watt f ولا Sokany 2 in 1 USB Electric Milk Frothe: فرق 251 جنيه",
+   "hook": "7-speed electric hand mixer 26 بـ249 وSokany 2 in 1 USB Electric Mil بـ500، والفرق 251 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-7-speed-electric-hand-mixer-260-watt-for-whipping-food-cake-ingredients-cream-and-dough.-134015279.html|https://www.jumia.com.eg/sokany-2-in-1-usb-electric-milk-frother-for-nescafe-and-coffee-sk-02018-134510070.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: 7-speed electric hand mixer 260 watt for 249 EGP, Sokany 2 in 1 USB Electric Milk Frother  500 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-034",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Dsp Hand Blender Electric Stick Mixer  ولا Dsp Electric Hand Blender stainless st: فرق 120 جنيه",
+   "hook": "Dsp Hand Blender Electric Stic بـ629 وDsp Electric Hand Blender stai بـ749، والفرق 120 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/dsp-hand-blender-electric-stick-mixer-stainless-steel-blade-immersion-blender-with-copper-200w-motor-single-speed-easy-clean-detachable-rod-for-smoothies-soups-baby-food-km1094-134219854.html|https://www.jumia.com.eg/dsp-electric-hand-blender-stainless-steel-blades-500w-km-1140u-134282544.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: Dsp Hand Blender Electric Stick Mixer St 629 EGP, Dsp Electric Hand Blender stainless stee 749 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-035",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Dsp Hand Blender Electric Stick Mixer  ولا JAMAKY Hand Blender – 2000W Power – Tw: فرق 341 جنيه",
+   "hook": "Dsp Hand Blender Electric Stic بـ644 وJAMAKY Hand Blender – 2000W Po بـ985، والفرق 341 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/dsp-hand-blender-electric-stick-mixer-copper-motor-stainless-steel-blade-detachable-rod-immersion-blender-single-speed-portable-for-soups-smoothies-sauces-baby-food-km1072-200w-134219896.html|https://www.jumia.com.eg/jamaky-hand-blender-2000w-power-two-speeds-with-stainless-steel-blade-model-jmk3007-134004819.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: Dsp Hand Blender Electric Stick Mixer Co 644 EGP, JAMAKY Hand Blender – 2000W Power – Two  985 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-036",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Small portable fruit blender\nEGP 699.0 ولا Hotel-style German blender, 2.5 liters: فرق 300 جنيه",
+   "hook": "Small portable fruit blender\nE بـ699 وHotel-style German blender, 2. بـ999، والفرق 300 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-small-portable-fruit-blender-134873220.html|https://www.jumia.com.eg/hotel-style-german-blender-2.5-liters-crushes-ice-4500-watts-15-speeds-with-control-function-jar-one-year-warranty-from-silver-crescent-generic-mpg3924964.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: Small portable fruit blender\nEGP 699.00\n 699 EGP, Hotel-style German blender, 2.5 liters,  999 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-037",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Fresh Salsa Blender 1.5L 360W 50000990 ولا Sokany SK-1728-2N Handblender Stainles: فرق 150 جنيه",
+   "hook": "Fresh Salsa Blender 1.5L 360W  بـ1099 وSokany SK-1728-2N Handblender  بـ1249، والفرق 150 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/fresh-salsa-blender-1.5l-360w-500009902-multicolor-135461457.html|https://www.jumia.com.eg/sokany-sk-1728-2n-handblender-stainless-steelcup-2-1-800w-134356821.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: Fresh Salsa Blender 1.5L 360W 500009902  1099 EGP, Sokany SK-1728-2N Handblender Stainless  1249 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-038",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Arion Hand Blender 1X1 – 900W, Model A ولا Fresh Hand Blender HB-1000 N\nEGP 1,593: فرق 218 جنيه",
+   "hook": "Arion Hand Blender 1X1 – 900W, بـ1375 وFresh Hand Blender HB-1000 N\nE بـ1593، والفرق 218 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/arion-hand-blender-1x1-900w-model-ar-1-in-1-133890015.html|https://www.jumia.com.eg/fresh-hand-blender-hb-1000-n-135406524.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: Arion Hand Blender 1X1 – 900W, Model AR- 1375 EGP, Fresh Hand Blender HB-1000 N\nEGP 1,593.0 1593 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-039",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Sokany Blender – 5000W – 2.5 Liter – M ولا Kenwood 2-Speed Blender with Grinder M: فرق 290 جنيه",
+   "hook": "Sokany Blender – 5000W – 2.5 L بـ1799 وKenwood 2-Speed Blender with G بـ2089، والفرق 290 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sokany-blender-5000w-2.5-liter-multicolor-model-sk-666n-black-133940892.html|https://www.jumia.com.eg/kenwood-2-speed-blender-with-grinder-mill-chopper-2l-500w-white-blp16.360wh-white-135244411.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: Sokany Blender – 5000W – 2.5 Liter – Mul 1799 EGP, Kenwood 2-Speed Blender with Grinder Mil 2089 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-040",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "7-in-1 Hand Blender 1000W, 2 Speeds +  ولا Kenwood Belnder Smoothie Maker BLP16.3: فرق 309 جنيه",
+   "hook": "7-in-1 Hand Blender 1000W, 2 S بـ1889 وKenwood Belnder Smoothie Maker بـ2198، والفرق 309 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-7-in-1-hand-blender-1000w-2-speeds-8-variable-settings-stainless-steel-blade-egg-beater-600ml-cup-860ml-chopper-potato-cutter-whisk-pole-chopping-stick-detachable-stick-easy-cleaning-134534893.html|https://www.jumia.com.eg/kenwood-belnder-smoothie-maker-blp16.360-500w-1.5l-juicing-bowl-2l-in-general-with-grinder-mill-chopper-mill-2-speed-pluse-function-ice-crush-function-black-135268971.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: 7-in-1 Hand Blender 1000W, 2 Speeds + 8  1889 EGP, Kenwood Belnder Smoothie Maker BLP16.360 2198 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-041",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "BLACK+DECKER Blender 1.5 ltr With Grin ولا Sokany SK-666 Multi Purpose Blender 50: فرق 401 جنيه",
+   "hook": "BLACK+DECKER Blender 1.5 ltr W بـ1899 وSokany SK-666 Multi Purpose Bl بـ2300، والفرق 401 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/blackdecker-blender-1.5-ltr-with-grinder-mill-400wblackbx4130-b5-135115012.html|https://www.jumia.com.eg/sokany-sk-666-multi-purpose-blender-5000w-134498471.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: BLACK+DECKER Blender 1.5 ltr With Grinde 1899 EGP, Sokany SK-666 Multi Purpose Blender 5000 2300 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-042",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "BLACK+DECKER Sports Smoothie Blender 3 ولا Braun MultiQuick 5 Vario Hand blender : فرق 625 جنيه",
+   "hook": "BLACK+DECKER Sports Smoothie B بـ1899 وBraun MultiQuick 5 Vario Hand  بـ2524، والفرق 625 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/blackdecker-sports-smoothie-blender-300w-personal-portable-blender-set-stainless-steel-blades-black-model-sbx300-b5-134037767.html|https://www.jumia.com.eg/braun-multiquick-5-vario-hand-blender-mq5200wh-1000-watts-21-speed-control-splash-control-white-133536106.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: BLACK+DECKER Sports Smoothie Blender 300 1899 EGP, Braun MultiQuick 5 Vario Hand blender MQ 2524 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-043",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Sokany Blender 2 * 1 6000 Watt 2.5 Lit ولا Sokany SK-999N 2.5L 6000W Stainless St: فرق 511 جنيه",
+   "hook": "Sokany Blender 2 * 1 6000 Watt بـ2089 وSokany SK-999N 2.5L 6000W Stai بـ2600، والفرق 511 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sokany-blender-2-1-6000-watt-2.5-liter-sk-999n-130073703.html|https://www.jumia.com.eg/sokany-sk-999n-2.5l-6000w-stainless-steel-blender-134498642.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: Sokany Blender 2 * 1 6000 Watt 2.5 Liter 2089 EGP, Sokany SK-999N 2.5L 6000W Stainless Stee 2600 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-044",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "BLACK+DECKER Glass Blender, Six Blade  ولا Kenwood Blender with Grinder & Chopper: فرق 500 جنيه",
+   "hook": "BLACK+DECKER Glass Blender, Si بـ2899 وKenwood Blender with Grinder & بـ3399، والفرق 500 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/blackdecker-glass-blender-six-blade-system-variable-speed-pulse-function-includes-accessories-modern-chrome-design-1.5-l-600-w-bx600g-b5-silverblack-135115650.html|https://www.jumia.com.eg/kenwood-blender-with-grinder-chopper-800w-2l-capacity-stainless-steel-silver-model-blp44.270ss-133390121.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: BLACK+DECKER Glass Blender, Six Blade Sy 2899 EGP, Kenwood Blender with Grinder & Chopper – 3399 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-045",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Kenwood 1000W blender with two speeds, ولا Kenwood Glass Blender 1000W Power Blen: فرق 404 جنيه",
+   "hook": "Kenwood 1000W blender with two بـ3095 وKenwood Glass Blender 1000W Po بـ3499، والفرق 404 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/kenwood-1000w-blender-with-two-speeds-versatile-use-glass-grinder-and-chopper-pulse-ice-crushing-function-black-and-silver-134111384.html|https://www.jumia.com.eg/kenwood-glass-blender-1000w-power-blender-smoothie-blm45.720ss-silver-black-133883172.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: Kenwood 1000W blender with two speeds, v 3095 EGP, Kenwood Glass Blender 1000W Power Blende 3499 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-046",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Kenwood Blender with Jar and Grinder – ولا Kenwood 1000W Electric Blender with 2L: فرق 500 جنيه",
+   "hook": "Kenwood Blender with Jar and G بـ3099 وKenwood 1000W Electric Blender بـ3599، والفرق 500 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html|https://www.jumia.com.eg/kenwood-1000w-electric-blender-with-2l-glass-jar-for-smoothies-grinder-chopper-and-ice-crushing-function-blm45.720ss-black-silver-134111382.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: Kenwood Blender with Jar and Grinder – 1 3099 EGP, Kenwood 1000W Electric Blender with 2L G 3599 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-047",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Kenwood X-Fresh Blender BLP41.H0WH – 6 ولا Braun MultiQuick 3 Hand Blender MQ3135: فرق 500 جنيه",
+   "hook": "Kenwood X-Fresh Blender BLP41. بـ3399 وBraun MultiQuick 3 Hand Blende بـ3899، والفرق 500 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/kenwood-x-fresh-blender-blp41.h0wh-650w-with-extra-2l-jar-grinder-grater-white-133903997.html|https://www.jumia.com.eg/braun-multiquick-3-hand-blender-mq3135-sauce-with-11-speeds-500-ml-chopper-whisk-accessory-bpa-free-600-ml-plastic-measuring-cup-900w-black-135261819.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: Kenwood X-Fresh Blender BLP41.H0WH – 650 3399 EGP, Braun MultiQuick 3 Hand Blender MQ3135 S 3899 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-048",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Ninja BC151smBK Blast Portable Blender ولا Braun MultiQuick 5 Vario Hand Blender : فرق 500 جنيه",
+   "hook": "Ninja BC151smBK Blast Portable بـ3799 وBraun MultiQuick 5 Vario Hand  بـ4299، والفرق 500 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/ninja-bc151smbk-blast-portable-blender-cordless-18oz.-vessel-personal-blender-for-shakes-smoothies-bpa-free-leakproof-lid-sip-spout-usb-c-rechargeable-dishwasher-safe-parts-black-134135937.html|https://www.jumia.com.eg/braun-multiquick-5-vario-hand-blender-1000-watts-with-21-speeds-accessory-chopperblender-1.25-l-chopper-350-ml-whisk-beaker-600-ml-bpa-free-ice-crush-knife-mq5245-wh-134343593.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: Ninja BC151smBK Blast Portable Blender,  3799 EGP, Braun MultiQuick 5 Vario Hand Blender 10 4299 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-049",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Braun MultiQuick 7 MQ7045X Hand Blende ولا Braun Multi Quick 5, 21 Speeds, 1.5L F: فرق 710 جنيه",
+   "hook": "Braun MultiQuick 7 MQ7045X Han بـ5189 وBraun Multi Quick 5, 21 Speeds بـ5899، والفرق 710 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/braun-multiquick-7-mq7045x-hand-blender-mixer-activeblade-system-easyclick-plus-system-splash-control-133677136.html|https://www.jumia.com.eg/braun-multi-quick-5-21-speeds-1.5l-food-processor-whisk-350ml-beaker-splash-control-mq5285bk-black-1000w-135129761.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: Braun MultiQuick 7 MQ7045X Hand Blender, 5189 EGP, Braun Multi Quick 5, 21 Speeds, 1.5L Foo 5899 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-050",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Braun MultiQuick 7 Hand Blender MQ7087 ولا Braun MQ9185XLI MultiQuick 9 Hand Blen: فرق 900 جنيه",
+   "hook": "Braun MultiQuick 7 Hand Blende بـ7099 وBraun MQ9185XLI MultiQuick 9 H بـ7999، والفرق 900 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/braun-multiquick-7-hand-blender-mq7087x-with-activeblade-technology-food-processor-1000w-black-silver-133903987.html|https://www.jumia.com.eg/braun-mq9185xli-multiquick-9-hand-blender-with-active-powerdrive-and-splash-control-incl.-vegetable-masher-blender-chopper-whisk-blackstainless-steel-1200-watts-135261777.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: Braun MultiQuick 7 Hand Blender MQ7087X  7099 EGP, Braun MQ9185XLI MultiQuick 9 Hand Blende 7999 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-051",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Braun MQ9147X MultiQuick 9 Hand Blende ولا Professional electric smoothie blender: فرق 2251 جنيه",
+   "hook": "Braun MQ9147X MultiQuick 9 Han بـ7749 وProfessional electric smoothie بـ10000، والفرق 2251 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/braun-mq9147x-multiquick-9-hand-blender-1200w-black-133903992.html|https://www.jumia.com.eg/generic-professional-electric-smoothie-blender-soundproof-silencer-1200-watts-2-liter-capacity-28000-rpm-135130026.html",
+   "note": "harvested blenders 2026-12-13 from a live category page: Braun MQ9147X MultiQuick 9 Hand Blender  7749 EGP, Professional electric smoothie blender,  10000 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-052",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "KATLE STANLESS 1.5 L\n3.9\n (73)\nEGP 246 ولا Hoho Stainless Steel Electric Kettle -: فرق 83 جنيه",
+   "hook": "KATLE STANLESS 1.5 L\n3.9\n (73) بـ246 وHoho Stainless Steel Electric  بـ329، والفرق 83 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-katle-stanless-1.5-l-130896172.html|https://www.jumia.com.eg/hoho-stainless-steel-electric-kettle-1.8l-silver-ho-st1.8-130502589.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: KATLE STANLESS 1.5 L\n3.9\n (73)\nEGP 246.0 246 EGP, Hoho Stainless Steel Electric Kettle - 1 329 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-053",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Hoho Stainless Steel Electric Kettle - ولا Sokany car Electric Kettle Stainless S: فرق 90 جنيه",
+   "hook": "Hoho Stainless Steel Electric  بـ249 وSokany car Electric Kettle Sta بـ339، والفرق 90 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/hoho-stainless-steel-electric-kettle-1.5l-silver-14155091.html|https://www.jumia.com.eg/sokany-car-electric-kettle-stainless-steel-sk-09023-0.6-liter-600-w-133979497.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: Hoho Stainless Steel Electric Kettle - 1 249 EGP, Sokany car Electric Kettle Stainless Ste 339 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-054",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Grouhy GFL1.8KTSS Stainless Steel Kett ولا 2.0L Electric Glass Kettle – 1500W, LE: فرق 149 جنيه",
+   "hook": "Grouhy GFL1.8KTSS Stainless St بـ250 و2.0L Electric Glass Kettle – 1 بـ399، والفرق 149 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/grouhy-gfl1.8ktss-stainless-steel-kettle-1.8-liters-130970709.html|https://www.jumia.com.eg/generic-2.0l-electric-glass-kettle-1500w-led-light-auto-shut-off-360-rotation-133567067.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: Grouhy GFL1.8KTSS Stainless Steel Kettle 250 EGP, 2.0L Electric Glass Kettle – 1500W, LED  399 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-055",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Sokany SK-09045 600 W Glass Electric C ولا Bear Stainless Steel Kettle 1.8L - 150: فرق 74 جنيه",
+   "hook": "Sokany SK-09045 600 W Glass El بـ425 وBear Stainless Steel Kettle 1. بـ499، والفرق 74 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sokany-sk-09045-600-w-glass-electric-coffee-kettle-800-ml-capacity-134528576.html|https://www.jumia.com.eg/bear-stainless-steel-kettle-1.8l-1500w-matte-body-silver-black-134784876.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: Sokany SK-09045 600 W Glass Electric Cof 425 EGP, Bear Stainless Steel Kettle 1.8L - 1500W 499 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-056",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Sokany SK-09045 600 W Glass Electric C ولا Hoho HO-8825 1.8 L Glass - 1500 W\n5\n (: فرق 60 جنيه",
+   "hook": "Sokany SK-09045 600 W Glass El بـ439 وHoho HO-8825 1.8 L Glass - 150 بـ499، والفرق 60 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sokany-sk-09045-600-w-glass-electric-coffee-kettle-800-ml-capacity-134197745.html|https://www.jumia.com.eg/hoho-ho-8825-1.8-l-glass-1500-w-130502560.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: Sokany SK-09045 600 W Glass Electric Cof 439 EGP, Hoho HO-8825 1.8 L Glass - 1500 W\n5\n (5) 499 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-057",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Bear Electric Kettle 1.8L - 1500W, 304 ولا Sokany SK-09087 1500 W Glass Electric : فرق 118 جنيه",
+   "hook": "Bear Electric Kettle 1.8L - 15 بـ550 وSokany SK-09087 1500 W Glass E بـ669، والفرق 118 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/bear-electric-kettle-1.8l-1500w-304-stainless-steel-white.-134839126.html|https://www.jumia.com.eg/sokany-sk-09087-1500-w-glass-electric-kettle-1.7-liter-capacity-134196746.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: Bear Electric Kettle 1.8L - 1500W, 304 S 550 EGP, Sokany SK-09087 1500 W Glass Electric Ke 669 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-058",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Bear Diamond Electric Kettle 1.8L - 15 ولا Fresh EGK-17000 Electric Glass Kettle : فرق 191 جنيه",
+   "hook": "Bear Diamond Electric Kettle 1 بـ550 وFresh EGK-17000 Electric Glass بـ742، والفرق 191 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/bear-diamond-electric-kettle-1.8l-1500w-304-stainless-white-134837081.html|https://www.jumia.com.eg/fresh-egk-17000-electric-glass-kettle-1.7-liter-transparent-and-black-2200watt-130320744.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: Bear Diamond Electric Kettle 1.8L - 1500 550 EGP, Fresh EGK-17000 Electric Glass Kettle -  742 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-059",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Pluto Stainless Steel Electric Kettle, ولا Made in Egypt\nFresh Electric Kettle - : فرق 99 جنيه",
+   "hook": "Pluto Stainless Steel Electric بـ770 وMade in Egypt\nFresh Electric K بـ869، والفرق 99 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/pluto-stainless-steel-electric-kettle-1.7-liter-2200-watts-360-degree-rotational-base-auto-shut-off-boil-dry-protection-134236468.html|https://www.jumia.com.eg/fresh-electric-kettle-1.7l-capacity-black-design-22596338.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: Pluto Stainless Steel Electric Kettle, 1 770 EGP, Made in Egypt\nFresh Electric Kettle - 1. 869 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-060",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Sokany Electric Kettle 1.7 L 2000 Watt ولا Pluto Glass Electric Kettle, 1.7L Capa: فرق 101 جنيه",
+   "hook": "Sokany Electric Kettle 1.7 L 2 بـ779 وPluto Glass Electric Kettle, 1 بـ880، والفرق 101 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sokany-electric-kettle-1.7-l-2000-watt-stainlessglass-with-a-perfect-design-red-black-sk-sh-1076n-38655392.html|https://www.jumia.com.eg/pluto-glass-electric-kettle-1.7l-capacity-1850-2200w-360-degree-rotational-base-stainless-steel-housing-boil-dry-protection-auto-shut-off-clear-pl-ke1722-g-134236467.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: Sokany Electric Kettle 1.7 L 2000 Watt S 779 EGP, Pluto Glass Electric Kettle, 1.7L Capaci 880 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-061",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Bear Borosilicate Glass Electric Kettl ولا Fresh Water Kettle, 1.7L, 1850-2200W, : فرق 109 جنيه",
+   "hook": "Bear Borosilicate Glass Electr بـ799 وFresh Water Kettle, 1.7L, 1850 بـ908، والفرق 109 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/bear-borosilicate-glass-electric-kettle-1.8l-1500w-134784482.html|https://www.jumia.com.eg/fresh-water-kettle-1.7l-1850-2200w-silver-esk17154.5-133751195.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: Bear Borosilicate Glass Electric Kettle  799 EGP, Fresh Water Kettle, 1.7L, 1850-2200W, Si 908 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-062",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Armadillo Armadillo Double-Wall Electr ولا Fresh EGK17000 Glass Kettle - 1.7 Lite: فرق 129 جنيه",
+   "hook": "Armadillo Armadillo Double-Wal بـ799 وFresh EGK17000 Glass Kettle -  بـ928، والفرق 129 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/armadillo-armadillo-double-wall-electric-kettle-1.7l-capacity-1500w-plastic-exterior-with-stainless-steel-interior-black-2-year-local-warranty-arm-sda-ktl-bk-0003-135052385.html|https://www.jumia.com.eg/egk17000-glass-kettle-1.7-liter-fresh-mpg3858964.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: Armadillo Armadillo Double-Wall Electric 799 EGP, Fresh EGK17000 Glass Kettle - 1.7 Liter\n 928 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-063",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Fresh EPK17051P 1.7L Electric Kettle - ولا Bear Bear Smart Electric Kettle 1.8L -: فرق 155 جنيه",
+   "hook": "Fresh EPK17051P 1.7L Electric  بـ844 وBear Bear Smart Electric Kettl بـ999، والفرق 155 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/fresh-epk17051p-1.7l-electric-kettle-black-130320739.html|https://www.jumia.com.eg/bear-bear-smart-electric-kettle-1.8l-1500w-with-temperature-display-134795969.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: Fresh EPK17051P 1.7L Electric Kettle - B 844 EGP, Bear Bear Smart Electric Kettle 1.8L - 1 999 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-064",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Fresh Electric Kettle - 1.7L Capacity, ولا Fresh Kettle 1.7L 1850-2200W Black\n5\n : فرق 300 جنيه",
+   "hook": "Fresh Electric Kettle - 1.7L C بـ935 وFresh Kettle 1.7L 1850-2200W B بـ1235، والفرق 300 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/fresh-electric-kettle-1.7l-capacity-black-design-133829837.html|https://www.jumia.com.eg/fresh-kettle-1.7l-1850-2200w-black-135186651.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: Fresh Electric Kettle - 1.7L Capacity, B 935 EGP, Fresh Kettle 1.7L 1850-2200W Black\n5\n (1 1235 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-065",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "BLACK+DECKER Cordless Electric Water K ولا Philips Essential Collection 1000 Seri: فرق 300 جنيه",
+   "hook": "BLACK+DECKER Cordless Electric بـ1549 وPhilips Essential Collection 1 بـ1849، والفرق 300 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/blackdecker-cordless-electric-water-kettle-1.7l-capacity-2200w-concealed-coil-heating-element-360-degree-swivel-base-white-jc70-b5-135439431.html|https://www.jumia.com.eg/philips-essential-collection-1000-series-kettle-1.7-l-2200-w-charcoal-grey-hd931491-133538472.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: BLACK+DECKER Cordless Electric Water Ket 1549 EGP, Philips Essential Collection 1000 Series 1849 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-066",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Kenwood Stainless Steel Cordless Kettl ولا Kenwood OWZJM10.000SS Metallic Kettle : فرق 250 جنيه",
+   "hook": "Kenwood Stainless Steel Cordle بـ1649 وKenwood OWZJM10.000SS Metallic بـ1899، والفرق 250 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/kenwood-stainless-steel-cordless-kettle-2200w-1.7l-capacity-zjm01.aobk-133619769.html|https://www.jumia.com.eg/kenwood-owzjm10.000ss-metallic-kettle-1.7l-2200w-silver-133883220.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: Kenwood Stainless Steel Cordless Kettle, 1649 EGP, Kenwood OWZJM10.000SS Metallic Kettle –  1899 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-067",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Kenwood Stainless Steel Cordless Kettl ولا Kenwood Electric Glass Kettle – 1.7 Li: فرق 401 جنيه",
+   "hook": "Kenwood Stainless Steel Cordle بـ1698 وKenwood Electric Glass Kettle  بـ2099، والفرق 401 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/kenwood-stainless-steel-cordless-kettle-2200w-1.7l-capacity-zjm01.aobk-135262279.html|https://www.jumia.com.eg/kenwood-electric-glass-kettle-1.7-liters-2200-watts-transparent-model-zjg08.000cl-132481626.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: Kenwood Stainless Steel Cordless Kettle, 1698 EGP, Kenwood Electric Glass Kettle – 1.7 Lite 2099 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-068",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "BLACK AND DECKER Black & Decker 1.7L C ولا Kenwood Stainless Steel Kettle 1.7L Co: فرق 300 جنيه",
+   "hook": "BLACK AND DECKER Black & Decke بـ1699 وKenwood Stainless Steel Kettle بـ1999، والفرق 300 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/black-and-decker-black-decker-1.7l-concealed-coil-stainless-steel-kettle2200w-jc450-b5-silver-130600682.html|https://www.jumia.com.eg/kenwood-stainless-steel-kettle-1.7l-cordless-electric-kettle-3000w-with-auto-shut-off-removable-mesh-filter-zjm11.000ss-silver-black-133845793.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: BLACK AND DECKER Black & Decker 1.7L Con 1699 EGP, Kenwood Stainless Steel Kettle 1.7L Cord 1999 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-069",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Braun WK1500 PurShine Water Kettle 220 ولا BLACK AND DECKER Digital Kettle, 1.7L,: فرق 700 جنيه",
+   "hook": "Braun WK1500 PurShine Water Ke بـ2199 وBLACK AND DECKER Digital Kettl بـ2899، والفرق 700 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/braun-wk1500-purshine-water-kettle-2200-watts-1.7-l-stainless-steel-133825215.html|https://www.jumia.com.eg/black-and-decker-digital-kettle-1.7l-2200w-black-jcd200-b5-133842679.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: Braun WK1500 PurShine Water Kettle 2200  2199 EGP, BLACK AND DECKER Digital Kettle, 1.7L, 2 2899 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-070",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "BLACK AND DECKER Glass Electric Kettle ولا Philips Electric Tea Maker & Kettle, 1: فرق 3700 جنيه",
+   "hook": "BLACK AND DECKER Glass Electri بـ2299 وPhilips Electric Tea Maker & K بـ5999، والفرق 3700 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/glass-kettle-double-wall-1.7l-2200w-gk220-b5-blackdecker-mpg3851301.html|https://www.jumia.com.eg/philips-electric-tea-maker-kettle-1.9l-kettle-0.9l-glass-teapot-1700w-automatic-keep-warm-360-base-black-hd730100-135440459.html",
+   "note": "harvested kettles 2026-12-13 from a live category page: BLACK AND DECKER Glass Electric Kettle,  2299 EGP, Philips Electric Tea Maker & Kettle, 1.9 5999 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-071",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Handheld Vacuum Cleaner,13000Pa, Handh ولا Sokany SK-3389 Vacuum Cleaner - 1000 W: فرق 1796 جنيه",
+   "hook": "Handheld Vacuum Cleaner,13000P بـ153 وSokany SK-3389 Vacuum Cleaner  بـ1949، والفرق 1796 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-handheld-vacuum-cleaner13000pa-handheld-vacuum-cordless-usb-rechargeable-portable-lightweight-minicar-vacuum-cleaner-cleaning-for-pet-hair-car-home-office-kitchen-black-135436099.html|https://www.jumia.com.eg/sk-3389-vacuum-cleaner-1000-w-stainless-sokany-mpg3846509.html",
+   "note": "harvested vacuum cleaners 2026-12-13 from a live category page: Handheld Vacuum Cleaner,13000Pa, Handhel 153 EGP, Sokany SK-3389 Vacuum Cleaner - 1000 W S 1949 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "gz-072",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "Stanley Black & Decker Dustbuster Cord ولا Ata Bagged Canister Vacuum Cleaner, 22: فرق 282 جنيه",
+   "hook": "Stanley Black & Decker Dustbus بـ2299 وAta Bagged Canister Vacuum Cle بـ2581، والفرق 282 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/stanley-black-decker-dustbuster-cordless-hand-vacuum-3.6v-lithium-battery-5.4wh385ml-blue-nvc115wa-b5-135255059.html|https://www.jumia.com.eg/ata-bagged-canister-vacuum-cleaner-2200-wattslarge-capacity-black-vc-001-134614553.html",
+   "note": "harvested vacuum cleaners 2026-12-13 from a live category page: Stanley Black & Decker Dustbuster Cordle 2299 EGP, Ata Bagged Canister Vacuum Cleaner, 2200 2581 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
   }
  ]
 }

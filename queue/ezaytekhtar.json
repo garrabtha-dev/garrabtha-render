@@ -838,6 +838,766 @@
     "meta": null,
     "grok": "missing"
    }
+  },
+  {
+   "id": "ez-029",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "New Arrivals-Extra 10%Off -JF\nlixil LX ولا M10 Tws Bluetooth Earbuds - True Wirel: فرق 40 جنيه",
+   "hook": "New Arrivals-Extra 10%Off -JF\n بـ159 وM10 Tws Bluetooth Earbuds - Tr بـ199، والفرق 40 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/lixil-lx-h01-harmony-3.5mm-wired-earphones-with-mic-black-135437636.html|https://www.jumia.com.eg/generic-m10-tws-bluetooth-earbuds-true-wireless-in-ear-headphones-48400968.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: New Arrivals-Extra 10%Off -JF\nlixil LX-H 159 EGP, M10 Tws Bluetooth Earbuds - True Wireles 199 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-030",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "P47 P47M Over-Ear BT 5.0 Wireless Head ولا XO i22 Wireless Bluetooth Over-Ear Hea: فرق 30 جنيه",
+   "hook": "P47 P47M Over-Ear BT 5.0 Wirel بـ230 وXO i22 Wireless Bluetooth Over بـ260، والفرق 30 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/p47-p47m-over-ear-bt-5.0-wireless-headphone-with-tf-card-slot-black-49003459.html|https://www.jumia.com.eg/xo-i22-wireless-bluetooth-over-ear-headphones-with-colorful-led-lights-hd-stereo-sound-built-in-microphone-400mah-battery-up-to-48-hours-playtime-comfortable-ear-cushions-black-135333852.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: P47 P47M Over-Ear BT 5.0 Wireless Headph 230 EGP, XO i22 Wireless Bluetooth Over-Ear Headp 260 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-031",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "New Arrivals-Extra 10%Off -JF\nlixil LX ولا Wired Earbuds with Lightng Connector C: فرق 51 جنيه",
+   "hook": "New Arrivals-Extra 10%Off -JF\n بـ249 وWired Earbuds with Lightng Con بـ300، والفرق 51 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/lixil-lx-h07-usb-type-c-wired-earphones-hi-fi-black-135437626.html|https://www.jumia.com.eg/generic-wired-earbuds-with-lightng-connector-certified-no-bluetooth-with-mic-and-volume-control-noise-cancelling-wired-in-ear-headphones-compatible-with-iphone-14-pro141312se11x87-135234291.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: New Arrivals-Extra 10%Off -JF\nlixil LX-H 249 EGP, Wired Earbuds with Lightng Connector Cer 300 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-032",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Silicone Protective Cover Earphone Cas ولا Dob H 300 I Premium Over-Ear Headphone: فرق 74 جنيه",
+   "hook": "Silicone Protective Cover Earp بـ310 وDob H 300 I Premium Over-Ear H بـ385، والفرق 74 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-silicone-protective-cover-earphone-case-cover-17243775.html|https://www.jumia.com.eg/dob-h-300-i-premium-over-ear-headphones-brown-soft-cushion-ear-pads-adjustable-headband-wired-3.5mm-jack-for-clear-sound-isolation-135356521.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: Silicone Protective Cover Earphone Case  310 EGP, Dob H 300 I Premium Over-Ear Headphones  385 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-033",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "SODO SD 1101 Wireless Headset Bluetoot ولا Dob H300i Headphone/MIC/Volume control: فرق 185 جنيه",
+   "hook": "SODO SD 1101 Wireless Headset  بـ314 وDob H300i Headphone/MIC/Volume بـ499، والفرق 185 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sodo-sd-1101-wireless-headset-bluetooth-v5.3-with-external-microphone-and-support-sd-card-124551182.html|https://www.jumia.com.eg/dob-h300i-headphonemicvolume-controlblue1y-118632642.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: SODO SD 1101 Wireless Headset Bluetooth  314 EGP, Dob H300i Headphone/MIC/Volume control/B 499 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-034",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "SODO SD 1101 Wireless Headset, Bluetoo ولا troy BT Headset V5.4 T402 with LED Mul: فرق 241 جنيه",
+   "hook": "SODO SD 1101 Wireless Headset, بـ314 وtroy BT Headset V5.4 T402 with بـ555، والفرق 241 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sodo-sd-1101-wireless-headset-bluetooth-v5.3-with-external-microphone-and-support-sd-card-aprico-124551228.html|https://www.jumia.com.eg/troy-bt-headset-v5.4-t402-with-led-multicolor-lighting-built-in-microphone-stereo-sound-and-over-ear-cushions-135408694.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: SODO SD 1101 Wireless Headset, Bluetooth 314 EGP, troy BT Headset V5.4 T402 with LED Multi 555 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-035",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "SODO SODO SD 1101 Wireless Headset Blu ولا Sony Sony Headphone Overhead Wired MDR: فرق 245 جنيه",
+   "hook": "SODO SODO SD 1101 Wireless Hea بـ314 وSony Sony Headphone Overhead W بـ559، والفرق 245 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sodo-sodo-sd-1101-wireless-headset-bluetooth-with-external-microphone-and-support-sd-card-white-124552400.html|https://www.jumia.com.eg/sony-sony-headphone-overhead-wired-mdr-zx110ap-black-116271601.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: SODO SODO SD 1101 Wireless Headset Bluet 314 EGP, Sony Sony Headphone Overhead Wired MDR-Z 559 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-036",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "SODO SD 1101&1102 Wireless Headset Blu ولا Celebrat Bluetooth Earearphone with Hi: فرق 266 جنيه",
+   "hook": "SODO SD 1101&1102 Wireless Hea بـ314 وCelebrat Bluetooth Earearphone بـ580، والفرق 266 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sodo-sd-11011102-wireless-headset-bluetooth-v5.3-with-external-microphone-and-support-sd-card-blue-133543154.html|https://www.jumia.com.eg/celebrat-bluetooth-earearphone-with-hi-fi-stereo-sound-up-to-4-hours-of-playtime-10-meters-of-transmission-distance-model-wd03-white-134237639.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: SODO SD 1101&1102 Wireless Headset Bluet 314 EGP, Celebrat Bluetooth Earearphone with Hi-F 580 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-037",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "SODO SODO Sd-1004 Wireless Over Ear He ولا Golden King GE113 Gaming Headset – RGB: فرق 387 جنيه",
+   "hook": "SODO SODO Sd-1004 Wireless Ove بـ318 وGolden King GE113 Gaming Heads بـ705، والفرق 387 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sodo-sodo-sd-1004-wireless-over-ear-headphone-black-47595463.html|https://www.jumia.com.eg/golden-king-ge113-gaming-headset-rgb-lighting-dual-usb-3.5mm-interface-over-ear-design-noise-cancelling-microphone-pc-laptop-ps5-xbox-black-135111969.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: SODO SODO Sd-1004 Wireless Over Ear Head 318 EGP, Golden King GE113 Gaming Headset – RGB L 705 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-038",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "SODO SODO SD-1004 Wireless Over Ear He ولا Oraimo OTW-324S Wireless Earbuds in Bl: فرق 519 جنيه",
+   "hook": "SODO SODO SD-1004 Wireless Ove بـ330 وOraimo OTW-324S Wireless Earbu بـ849، والفرق 519 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/sodo-sodo-sd-1004-wireless-over-ear-headphone-silver-112569660.html|https://www.jumia.com.eg/oraimo-otw-324s-wireless-earbuds-in-black-with-havybass-technology-and-bluetooth-5.4-featuring-a-comfortable-design-and-up-to-38-hours-of-playtime-134744934.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: SODO SODO SD-1004 Wireless Over Ear Head 330 EGP, Oraimo OTW-324S Wireless Earbuds in Blac 849 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-039",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Hoco EQ20 Rhyme TWS Headset Bluetooth\n ولا Philips 2000 series on-ear kids wired : فرق 129 جنيه",
+   "hook": "Hoco EQ20 Rhyme TWS Headset Bl بـ990 وPhilips 2000 series on-ear kid بـ1119، والفرق 129 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/hoco-eq20-rhyme-tws-headset-bluetooth-135163932.html|https://www.jumia.com.eg/philips-2000-series-on-ear-kids-wired-headphone-32mm-drivers-safe-audio-for-kids-customizable-earcups-clear-calls-aduio-sharing-magenta-purple-.-135119534.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: Hoco EQ20 Rhyme TWS Headset Bluetooth\n1\n 990 EGP, Philips 2000 series on-ear kids wired he 1119 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-040",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Itel l BudsAce New In-Ear Bluetooth 6  ولا Philips On-ear headphone 4000 series, : فرق 424 جنيه",
+   "hook": "Itel l BudsAce New In-Ear Blue بـ1075 وPhilips On-ear headphone 4000  بـ1499، والفرق 424 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/itel-l-budsace-new-in-ear-bluetooth-6-headphones-135163694.html|https://www.jumia.com.eg/philips-on-ear-headphone-4000-series-32mm-driver-70hrs-playtime-long-playtime-bt-6.0-google-fast-pair-microsoft-swift-pair-multipoint-pink-135119849.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: Itel l BudsAce New In-Ear Bluetooth 6 He 1075 EGP, Philips On-ear headphone 4000 series, 32 1499 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-041",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Itel BudsAce New In-Ear Bluetooth 6 He ولا Philips TAT2200BK - 2200 Series, 10mm : فرق 424 جنيه",
+   "hook": "Itel BudsAce New In-Ear Blueto بـ1075 وPhilips TAT2200BK - 2200 Serie بـ1499، والفرق 424 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/itel-budsace-new-in-ear-bluetooth-6-headphones-135163788.html|https://www.jumia.com.eg/philips-tat2200bk-2200-series-10mm-drivers-36hrs-playtime-anc-bt-6.0-google-fast-pair-multipoint-black-black-135119497.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: Itel BudsAce New In-Ear Bluetooth 6 Head 1075 EGP, Philips TAT2200BK - 2200 Series, 10mm dr 1499 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-042",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Philips TAT2100WT - 2100 Series, 10mm  ولا Anker P30i A3959Z21 ANC Earbuds - Whit: فرق 470 جنيه",
+   "hook": "Philips TAT2100WT - 2100 Serie بـ1079 وAnker P30i A3959Z21 ANC Earbud بـ1549، والفرق 470 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/philips-tat2100wt-2100-series-10mm-drivers-36hrs-playtime-enc-bt-6.0-google-fast-pair-multipoint-white-white-135119855.html|https://www.jumia.com.eg/anker-p30i-a3959z21-anc-earbuds-white.-124127199.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: Philips TAT2100WT - 2100 Series, 10mm dr 1079 EGP, Anker P30i A3959Z21 ANC Earbuds - White. 1549 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-043",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Philips TAT2100BK - 2100 Series, 10mm  ولا Jbl JBL Buds Wave 200 Black\n4\n (4)\nEGP: فرق 520 جنيه",
+   "hook": "Philips TAT2100BK - 2100 Serie بـ1079 وJbl JBL Buds Wave 200 Black\n4\n بـ1599، والفرق 520 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/philips-tat2100bk-2100-series-10mm-drivers-36hrs-playtime-enc-bt-6.0-google-fast-pair-multipoint-black-black-135119978.html|https://www.jumia.com.eg/jbl-jbl-buds-wave-200-black-133554212.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: Philips TAT2100BK - 2100 Series, 10mm dr 1079 EGP, Jbl JBL Buds Wave 200 Black\n4\n (4)\nEGP 1 1599 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-044",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "vivo Buds Air 3 Earbuds\nEGP 1,600.00\nE ولا Havit Gaming Headphones H2002C+U USB 7: فرق 748 جنيه",
+   "hook": "vivo Buds Air 3 Earbuds\nEGP 1, بـ1600 وHavit Gaming Headphones H2002C بـ2348، والفرق 748 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/vivo-buds-air-3-earbuds-135164723.html|https://www.jumia.com.eg/havit-gaming-headphones-h2002cu-usb-7.1-134181734.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: vivo Buds Air 3 Earbuds\nEGP 1,600.00\nEGP 1600 EGP, Havit Gaming Headphones H2002C+U USB 7.1 2348 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-045",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "vivo Buds Air 3 Earbuds\nEGP 1,600.00\nE ولا Philips TAT3509BL - 3000 Pro Series, 1: فرق 1219 جنيه",
+   "hook": "vivo Buds Air 3 Earbuds\nEGP 1, بـ1600 وPhilips TAT3509BL - 3000 Pro S بـ2819، والفرق 1219 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/vivo-buds-air-3-earbuds-135164156.html|https://www.jumia.com.eg/philips-tat3509bl-3000-pro-series-10mm-drivers-hybrid-anc-4-mics-with-ai-24hrs-playtime-multipoint-blue-blue-135119676.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: vivo Buds Air 3 Earbuds\nEGP 1,600.00\nEGP 1600 EGP, Philips TAT3509BL - 3000 Pro Series, 10m 2819 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-046",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Wingoo I-BUDS BLACK\n5\n (2)\nEGP 1,699.0 ولا Philips TAH5209WT Series 5000 Wireless: فرق 1590 جنيه",
+   "hook": "Wingoo I-BUDS BLACK\n5\n (2)\nEGP بـ1699 وPhilips TAH5209WT Series 5000  بـ3289، والفرق 1590 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/wingoo-i-buds-black-134945632.html|https://www.jumia.com.eg/philips-tah5209wt-series-5000-wireless-over-ear-headphones-bluetooth-5.3-up-to-65-hours-playtime-fast-charging-built-in-microphone-white-134984523.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: Wingoo I-BUDS BLACK\n5\n (2)\nEGP 1,699.00\n 1699 EGP, Philips TAH5209WT Series 5000 Wireless O 3289 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-047",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Philips TAH5209BK Series 5000 Wireless ولا Philips TAA1708BK/97 Sports Open Ear W: فرق 1810 جنيه",
+   "hook": "Philips TAH5209BK Series 5000  بـ3499 وPhilips TAA1708BK/97 Sports Op بـ5309، والفرق 1810 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/philips-tah5209bk-series-5000-wireless-over-ear-headphones-bluetooth-5.3-up-to-65-hours-playtime-fast-charging-built-in-microphone-black-134984528.html|https://www.jumia.com.eg/philips-taa1708bk97-sports-open-ear-wireless-headphones-134895487.html",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: Philips TAH5209BK Series 5000 Wireless O 3499 EGP, Philips TAA1708BK/97 Sports Open Ear Wir 5309 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-048",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "smart watch series 8 45mm leather-brow ولا Luxury Stainless Steel Watch Band wate: فرق 60 جنيه",
+   "hook": "smart watch series 8 45mm leat بـ99 وLuxury Stainless Steel Watch B بـ159، والفرق 60 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-smart-watch-series-8-45mm-leather-brown-134374054.html|https://www.jumia.com.eg/generic-luxury-stainless-steel-watch-band-waterproof-comfortable-replacement-strap-for-smartwatch-134058795.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: smart watch series 8 45mm leather-brown\n 99 EGP, Luxury Stainless Steel Watch Band waterp 159 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-049",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Recci RA40 Smart Watch with Additional ولا Plan A Digital Sports Watch Step Dista: فرق 46 جنيه",
+   "hook": "Recci RA40 Smart Watch with Ad بـ304 وPlan A Digital Sports Watch St بـ350، والفرق 46 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/recci-ra40-smart-watch-with-additional-strap-1.43-amoled-display-466466-1000-nits-ultra-brightness-bluetooth-5.3-calling-300mah-battery-128mb-memory-fitness-health-tracker-titanium-134014511.html|https://www.jumia.com.eg/plan-a-digital-sports-watch-step-distance-calorie-time-tracker-watch-with-clear-lcd-display-comfortable-sweatproof-band-for-workout-daily-activities-and-casual-use.-135125764.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: Recci RA40 Smart Watch with Additional S 304 EGP, Plan A Digital Sports Watch Step Distanc 350 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-050",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "T1000 Smart Watch Wireless Bluetooth F ولا Watch T900 Ultra 3-Black\nEGP 700.00\nLo: فرق 360 جنيه",
+   "hook": "T1000 Smart Watch Wireless Blu بـ339 وWatch T900 Ultra 3-Black\nEGP 7 بـ700، والفرق 360 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-t1000-smart-watch-wireless-bluetooth-fitness-tracker-134507519.html|https://www.jumia.com.eg/generic-watch-t900-ultra-3-black-133954245.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: T1000 Smart Watch Wireless Bluetooth Fit 339 EGP, Watch T900 Ultra 3-Black\nEGP 700.00\nLow  700 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-051",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "T800 Ultra 3 Smart Watch Wireless Blue ولا Watch HK9 ULTRA 2 Series 9 Wearfit Pro: فرق 115 جنيه",
+   "hook": "T800 Ultra 3 Smart Watch Wirel بـ884 وWatch HK9 ULTRA 2 Series 9 Wea بـ1000، والفرق 115 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-t800-ultra-3-smart-watch-wireless-bluetooth-fitness-tracker-black-134880436.html|https://www.jumia.com.eg/generic-watch-hk9-ultra-2-series-9-wearfit-pro-2024-smartwatch-2.12-inch-super-amoled-display-480x320-open-ai-chat-gpt-gps-nfc-bluetooth-v5-call-wireless-charger-128971464.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: T800 Ultra 3 Smart Watch Wireless Blueto 884 EGP, Watch HK9 ULTRA 2 Series 9 Wearfit Pro ( 1000 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-052",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "M72 MAX Smart Watch,49 MM HD Screen, E ولا Itel ITEL O23 (2.02\") LCD Display Smar: فرق 151 جنيه",
+   "hook": "M72 MAX Smart Watch,49 MM HD S بـ899 وItel ITEL O23 (2.02\") LCD Disp بـ1050، والفرق 151 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-m72-max-smart-watch49-mm-hd-screen-elegant-design-2-watches-fitness-tracker-calls-wireless-charging-compatible-with-ios-android-for-men-and-women-7-strpas-straps-print-may-vary-black-134382043.html|https://www.jumia.com.eg/itel-itel-o23-2.02-lcd-display-smart-watch-scratch-resistant-display-7-days-battery-life-heart-rate-ai-voice-assistant-blood-oxygen-monitoring-12-months-warrantip68-waterproof-black-135159179.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: M72 MAX Smart Watch,49 MM HD Screen, Ele 899 EGP, Itel ITEL O23 (2.02\") LCD Display Smart  1050 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-053",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Smart Watch Premium Design Wireless Ch ولا Hoco Y5 Pro Smart Sports Watch, AMOLED: فرق 251 جنيه",
+   "hook": "Smart Watch Premium Design Wir بـ899 وHoco Y5 Pro Smart Sports Watch بـ1150، والفرق 251 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-smart-watch-premium-design-wireless-charging-health-monitoring-two-bands-five-piece-accessories-smart-watch-set-daily-wear-135132133.html|https://www.jumia.com.eg/hoco-y5-pro-smart-sports-watch-amoled-display-black-fitness-and-health-tracking-smartwatch-bluetooth-calling-compatible-with-android-and-ios-devices-135159173.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: Smart Watch Premium Design Wireless Char 899 EGP, Hoco Y5 Pro Smart Sports Watch, AMOLED D 1150 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-054",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "C60 Ultra Smart Watch 7-in-1 Set with  ولا Usams AT02 BT Smartwatch-BLACK\nEGP 1,2: فرق 316 جنيه",
+   "hook": "C60 Ultra Smart Watch 7-in-1 S بـ939 وUsams AT02 BT Smartwatch-BLACK بـ1255، والفرق 316 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/generic-c60-ultra-smart-watch-7-in-1-set-with-interchangeable-straps-bluetooth-calling-fitness-tracker-sports-smartwatch-for-android-ios-133943523.html|https://www.jumia.com.eg/usams-at02-bt-smartwatch-black-135481029.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: C60 Ultra Smart Watch 7-in-1 Set with In 939 EGP, Usams AT02 BT Smartwatch-BLACK\nEGP 1,255 1255 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-055",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Oraimo Smart Watch 5 Lite OSW-804, 2.0 ولا Aukey SW-2S Smart Watch 2 S, 1.83-inch: فرق 345 جنيه",
+   "hook": "Oraimo Smart Watch 5 Lite OSW- بـ1270 وAukey SW-2S Smart Watch 2 S, 1 بـ1615، والفرق 345 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/oraimo-smart-watch-5-lite-osw-804-2.01-tft-display-ip68-black-135164426.html|https://www.jumia.com.eg/aukey-sw-2s-smart-watch-2-s-1.83-inch-tft-screen-pink-135160085.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: Oraimo Smart Watch 5 Lite OSW-804, 2.01\" 1270 EGP, Aukey SW-2S Smart Watch 2 S, 1.83-inch T 1615 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-056",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Infinix Smart Watch H4-GRAY\nEGP 1,270. ولا Aukey SW-2S Smart Watch 2 S, 1.83-inch: فرق 345 جنيه",
+   "hook": "Infinix Smart Watch H4-GRAY\nEG بـ1270 وAukey SW-2S Smart Watch 2 S, 1 بـ1615، والفرق 345 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/infinix-smart-watch-h4-gray-135158985.html|https://www.jumia.com.eg/aukey-sw-2s-smart-watch-2-s-1.83-inch-tft-screen-silver-135209006.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: Infinix Smart Watch H4-GRAY\nEGP 1,270.00 1270 EGP, Aukey SW-2S Smart Watch 2 S, 1.83-inch T 1615 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-057",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Infinix Smart Watch H4-GREEN\nEGP 1,270 ولا Aukey SW-2S Smart Watch 2 S, 1.83-inch: فرق 345 جنيه",
+   "hook": "Infinix Smart Watch H4-GREEN\nE بـ1270 وAukey SW-2S Smart Watch 2 S, 1 بـ1615، والفرق 345 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/infinix-smart-watch-h4-green-135208929.html|https://www.jumia.com.eg/aukey-sw-2s-smart-watch-2-s-1.83-inch-tft-screen-black-135209464.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: Infinix Smart Watch H4-GREEN\nEGP 1,270.0 1270 EGP, Aukey SW-2S Smart Watch 2 S, 1.83-inch T 1615 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-058",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Majentik Multifunctional Smartwatch wi ولا mibro Smart Watch T2 (Deep Blue) - 1.7: فرق 315 جنيه",
+   "hook": "Majentik Multifunctional Smart بـ1335 وmibro Smart Watch T2 (Deep Blu بـ1650، والفرق 315 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/majentik-multifunctional-smartwatch-with-notifications-phone-calls-gps-and-12-sports-modes-orange-magic-3-ultra-133744601.html|https://www.jumia.com.eg/mibro-smart-watch-t2-deep-blue-1.75-amoled-display-bluetooth-calling-10-day-battery-life-2atm-waterproof-gps-positioning-105-sports-modes-heart-rate-monitoring-sleep-monitoring-135164168.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: Majentik Multifunctional Smartwatch with 1335 EGP, mibro Smart Watch T2 (Deep Blue) - 1.75\" 1650 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-059",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Haino Teko RW-68 Smartwatch, Gold and  ولا Ultra T800 Smart Watch -wirless Charge: فرق 300 جنيه",
+   "hook": "Haino Teko RW-68 Smartwatch, G بـ1699 وUltra T800 Smart Watch -wirles بـ1999، والفرق 300 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/haino-teko-rw-68-smartwatch-gold-and-black-touchscreen-waterproof-gps-maps-metal-strap-for-men-and-two-extra-strap-134267678.html|https://www.jumia.com.eg/ultra-t800-smart-watch-wirless-charger-goldblack-134779051.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: Haino Teko RW-68 Smartwatch, Gold and Bl 1699 EGP, Ultra T800 Smart Watch -wirless Charger  1999 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-060",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Oraimo Watch 6 OSW-807 Smart Wristband ولا Haino Teko Smart Watch TOP-7 With AMOL: فرق 244 جنيه",
+   "hook": "Oraimo Watch 6 OSW-807 Smart W بـ1715 وHaino Teko Smart Watch TOP-7 W بـ1959، والفرق 244 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/oraimo-watch-6-osw-807-smart-wristband-with-ai-faces-black-135208508.html|https://www.jumia.com.eg/haino-teko-smart-watch-top-7-with-amoled-display-long-lasting-battery-compatible-with-android-and-ios-3-interchangeable-straps-black-132035566.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: Oraimo Watch 6 OSW-807 Smart Wristband w 1715 EGP, Haino Teko Smart Watch TOP-7 With AMOLED 1959 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-061",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Haino Teko SQ-18 luxurious Smart watch ولا New Arrivals-Extra 10%Off -JF\nCardoo W: فرق 384 جنيه",
+   "hook": "Haino Teko SQ-18 luxurious Sma بـ1725 وNew Arrivals-Extra 10%Off -JF\n بـ2109، والفرق 384 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/haino-teko-sq-18-luxurious-smart-watch-for-mens-with-3-pair-strap-scratch-resistend-black-134345827.html|https://www.jumia.com.eg/cardoo-watch-2-orbit-smart-watch-1.43-amoled-hd-calling-spo2-heart-rate-ip68-rose-gold-135495587.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: Haino Teko SQ-18 luxurious Smart watch f 1725 EGP, New Arrivals-Extra 10%Off -JF\nCardoo Wat 2109 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-062",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Itel Itel 1.43 Inch Meteorite Grey - I ولا New Arrivals-Extra 10%Off -JF\nCardoo W: فرق 309 جنيه",
+   "hook": "Itel Itel 1.43 Inch Meteorite  بـ1800 وNew Arrivals-Extra 10%Off -JF\n بـ2109، والفرق 309 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/itel-itel-1.43-inch-meteorite-grey-isw-n8-smart-watch-135177294.html|https://www.jumia.com.eg/cardoo-watch-2-apex-smart-watch-2.01-curved-amoled-hd-calling-spo2-heart-rate-ip68-black-135495583.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: Itel Itel 1.43 Inch Meteorite Grey - ISW 1800 EGP, New Arrivals-Extra 10%Off -JF\nCardoo Wat 2109 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-063",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "New Arrivals-Extra 10%Off -JF\nCardoo W ولا Telzeal Smart Watch,TC41 AMOLED 2.2 In: فرق 691 جنيه",
+   "hook": "New Arrivals-Extra 10%Off -JF\n بـ2109 وTelzeal Smart Watch,TC41 AMOLE بـ2800، والفرق 691 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/cardoo-watch-2-orbit-smart-watch-1.43-amoled-hd-calling-spo2-heart-rate-ip68-black-135495592.html|https://www.jumia.com.eg/telzeal-smart-watchtc41-amoled-2.2-inch-curved-screen-chip-android-system-5g-rotating-camera-orange-with-3-straps-134055917.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: New Arrivals-Extra 10%Off -JF\nCardoo Wat 2109 EGP, Telzeal Smart Watch,TC41 AMOLED 2.2 Inch 2800 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-064",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "New Arrivals-Extra 10%Off -JF\nCardoo W ولا Apple Watch SE (2nd Gen) GPS 44mm Smar: فرق 13791 جنيه",
+   "hook": "New Arrivals-Extra 10%Off -JF\n بـ2109 وApple Watch SE (2nd Gen) GPS 4 بـ15900، والفرق 13791 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/cardoo-watch-2-apex-smart-watch-2.01-curved-amoled-hd-calling-spo2-heart-rate-ip68-rose-gold-135495586.html|https://www.jumia.com.eg/apple-watch-se-2nd-gen-gps-44mm-smartwatch-with-midnight-aluminum-case-with-ink-sport-loop-one-size.-fitness-and-sleep-trackers-crash-detection-heart-rate-monitor-carbon-neutral-135255769.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: New Arrivals-Extra 10%Off -JF\nCardoo Wat 2109 EGP, Apple Watch SE (2nd Gen) GPS 44mm Smartw 15900 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-065",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "HAINOTEKO Smart Watch Buds ST-14 with  ولا New Arrivals-Extra 10%Off -JF\nCardoo W: فرق 759 جنيه",
+   "hook": "HAINOTEKO Smart Watch Buds ST- بـ2200 وNew Arrivals-Extra 10%Off -JF\n بـ2959، والفرق 759 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/hainoteko-smart-watch-buds-st-14-with-wristwatch-design-silver-color-compatible-with-all-phones-bluetooth-fast-charging-support-135340518.html|https://www.jumia.com.eg/cardoo-watch-x-apex-smart-watch-2.01-amoled-display-ai-chatting-ip68-waterproof-hd-calling-titanium-135495576.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: HAINOTEKO Smart Watch Buds ST-14 with Wr 2200 EGP, New Arrivals-Extra 10%Off -JF\nCardoo Wat 2959 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-066",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "New Arrivals-Extra 10%Off -JF\nCardoo W ولا Apple 2025Apple Watch SE Sport Band 3r: فرق 13290 جنيه",
+   "hook": "New Arrivals-Extra 10%Off -JF\n بـ2959 وApple 2025Apple Watch SE Sport بـ16249، والفرق 13290 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/cardoo-watch-x-orbit-smart-watch-1.6-amoled-display-60hz-ip68-waterproof-hd-calling-orbit-titanium-135495577.html|https://www.jumia.com.eg/apple-2025apple-watch-se-sport-band-3rd-generation-case-finish-midnight-band-color-midnight-case-material-aluminum-case-size-40mm-135258383.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: New Arrivals-Extra 10%Off -JF\nCardoo Wat 2959 EGP, Apple 2025Apple Watch SE Sport Band 3rd  16249 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-067",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "New Arrivals-Extra 10%Off -JF\nCardoo W ولا Huawei WATCH GT 7 Pro 46mm Smart Watch: فرق 16041 جنيه",
+   "hook": "New Arrivals-Extra 10%Off -JF\n بـ2959 وHuawei WATCH GT 7 Pro 46mm Sma بـ19000، والفرق 16041 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/cardoo-watch-x-apex-smart-watch-2.01-amoled-display-ai-chatting-ip68-waterproof-hd-calling-black-135495588.html|https://www.jumia.com.eg/huawei-watch-gt-7-pro-46mm-smart-watch-battery-up-to-21-daysblack-titanium-alloy-case-and-nano-tech-ceramic-bezel-ecg-heart-rate-monitoring-golf-skiing-cycling-135354216.html",
+   "note": "harvested e_smart watches 2026-12-13 from a live category page: New Arrivals-Extra 10%Off -JF\nCardoo Wat 2959 EGP, Huawei WATCH GT 7 Pro 46mm Smart Watch,  19000 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "ez-068",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "Esp esp32 module display 2.8\nEGP 1,650 ولا Viewsonic VA24E1-H Flat Panel Monitor,: فرق 2683 جنيه",
+   "hook": "Esp esp32 module display 2.8\nE بـ1650 وViewsonic VA24E1-H Flat Panel  بـ4333، والفرق 2683 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "candidate",
+   "check_urls": "https://www.jumia.com.eg/esp-esp32-module-display-2.8-135212643.html|https://www.jumia.com.eg/viewsonic-va24e1-h-flat-panel-monitor-24-inch-full-hd-superclear-black-133930826.html",
+   "note": "harvested e_monitors 2026-12-13 from a live category page: Esp esp32 module display 2.8\nEGP 1,650.0 1650 EGP, Viewsonic VA24E1-H Flat Panel Monitor, 2 4333 EGP. Stock and price must be re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
   }
  ]
 }

@@ -1,0 +1,58 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "فرعين مش فرع",
+    "bullets": [
+     "النيل",
+     "والبحر المتوسط"
+    ]
+   },
+   {
+    "headline": "دمياط ورشيد",
+    "bullets": [
+     "فرع دمياط",
+     "وفرع رشيد"
+    ]
+   },
+   {
+    "headline": "مدينتين بنفس الاسم",
+    "bullets": [
+     "دمياط",
+     "ورشد"
+    ]
+   },
+   {
+    "headline": "فروع اتغيرت",
+    "bullets": [
+     "كان فيه فروع أكتر",
+     "وضاع معظمها"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Wikipedia, Nile Delta — read 2026-12-12"
+ }
+}

@@ -2499,8 +2499,8 @@
    "hook": "رشيد ودمياط، والباقي اتغيّر مساره على مر القرون.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/aw-054",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2517,7 +2517,7 @@
     "grok": "missing"
    },
    "source_hint": "Wikipedia Nile Delta - branches",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Nile Delta: the Nile splits into the Damietta and Rosetta distributaries and reaches the Mediterranean at the two port cities of the same names. Gates pass. Unpublished.",
    "voted_at": "2026-12-07T21:36:00Z"
   },
   {

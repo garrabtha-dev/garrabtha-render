@@ -1,0 +1,69 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/plain_{shape}.png",
+   "cards/anc_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس الشركة",
+    "bullets": [
+     "فيليبس",
+     "فوق الأذن"
+    ],
+    "image": "img/plain.jpg"
+   },
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "عادية",
+     "بعزل ضجيج"
+    ],
+    "image": "img/anc.jpg"
+   },
+   null,
+   null,
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "حسابي أنا من السعرين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "وقت بناء الفيديو",
+     "الفرق في عزل الضجيج"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "الفرق 2,751 جنيه",
+  "spec_label": "مراجعة مواصفات - مش تجربة عملية",
+  "spec_footnote": "أرقام المتجرين لحظة القراءة، والأسعار بتتغير"
+ }
+}

@@ -2302,14 +2302,14 @@
   },
   {
    "id": "ez-105",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ezaytekhtar",
    "title": "نفس الشركة: فيليبس بـ3,499 ولا بـ6,250؟",
    "hook": "فيليبس TAH5209 بـ3,499 وفيليبس TAH7508 بعزل ضجيج بـ6,250: نفس الماركة والفرق 2,751 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-105",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/philips-tah5209bk-series-5000-wireless-over-ear-headphones-bluetooth-5.3-up-to-65-hours-playtime-fast-charging-built-in-microphone-black-134984528.html|https://www.jumia.com.eg/philips-over-ear-wireless-noise-canceling-headphones-60-hours-playtime-long-battery-life-dynamic-bass-tah7508bk97-134984690.html",
    "note": "both read on the live Jumia headphones category page 2026-12-13 04:24 Cairo: Philips TAH5209BK EGP 3,499; Philips TAH7508BK ANC EGP 6,250. Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 3,499 / 6,250.",
    "vote": {

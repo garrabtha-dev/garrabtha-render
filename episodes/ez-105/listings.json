@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-13T16:37:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/anc.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "plain",
+  "03": "anc"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "plain",
+   "img": "img/plain.jpg",
+   "store": "Jumia",
+   "price": 3499,
+   "was": 5000,
+   "host": "jumia.com.eg",
+   "name": "فيليبس عادية",
+   "url": "https://www.jumia.com.eg/philips-tah5209bk-series-5000-wireless-over-ear-headphones-bluetooth-5.3-up-to-65-hours-playtime-fast-charging-built-in-microphone-black-134984528.html",
+   "note": "سماعة فيليبس فوق الأذن من غير عزل ضجيج، وAdd to cart موجود، والصفحة بتقول Few units left."
+  },
+  {
+   "id": "anc",
+   "img": "img/anc.jpg",
+   "store": "Jumia",
+   "price": 6250,
+   "was": 7499,
+   "host": "jumia.com.eg",
+   "name": "فيليبس بعزل ضجيج",
+   "url": "https://www.jumia.com.eg/philips-over-ear-wireless-noise-canceling-headphones-60-hours-playtime-long-battery-life-dynamic-bass-tah7508bk97-134984690.html",
+   "note": "سماعة فيليبس بعزل ضجيج، وAdd to cart موجود، والصفحة بتقول In stock."
+  }
+ ]
+}

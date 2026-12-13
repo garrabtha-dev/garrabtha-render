@@ -1,0 +1,24 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "gap": {
+   "expr": "listing.anc.price - listing.plain.price"
+  }
+ },
+ "lines": {
+  "00": "نفس الشركة، فيليبس، وسماعتين فوق الأذن.",
+  "01": "واحدة عادية والتانية بعزل ضجيج.",
+  "02": "العادية سعرها {listing.plain.price} جنيه، وكانت {listing.plain.was}.",
+  "03": "بعزل الضجيج سعرها {listing.anc.price} جنيه، وكانت {listing.anc.was}.",
+  "04": "الفرق بينهم {fact.gap} جنيه، وده حسابي أنا من السعرين.",
+  "05": "الأسعار دي وقت بناء الفيديو، والفرق هنا في عزل الضجيج."
+ }
+}

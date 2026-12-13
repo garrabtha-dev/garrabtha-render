@@ -467,6 +467,55 @@ jobs:
           path: manifest.json
           retention-days: 7
 
+      - name: Declare the uploaded ids in state/visibility.json
+        # The public-leak audit reads this file to decide what each id is allowed
+        # to be. Nothing wrote it at upload time, so the first nightly audit run
+        # (2026-12-13) reported ez-114's own two fresh videos as UNDECLARED-PUBLIC.
+        # An audit that cries wolf on every upload stops being read, so the upload
+        # declares itself here. continue-on-error on purpose: the videos are already
+        # public by this point and a bookkeeping bug must not turn that run red.
+        continue-on-error: true
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.upload == 'true' }}
+        env:
+          SLUG: ${{ steps.slug.outputs.name }}
+          PRIVACY: ${{ github.event.inputs.privacy || 'private' }}
+          STAGED: ${{ github.event.inputs.go_live == 'true' || github.event.inputs.publish_at != '' }}
+        run: |
+          set -euo pipefail
+          python3 - "$SLUG" "$PRIVACY" "${STAGED:-false}" <<'PY'
+          import json, pathlib, sys
+          ep, privacy, staged = sys.argv[1:4]
+          allowed = "public" if (privacy == "public" or staged == "true") else "private"
+          ids = []
+          p = pathlib.Path("/tmp/staged_ids.txt")
+          if p.exists():
+              for line in p.read_text().splitlines():
+                  parts = line.split()
+                  if len(parts) == 2:
+                      ids.append(tuple(parts))
+          path = pathlib.Path("state/visibility.json")
+          data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"videos": {}}
+          vids = data.setdefault("videos", {})
+          for shape, vid in ids:
+              vids[vid] = {"episode": ep, "shape": shape, "allowed": allowed,
+                           "note": "declared by the upload step at %s" % allowed}
+          path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+          print("declared %d id(s) for %s as %s" % (len(ids), ep, allowed))
+          PY
+          git add state/visibility.json
+          if git diff --cached --quiet -- state/visibility.json; then echo "visibility.json unchanged"; exit 0; fi
+          git config user.name "garrabtha-dev"
+          git config user.email "garrabtha@gmail.com"
+          git commit -m "state: declare $SLUG's uploads in visibility.json"
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push; then
+              echo "visibility pushed on attempt $attempt"; exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          echo "::warning::could not push the visibility declaration for $SLUG; the nightly audit will report it as undeclared"
+
       - name: Record the ids so the slot can flip them
         # Only when the run was told to stage. A plain private upload (a re-upload,
         # a duplicate kept as a backup) must never leave a file that would put it on

@@ -117,3 +117,20 @@ After the gz refusal, both other channels kept going the same evening with no wa
 - awelmarra reached **17** uploads (last one aw-024, 2026-12-13T17:44Z) with no refusal.
 
 Two readings fit this: either the ceiling is higher than 13 on these channels, or the window is a moving 24 hours that had already begun to free the previous day's slots. Only a refusal settles which. Until one is logged, keep the plan at 12 per channel per day and treat the number that matters as the one measured on the channel that refuses first, with the exact time recorded.
+
+## 2026-12-13T17:50Z: awelmarra refused its 18th
+
+awelmarra accepted **17** uploads in the rolling window (the last accepted one was
+aw-024, 17:44Z) and refused the eighteenth, aw-051, at 2026-12-13T17:50Z:
+
+```
+"message": "The user has exceeded the number of videos they may upload."
+"reason": "uploadLimitExceeded"
+```
+
+So on awelmarra the measured ceiling is **17 in a rolling 24 hours**, refused at the
+18th, with the refusal at 17:50Z. That settles the earlier ambiguity for this
+channel: the window is not simply freeing old slots, the ceiling is higher than the
+13 gz showed. Treat 17 as aw's measured number until a later refusal says otherwise,
+keep gz's 12-13 as its own, and stop a channel for 24 hours from its own refusal
+time (aw is out until 2026-12-14T17:50Z).

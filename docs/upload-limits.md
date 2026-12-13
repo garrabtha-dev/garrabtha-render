@@ -108,3 +108,12 @@ ERROR: upload start failed: HTTP 400
 So the working ceiling is **12 to 13 uploads in a rolling 24 hours**, not 10. Plan a channel's day around 12, treat the thirteenth as the likely wall, and stop the channel for 24 hours from the moment of the refusal. A long episode counts as two uploads (16x9 plus its 9x16), a Short-only run as one.
 
 The same wall was not reached on ezaytekhtar (11 uploads) or awelmarra (11 uploads) on the same day, so 12-13 is the only measured ceiling; do not assume it is higher on another channel without a refusal to prove it.
+
+## 2026-12-13 evening: no refusal at 15 (ez) or 17 (aw)
+
+After the gz refusal, both other channels kept going the same evening with no wall:
+
+- ezaytekhtar reached **15** uploads in the rolling window (last one ez-112, 2026-12-13T16:39Z) with no refusal.
+- awelmarra reached **17** uploads (last one aw-024, 2026-12-13T17:44Z) with no refusal.
+
+Two readings fit this: either the ceiling is higher than 13 on these channels, or the window is a moving 24 hours that had already begun to free the previous day's slots. Only a refusal settles which. Until one is logged, keep the plan at 12 per channel per day and treat the number that matters as the one measured on the channel that refuses first, with the exact time recorded.

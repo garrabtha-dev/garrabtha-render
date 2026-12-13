@@ -3280,7 +3280,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-153",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/kenwood-glass-blender-1000w-power-blender-smoothie-blm45.720ss-silver-black-133883172.html|https://www.jumia.com.eg/braun-multiquick-5-vario-hand-blender-mq5200wh-1000-watts-21-speed-control-splash-control-white-133536106.html",
    "note": "Written 2026-12-13 17:10 Cairo from the live blenders category page, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Kenwood Glass Blender 1000W EGP 3,499 (was 5,000), 1 unit left; Braun MultiQuick 5 MQ5200WH EGP 2,524 (was 3,099), 2 units left; both Add to cart.",
    "vote": {
@@ -3289,7 +3289,9 @@
     "meta": null,
     "grok": "missing"
    },
-   "voted_at": null
+   "voted_at": null,
+   "video_id": "RRHrDo3DSkQ",
+   "published_at": "2026-12-13T15:14:14Z"
   },
   {
    "id": "gz-154",

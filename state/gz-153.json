@@ -1,0 +1,19 @@
+{
+ "episode": "gz-153",
+ "slot": "2026-12-17T18:00:00Z",
+ "ids": {
+  "short": "RRHrDo3DSkQ"
+ },
+ "published_at": "2026-12-13T15:14:14Z",
+ "read_back": {
+  "at": "2026-12-13T15:14:28Z",
+  "privacyStatus": "public",
+  "publishAt": null,
+  "commentCount": "0",
+  "comment": {
+   "route": "cloud browser UI as @ganyahziyada (run step ACCESS_TOKEN_SCOPE_INSUFFICIENT)",
+   "read_back_at": "2026-12-13T15:14:45Z",
+   "page_shows": "@ganyahziyada, amazon.eg tag link present"
+  }
+ }
+}

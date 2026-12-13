@@ -2556,10 +2556,11 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/grouhy-steam-iron-450ml-3000-watt-black-gfl2306ir3.0c-134030782.html|https://www.jumia.com.eg/panasonic-ni-m250t-titanium-coated-sole-plate-steam-iron-1550-w-pink-135178919.html",
    "note": "harvested 2026-12-13 22:31 Cairo from a live Jumia search page (مكواة). Grouhy GFL2306iR3.0C EGP 999, Few units left, Warranty: 1 Year; Panasonic NI-M250T EGP 1,349, 4 units left, Warranty: no warranty. A third candidate (JAMAKY 899) was dropped because its page said not deliverable and out of stock.",
-   "vote": {}
+   "vote": {},
+   "video_id": "wm_3D03aCvE"
   }
  ]
 }

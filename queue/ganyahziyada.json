@@ -3106,7 +3106,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-034",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/fresh-air-fryer-1500-watt-5-liters-digital-black-faf-d1500b-135107257.html|https://www.jumia.com.eg/fresh-faf-d1500b-air-fryer-digital-5-liter-1500-watt-black-135110037.html",
    "note": "three Jumia listings of FAF-D1500B read on the live air-fryers category page 2026-12-13 04:24 Cairo at EGP 3,070, 3,091 and 3,333. Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 3,070 / 3,333.",
    "vote": {
@@ -3121,7 +3121,9 @@
     "meta": "missing",
     "grok": "missing"
    },
-   "voted_at": "2026-12-13T04:29:00Z"
+   "voted_at": "2026-12-13T04:29:00Z",
+   "video_id": "qnt6hoJkYps",
+   "published_at": "2026-12-13T15:08:32Z"
   },
   {
    "id": "gz-035",

@@ -792,6 +792,12 @@
    "shape": "short",
    "allowed": "public",
    "note": "the Short, uploaded public at dispatch"
+  },
+  "WUTZJOnUDMU": {
+   "episode": "sk2",
+   "shape": "9x16",
+   "allowed": "public",
+   "note": "declared from state/sk2.json after the read-back"
   }
  }
 }

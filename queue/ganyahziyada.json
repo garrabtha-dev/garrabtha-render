@@ -3270,6 +3270,86 @@
    "voted_at": null,
    "video_id": "EVvD_Tigmbs",
    "published_at": "2026-12-13T13:07:26Z"
+  },
+  {
+   "id": "gz-153",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "بلندر كينوود 3,499 ولا براون 2,524؟",
+   "hook": "كينوود جلاس 1000 واط بـ3,499 وبراون هاند بلندر بـ2,524: الفرق 975 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/kenwood-glass-blender-1000w-power-blender-smoothie-blm45.720ss-silver-black-133883172.html|https://www.jumia.com.eg/braun-multiquick-5-vario-hand-blender-mq5200wh-1000-watts-21-speed-control-splash-control-white-133536106.html",
+   "note": "Written 2026-12-13 17:10 Cairo from the live blenders category page, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Kenwood Glass Blender 1000W EGP 3,499 (was 5,000), 1 unit left; Braun MultiQuick 5 MQ5200WH EGP 2,524 (was 3,099), 2 units left; both Add to cart.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null
+  },
+  {
+   "id": "gz-154",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نينجا 3,799 ولا بلندر 999؟ الفرق 2,800",
+   "hook": "نينجا المحمول بـ3,799 وبلندر المطاعم 2.5 لتر بـ999: الفرق 2,800 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/ninja-bc151smbk-blast-portable-blender-cordless-18oz.-vessel-personal-blender-for-shakes-smoothies-bpa-free-leakproof-lid-sip-spout-usb-c-rechargeable-dishwasher-safe-parts-black-134135937.html|https://www.jumia.com.eg/hotel-style-german-blender-2.5-liters-crushes-ice-4500-watts-15-speeds-with-control-function-jar-one-year-warranty-from-silver-crescent-generic-mpg3924964.html",
+   "note": "Written 2026-12-13 17:10 Cairo from the live blenders category page, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Ninja BC151smBK portable EGP 3,799 (was 6,000), 2 units left; hotel-style German 2.5L blender EGP 999 (was 1,298.70), 5 units left; both Add to cart.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null
+  },
+  {
+   "id": "gz-155",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "كينوود 3,099 ولا سوكاني 2,600؟",
+   "hook": "كينوود 1000 واط 2 لتر بـ3,099 وسوكاني 2.5 لتر بـ2,600: الفرق 499 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html|https://www.jumia.com.eg/sokany-sk-999n-2.5l-6000w-stainless-steel-blender-134498642.html",
+   "note": "Written 2026-12-13 17:10 Cairo from the live blenders category page, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Kenwood BLM45.240SS EGP 3,099 (was 4,000), 5 units left; Sokany SK-999N 2.5L EGP 2,600 (no was price shown), few units left; both Add to cart.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null
+  },
+  {
+   "id": "gz-156",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "بلندر 2.5 لتر: 999 ولا 2,600؟",
+   "hook": "بلندر المطاعم 2.5 لتر بـ999 وسوكاني 2.5 لتر بـ2,600: نفس السعة والفرق 1,601 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/hotel-style-german-blender-2.5-liters-crushes-ice-4500-watts-15-speeds-with-control-function-jar-one-year-warranty-from-silver-crescent-generic-mpg3924964.html|https://www.jumia.com.eg/sokany-sk-999n-2.5l-6000w-stainless-steel-blender-134498642.html",
+   "note": "Written 2026-12-13 17:10 Cairo from the live blenders category page, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Hotel-style German 2.5L EGP 999 (was 1,298.70), 5 units left; Sokany SK-999N 2.5L EGP 2,600, few units left; both Add to cart.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null
   }
  ]
 }

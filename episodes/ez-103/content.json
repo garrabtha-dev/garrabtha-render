@@ -1,0 +1,68 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/kotion_{shape}.png",
+   "cards/havit_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "سعرين",
+    "bullets": [
+     "الفرق مش صغير"
+    ],
+    "image": "img/kotion.jpg"
+   },
+   {
+    "headline": "الدرايفر",
+    "bullets": [
+     "درايفر 50 مللي",
+     "ومايك قابل للفصل"
+    ],
+    "image": "img/havit.jpg"
+   },
+   null,
+   null,
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "حسابي أنا من السعرين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "وقت بناء الفيديو",
+     "السعر مش مقياس للصوت"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "هيدسيت ألعاب بسعرين",
+  "spec_label": "مراجعة مواصفات - مش تجربة عملية",
+  "spec_footnote": "أرقام المتجرين لحظة القراءة، والأسعار بتتغير"
+ }
+}

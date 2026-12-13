@@ -1,0 +1,26 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "driver_low": 50,
+  "driver_high": 53,
+  "gap": {
+   "expr": "listing.havit.price - listing.kotion.price"
+  }
+ },
+ "lines": {
+  "00": "هيدسيت ألعاب بـ{listing.kotion.price} جنيه، وتاني بـ{listing.havit.price}: الفرق مش صغير.",
+  "01": "كوشن صفحتها كاتبة درايفر {fact.driver_low} مللي، وهافيت {fact.driver_high} مللي ومايك قابل للفصل.",
+  "02": "كوشن سعره على جوميا {listing.kotion.price} جنيه، وكان {listing.kotion.was}.",
+  "03": "هافيت سعره {listing.havit.price} جنيه، وكان {listing.havit.was}، وإطاره ألومنيوم.",
+  "04": "الفرق بين الاتنين {fact.gap} جنيه، وده حسابي أنا من السعرين اللي على الصفحتين.",
+  "05": "الأسعار دي وقت بناء الفيديو، والسعر مش مقياس للصوت."
+ }
+}

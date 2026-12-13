@@ -2248,14 +2248,14 @@
   },
   {
    "id": "ez-103",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ezaytekhtar",
    "title": "هيدسيت ألعاب بـ875 ولا بـ1,681؟",
    "hook": "كوشن G2000 بـ875 وهافيت H2002d بـ1,681: الضعف تقريباً، والسؤال هو اللي بتدفع فيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-103",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/kotion-each-g2000-wired-gaming-headset-with-noise-cancelling-mic-led-lights-comfort-earmuffs-135560851.html|https://www.jumia.com.eg/havit-h2002d-wired-gaming-headset-with-microphone-53mm-drivers-durable-aluminum-frame-for-ps4-ps5-pc-xbox-134460079.html",
    "note": "both read on the live Jumia headphones category page 2026-12-13 04:24 Cairo: Kotion Each G2000 EGP 875; Havit H2002d EGP 1,681 (same model also listed at 1,819 by another seller). Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 875 / 1,681.",
    "vote": {

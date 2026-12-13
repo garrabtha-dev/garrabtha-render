@@ -10,5 +10,9 @@
   "privacyStatus": "public",
   "publishAt": null
  },
- "comment_owed": "the run had no id in state/ when the comment step ran, so the first comment still needs the browser (ez grant has no comment scope)"
+ "comment": {
+  "posted_at": "2026-12-13T10:20:24Z",
+  "route": "workflow comment step (awelmarra-style API) - read back via statistics only",
+  "note": "commentCount reads 1; the ez grant cannot list comment threads, so the text was not read back through the API"
+ }
 }

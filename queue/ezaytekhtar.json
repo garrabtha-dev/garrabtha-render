@@ -2531,6 +2531,20 @@
    "note": "harvested 2026-12-13 20:12 Cairo from a live Jumia search page (غلاية). Both product pages read live the same minute: Pluto 1.7 L 2200 W SUS304 EGP 770, 7 units left; Kenwood OWZJM10.000SS 1.7 L 2200 W EGP 1,899, 4 units left, Warranty: no warranty. The Kenwood listing also prints 120 volts; that claim is NOT used in the video because a listing typo is not worth a video claim.",
    "vote": {},
    "video_id": "23Q644gRJvg"
+  },
+  {
+   "id": "ez-115",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "مكنسة بخار بـ1,999 ولا 2,899: الأرخص خزانها أكبر",
+   "hook": "بلاك أند ديكر 1200 واط بخزان 260 مل بـ1,999، وفيليبس 1090 واط بخزان 120 مل بـ2,899. الأرخص خزانه أكبر، وصفحة الاتنين كاتبة بدون ضمان.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "ready_to_upload",
+   "check_urls": "https://www.jumia.com.eg/handheld-garment-steamer-1200w-260-ml-whiteblue-hst1200-b5-black-and-decker-mpg3851303.html|https://www.jumia.com.eg/philips-handheld-garment-steamer-1090w-120ml-capacity-white-sth302016-133535106.html",
+   "note": "harvested 2026-12-13 21:01 Cairo from a live Jumia search page (مكواة بخار). Both pages read live the same minute: B+D HST1200 EGP 1,999, 3 units left, Warranty: Without warranty; Philips STH3020/16 EGP 2,899, 1 unit left, Warranty: no warranty.",
+   "vote": {}
   }
  ]
 }

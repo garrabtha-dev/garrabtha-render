@@ -1,0 +1,46 @@
+{
+ "read_at": "2026-12-13T21:01:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/bd.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "bd",
+  "03": "philips"
+ },
+ "line_cards": {
+  "01": "bd"
+ },
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "bd",
+   "img": "img/bd.jpg",
+   "store": "Jumia",
+   "price": 1999,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "بلاك أند ديكر",
+   "url": "https://www.jumia.com.eg/handheld-garment-steamer-1200w-260-ml-whiteblue-hst1200-b5-black-and-decker-mpg3851303.html",
+   "note": "مكنسة بخار محمولة HST1200، 1200 واط وخزان 260 مل، الصفحة بتقول 3 units left، والضمان مكتوب Without warranty. السعر القديم 2,599 سيبته بره الكارت."
+  },
+  {
+   "id": "philips",
+   "img": "img/philips.jpg",
+   "store": "Jumia",
+   "price": 2899,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "فيليبس",
+   "url": "https://www.jumia.com.eg/philips-handheld-garment-steamer-1090w-120ml-capacity-white-sth302016-133535106.html",
+   "note": "مكنسة بخار محمولة STH3020/16، 1090 واط وخزان 120 مل، الصفحة بتقول 1 units left، والضمان مكتوب no warranty."
+  }
+ ]
+}

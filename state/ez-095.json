@@ -4,5 +4,13 @@
   "ids": {
     "short": "v28AezaLH9k"
   },
-  "published_at": null
+  "published_at": "2026-12-13T01:30:00Z",
+  "read_back": {
+    "at": "2026-12-13T01:34:00Z",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "uploadStatus": "processed",
+    "commentCount": "0"
+  },
+  "comment_owed": "affiliate first comment not posted: the ez grant has no comment scope, so it needs the browser"
 }

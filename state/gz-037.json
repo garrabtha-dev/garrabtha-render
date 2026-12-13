@@ -12,14 +12,24 @@
    "privacyStatus": "public",
    "publishAt": null,
    "published_at": "2026-12-13T18:00:00Z",
-   "read_back_at": "2026-12-13T18:03:13Z"
+   "read_back_at": "2026-12-13T18:03:13Z",
+   "affiliate": {
+    "description": "tag present",
+    "first_comment": "posted 2026-12-13T18:06Z",
+    "commentCount": 1
+   }
   },
   "ig6js486OJI": {
    "kind": "short",
    "privacyStatus": "public",
    "publishAt": null,
    "published_at": "2026-12-13T18:00:00Z",
-   "read_back_at": "2026-12-13T18:03:13Z"
+   "read_back_at": "2026-12-13T18:03:13Z",
+   "affiliate": {
+    "description": "tag present",
+    "first_comment": "posted 2026-12-13T18:06Z",
+    "commentCount": 1
+   }
   }
  }
 }

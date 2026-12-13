@@ -582,6 +582,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-13T07:47 UTC: scheduled with publishAt 2026-12-13T14:00:00Z"
+  },
+  "Ka1i1J1IVEo": {
+   "episode": "gz-037",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T09:45 UTC: scheduled with publishAt 2026-12-13T18:00:00Z"
+  },
+  "ig6js486OJI": {
+   "episode": "gz-037",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T09:45 UTC: scheduled with publishAt 2026-12-13T18:00:00Z"
   }
  }
 }

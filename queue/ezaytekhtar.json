@@ -2541,10 +2541,11 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/handheld-garment-steamer-1200w-260-ml-whiteblue-hst1200-b5-black-and-decker-mpg3851303.html|https://www.jumia.com.eg/philips-handheld-garment-steamer-1090w-120ml-capacity-white-sth302016-133535106.html",
    "note": "harvested 2026-12-13 21:01 Cairo from a live Jumia search page (مكواة بخار). Both pages read live the same minute: B+D HST1200 EGP 1,999, 3 units left, Warranty: Without warranty; Philips STH3020/16 EGP 2,899, 1 unit left, Warranty: no warranty.",
-   "vote": {}
+   "vote": {},
+   "video_id": "kEVJsd4eQ7g"
   }
  ]
 }

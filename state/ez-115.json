@@ -1,0 +1,38 @@
+{
+ "episode": "ez-115",
+ "slot": null,
+ "ids": {
+  "16x9": "kEVJsd4eQ7g",
+  "short": "sTZI4dztzvY"
+ },
+ "published_at": "2026-12-13T19:08:00Z",
+ "videos": {
+  "kEVJsd4eQ7g": {
+   "kind": "16x9",
+   "privacyStatus": "public",
+   "publishAt": null,
+   "publishedAt": "2026-12-13T19:04:10Z",
+   "duration": "PT41S",
+   "read_back_at": "2026-12-13T19:14:35Z",
+   "affiliate": {
+    "description": "tag present",
+    "first_comment": "posted by the workflow",
+    "commentCount": "1"
+   }
+  },
+  "sTZI4dztzvY": {
+   "kind": "short",
+   "privacyStatus": "public",
+   "publishAt": null,
+   "publishedAt": "2026-12-13T19:04:14Z",
+   "duration": "PT18S",
+   "read_back_at": "2026-12-13T19:14:35Z",
+   "affiliate": {
+    "description": "tag present",
+    "first_comment": "posted by the workflow",
+    "commentCount": "1"
+   }
+  }
+ },
+ "note": "render run 49150581908: every gate green, the new visibility-declaration step ran in production for the first time and succeeded."
+}

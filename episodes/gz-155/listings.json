@@ -1,0 +1,43 @@
+{
+ "read_at": "2026-12-13T18:00:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/kenwood.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "kenwood",
+  "03": "sokany"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "kenwood",
+   "img": "img/kenwood.jpg",
+   "store": "Jumia",
+   "price": 3099,
+   "was": 4000,
+   "host": "jumia.com.eg",
+   "name": "كينوود",
+   "url": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html",
+   "note": "بلندر كينوود 1000 واط ببرطمان ومطحنة، وAdd to cart موجود، والصفحة بتقول 5 units left."
+  },
+  {
+   "id": "sokany",
+   "img": "img/sokany.jpg",
+   "store": "Jumia",
+   "price": 2600,
+   "host": "jumia.com.eg",
+   "name": "سوكاني",
+   "url": "https://www.jumia.com.eg/sokany-sk-999n-2.5l-6000w-stainless-steel-blender-134498642.html",
+   "note": "بلندر سوكاني 2.5 لتر، وAdd to cart موجود، والصفحة بتقول Few units left، ومفيش سعر قديم مطبوع."
+  }
+ ]
+}

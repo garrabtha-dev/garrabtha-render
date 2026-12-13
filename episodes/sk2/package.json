@@ -1,0 +1,15 @@
+{
+ "id": "sk2",
+ "channel": "sakina-egypt",
+ "shape": "9x16",
+ "format": "short",
+ "title": "الصبر مش استسلام: القرآن بيقول إيه؟",
+ "slot": {
+  "day": "2026-12-14",
+  "time": "22:00",
+  "tz": "Africa/Cairo",
+  "note": "second سكينة package; publishes only if check_religious passes"
+ },
+ "status": "draft",
+ "note": "Quran text from references/quran.json; no hadith, no dates; commentary lines stay on what the words themselves say."
+}

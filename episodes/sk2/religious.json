@@ -1,0 +1,30 @@
+{
+ "episode": "sk2",
+ "quran": [
+  {
+   "line": "01",
+   "surah": 2,
+   "ayah": 153,
+   "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  },
+  {
+   "line": "02",
+   "surah": 94,
+   "ayah": 5,
+   "text": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  },
+  {
+   "line": "03",
+   "surah": 94,
+   "ayah": 6,
+   "text": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  }
+ ],
+ "hadith": [],
+ "dates": [],
+ "lines": [],
+ "note": "verses copied from references/quran.json, no hadith and no dates in this topic, so nothing else had to be verified"
+}

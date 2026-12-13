@@ -2451,13 +2451,21 @@
    "script": null,
    "cards": null,
    "package": "episodes/ez-111",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/philips-tat2200bk-2200-series-10mm-drivers-36hrs-playtime-anc-bt-6.0-google-fast-pair-multipoint-black-black-135119497.html|https://www.jumia.com.eg/soundcore-r50i-nc-wireless-earbuds-black-a3959h11-official-warranty-134097414.html",
    "note": "built 2026-12-13 18:33 Cairo from live reads in the browser: Philips TAT2200BK EGP 1,599.00 'Few units left' + Add to cart; Soundcore R50i NC Black A3959H11 EGP 1,749.00 '1 units left' + Add to cart. Gap 150 is our own arithmetic. Philips printed old price 3,000 (47% off) is store noise, so no was is carried for it; Soundcore printed 2,200 is carried. Made to replace ez-101 after its Anker page went out of stock.",
    "vote": {
     "note": "not voted as a batch: the gate is facts per Marwan 2026-12-04. Both pages read live in the browser by this agent the same hour, in stock with Add to cart."
    },
-   "voted_at": "2026-12-13T18:33:00Z"
+   "voted_at": "2026-12-13T18:33:00Z",
+   "published": [
+    {
+     "id": "kpUTCcPz4Qo",
+     "kind": "short",
+     "privacyStatus": "public",
+     "read_back_at": "2026-12-13T16:36:44Z"
+    }
+   ]
   }
  ]
 }

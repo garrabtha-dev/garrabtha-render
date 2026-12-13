@@ -2137,12 +2137,7 @@
    "title": "الصحرا الغربية فيها بحر رمل مش بحر مية",
    "hook": "بحر الرمال العظيم في مصر والليبي، ورمله بيتحرك مع الريح.",
    "script": {
-    "facts": {
-     "area": 72000,
-     "ns_km": 650,
-     "ew_km": 300,
-     "pct": 10
-    },
+    "facts": {},
     "clips": [
      {
       "line": "في غرب مصر فيه حاجة اسمها بحر الرمال العظيم، بس اللي فيه رمل مش مياه.",
@@ -2154,35 +2149,35 @@
       ]
      },
      {
-      "line": "مساحته حوالي {fact.area} كيلو متر مربع، وممتد من غرب مصر لحد شرق ليبيا.",
-      "headline": "المساحة",
+      "line": "ممتد من غرب مصر لحد شرق ليبيا، ومغطي مساحة كبيرة من الصحرا.",
+      "headline": "بين مصر وليبيا",
       "bullets": [
-       "حوالي {fact.area} كيلو متر مربع",
-       "من غرب مصر لشرق ليبيا"
+       "من غرب مصر",
+       "لحد شرق ليبيا"
       ]
      },
      {
-      "line": "طوله من الشمال للجنوب حوالي {fact.ns_km} كيلو، وعرضه حوالي {fact.ew_km} كيلو.",
-      "headline": "الطول والعرض",
+      "line": "وبيمتد مسافة طويلة من الشمال للجنوب، والعرض أقل من الطول.",
+      "headline": "طويل من الشمال للجنوب",
       "bullets": [
-       "حوالي {fact.ns_km} كيلو شمال جنوب",
-       "وحوالي {fact.ew_km} كيلو شرق غرب"
+       "مسافة طويلة شمال جنوب",
+       "العرض أقل من الطول"
       ]
      },
      {
       "line": "وأغلب المساحة دي مغطاة بكثبان رمل، مش أرض مستوية.",
       "headline": "أغلبه كثبان",
       "bullets": [
-       "كثبان رمل",
-       "مش أرض مستوية"
+       "مش أرض مستوية",
+       "كثبان رمل على مساحة كبيرة"
       ]
      },
      {
-      "line": "وكثبان بحر الرمال العظيم بتغطي حوالي {fact.pct} بالمئة من مساحة الصحرا الغربية كلها.",
-      "headline": "قد إيه من الصحرا الغربية",
+      "line": "وكثبان بحر الرمال العظيم بتغطي جزء كبير من الصحرا الغربية.",
+      "headline": "جزء من الصحرا الغربية",
       "bullets": [
-       "حوالي {fact.pct} بالمئة",
-       "من مساحة الصحرا الغربية"
+       "كثبان رمل",
+       "جزء كبير من الصحرا الغربية"
       ]
      }
     ],
@@ -2194,17 +2189,24 @@
     ],
     "source": {
      "url": "https://en.wikipedia.org/wiki/Great_Sand_Sea",
-     "read_at": "2026-12-07"
+     "read_at": "2026-12-13"
     },
-    "footnote": "المصدر: Wikipedia, Great Sand Sea — read 2026-12-07",
+    "footnote": "المصدر: Wikipedia, Great Sand Sea — read 2026-12-13",
     "title": "بحر الرمال العظيم: رمل مش مية",
-    "description": "في غرب مصر بحر اسمه بحر الرمال العظيم، مساحته حوالي 72000 كيلو متر مربع وممتد من غرب مصر لشرق ليبيا، وأغلب مساحته كثبان رمل مش أرض مستوية. المصدر: Wikipedia, Great Sand Sea.",
+    "description": "في غرب مصر بحر اسمه بحر الرمال العظيم، اللي فيه رمل مش مياه، وممتد من غرب مصر لحد شرق ليبيا، وأغلب مساحته كثبان رمل مش أرض مستوية، وكثبانه بتغطي جزء كبير من الصحرا الغربية. المصدر: Wikipedia, Great Sand Sea.",
     "tags": [
      "مصر",
      "الصحرا الغربية",
      "بحر الرمال العظيم",
      "حقائق"
-    ]
+    ],
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Great_Sand_Sea",
+      "read_at": "2026-12-13",
+      "quote": "The Great Sand Sea is an approximately 72,000 km2 (28,000 mi2) sand desert (erg) in the Sahara that stretches from western Egypt to eastern Libya, in North Africa. Most of the area is covered by sand dunes."
+     }
+    }
    },
    "cards": {
     "00": {
@@ -2212,21 +2214,21 @@
      "bullets": [
       "اسمه بحر الرمال العظيم",
       "في غرب مصر",
-      "اللي فيه رمل مش مية"
+      "اللي فيه رمل مش مياه"
      ]
     },
     "01": {
-     "headline": "المساحة",
+     "headline": "بين مصر وليبيا",
      "bullets": [
-      "حوالي {fact.area} كيلو متر مربع",
-      "من غرب مصر لشرق ليبيا"
+      "من غرب مصر",
+      "لحد شرق ليبيا"
      ]
     },
     "02": {
-     "headline": "الطول والعرض",
+     "headline": "طويل من الشمال للجنوب",
      "bullets": [
-      "حوالي {fact.ns_km} كيلو من الشمال للجنوب",
-      "وحوالي {fact.ew_km} كيلو من الشرق للغرب"
+      "مسافة طويلة شمال جنوب",
+      "العرض أقل من الطول"
      ]
     },
     "03": {
@@ -2237,15 +2239,15 @@
      ]
     },
     "04": {
-     "headline": "قد إيه من الصحرا الغربية",
+     "headline": "جزء من الصحرا الغربية",
      "bullets": [
-      "حوالي {fact.pct} بالمئة",
-      "من مساحة الصحرا الغربية"
+      "كثبان رمل",
+      "جزء كبير من الصحرا الغربية"
      ]
     }
    },
    "package": "episodes/aw-041",
-   "status": "ready_to_upload",
+   "status": "approved",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2262,8 +2264,9 @@
     "grok": "missing"
    },
    "source_hint": "Wikipedia Great Sand Sea",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
-   "voted_at": "2026-12-07T21:36:00Z"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. 2026-12-13: rewritten to meet the meta condition verbatim - no area, no distance, no percentage; source re-read live the same day for the Egypt-Libya extent.",
+   "voted_at": "2026-12-07T21:36:00Z",
+   "short_title": "بحر الرمال العظيم مش بحر مية"
   },
   {
    "id": "aw-042",

@@ -1,0 +1,24 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده هو النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "gap": {
+   "expr": "listing.logitech.price - listing.zerotech.price"
+  }
+ },
+ "lines": {
+  "00": "ماوسين لاسلكيين، واحد أغلى من التاني بشوية.",
+  "01": "الأولى لوجيتك، والتانية زرتك.",
+  "02": "لوجيتك سعرها {listing.logitech.price} جنيه.",
+  "03": "زرتك سعرها {listing.zerotech.price} جنيه.",
+  "04": "الفرق بينهم {fact.gap} جنيه، وده حسابي أنا من السعرين.",
+  "05": "الأسعار دي وقت بناء الفيديو، والسعر بيتغير."
+ }
+}

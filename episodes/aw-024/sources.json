@@ -1,0 +1,17 @@
+{
+ "card_source": {
+  "url": "https://en.wikipedia.org/wiki/Dune",
+  "read_at": "2026-12-13",
+  "quote": "The bulk of the sand in the dune migrates forward."
+ },
+ "movement": {
+  "url": "https://en.wikipedia.org/wiki/Dune",
+  "read_at": "2026-12-13",
+  "quote": "Sand is pushed (creep) or bounces (saltation) up the stoss side, and slides down the lee side."
+ },
+ "migration": {
+  "url": "https://en.wikipedia.org/wiki/Dune",
+  "read_at": "2026-12-13",
+  "quote": "precise GPS measurements have detected migration of the dunes in several locations"
+ }
+}

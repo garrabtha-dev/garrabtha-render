@@ -1,0 +1,68 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "الكثبان بتزحف",
+    "bullets": [
+     "الطريق ثابت",
+     "الرمل هو اللي بيتحرك"
+    ]
+   },
+   {
+    "headline": "الريح بتزق الرمل",
+    "bullets": [
+     "الريح بتزق",
+     "الرمل بيطير وينزل"
+    ]
+   },
+   {
+    "headline": "الكثبان بتتحرك",
+    "bullets": [
+     "الرمل بيزحف لقدام",
+     "في اتجاه الريح"
+    ]
+   },
+   {
+    "headline": "بيتجمع على الطريق",
+    "bullets": [
+     "بيتجمع",
+     "ويغطي الطريق"
+    ]
+   },
+   {
+    "headline": "مش كلها زي بعض",
+    "bullets": [
+     "جنب كثبان متحركة",
+     "أكتر عرضة"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Wikipedia, Dune — read 2026-12-13"
+ }
+}

@@ -1147,14 +1147,128 @@
   },
   {
    "id": "aw-024",
-   "day": "2026-12-09",
+   "day": "2026-12-13",
    "channel": "awelmarra-eg",
    "title": "ليه الطرق الصحراوية بتتدفن؟",
    "hook": "الكثبان الرملية هي اللي بتزحف وتدفن الطرق، مش الطريق نفسه بيتحرك.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
+   "script": {
+    "facts": {},
+    "clips": [
+     {
+      "line": "الطرق اللي بتعدي في الصحرا بتتدفن بالرمل، واللي بيتحرك مش الطريق، الكثبان هي اللي بتزحف.",
+      "headline": "الكثبان بتزحف",
+      "bullets": [
+       "الطريق ثابت",
+       "الرمل هو اللي بيتحرك"
+      ]
+     },
+     {
+      "line": "الريح بتزق الرمل على الناحية اللي جاية منها، والرمل بيطير شوية وينزل على الناحية التانية.",
+      "headline": "الريح بتزق الرمل",
+      "bullets": [
+       "الريح بتزق",
+       "الرمل بيطير وينزل"
+      ]
+     },
+     {
+      "line": "ومع الوقت الرمل كله بيزحف لقدام، فالكثبان بتتحرك في اتجاه الريح.",
+      "headline": "الكثبان بتتحرك",
+      "bullets": [
+       "الرمل بيزحف لقدام",
+       "في اتجاه الريح"
+      ]
+     },
+     {
+      "line": "ولما الكثبان توصل لطريق، الرمل بيتجمع عليه ويغطيه.",
+      "headline": "بيتجمع على الطريق",
+      "bullets": [
+       "بيتجمع",
+       "ويغطي الطريق"
+      ]
+     },
+     {
+      "line": "بس مش كل الطرق معرضة بنفس الدرجة، الطرق اللي جنب كثبان متحركة أكتر عرضة من اللي في أرض مستوية.",
+      "headline": "مش كلها زي بعض",
+      "bullets": [
+       "جنب كثبان متحركة",
+       "أكتر عرضة"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "02",
+     "03"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Dune",
+     "read_at": "2026-12-13"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Dune",
+      "read_at": "2026-12-13",
+      "quote": "The bulk of the sand in the dune migrates forward."
+     },
+     "movement": {
+      "url": "https://en.wikipedia.org/wiki/Dune",
+      "read_at": "2026-12-13",
+      "quote": "Sand is pushed (creep) or bounces (saltation) up the stoss side, and slides down the lee side."
+     },
+     "migration": {
+      "url": "https://en.wikipedia.org/wiki/Dune",
+      "read_at": "2026-12-13",
+      "quote": "precise GPS measurements have detected migration of the dunes in several locations"
+     }
+    },
+    "footnote": "المصدر: Wikipedia, Dune — read 2026-12-13",
+    "title": "ليه الطرق الصحراوية بتتدفن؟",
+    "description": "الطرق الصحراوية بتتدفن لأن الكثبان هي اللي بتزحف مش الطريق: الريح بتزق الرمل ويطير وينزل، والرمل كله بيزحف لقدام في اتجاه الريح، ولما الكثبان توصل لطريق الرمل بيتجمع عليه. ومش كل الطرق معرضة بنفس الدرجة، اللي جنب كثبان متحركة أكتر عرضة. المصدر: Wikipedia, Dune.",
+    "tags": [
+     "مصر",
+     "الصحرا",
+     "حقائق"
+    ]
+   },
+   "cards": {
+    "00": {
+     "headline": "الكثبان بتزحف",
+     "bullets": [
+      "الطريق ثابت",
+      "الرمل هو اللي بيتحرك"
+     ]
+    },
+    "01": {
+     "headline": "الريح بتزق الرمل",
+     "bullets": [
+      "الريح بتزق",
+      "الرمل بيطير وينزل"
+     ]
+    },
+    "02": {
+     "headline": "الكثبان بتتحرك",
+     "bullets": [
+      "الرمل بيزحف لقدام",
+      "في اتجاه الريح"
+     ]
+    },
+    "03": {
+     "headline": "بيتجمع على الطريق",
+     "bullets": [
+      "بيتجمع",
+      "ويغطي الطريق"
+     ]
+    },
+    "04": {
+     "headline": "مش كلها زي بعض",
+     "bullets": [
+      "جنب كثبان متحركة",
+      "أكتر عرضة"
+     ]
+    }
+   },
+   "package": "episodes/aw-024",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1172,7 +1286,8 @@
    },
    "voted_at": "2026-12-07T21:36:00Z",
    "condition_met": "gemini: وضح أن الكثبان هي التي تزحف - the title and hook now say the dunes move and bury the road, never that the road moves.",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim."
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. 2026-12-13: script written from a live read of Wikipedia Dune; no distance or speed numbers, dunes named as the moving thing, and the roads are not equally exposed.",
+   "short_title": "الطريق مش بيتحرك، الرمل هو اللي بيزحف"
   },
   {
    "id": "aw-025",

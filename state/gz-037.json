@@ -1,9 +1,25 @@
 {
-  "episode": "gz-037",
-  "slot": "2026-12-13T18:00:00Z",
-  "ids": {
-    "16x9": "Ka1i1J1IVEo",
-    "short": "ig6js486OJI"
+ "episode": "gz-037",
+ "slot": "2026-12-13T18:00:00Z",
+ "ids": {
+  "16x9": "Ka1i1J1IVEo",
+  "short": "ig6js486OJI"
+ },
+ "published_at": null,
+ "videos": {
+  "Ka1i1J1IVEo": {
+   "kind": "16x9",
+   "privacyStatus": "public",
+   "publishAt": null,
+   "published_at": "2026-12-13T18:00:00Z",
+   "read_back_at": "2026-12-13T18:03:13Z"
   },
-  "published_at": null
+  "ig6js486OJI": {
+   "kind": "short",
+   "privacyStatus": "public",
+   "publishAt": null,
+   "published_at": "2026-12-13T18:00:00Z",
+   "read_back_at": "2026-12-13T18:03:13Z"
+  }
+ }
 }

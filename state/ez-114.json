@@ -1,0 +1,38 @@
+{
+ "episode": "ez-114",
+ "slot": null,
+ "ids": {
+  "16x9": "23Q644gRJvg",
+  "short": "eD193MnRo5k"
+ },
+ "published_at": "2026-12-13T18:14:57Z",
+ "videos": {
+  "23Q644gRJvg": {
+   "kind": "16x9",
+   "privacyStatus": "public",
+   "publishAt": null,
+   "publishedAt": "2026-12-13T18:15:22Z",
+   "duration": "PT42S",
+   "read_back_at": "2026-12-13T18:15:36Z",
+   "affiliate": {
+    "description": "tag present",
+    "first_comment": "posted by the workflow",
+    "commentCount": "1"
+   }
+  },
+  "eD193MnRo5k": {
+   "kind": "short",
+   "privacyStatus": "public",
+   "publishAt": null,
+   "publishedAt": "2026-12-13T18:15:21Z",
+   "duration": "PT18S",
+   "read_back_at": "2026-12-13T18:15:36Z",
+   "affiliate": {
+    "description": "tag present",
+    "first_comment": "posted by the workflow",
+    "commentCount": "1"
+   }
+  }
+ },
+ "note": "render run 49145424438: fact-check gate (with affiliate_link, check_religious, check_distinct) passed, upload success, first comment success."
+}

@@ -2526,10 +2526,11 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/pluto-stainless-steel-electric-kettle-1.7-liter-2200-watts-360-degree-rotational-base-auto-shut-off-boil-dry-protection-134236468.html|https://www.jumia.com.eg/kenwood-owzjm10.000ss-metallic-kettle-1.7l-2200w-silver-133883220.html",
    "note": "harvested 2026-12-13 20:12 Cairo from a live Jumia search page (غلاية). Both product pages read live the same minute: Pluto 1.7 L 2200 W SUS304 EGP 770, 7 units left; Kenwood OWZJM10.000SS 1.7 L 2200 W EGP 1,899, 4 units left, Warranty: no warranty. The Kenwood listing also prints 120 volts; that claim is NOT used in the video because a listing typo is not worth a video claim.",
-   "vote": {}
+   "vote": {},
+   "video_id": "23Q644gRJvg"
   }
  ]
 }

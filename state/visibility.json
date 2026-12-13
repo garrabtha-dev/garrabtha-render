@@ -780,6 +780,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-13T17:55Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "23Q644gRJvg": {
+   "episode": "ez-114",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "the long video, uploaded public at dispatch"
+  },
+  "eD193MnRo5k": {
+   "episode": "ez-114",
+   "shape": "short",
+   "allowed": "public",
+   "note": "the Short, uploaded public at dispatch"
   }
  }
 }

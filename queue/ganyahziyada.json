@@ -893,7 +893,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-031",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/fresh-digital-air-fryer-9-liters-dual-basket-2400w-134793789.html|https://www.jumia.com.eg/dsp-air-fryer-1600w-7.5l-kb2139-134768666.html",
    "note": "written 2026-12-13 00:10 Cairo. Both Jumia pages read live at that minute: Fresh 9 L dual-basket 2400 W in stock EGP 6,649 (was 9,999), units left; DSP 7.5 L 1600 W in stock EGP 3,389 (was 4,348), units left. Needs 3/3 vote; prices re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Re-read 04:35: prices moved since the 00:10 write, hook corrected to the live numbers. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 7,249 / 3,389.",
    "vote": {
@@ -908,7 +908,9 @@
     "meta": "missing",
     "grok": "missing"
    },
-   "voted_at": "2026-12-13T04:29:00Z"
+   "voted_at": "2026-12-13T04:29:00Z",
+   "video_id": "16WoHBVa-xo",
+   "published_at": "2026-12-13T14:54:21Z"
   },
   {
    "id": "gz-032",

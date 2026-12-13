@@ -302,6 +302,10 @@ jobs:
             echo "::error::episodes/$slug is a سكينة episode with no religious.json: the religious gate cannot pass"
             exit 1
           fi
+          # The distinctness gate only ran in publish-topic.yml, which is not the
+          # path a direct dispatch takes.
+          python3 tools/check_distinct.py --channel "${{ steps.channel.outputs.id }}" \
+            --date "$(TZ=Africa/Cairo date +%F)"
           # The tagged amazon.eg link belongs in every description variant as well
           # as the first comment (docs/first-comment-scope.md). sk2 shipped without
           # it on 2026-12-13 because this check was documented but never wired in.

@@ -1,0 +1,18 @@
+{
+ "episode": "aw-047",
+ "slot": "2026-12-13T16:00:00Z",
+ "ids": {
+  "short": "rnEQPw4N_JU"
+ },
+ "published_at": "2026-12-13T14:43:42Z",
+ "read_back": {
+  "at": "2026-12-13T14:44:00Z",
+  "privacyStatus": "public",
+  "publishAt": null,
+  "commentCount": "1",
+  "comment": {
+   "route": "workflow Post the first comment step (API)",
+   "comment_id": "UgykEp23nX2eFx-4QcN4AaABAg"
+  }
+ }
+}

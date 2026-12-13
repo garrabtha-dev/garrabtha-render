@@ -648,6 +648,12 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-13T14:41Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "rnEQPw4N_JU": {
+   "episode": "aw-047",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T14:43Z: Short-only dispatch, privacy=public, no publishAt"
   }
  }
 }

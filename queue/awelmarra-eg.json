@@ -2712,7 +2712,7 @@
     }
    },
    "package": "episodes/aw-047",
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2730,7 +2730,9 @@
    },
    "source_hint": "Wikipedia Eastern Desert / Western Desert",
    "note": "reworded 2026-12-13: the source says the Western Desert is mostly ROCKY with one sand sea, so the old premise was wrong; script written with quotes",
-   "voted_at": "2026-12-07T21:36:00Z"
+   "voted_at": "2026-12-07T21:36:00Z",
+   "video_id": "rnEQPw4N_JU",
+   "published_at": "2026-12-13T14:43:42Z"
   },
   {
    "id": "aw-048",

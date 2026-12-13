@@ -36,6 +36,7 @@ jobs:
           RTOK: ${{ secrets[format('{0}REFRESH_TOKEN', matrix.prefix)] }}
         run: |
           set -euo pipefail
-          PREFIX="${{ matrix.prefix }}"
-          export "${PREFIX}CLIENT_ID=$CID" "${PREFIX}CLIENT_SECRET=$CSEC" "${PREFIX}REFRESH_TOKEN=$RTOK"
+          # audit_public.py reads the YT_* names whatever the channel: one channel
+          # per job, so the channel's own credential is exported under those names.
+          export YT_CLIENT_ID="$CID" YT_CLIENT_SECRET="$CSEC" YT_REFRESH_TOKEN="$RTOK"
           python3 tools/audit_public.py --channel "${{ matrix.id }}"

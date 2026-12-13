@@ -1,0 +1,20 @@
+{
+ "2026-12-13": {
+  "note": "undated price descriptions on ezaytekhtar given a dated-snapshot line; no price touched, no date invented",
+  "dated": {
+   "VixXMgdU45A": "4 December 2026 (from the description's own parenthetical)",
+   "BRhMhcto73Y": "4 December 2026 (same text)",
+   "WcEoTJwAAtk": "6 December 2026 (from the description)",
+   "E7Lmlsi0lhg": "8 December 2026 (from the description; episodes/ez-025 read_at 2026-12-08 confirms)",
+   "7J03c1YceyE": "8 December 2026 (same)"
+  },
+  "neutral_undated": {
+   "GpooXzOETh4": "no read date recorded anywhere",
+   "AJTiXDM3xAs": "no read date recorded anywhere",
+   "hYz0wl8Orvo": "no read date recorded anywhere",
+   "qfHBINUC_-8": "no read date recorded anywhere",
+   "JaQ6EAxlBNE": "no read date recorded anywhere",
+   "hs41Ry8e5Hs": "no read date recorded anywhere"
+  }
+ }
+}

@@ -2606,12 +2606,112 @@
    "id": "aw-047",
    "day": null,
    "channel": "awelmarra-eg",
-   "title": "ليه الصحرا الشرقية جبال والغربية رمل؟",
-   "hook": "الاتنين صحرا، بس الجيولوجيا مختلفة: الشرقية صخر وجبال، والغربية بحار رمل.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
+   "title": "ليه الصحرا الغربية أغلبها صخر مش رمل؟",
+   "hook": "الصحرا الغربية أغلبها صخر، والرمل في بحر الرمال العظيم غرب.",
+   "script": {
+    "facts": {},
+    "clips": [
+     {
+      "line": "الصحرا الغربية في مصر أغلبها صخر، مش رمل زي ما الصور بتوحي.",
+      "headline": "أغلبها صخر",
+      "bullets": [
+       "صخر مش رمل",
+       "خلاف الصور"
+      ]
+     },
+     {
+      "line": "فيه فيها مناطق صخرها حديدي لونه غامق، ومناطق تانية صخرها حجري مائل للحمرة.",
+      "headline": "ألوان الصخر",
+      "bullets": [
+       "صخر حديدي غامق",
+       "وحجري مائل للحمرة"
+      ]
+     },
+     {
+      "line": "والرمل نفسه موجود في منطقة معروفة، بحر الرمال العظيم في الغرب.",
+      "headline": "بحر الرمال",
+      "bullets": [
+       "في الغرب",
+       "اسمه بحر الرمال العظيم"
+      ]
+     },
+     {
+      "line": "فالصحرا مش بحر رمل واحد، هي صخر وأشكال مختلفة والرمل جزء منها بس.",
+      "headline": "النتيجة",
+      "bullets": [
+       "صخر وأشكال",
+       "والرمل جزء"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02",
+     "03"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Western_Desert_(Egypt)",
+     "read_at": "2026-12-13"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Western_Desert_(Egypt)",
+      "read_at": "2026-12-13",
+      "quote": "The Western Desert is mostly rocky desert, save for an area of sandy desert, known as the Great Sand Sea, lying to the west"
+     },
+     "rocky": {
+      "url": "https://en.wikipedia.org/wiki/Western_Desert_(Egypt)",
+      "read_at": "2026-12-13",
+      "quote": "The Western Desert is mostly rocky desert, save for an area of sandy desert, known as the Great Sand Sea, lying to the west"
+     },
+     "colors": {
+      "url": "https://en.wikipedia.org/wiki/Western_Desert_(Egypt)",
+      "read_at": "2026-12-13",
+      "quote": "some are dark consisting of iron quartzite while others are more reddish as its surface rocks consist of iron sandstone"
+     }
+    },
+    "footnote": "المصدر: Wikipedia, Western Desert (Egypt) — read 2026-12-13",
+    "title": "الصحرا الغربية أغلبها صخر مش رمل",
+    "description": "الصحرا الغربية في مصر أغلبها صخر مش رمل: فيه مناطق صخرها حديدي غامق ومناطق حجرية مائلة للحمرة، والرمل موجود في منطقة معروفة هي بحر الرمال العظيم في الغرب. المصدر: Wikipedia, Western Desert (Egypt).",
+    "tags": [
+     "مصر",
+     "الصحرا الغربية",
+     "حقائق"
+    ]
+   },
+   "cards": {
+    "00": {
+     "headline": "أغلبها صخر",
+     "bullets": [
+      "صخر مش رمل",
+      "خلاف الصور"
+     ]
+    },
+    "01": {
+     "headline": "ألوان الصخر",
+     "bullets": [
+      "صخر حديدي غامق",
+      "وحجري مائل للحمرة"
+     ]
+    },
+    "02": {
+     "headline": "بحر الرمال",
+     "bullets": [
+      "في الغرب",
+      "اسمه بحر الرمال العظيم"
+     ]
+    },
+    "03": {
+     "headline": "النتيجة",
+     "bullets": [
+      "صخر وأشكال",
+      "والرمل جزء"
+     ]
+    }
+   },
+   "package": "episodes/aw-047",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2628,7 +2728,7 @@
     "grok": "missing"
    },
    "source_hint": "Wikipedia Eastern Desert / Western Desert",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "note": "reworded 2026-12-13: the source says the Western Desert is mostly ROCKY with one sand sea, so the old premise was wrong; script written with quotes",
    "voted_at": "2026-12-07T21:36:00Z"
   },
   {

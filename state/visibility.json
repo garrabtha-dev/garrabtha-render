@@ -654,6 +654,12 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-13T14:43Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "gqCsjlwvBFU": {
+   "episode": "aw-052",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T14:49Z: Short-only dispatch, privacy=public, no publishAt"
   }
  }
 }

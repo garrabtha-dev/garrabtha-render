@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-13T09:44:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/msi.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "samsung",
+  "03": "msi"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "samsung",
+   "img": "img/samsung.jpg",
+   "store": "Jumia",
+   "price": 4730,
+   "was": 5800,
+   "host": "jumia.com.eg",
+   "name": "سامسونج Essential S3 — 24 بوصة",
+   "url": "https://www.jumia.com.eg/samsung-essential-s3-s24d302gau-24-inch-100hz-5ms-fhd-ips-eye-care-monitor-ls24d302gauxen-133890563.html",
+   "note": "الصفحة كاتبة 24 بوصة، IPS، FHD، 100 هرتز، 5 مللي ثانية، وAdd to cart موجود."
+  },
+  {
+   "id": "msi",
+   "img": "img/msi.jpg",
+   "store": "Jumia",
+   "price": 5799,
+   "was": 6000,
+   "host": "jumia.com.eg",
+   "name": "MSI PRO MP243L — 24 بوصة",
+   "url": "https://www.jumia.com.eg/msi-ms.i-pro-mp243l-e14-24-inch-ips-gaming-desktop-monitor-1920-1080-fhd-144hz-adaptive-sync-hdr-ready-hdmi-vga-port-vesa-mount-tilt-4-sided-thin-bezel-1ms-black-135052040.html",
+   "note": "الصفحة كاتبة 24 بوصة، IPS، FHD، 144 هرتز، 1 مللي ثانية، Adaptive Sync، وAdd to cart موجود."
+  }
+ ]
+}

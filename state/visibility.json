@@ -606,6 +606,12 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-13T11:15Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "3VrTx0sLE_E": {
+   "episode": "gz-039",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T11:32Z: Short-only dispatch, privacy=public, no publishAt"
   }
  }
 }

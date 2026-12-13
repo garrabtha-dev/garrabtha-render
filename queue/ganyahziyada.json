@@ -3223,7 +3223,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-039",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/skyline-sf18-n-jet-stand-fan-18-jet-black-133749621.html|https://www.jumia.com.eg/skyline-sf18-r-jet-stand-fan-18-jet-remote-black-133749619.html",
    "note": "Written 2026-12-13 12:35 Cairo: SF18-N EGP 899 (was 1,599), SF18-R with remote EGP 1,099 (was 1,999), both live and Add to cart. Fact gate passed; re-read at build.",
    "vote": {
@@ -3232,7 +3232,9 @@
     "meta": null,
     "grok": "missing"
    },
-   "voted_at": null
+   "voted_at": null,
+   "video_id": "3VrTx0sLE_E",
+   "published_at": "2026-12-13T11:32:52Z"
   },
   {
    "id": "gz-040",

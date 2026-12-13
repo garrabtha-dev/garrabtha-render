@@ -19,8 +19,12 @@ A topic is buildable when all of these hold:
    or a reader's message;
 4. the package's fact keys each carry url + read_at + quote in `sources.json`.
 
-`check_prices`, `check_sources`, `expand_lines --check`, `check_facts` and `check_cards`
-are what enforce it. The vote is not part of the gate.
+`check_prices`, `check_sources`, `expand_lines --check`, `check_facts`, `check_cards`
+and `check_religious` (for any package that carries religious.json) are what enforce it,
+and all of them now run inside `render.yml`. A gate that only exists in a doc is not a
+gate: on 2026-12-13 two checks were documented but never wired in (the affiliate link
+check and the religious gate), and sk2 shipped with a missing description link because
+of it. The vote is not part of the gate.
 
 ## What a "no" still does
 

@@ -292,6 +292,16 @@ jobs:
           set -euo pipefail
           slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
           python3 tools/check_facts.py --episode "$slug"
+          # The religious gate was written on 2026-12-06 and never ran inside this
+          # workflow, so a سكينة episode could reach the upload step without it.
+          # Run it whenever the package carries religious.json, and refuse a
+          # سكينة episode that has none.
+          if [ -f "episodes/$slug/religious.json" ]; then
+            python3 tools/check_religious.py --episode "$slug"
+          elif [ "${{ steps.channel.outputs.id }}" = "sakina-egypt" ]; then
+            echo "::error::episodes/$slug is a سكينة episode with no religious.json: the religious gate cannot pass"
+            exit 1
+          fi
           # The tagged amazon.eg link belongs in every description variant as well
           # as the first comment (docs/first-comment-scope.md). sk2 shipped without
           # it on 2026-12-13 because this check was documented but never wired in.

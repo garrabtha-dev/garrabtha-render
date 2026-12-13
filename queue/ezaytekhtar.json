@@ -2333,7 +2333,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/ez-106",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/oraimo-smart-watch-5-lite-osw-804-2.01-tft-display-ip68-black-135164426.html|https://www.jumia.com.eg/oraimo-watch-6-osw-807-smart-wristband-with-ai-faces-black-135208508.html",
    "note": "Written 2026-12-13 12:35 Cairo from a live smart-watches category page, then both product pages read live in the same pass: Watch 5 Lite OSW-804 EGP 1,270 (was 1,350), Watch 6 OSW-807 EGP 1,715 (was 1,800), both Add to cart. Fact gate passed on the live read; prices must be re-read at build.",
    "vote": {
@@ -2342,7 +2342,9 @@
     "meta": null,
     "grok": "missing"
    },
-   "voted_at": null
+   "voted_at": null,
+   "video_id": "4HskMs7vkM4",
+   "published_at": "2026-12-13T13:02:56Z"
   },
   {
    "id": "ez-107",

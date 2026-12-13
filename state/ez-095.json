@@ -12,5 +12,10 @@
     "uploadStatus": "processed",
     "commentCount": "0"
   },
-  "comment_owed": "affiliate first comment not posted: the ez grant has no comment scope, so it needs the browser"
+  "comment": {
+    "posted_at": "2026-12-13T07:24:00+02:00",
+    "route": "cloud browser UI as @ezaytekhtar",
+    "text_source": "tools/first_comment.py",
+    "verified": "comment read back on the watch page"
+  }
 }

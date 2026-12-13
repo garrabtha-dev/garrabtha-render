@@ -115,6 +115,12 @@ def check(video, rules):
             return "UNDECLARED-PUBLIC", "public with no declared visibility"
         return "ok", "undeclared but not public"
     allowed = rule.get("allowed", "")
+    # "private-only" is this tool's own word for a master or a scratch render (see
+    # the docstring), and it was written into state/visibility.json that way for
+    # ep4 on 2026-12-13. The value means private; refusing to read it turned a
+    # correct private video into a nightly finding.
+    if allowed == "private-only":
+        allowed = "private"
     if allowed == "private":
         if privacy == "public":
             return "LEAK", "%s (%s, %s) must be private-only, reads public" % (

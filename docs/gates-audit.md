@@ -23,14 +23,18 @@ the audit the owner asked for: every `tools/check_*.py`, and where it runs.
 Other gate tools on the render path: `validate_repo.py`, `expand_lines.py --check`,
 `gen_script.py --check`, and `affiliate_link.py --check` (wired in tonight).
 
-## Still not automated
+## Scheduled from tonight
 
-- `audit_public.py` (the public-leak audit) runs only when called by hand. Its job is to
-  catch a video that is public before its slot, which is exactly the failure nobody
-  notices, so it belongs on a schedule rather than on the render path.
+- `audit_public.py` now runs in `.github/workflows/audit-public.yml`, nightly at 01:30 UTC
+  (03:30 Cairo), one matrix job per channel with that channel's own credential. It is
+  silent when clean and red when an id contradicts `state/visibility.json` or reads
+  public without being declared, which is the only failure here that cannot be undone.
 - `description_stamp.py` is a repair tool, not a gate; it stays manual.
-- `check_distinct.py` reads queue rows, and every row's `day` is null, so it passes on
-  every channel today. It becomes real protection the day the queue sets days again.
+- `check_distinct.py` no longer reads the queue's `day` field (every row's is null, which
+  made it pass without looking at anything). It compares the episode against what the
+  channel actually put public in the last 24 hours, read from the API with that channel's
+  credential, and falls back to `state/public_titles.json` only when no credential is
+  present.
 
 ## The rule this leaves behind
 

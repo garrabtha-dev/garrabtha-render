@@ -1,0 +1,41 @@
+name: audit-public
+
+# The one gate where forgetting costs something that cannot be taken back: a
+# private video reading public. It runs every night on its own, and it is silent
+# unless it finds something - a green run means every id matches the visibility
+# state/visibility.json declares for it.
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 03:30 Cairo
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: ezaytekhtar,   id: UCdu9fVNfhWCRkqsBrBGvefg, prefix: YT_ }
+          - { name: awelmarra-eg,  id: UCXm8vdv9eljhySa9HjHPaOQ, prefix: AW_ }
+          - { name: ganyahziyada,  id: UCUyFKrHzfTXHlo7dj-HFqjw, prefix: GZ_ }
+          - { name: sakina-egypt,  id: UCxC-3g835bzMyIvTZ5Ba-Ag, prefix: SK_ }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit ${{ matrix.name }}
+        env:
+          CID: ${{ secrets[format('{0}CLIENT_ID', matrix.prefix)] }}
+          CSEC: ${{ secrets[format('{0}CLIENT_SECRET', matrix.prefix)] }}
+          RTOK: ${{ secrets[format('{0}REFRESH_TOKEN', matrix.prefix)] }}
+        run: |
+          set -euo pipefail
+          PREFIX="${{ matrix.prefix }}"
+          export "${PREFIX}CLIENT_ID=$CID" "${PREFIX}CLIENT_SECRET=$CSEC" "${PREFIX}REFRESH_TOKEN=$RTOK"
+          python3 tools/audit_public.py --channel "${{ matrix.id }}"

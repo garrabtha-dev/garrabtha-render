@@ -3295,14 +3295,14 @@
   },
   {
    "id": "gz-154",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ganyahziyada",
    "title": "نينجا 3,799 ولا بلندر 999؟ الفرق 2,800",
    "hook": "نينجا المحمول بـ3,799 وبلندر المطاعم 2.5 لتر بـ999: الفرق 2,800 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/gz-154",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/ninja-bc151smbk-blast-portable-blender-cordless-18oz.-vessel-personal-blender-for-shakes-smoothies-bpa-free-leakproof-lid-sip-spout-usb-c-rechargeable-dishwasher-safe-parts-black-134135937.html|https://www.jumia.com.eg/hotel-style-german-blender-2.5-liters-crushes-ice-4500-watts-15-speeds-with-control-function-jar-one-year-warranty-from-silver-crescent-generic-mpg3924964.html",
    "note": "Written 2026-12-13 17:10 Cairo from the live blenders category page, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Ninja BC151smBK portable EGP 3,799 (was 6,000), 2 units left; hotel-style German 2.5L blender EGP 999 (was 1,298.70), 5 units left; both Add to cart.",
    "vote": {

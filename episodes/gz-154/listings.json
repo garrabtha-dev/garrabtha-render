@@ -1,0 +1,43 @@
+{
+ "read_at": "2026-12-13T17:16:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/ninja.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "ninja",
+  "03": "hotel"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "ninja",
+   "img": "img/ninja.jpg",
+   "store": "Jumia",
+   "price": 3799,
+   "was": 6000,
+   "host": "jumia.com.eg",
+   "name": "نينجا",
+   "url": "https://www.jumia.com.eg/ninja-bc151smbk-blast-portable-blender-cordless-18oz.-vessel-personal-blender-for-shakes-smoothies-bpa-free-leakproof-lid-sip-spout-usb-c-rechargeable-dishwasher-safe-parts-black-134135937.html",
+   "note": "بلندر نينجا محمول، وAdd to cart موجود، والصفحة بتقول وحدتين فاضلين."
+  },
+  {
+   "id": "hotel",
+   "img": "img/hotel.jpg",
+   "store": "Jumia",
+   "price": 999,
+   "host": "jumia.com.eg",
+   "name": "بلندر المطاعم",
+   "url": "https://www.jumia.com.eg/hotel-style-german-blender-2.5-liters-crushes-ice-4500-watts-15-speeds-with-control-function-jar-one-year-warranty-from-silver-crescent-generic-mpg3924964.html",
+   "note": "بلندر 2.5 لتر، وAdd to cart موجود، والصفحة بتقول 5 units left."
+  }
+ ]
+}

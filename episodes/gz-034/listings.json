@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-13T17:06:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "a",
+  "03": "b"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 3070,
+   "was": 5000,
+   "host": "jumia.com.eg",
+   "name": "عرض أول",
+   "url": "https://www.jumia.com.eg/fresh-air-fryer-1500-watt-5-liters-digital-black-faf-d1500b-135107257.html",
+   "note": "قلاية فريش 5 لتر، عرض على جوميا، وAdd to cart موجود، والصفحة بتقول وحدة واحدة فاضلة."
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 3333,
+   "was": 4493,
+   "host": "jumia.com.eg",
+   "name": "عرض تاني",
+   "url": "https://www.jumia.com.eg/fresh-faf-d1500b-air-fryer-digital-5-liter-1500-watt-black-135110037.html",
+   "note": "نفس القلاية بعرض تاني على جوميا، وAdd to cart موجود، والصفحة بتقول 4 units left."
+  }
+ ]
+}

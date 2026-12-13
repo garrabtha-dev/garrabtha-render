@@ -1,0 +1,25 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "capacity": 5,
+  "gap": {
+   "expr": "listing.b.price - listing.a.price"
+  }
+ },
+ "lines": {
+  "00": "نفس القلاية بالظبط، فريش {fact.capacity} لتر.",
+  "01": "بس على جوميا نفسها في عرضين بسعرين مختلفين.",
+  "02": "العرض الأول {listing.a.price} جنيه، وكان {listing.a.was}.",
+  "03": "العرض التاني {listing.b.price} جنيه، وكان {listing.b.was}.",
+  "04": "الفرق بينهم {fact.gap} جنيه، وده حسابي أنا من السعرين.",
+  "05": "الأسعار دي وقت بناء الفيديو، والمنتج واحد والسعر مختلف."
+ }
+}

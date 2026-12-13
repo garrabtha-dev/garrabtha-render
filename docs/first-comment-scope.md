@@ -91,7 +91,11 @@ This replaces the older "comment only, never in the caption" rule.
    Amazon card, then the tagged home page) and refuses any url without the tag.
    `tools/affiliate_link.py --episode X --check` fails when a description lacks it;
    `--write` adds it. Run `--check` as part of the gates and before an upload.
-5. The comment is still posted only after the video reads public, and `commentCount` plus
+5. `tools/affiliate_link.py --episode X --check` now runs in `render.yml`'s
+   fact-check gate, so a package whose description lacks the tagged link cannot
+   reach the upload step on any channel. It was documented from 2026-12-13 but not
+   wired in until sk2 shipped with the link in the comment only.
+6. The comment is still posted only after the video reads public, and `commentCount` plus
    the comment text are read back afterwards. An upload with no confirmed comment is a
    failure to report the same day, never something to leave silent.
 

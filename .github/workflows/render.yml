@@ -292,6 +292,10 @@ jobs:
           set -euo pipefail
           slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
           python3 tools/check_facts.py --episode "$slug"
+          # The tagged amazon.eg link belongs in every description variant as well
+          # as the first comment (docs/first-comment-scope.md). sk2 shipped without
+          # it on 2026-12-13 because this check was documented but never wired in.
+          python3 tools/affiliate_link.py --episode "$slug" --check
 
       - name: Render
         run: |

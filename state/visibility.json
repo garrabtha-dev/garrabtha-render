@@ -618,6 +618,12 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-13T13:02Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "EVvD_Tigmbs": {
+   "episode": "gz-040",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T13:07Z: Short-only dispatch, privacy=public, no publishAt"
   }
  }
 }

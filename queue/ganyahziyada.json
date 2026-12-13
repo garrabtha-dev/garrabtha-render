@@ -3245,7 +3245,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-040",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/fresh-electric-water-heater-relax-50-liters-133987534.html|https://www.jumia.com.eg/zanussi-zye05031wn-electric-termo-plus-water-heater-50-liter-power-1500-w-44388557.html",
    "note": "Written 2026-12-13 12:35 Cairo: Fresh Relax 50L EGP 3,289 (was 3,557.52), Zanussi ZYE05031WN 50L 1500W EGP 3,999 (was 4,318.92), both live and Add to cart. Fact gate passed; re-read at build.",
    "vote": {
@@ -3254,7 +3254,9 @@
     "meta": null,
     "grok": "missing"
    },
-   "voted_at": null
+   "voted_at": null,
+   "video_id": "EVvD_Tigmbs",
+   "published_at": "2026-12-13T13:07:26Z"
   }
  ]
 }

@@ -1,0 +1,24 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "gap": {
+   "expr": "listing.fresh.price - listing.dsp.price"
+  }
+ },
+ "lines": {
+  "00": "قلايتين هوائية، واحدة أكبر من التانية.",
+  "01": "الكبيرة من فريش، والأصغر من دي إس بي.",
+  "02": "الكبيرة سعرها {listing.fresh.price} جنيه، وكانت {listing.fresh.was}.",
+  "03": "الأصغر سعرها {listing.dsp.price} جنيه، وكانت {listing.dsp.was}.",
+  "04": "الفرق بينهم {fact.gap} جنيه، وده حسابي أنا من السعرين.",
+  "05": "الأسعار دي وقت بناء الفيديو، والفرق هنا في الحجم والسعر."
+ }
+}

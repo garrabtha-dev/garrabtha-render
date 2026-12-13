@@ -175,7 +175,7 @@
     "grok": "missing"
    },
    "check_urls": "https://wazen.eg/product/philips-kettle-2200-w-electric-1-7-l-grey|https://www.jumia.com.eg/philips-hd931491-essential-collection-1000-series-kettle-1.7-l-2200-watt-charcoal-135291270.html",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls.",
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls. Blocked 2026-12-13 12:22 Cairo: the Jumia url now serves a different product (a pointelle knit sweater, 599 EGP), so the pair cannot be built as written. Wazen side is live and in stock at 1,530 (was 2,070). Re-source the Jumia side before building.",
    "voted_at": "2026-12-07T23:05:00Z"
   },
   {
@@ -233,7 +233,7 @@
     "grok": "missing"
    },
    "check_urls": "https://www.jumia.com.eg/oxi-powder-detergent-oriental-concentrated-automatic-2.5-kg-26970271.html|https://souqwafeer.com/product/oxi-automatic-powder-detergent-oriental-2-5-kg",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls.",
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls. Checked 2026-12-13 12:22 Cairo: Jumia 206.00 (was 294) and Souqwafeer 219.45, both in stock, same 2.5 kg Oxi. The spread is 13.45 EGP, too thin for its own episode as written; needs a stronger angle or a third store before it is worth a video.",
    "voted_at": "2026-12-07T23:05:00Z"
   },
   {
@@ -291,7 +291,7 @@
     "grok": "missing"
    },
    "check_urls": "https://www.jumia.com.eg/fairy-ultra-concentrated-original-scent-dish-wash-liquid-620-ml-134220|https://www.noon.com/egypt-en/lemon-scent-dish-wash-liquid-2-l-equals-to-4-l/Z9EBF66EA128DE725A/p/",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls.",
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls. Blocked 2026-12-13 12:22 Cairo: the Jumia Fairy url answers 404 Not Found. Re-source both pages before building.",
    "voted_at": "2026-12-07T23:05:00Z"
   },
   {
@@ -410,7 +410,7 @@
    },
    "voted_at": "2026-12-07T22:32:00Z",
    "condition_met": "pending build: the script must satisfy all three conditions verbatim",
-   "note": "approved 3/3 (grok missing), batch vote 2026-12-08 00:31 Cairo. Build must satisfy every tool condition verbatim."
+   "note": "approved 3/3 (grok missing), batch vote 2026-12-08 00:31 Cairo. Build must satisfy every tool condition verbatim. Blocked 2026-12-13 12:21 Cairo: 2B reads \"Availability: Out of Stock\" on the Band 8 page (special price 1,899, was 2,299). A sold-out page is not a buyable price. Needs a live replacement pair or a wait for restock."
   },
   {
    "id": "ez-015",

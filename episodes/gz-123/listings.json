@@ -1,0 +1,46 @@
+{
+ "read_at": "2026-12-14T00:02:00+02:00",
+ "footer": "الأسعار يوم 14 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/skyline.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "skyline",
+  "03": "hoho"
+ },
+ "line_cards": {
+  "01": "hoho"
+ },
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للمروحتين دول."
+ },
+ "cards": [
+  {
+   "id": "skyline",
+   "img": "img/skyline.jpg",
+   "store": "Jumia",
+   "price": 929,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "سكايلاين",
+   "url": "https://www.jumia.com.eg/skyline-sf18-n-jet-stand-fan-18-jet-black-133749621.html",
+   "note": "مروحة ستاند سكايلاين SF18-N JET مقاس 18، الصفحة بتقول Few units left، ومفيش سطر ضمان على الصفحة. السعر القديم 1,599 سيبته بره الكارت."
+  },
+  {
+   "id": "hoho",
+   "img": "img/hoho.jpg",
+   "store": "Jumia",
+   "price": 1069,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "هوهو",
+   "url": "https://www.jumia.com.eg/hoho-18-inch-standing-fan-with-5-plastic-blades-3-speed-settings-automatic-timer-and-long-power-cable-model-hs1807-134638798.html",
+   "note": "مروحة ستاند هوهو HS1807 مقاس 18 بخمس ريش، الصفحة بتقول Few units left، والضمان سنة. السعر القديم 1,300 سيبته بره الكارت."
+  }
+ ]
+}

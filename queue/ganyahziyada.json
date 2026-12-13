@@ -2507,10 +2507,10 @@
    "hook": "نفس المقاس 18 بوصة، سكايلاين 929 وهوهو 1,069، والفرق 140 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/gz-123",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/skyline-sf18-n-jet-stand-fan-18-jet-black-133749621.html|https://www.jumia.com.eg/hoho-18-inch-standing-fan-with-5-plastic-blades-3-speed-settings-automatic-timer-and-long-power-cable-model-hs1807-134638798.html",
-   "note": "read live 2026-12-13 21:03 Cairo: Skyline SF18-N JET 18\" EGP 929, \"Few units left\"; Hoho HS1807 18\" 5 plastic blades EGP 1,069, \"Few units left\". Both pages loaded and showed the named model. Prices must be re-read at build. Chosen as the non-blender topic so gz does not run two blender episodes back to back.",
+   "note": "read live 2026-12-13 21:03 Cairo: Skyline SF18-N JET 18\" EGP 929, \"Few units left\"; Hoho HS1807 18\" 5 plastic blades EGP 1,069, \"Few units left\". Both pages loaded and showed the named model. Prices must be re-read at build. Chosen as the non-blender topic so gz does not run two blender episodes back to back. Built and gated 2026-12-14 00:02 Cairo as episodes/gz-123: every gate green, cards inspected, affiliate link in all three descriptions. Prices re-read at build: 929 and 1,069.",
    "vote": {
     "chatgpt": null,
     "gemini": null,

@@ -2953,14 +2953,132 @@
   },
   {
    "id": "aw-051",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "awelmarra-eg",
    "title": "مصر بتزرع القمح وبتستورد قمح كمان",
    "hook": "الإنتاج المحلي مش بيغطي الاستهلاك، والفرق بيتجاب من بره.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "approved",
+   "script": {
+    "facts": {
+     "prod": 10,
+     "cons": 20.7,
+     "imp": 12
+    },
+    "clips": [
+     {
+      "line": "مصر بتزرع قمح، وبعد ما تحصد بتستورد قمح كمان.",
+      "headline": "بتزرع وبتستورد",
+      "bullets": [
+       "بتزرع قمح",
+       "وبتستورد كمان"
+      ]
+     },
+     {
+      "line": "الإنتاج المحلي حوالي {fact.prod} مليون طن في الموسم الحالي.",
+      "headline": "الإنتاج المحلي",
+      "bullets": [
+       "حوالي {fact.prod} مليون طن"
+      ]
+     },
+     {
+      "line": "والاستهلاك في نفس الموسم حوالي {fact.cons} مليون طن.",
+      "headline": "الاستهلاك",
+      "bullets": [
+       "حوالي {fact.cons} مليون طن"
+      ]
+     },
+     {
+      "line": "يعني الفرق بيتجاب من بره، والاستيراد حوالي {fact.imp} مليون طن.",
+      "headline": "الاستيراد",
+      "bullets": [
+       "حوالي {fact.imp} مليون طن"
+      ]
+     },
+     {
+      "line": "والاستيراد ده مش لأن مفيش زراعة، هو لسد الفرق بين اللي بنزرعه واللي بنستهلكه.",
+      "headline": "ليه بنستورد",
+      "bullets": [
+       "مش لأن مفيش زراعة",
+       "لسد الفرق"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "03"
+    ],
+    "source": {
+     "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Update_Cairo_Egypt_EG2026-0013",
+     "read_at": "2026-12-13"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Update_Cairo_Egypt_EG2026-0013",
+      "read_at": "2026-12-13",
+      "quote": "FAS Cairo estimates a decrease in Egypt's wheat imports for marketing year 2026/27, totaling 12.0 million metric tons, due to increased domestic production"
+     },
+     "prod": {
+      "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Update_Cairo_Egypt_EG2026-0013",
+      "read_at": "2026-12-13",
+      "quote": "Wheat Production for MY 2026/27 (July-June) is estimated at 10.0 million metric tons (MMT)"
+     },
+     "cons": {
+      "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Update_Cairo_Egypt_EG2026-0013",
+      "read_at": "2026-12-13",
+      "quote": "Total wheat consumption in MY 2026/27 is estimated at 20.7 MMT"
+     },
+     "imp": {
+      "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Update_Cairo_Egypt_EG2026-0013",
+      "read_at": "2026-12-13",
+      "quote": "Egypt's wheat imports in MY 2026/27 (July - June) are estimated at 12.0 MMT"
+     }
+    },
+    "footnote": "المصدر: USDA FAS, Egypt Grain and Feed Update EG2026-0013, 28 Sep 2026",
+    "title": "مصر بتزرع القمح وبتستورد قمح كمان",
+    "description": "مصر بتزرع قمح وبتستورد قمح كمان: تقديرات وزارة الزراعة الأمريكية في تقرير 28 سبتمبر 2026 بتقول إن إنتاج موسم 2026/2027 حوالي 10 مليون طن، والاستهلاك حوالي 20.7 مليون طن، والاستيراد حوالي 12 مليون طن. يعني الاستيراد مش لأن مفيش زراعة، هو لسد الفرق بين اللي بنزرعه واللي بنستهلكه. المصدر: USDA FAS, EG2026-0013.",
+    "tags": [
+     "مصر",
+     "قمح",
+     "زراعة",
+     "حقائق"
+    ]
+   },
+   "cards": {
+    "00": {
+     "headline": "بتزرع وبتستورد",
+     "bullets": [
+      "بتزرع قمح",
+      "وبتستورد كمان"
+     ]
+    },
+    "01": {
+     "headline": "الإنتاج المحلي",
+     "bullets": [
+      "حوالي {fact.prod} مليون طن"
+     ]
+    },
+    "02": {
+     "headline": "الاستهلاك",
+     "bullets": [
+      "حوالي {fact.cons} مليون طن"
+     ]
+    },
+    "03": {
+     "headline": "الاستيراد",
+     "bullets": [
+      "حوالي {fact.imp} مليون طن"
+     ]
+    },
+    "04": {
+     "headline": "ليه بنستورد",
+     "bullets": [
+      "مش لأن مفيش زراعة",
+      "لسد الفرق"
+     ]
+    }
+   },
+   "package": "episodes/aw-051",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2977,8 +3095,9 @@
     "grok": "missing"
    },
    "source_hint": "USDA FAS Egypt wheat reports",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
-   "voted_at": "2026-12-07T21:36:00Z"
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. 2026-12-13: script written from the USDA FAS GAIN report EG2026-0013 dated 28 Sep 2026, every number carries the report's own sentence; the import is framed as covering the gap, not as missing production.",
+   "voted_at": "2026-12-07T21:36:00Z",
+   "short_title": "بنزرع قمح وبنجيب من بره الفرق"
   },
   {
    "id": "aw-052",

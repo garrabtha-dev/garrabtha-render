@@ -185,11 +185,22 @@ def main():
     (ep / "cards").mkdir(parents=True, exist_ok=True)
 
     lines, cards, content = {}, {}, []
+    # a bullet may carry a field reference; the card must show the words the voice
+    # says, not the reference. Same expander the narration and the gate use, so the
+    # card can never disagree with the line (measured 2026-12-13: aw-033 shipped
+    # with "{fact.rh}" printed on a card).
+    from expand_lines import expand as _expand
+
+    _facts = {"facts": script.get("facts") or {}}
+
+    def spoken(text):
+        return _expand(text, _facts, {}) if "{" in str(text) else str(text)
+
     for i, clip in enumerate(clips):
         cid = "%02d" % i
         lines[cid] = clip["line"]
-        cards[cid] = {"headline": clip.get("headline") or clip["line"][:60],
-                      "bullets": clip.get("bullets") or []}
+        cards[cid] = {"headline": spoken(clip.get("headline") or clip["line"][:60]),
+                      "bullets": [spoken(b) for b in (clip.get("bullets") or [])]}
         for shape, size in SHAPES.items():
             out = ep / "cards" / ("%s_%s.png" % (cid, shape))
             fact_card(

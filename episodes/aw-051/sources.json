@@ -1,0 +1,22 @@
+{
+ "card_source": {
+  "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Update_Cairo_Egypt_EG2026-0013",
+  "read_at": "2026-12-13",
+  "quote": "FAS Cairo estimates a decrease in Egypt's wheat imports for marketing year 2026/27, totaling 12.0 million metric tons, due to increased domestic production"
+ },
+ "prod": {
+  "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Update_Cairo_Egypt_EG2026-0013",
+  "read_at": "2026-12-13",
+  "quote": "Wheat Production for MY 2026/27 (July-June) is estimated at 10.0 million metric tons (MMT)"
+ },
+ "cons": {
+  "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Update_Cairo_Egypt_EG2026-0013",
+  "read_at": "2026-12-13",
+  "quote": "Total wheat consumption in MY 2026/27 is estimated at 20.7 MMT"
+ },
+ "imp": {
+  "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Update_Cairo_Egypt_EG2026-0013",
+  "read_at": "2026-12-13",
+  "quote": "Egypt's wheat imports in MY 2026/27 (July - June) are estimated at 12.0 MMT"
+ }
+}

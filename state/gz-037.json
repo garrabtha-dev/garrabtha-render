@@ -1,35 +1,48 @@
 {
- "episode": "gz-037",
- "slot": "2026-12-13T18:00:00Z",
- "ids": {
-  "16x9": "Ka1i1J1IVEo",
-  "short": "ig6js486OJI"
- },
- "published_at": null,
- "videos": {
-  "Ka1i1J1IVEo": {
-   "kind": "16x9",
-   "privacyStatus": "public",
-   "publishAt": null,
-   "published_at": "2026-12-13T18:00:00Z",
-   "read_back_at": "2026-12-13T18:03:13Z",
-   "affiliate": {
-    "description": "tag present",
-    "first_comment": "posted 2026-12-13T18:06Z",
-    "commentCount": 1
-   }
+  "episode": "gz-037",
+  "slot": "2026-12-13T18:00:00Z",
+  "ids": {
+    "16x9": "Ka1i1J1IVEo",
+    "short": "ig6js486OJI"
   },
-  "ig6js486OJI": {
-   "kind": "short",
-   "privacyStatus": "public",
-   "publishAt": null,
-   "published_at": "2026-12-13T18:00:00Z",
-   "read_back_at": "2026-12-13T18:03:13Z",
-   "affiliate": {
-    "description": "tag present",
-    "first_comment": "posted 2026-12-13T18:06Z",
-    "commentCount": 1
-   }
+  "published_at": "2026-12-13T19:10:35Z",
+  "videos": {
+    "Ka1i1J1IVEo": {
+      "kind": "16x9",
+      "privacyStatus": "public",
+      "publishAt": null,
+      "published_at": "2026-12-13T18:00:00Z",
+      "read_back_at": "2026-12-13T18:03:13Z",
+      "affiliate": {
+        "description": "tag present",
+        "first_comment": "posted 2026-12-13T18:06Z",
+        "commentCount": 1
+      }
+    },
+    "ig6js486OJI": {
+      "kind": "short",
+      "privacyStatus": "public",
+      "publishAt": null,
+      "published_at": "2026-12-13T18:00:00Z",
+      "read_back_at": "2026-12-13T18:03:13Z",
+      "affiliate": {
+        "description": "tag present",
+        "first_comment": "posted 2026-12-13T18:06Z",
+        "commentCount": 1
+      }
+    }
+  },
+  "last_flip": {
+    "at": "2026-12-13T19:10:35Z",
+    "results": {
+      "16x9": {
+        "id": "Ka1i1J1IVEo",
+        "privacy": "public"
+      },
+      "short": {
+        "id": "ig6js486OJI",
+        "privacy": "public"
+      }
+    }
   }
- }
 }

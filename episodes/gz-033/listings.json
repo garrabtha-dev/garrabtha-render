@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-13T17:02:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "a",
+  "03": "b"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 5403,
+   "was": 6999,
+   "host": "jumia.com.eg",
+   "name": "عرض أول",
+   "url": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html",
+   "note": "نفس قلاية بلاك أند ديكر 8 لتر، عرض على جوميا، وAdd to cart موجود، والصفحة بتقول وحدتين فاضلين."
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 5599,
+   "was": 9000,
+   "host": "jumia.com.eg",
+   "name": "عرض تاني",
+   "url": "https://www.jumia.com.eg/black-and-decker-air-fryer-8l-1700w-saf80w-b5-black-133657541.html",
+   "note": "نفس القلاية بعرض تاني على جوميا، وAdd to cart موجود، والصفحة بتقول 3 units left."
+  }
+ ]
+}

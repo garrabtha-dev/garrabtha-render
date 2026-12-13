@@ -13,7 +13,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -31,7 +31,8 @@
    },
    "check_urls": "https://www.jumia.com.eg/anker-20000mah-87w-usb-c-powerbank-black-a1383-134862622.html|https://www.amazon.eg/-/en/Anker-20000mAh-USB-C-Powerbank-Black-A1383/dp/B0DGTFGHK6?tag=1234560c6b-21|https://www.noon.com/egypt-en/20000-mah-power-bank-20-000-mah-87w-total-output-with-built-in-usb-c-cable/N70115792V/p/|https://2b.com.eg/en/anker-power-bank-20000mah-87w-builtin-usbc-cable-a1383h11-black.html",
    "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls.",
-   "voted_at": "2026-12-07T23:05:00Z"
+   "voted_at": "2026-12-07T23:05:00Z",
+   "reject_reason": "re-read 2026-12-13 17:00 Cairo: gz-018 Jumia page shows Sold out / out of stock; gz-019 Jumia url now redirects to the category page (dead link); gz-001 Jumia page shows Sold out. A sold-out page is not a buyable price."
   },
   {
    "id": "gz-002",
@@ -528,7 +529,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://2b.com.eg/en/anker-zolo-power-bank-20000mah-22-5w-built-in-usb-c-cable-a110eh11-black.html|https://www.jumia.com.eg/anker-zolo-power-bank-20000mah-22.5w-built-in-usb-c-cable-black-a110eh11-official-warranty-135208477.html",
    "source_hint": "سعرين لنفس الموديل من صفحتي المتجرين وقت البناء",
    "vote": {
@@ -548,7 +549,8 @@
    },
    "voted_at": "2026-12-07T23:10:00Z",
    "condition_met": "pending build: both store pages must show the same model code and the colour before the gap is computed",
-   "note": "approved 3/3 (grok missing), 2026-12-08 02:10 Cairo - the value-framed shape Gemini asked for. | checked 2026-12-11 20:29 Cairo: 2B page is live and in stock (1,799, was 2,329), but the Jumia page reads 'CURRENTLY OUT OF STOCK / Sold out' at 2,199. Cannot ship as a two-store price comparison while one side is sold out; recheck the Jumia page before building."
+   "note": "approved 3/3 (grok missing), 2026-12-08 02:10 Cairo - the value-framed shape Gemini asked for. | checked 2026-12-11 20:29 Cairo: 2B page is live and in stock (1,799, was 2,329), but the Jumia page reads 'CURRENTLY OUT OF STOCK / Sold out' at 2,199. Cannot ship as a two-store price comparison while one side is sold out; recheck the Jumia page before building.",
+   "reject_reason": "re-read 2026-12-13 17:00 Cairo: gz-018 Jumia page shows Sold out / out of stock; gz-019 Jumia url now redirects to the category page (dead link); gz-001 Jumia page shows Sold out. A sold-out page is not a buyable price."
   },
   {
    "id": "gz-019",
@@ -559,7 +561,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://2b.com.eg/en/anker-zolo-power-bank-20000mah-45w-built-in-dual-usb-c-cables-a110mh22-white.html|https://www.jumia.com.eg/anker-anker-zolo-power-bank-20k-45w-built-in-dual-usb-c-cables-white-135249354.html",
    "source_hint": "سعرين لنفس الموديل من صفحتي المتجرين وقت البناء",
    "vote": {
@@ -579,7 +581,8 @@
    },
    "voted_at": "2026-12-07T23:10:00Z",
    "condition_met": "pending build: both store pages must show the same model code and the colour before the gap is computed",
-   "note": "approved 3/3 (grok missing), 2026-12-08 02:10 Cairo - the value-framed shape Gemini asked for."
+   "note": "approved 3/3 (grok missing), 2026-12-08 02:10 Cairo - the value-framed shape Gemini asked for.",
+   "reject_reason": "re-read 2026-12-13 17:00 Cairo: gz-018 Jumia page shows Sold out / out of stock; gz-019 Jumia url now redirects to the category page (dead link); gz-001 Jumia page shows Sold out. A sold-out page is not a buyable price."
   },
   {
    "id": "gz-020",
@@ -3068,14 +3071,14 @@
   },
   {
    "id": "gz-033",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ganyahziyada",
    "title": "نفس القلاية بلاك أند ديكر 8 لتر: تلات أسعار على جوميا",
    "hook": "نفس الموديل SAF80W-B5 على جوميا بتلات أسعار: 5,403 و5,599 و5,649 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/gz-033",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html|https://www.jumia.com.eg/black-and-decker-air-fryer-8l-1700w-saf80w-b5-black-133657541.html",
    "note": "three separate Jumia listings of the same SAF80W-B5 read on the live air-fryers category page 2026-12-13 04:24 Cairo at EGP 5,403, 5,599 and 5,649. Same model number in all three titles; confirm the listings are still separate at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 5,403 / 5,599.",
    "vote": {

@@ -601,5 +601,11 @@
   "shape": "16x9",
   "allowed": "private-only",
   "note": "set private 2026-12-13 12:01 UTC on main's decision: the long was uploaded 02:50 on 6 Dec, before the 04:22 retakes that fixed the model name and the 899 figure, so its voice likely contradicts its own corrected description. The audio could not be verified (no captions, yt-dlp bot-blocked, captions API 403 on this grant, Dec 5-6 CI artifacts gone). Rebuild list: same package, corrected voice, same title and description when it goes back up. The two Shorts koTtbn5zNTY and n0KorGJ-Z4I stay public."
+ },
+ "hmtr9deXh5k": {
+  "episode": "ez-103",
+  "shape": "short",
+  "allowed": "public",
+  "note": "declared at upload 2026-12-13T10:20Z: Short-only dispatch with privacy=public and no publishAt"
  }
 }

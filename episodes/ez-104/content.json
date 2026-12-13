@@ -1,0 +1,69 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/jbl_{shape}.png",
+   "cards/oraimo_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "شركتين",
+    "bullets": [
+     "جي بي إل",
+     "أورايمو"
+    ],
+    "image": "img/jbl.jpg"
+   },
+   {
+    "headline": "نفس النوع",
+    "bullets": [
+     "إيربودز",
+     "الفرق في السعر"
+    ],
+    "image": "img/oraimo.jpg"
+   },
+   null,
+   null,
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "حسابي أنا من السعرين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "وقت بناء الفيديو",
+     "الفرق في السعر"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "الفرق 291 جنيه",
+  "spec_label": "مراجعة مواصفات - مش تجربة عملية",
+  "spec_footnote": "أرقام المتجرين لحظة القراءة، والأسعار بتتغير"
+ }
+}

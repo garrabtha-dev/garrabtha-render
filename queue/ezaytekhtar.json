@@ -2274,14 +2274,14 @@
   },
   {
    "id": "ez-104",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ezaytekhtar",
    "title": "JBL ولا أورايمو: البراند بيفرق كام؟",
    "hook": "JBL Buds Wave 200 بـ1,599 وأورايمو FreePods 3C بـ1,299: 300 جنيه فرق في نفس الفئة.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-104",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/jbl-jbl-buds-wave-200-black-133554212.html|https://www.jumia.com.eg/oraimo-freepods-3c-oeb-e104dc-black-133683705.html",
    "note": "both read on the live Jumia headphones category page 2026-12-13 04:24 Cairo: JBL Buds Wave 200 EGP 1,599; Oraimo FreePods 3C EGP 1,299. Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 1,599 / 1,299.",
    "vote": {

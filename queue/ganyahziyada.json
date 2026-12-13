@@ -3203,7 +3203,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-038",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/kenwood-steam-iron-with-2100-watts-power-stp50-45674331.html|https://www.jumia.com.eg/kenwood-steam-iron-stp50-2100w-with-ceramic-soleplate-white-orange-132021056.html",
    "note": "Written 2026-12-13 12:35 Cairo from a live irons category page; both listings read live: STP50 at EGP 1,371 (was 1,559) and STP50 at EGP 1,499 (was 2,999), both Add to cart, same 2100W model number in both titles. Fact gate passed; confirm both listings still separate at build.",
    "vote": {
@@ -3212,7 +3212,9 @@
     "meta": null,
     "grok": "missing"
    },
-   "voted_at": null
+   "voted_at": null,
+   "video_id": "XWwKA_Bn_jo",
+   "published_at": "2026-12-13T11:15:20Z"
   },
   {
    "id": "gz-039",

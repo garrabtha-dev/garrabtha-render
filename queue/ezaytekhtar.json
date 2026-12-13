@@ -2229,7 +2229,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/ez-102",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/samsung-essential-s3-s24d302gau-24-inch-100hz-5ms-fhd-ips-eye-care-monitor-ls24d302gauxen-133890563.html|https://www.jumia.com.eg/msi-ms.i-pro-mp243l-e14-24-inch-ips-gaming-desktop-monitor-1920-1080-fhd-144hz-adaptive-sync-hdr-ready-hdmi-vga-port-vesa-mount-tilt-4-sided-thin-bezel-1ms-black-135052040.html",
    "note": "both read on the live Jumia monitors category page 2026-12-13 04:24 Cairo: Samsung S24D302GAU 100Hz EGP 4,730; MSI PRO MP243L 144Hz EGP 5,799 (re-read on its page). Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 4,730 / 5,799.",
    "vote": {
@@ -2244,7 +2244,9 @@
     "meta": "missing",
     "grok": "missing"
    },
-   "voted_at": "2026-12-13T04:29:00Z"
+   "voted_at": "2026-12-13T04:29:00Z",
+   "video_id": "BZN9oTtW16s",
+   "published_at": "2026-12-13T14:00:19Z"
   },
   {
    "id": "ez-103",
@@ -2255,7 +2257,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/ez-103",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/kotion-each-g2000-wired-gaming-headset-with-noise-cancelling-mic-led-lights-comfort-earmuffs-135560851.html|https://www.jumia.com.eg/havit-h2002d-wired-gaming-headset-with-microphone-53mm-drivers-durable-aluminum-frame-for-ps4-ps5-pc-xbox-134460079.html",
    "note": "both read on the live Jumia headphones category page 2026-12-13 04:24 Cairo: Kotion Each G2000 EGP 875; Havit H2002d EGP 1,681 (same model also listed at 1,819 by another seller). Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 875 / 1,681.",
    "vote": {
@@ -2270,7 +2272,9 @@
     "meta": "missing",
     "grok": "missing"
    },
-   "voted_at": "2026-12-13T04:29:00Z"
+   "voted_at": "2026-12-13T04:29:00Z",
+   "video_id": "hmtr9deXh5k",
+   "published_at": "2026-12-13T10:20:24Z"
   },
   {
    "id": "ez-104",

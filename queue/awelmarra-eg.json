@@ -2582,7 +2582,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/aw-046",
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2600,7 +2600,8 @@
    },
    "source_hint": "Wikipedia Suez Canal",
    "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Suez Canal: a sea-level waterway with no locks, about 193 km, opened 1869. Gates pass. Unpublished.",
-   "voted_at": "2026-12-07T21:36:00Z"
+   "voted_at": "2026-12-07T21:36:00Z",
+   "video_id": "JlN4iIO7M2Y"
   },
   {
    "id": "aw-047",
@@ -2740,7 +2741,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/aw-048",
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2758,7 +2759,8 @@
    },
    "source_hint": "Wikipedia Jabal Katherina",
    "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Mount Catherine: highest mountain in Egypt, occasional snowfall on the summit, average minimum about -3 C in winter. Gates pass. Unpublished.",
-   "voted_at": "2026-12-07T21:36:00Z"
+   "voted_at": "2026-12-07T21:36:00Z",
+   "video_id": "2a3tQawg5iY"
   },
   {
    "id": "aw-049",
@@ -3010,7 +3012,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/aw-053",
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -3028,7 +3030,8 @@
    },
    "source_hint": "Wikipedia Bahariya Oasis",
    "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Bahariya Oasis: iron ore mining is one of the main sectors, and dinosaur fossils in the Bahariya Formation date to about 100 to 95 million years ago. Gates pass. Unpublished.",
-   "voted_at": "2026-12-07T21:36:00Z"
+   "voted_at": "2026-12-07T21:36:00Z",
+   "video_id": "juPNZ4buP_8"
   },
   {
    "id": "aw-054",
@@ -3039,7 +3042,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/aw-054",
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -3057,7 +3060,8 @@
    },
    "source_hint": "Wikipedia Nile Delta - branches",
    "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Nile Delta: the Nile splits into the Damietta and Rosetta distributaries and reaches the Mediterranean at the two port cities of the same names. Gates pass. Unpublished.",
-   "voted_at": "2026-12-07T21:36:00Z"
+   "voted_at": "2026-12-07T21:36:00Z",
+   "video_id": "PBGY_QVBV0E"
   },
   {
    "id": "aw-055",

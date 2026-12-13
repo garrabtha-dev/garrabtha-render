@@ -762,6 +762,12 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-13T16:39Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "6UFn6XJDv1s": {
+   "episode": "aw-024",
+   "shape": "short",
+   "allowed": "private",
+   "note": "uploaded public 2026-12-13T17:38:40Z with the pre-fix card layout; set private 2026-12-13T17:40:50Z and read back private. Re-upload after the card fix is approved."
   }
  }
 }

@@ -1,0 +1,102 @@
+{
+ "_note": "The سكينة topic pool. A row here is a writing brief, not a buildable package: the verses are already copied verbatim from references/quran.json, and any hadith or date that a build adds must carry collection/number/grade/graded_by or a source, because tools/check_religious.py refuses the package otherwise. Nothing on this channel publishes without passing that gate.",
+ "channel": "sakina-egypt",
+ "topics": [
+  {
+   "id": "sk-002",
+   "channel": "sakina-egypt",
+   "status": "briefed",
+   "day": null,
+   "title": "الصبر مش استسلام: القرآن بيقول إيه؟",
+   "hook": "الآية اللي بتبدأ بـ«استعينوا» بتخلّي الصبر حاجة بتتعمل، مش حاجة بتحصل لك.",
+   "quran": [
+    {
+     "surah": 2,
+     "ayah": 153,
+     "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ"
+    },
+    {
+     "surah": 94,
+     "ayah": 5,
+     "text": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا"
+    },
+    {
+     "surah": 94,
+     "ayah": 6,
+     "text": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "سطر واحد لكل آية، والمعنى إن الصبر أداة مش صبر على الظلم. ممنوع أي تفسير مش منقول.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Any hadith added later needs collection + number + grade + who graded it."
+  },
+  {
+   "id": "sk-003",
+   "channel": "sakina-egypt",
+   "status": "briefed",
+   "day": null,
+   "title": "كلمة «أف» للوالدين: أصغر كلمة في القرآن عنهم",
+   "hook": "القرآن مقلش «متضربهم»، قال «متقلهمش أف» — والآية نفسها فيها السبب.",
+   "quran": [
+    {
+     "surah": 17,
+     "ayah": 23,
+     "text": "وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا"
+    },
+    {
+     "surah": 17,
+     "ayah": 24,
+     "text": "وَٱخْفِضْ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحْمَةِ وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًا"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الوقفة على إن القرآن بدأ بأصغر حاجة قبل الكبيرة، والآية بتوصلها بالرحمة والدعاء.",
+   "note": "Brief only: verses copied verbatim from references/quran.json. No hadith, no dates."
+  },
+  {
+   "id": "sk-004",
+   "channel": "sakina-egypt",
+   "status": "briefed",
+   "day": null,
+   "title": "الأمانة آية واحدة بتقول كل حاجة",
+   "hook": "آية واحدة في سورة النساء فيها الأمر برد الأمانات والحكم بالعدل في نفس السطر.",
+   "quran": [
+    {
+     "surah": 4,
+     "ayah": 58,
+     "text": "إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا۟ ٱلْأَمَٰنَٰتِ إِلَىٰٓ أَهْلِهَا وَإِذَا حَكَمْتُم بَيْنَ ٱلنَّاسِ أَن تَحْكُمُوا۟ بِٱلْعَدْلِ إِنَّ ٱللَّهَ نِعِمَّا يَعِظُكُم بِهِۦٓ إِنَّ ٱللَّهَ كَانَ سَمِيعًۢا بَصِيرًا"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الأمانة مش فلوس بس: الآية بتحط الحكم بالعدل جنبها، فاللي بيخون في حكمه زي اللي بيخون في وديعة.",
+   "note": "Brief only: verse copied verbatim from references/quran.json. One verse keeps the episode short; a second verse can be added only from the same file."
+  },
+  {
+   "id": "sk-005",
+   "channel": "sakina-egypt",
+   "status": "briefed",
+   "day": null,
+   "title": "مثل الكلمة الطيبة: شجرة مش كلمة",
+   "hook": "القرآن شبّه الكلمة الطيبة بشجرة، وقال أصلها ثابت وفرعها في السما.",
+   "quran": [
+    {
+     "surah": 14,
+     "ayah": 24,
+     "text": "أَلَمْ تَرَ كَيْفَ ضَرَبَ ٱللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِى ٱلسَّمَآءِ"
+    },
+    {
+     "surah": 14,
+     "ayah": 25,
+     "text": "تُؤْتِىٓ أُكُلَهَا كُلَّ حِينٍۭ بِإِذْنِ رَبِّهَا وَيَضْرِبُ ٱللَّهُ ٱلْأَمْثَالَ لِلنَّاسِ لَعَلَّهُمْ يَتَذَكَّرُونَ"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "التشبيه نفسه هو الحلقة: أصل ثابت، فرع مرفوع، وبركة في الوقت. من غير أي زيادة مش منقولة.",
+   "note": "Brief only: verses copied verbatim from references/quran.json. No hadith, no dates."
+  }
+ ]
+}

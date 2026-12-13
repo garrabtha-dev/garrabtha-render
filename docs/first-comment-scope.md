@@ -132,3 +132,7 @@ Working notes for the next UI pass, so it is not rediscovered:
 - The comment editor is not exposed as a textbox in the accessibility tree, so
   `form-input --ref` cannot target it. Click into it, select its contents and insert the
   text, then read the editor's own text back before saving.
+
+## Update, 2026-12-13 14:33Z
+
+The workflow's own "Post the first comment" step succeeded on ez-107 (EFxGdXOWmAE, comment id Ugw6aXK82m6GMHyQKDd4AaABAg) with the YT_REFRESH_TOKEN stored in the repo secrets, after the same step failed with ACCESS_TOKEN_SCOPE_INSUFFICIENT on ez-106 at 13:02Z. So the channel authorisation behind that secret now carries the comment scope for ezaytekhtar. Treat the API route as the first try for ez and keep the browser UI route as the fallback; check the run log each time, and when the step fails, post in the browser before calling the upload finished.

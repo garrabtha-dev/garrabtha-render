@@ -624,6 +624,12 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-13T13:07Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "EFxGdXOWmAE": {
+   "episode": "ez-107",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T14:32Z: Short-only dispatch, privacy=public, no publishAt"
   }
  }
 }

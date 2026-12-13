@@ -2355,7 +2355,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/ez-107",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/jbl-go-5-red-135356001.html|https://www.jumia.com.eg/jbl-harman-flip-7-black-133585029.html",
    "note": "Written 2026-12-13 12:35 Cairo: GO 5 EGP 2,699 (was 2,970), Flip 7 EGP 6,290 (was 6,702), both read live and both Add to cart. Fact gate passed; re-read at build.",
    "vote": {
@@ -2364,7 +2364,9 @@
     "meta": null,
     "grok": "missing"
    },
-   "voted_at": null
+   "voted_at": null,
+   "video_id": "EFxGdXOWmAE",
+   "published_at": "2026-12-13T14:32:59Z"
   },
   {
    "id": "ez-108",

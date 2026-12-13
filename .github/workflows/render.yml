@@ -288,6 +288,10 @@ jobs:
         # Nothing renders that does not carry its own source: every card needs a
         # url, a host and a price, listings.json needs the moment the prices were
         # read, and a Short that is only the first clips of the long is refused.
+        env:
+          CID: ${{ secrets[format('{0}CLIENT_ID', steps.channel.outputs.prefix)] }}
+          CSEC: ${{ secrets[format('{0}CLIENT_SECRET', steps.channel.outputs.prefix)] }}
+          RTOK: ${{ secrets[format('{0}REFRESH_TOKEN', steps.channel.outputs.prefix)] }}
         run: |
           set -euo pipefail
           slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
@@ -303,9 +307,12 @@ jobs:
             exit 1
           fi
           # The distinctness gate only ran in publish-topic.yml, which is not the
-          # path a direct dispatch takes.
-          python3 tools/check_distinct.py --channel "${{ steps.channel.outputs.id }}" \
-            --date "$(TZ=Africa/Cairo date +%F)"
+          # path a direct dispatch takes. It now compares against what the channel
+          # actually put public in the last 24 hours, read from the API with this
+          # channel's own credential (the queue's `day` field is null everywhere).
+          PREFIX="${{ steps.channel.outputs.prefix }}"
+          export "${PREFIX}CLIENT_ID=$CID" "${PREFIX}CLIENT_SECRET=$CSEC" "${PREFIX}REFRESH_TOKEN=$RTOK"
+          python3 tools/check_distinct.py --episode "$slug" --hours 24
           # The tagged amazon.eg link belongs in every description variant as well
           # as the first comment (docs/first-comment-scope.md). sk2 shipped without
           # it on 2026-12-13 because this check was documented but never wired in.

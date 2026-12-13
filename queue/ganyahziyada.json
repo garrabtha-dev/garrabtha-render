@@ -3250,6 +3250,66 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-13T04:29:00Z"
+  },
+  {
+   "id": "gz-038",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نفس المكواة كينوود STP50: 1,371 ولا 1,499؟",
+   "hook": "نفس الموديل على جوميا بعرضين، والفرق 128 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/kenwood-steam-iron-with-2100-watts-power-stp50-45674331.html|https://www.jumia.com.eg/kenwood-steam-iron-stp50-2100w-with-ceramic-soleplate-white-orange-132021056.html",
+   "note": "Written 2026-12-13 12:35 Cairo from a live irons category page; both listings read live: STP50 at EGP 1,371 (was 1,559) and STP50 at EGP 1,499 (was 2,999), both Add to cart, same 2100W model number in both titles. Fact gate passed; confirm both listings still separate at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null
+  },
+  {
+   "id": "gz-039",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نفس المروحة سكايلاين: الريموت بـ200 جنيه زيادة",
+   "hook": "SF18-N بـ899 وSF18-R بالريموت بـ1,099: نفس المروحة والفرق 200 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/skyline-sf18-n-jet-stand-fan-18-jet-black-133749621.html|https://www.jumia.com.eg/skyline-sf18-r-jet-stand-fan-18-jet-remote-black-133749619.html",
+   "note": "Written 2026-12-13 12:35 Cairo: SF18-N EGP 899 (was 1,599), SF18-R with remote EGP 1,099 (was 1,999), both live and Add to cart. Fact gate passed; re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null
+  },
+  {
+   "id": "gz-040",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "سخان 50 لتر: فريش بـ3,289 ولا زانوسي بـ3,999؟",
+   "hook": "نفس السعة 50 لتر، والفرق 710 جنيه بين الشركتين.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/fresh-electric-water-heater-relax-50-liters-133987534.html|https://www.jumia.com.eg/zanussi-zye05031wn-electric-termo-plus-water-heater-50-liter-power-1500-w-44388557.html",
+   "note": "Written 2026-12-13 12:35 Cairo: Fresh Relax 50L EGP 3,289 (was 3,557.52), Zanussi ZYE05031WN 50L 1500W EGP 3,999 (was 4,318.92), both live and Add to cart. Fact gate passed; re-read at build.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null
   }
  ]
 }

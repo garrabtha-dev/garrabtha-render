@@ -1,0 +1,24 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "gap": {
+   "expr": "listing.kenwood.price - listing.fresh.price"
+  }
+ },
+ "lines": {
+  "00": "غلايتين ماية، نفس السعة، والفرق في السعر.",
+  "01": "واحدة كينوود والتانية فريش.",
+  "02": "كينوود سعرها {listing.kenwood.price} جنيه، وكانت {listing.kenwood.was}.",
+  "03": "فريش سعرها {listing.fresh.price} جنيه، وكانت {listing.fresh.was}.",
+  "04": "الفرق بينهم {fact.gap} جنيه، وده حسابي أنا من السعرين.",
+  "05": "الأسعار دي وقت بناء الفيديو، والفرق هنا في السعر مش في السعة."
+ }
+}

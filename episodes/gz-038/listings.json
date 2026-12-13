@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-13T13:12:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/stp50a.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "low",
+  "03": "high"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "low",
+   "img": "img/stp50a.jpg",
+   "store": "Jumia",
+   "price": 1371,
+   "was": 1559,
+   "host": "jumia.com.eg",
+   "name": "كينوود STP50 — عرض أول",
+   "url": "https://www.jumia.com.eg/kenwood-steam-iron-with-2100-watts-power-stp50-45674331.html",
+   "note": "الصفحة كاتبة 2100 واط وSTP50، وAdd to cart موجود."
+  },
+  {
+   "id": "high",
+   "img": "img/stp50b.jpg",
+   "store": "Jumia",
+   "price": 1499,
+   "was": 2999,
+   "host": "jumia.com.eg",
+   "name": "كينوود STP50 — عرض تاني",
+   "url": "https://www.jumia.com.eg/kenwood-steam-iron-stp50-2100w-with-ceramic-soleplate-white-orange-132021056.html",
+   "note": "نفس الموديل STP50 بنفس الواط، بسعر أعلى، وAdd to cart موجود."
+  }
+ ]
+}

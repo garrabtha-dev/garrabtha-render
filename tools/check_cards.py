@@ -300,6 +300,24 @@ def main():
     if not specs:
         raise SystemExit("no card_text slots: nothing to check")
 
+    # A reference that reaches a card is a broken frame: the card must print the
+    # words the voice says, never {fact.x} or {listing.x}. This is not a number so
+    # no number check can catch it - measured 2026-12-13, when aw-033 went public
+    # with "{fact.rh}" printed where the humidity belongs.
+    for i, spec in enumerate(specs):
+        if not spec:
+            continue
+        for field in ("headline", "bullets", "text"):
+            val = spec.get(field)
+            if val is None:
+                continue
+            items = val if isinstance(val, list) else [val]
+            for item in items:
+                if "{" in str(item) or "}" in str(item):
+                    raise SystemExit(
+                        "card %02d %s carries an unexpanded reference: %r - a card prints "
+                        "the spoken words, never a field reference" % (i, field, str(item)))
+
     # the voice file may carry a word after its number (00_opening.m4a); the
     # narration is keyed by the number alone
     sh_path = pkg / "spoken_shorthand.json"

@@ -774,6 +774,12 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-13T17:44Z: Short-only dispatch with the fixed card layout, privacy=public, no publishAt"
+  },
+  "3HghGe4tYrs": {
+   "episode": "ez-113",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T17:55Z: Short-only dispatch, privacy=public, no publishAt"
   }
  }
 }

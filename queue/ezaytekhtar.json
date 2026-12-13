@@ -2501,13 +2501,21 @@
    "script": null,
    "cards": null,
    "package": "episodes/ez-113",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/logitech-m190-full-size-wireless-mouse-ergonomic-design-for-comfort-128935847.html|https://www.jumia.com.eg/zerotech-bt-wireless-mouse-black-134192552.html",
    "note": "built 2026-12-13 18:53 Cairo from live browser reads: Logitech M190 EGP 749.00 (printed old 799) '9 units left' + Add to cart; ZeroTech BT Wireless Mouse Black EGP 650.00, no printed old price, '6 units left' + Add to cart. Gap 99 is our own arithmetic. Harvested from the mice search page, a different class from the screens ez shipped today.",
    "vote": {
     "note": "not voted as a batch: the gate is facts per Marwan 2026-12-04. Both pages read live in the browser the same hour."
    },
-   "voted_at": "2026-12-13T18:53:00Z"
+   "voted_at": "2026-12-13T18:53:00Z",
+   "published": [
+    {
+     "id": "3HghGe4tYrs",
+     "kind": "short",
+     "privacyStatus": "public",
+     "read_back_at": "2026-12-13T17:55:34Z"
+    }
+   ]
   }
  ]
 }

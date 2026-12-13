@@ -937,63 +937,6 @@
    "voted_at": "2026-12-13T04:29:00Z"
   },
   {
-   "id": "gz-038",
-   "day": "2026-12-13",
-   "channel": "ganyahziyada",
-   "title": "Fresh Hand Blender HB-1000 N ولا Sokany Blender – 5000W – 2.5 Liter – M: فرق 206 جنيه",
-   "hook": "Fresh Hand Blender HB-1000 N بـ1593 وSokany Blender – 5000W – 2.5 L بـ1799، والفرق 206 جنيه.",
-   "script": null,
-   "cards": null,
-   "package": "episodes/gz-038",
-   "status": "ready_to_upload",
-   "check_urls": "https://www.jumia.com.eg/fresh-hand-blender-hb-1000-n-135406524.html|https://www.jumia.com.eg/sokany-blender-5000w-2.5-liter-multicolor-model-sk-666n-black-133940892.html",
-   "note": "harvested blenders 2026-12-13 from a live category page: Fresh Hand Blender HB-1000 N\nEGP 1,593.0 1593 EGP, Sokany Blender – 5000W – 2.5 Liter – Mul 1799 EGP. Stock and price must be re-read at build.",
-   "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
-    "grok": "missing"
-   }
-  },
-  {
-   "id": "gz-039",
-   "day": null,
-   "channel": "ganyahziyada",
-   "title": "7-in-1 Hand Blender 1000W, 2 Speeds +  ولا Sokany SK-666 Multi Purpose Blender 50: فرق 411 جنيه",
-   "hook": "7-in-1 Hand Blender 1000W, 2 S بـ1889 وSokany SK-666 Multi Purpose Bl بـ2300، والفرق 411 جنيه.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "candidate",
-   "check_urls": "https://www.jumia.com.eg/generic-7-in-1-hand-blender-1000w-2-speeds-8-variable-settings-stainless-steel-blade-egg-beater-600ml-cup-860ml-chopper-potato-cutter-whisk-pole-chopping-stick-detachable-stick-easy-cleaning-134534893.html|https://www.jumia.com.eg/sokany-sk-666-multi-purpose-blender-5000w-134498471.html",
-   "note": "harvested blenders 2026-12-13 from a live category page: 7-in-1 Hand Blender 1000W, 2 Speeds + 8  1889 EGP, Sokany SK-666 Multi Purpose Blender 5000 2300 EGP. Stock and price must be re-read at build.",
-   "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
-    "grok": "missing"
-   }
-  },
-  {
-   "id": "gz-040",
-   "day": null,
-   "channel": "ganyahziyada",
-   "title": "BLACK+DECKER Blender 1.5 ltr With Grin ولا Braun MultiQuick 5 Vario Hand blender : فرق 625 جنيه",
-   "hook": "BLACK+DECKER Blender 1.5 ltr W بـ1899 وBraun MultiQuick 5 Vario Hand  بـ2524، والفرق 625 جنيه.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "candidate",
-   "check_urls": "https://www.jumia.com.eg/blackdecker-blender-1.5-ltr-with-grinder-mill-400wblackbx4130-b5-135115012.html|https://www.jumia.com.eg/braun-multiquick-5-vario-hand-blender-mq5200wh-1000-watts-21-speed-control-splash-control-white-133536106.html",
-   "note": "harvested blenders 2026-12-13 from a live category page: BLACK+DECKER Blender 1.5 ltr With Grinde 1899 EGP, Braun MultiQuick 5 Vario Hand blender MQ 2524 EGP. Stock and price must be re-read at build.",
-   "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
-    "grok": "missing"
-   }
-  },
-  {
    "id": "gz-041",
    "day": null,
    "channel": "ganyahziyada",
@@ -3273,14 +3216,14 @@
   },
   {
    "id": "gz-039",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ganyahziyada",
    "title": "نفس المروحة سكايلاين: الريموت بـ200 جنيه زيادة",
    "hook": "SF18-N بـ899 وSF18-R بالريموت بـ1,099: نفس المروحة والفرق 200 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/gz-039",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/skyline-sf18-n-jet-stand-fan-18-jet-black-133749621.html|https://www.jumia.com.eg/skyline-sf18-r-jet-stand-fan-18-jet-remote-black-133749619.html",
    "note": "Written 2026-12-13 12:35 Cairo: SF18-N EGP 899 (was 1,599), SF18-R with remote EGP 1,099 (was 1,999), both live and Add to cart. Fact gate passed; re-read at build.",
    "vote": {

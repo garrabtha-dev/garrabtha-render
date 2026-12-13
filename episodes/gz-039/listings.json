@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-13T13:28:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/fan_r.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "plain",
+  "03": "remote"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "plain",
+   "img": "img/fan_n.jpg",
+   "store": "Jumia",
+   "price": 899,
+   "was": 1599,
+   "host": "jumia.com.eg",
+   "name": "سكايلاين SF18-N",
+   "url": "https://www.jumia.com.eg/skyline-sf18-n-jet-stand-fan-18-jet-black-133749621.html",
+   "note": "مروحة ستاند 18 بوصة من غير ريموت، وAdd to cart موجود."
+  },
+  {
+   "id": "remote",
+   "img": "img/fan_r.jpg",
+   "store": "Jumia",
+   "price": 1099,
+   "was": 1999,
+   "host": "jumia.com.eg",
+   "name": "سكايلاين SF18-R",
+   "url": "https://www.jumia.com.eg/skyline-sf18-r-jet-stand-fan-18-jet-remote-black-133749619.html",
+   "note": "نفس المروحة بالريموت، وAdd to cart موجود."
+  }
+ ]
+}

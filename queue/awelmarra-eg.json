@@ -1268,7 +1268,7 @@
     }
    },
    "package": "episodes/aw-024",
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1287,7 +1287,15 @@
    "voted_at": "2026-12-07T21:36:00Z",
    "condition_met": "gemini: وضح أن الكثبان هي التي تزحف - the title and hook now say the dunes move and bury the road, never that the road moves.",
    "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. 2026-12-13: script written from a live read of Wikipedia Dune; no distance or speed numbers, dunes named as the moving thing, and the roads are not equally exposed. 2026-12-13 19:40: first dispatch uploaded 6UFn6XJDv1s public with the pre-fix card layout; it was set private and read back. Cards redrawn with the fixed layout; re-dispatch pending the owner's look at the frame.",
-   "short_title": "الطريق مش بيتحرك، الرمل هو اللي بيزحف"
+   "short_title": "الطريق مش بيتحرك، الرمل هو اللي بيزحف",
+   "published": [
+    {
+     "id": "UQfeqDmeZ0g",
+     "kind": "short",
+     "privacyStatus": "public",
+     "read_back_at": "2026-12-13T17:44:57Z"
+    }
+   ]
   },
   {
    "id": "aw-025",

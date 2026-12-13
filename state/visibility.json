@@ -768,6 +768,12 @@
    "shape": "short",
    "allowed": "private",
    "note": "superseded: pre-fix card layout; private since 2026-12-13T17:43Z"
+  },
+  "UQfeqDmeZ0g": {
+   "episode": "aw-024",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T17:44Z: Short-only dispatch with the fixed card layout, privacy=public, no publishAt"
   }
  }
 }

@@ -2422,14 +2422,14 @@
   },
   {
    "id": "ez-110",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ezaytekhtar",
    "title": "إيتل 1,800 ولا C60 بـ939؟ الفرق 861 جنيه",
    "hook": "إيتل ISW-N8 بـ1,800 وساعة C60 الترا بـ939: نفس الفئة والفرق 861 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-110",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/itel-itel-1.43-inch-meteorite-grey-isw-n8-smart-watch-135177294.html|https://www.jumia.com.eg/generic-c60-ultra-smart-watch-7-in-1-set-with-interchangeable-straps-bluetooth-calling-fitness-tracker-sports-smartwatch-for-android-ios-133943523.html",
    "note": "Written 2026-12-13 15:10 Cairo: Itel ISW-N8 EGP 1,800 (was 1,990), C60 Ultra EGP 939 (was 1,878), both read live, both Add to cart. Fact gate passed; prices must be re-read at build.",
    "vote": {

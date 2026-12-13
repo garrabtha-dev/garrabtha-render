@@ -725,6 +725,12 @@ def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
                         radius=int((lh + 2 * cpy) * 0.30), fill=GREEN)
     d.text((pad + cpx - lb[0], pad + cpy - lb[1]), lab, font=f_label, fill=(4, 33, 15), **DIR)
 
+    # the badge is right-aligned at the same edge as the headline; when their
+    # columns overlap, the headline starts under the badge's ink, never on it
+    bb = d.textbbox((0, 0), shape(str(badge)), font=f_badge, anchor="rt", **DIR)
+    badge_left = W - pad - (bb[2] - bb[0])
+    if badge_left < col_right:
+        top = max(top, int(H * 0.030) + (bb[3] - bb[1]) + int(f_badge.size * 0.45))
     y = top
     for ln in head_lines:
         d.text((col_right, y), shape(ln), font=f_head, fill=WHITE, anchor="ra", **DIR)
@@ -769,8 +775,18 @@ def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
                 pass
 
     if footnote:
-        d.text((W - pad, H - int(H * (0.075 if landscape else 0.055))), shape(str(footnote)),
-               font=f_foot, fill=(140, 150, 168), anchor="ra", **DIR)
+        # see topic_package.fact_card: an Arabic label plus a Latin source in one
+        # string get reordered, so the two runs are drawn separately
+        fy = H - int(H * (0.075 if landscape else 0.055))
+        lab, sep, rest = str(footnote).partition(":")
+        if sep and __import__("re").search(r"[\u0600-\u06FF]", lab) and rest.strip():
+            lab_s = shape(lab + ":")
+            d.text((W - pad, fy), lab_s, font=f_foot, fill=(140, 150, 168), anchor="ra", **DIR)
+            lw = d.textlength(lab_s, font=f_foot, direction=DIR.get("direction"))
+            d.text((W - pad - int(lw) - int(f_foot.size * 0.45), fy), shape(rest.strip()),
+                   font=f_foot, fill=(140, 150, 168), anchor="ra", **DIR)
+        else:
+            d.text((W - pad, fy), shape(str(footnote)), font=f_foot, fill=(140, 150, 168), anchor="ra", **DIR)
 
     # the channel mark goes last so the product tile never clips it
     d.text((W - pad, int(H * 0.030)), shape(str(badge)), font=f_badge, fill=GREEN,

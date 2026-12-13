@@ -68,6 +68,10 @@ def fact_card(out_path, size, font_path, headline, bullets, badge, label, footno
                         radius=int((lh + 2 * cpy) * 0.30), fill=GREEN)
     d.text((pad + cpx - lb[0], pad + cpy - lb[1]), lab, font=f_label, fill=(4, 33, 15), **DIR)
     d.text((W - pad, pad), textcard.shape(str(badge)), font=f_badge, fill=GREEN, anchor="ra", **DIR)
+    # the badge sits in the same column as the right-aligned headline, so the
+    # headline starts below the badge's own ink, never under it (measured, not guessed)
+    badge_bottom = pad + d.textbbox((0, 0), textcard.shape(str(badge)), font=f_badge,
+                                    anchor="ra", **DIR)[3]
 
     max_w = W - 2 * pad
     head_size = int(W * 0.075)
@@ -79,7 +83,7 @@ def fact_card(out_path, size, font_path, headline, bullets, badge, label, footno
         head_size -= max(2, int(W * 0.004))
     f_head = ImageFont.truetype(str(font_path), head_size)
     head_lines = textcard.wrap(d, str(headline), f_head, max_w, direction=DIR.get("direction"))
-    y = int(H * 0.11)
+    y = max(int(H * 0.11), badge_bottom + int(f_badge.size * 0.55))
     for ln in head_lines:
         d.text((W - pad, y), textcard.shape(ln), font=f_head, fill=WHITE, anchor="ra", **DIR)
         y += int(f_head.size * 1.28)
@@ -119,7 +123,19 @@ def fact_card(out_path, size, font_path, headline, bullets, badge, label, footno
             y = ty + int(f_b.size * 0.45)
 
     if footnote:
-        d.text((W - pad, int(H * 0.93)), textcard.shape(str(footnote)), font=f_foot, fill=MUTED, anchor="ra", **DIR)
+        # an Arabic label and a Latin source in one string get reordered by the
+        # bidi algorithm and the label strands at the far end; draw the two runs
+        # separately so the label reads first, at the right edge
+        fy = int(H * 0.93)
+        lab, sep, rest = str(footnote).partition(":")
+        if sep and re.search(r"[\u0600-\u06FF]", lab) and rest.strip():
+            lab_s = textcard.shape(lab + ":")
+            d.text((W - pad, fy), lab_s, font=f_foot, fill=MUTED, anchor="ra", **DIR)
+            lw = d.textlength(lab_s, font=f_foot, direction=DIR.get("direction"))
+            d.text((W - pad - int(lw) - int(f_foot.size * 0.45), fy),
+                   textcard.shape(rest.strip()), font=f_foot, fill=MUTED, anchor="ra", **DIR)
+        else:
+            d.text((W - pad, fy), textcard.shape(str(footnote)), font=f_foot, fill=MUTED, anchor="ra", **DIR)
     img.save(out_path)
     return out_path
 

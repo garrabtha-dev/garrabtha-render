@@ -1,0 +1,69 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/go_{shape}.png",
+   "cards/flip_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس الشركة",
+    "bullets": [
+     "واحدة صغيرة",
+     "وواحدة أكبر"
+    ],
+    "image": "img/go.jpg"
+   },
+   {
+    "headline": "الاسمين",
+    "bullets": [
+     "جو",
+     "فليب"
+    ],
+    "image": "img/flip.jpg"
+   },
+   null,
+   null,
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "حسابي أنا من السعرين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "وقت بناء الفيديو",
+     "الفرق في الحجم"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "الفرق 3,591 جنيه",
+  "spec_label": "مراجعة مواصفات - مش تجربة عملية",
+  "spec_footnote": "أرقام المتجرين لحظة القراءة، والأسعار بتتغير"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-13T16:30:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/flip.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "go",
+  "03": "flip"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "go",
+   "img": "img/go.jpg",
+   "store": "Jumia",
+   "price": 2699,
+   "was": 2970,
+   "host": "jumia.com.eg",
+   "name": "JBL GO",
+   "url": "https://www.jumia.com.eg/jbl-go-5-red-135356001.html",
+   "note": "سماعة JBL GO 5، وAdd to cart موجود، والصفحة بتقول Few units left."
+  },
+  {
+   "id": "flip",
+   "img": "img/flip.jpg",
+   "store": "Jumia",
+   "price": 6290,
+   "was": 6702,
+   "host": "jumia.com.eg",
+   "name": "JBL Flip",
+   "url": "https://www.jumia.com.eg/jbl-harman-flip-7-black-133585029.html",
+   "note": "سماعة JBL Flip 7، وAdd to cart موجود، والصفحة بتقول وحدتين فاضلين."
+  }
+ ]
+}

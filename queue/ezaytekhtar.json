@@ -2348,14 +2348,14 @@
   },
   {
    "id": "ez-107",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ezaytekhtar",
    "title": "JBL GO 5 ولا Flip 7: 3,591 جنيه فرق",
    "hook": "GO 5 بـ2,699 وFlip 7 بـ6,290: نفس الماركة والفرق كبير.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-107",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/jbl-go-5-red-135356001.html|https://www.jumia.com.eg/jbl-harman-flip-7-black-133585029.html",
    "note": "Written 2026-12-13 12:35 Cairo: GO 5 EGP 2,699 (was 2,970), Flip 7 EGP 6,290 (was 6,702), both read live and both Add to cart. Fact gate passed; re-read at build.",
    "vote": {

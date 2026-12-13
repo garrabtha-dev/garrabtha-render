@@ -1405,7 +1405,7 @@
    },
    "cards": null,
    "package": "episodes/aw-029",
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1422,7 +1422,8 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-07T16:35:00Z",
-   "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z"
+   "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z",
+   "video_id": "LCoQ6s7cBDU"
   },
   {
    "id": "aw-030",
@@ -2553,7 +2554,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/aw-045",
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2571,7 +2572,8 @@
    },
    "source_hint": "NASA eclipse pages",
    "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Solar eclipse: the Moon orbit is tilted about 5 degrees, eclipses only near the nodes, at least 2 and up to 5 a year. Gates pass. Unpublished.",
-   "voted_at": "2026-12-07T21:36:00Z"
+   "voted_at": "2026-12-07T21:36:00Z",
+   "video_id": "D8boD07Xh2I"
   },
   {
    "id": "aw-046",

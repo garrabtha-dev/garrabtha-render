@@ -2203,9 +2203,9 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/philips-tat2200bk-2200-series-10mm-drivers-36hrs-playtime-anc-bt-6.0-google-fast-pair-multipoint-black-black-135119497.html|https://www.jumia.com.eg/anker-p30i-a3959z21-anc-earbuds-white.-124127199.html",
-   "note": "both pages read on the live Jumia headphones category page 2026-12-13 04:24 Cairo: Philips TAT2200BK ANC EGP 1,499, Anker P30i ANC EGP 1,599 on its own page a minute later. Prices move between reads; re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 1,499 / 1,549.",
+   "note": "both pages read on the live Jumia headphones category page 2026-12-13 04:24 Cairo: Philips TAT2200BK ANC EGP 1,499, Anker P30i ANC EGP 1,599 on its own page a minute later. Prices move between reads; re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 1,499 / 1,549. 2026-12-13 18:31 Cairo: REJECTED at build re-read. The Anker P30i url now redirects to the out-of-stock earbud listing (?oos=1) and the model page is 'Out of Stock' with only third-party cases for sale; Philips TAT2200BK re-read at EGP 1,599.00, not the 1,499/1,549 in the approval. The approval condition named both prices as available, so the topic's own basis is broken. Replaced by ez-111 on a fresh live pair.",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2441,6 +2441,23 @@
    "voted_at": null,
    "video_id": "p8RJNob_ccw",
    "published_at": "2026-12-13T16:18:26Z"
+  },
+  {
+   "id": "ez-111",
+   "day": "2026-12-13",
+   "channel": "ezaytekhtar",
+   "title": "فيليبس ولا ساوندكور: 150 جنيه بين اتنين عزل ضجيج",
+   "hook": "الاتنين عزل ضجيج، والفرق بينهم 150 جنيه: فيليبس 1,599 وساوندكور 1,749.",
+   "script": null,
+   "cards": null,
+   "package": "episodes/ez-111",
+   "status": "ready_to_upload",
+   "check_urls": "https://www.jumia.com.eg/philips-tat2200bk-2200-series-10mm-drivers-36hrs-playtime-anc-bt-6.0-google-fast-pair-multipoint-black-black-135119497.html|https://www.jumia.com.eg/soundcore-r50i-nc-wireless-earbuds-black-a3959h11-official-warranty-134097414.html",
+   "note": "built 2026-12-13 18:33 Cairo from live reads in the browser: Philips TAT2200BK EGP 1,599.00 'Few units left' + Add to cart; Soundcore R50i NC Black A3959H11 EGP 1,749.00 '1 units left' + Add to cart. Gap 150 is our own arithmetic. Philips printed old price 3,000 (47% off) is store noise, so no was is carried for it; Soundcore printed 2,200 is carried. Made to replace ez-101 after its Anker page went out of stock.",
+   "vote": {
+    "note": "not voted as a batch: the gate is facts per Marwan 2026-12-04. Both pages read live in the browser by this agent the same hour, in stock with Add to cart."
+   },
+   "voted_at": "2026-12-13T18:33:00Z"
   }
  ]
 }

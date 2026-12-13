@@ -726,6 +726,14 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-13T16:20Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "n-ZxaFD1RSE": {
+   "channel": "awelmarra-eg",
+   "episode": "aw-019",
+   "kind": "short",
+   "privacyStatus": "public",
+   "publishAt": null,
+   "read_back_at": "2026-12-13T16:22:22Z"
   }
  }
 }

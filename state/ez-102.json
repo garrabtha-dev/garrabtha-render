@@ -23,6 +23,20 @@
     "publishedAt": "2026-12-13T14:00:22Z",
     "commentCount": "0"
    }
+  },
+  "comment_readback": {
+   "at": "2026-12-13T14:09:59Z",
+   "per_id": {
+    "BZN9oTtW16s": {
+     "commentCount": "1",
+     "privacyStatus": "public"
+    },
+    "Eo36uGiJaok": {
+     "commentCount": "1",
+     "privacyStatus": "public"
+    }
+   },
+   "note": "first comment posted in the browser as @ezaytekhtar on both ids, session switched back to سكينة"
   }
  }
 }

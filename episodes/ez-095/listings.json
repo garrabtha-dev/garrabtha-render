@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-13T03:05:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/r50i.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "r50i",
+  "03": "honor"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "r50i",
+   "img": "img/r50i.jpg",
+   "store": "Jumia",
+   "price": 855,
+   "was": 1245,
+   "host": "jumia.com.eg",
+   "name": "Soundcore R50i — أسود",
+   "url": "https://www.jumia.com.eg/soundcore-r50i-black-true-wireless-earbuds-with-10mm-drivers-big-bass-bluetooth-5.3-30h-playtime-ipx5-water-resistant-ai-clear-calls-2-mics-black-134548637.html",
+   "note": "الصفحة كاتبة درايفر 10 مللي، وبلوتوث 5.3، وتشغيل 30 ساعة، ومقاومة مية IPX5، وفاضل في المخزون."
+  },
+  {
+   "id": "honor",
+   "img": "img/honor.jpg",
+   "store": "Jumia",
+   "price": 1399,
+   "was": 1540,
+   "host": "jumia.com.eg",
+   "name": "Honor Choice X7 Lite ANC — أبيض",
+   "url": "https://www.jumia.com.eg/honor-choice-earbuds-x7-lite-anc-white-131336692.html",
+   "note": "الصفحة كاتبة إن فيه عزل ضجيج ANC، وضمان سنة."
+  }
+ ]
+}

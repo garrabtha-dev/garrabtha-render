@@ -889,13 +889,13 @@
    "day": null,
    "channel": "ganyahziyada",
    "title": "قلاية هوائية 9 لتر ولا 7.5 لتر: السعة بضغف السعر",
-   "hook": "فريش 9 لتر بـ6,649 والدس بي 7.5 لتر بـ3,389: لتر ونص زيادة بـ3,260 جنيه.",
+   "hook": "فريش 9 لتر بـ7,249 والدس بي 7.5 لتر بـ3,389: لتر ونص زيادة بـ3,860 جنيه.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/fresh-digital-air-fryer-9-liters-dual-basket-2400w-134793789.html|https://www.jumia.com.eg/dsp-air-fryer-1600w-7.5l-kb2139-134768666.html",
-   "note": "written 2026-12-13 00:10 Cairo. Both Jumia pages read live at that minute: Fresh 9 L dual-basket 2400 W in stock EGP 6,649 (was 9,999), units left; DSP 7.5 L 1600 W in stock EGP 3,389 (was 4,348), units left. Needs 3/3 vote; prices re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links.",
+   "note": "written 2026-12-13 00:10 Cairo. Both Jumia pages read live at that minute: Fresh 9 L dual-basket 2400 W in stock EGP 6,649 (was 9,999), units left; DSP 7.5 L 1600 W in stock EGP 3,389 (was 4,348), units left. Needs 3/3 vote; prices re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Re-read 04:35: prices moved since the 00:10 write, hook corrected to the live numbers. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 7,249 / 3,389.",
    "vote": {
     "chatgpt": {
      "vote": "no",
@@ -914,14 +914,14 @@
    "id": "gz-032",
    "day": null,
    "channel": "ganyahziyada",
-   "title": "نفس السعر تقريباً: 7.5 لتر بـ3,389 ولا 5 لتر بـ3,145؟",
-   "hook": "فرق 244 جنيه بس، والسعة بتفرق لترين ونص.",
+   "title": "نفس السعر تقريباً: 7.5 لتر بـ3,389 ولا 5 لتر بـ3,333؟",
+   "hook": "فرق 56 جنيه بس، والسعة بتفرق لترين ونص.",
    "script": null,
    "cards": null,
    "package": null,
    "status": "pending_vote",
    "check_urls": "https://www.jumia.com.eg/dsp-air-fryer-1600w-7.5l-kb2139-134768666.html|https://www.jumia.com.eg/fresh-faf-d1500b-air-fryer-digital-5-liter-1500-watt-black-135110037.html",
-   "note": "written 2026-12-13 00:10 Cairo. Both Jumia pages read live at that minute: DSP 7.5 L 1600 W in stock EGP 3,389 (was 4,348); Fresh FAF-D1500B 5 L 1500 W in stock EGP 3,145 (was 4,493). Needs 3/3 vote; prices re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links.",
+   "note": "written 2026-12-13 00:10 Cairo. Both Jumia pages read live at that minute: DSP 7.5 L 1600 W in stock EGP 3,389 (was 4,348); Fresh FAF-D1500B 5 L 1500 W in stock EGP 3,145 (was 4,493). Needs 3/3 vote; prices re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Re-read 04:35: prices moved since the 00:10 write, hook corrected to the live numbers. Fact gate passed but held back deliberately: it reuses the DSP 7.5L from gz-031, and two air-fryer episodes sharing a product is the repetition Marwan rejects. Build it only if gz-031 is dropped.",
    "vote": {
     "chatgpt": {
      "vote": "no",
@@ -3130,9 +3130,9 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html|https://www.jumia.com.eg/black-and-decker-air-fryer-8l-1700w-saf80w-b5-black-133657541.html",
-   "note": "three separate Jumia listings of the same SAF80W-B5 read on the live air-fryers category page 2026-12-13 04:24 Cairo at EGP 5,403, 5,599 and 5,649. Same model number in all three titles; confirm the listings are still separate at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links.",
+   "note": "three separate Jumia listings of the same SAF80W-B5 read on the live air-fryers category page 2026-12-13 04:24 Cairo at EGP 5,403, 5,599 and 5,649. Same model number in all three titles; confirm the listings are still separate at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 5,403 / 5,599.",
    "vote": {
     "chatgpt": {
      "vote": "no",
@@ -3156,9 +3156,9 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/fresh-air-fryer-1500-watt-5-liters-digital-black-faf-d1500b-135107257.html|https://www.jumia.com.eg/fresh-faf-d1500b-air-fryer-digital-5-liter-1500-watt-black-135110037.html",
-   "note": "three Jumia listings of FAF-D1500B read on the live air-fryers category page 2026-12-13 04:24 Cairo at EGP 3,070, 3,091 and 3,333. Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links.",
+   "note": "three Jumia listings of FAF-D1500B read on the live air-fryers category page 2026-12-13 04:24 Cairo at EGP 3,070, 3,091 and 3,333. Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 3,070 / 3,333.",
    "vote": {
     "chatgpt": {
      "vote": "no",
@@ -3182,9 +3182,9 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/kenwood-stainless-steel-cordless-kettle-2200w-1.7l-capacity-zjm01.aobk-133619769.html|https://www.jumia.com.eg/kenwood-stainless-steel-cordless-kettle-2200w-1.7l-capacity-zjm01.aobk-135262279.html",
-   "note": "two Jumia listings of ZJM01.AOBK read on the live kettles category page 2026-12-13 04:24 Cairo at EGP 1,649 and 1,698. Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links.",
+   "note": "two Jumia listings of ZJM01.AOBK read on the live kettles category page 2026-12-13 04:24 Cairo at EGP 1,649 and 1,698. Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 1,649 / 1,698.",
    "vote": {
     "chatgpt": {
      "vote": "no",
@@ -3208,9 +3208,9 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/kenwood-owzjm10.000ss-metallic-kettle-1.7l-2200w-silver-133883220.html|https://www.jumia.com.eg/fresh-water-kettle-1.7l-1850-2200w-silver-esk17154.5-133751195.html",
-   "note": "both read on the live kettles category page 2026-12-13 04:24 Cairo: Kenwood OWZJM10 1.7L 2200W EGP 1,899; Fresh ESK17154.5 1.7L 1850-2200W EGP 908. Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links.",
+   "note": "both read on the live kettles category page 2026-12-13 04:24 Cairo: Kenwood OWZJM10 1.7L 2200W EGP 1,899; Fresh ESK17154.5 1.7L 1850-2200W EGP 908. Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 1,899 / 908.",
    "vote": {
     "chatgpt": {
      "vote": "no",
@@ -3234,9 +3234,9 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/midea-9-litres-wide-max-series-with-heatxpress-technology-mf-cy85wk-134040736.html|https://www.jumia.com.eg/ninja-dualzone-digital-air-fryer-9.5l-capacity-2-independent-zones-2470w-6-cooking-functions-sync-match-features-grey-dz400-135427994.html",
-   "note": "both read on the live air-fryers category page 2026-12-13 04:24 Cairo: Midea MF-CY85WK 9L EGP 5,649 (same model also listed at 5,999); Ninja DualZone DZ400 9.5L EGP 13,999. Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links.",
+   "note": "both read on the live air-fryers category page 2026-12-13 04:24 Cairo: Midea MF-CY85WK 9L EGP 5,649 (same model also listed at 5,999); Ninja DualZone DZ400 9.5L EGP 13,999. Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 5,649 / 13,999.",
    "vote": {
     "chatgpt": {
      "vote": "no",

@@ -1,0 +1,46 @@
+{
+ "read_at": "2026-12-13T22:32:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/grouhy.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "grouhy",
+  "03": "panasonic"
+ },
+ "line_cards": {
+  "01": "grouhy"
+ },
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "grouhy",
+   "img": "img/grouhy.jpg",
+   "store": "Jumia",
+   "price": 999,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "جروحي",
+   "url": "https://www.jumia.com.eg/grouhy-steam-iron-450ml-3000-watt-black-gfl2306ir3.0c-134030782.html",
+   "note": "مكواة بخار جروحي GFL2306iR3.0C، 3000 واط وخزان 450 مل، الصفحة بتقول Few units left، والضمان سنة. السعر القديم 1,299 سيبته بره الكارت."
+  },
+  {
+   "id": "panasonic",
+   "img": "img/panasonic.jpg",
+   "store": "Jumia",
+   "price": 1349,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "باناسونيك",
+   "url": "https://www.jumia.com.eg/panasonic-ni-m250t-titanium-coated-sole-plate-steam-iron-1550-w-pink-135178919.html",
+   "note": "مكواة بخار باناسونيك NI-M250T، 1550 واط وقاعدة تيتانيوم، الصفحة بتقول 4 units left، والضمان مكتوب no warranty. السعر القديم 9,999 سيبته بره الكارت لأنه مش سعر بيع."
+  }
+ ]
+}

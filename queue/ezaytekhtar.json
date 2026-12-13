@@ -2546,6 +2546,20 @@
    "note": "harvested 2026-12-13 21:01 Cairo from a live Jumia search page (مكواة بخار). Both pages read live the same minute: B+D HST1200 EGP 1,999, 3 units left, Warranty: Without warranty; Philips STH3020/16 EGP 2,899, 1 unit left, Warranty: no warranty.",
    "vote": {},
    "video_id": "kEVJsd4eQ7g"
+  },
+  {
+   "id": "ez-116",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "مكواة بخار بـ999 ولا 1,349: الأرخص واطه أعلى وليه ضمان",
+   "hook": "جروحي 3000 واط وخزان 450 مل بـ999 وضمان سنة، وباناسونيك 1550 واط بـ1,349 وبدون ضمان.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "ready_to_upload",
+   "check_urls": "https://www.jumia.com.eg/grouhy-steam-iron-450ml-3000-watt-black-gfl2306ir3.0c-134030782.html|https://www.jumia.com.eg/panasonic-ni-m250t-titanium-coated-sole-plate-steam-iron-1550-w-pink-135178919.html",
+   "note": "harvested 2026-12-13 22:31 Cairo from a live Jumia search page (مكواة). Grouhy GFL2306iR3.0C EGP 999, Few units left, Warranty: 1 Year; Panasonic NI-M250T EGP 1,349, 4 units left, Warranty: no warranty. A third candidate (JAMAKY 899) was dropped because its page said not deliverable and out of stock.",
+   "vote": {}
   }
  ]
 }

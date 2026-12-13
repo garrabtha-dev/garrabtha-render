@@ -306,14 +306,14 @@
   },
   {
    "id": "gz-011",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ganyahziyada",
    "title": "غسالة 7 كيلو أوتوماتيك: Fresh ولا LG؟",
    "hook": "المقارنة بين غسالتين أوتوماتيك 7 كيلو من نفس الفئة (تحميل أمامي) على جوميا، والقرار مش محصور في السعة والموتور والضمان: الفرق في البرامج وسرعة العصر والحلة زي ما هي مكتوبة على صفحتي المنتج، ومفيش أي حكم على مين بتغسل أحسن.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/gz-011",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/fresh-smartpro-front-load-automatic-washing-machine-7-kg-capacity-1200-rpm-inverter-motor-steam-wash-diamond-drum-touch-screen-w7bldc1255pc-blds-black-135175970.html|https://www.jumia.com.eg/lg-front-load-washing-machine-7-kg-inverterwi-fi-platinum-silver-f4y2qyg6p-134184191.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {

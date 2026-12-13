@@ -1,0 +1,70 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/fresh_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/lg_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "غسالتين 7 كيلو",
+    "bullets": [
+     "فريش",
+     "إل جي"
+    ],
+    "image": "img/fresh.jpg"
+   },
+   {
+    "headline": "فريش",
+    "bullets": [
+     "1200 لفة",
+     "غسيل بالبخار"
+    ],
+    "image": "img/fresh.jpg"
+   },
+   null,
+   {
+    "headline": "إل جي",
+    "bullets": [
+     "1400 لفة",
+     "واي فاي و10 برامج"
+    ],
+    "image": "img/lg.jpg"
+   },
+   null,
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "5,745 جنيه",
+     "حسابي من السعرين"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "سعرين مختلفين",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير"
+ }
+}

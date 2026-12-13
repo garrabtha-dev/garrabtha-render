@@ -1,0 +1,18 @@
+{
+ "episode": "ez-108",
+ "slot": "2026-12-18T14:00:00Z",
+ "ids": {
+  "short": "KGU-DDepEeE"
+ },
+ "published_at": "2026-12-13T16:07:27Z",
+ "read_back": {
+  "at": "2026-12-13T16:07:37Z",
+  "privacyStatus": "public",
+  "publishAt": null,
+  "commentCount": "1",
+  "comment": {
+   "route": "workflow Post the first comment step (API)",
+   "comment_id": "Ugw_D7lC8q6FDghaIhh4AaABAg"
+  }
+ }
+}

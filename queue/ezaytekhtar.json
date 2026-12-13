@@ -2400,14 +2400,14 @@
   },
   {
    "id": "ez-109",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ezaytekhtar",
    "title": "ساعة بـ19 ألف وساعة بـ3,049: الفرق 15,951",
    "hook": "هواوي GT 7 Pro بـ19,000 وريتشي RA40 بـ3,049: نفس الفئة والفرق 15,951 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-109",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/huawei-watch-gt-7-pro-46mm-smart-watch-battery-up-to-21-daysblack-titanium-alloy-case-and-nano-tech-ceramic-bezel-ecg-heart-rate-monitoring-golf-skiing-cycling-135354216.html|https://www.jumia.com.eg/recci-ra40-smart-watch-with-additional-strap-1.43-amoled-display-466466-1000-nits-ultra-brightness-bluetooth-5.3-calling-300mah-battery-128mb-memory-fitness-health-tracker-titanium-134014511.html",
    "note": "Written 2026-12-13 15:10 Cairo: Huawei GT 7 Pro 46mm EGP 19,000 (was 22,222), Recci RA40 EGP 3,049 (was 3,500), both read live, both Add to cart, both '1 units left'. Fact gate passed; prices must be re-read at build.",
    "vote": {

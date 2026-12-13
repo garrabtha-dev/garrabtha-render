@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-13T18:13:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/huawei.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "huawei",
+  "03": "recci"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "huawei",
+   "img": "img/huawei.jpg",
+   "store": "Jumia",
+   "price": 19000,
+   "was": 22222,
+   "host": "jumia.com.eg",
+   "name": "هواوي",
+   "url": "https://www.jumia.com.eg/huawei-watch-gt-7-pro-46mm-smart-watch-battery-up-to-21-daysblack-titanium-alloy-case-and-nano-tech-ceramic-bezel-ecg-heart-rate-monitoring-golf-skiing-cycling-135354216.html",
+   "note": "ساعة هواوي جي تي 7 برو، وAdd to cart موجود، والصفحة بتقول وحدة واحدة فاضلة."
+  },
+  {
+   "id": "recci",
+   "img": "img/recci.jpg",
+   "store": "Jumia",
+   "price": 3049,
+   "was": 3500,
+   "host": "jumia.com.eg",
+   "name": "ريتشي",
+   "url": "https://www.jumia.com.eg/recci-ra40-smart-watch-with-additional-strap-1.43-amoled-display-466466-1000-nits-ultra-brightness-bluetooth-5.3-calling-300mah-battery-128mb-memory-fitness-health-tracker-titanium-134014511.html",
+   "note": "ساعة ريتشي RA40، وAdd to cart موجود، والصفحة بتقول وحدة واحدة فاضلة."
+  }
+ ]
+}

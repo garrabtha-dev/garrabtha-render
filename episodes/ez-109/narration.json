@@ -1,0 +1,24 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "gap": {
+   "expr": "listing.huawei.price - listing.recci.price"
+  }
+ },
+ "lines": {
+  "00": "ساعتين ذكية، واحدة بسعر عالي جدًا والتانية بسعر متوسط.",
+  "01": "الأولى هواوي، والتانية ريتشي.",
+  "02": "هواوي سعرها {listing.huawei.price} جنيه، وكانت {listing.huawei.was}.",
+  "03": "ريتشي سعرها {listing.recci.price} جنيه، وكانت {listing.recci.was}.",
+  "04": "الفرق بينهم {fact.gap} جنيه، وده حسابي أنا من السعرين.",
+  "05": "الأسعار دي وقت بناء الفيديو، والفرق هنا في السعر مش في النوع."
+ }
+}

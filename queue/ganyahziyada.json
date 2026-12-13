@@ -3153,7 +3153,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-036",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/kenwood-owzjm10.000ss-metallic-kettle-1.7l-2200w-silver-133883220.html|https://www.jumia.com.eg/fresh-water-kettle-1.7l-1850-2200w-silver-esk17154.5-133751195.html",
    "note": "both read on the live kettles category page 2026-12-13 04:24 Cairo: Kenwood OWZJM10 1.7L 2200W EGP 1,899; Fresh ESK17154.5 1.7L 1850-2200W EGP 908. Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 1,899 / 908.",
    "vote": {
@@ -3168,7 +3168,9 @@
     "meta": "missing",
     "grok": "missing"
    },
-   "voted_at": "2026-12-13T04:29:00Z"
+   "voted_at": "2026-12-13T04:29:00Z",
+   "video_id": "xXNPA6JP0-M",
+   "published_at": "2026-12-13T14:58:41Z"
   },
   {
    "id": "gz-037",

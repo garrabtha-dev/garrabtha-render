@@ -3227,14 +3227,14 @@
   },
   {
    "id": "gz-037",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ganyahziyada",
    "title": "9 لتر بـ5,649 ولا 9.5 لتر بـ13,999؟",
    "hook": "ميديا 9 لتر بـ5,649 ونينجا 9.5 لتر بـ13,999: نص لتر بفرق 8,350 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/gz-037",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/midea-9-litres-wide-max-series-with-heatxpress-technology-mf-cy85wk-134040736.html|https://www.jumia.com.eg/ninja-dualzone-digital-air-fryer-9.5l-capacity-2-independent-zones-2470w-6-cooking-functions-sync-match-features-grey-dz400-135427994.html",
    "note": "both read on the live air-fryers category page 2026-12-13 04:24 Cairo: Midea MF-CY85WK 9L EGP 5,649 (same model also listed at 5,999); Ninja DualZone DZ400 9.5L EGP 13,999. Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 5,649 / 13,999.",
    "vote": {

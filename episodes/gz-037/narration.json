@@ -1,0 +1,30 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "cap_low": 9,
+  "cap_high": 9.5,
+  "watt_low": 2200,
+  "watt_high": 2470,
+  "zones": 2,
+  "gap": {
+   "expr": "listing.ninja.price - listing.midea.price"
+  },
+  "programs": 6
+ },
+ "lines": {
+  "00": "قلايتين هوائية، السعة شبه بعضها، والفرق في السعر كبير خالص.",
+  "01": "ميديا {fact.cap_low} لتر و{fact.watt_low} واط، ونينجا {fact.cap_high} لتر و{fact.watt_high} واط على {fact.zones} مناطق.",
+  "02": "ميديا سعرها على جوميا {listing.midea.price} جنيه، وكانت {listing.midea.was}.",
+  "03": "نينجا سعرها {listing.ninja.price} جنيه، وكانت {listing.ninja.was}، وفيها {fact.programs} برامج وسينك ماتش.",
+  "04": "الفرق بين الاتنين {fact.gap} جنيه، وده حسابي أنا من السعرين اللي على الصفحتين.",
+  "05": "الأسعار دي وقت بناء الفيديو، والسعة مش هي كل حاجة في القلاية."
+ }
+}

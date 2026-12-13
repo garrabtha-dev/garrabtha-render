@@ -1,0 +1,69 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/midea_{shape}.png",
+   "cards/ninja_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "سعة شبه بعضها",
+    "bullets": [
+     "السعة شبه بعضها",
+     "الفرق في السعر"
+    ],
+    "image": "img/midea.jpg"
+   },
+   {
+    "headline": "الفرق في الورق",
+    "bullets": [
+     "2200 واط",
+     "2470 واط"
+    ],
+    "image": "img/ninja.jpg"
+   },
+   null,
+   null,
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "حسابي أنا من السعرين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "وقت بناء الفيديو",
+     "السعة مش هي كل حاجة"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "نص لتر بفرق كبير",
+  "spec_label": "مراجعة مواصفات - مش تجربة عملية",
+  "spec_footnote": "أرقام المتجرين لحظة القراءة، والأسعار بتتغير"
+ }
+}

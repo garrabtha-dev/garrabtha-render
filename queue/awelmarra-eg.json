@@ -2132,7 +2132,7 @@
   },
   {
    "id": "aw-041",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "awelmarra-eg",
    "title": "الصحرا الغربية فيها بحر رمل مش بحر مية",
    "hook": "بحر الرمال العظيم في مصر والليبي، ورمله بيتحرك مع الريح.",
@@ -2247,7 +2247,7 @@
     }
    },
    "package": "episodes/aw-041",
-   "status": "approved",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",

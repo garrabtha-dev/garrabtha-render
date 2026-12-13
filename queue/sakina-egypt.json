@@ -5,7 +5,7 @@
   {
    "id": "sk-002",
    "channel": "sakina-egypt",
-   "status": "ready_to_upload",
+   "status": "published",
    "day": "2026-12-14",
    "title": "الصبر مش استسلام: القرآن بيقول إيه؟",
    "hook": "الآية اللي بتبدأ بـ«استعينوا» بتخلّي الصبر حاجة بتتعمل، مش حاجة بتحصل لك.",
@@ -30,7 +30,8 @@
    "dates": [],
    "angle": "سطر واحد لكل آية، والمعنى إن الصبر أداة مش صبر على الظلم. ممنوع أي تفسير مش منقول.",
    "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Any hadith added later needs collection + number + grade + who graded it. 2026-12-13: built as episodes/sk2, check_religious passed (3 Quran, 0 hadith, 0 dates, 0 cut), description carries the Tanzil Project credit and link.",
-   "package": "episodes/sk2"
+   "package": "episodes/sk2",
+   "video_id": "WUTZJOnUDMU"
   },
   {
    "id": "sk-003",

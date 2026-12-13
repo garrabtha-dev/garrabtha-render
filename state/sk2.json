@@ -1,0 +1,24 @@
+{
+ "episode": "sk2",
+ "slot": "2026-12-13T18:02:28Z",
+ "ids": {
+  "9x16": "WUTZJOnUDMU"
+ },
+ "published_at": "2026-12-13T18:02:28Z",
+ "videos": {
+  "WUTZJOnUDMU": {
+   "kind": "9x16",
+   "privacyStatus": "public",
+   "publishAt": null,
+   "publishedAt": "2026-12-13T18:02:28Z",
+   "duration": "PT30S",
+   "read_back_at": "2026-12-13T18:07:50Z",
+   "affiliate": {
+    "description": "tag added 2026-12-13T18:09Z after the gate gap",
+    "first_comment": "posted by the workflow",
+    "commentCount": 1
+   }
+  }
+ },
+ "note": "render run 49143641899 success; upload step success; description link was missing and was added by videos.update at 18:09Z"
+}

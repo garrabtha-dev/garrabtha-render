@@ -672,6 +672,12 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-13T14:58Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "k2fp92q6P2c": {
+   "episode": "gz-033",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T15:04Z: Short-only dispatch, privacy=public, no publishAt"
   }
  }
 }

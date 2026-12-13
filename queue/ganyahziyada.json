@@ -3078,7 +3078,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-033",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html|https://www.jumia.com.eg/black-and-decker-air-fryer-8l-1700w-saf80w-b5-black-133657541.html",
    "note": "three separate Jumia listings of the same SAF80W-B5 read on the live air-fryers category page 2026-12-13 04:24 Cairo at EGP 5,403, 5,599 and 5,649. Same model number in all three titles; confirm the listings are still separate at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 5,403 / 5,599.",
    "vote": {
@@ -3093,7 +3093,9 @@
     "meta": "missing",
     "grok": "missing"
    },
-   "voted_at": "2026-12-13T04:29:00Z"
+   "voted_at": "2026-12-13T04:29:00Z",
+   "video_id": "k2fp92q6P2c",
+   "published_at": "2026-12-13T15:04:01Z"
   },
   {
    "id": "gz-034",

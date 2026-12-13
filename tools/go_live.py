@@ -245,7 +245,12 @@ def main():
 
         meta_path = ROOT / "episodes" / ep / "youtube.json"
         if not meta_path.exists():
-            die("state/%s.json names episode %s but %s is missing" % (ep, ep, meta_path))
+            # A state file whose package is gone is stale bookkeeping, not a reason
+            # to fail the whole slot run: on 2026-12-13 state/aw1.json pointed at an
+            # episode folder that no longer exists and every scheduled publish run
+            # went red because of it, while nothing was waiting to be flipped.
+            print("== %s skipped: episodes/%s/youtube.json is missing (stale state file)" % (ep, ep))
+            continue
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
         ids = entry.get("ids") or {}
         if not ids:

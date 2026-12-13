@@ -1,0 +1,42 @@
+{
+ "read_at": "2026-12-13T18:05:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/apex.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "apex",
+  "03": "orbit"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "apex",
+   "img": "img/apex.jpg",
+   "store": "Jumia",
+   "price": 3769,
+   "host": "jumia.com.eg",
+   "name": "كاردو إكس أبيكس",
+   "url": "https://www.jumia.com.eg/cardoo-watch-x-apex-smart-watch-2.01-amoled-display-ai-chatting-ip68-waterproof-hd-calling-titanium-135495576.html",
+   "note": "ساعة كاردو إكس أبيكس، وAdd to cart موجود، والصفحة بتقول Few units left، ومفيش سعر قديم مطبوع."
+  },
+  {
+   "id": "orbit",
+   "img": "img/orbit.jpg",
+   "store": "Jumia",
+   "price": 2689,
+   "host": "jumia.com.eg",
+   "name": "كاردو أوربت",
+   "url": "https://www.jumia.com.eg/cardoo-watch-2-orbit-smart-watch-1.43-amoled-hd-calling-spo2-heart-rate-ip68-rose-gold-135495587.html",
+   "note": "ساعة كاردو 2 أوربت، وAdd to cart موجود، والصفحة بتقول Few units left، ومفيش سعر قديم مطبوع."
+  }
+ ]
+}

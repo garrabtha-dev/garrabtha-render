@@ -2378,14 +2378,14 @@
   },
   {
    "id": "ez-108",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ezaytekhtar",
    "title": "نفس البراند: كاردو بـ3,769 ولا بـ2,689؟",
    "hook": "كاردو X Apex بـ3,769 وكاردو 2 أوربت بـ2,689: نفس الشركة والفرق 1,080 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-108",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/cardoo-watch-x-apex-smart-watch-2.01-amoled-display-ai-chatting-ip68-waterproof-hd-calling-titanium-135495576.html|https://www.jumia.com.eg/cardoo-watch-2-orbit-smart-watch-1.43-amoled-hd-calling-spo2-heart-rate-ip68-rose-gold-135495587.html",
    "note": "Written 2026-12-13 15:10 Cairo from the live smart-watches category page, then both product pages read live in the same pass: Cardoo X Apex EGP 3,769 (no was price shown), Cardoo 2 Orbit EGP 2,689 (no was price shown), both Add to cart, both 'Few units left'. Fact gate passed on the live read; prices must be re-read at build.",
    "vote": {

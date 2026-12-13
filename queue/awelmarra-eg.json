@@ -3288,7 +3288,7 @@
     }
    },
    "package": "episodes/aw-056",
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -3306,7 +3306,9 @@
    },
    "source_hint": "general - no figure",
    "note": "script written 2026-12-13 with per-fact source quotes",
-   "voted_at": "2026-12-07T21:36:00Z"
+   "voted_at": "2026-12-07T21:36:00Z",
+   "video_id": "5-CvqLMLq6U",
+   "published_at": "2026-12-13T14:41:20Z"
   },
   {
    "id": "aw-057",

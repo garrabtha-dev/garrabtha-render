@@ -3324,7 +3324,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-155",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html|https://www.jumia.com.eg/sokany-sk-999n-2.5l-6000w-stainless-steel-blender-134498642.html",
    "note": "Written 2026-12-13 17:10 Cairo from the live blenders category page, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Kenwood BLM45.240SS EGP 3,099 (was 4,000), 5 units left; Sokany SK-999N 2.5L EGP 2,600 (no was price shown), few units left; both Add to cart.",
    "vote": {
@@ -3333,7 +3333,9 @@
     "meta": null,
     "grok": "missing"
    },
-   "voted_at": null
+   "voted_at": null,
+   "video_id": "O7lFx2ZWD3Y",
+   "published_at": "2026-12-13T16:03:15Z"
   },
   {
    "id": "gz-156",

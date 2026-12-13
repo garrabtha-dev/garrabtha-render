@@ -1,0 +1,18 @@
+{
+ "episode": "ez-104",
+ "slot": "2026-12-18T14:00:00Z",
+ "ids": {
+  "short": "6o98aJALeHY"
+ },
+ "published_at": "2026-12-13T14:36:43Z",
+ "read_back": {
+  "at": "2026-12-13T14:36:50Z",
+  "privacyStatus": "public",
+  "publishAt": null,
+  "commentCount": "1",
+  "comment": {
+   "route": "workflow Post the first comment step (API)",
+   "comment_id": "UgwG6LYAjNPPO4nOzcx4AaABAg"
+  }
+ }
+}

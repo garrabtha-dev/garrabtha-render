@@ -2326,14 +2326,14 @@
   },
   {
    "id": "ez-106",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ezaytekhtar",
    "title": "ساعتين أورايمو: 445 جنيه فرق بين الجيلين",
    "hook": "أورايمو 5 لايت بـ1,270 وأورايمو 6 بـ1,715: نفس الشركة والفرق 445 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-106",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/oraimo-smart-watch-5-lite-osw-804-2.01-tft-display-ip68-black-135164426.html|https://www.jumia.com.eg/oraimo-watch-6-osw-807-smart-wristband-with-ai-faces-black-135208508.html",
    "note": "Written 2026-12-13 12:35 Cairo from a live smart-watches category page, then both product pages read live in the same pass: Watch 5 Lite OSW-804 EGP 1,270 (was 1,350), Watch 6 OSW-807 EGP 1,715 (was 1,800), both Add to cart. Fact gate passed on the live read; prices must be re-read at build.",
    "vote": {

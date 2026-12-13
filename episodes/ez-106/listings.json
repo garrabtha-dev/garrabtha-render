@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-13T15:00:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/w6.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "w5",
+  "03": "w6"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "w5",
+   "img": "img/w5.jpg",
+   "store": "Jumia",
+   "price": 1270,
+   "was": 1350,
+   "host": "jumia.com.eg",
+   "name": "أورايمو 5 لايت",
+   "url": "https://www.jumia.com.eg/oraimo-smart-watch-5-lite-osw-804-2.01-tft-display-ip68-black-135164426.html",
+   "note": "ساعة أورايمو 5 لايت، وAdd to cart موجود، والصفحة بتقول وحدة واحدة فاضلة."
+  },
+  {
+   "id": "w6",
+   "img": "img/w6.jpg",
+   "store": "Jumia",
+   "price": 1715,
+   "was": 1800,
+   "host": "jumia.com.eg",
+   "name": "أورايمو 6",
+   "url": "https://www.jumia.com.eg/oraimo-watch-6-osw-807-smart-wristband-with-ai-faces-black-135208508.html",
+   "note": "ساعة أورايمو 6، وAdd to cart موجود، والصفحة بتقول وحدتين فاضلين."
+  }
+ ]
+}

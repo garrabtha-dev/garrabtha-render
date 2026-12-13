@@ -2367,7 +2367,7 @@
   },
   {
    "id": "aw-043",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "awelmarra-eg",
    "title": "الأهرامات مبنية على صخر مش على رمل مستوي",
    "hook": "قاعدة الهضبة صخر جيري، والبناء اتبنى عليها مش على أرض مستوية.",
@@ -2375,11 +2375,11 @@
     "facts": {},
     "clips": [
      {
-      "line": "الأهرامات مش مبنية على رمل مستوي، هي مبنية على صخر.",
+      "line": "الأهرامات مش مبنية على رمل مستوي، هي مبنية على قاعدة صخرية جيرية.",
       "headline": "على صخر",
       "bullets": [
        "مش رمل مستوي",
-       "الأساس صخر"
+       "قاعدة صخرية جيرية"
       ]
      },
      {
@@ -2450,7 +2450,7 @@
     },
     "footnote": "المصدر: Wikipedia, Great Pyramid of Giza — read 2026-12-13",
     "title": "الأهرامات على صخر مش على رمل",
-    "description": "الأهرامات مبنية على صخر مش على رمل مستوي: أوضة التحت في الهرم الأكبر محفورة في نفس الصخر، وأغلب الحجر الجيري من هضبة الجيزة، والكسوة البيضاء من طرة بالقوارب على النيل، والجرانيت من أسوان. المصدر: Wikipedia, Great Pyramid of Giza.",
+    "description": "الأهرامات مبنية على قاعدة صخرية جيرية مش على رمل مستوي: أوضة التحت في الهرم الأكبر محفورة في نفس الصخر، وأغلب الحجر الجيري من هضبة الجيزة، والكسوة البيضاء من طرة بالقوارب على النيل، والجرانيت من أسوان. المصدر: Wikipedia, Great Pyramid of Giza.",
     "tags": [
      "مصر",
      "الأهرامات",
@@ -2459,10 +2459,10 @@
    },
    "cards": {
     "00": {
-     "headline": "على صخر",
+     "headline": "قاعدة صخرية جيرية",
      "bullets": [
       "مش رمل مستوي",
-      "الأساس صخر"
+      "قاعدة صخرية جيرية"
      ]
     },
     "01": {
@@ -2513,8 +2513,9 @@
     "grok": "missing"
    },
    "source_hint": "Wikipedia Giza plateau / Great Pyramid construction",
-   "note": "script written 2026-12-13 with per-fact source quotes",
-   "voted_at": "2026-12-07T21:36:00Z"
+   "note": "script written 2026-12-13 with per-fact source quotes 2026-12-13: rewritten to meet the meta condition verbatim - the base is named a limestone bedrock base, no numbers, no claim about the whole plateau.",
+   "voted_at": "2026-12-07T21:36:00Z",
+   "short_title": "الصخر كان أساس وخامة في نفس الوقت"
   },
   {
    "id": "aw-044",

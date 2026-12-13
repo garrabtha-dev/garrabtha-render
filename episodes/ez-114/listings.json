@@ -1,0 +1,46 @@
+{
+ "read_at": "2026-12-13T20:12:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/pluto.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "pluto",
+  "03": "kenwood"
+ },
+ "line_cards": {
+  "01": "kenwood"
+ },
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "pluto",
+   "img": "img/pluto.jpg",
+   "store": "Jumia",
+   "price": 770,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "بلوتو",
+   "url": "https://www.jumia.com.eg/pluto-stainless-steel-electric-kettle-1.7-liter-2200-watts-360-degree-rotational-base-auto-shut-off-boil-dry-protection-134236468.html",
+   "note": "غلاية بلوتو ستانلس ستيل 1.7 لتر 2200 واط، الصفحة بتقول 7 units left، ومفيش سعر قديم مطبوع."
+  },
+  {
+   "id": "kenwood",
+   "img": "img/kenwood.jpg",
+   "store": "Jumia",
+   "price": 1899,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "كينوود",
+   "url": "https://www.jumia.com.eg/kenwood-owzjm10.000ss-metallic-kettle-1.7l-2200w-silver-133883220.html",
+   "note": "غلاية كينوود OWZJM10.000SS ستانلس 1.7 لتر 2200 واط، الصفحة بتقول 4 units left، والضمان مكتوب عليها no warranty. السعر القديم المطبوع 3,000 سيبته بره الكارت لأنه سعر عرض مش سعر بيع."
+  }
+ ]
+}

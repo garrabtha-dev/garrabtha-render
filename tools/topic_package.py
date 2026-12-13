@@ -56,7 +56,7 @@ def fact_card(out_path, size, font_path, headline, bullets, badge, label, footno
     pad = int(W * 0.065)
     d.rectangle([0, 0, W, int(H * 0.012)], fill=GREEN)
 
-    f_label = ImageFont.truetype(str(font_path), max(15, int(W * 0.029)))
+    f_label = ImageFont.truetype(str(font_path), max(17, int(W * 0.033)))
     f_badge = ImageFont.truetype(str(font_path), max(18, int(W * 0.036)))
     f_foot = ImageFont.truetype(str(font_path), max(14, int(W * 0.024)))
 
@@ -84,10 +84,15 @@ def fact_card(out_path, size, font_path, headline, bullets, badge, label, footno
     f_head = ImageFont.truetype(str(font_path), head_size)
     head_lines = textcard.wrap(d, str(headline), f_head, max_w, direction=DIR.get("direction"))
     y = max(int(H * 0.11), badge_bottom + int(f_badge.size * 0.55))
+    head_ink_bottom = y
     for ln in head_lines:
         d.text((W - pad, y), textcard.shape(ln), font=f_head, fill=WHITE, anchor="ra", **DIR)
+        hb = d.textbbox((0, 0), textcard.shape(ln), font=f_head, anchor="ra", **DIR)
+        head_ink_bottom = y + hb[3]          # descender included, not the baseline
         y += int(f_head.size * 1.28)
-    y += int(H * 0.02)
+    # the first bullet box starts clear of the title's own ink, measured the same
+    # way the badge clearance is: descenders must never touch the box edge
+    y = max(y + int(H * 0.02), head_ink_bottom + int(f_head.size * 0.42))
 
     bottom = int(H * 0.86)
     bl = [str(b) for b in bullets if str(b).strip()][:3]

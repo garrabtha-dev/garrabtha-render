@@ -1,0 +1,18 @@
+{
+ "episode": "aw-055",
+ "slot": "2026-12-14T16:00:00Z",
+ "ids": {
+  "short": "18X0Fp7_MiY"
+ },
+ "published_at": "2026-12-13T16:20:20Z",
+ "read_back": {
+  "at": "2026-12-13T16:20:39Z",
+  "privacyStatus": "public",
+  "publishAt": null,
+  "commentCount": "1",
+  "comment": {
+   "route": "workflow Post the first comment step (API)",
+   "comment_id": "Ugy2OO1Sz-ARj3yxa3R4AaABAg"
+  }
+ }
+}

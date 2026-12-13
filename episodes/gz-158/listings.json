@@ -1,0 +1,46 @@
+{
+ "read_at": "2026-12-14T01:32:00+02:00",
+ "footer": "الأسعار يوم 14 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/blm05.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "blm05",
+  "03": "bsp70"
+ },
+ "line_cards": {
+  "01": "bsp70"
+ },
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "blm05",
+   "img": "img/blm05.jpg",
+   "store": "Jumia",
+   "price": 2099,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "كينوود الأقل واط",
+   "url": "https://www.jumia.com.eg/kenwood-personal-blender-smoothie-blendersmoothie-maker-with-two-tritan-smoothie2go-bottle-and-lid-ice-crush-function-bottle-570ml-400ml-350-w-blm05.a0bk-black-350-w-blm05.a0bk-black-135116980.html",
+   "note": "كينوود BLM05.A0BK بلندر شخصي 350 واط بزجاجتين، الصفحة بتقول 2 units left، والضمان مكتوب NO warranty. السعر القديم 15,000 سيبته بره الكارت لأنه رقم مش حقيقي."
+  },
+  {
+   "id": "bsp70",
+   "img": "img/bsp70.jpg",
+   "store": "Jumia",
+   "price": 3479,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "كينوود الأعلى واط",
+   "url": "https://www.jumia.com.eg/kenwood-kenwood-personal-blender-600w-smoothie-blendersmoothie-maker-600w-with-2-x-700ml-600ml-tritan-smoothie2go-bottle-and-lid-ice-crush-function-bsp70.560si-blacksilver-135182825.html",
+   "note": "كينوود BSP70.560SI بلندر شخصي 600 واط بزجاجتين 700 و600 مل، الصفحة بتقول 2 units left، والضمان مكتوب no warranty."
+  }
+ ]
+}

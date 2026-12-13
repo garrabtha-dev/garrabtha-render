@@ -3385,10 +3385,10 @@
    "hook": "نفس الشركة، بلندر شخصي 350 واط بـ2,099 و600 واط بـ3,479: الفرق 1,380 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/gz-158",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/kenwood-personal-blender-smoothie-blendersmoothie-maker-with-two-tritan-smoothie2go-bottle-and-lid-ice-crush-function-bottle-570ml-400ml-350-w-blm05.a0bk-black-350-w-blm05.a0bk-black-135116980.html|https://www.jumia.com.eg/kenwood-kenwood-personal-blender-600w-smoothie-blendersmoothie-maker-600w-with-2-x-700ml-600ml-tritan-smoothie2go-bottle-and-lid-ice-crush-function-bsp70.560si-blacksilver-135182825.html",
-   "note": "Written 2026-12-13 18:08 Cairo from page 2 of the live blenders category, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Kenwood BLM05 350W EGP 2,099 (the page prints a 15,000 list price), 2 units left; Kenwood BSP70.560 600W EGP 3,479 (also a 15,000 list price), 1 unit left; both Add to cart. Build should carry no 'was' on these two: the printed list price is store noise, not a real old price.",
+   "note": "Written 2026-12-13 18:08 Cairo from page 2 of the live blenders category, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Kenwood BLM05 350W EGP 2,099 (the page prints a 15,000 list price), 2 units left; Kenwood BSP70.560 600W EGP 3,479 (also a 15,000 list price), 1 unit left; both Add to cart. Build should carry no 'was' on these two: the printed list price is store noise, not a real old price. Built and gated 2026-12-14 01:32 Cairo as episodes/gz-158: every gate green, cards inspected, affiliate link in all three descriptions, Short given its own title. Prices re-read at build: 2,099 and 3,479, both \"2 units left\", both listings say no warranty.",
    "vote": {
     "chatgpt": null,
     "gemini": null,

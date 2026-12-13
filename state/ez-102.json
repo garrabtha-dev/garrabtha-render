@@ -1,9 +1,28 @@
 {
-  "episode": "ez-102",
-  "slot": "2026-12-13T14:00:00Z",
-  "ids": {
-    "16x9": "BZN9oTtW16s",
-    "short": "Eo36uGiJaok"
-  },
-  "published_at": null
+ "episode": "ez-102",
+ "slot": "2026-12-13T14:00:00Z",
+ "ids": {
+  "long": "BZN9oTtW16s",
+  "short": "Eo36uGiJaok"
+ },
+ "published_at": "2026-12-13T14:00:19Z",
+ "read_back": {
+  "at": "2026-12-13T14:08:00Z",
+  "privacyStatus": "public",
+  "publishAt": null,
+  "per_id": {
+   "BZN9oTtW16s": {
+    "privacyStatus": "public",
+    "publishAt": "",
+    "publishedAt": "2026-12-13T14:00:19Z",
+    "commentCount": "0"
+   },
+   "Eo36uGiJaok": {
+    "privacyStatus": "public",
+    "publishAt": "",
+    "publishedAt": "2026-12-13T14:00:22Z",
+    "commentCount": "0"
+   }
+  }
+ }
 }

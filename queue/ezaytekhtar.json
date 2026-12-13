@@ -814,11 +814,21 @@
    "check_urls": "https://2b.com.eg/en/sokani-digital-air-fryer-9-5-liter-2200-watt-10-programs-black-silver-sk10044.html|https://2b.com.eg/en/kieslect-digital-air-fryer-with-viewing-window-8-liter-2000-watt-black-af800b-ks.html",
    "note": "written 2026-12-13 00:09 Cairo. Both 2B pages read live at that minute: Sokani 9.5 L 2200 W In Stock EGP 5,499 (was 7,349); Kieslect 8 L 2000 W In Stock EGP 7,349 (was 9,799). Needs a 3/3 vote before it is buildable; prices must be re-read at build.",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": {
+     "vote": "no",
+     "condition": "صفحات 2B غير قابلة للفتح للتحقق من السعر والمخزون والسعة المعروضة"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "مع الالتزام بالأسعار المعروضة حاليًا على 2B (5,499 ج لـ Sokany 9.5L مقابل 7,349 ج لـ Kieslect 8L) وعدم نسب الفارق لمواصفات غير مكتوبة صراحةً"
+    },
+    "meta": {
+     "vote": "؟",
+     "condition": "ابعت رابط B كامل لأن الرابط وصل مقطوع عند kieslect-di"
+    },
     "grok": "missing"
-   }
+   },
+   "voted_at": "2026-12-13T03:04:00Z"
   },
   {
    "id": "ez-028",
@@ -833,11 +843,18 @@
    "check_urls": "https://2b.com.eg/en/sharp-air-fryer-7-liter-electronic-touch-screen-glass-panel-stainless-blastic-kf-af70rt-es2.html|https://2b.com.eg/en/toshiba-digital-air-fryer-7-4-liter-1850-watt-black-af74cp1vregh.html",
    "note": "written 2026-12-13 00:09 Cairo. Both 2B pages read live at that minute: Sharp 7 L In Stock EGP 8,769 (was 11,799); Toshiba 7.4 L 1850 W In Stock EGP 7,499 (was 10,599). Needs a 3/3 vote before it is buildable; prices must be re-read at build.",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
+    "chatgpt": {
+     "vote": "no",
+     "condition": "تعذّر التحقق من سعري 8,769 و7,499 جنيه من صفحتي 2B"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "مع توضيح أن سعر Toshiba 7.4L الحالي على الصفحة هو 6,999 ج (وليس 7,499 ج كما في العنوان، بينما Sharp 7L بـ 8,769 ج)"
+    },
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "voted_at": "2026-12-13T03:04:00Z"
   },
   {
    "id": "ez-029",
@@ -1361,15 +1378,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/viewsonic-va24e1-h-flat-panel-monitor-24-inch-full-hd-superclear-black-133930826.html|https://www.jumia.com.eg/benq-gw2491-23.8-1080p-fhd-100hz-ips-eye-care-monitor-hdmi-displayport-ultra-slim-bezel-tuv-certified-flicker-free-low-blue-light-plus-3-years-warranty-134640990.html",
    "note": "harvested e_monitors 2026-12-13 from a live category page: Viewsonic VA24E1-H Flat Panel Monitor, 2 4333 EGP, Benq GW2491 23.8” 1080p FHD 100Hz IPS Ey 4888 EGP. Stock and price must be re-read at build.",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "بشرط تثبيت السعرين وقت التسجيل: Viewsonic بـ4,333 وBenQ بـ4,888 جنيه، والفرق 555 جنيه"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "بشرط مقارنة الأسعار الحالية الدقيقة (4,333 ج لـ ViewSonic مقابل 4,888 ج لـ BenQ، بفارق 555 ج) والالتزام بالتفاصيل المذكورة في الوصف فقط"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "كل رقم من صفحتي جوميا وقت البناء فقط: ViewSonic 4,333 جنيه / 120Hz مقابل BenQ 4,888 جنيه / 100Hz، بدون أي كلام عن الأداء"
+    },
     "grok": "missing"
-   }
+   },
+   "voted_at": "2026-12-13T03:04:00Z"
   },
   {
    "id": "ez-057",
@@ -1418,15 +1445,22 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "pending_vote",
    "check_urls": "https://www.jumia.com.eg/samsung-monitor-essential-s3-s32gf-24-full-hd-120hz-ips-monitor-ls24f320gauxen-135093534.html|https://www.jumia.com.eg/dell-monitor-24-e2425hm-display-hdmi-vga-3-years-133771850.html",
    "note": "harvested e_monitors 2026-12-13 from a live category page: Samsung monitor Essential S3 S32GF 24 \"  4930 EGP, DELL MONITOR 24 E2425HM DISPLAY HDMI VGA 5999 EGP. Stock and price must be re-read at build.",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
+    "chatgpt": {
+     "vote": "no",
+     "condition": "السعران الظاهران 4,930 و5,665 جنيه، والفرق 735 وليس 1,069 جنيه"
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "الفارق الفعلي بين السعرين على الصفحتين هو 430 ج (4,930 ج لـ Samsung مقابل 5,360 ج لـ Dell) وليس 1,069 ج"
+    },
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "voted_at": "2026-12-13T03:04:00Z"
   },
   {
    "id": "ez-060",
@@ -1475,15 +1509,22 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "pending_vote",
    "check_urls": "https://www.jumia.com.eg/msi-pro-mp246e18-24-inch-fhd-180hz-1ms-108.58-srgb-ips-business-monitor-hdr-ready-adaptive-sync-135061611.html|https://www.jumia.com.eg/asus-tuf-gaming-vg249qe5a-gaming-monitor-23.8-inch-full-hd1920x1080-overclock-to-146hzabove-144hz-ips-elmb-sync-1ms-mprt-stereo-speaker-variable-overdrive-black-134200941.html",
    "note": "harvested e_monitors 2026-12-13 from a live category page: Msi PRO MP246E18 24-Inch FHD 180Hz 1ms 1 5999 EGP, Asus TUF Gaming VG249QE5A Gaming Monitor 7442 EGP. Stock and price must be re-read at build.",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "السعران متحقق منهما: MSI بـ5,999 وASUS بـ7,442 جنيه، والفرق 1,443 جنيه"
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "تعذّر الوصول لصفحة شاشة MSI للتحقق من سعرها وتوافرها ومواصفاتها المكتوبة"
+    },
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "voted_at": "2026-12-13T03:04:00Z"
   },
   {
    "id": "ez-063",
@@ -1684,15 +1725,22 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "pending_vote",
    "check_urls": "https://www.jumia.com.eg/yongmei-ym-823-electronic-keyboard-61-keys-portable-piano-organ-with-usb-port-headphone-output-300-tones-rhythms-power-adapter-note-stand-manual-for-students-beginners-5-octaves-39920887.html|https://www.jumia.com.eg/angelet-xts-690-electronic-keyboard-61-keys-portable-piano-organ-with-usb-midi-sd-ports-300-tones-rhythms-adapter-note-stand-manual-5-octaves-135341224.html",
    "note": "harvested e_keyboards 2026-12-13 from a live category page: YongMei YM-823 Electronic Keyboard 61 Ke 3699 EGP, Angelet XTS-690 Electronic Keyboard 61 K 4649 EGP. Stock and price must be re-read at build.",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "السعران متحقق منهما: YongMei بـ3,699 وAngelet بـ4,649 جنيه، والفرق 950 جنيه"
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "تعذّر الوصول لصفحة أورج Angelet للتحقق من سعره وتوافره ومواصفاته المكتوبة"
+    },
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "voted_at": "2026-12-13T03:04:00Z"
   },
   {
    "id": "ez-074",
@@ -1722,15 +1770,22 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "pending_vote",
    "check_urls": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html|https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
    "note": "harvested e2_tablets 2026-12-13 from a live category page: G-Tab T9 Pro 10.1 Inch 12GB RAM 128GB An 6469 EGP, Lenovo Tab One Tablet Single SIM, 128GB, 7660 EGP. Stock and price must be re-read at build.",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "بشرط توضيح اختلاف الذاكرة العشوائية: G-Tab بـ6,469 وLenovo بـ7,660 جنيه، والفرق 1,191 جنيه"
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "تابلت G-Tab T9 Pro نفد من المخزون حاليًا على صفحة المتجر"
+    },
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "voted_at": "2026-12-13T03:04:00Z"
   },
   {
    "id": "ez-076",
@@ -1760,15 +1815,22 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "pending_vote",
    "check_urls": "https://www.jumia.com.eg/honor-honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133980803.html|https://www.jumia.com.eg/infinix-xpad-30e-tablet-128-gb-4-gb-4g-single-sim-dreamy-purple-135229596.html",
    "note": "harvested e2_tablets 2026-12-13 from a live category page: Honor honor-pad-x7-tablet-128gb-4gb-ram- 7985 EGP, Infinix XPAD 30E Tablet ,128 GB ,4 GB ,4 9333 EGP. Stock and price must be re-read at build.",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "بشرط ذكر اختلاف الاتصال: Honor Wi-Fi فقط وInfinix يدعم 4G، والسعران 7,985 و9,333 جنيه، والفرق 1,348 جنيه"
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "رابط Honor Pad X7 يفتح صفحة تصنيف عامة لأكثر من 40 تابلت وليس صفحة منتج محددة"
+    },
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "voted_at": "2026-12-13T03:04:00Z"
   },
   {
    "id": "ez-078",
@@ -1874,15 +1936,22 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "pending_vote",
    "check_urls": "https://www.jumia.com.eg/point-pt-350-multimedia-usb-soundbar-speaker-6w-stereo-sound-for-pc-laptop-134634514.html|https://www.jumia.com.eg/generic-rgb-wired-desktop-speakers-with-usb-power-colorful-breathing-light-3.5mm-jack-online-volume-control-portable-pc-laptop-speakers-133940684.html",
    "note": "harvested e2_speakers 2026-12-13 from a live category page: Point PT-350 Multimedia USB Soundbar Spe 270 EGP, RGB Wired Desktop Speakers with USB Powe 469 EGP. Stock and price must be re-read at build.",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "السعران متحقق منهما: Point بـ270 وGeneric بـ469 جنيه، والفرق 199 جنيه؛ مع التنبيه إلى محدودية المخزون"
+    },
+    "gemini": {
+     "vote": "no",
+     "condition": "الفارق الفعلي بين السعرين مختلف عن العنوان"
+    },
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "voted_at": "2026-12-13T03:04:00Z"
   },
   {
    "id": "ez-084",
@@ -2102,15 +2171,25 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/soundcore-r50i-black-true-wireless-earbuds-with-10mm-drivers-big-bass-bluetooth-5.3-30h-playtime-ipx5-water-resistant-ai-clear-calls-2-mics-black-134548637.html|https://www.jumia.com.eg/honor-choice-earbuds-x7-lite-anc-white-131336692.html",
    "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: Soundcore R50i Black True Wireless Earbu 855 EGP, Honor Choice Earbuds X7 Lite ANC - White 1399 EGP. Stock and price must be re-read at build.",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": {
+     "vote": "yes",
+     "condition": "السعران متحقق منهما: Soundcore بـ855 وHonor بـ1,399 جنيه، والفرق 544 جنيه؛ مع التنبيه إلى محدودية المخزون"
+    },
+    "gemini": {
+     "vote": "yes",
+     "condition": "مع التنويه بأن سعر Soundcore R50i هو 855 ج وسعر Honor X7 Lite ANC هو 1,399 ج (فارق 544 ج) وأنه يتبقى قطعة واحدة فقط من سماعة Honor"
+    },
+    "meta": {
+     "vote": "yes",
+     "condition": "كل رقم من صفحتي جوميا وقت البناء فقط: R50i أسود 855 جنيه / 30H مقابل Honor X7 Lite أبيض 1,399 جنيه / 38H، مع ذكر اختلاف اللون صراحة"
+    },
     "grok": "missing"
-   }
+   },
+   "voted_at": "2026-12-13T03:04:00Z"
   }
  ]
 }

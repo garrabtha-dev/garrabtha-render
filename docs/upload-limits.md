@@ -94,3 +94,17 @@ Observed on 2026-12-08: awelmarra-eg refused an insert at 10:16 Cairo (00:16 Pac
 after the quota reset) with HTTP 400 `uploadLimitExceeded`, "The user has exceeded the
 number of videos they may upload." That is about sixteen hours after the ten uploads of
 2026-12-07, so the channel cap is not tied to the Pacific quota day.
+
+## Measured on 2026-12-13 (ganyahziyada)
+
+Twelve uploads on the channel were accepted between 00:00 and 16:12Z. The thirteenth, gz-157 at 2026-12-13T16:12Z, was refused:
+
+```
+ERROR: upload start failed: HTTP 400
+"message": "The user has exceeded the number of videos they may upload."
+"reason": "uploadLimitExceeded"
+```
+
+So the working ceiling is **12 to 13 uploads in a rolling 24 hours**, not 10. Plan a channel's day around 12, treat the thirteenth as the likely wall, and stop the channel for 24 hours from the moment of the refusal. A long episode counts as two uploads (16x9 plus its 9x16), a Short-only run as one.
+
+The same wall was not reached on ezaytekhtar (11 uploads) or awelmarra (11 uploads) on the same day, so 12-13 is the only measured ceiling; do not assume it is higher on another channel without a refusal to prove it.

@@ -196,11 +196,32 @@ def main():
     def spoken(text):
         return _expand(text, _facts, {}) if "{" in str(text) else str(text)
 
+    def fmt_num(v):
+        if float(v) == int(v):
+            return "{:,}".format(int(v))
+        return ("{:,.2f}".format(float(v))).rstrip("0").rstrip(".")
+
+    def card_text(text):
+        """A card prints the number, not the words for it: the voice says
+        "تمانية وستين" and the card shows "68". A reference never reaches the card.
+        """
+        import re as _re
+
+        def rep(m):
+            ref = m.group(1).strip()
+            if ref.startswith("fact."):
+                v = (_facts["facts"] or {}).get(ref[5:])
+                if isinstance(v, (int, float)) and not isinstance(v, bool):
+                    return fmt_num(v)
+            return spoken("{%s}" % ref)
+
+        return _re.sub(r"\{([^{}]+)\}", rep, str(text)) if "{" in str(text) else str(text)
+
     for i, clip in enumerate(clips):
         cid = "%02d" % i
         lines[cid] = clip["line"]
-        cards[cid] = {"headline": spoken(clip.get("headline") or clip["line"][:60]),
-                      "bullets": [spoken(b) for b in (clip.get("bullets") or [])]}
+        cards[cid] = {"headline": card_text(clip.get("headline") or clip["line"][:60]),
+                      "bullets": [card_text(b) for b in (clip.get("bullets") or [])]}
         for shape, size in SHAPES.items():
             out = ep / "cards" / ("%s_%s.png" % (cid, shape))
             fact_card(

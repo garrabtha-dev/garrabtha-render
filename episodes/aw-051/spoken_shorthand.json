@@ -1,0 +1,6 @@
+{
+ "note": "deliberate card/voice differences. The card prints the figure the report gives; the voice says the rounded number, because a spoken decimal is clumsy.",
+ "pairs": [
+  {"card": "20.7", "spoken": "20", "why": "USDA says 20.7 MMT; the line says حوالي عشرين مليون طن"}
+ ]
+}

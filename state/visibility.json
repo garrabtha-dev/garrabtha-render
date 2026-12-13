@@ -767,7 +767,7 @@
    "episode": "aw-024",
    "shape": "short",
    "allowed": "private",
-   "note": "uploaded public 2026-12-13T17:38:40Z with the pre-fix card layout; set private 2026-12-13T17:40:50Z and read back private. Re-upload after the card fix is approved."
+   "note": "superseded: pre-fix card layout; private since 2026-12-13T17:43Z"
   }
  }
 }

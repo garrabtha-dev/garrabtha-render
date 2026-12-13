@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-13T18:09:00+02:00",
+ "footer": "الأسعار يوم 13 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/philips.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "braun",
+  "03": "philips"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "braun",
+   "img": "img/braun.jpg",
+   "store": "Jumia",
+   "price": 3799,
+   "was": 10000,
+   "host": "jumia.com.eg",
+   "name": "براون",
+   "url": "https://www.jumia.com.eg/braun-multiquick-5-vario-hand-blender-mq5235-wh-1000-watts-133948941.html",
+   "note": "هاند بلندر براون 1000 واط، وAdd to cart موجود، والصفحة بتقول 3 units left."
+  },
+  {
+   "id": "philips",
+   "img": "img/philips.jpg",
+   "store": "Jumia",
+   "price": 5799,
+   "was": 8000,
+   "host": "jumia.com.eg",
+   "name": "فيليبس",
+   "url": "https://www.jumia.com.eg/philips-hand-blender-promix-technology-1200w-700ml-series-5000-blacksilver-model-hr268400-134033335.html",
+   "note": "هاند بلندر فيليبس 1200 واط، وAdd to cart موجود، والصفحة بتقول وحدتين فاضلين."
+  }
+ ]
+}

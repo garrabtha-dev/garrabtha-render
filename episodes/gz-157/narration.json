@@ -1,0 +1,26 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "gap": {
+   "expr": "listing.philips.price - listing.braun.price"
+  },
+  "watt_braun": 1000,
+  "watt_philips": 1200
+ },
+ "lines": {
+  "00": "هاند بلندر براون وهاند بلندر فيليبس، الاتنين للكيتشن.",
+  "01": "براون {fact.watt_braun} واط، وفيليبس {fact.watt_philips} واط.",
+  "02": "براون سعره {listing.braun.price} جنيه، وكان {listing.braun.was}.",
+  "03": "فيليبس سعره {listing.philips.price} جنيه، وكان {listing.philips.was}.",
+  "04": "الفرق بينهم {fact.gap} جنيه، وده حسابي أنا من السعرين.",
+  "05": "الأسعار دي وقت بناء الفيديو، والفرق هنا في السعر مش في النوع."
+ }
+}

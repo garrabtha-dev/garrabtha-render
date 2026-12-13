@@ -3359,14 +3359,14 @@
   },
   {
    "id": "gz-157",
-   "day": null,
+   "day": "2026-12-13",
    "channel": "ganyahziyada",
    "title": "هاند بلندر: براون 3,799 ولا فيليبس 5,799؟",
    "hook": "براون 1000 واط بـ3,799 وفيليبس بروميكس 1200 واط بـ5,799: الفرق 2,000 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/gz-157",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/braun-multiquick-5-vario-hand-blender-mq5235-wh-1000-watts-133948941.html|https://www.jumia.com.eg/philips-hand-blender-promix-technology-1200w-700ml-series-5000-blacksilver-model-hr268400-134033335.html",
    "note": "Written 2026-12-13 18:08 Cairo from page 2 of the live blenders category, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Braun MQ5235 EGP 3,799 (was 10,000), 3 units left; Philips ProMix HR2684 EGP 5,799 (was 8,000), 2 units left; both Add to cart.",
    "vote": {

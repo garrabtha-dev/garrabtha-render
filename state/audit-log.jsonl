@@ -100,3 +100,4 @@
 {"at": "2026-12-13T17:30:37Z", "findings": 0, "unverified": [], "detail": ""}
 {"at": "2026-12-13T19:00:57Z", "findings": 0, "unverified": [], "detail": ""}
 {"at": "2026-12-13T20:31:19Z", "findings": 0, "unverified": [], "detail": ""}
+{"at": "2026-12-13T22:01:43Z", "findings": 1, "unverified": [], "detail": "FINDING            6hKoh9DFxT4 private 2026-12-06T02:50:35 Tapo C200 بـ1,048 جنيه: المواصفات الكاملة وأرخص وأغل | unknown allowed value 'private-only' in state/visibility.json"}

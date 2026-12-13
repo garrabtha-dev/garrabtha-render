@@ -100,3 +100,35 @@ product page returned "EGP2,230.00 ... In Stock" through `tools web_fetch` while
 browser still could not open amazon.eg. So product links are obtainable: read the product
 page with the crawler, take its `/dp/<ASIN>` url, and append the tag. The older note that
 "amazon.eg is unreachable" was true of the browser only.
+
+## Re-minting the token: declined on purpose (2026-12-13)
+
+Re-minting an ezaytekhtar or ganyahziyada grant with `youtube.force-ssl` would fix the
+API route in one step, and it is **not** the plan. It puts a consent screen in front of
+Marwan for a problem the UI route already solves, so it is a decision we have taken and
+closed, not a pending gap. The UI route above is the standing method for those two
+channels. Do not re-open this by testing `tools/yt_comment.py` against ez or gz: the
+answer is known and the call is wasted. A fresh run that finds a 403 on those two
+channels should go straight to the browser.
+
+## What the UI route actually did (2026-12-13, one pass)
+
+- `itgHMUex-OM` (ez-013): posted as @ezaytekhtar, read back on the page with both
+  Liberty 5 and Liberty 5 Pro product links.
+- `TdyfvvXck1U` (ez-020): existing generic store link edited to the Kenwood BLM45
+  product link; the page shows «تم تعديله».
+- `TZbmfCs_-b4` (gz-014): edited to the Bosch BGS412234 and Panasonic MC-CL605 links.
+- `D8boD07Xh2I`, `adQveV0JIAE`, `zeqeJ7bfBXs` (aw-045, aw-054, aw-048): **not posted**.
+  All three still read `private` with `publishAt` 06:00, 08:00 and 10:00 UTC, so the
+  timing rule above applies. They wait for the post-publish pass.
+
+Working notes for the next UI pass, so it is not rediscovered:
+- `studio.youtube.com/channel/<UC…>` switches the Studio channel but **not** the
+  commenting identity on youtube.com. Use `https://www.youtube.com/channel_switcher` and
+  read the masthead avatar back; the switch sometimes needs the click twice.
+- Studio's own comments page (`/video/<id>/comments`) answers «حدث خطأ» for these
+  channels. Edit from the watch page: «قائمة الإجراءات» → «تعديل», replace the editor
+  text, «حفظ».
+- The comment editor is not exposed as a textbox in the accessibility tree, so
+  `form-input --ref` cannot target it. Click into it, select its contents and insert the
+  text, then read the editor's own text back before saving.

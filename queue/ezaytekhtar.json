@@ -358,7 +358,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/ez-013",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://2b.com.eg/en/anker-soundcore-liberty-5-tws-a3957h31-blue.html|https://2b.com.eg/en/anker-soundcore-liberty-5-pro-earbuds-white.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
@@ -378,7 +378,8 @@
    },
    "voted_at": "2026-12-07T22:32:00Z",
    "condition_met": "pending build: the script must satisfy all three conditions verbatim",
-   "note": "approved 3/3 (grok missing), batch vote 2026-12-08 00:31 Cairo. Build must satisfy every tool condition verbatim."
+   "note": "approved 3/3 (grok missing), batch vote 2026-12-08 00:31 Cairo. Build must satisfy every tool condition verbatim.",
+   "published_id": "itgHMUex-OM"
   },
   {
    "id": "ez-014",
@@ -581,7 +582,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/ez-020",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://2b.com.eg/en/kenwood-blender-1000-watt-blm45-one-year-warranty.html|https://2b.com.eg/en/sokany-3-in-1-blender-1000-watt-1-6-liter-with-chopper-and-grinder-black-sk-178n.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
@@ -601,7 +602,8 @@
    },
    "note": "approved 3/3 (grok missing), rewrite vote 2026-12-08 02:07 Cairo.",
    "voted_at": "2026-12-07T23:07:00Z",
-   "condition_met": "pending build: the script must satisfy all three conditions verbatim"
+   "condition_met": "pending build: the script must satisfy all three conditions verbatim",
+   "published_id": "TdyfvvXck1U"
   },
   {
    "id": "ez-021",
@@ -2171,7 +2173,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/ez-095",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/soundcore-r50i-black-true-wireless-earbuds-with-10mm-drivers-big-bass-bluetooth-5.3-30h-playtime-ipx5-water-resistant-ai-clear-calls-2-mics-black-134548637.html|https://www.jumia.com.eg/honor-choice-earbuds-x7-lite-anc-white-131336692.html",
    "note": "harvested e2_mobile accessories 2026-12-13 from a live category page: Soundcore R50i Black True Wireless Earbu 855 EGP, Honor Choice Earbuds X7 Lite ANC - White 1399 EGP. Stock and price must be re-read at build.",
    "vote": {
@@ -2189,7 +2191,8 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-13T03:04:00Z"
+   "voted_at": "2026-12-13T03:04:00Z",
+   "published_id": "v28AezaLH9k"
   }
  ]
 }

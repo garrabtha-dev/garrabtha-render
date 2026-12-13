@@ -313,7 +313,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-011",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/fresh-smartpro-front-load-automatic-washing-machine-7-kg-capacity-1200-rpm-inverter-motor-steam-wash-diamond-drum-touch-screen-w7bldc1255pc-blds-black-135175970.html|https://www.jumia.com.eg/lg-front-load-washing-machine-7-kg-inverterwi-fi-platinum-silver-f4y2qyg6p-134184191.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
@@ -333,7 +333,8 @@
    },
    "voted_at": "2026-12-07T23:02:00Z",
    "note": "approved 3/3 (grok missing), rewrite vote 2026-12-08 02:02 Cairo.",
-   "condition_met": "pending build: the script must satisfy all three conditions verbatim"
+   "condition_met": "pending build: the script must satisfy all three conditions verbatim",
+   "published_id": "y6amFaOyEh4"
   },
   {
    "id": "gz-012",
@@ -405,7 +406,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-014",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/bosch-2200-watt-bagless-vacuum-cleaner-bgs412234-42213530.html|https://www.jumia.com.eg/panasonic-mc-cl605-bagless-canister-vacuum-cleaner-max-2000w-megacyclone-jet-black-135508431.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
@@ -425,7 +426,8 @@
    },
    "voted_at": "2026-12-07T23:02:00Z",
    "note": "approved 3/3 (grok missing), rewrite vote 2026-12-08 02:02 Cairo.",
-   "condition_met": "pending build: the script must satisfy all three conditions verbatim"
+   "condition_met": "pending build: the script must satisfy all three conditions verbatim",
+   "published_id": "TZbmfCs_-b4"
   },
   {
    "id": "gz-015",

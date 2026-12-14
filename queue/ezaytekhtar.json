@@ -1380,7 +1380,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/viewsonic-va24e1-h-flat-panel-monitor-24-inch-full-hd-superclear-black-133930826.html|https://www.jumia.com.eg/benq-gw2491-23.8-1080p-fhd-100hz-ips-eye-care-monitor-hdmi-displayport-ultra-slim-bezel-tuv-certified-flicker-free-low-blue-light-plus-3-years-warranty-134640990.html",
    "note": "harvested e_monitors 2026-12-13 from a live category page: Viewsonic VA24E1-H Flat Panel Monitor, 2 4333 EGP, Benq GW2491 23.8” 1080p FHD 100Hz IPS Ey 4888 EGP. Stock and price must be re-read at build.",
    "vote": {
@@ -1398,7 +1398,18 @@
     },
     "grok": "missing"
    },
-   "voted_at": "2026-12-13T03:04:00Z"
+   "voted_at": "2026-12-13T03:04:00Z",
+   "published": {
+    "at": "2026-12-14T15:11:00+02:00",
+    "long": "KdArimxo8lA",
+    "short": "JtXtXC2EDPY",
+    "prices": {
+     "viewsonic": 4333,
+     "benq": 4888,
+     "gap": 555
+    },
+    "note": "read back public from the API, publishAt null, first comment count 1 on both. Prices re-read at build 15:07 Cairo: Viewsonic 4,333 (was 5,299, 3 units left), BenQ 4,888 (1 unit left)."
+   }
   },
   {
    "id": "ez-057",

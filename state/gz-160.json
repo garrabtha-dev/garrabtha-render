@@ -1,9 +1,17 @@
 {
-  "episode": "gz-160",
-  "slot": "2026-12-14T23:00:00Z",
-  "ids": {
-    "16x9": "mAOs8i5FmRA",
-    "short": "upb9PXtS_Sk"
-  },
-  "published_at": null
+ "episode": "gz-160",
+ "slot": "2026-12-14T23:00:00Z",
+ "ids": {
+  "16x9": "mAOs8i5FmRA",
+  "short": "7IcYvrxRrvY"
+ },
+ "published_at": null,
+ "superseded": {
+  "upb9PXtS_Sk": {
+   "shape": "short",
+   "why": "badge ran into the honesty chip on the 9x16 cut; replaced by 7IcYvrxRrvY on 2026-12-15 00:37 Cairo",
+   "privacy": "private"
+  }
+ },
+ "note": "the short was re-uploaded after the badge fit fix; upb9PXtS_Sk stays private, never deleted"
 }

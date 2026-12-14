@@ -2467,7 +2467,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "published",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2484,7 +2484,7 @@
     "grok": "missing"
    },
    "source_hint": "Wikipedia Nile Delta",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim.",
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. | 2026-12-14: old cut private (superseded), corrected cut queued for re-upload",
    "voted_at": "2026-12-07T21:36:00Z",
    "published_ids": {
     "16x9": "4nevQ19RTog",
@@ -3233,7 +3233,7 @@
     }
    },
    "package": "episodes/aw-052",
-   "status": "published",
+   "status": "ready_to_upload",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -3250,7 +3250,7 @@
     "grok": "missing"
    },
    "source_hint": "Wikipedia Aswan High Dam",
-   "note": "script written 2026-12-13 from the cited source; build with tools/topic_package.py",
+   "note": "script written 2026-12-13 from the cited source; build with tools/topic_package.py | 2026-12-14: old cut private (superseded), corrected cut queued for re-upload",
    "voted_at": "2026-12-07T21:36:00Z",
    "video_id": "gqCsjlwvBFU",
    "published_at": "2026-12-13T14:49:18Z"

@@ -1,18 +1,21 @@
 {
  "episode": "aw-052",
  "slot": "2026-12-13T16:00:00Z",
- "ids": {
-  "short": "gqCsjlwvBFU"
- },
- "published_at": "2026-12-13T14:49:18Z",
- "read_back": {
-  "at": "2026-12-13T14:49:38Z",
-  "privacyStatus": "public",
-  "publishAt": null,
-  "commentCount": "1",
-  "comment": {
-   "route": "workflow Post the first comment step (API)",
-   "comment_id": "UgwhHVl6QwWduACE0uJ4AaABAg"
-  }
+ "superseded": {
+  "ids": {
+   "short": "gqCsjlwvBFU"
+  },
+  "published_at": "2026-12-13T14:49:18Z",
+  "read_back": {
+   "at": "2026-12-13T14:49:38Z",
+   "privacyStatus": "public",
+   "publishAt": null,
+   "commentCount": "1",
+   "comment": {
+    "route": "workflow Post the first comment step (API)",
+    "comment_id": "UgwhHVl6QwWduACE0uJ4AaABAg"
+   }
+  },
+  "note": "broken-card cut set private 2026-12-14; corrected cut is a new upload"
  }
 }

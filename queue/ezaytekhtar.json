@@ -2663,6 +2663,216 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-14T14:38:00Z"
+  },
+  {
+   "id": "ez-121",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "باور بانك 20,000 مللي أمبير: فيليبس بـ999 ولا أنكر بـ7,377؟",
+   "hook": "نفس السعة، والفرق 6,378 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/philips-dlp7721c-20000mah-power-bank-with-20w-pd-qc3.0-usb-a-type-c-ports-compatible-with-iphone-1615-series-galaxy-s25s24s23-ultra-airpods-type-c-cable-included-black-134984958.html|https://www.jumia.com.eg/anker-prime-power-bank-20000mah-portable-charger-with-200w-output-smart-digital-display-2-usb-c-and-1-usb-a-port-compatible-with-macbook-proair-iphone-1716-series-samsung-huaiwei-dell-134491314.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "الاتنين اتقروا لايف 2026-12-15 01:34-01:35 القاهرة: فيليبس DLP7721C 20000mAh 20W PD، EGP 999.00 وكان 2,000.00، Add to cart؛ أنكر Prime 20000mAh 200W بشاشة، EGP 7,377.00 وكان 8,143.00، Add to cart. الفرق 6,378 جنيه وهو حسابنا."
+  },
+  {
+   "id": "ez-122",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "ساوند بار 120 واط: سوني بـ8,999 ولا أكسيرا بـ15,000؟",
+   "hook": "نفس القدرة المكتوبة، والفرق 6,001 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/sony-2.0ch-120w-single-soundbar-with-bluetooth-bass-reflex-speaker-s-force-surround-black-ht-s100f-135393173.html|https://www.jumia.com.eg/axira-axiera-ax68-soundbar-120w-6-speaker-system-with-subwoofer-bluetooth-5.0-hdmi-arc-wireless-with-2-microphone-home-theater-audio-bar-135271497.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "سوني HT-S100F 120W قناتين، EGP 8,999.00، Add to cart؛ أكسيرا AX68 120W بستة سماعات وصب ووفر وHDMI ARC، EGP 15,000.00 وكان 18,600.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+  },
+  {
+   "id": "ez-123",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "سيشوار: فيليبس 1,600 واط بـ1,599 ولا فيليبس BHD274 بـ3,149؟",
+   "hook": "نفس البراند، والفرق 1,550 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/philips-series-3000-hair-dryer-1600-watts-with-thermoprotect-attachment-bhd30210-133541305.html|https://www.jumia.com.eg/philips-professional-hair-dryer-bhd274-133541277.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "Philips BHD302/10 سيريز 3000، 1600 واط مع ملحق ThermoProtect، EGP 1,599.00 وكان 2,000.00، Add to cart؛ Philips BHD274 بروفيشنال، EGP 3,149.00 وكان 7,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+  },
+  {
+   "id": "ez-124",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "ديسپنسر مياه: جاك بـ4,474 ولا أريون بـ4,999؟",
+   "hook": "حنفيتين مقابل تلاتة وخزانة، والفرق 525 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/jac-ngwd-2225s-water-dispenser-2-faucets-hot-cold-white-black-135356862.html|https://www.jumia.com.eg/arion-water-dispenser-3-taps-with-cabinet-black-ar-wd1-133645391.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "Jac NGWD-2225S حنفيتين سخن وبارد، EGP 4,474.00 وكان 4,999.00، Add to cart؛ Arion AR-WD1 تلات حنفيات بخزانة، EGP 4,999.00 وكان 7,599.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+  },
+  {
+   "id": "ez-125",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "محضرة طعام: أريون 1000 واط بـ2,749 ولا كينوود 650 واط بـ4,499؟",
+   "hook": "الأريون أقوى واط والأرخص، والفرق 1,750 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/arion-food-processor-1000w-food-processor-1.2l-bowl-6-in-1-functions-dual-speed-pulse-control-model-ar-1000w-133659326.html|https://www.jumia.com.eg/kenwood-multipro-food-processor-650w-1.3l-model-fdp22.130gy-134033252.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "Arion AR-1000W، 1000 واط ووعاء 1.2 لتر و6 وظائف، EGP 2,749.00 وكان 3,000.00، Add to cart. صفحة البحث كانت كاتبة 1,999 والصفحة نفسها 2,749، والصفحة هي المعتمدة؛ Kenwood FDP22.130GY، 650 واط و1.3 لتر، EGP 4,499.00 وكان 6,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+  },
+  {
+   "id": "ez-126",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "ماكينة حلاقة: براون 8 في 1 بـ2,399 ولا VGR 3 في 1 بـ803؟",
+   "hook": "الفرق 1,596 جنيه بين طقم كامل وماكينة واحدة.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/braun-all-in-one-series-3-8-in-1-grooming-kit-ultra-sharp-blade-14-lengths-aio3540-grey-134070684.html|https://www.jumia.com.eg/vgr-professional-waterproof-3-in-1-shaver-v-633-135284817.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "Braun All-in-One Series 3 AIO3540، 8 في 1 و14 طول، EGP 2,399.00 وكان 4,500.00، Add to cart؛ VGR V-633 مقاوم للماء 3 في 1، EGP 803.00 وكان 1,045.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+  },
+  {
+   "id": "ez-127",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "ماكينة قهوة 900 واط: كينوود بـ2,389 ولا بلاك أند ديكر بـ3,099؟",
+   "hook": "نفس القدرة، والفرق 710 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/kenwood-coffee-machine-up-to-12-cup-coffee-maker-for-drip-coffee-900w-40-min-auto-shut-off-reusable-filter-anti-drip-feature-up-to-12-cups-warming-plate-cmm10.000bm-blacksilver.-135107198.html|https://www.jumia.com.eg/blackdecker-dcm85-b5-900w-programmable-coffee-maker-with-lcd-display-900-w-blacksliver-135129464.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "Kenwood CMM10.000BM، 900 واط و12 كوب وفلتر قابل لإعادة الاستخدام، EGP 2,389.00 وكان 3,999.00، Add to cart؛ Black+Decker DCM85-B5، 900 واط وشاشة LCD وبرمجة 24 ساعة و1.5 لتر، EGP 3,099.00 وكان 15,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+  },
+  {
+   "id": "ez-128",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "مكنسة 2000 واط: ميديا 3 لتر بـ3,699 ولا توشيبا 21 لتر بـ7,717؟",
+   "hook": "السعة بتفرق 4,018 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/midea-vacuum-cleaner-16a-silence-system-large-dust-capacity-dust-full-indicator-variable-power-control-outlet-hepa-filter-3-liters-black-and-red-134040741.html|https://www.jumia.com.eg/toshiba-liter-vacuum-cleaner-with-precise-and-adjustable-airflow-21-liter-capacity-2000-watts-blackaqua-blue-vc-dr200acmeb-134481323.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "Midea 16A بفلتر HEPA وخزان 3 لتر، EGP 3,699.00 وكان 3,994.92، Add to cart؛ Toshiba VC-DR200ACME بخزان 21 لتر و2000 واط، EGP 7,717.63 وكان 8,335.04، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+  },
+  {
+   "id": "ez-129",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "ممسحة بخار بـ3,899 ولا منظف بخار محمول بـ2,199؟",
+   "hook": "اتنين بخار، ومش نفس الشغلانة، والفرق 1,700 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/blackdecker-steam-mop-for-floor-cleaning-1300w-whiteblue-fsm13e1-380ml-135114965.html|https://www.jumia.com.eg/arshia-portable-handheld-steam-cleaner-950-1100w-3-bar-high-pressure-steam-0.35l-boiler-fast-34-min-heat-up-chemical-free-cleaning-whitebluesc050-3306-135467198.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "Black+Decker FSM13E1 ممسحة أرضيات 1300 واط وخزان 380 مللي، EGP 3,899.00 وكان 15,000.00، Add to cart؛ Arshia SC050 محمول 950-1100 واط و3 بار وخزان 0.35 لتر، EGP 2,199.00 وكان 4,999.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+  },
+  {
+   "id": "ez-130",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "عصارة موالح بـ1,999 ولا عصارة فواكه بـ3,999؟",
+   "hook": "مش نفس النوع، والفرق 2,000 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/braun-citrusquick-5-cj-5050-direct-citrus-juicer-drip-proof-spout-automatic-startstop-easy-to-clean-direct-service-system-with-protective-cover-60-w-black-133541198.html|https://www.jumia.com.eg/kenwood-juice-extractor-700w-220-240v-1l-jug-capacity-silverblack-jem50.000bs-135178409.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "Braun CitrusQuick 5 CJ 5050، عصارة موالح 60 واط بتشغيل أوتوماتيك، EGP 1,999.00 وكان 3,000.00، Add to cart؛ Kenwood JEM50.000BS عصارة فواكه 700 واط و1 لتر، EGP 3,999.00 وكان 15,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة. ملاحظة: Kenwood JE290 اتشافت كمان بس صفحته بترجع لصفحة العصارات يعني مش متاح، فمش دخل."
   }
  ]
 }

@@ -964,8 +964,14 @@
   "upb9PXtS_Sk": {
    "episode": "gz-160",
    "shape": "short",
+   "allowed": "private",
+   "note": "superseded by 7IcYvrxRrvY on 2026-12-15: its 9x16 badge collided with the honesty chip. Kept private, never deleted."
+  },
+  "7IcYvrxRrvY": {
+   "episode": "gz-160",
+   "shape": "short",
    "allowed": "public",
-   "note": "declared by the upload step at public"
+   "note": "declared at upload 2026-12-14T22:37 UTC: scheduled with publishAt 2026-12-14T23:15:00Z"
   }
  }
 }

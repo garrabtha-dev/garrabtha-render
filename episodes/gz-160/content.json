@@ -1,0 +1,70 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/arion_{shape}.png",
+   "cards/lg_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس السعة",
+    "bullets": [
+     "30 لتر",
+     "فرق 5,091 جنيه"
+    ],
+    "image": "img/arion.jpg"
+   },
+   {
+    "headline": "الأريون",
+    "bullets": [
+     "950 واط خرج",
+     "جريل 1200 واط"
+    ],
+    "image": "img/arion.jpg"
+   },
+   null,
+   null,
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "5,091 جنيه",
+     "حسابي أنا من السعرين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "صفحتين جوميا",
+     "وقت بناء الفيديو"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "نفس السعة بفرق كبير",
+  "spec_label": "مراجعة مواصفات - مش تجربة عملية",
+  "spec_footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير"
+ }
+}

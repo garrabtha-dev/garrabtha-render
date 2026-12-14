@@ -956,7 +956,7 @@
     }
    },
    "package": "episodes/aw-019",
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -974,7 +974,10 @@
    },
    "voted_at": "2026-12-07T21:36:00Z",
    "condition_met": "chatgpt: الرمل مش السبب الأساسي لفقد الحرارة - the rewrite names the loss of heat after sunset and the clear sky, and says the sand is not the only cause.",
-   "note": "script written 2026-12-13 from the cited source; build with tools/topic_package.py"
+   "note": "script written 2026-12-13 from the cited source; build with tools/topic_package.py | الشورت اتنشر 2026-12-13 (n-ZxaFD1RSE)؛ الحالة اتظبطت 2026-12-15 بعد ما كانت لسه ready_to_upload.",
+   "published_ids": {
+    "short": "n-ZxaFD1RSE"
+   }
   },
   {
    "id": "aw-020",
@@ -2374,7 +2377,7 @@
     }
    },
    "package": "episodes/aw-041",
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2391,9 +2394,12 @@
     "grok": "missing"
    },
    "source_hint": "Wikipedia Great Sand Sea",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. 2026-12-13: rewritten to meet the meta condition verbatim - no area, no distance, no percentage; source re-read live the same day for the Egypt-Libya extent.",
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. 2026-12-13: rewritten to meet the meta condition verbatim - no area, no distance, no percentage; source re-read live the same day for the Egypt-Libya extent. | الشورت اتنشر 2026-12-13 (VWu_h3oT7N8)؛ الحالة اتظبطت 2026-12-15 بعد ما كانت لسه ready_to_upload.",
    "voted_at": "2026-12-07T21:36:00Z",
-   "short_title": "بحر الرمال العظيم مش بحر مية"
+   "short_title": "بحر الرمال العظيم مش بحر مية",
+   "published_ids": {
+    "short": "VWu_h3oT7N8"
+   }
   },
   {
    "id": "aw-042",
@@ -2630,7 +2636,7 @@
     }
    },
    "package": "episodes/aw-043",
-   "status": "ready_to_upload",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2647,9 +2653,12 @@
     "grok": "missing"
    },
    "source_hint": "Wikipedia Giza plateau / Great Pyramid construction",
-   "note": "script written 2026-12-13 with per-fact source quotes 2026-12-13: rewritten to meet the meta condition verbatim - the base is named a limestone bedrock base, no numbers, no claim about the whole plateau.",
+   "note": "script written 2026-12-13 with per-fact source quotes 2026-12-13: rewritten to meet the meta condition verbatim - the base is named a limestone bedrock base, no numbers, no claim about the whole plateau. | الشورت اتنشر 2026-12-13 (byMhRa_cbcs)؛ الحالة اتظبطت 2026-12-15 بعد ما كانت لسه ready_to_upload.",
    "voted_at": "2026-12-07T21:36:00Z",
-   "short_title": "الصخر كان أساس وخامة في نفس الوقت"
+   "short_title": "الصخر كان أساس وخامة في نفس الوقت",
+   "published_ids": {
+    "short": "byMhRa_cbcs"
+   }
   },
   {
    "id": "aw-044",

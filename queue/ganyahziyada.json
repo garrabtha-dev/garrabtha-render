@@ -135,7 +135,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -152,7 +152,7 @@
     "grok": "missing"
    },
    "check_urls": "https://www.jumia.com.eg/oxi-powder-detergent-oriental-concentrated-automatic-2.5-kg-26970271.html|https://souqwafeer.com/product/oxi-automatic-powder-detergent-oriental-2-5-kg",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls.",
+   "note": "مرفوضة 2026-12-15: نفس فكرة gz1 اللي اتنشرت 2026-12-06 (أوكسي جنيه/كيلو على جوميا وسوق وفير ونون وأبو سمرة). مش فكرة جديدة، وبنفس المنتج ونفس المتجرين.",
    "voted_at": "2026-12-07T23:05:00Z"
   },
   {
@@ -3194,9 +3194,9 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-037",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/midea-9-litres-wide-max-series-with-heatxpress-technology-mf-cy85wk-134040736.html|https://www.jumia.com.eg/ninja-dualzone-digital-air-fryer-9.5l-capacity-2-independent-zones-2470w-6-cooking-functions-sync-match-features-grey-dz400-135427994.html",
-   "note": "both read on the live air-fryers category page 2026-12-13 04:24 Cairo: Midea MF-CY85WK 9L EGP 5,649 (same model also listed at 5,999); Ninja DualZone DZ400 9.5L EGP 13,999. Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 5,649 / 13,999.",
+   "note": "both read on the live air-fryers category page 2026-12-13 04:24 Cairo: Midea MF-CY85WK 9L EGP 5,649 (same model also listed at 5,999); Ninja DualZone DZ400 9.5L EGP 13,999. Re-read at build. Voted 2026-12-13 04:29 Cairo. Pages were re-read in the browser by this agent the same hour: every url loads the named product with the listed price and an Add to cart button, so the voter page failures are on the voter side, not dead links. Read live in the browser 2026-12-13 04:35 Cairo: both pages load the named product, in stock (Add to cart), prices as quoted. Fact gate passed; the vote batch is recorded above and is advisory only per Marwan 2026-12-04. Prices at approval: 5,649 / 13,999. | اتنشرت 2026-12-13 (Ka1i1J1IVEo + ig6js486OJI)؛ الحالة اتظبطت 2026-12-15 بعد ما كانت لسه ready_to_upload.",
    "vote": {
     "chatgpt": {
      "vote": "no",
@@ -3209,7 +3209,11 @@
     "meta": "missing",
     "grok": "missing"
    },
-   "voted_at": "2026-12-13T04:29:00Z"
+   "voted_at": "2026-12-13T04:29:00Z",
+   "published_ids": {
+    "16x9": "Ka1i1J1IVEo",
+    "short": "ig6js486OJI"
+   }
   },
   {
    "id": "gz-038",
@@ -3354,7 +3358,7 @@
    "package": null,
    "status": "approved",
    "check_urls": "https://www.jumia.com.eg/hotel-style-german-blender-2.5-liters-crushes-ice-4500-watts-15-speeds-with-control-function-jar-one-year-warranty-from-silver-crescent-generic-mpg3924964.html|https://www.jumia.com.eg/sokany-sk-999n-2.5l-6000w-stainless-steel-blender-134498642.html",
-   "note": "Written 2026-12-13 17:10 Cairo from the live blenders category page, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Hotel-style German 2.5L EGP 999 (was 1,298.70), 5 units left; Sokany SK-999N 2.5L EGP 2,600, few units left; both Add to cart.",
+   "note": "Written 2026-12-13 17:10 Cairo from the live blenders category page, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Hotel-style German 2.5L EGP 999 (was 1,298.70), 5 units left; Sokany SK-999N 2.5L EGP 2,600, few units left; both Add to cart. | هولد 2026-12-15: الصفحتين لسه شغالين (999 و2,600) بس آخر خمس حلقات على القناة كلها بلندرات (gz-153/154/155/157/158)، فمش هنعمل سادس بلندر ورا بعض.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -3434,6 +3438,27 @@
     "grok": "missing"
    },
    "voted_at": null
+  },
+  {
+   "id": "gz-160",
+   "day": "2026-12-15",
+   "channel": "ganyahziyada",
+   "title": "ميكروويف 30 لتر: أريون بـ5,899 ولا إل جي بـ10,990؟",
+   "hook": "الاتنين 30 لتر، والفرق 5,091 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": "episodes/gz-160",
+   "status": "ready_to_upload",
+   "check_urls": "https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-30-l1520-w-ar-mwd-30-s-black-135126436.html|https://www.jumia.com.eg/lg-neochef-microwave-oven-30-liter-capacity-ms3032jas-black-134969864.html",
+   "source_hint": "الأسعار من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 00:24 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "اتكتبت 2026-12-15 00:24 القاهرة من صفحة نتايج البحث على جوميا، وبعدين الصفحتين اتقرروا لايف في المتصفح: الأريون AR-MWD-30 S 30 لتر بجريل، EGP 5,899.00 وكان 6,799.00، 'Few units left'، Add to cart؛ إل جي NeoChef MS3032JAS 30 لتر، EGP 10,990.00 وكانت 11,989.00، 'Few units left'، Add to cart. الفجت جيت عدّت، والأسعار لازم تتقرا تاني وقت البناء. ميكروويف = صنف جديد على القناة (آخر خمس حلقات كانت بلندرات)."
   }
  ]
 }

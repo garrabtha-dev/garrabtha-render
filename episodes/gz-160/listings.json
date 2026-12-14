@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-15T00:24:00+02:00",
+ "footer": "الأسعار يوم 15 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/lg.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "arion",
+  "03": "lg"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "arion",
+   "img": "img/arion.jpg",
+   "store": "Jumia",
+   "price": 5899,
+   "was": 6799,
+   "host": "jumia.com.eg",
+   "name": "أريون AR-MWD-30 S — 30 لتر بجريل",
+   "url": "https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-30-l1520-w-ar-mwd-30-s-black-135126436.html",
+   "note": "الصفحة كاتبة 30 لتر وجريل مدمج و950 واط خرج ميكروويف و1200 واط جريل و10 مستويات قدرة، وفيه Add to cart."
+  },
+  {
+   "id": "lg",
+   "img": "img/lg.jpg",
+   "store": "Jumia",
+   "price": 10990,
+   "was": 11989,
+   "host": "jumia.com.eg",
+   "name": "إل جي NeoChef MS3032JAS — 30 لتر",
+   "url": "https://www.jumia.com.eg/lg-neochef-microwave-oven-30-liter-capacity-ms3032jas-black-134969864.html",
+   "note": "الصفحة كاتبة 30 لتر و900 واط و5 مستويات قدرة و3 برامج، وفيه Add to cart."
+  }
+ ]
+}

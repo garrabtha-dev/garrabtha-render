@@ -1,0 +1,30 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "cap": 30,
+  "arion_w": 950,
+  "grill_w": 1200,
+  "levels_arion": 10,
+  "lg_w": 900,
+  "levels_lg": 5,
+  "gap": {
+   "expr": "listing.lg.price - listing.arion.price"
+  }
+ },
+ "lines": {
+  "00": "ميكروويفين، الاتنين {fact.cap} لتر، والفرق في السعر بينهم {fact.gap} جنيه.",
+  "01": "الأريون الصفحة كاتبة {fact.cap} لتر، و{fact.arion_w} واط خرج الميكروويف، وجريل {fact.grill_w} واط، و{fact.levels_arion} مستويات قدرة.",
+  "02": "سعره على جوميا {listing.arion.price} جنيه، وكان {listing.arion.was}.",
+  "03": "الإل جي برضه {fact.cap} لتر، و{fact.lg_w} واط، و{fact.levels_lg} مستويات قدرة، وسعرها {listing.lg.price} جنيه وكانت {listing.lg.was}.",
+  "04": "الفرق بين الاتنين {fact.gap} جنيه، وده حسابي أنا من السعرين اللي على الصفحتين.",
+  "05": "الأسعار دي وقت بناء الفيديو، والسعة مش هي كل حاجة في الميكروويف."
+ }
+}

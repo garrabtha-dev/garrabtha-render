@@ -551,7 +551,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "pending_source",
    "check_urls": "https://www.jumia.com.eg/asus-eye-care-va249hg-ips-full-hd-monitor-134095042.html|https://www.jumia.com.eg/dell-monitor-frameless-p2425h-24-inch-ips-full-hd-100hz-135049637.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
@@ -569,7 +569,7 @@
     },
     "grok": "missing"
    },
-   "note": "approved 3/3 (grok missing), batch vote 2026-12-08 01:59 Cairo. Build must satisfy every tool condition verbatim.",
+   "note": "approved 3/3 (grok missing), batch vote 2026-12-08 01:59 Cairo. Build must satisfy every tool condition verbatim. | 2026-12-15 00:20 القاهرة: الصفحتين (أسوس VA249HG وديل P2425H 135049637) بقوا بيرجعوا لصفحة المونيتورز بفلتر oos=1، يعني المنتج مش متاح. اتأكدت في المتصفح مرتين. محتاجة لينكات جديدة أو موديلات تانية قبل البناء.",
    "voted_at": "2026-12-07T23:00:00Z",
    "condition_met": "pending build: the script must satisfy all three conditions verbatim"
   },

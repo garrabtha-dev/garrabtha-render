@@ -3459,6 +3459,27 @@
    },
    "voted_at": null,
    "note": "اتكتبت 2026-12-15 00:24 القاهرة من صفحة نتايج البحث على جوميا، وبعدين الصفحتين اتقرروا لايف في المتصفح: الأريون AR-MWD-30 S 30 لتر بجريل، EGP 5,899.00 وكان 6,799.00، 'Few units left'، Add to cart؛ إل جي NeoChef MS3032JAS 30 لتر، EGP 10,990.00 وكانت 11,989.00، 'Few units left'، Add to cart. الفجت جيت عدّت، والأسعار لازم تتقرا تاني وقت البناء. ميكروويف = صنف جديد على القناة (آخر خمس حلقات كانت بلندرات)."
+  },
+  {
+   "id": "gz-161",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "رز 1.8 لتر: بلاك أند ديكر بـ2,199 ولا فيليبس بـ3,999؟",
+   "hook": "الاتنين 1.8 لتر، والصفحة بتقول 6 أكواب مقابل 10 أكواب.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/black-and-decker-rice-cooker-1.8-liters-700w-rc1860b5-132031027.html|https://www.jumia.com.eg/philips-rice-cooker-1000-series-1.8l-capacity-3d-heating-system-cooksteamkeep-warm-model-hd300840-134042001.html",
+   "source_hint": "الأسعار والمواصفات من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 00:25 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "اتكتبت 2026-12-15 00:25 القاهرة من صفحة نتايج البحث على جوميا، والصفحتين اتقروا لايف في المتصفح: بلاك أند ديكر RC1860-B5 1.8 لتر 700 واط 'up to 6 cups'، EGP 2,199.00 وكان 6,999.00، '1 units left'، Add to cart؛ فيليبس HD3008/40 1.8 لتر بنظام تسخين 3D و'cook, steam, and keep warm for up to 48 hours' و'up to 10 cups'، EGP 3,999.00 وكان 6,000.00، '4 units left'، Add to cart. الأسعار تتقرا تاني وقت البناء."
   }
  ]
 }

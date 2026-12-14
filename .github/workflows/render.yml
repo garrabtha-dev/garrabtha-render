@@ -393,8 +393,12 @@ jobs:
               *short*) if [ -f "$pkg/cover_9x16.png" ]; then thumb="--thumbnail $pkg/cover_9x16.png"; fi ;;
               *9x16*) if [ -f "$pkg/cover_9x16.png" ]; then thumb="--thumbnail $pkg/cover_9x16.png"; fi ;;
             esac
+            # --on-exists insert: a re-cut must be a NEW video. Updating the old one in place
+            # looked like success and left the bad file scheduled with a fresh id in
+            # the report (gz-160, 2026-12-15). The uploader retires the old cut to
+            # private with no publishAt once the new one is up.
             result=$(python3 tools/youtube_upload.py --file "$f" --metadata "$pkg/youtube.json" \
-                     --episode "$(basename "$pkg")" --privacy "$PRIVACY" ${PUBLISH_AT:+--publish-at "$PUBLISH_AT"} ${SUFFIX:+--title-suffix "$SUFFIX"} $thumb)
+                     --episode "$(basename "$pkg")" --privacy "$PRIVACY" --on-exists insert ${PUBLISH_AT:+--publish-at "$PUBLISH_AT"} ${SUFFIX:+--title-suffix "$SUFFIX"} $thumb)
             printf '%s\n' "$result"
             id=$(printf '%s\n' "$result" | sed -n -e 's/^uploaded id: //p' -e 's/^updated id: //p' | head -1)
             if [ -z "$id" ]; then echo "no id came back for $f, nothing to verify"; continue; fi

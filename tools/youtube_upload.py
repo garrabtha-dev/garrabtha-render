@@ -334,6 +334,28 @@ def update_existing(token, vid, body, publish_at):
             % (vid, e.code, e.read().decode("utf-8", "replace")[:600]))
 
 
+
+def retire_existing(token, vid, why=""):
+    """Take an older cut of this episode off the schedule, without deleting it."""
+    payload = {"id": vid, "status": {"privacyStatus": "private"}}
+    req = urllib.request.Request(
+        API + "/videos?part=status",
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Authorization": "Bearer " + token,
+                 "Content-Type": "application/json; charset=UTF-8"},
+        method="PUT",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            st = (json.load(r).get("status") or {})
+        print("retired %s: privacy=%s publishAt=%r%s"
+              % (vid, st.get("privacyStatus"), st.get("publishAt") or "", (" - " + why) if why else ""))
+        return True
+    except urllib.error.HTTPError as e:
+        print("::warning title=old cut not retired::%s could not be set private: HTTP %s %s"
+              % (vid, e.code, e.read().decode("utf-8", "replace")[:300]))
+        return False
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--file", required=True)
@@ -373,6 +395,9 @@ def main():
         return
     episode = args.episode or os.path.basename(os.path.dirname(os.path.abspath(args.metadata)))
     if args.on_exists == "insert":
+        # still look the old cut up: it is not reused, but it has to be retired
+        # after the new upload lands so a scheduled bad file cannot go out
+        old_vid, old_how = find_existing(token, episode, key, body["snippet"]["title"])
         vid, how = None, ""
     else:
         vid, how = find_existing(token, episode, key, body["snippet"]["title"])
@@ -389,6 +414,8 @@ def main():
         res = upload(token, args.file, body)
         vid = res.get("id", "")
         print("uploaded id: %s" % vid)
+        if vid and args.on_exists == "insert" and old_vid:
+            retire_existing(token, old_vid, "superseded by %s (%s)" % (vid, old_how))
     if vid:
         state = load_state()
         state["%s:%s" % (episode, key)] = {

@@ -10,7 +10,7 @@
  "unused": [],
  "facts": {
   "gap": {
-   "expr": "listing.braun.price - listing.philips.price"
+   "expr": "listing.philips.price - listing.braun.price"
   },
   "watt_braun": 1000,
   "watt_philips": 1200

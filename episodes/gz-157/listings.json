@@ -1,5 +1,5 @@
 {
- "read_at": "2026-12-14T12:05:00+02:00",
+ "read_at": "2026-12-14T18:26:00+02:00",
  "footer": "الأسعار يوم 14 ديسمبر 2026 — لحظة قراءة، وبتتغير",
  "hero": "img/philips.jpg",
  "channel": "ganyahziyada",
@@ -22,12 +22,12 @@
    "id": "braun",
    "img": "img/braun.jpg",
    "store": "Jumia",
-   "price": 9000,
+   "price": 3799,
    "was": 10000,
    "host": "jumia.com.eg",
    "name": "براون",
    "url": "https://www.jumia.com.eg/braun-multiquick-5-vario-hand-blender-mq5235-wh-1000-watts-133948941.html",
-   "note": "براون MQ5235 1000 واط، الصفحة بتقول 3 units left. السعر اتغير: كان 3,799 وقت البناء الأول وبقى 9,000 عند إعادة القراءة 2026-12-14 12:05 Cairo، والسعر القديم المطبوع 10,000."
+   "note": "Braun MQ5235 1000 واط، الصفحة بتقول 3 units left، والسعر 3,799 والسعر القديم 10,000. السعر اتحرك 3,799 ← 9,000 ← 3,799 في نفس اليوم، فالفيديو اتبنى على قراءة 18:26."
   },
   {
    "id": "philips",

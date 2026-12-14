@@ -3078,7 +3078,7 @@
     }
    },
    "package": "episodes/aw-051",
-   "status": "approved",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -3097,7 +3097,11 @@
    "source_hint": "USDA FAS Egypt wheat reports",
    "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. 2026-12-13: script written from the USDA FAS GAIN report EG2026-0013 dated 28 Sep 2026, every number carries the report's own sentence; the import is framed as covering the gap, not as missing production. 2026-12-13T17:50Z: dispatch refused with uploadLimitExceeded (the 18th upload on aw). Package is built and gated; dispatch after 2026-12-14T17:50Z.",
    "voted_at": "2026-12-07T21:36:00Z",
-   "short_title": "بنزرع قمح وبنجيب من بره الفرق"
+   "short_title": "بنزرع قمح وبنجيب من بره الفرق",
+   "published": {
+    "short": "-_Y-ee9EQCE",
+    "at": "2026-12-14T20:27:00+02:00"
+   }
   },
   {
    "id": "aw-052",

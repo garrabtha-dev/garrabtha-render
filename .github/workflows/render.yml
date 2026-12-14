@@ -403,7 +403,7 @@ jobs:
             got=""
             refused=""
             for i in $(seq 1 12); do
-              line=$(python3 tools/youtube_video.py --state "$id" || true)
+              line=$(python3 tools/youtube_video.py --state="$id" || true)
               printf '%s\n' "$line"
               case "$line" in
                 *insufficientPermissions*|*"insufficient authentication scopes"*) refused=1 ;;

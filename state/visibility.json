@@ -846,6 +846,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared by the upload step at public"
+  },
+  "FR_OqYfs0DE": {
+   "episode": "ez-119",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "hC805wtnD14": {
+   "episode": "ez-119",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
   }
  }
 }

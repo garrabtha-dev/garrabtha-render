@@ -5,7 +5,7 @@
   "16x9": "mAOs8i5FmRA",
   "short": "7IcYvrxRrvY"
  },
- "published_at": null,
+ "published_at": "2026-12-14T23:00:00Z",
  "superseded": {
   "upb9PXtS_Sk": {
    "shape": "short",
@@ -13,5 +13,32 @@
    "privacy": "private"
   }
  },
- "note": "the short was re-uploaded after the badge fit fix; upb9PXtS_Sk stays private, never deleted"
+ "note": "the short was re-uploaded after the badge fit fix; upb9PXtS_Sk stays private, never deleted",
+ "read_back": {
+  "at": "2026-12-14T23:18:00Z",
+  "videos": {
+   "mAOs8i5FmRA": {
+    "kind": "16x9",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   },
+   "7IcYvrxRrvY": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-15T01:20:45+02:00",
+  "route": "cloud browser UI as @ganyahziyada",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 on both ids, text read back on the watch pages",
+  "ids": [
+   "mAOs8i5FmRA",
+   "7IcYvrxRrvY"
+  ]
+ }
 }

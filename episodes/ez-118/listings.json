@@ -1,0 +1,46 @@
+{
+ "read_at": "2026-12-14T07:33:00+02:00",
+ "footer": "الأسعار يوم 14 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/mech.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "mech",
+  "03": "digital"
+ },
+ "line_cards": {
+  "01": "digital"
+ },
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "mech",
+   "img": "img/mech.jpg",
+   "store": "Jumia",
+   "price": 4999,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "أريون ميكانيكي",
+   "url": "https://www.jumia.com.eg/arion-microwave-oven-mechanical-control-25-l1320-w-ar-mwm-25b-black-135126051.html",
+   "note": "أريون AR-MWM-25B، 25 لتر، تحكم ميكانيكي، الصفحة بتقول In stock، والضمان Repair by Vendor."
+  },
+  {
+   "id": "digital",
+   "img": "img/digital.jpg",
+   "store": "Jumia",
+   "price": 6099,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "أريون ديجيتال",
+   "url": "https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html",
+   "note": "أريون AR-MWD-25 S، 25 لتر، تحكم ديجيتال وشواية، الصفحة بتقول In stock، والضمان Repair by Vendor."
+  }
+ ]
+}

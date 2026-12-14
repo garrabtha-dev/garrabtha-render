@@ -2576,6 +2576,20 @@
    "note": "harvested 2026-12-14 04:32 Cairo from a live Jumia search page (طباخة أرز). Philips HD3008/40 EGP 3,869, 1 unit left, NO WARRANTY; B+D RC1860-B5 EGP 2,399, 9 units left, no warranty. A second B+D listing (132031027) would not load, so the one that did was used and its own page image taken.",
    "vote": {},
    "video_id": "7RbLUXDpKtA"
+  },
+  {
+   "id": "ez-118",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "ميكروويف 25 لتر: ميكانيكي بـ4,999 ولا ديجيتال بـ6,099؟",
+   "hook": "نفس الشركة ونفس 25 لتر: ميكانيكي بـ4,999 وديجيتال بشواية بـ6,099، والضمان في الاتنين تصليح عند البايع.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "ready_to_upload",
+   "check_urls": "https://www.jumia.com.eg/arion-microwave-oven-mechanical-control-25-l1320-w-ar-mwm-25b-black-135126051.html|https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html",
+   "note": "harvested 2026-12-14 07:33 Cairo from a live Jumia search page (ميكروويف). Pages re-read the same minute: AR-MWM-25B EGP 4,999 In stock; AR-MWD-25 S EGP 6,099 In stock; both Warranty Type: Repair by Vendor. The harvest had 4,499 and 5,499, so the page won both times.",
+   "vote": {}
   }
  ]
 }

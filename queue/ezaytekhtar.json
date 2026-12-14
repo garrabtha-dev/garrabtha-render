@@ -2561,6 +2561,20 @@
    "note": "harvested 2026-12-13 22:31 Cairo from a live Jumia search page (مكواة). Grouhy GFL2306iR3.0C EGP 999, Few units left, Warranty: 1 Year; Panasonic NI-M250T EGP 1,349, 4 units left, Warranty: no warranty. A third candidate (JAMAKY 899) was dropped because its page said not deliverable and out of stock.",
    "vote": {},
    "video_id": "wm_3D03aCvE"
+  },
+  {
+   "id": "ez-117",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "طباختين أرز بنفس السعة: 2,399 ولا 3,869؟",
+   "hook": "فيليبس 1.8 لتر بـ3,869 وبلاك أند ديكر 1.8 لتر بـ2,399: نفس السعة، والفرق 1,470، وصفحة الاتنين كاتبة بدون ضمان.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "ready_to_upload",
+   "check_urls": "https://www.jumia.com.eg/philips-rice-cooker-1000-series-1.8l-capacity-3d-heating-system-cooksteamkeep-warm-model-hd300840-134042001.html|https://www.jumia.com.eg/blackdecker-1.8-liter-rice-cooker-white-rc1860-b5-132048242.html",
+   "note": "harvested 2026-12-14 04:32 Cairo from a live Jumia search page (طباخة أرز). Philips HD3008/40 EGP 3,869, 1 unit left, NO WARRANTY; B+D RC1860-B5 EGP 2,399, 9 units left, no warranty. A second B+D listing (132031027) would not load, so the one that did was used and its own page image taken.",
+   "vote": {}
   }
  ]
 }

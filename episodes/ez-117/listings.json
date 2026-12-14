@@ -1,0 +1,46 @@
+{
+ "read_at": "2026-12-14T04:33:00+02:00",
+ "footer": "الأسعار يوم 14 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/philips.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "philips",
+  "03": "bd"
+ },
+ "line_cards": {
+  "01": "bd"
+ },
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "philips",
+   "img": "img/philips.jpg",
+   "store": "Jumia",
+   "price": 3869,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "فيليبس",
+   "url": "https://www.jumia.com.eg/philips-rice-cooker-1000-series-1.8l-capacity-3d-heating-system-cooksteamkeep-warm-model-hd300840-134042001.html",
+   "note": "فيليبس 1000 سيريز HD3008/40، 1.8 لتر، الصفحة بتقول 1 units left، والضمان مكتوب NO WARRANTY. السعر القديم 6,000 سيبته بره الكارت."
+  },
+  {
+   "id": "bd",
+   "img": "img/bd.jpg",
+   "store": "Jumia",
+   "price": 2399,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "بلاك أند ديكر",
+   "url": "https://www.jumia.com.eg/blackdecker-1.8-liter-rice-cooker-white-rc1860-b5-132048242.html",
+   "note": "بلاك أند ديكر RC1860-B5، 1.8 لتر 700 واط، الصفحة بتقول 9 units left، والضمان مكتوب no warranty."
+  }
+ ]
+}

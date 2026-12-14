@@ -1,0 +1,27 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "cap": 20000,
+  "pd_w": 20,
+  "anker_w": 200,
+  "gap": {
+   "expr": "listing.anker.price - listing.philips.price"
+  }
+ },
+ "lines": {
+  "00": "باور بانكين بنفس السعة {fact.cap} مللي أمبير، والفرق في السعر بينهم {fact.gap} جنيه.",
+  "01": "فيليبس الصفحة كاتبة {fact.cap} مللي أمبير، ومنفذ USB-C بقدرة {fact.pd_w} واط.",
+  "02": "سعره على جوميا {listing.philips.price} جنيه، وكان {listing.philips.was}.",
+  "03": "أنكر برايم نفس السعة، وبقدرة {fact.anker_w} واط، وسعره {listing.anker.price} جنيه وكان {listing.anker.was}.",
+  "04": "الفرق بين الاتنين {fact.gap} جنيه، وده حسابي أنا من السعرين اللي على الصفحتين.",
+  "05": "الأسعار دي وقت بناء الفيديو، والقدرة العالية مش شرط تكون محتاجها لو بتشحن موبايل بس."
+ }
+}

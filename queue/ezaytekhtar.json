@@ -2666,14 +2666,14 @@
   },
   {
    "id": "ez-121",
-   "day": null,
+   "day": "2026-12-15",
    "channel": "ezaytekhtar",
    "title": "باور بانك 20,000 مللي أمبير: فيليبس بـ999 ولا أنكر بـ7,377؟",
    "hook": "نفس السعة، والفرق 6,378 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-121",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/philips-dlp7721c-20000mah-power-bank-with-20w-pd-qc3.0-usb-a-type-c-ports-compatible-with-iphone-1615-series-galaxy-s25s24s23-ultra-airpods-type-c-cable-included-black-134984958.html|https://www.jumia.com.eg/anker-prime-power-bank-20000mah-portable-charger-with-200w-output-smart-digital-display-2-usb-c-and-1-usb-a-port-compatible-with-macbook-proair-iphone-1716-series-samsung-huaiwei-dell-134491314.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {

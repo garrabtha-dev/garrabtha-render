@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-15T01:41:00+02:00",
+ "footer": "الأسعار يوم 15 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/anker.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "philips",
+  "03": "anker"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "philips",
+   "img": "img/philips.jpg",
+   "store": "Jumia",
+   "price": 999,
+   "was": 2000,
+   "host": "jumia.com.eg",
+   "name": "فيليبس DLP7721C — 20000 مللي أمبير",
+   "url": "https://www.jumia.com.eg/philips-dlp7721c-20000mah-power-bank-with-20w-pd-qc3.0-usb-a-type-c-ports-compatible-with-iphone-1615-series-galaxy-s25s24s23-ultra-airpods-type-c-cable-included-black-134984958.html",
+   "note": "الصفحة كاتبة 20000 مللي أمبير ومنفذ USB-C PD بقدرة 20 واط وQuick Charge على USB-A، وفيه Add to cart."
+  },
+  {
+   "id": "anker",
+   "img": "img/anker.jpg",
+   "store": "Jumia",
+   "price": 7377,
+   "was": 8143,
+   "host": "jumia.com.eg",
+   "name": "أنكر Prime — 20000 مللي أمبير، 200 واط",
+   "url": "https://www.jumia.com.eg/anker-prime-power-bank-20000mah-portable-charger-with-200w-output-smart-digital-display-2-usb-c-and-1-usb-a-port-compatible-with-macbook-proair-iphone-1716-series-samsung-huaiwei-dell-134491314.html",
+   "note": "الصفحة كاتبة Battery Capacity 20000 Milliamp Hours وشاشة ديجيتال ومنفذين USB-C ومنفذ USB-A، وفيه Add to cart."
+  }
+ ]
+}

@@ -332,5 +332,35 @@
   "file": "ez-057_short.mp4",
   "title": "باور بانك 10,000: 588 ولا 895؟",
   "video_id": "bcL3TQ2yzFk"
+ },
+ "gz-157:16x9": {
+  "file": "gz-157_16x9.mp4",
+  "title": "هاند بلندر: براون 3,799 ولا فيليبس 5,799؟",
+  "video_id": "FICQ7ecE7uc"
+ },
+ "gz-157:short": {
+  "file": "gz-157_short.mp4",
+  "title": "هاند بلندر: الفرق 2,000 جنيه",
+  "video_id": "x5pSfDj6MSs"
+ },
+ "gz-123:16x9": {
+  "file": "gz-123_16x9.mp4",
+  "title": "مروحة 18 بوصة: 899 ولا 1,069؟ الفرق في الضمان",
+  "video_id": "MZXtR2ro6N0"
+ },
+ "gz-123:short": {
+  "file": "gz-123_short.mp4",
+  "title": "نفس المقاس: 899 ولا 1,069؟",
+  "video_id": "H3ixcr8gsKo"
+ },
+ "gz-158:16x9": {
+  "file": "gz-158_16x9.mp4",
+  "title": "كينوود 2,099 ولا 3,479؟ الفرق مش في الضمان",
+  "video_id": "QyqRNMfQQdE"
+ },
+ "gz-158:short": {
+  "file": "gz-158_short.mp4",
+  "title": "بلندرين من كينوود: 2,099 ولا 3,479؟",
+  "video_id": "EjEbpMDYbOc"
  }
 }

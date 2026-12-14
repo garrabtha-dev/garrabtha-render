@@ -2508,7 +2508,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-123",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/skyline-sf18-n-jet-stand-fan-18-jet-black-133749621.html|https://www.jumia.com.eg/hoho-18-inch-standing-fan-with-5-plastic-blades-3-speed-settings-automatic-timer-and-long-power-cable-model-hs1807-134638798.html",
    "note": "read live 2026-12-13 21:03 Cairo: Skyline SF18-N JET 18\" EGP 929, \"Few units left\"; Hoho HS1807 18\" 5 plastic blades EGP 1,069, \"Few units left\". Both pages loaded and showed the named model. Prices must be re-read at build. Chosen as the non-blender topic so gz does not run two blender episodes back to back. Built and gated 2026-12-14 00:02 Cairo as episodes/gz-123: every gate green, cards inspected, affiliate link in all three descriptions. Prices re-read at build: 929 and 1,069.",
    "vote": {
@@ -2516,6 +2516,12 @@
     "gemini": null,
     "meta": null,
     "grok": "missing"
+   },
+   "published": {
+    "at": "2026-12-14T18:52:00+02:00",
+    "long": "MZXtR2ro6N0",
+    "short": "H3ixcr8gsKo",
+    "note": "read back public, publishAt null, processed, commentCount 1 on both (first comment posted through the browser UI route)."
    }
   },
   {
@@ -3366,7 +3372,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-157",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/braun-multiquick-5-vario-hand-blender-mq5235-wh-1000-watts-133948941.html|https://www.jumia.com.eg/philips-hand-blender-promix-technology-1200w-700ml-series-5000-blacksilver-model-hr268400-134033335.html",
    "note": "Written 2026-12-13 18:08 Cairo from page 2 of the live blenders category, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Braun MQ5235 EGP 3,799 (was 10,000), 3 units left; Philips ProMix HR2684 EGP 5,799 (was 8,000), 2 units left; both Add to cart. Build complete 2026-12-13 18:10 Cairo, dispatch refused by YouTube with uploadLimitExceeded at 16:12Z. Package stays ready; gz stops uploading for 24h from 2026-12-13T16:12Z. PRICES RE-READ 2026-12-14 12:05 Cairo before dispatch: Braun moved from 3,799 to 9,000 (3 units left), Philips still 5,799. The package, cover, badge and titles were rebuilt on the new numbers and every gate re-run; the gap is now 3,201 جنيه.",
    "vote": {
@@ -3375,7 +3381,13 @@
     "meta": null,
     "grok": "missing"
    },
-   "voted_at": null
+   "voted_at": null,
+   "published": {
+    "at": "2026-12-14T18:52:00+02:00",
+    "long": "FICQ7ecE7uc",
+    "short": "x5pSfDj6MSs",
+    "note": "read back public, publishAt null, processed, commentCount 1 on both (first comment posted through the browser UI route)."
+   }
   },
   {
    "id": "gz-158",
@@ -3386,7 +3398,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-158",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/kenwood-personal-blender-smoothie-blendersmoothie-maker-with-two-tritan-smoothie2go-bottle-and-lid-ice-crush-function-bottle-570ml-400ml-350-w-blm05.a0bk-black-350-w-blm05.a0bk-black-135116980.html|https://www.jumia.com.eg/kenwood-kenwood-personal-blender-600w-smoothie-blendersmoothie-maker-600w-with-2-x-700ml-600ml-tritan-smoothie2go-bottle-and-lid-ice-crush-function-bsp70.560si-blacksilver-135182825.html",
    "note": "Written 2026-12-13 18:08 Cairo from page 2 of the live blenders category, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Kenwood BLM05 350W EGP 2,099 (the page prints a 15,000 list price), 2 units left; Kenwood BSP70.560 600W EGP 3,479 (also a 15,000 list price), 1 unit left; both Add to cart. Build should carry no 'was' on these two: the printed list price is store noise, not a real old price. Built and gated 2026-12-14 01:32 Cairo as episodes/gz-158: every gate green, cards inspected, affiliate link in all three descriptions, Short given its own title. Prices re-read at build: 2,099 and 3,479, both \"2 units left\", both listings say no warranty.",
    "vote": {
@@ -3395,7 +3407,13 @@
     "meta": null,
     "grok": "missing"
    },
-   "voted_at": null
+   "voted_at": null,
+   "published": {
+    "at": "2026-12-14T18:52:00+02:00",
+    "long": "QyqRNMfQQdE",
+    "short": "EjEbpMDYbOc",
+    "note": "read back public, publishAt null, processed, commentCount 1 on both (first comment posted through the browser UI route)."
+   }
   },
   {
    "id": "gz-159",

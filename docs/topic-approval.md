@@ -45,3 +45,17 @@ we read live and when, so the approval can be traced without the vote.
 Two topics in one batch never share a product, and never two episodes of the same
 product class back to back on one channel. That is Marwan's rule about identical
 output, and it outranks a bigger approved count.
+
+## Two pairs killed by their own re-read (2026-12-14, 02:00-03:00 Cairo)
+
+- **gz-035** (Kenwood ZJM01.AOBK, two Jumia listings): written on a 49 جنيه gap, read live at 21:02 as
+  **1,689** and **1,695**. Six جنيه apart is not a video. Rejected.
+- **A candidate ATA vs Prifix vacuum pair** (both 2200W, 2,850 and 4,100) looked like a clean
+  same-wattage comparison until the pages were read: Prifix is a **20 litre dust-tank** canister and the
+  ATA page lists **1 kg** item weight with no tank at all. Different machines, so the wattage match was
+  a coincidence and the pair never became a topic.
+- **gz-159** (BLACK+DECKER hand blender vs GOTECH jug blender): 600W on both, but a hand blender and a
+  jug blender are different classes. Rejected for the same reason.
+
+The rule this leaves behind: a matching number is not a matching product. Read the page for what the
+thing *is* before writing a topic, not just for its wattage and its price.

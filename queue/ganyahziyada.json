@@ -3406,9 +3406,9 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/blackdecker-3-in-1-electric-hand-blender-with-chopper-600w-220-240v-stainless-steelblack-sshb625-135116404.html|https://www.jumia.com.eg/gotech-high-power-blender-600w-motor-1600ml-plastic-jar-2-speeds-with-pulse-stainless-steel-4-blade-system-ice-crusher-smoothie-maker-includes-plastic-grinder-low-noise-perfect-for-kitchen-134534894.html",
-   "note": "Written 2026-12-13 18:08 Cairo from page 2 of the live blenders category, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. BLACK+DECKER SSHB625 EGP 3,099 (prints a 15,000 list price), 2 units left; GOTECH 600W EGP 949 (no list price), 7 units left; both Add to cart.",
+   "note": "Written 2026-12-13 18:08 Cairo from page 2 of the live blenders category, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. BLACK+DECKER SSHB625 EGP 3,099 (prints a 15,000 list price), 2 units left; GOTECH 600W EGP 949 (no list price), 7 units left; both Add to cart. REJECTED 2026-12-14 03:02 Cairo: the pair is a hand blender (BLACK+DECKER SSHB625, 600W, EGP 3,099, 1 unit left, NO warranty) against a jug blender (GOTECH 600W 1600ml, EGP 949, 7 units left, No Warranty). Different product classes, so a price gap between them is not the same-thing-two-prices story this channel tells. Numbers recorded here so nobody re-reads them.",
    "vote": {
     "chatgpt": null,
     "gemini": null,

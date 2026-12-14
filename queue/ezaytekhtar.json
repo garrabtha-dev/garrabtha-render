@@ -2586,10 +2586,11 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/arion-microwave-oven-mechanical-control-25-l1320-w-ar-mwm-25b-black-135126051.html|https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html",
    "note": "harvested 2026-12-14 07:33 Cairo from a live Jumia search page (ميكروويف). Pages re-read the same minute: AR-MWM-25B EGP 4,999 In stock; AR-MWD-25 S EGP 6,099 In stock; both Warranty Type: Repair by Vendor. The harvest had 4,499 and 5,499, so the page won both times.",
-   "vote": {}
+   "vote": {},
+   "video_id": "BYvtmaR0s_c"
   }
  ]
 }

@@ -131,6 +131,7 @@ def compose(card_path, text, out_path, font_path=FONT_DEFAULT, position="bottom"
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path)
+    assert_card_inside(out_path, BG)
     return out_path
 
 
@@ -565,6 +566,61 @@ def compose_vertical(card_path, out_path, size=(1080, 1920), margin_pct=5.0,
     return out_path
 
 
+def _text_width(d, text, font, direction=None):
+    try:
+        return d.textlength(text, font=font, direction=direction)
+    except Exception:
+        return d.textlength(text, font=font)
+
+
+def fit_font(d, text, font_path, size_px, max_width, min_px=14, direction=None):
+    """A font size that makes text fit max_width, shrinking before it can overflow.
+
+    The badge is right-aligned at the frame edge, so a long string used to run off
+    the left edge of the 9x16 cut (gz-160, 2026-12-15: "نفس السعة بفرق كبير" was
+    clipped to "نفس السعة بفرق ك" on the Short). A shorter string would only move
+    the failure to the next long one, so the text measures itself instead.
+    """
+    size = int(size_px)
+    floor = max(8, int(min_px))
+    while size > floor:
+        f = ImageFont.truetype(str(font_path), size)
+        if _text_width(d, text, f, direction) <= max_width:
+            return f
+        size -= max(1, size // 40)
+    return ImageFont.truetype(str(font_path), floor)
+
+
+def assert_card_inside(path, bg, accent_rows=0, margin=2, tol=40):
+    """Fail when anything is drawn off the frame edge.
+
+    A card that runs off the edge is a card that ships a clipped word to every
+    platform it goes to, and no text check can see it. This reads the finished
+    pixels: the outer `margin` columns and rows (below any full-width accent bar)
+    must be the background colour.
+    """
+    im = Image.open(path).convert("RGB")
+    W, H = im.size
+    px = im.load()
+    bad = []
+    for x in list(range(margin)) + list(range(W - margin, W)):
+        for y in range(accent_rows, H):
+            r, g, b = px[x, y][:3]
+            if abs(r - bg[0]) > tol or abs(g - bg[1]) > tol or abs(b - bg[2]) > tol:
+                bad.append((x, y))
+                break
+    for y in list(range(accent_rows, accent_rows + margin)) + list(range(H - margin, H)):
+        for x in range(W):
+            r, g, b = px[x, y][:3]
+            if abs(r - bg[0]) > tol or abs(g - bg[1]) > tol or abs(b - bg[2]) > tol:
+                bad.append((x, y))
+                break
+    if bad:
+        raise RuntimeError("%s: %d element(s) touch the frame edge, first at %s - a card "
+                           "must fit inside its frame" % (path, len(bad), bad[0]))
+    return True
+
+
 def compose_listing(img_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
                     store=None, price=None, was=None, host=None, footer=None,
                     name=None, suffix="EGP", badge=None):
@@ -685,6 +741,10 @@ def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
         return ImageFont.truetype(str(font_path), max(floor, int(W * frac * mult)))
 
     f_badge = font(0.030 if landscape else 0.050, 20)
+    # the badge is right-aligned at the frame edge: measure it and shrink
+    # before it can run off the left edge of the 9x16 cut
+    f_badge = fit_font(d, shape(str(badge)), font_path, f_badge.size, W - 2 * pad,
+                       min_px=max(14, int(W * 0.020)), direction=DIR.get("direction"))
     f_label = font(0.018 if landscape else 0.029, 15)
     f_head = font(0.044 if landscape else 0.066, 30, 1.0 if has_img else 1.40)
     f_bul = font(0.027 if landscape else 0.040, 20, 1.0 if has_img else 1.26)
@@ -725,6 +785,14 @@ def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
                         radius=int((lh + 2 * cpy) * 0.30), fill=GREEN)
     d.text((pad + cpx - lb[0], pad + cpy - lb[1]), lab, font=f_label, fill=(4, 33, 15), **DIR)
 
+    # the badge is right-aligned at the same edge as the headline, and it must
+    # never run into the honesty chip on the left: a long badge drawn green over
+    # the green chip reads as a clipped word (gz-160, 2026-12-15). Fit it into the
+    # room the chip leaves before drawing it.
+    pill_right = pad + lw + 2 * cpx + int(W * 0.020)
+    f_badge = fit_font(d, shape(str(badge)), font_path, f_badge.size,
+                       max(int(W * 0.06), W - pad - pill_right),
+                       min_px=max(14, int(W * 0.018)), direction=DIR.get("direction"))
     # the badge is right-aligned at the same edge as the headline; when their
     # columns overlap, the headline starts under the badge's ink, never on it
     bb = d.textbbox((0, 0), shape(str(badge)), font=f_badge, anchor="rt", **DIR)
@@ -795,6 +863,7 @@ def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path)
+    assert_card_inside(out_path, BG)
     return out_path
 
 

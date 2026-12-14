@@ -19,6 +19,21 @@
   "title": "راكوتيس: المدينة اللي الإسكندرية اتبنت فوقها",
   "video_id": "w3rQQKM8yL0"
  },
+ "aw-024:short": {
+  "at": "2026-12-13T17:44:44Z",
+  "episode": "aw-024",
+  "title": "الطريق مش بيتحرك، الرمل هو اللي بيزحف",
+  "variant": "short",
+  "video_id": "UQfeqDmeZ0g"
+ },
+ "aw-024:superseded": {
+  "at": "2026-12-13T17:43:00Z",
+  "episode": "aw-024",
+  "note": "uploaded 2026-12-13T17:38:40Z with the pre-fix card layout, set private; the fixed cut is a new upload",
+  "title": "الطريق مش بيتحرك، الرمل هو اللي بيزحف",
+  "variant": "short",
+  "video_id": "6UFn6XJDv1s"
+ },
  "aw-029:16x9": {
   "file": "aw-029_16x9.mp4",
   "title": "ليه الرمل بيصفر في الصحرا وبيبيض في الشط؟",
@@ -34,10 +49,52 @@
   "title": "أسوان كان اسمها سييني",
   "video_id": "uMGohAveepc"
  },
+ "aw-033:superseded": {
+  "at": "2026-12-14T13:06:00Z",
+  "episode": "aw-033",
+  "note": "uploaded 2026-12-13 with the broken card (literal {fact.*} placeholders on screen), set private 2026-12-14; the corrected cut is a new upload",
+  "title": "إيه اللي بيعمل الرطوبة العالية في إسكندرية؟",
+  "variant": "16x9",
+  "video_id": "tLqmioajrqg"
+ },
+ "aw-042:16x9:superseded": {
+  "at": "2026-12-14T13:06:00Z",
+  "episode": "aw-042",
+  "note": "uploaded 2026-12-09 with the broken card, set private 2026-12-14; the corrected cut is a new upload",
+  "title": "ليه دلتا النيل شكلها مثلث؟",
+  "variant": "16x9",
+  "video_id": "4nevQ19RTog"
+ },
+ "aw-042:short": {
+  "file": "aw-042_short.mp4",
+  "title": "ليه دلتا النيل شكلها مثلث؟",
+  "video_id": "kbkzQOMtUUU"
+ },
+ "aw-042:short:superseded": {
+  "at": "2026-12-14T13:06:00Z",
+  "episode": "aw-042",
+  "note": "uploaded 2026-12-09 with the broken card, set private 2026-12-14; the corrected cut is a new upload",
+  "title": "ليه دلتا النيل شكلها مثلث؟",
+  "variant": "short",
+  "video_id": "E6nzpssxre0"
+ },
  "aw-045:short": {
   "file": "aw-045_short.mp4",
   "title": "الكسوف مش كل شهر: السبب في ميل المدار",
   "video_id": "D8boD07Xh2I"
+ },
+ "aw-051:short": {
+  "file": "aw-051_short.mp4",
+  "title": "مصر بتزرع القمح وبتستورد قمح كمان",
+  "video_id": "-_Y-ee9EQCE"
+ },
+ "aw-052:superseded": {
+  "at": "2026-12-14T13:06:00Z",
+  "episode": "aw-052",
+  "note": "uploaded 2026-12-13 with the broken card, set private 2026-12-14; the corrected cut is a new upload",
+  "title": "الفيضان مبقاش يوصل الأرض بنفس الشكل",
+  "variant": "16x9",
+  "video_id": "gqCsjlwvBFU"
  },
  "aw-053:short": {
   "file": "aw-053_short.mp4",
@@ -104,6 +161,26 @@
   "title": "R50i ولا R50i NC: تدفع 444 زيادة ليه؟",
   "video_id": "3NrhoyNP4Gk"
  },
+ "ez-056:16x9": {
+  "file": "ez-056_16x9.mp4",
+  "title": "شاشة 24 بوصة: فيوسونيك بـ4,333 ولا بينكيو بـ4,888؟",
+  "video_id": "KdArimxo8lA"
+ },
+ "ez-056:short": {
+  "file": "ez-056_short.mp4",
+  "title": "شاشة 24 بوصة: 4,333 ولا 4,888؟",
+  "video_id": "JtXtXC2EDPY"
+ },
+ "ez-057:16x9": {
+  "file": "ez-057_16x9.mp4",
+  "title": "باور بانك 10,000 مللي أمبير: إيرلدوم بـ588 ولا ستارت بـ895؟",
+  "video_id": "AaBwZr5moDQ"
+ },
+ "ez-057:short": {
+  "file": "ez-057_short.mp4",
+  "title": "باور بانك 10,000: 588 ولا 895؟",
+  "video_id": "bcL3TQ2yzFk"
+ },
  "ez-095:short": {
   "file": "ez-095_short.mp4",
   "title": "R50i ولا Honor X7 Lite: الفرق 544 جنيه في السعر",
@@ -119,97 +196,12 @@
   "title": "شاشتين 24 بوصة: تدفع 1,069 زيادة ليه؟",
   "video_id": "Eo36uGiJaok"
  },
- "gz-002:16x9": {
-  "file": "gz-002_16x9.mp4",
-  "title": "نفس باور بانك أنكر 20,000 مللي أمبير 30 واط: 2,379 في 2B و2,389 على جوميا",
-  "video_id": "lV1kt_Lgme4"
- },
- "gz-002:short": {
-  "file": "gz-002_short.mp4",
-  "title": "نفس الباور بانك: 2,379 ولا 2,389؟",
-  "video_id": "fscLBaTDQFQ"
- },
- "gz-009:16x9": {
-  "file": "gz-009_16x9.mp4",
-  "title": "نفس سماعة أنكر R50i: 1,255 على جوميا و1,124 على نون",
-  "video_id": "08u-HhdJmHA"
- },
- "gz-009:short": {
-  "file": "gz-009_short.mp4",
-  "title": "R50i: فرق 131 جنيه بين متجرين",
-  "video_id": "hMtLAtyYN_c"
- },
- "gz-011:short": {
-  "file": "gz-011_short.mp4",
-  "title": "غسالتين 7 كيلو: الفرق 5,745 جنيه في السعر",
-  "video_id": "y6amFaOyEh4"
- },
- "gz-014:short": {
-  "file": "gz-014_short.mp4",
-  "title": "مكنسة برميل: بوش ولا باناسونيك؟ الفرق مش في الواط",
-  "video_id": "TZbmfCs_-b4"
- },
- "gz-020:16x9": {
-  "file": "gz-020_16x9.mp4",
-  "title": "نفس مكواة تيفال FV2831E2: 1,699 في 2B و1,759 على جوميا",
-  "video_id": "y63YOdDxg-w"
- },
- "gz-020:short": {
-  "file": "gz-020_short.mp4",
-  "title": "نفس مكواة تيفال: 1,699 ولا 1,779؟",
-  "video_id": "TDe4y_AEaYY"
- },
- "gz-024:16x9": {
-  "file": "gz-024_16x9.mp4",
-  "title": "نفس غلاية فيليبس HD9318/20: 2,459 على جوميا و1,899 على نون",
-  "video_id": "vgj-7TF-ftw"
- },
- "gz-024:short": {
-  "file": "gz-024_short.mp4",
-  "title": "نفس الغلاية: 2,459 ولا 1,899؟",
-  "video_id": "x5GE8vJtCWU"
- },
- "gz-037:16x9": {
-  "file": "gz-037_16x9.mp4",
-  "title": "قلاية 9 لتر بـ5,649 ولا 9.5 لتر بـ13,999؟",
-  "video_id": "Ka1i1J1IVEo"
- },
- "gz-037:short": {
-  "file": "gz-037_short.mp4",
-  "title": "نص لتر بـ8,350 جنيه فرق؟",
-  "video_id": "ig6js486OJI"
- },
- "sk1:9x16": {
-  "file": "sk1_9x16.mp4",
-  "title": "أول كلمة نزلت من القرآن",
-  "video_id": "pUmMtv9ipX0"
- },
- "aw-024:superseded": {
-  "video_id": "6UFn6XJDv1s",
-  "episode": "aw-024",
-  "variant": "short",
-  "title": "الطريق مش بيتحرك، الرمل هو اللي بيزحف",
-  "note": "uploaded 2026-12-13T17:38:40Z with the pre-fix card layout, set private; the fixed cut is a new upload",
-  "at": "2026-12-13T17:43:00Z"
- },
- "aw-024:short": {
-  "video_id": "UQfeqDmeZ0g",
-  "episode": "aw-024",
-  "variant": "short",
-  "title": "الطريق مش بيتحرك، الرمل هو اللي بيزحف",
-  "at": "2026-12-13T17:44:44Z"
- },
  "ez-113:short": {
-  "video_id": "3HghGe4tYrs",
+  "at": "2026-12-13T17:55:16Z",
   "episode": "ez-113",
-  "variant": "short",
   "title": "لوجيتك أغلى 99 جنيه من زرتك",
-  "at": "2026-12-13T17:55:16Z"
- },
- "sk2:9x16": {
-  "file": "sk2_9x16.mp4",
-  "title": "الصبر مش استسلام: الآية بتقول استعينوا",
-  "video_id": "WUTZJOnUDMU"
+  "variant": "short",
+  "video_id": "3HghGe4tYrs"
  },
  "ez-114:16x9": {
   "file": "ez-114_16x9.mp4",
@@ -281,67 +273,65 @@
   "title": "قلاية 6 لتر: 3,888 ولا 10,000؟",
   "video_id": "3maURg4AUjs"
  },
- "aw-033:superseded": {
-  "video_id": "tLqmioajrqg",
-  "episode": "aw-033",
-  "variant": "16x9",
-  "title": "إيه اللي بيعمل الرطوبة العالية في إسكندرية؟",
-  "note": "uploaded 2026-12-13 with the broken card (literal {fact.*} placeholders on screen), set private 2026-12-14; the corrected cut is a new upload",
-  "at": "2026-12-14T13:06:00Z"
+ "gz-002:16x9": {
+  "file": "gz-002_16x9.mp4",
+  "title": "نفس باور بانك أنكر 20,000 مللي أمبير 30 واط: 2,379 في 2B و2,389 على جوميا",
+  "video_id": "lV1kt_Lgme4"
  },
- "aw-052:superseded": {
-  "video_id": "gqCsjlwvBFU",
-  "episode": "aw-052",
-  "variant": "16x9",
-  "title": "الفيضان مبقاش يوصل الأرض بنفس الشكل",
-  "note": "uploaded 2026-12-13 with the broken card, set private 2026-12-14; the corrected cut is a new upload",
-  "at": "2026-12-14T13:06:00Z"
+ "gz-002:short": {
+  "file": "gz-002_short.mp4",
+  "title": "نفس الباور بانك: 2,379 ولا 2,389؟",
+  "video_id": "fscLBaTDQFQ"
  },
- "aw-042:16x9:superseded": {
-  "video_id": "4nevQ19RTog",
-  "episode": "aw-042",
-  "variant": "16x9",
-  "title": "ليه دلتا النيل شكلها مثلث؟",
-  "note": "uploaded 2026-12-09 with the broken card, set private 2026-12-14; the corrected cut is a new upload",
-  "at": "2026-12-14T13:06:00Z"
+ "gz-009:16x9": {
+  "file": "gz-009_16x9.mp4",
+  "title": "نفس سماعة أنكر R50i: 1,255 على جوميا و1,124 على نون",
+  "video_id": "08u-HhdJmHA"
  },
- "aw-042:short:superseded": {
-  "video_id": "E6nzpssxre0",
-  "episode": "aw-042",
-  "variant": "short",
-  "title": "ليه دلتا النيل شكلها مثلث؟",
-  "note": "uploaded 2026-12-09 with the broken card, set private 2026-12-14; the corrected cut is a new upload",
-  "at": "2026-12-14T13:06:00Z"
+ "gz-009:short": {
+  "file": "gz-009_short.mp4",
+  "title": "R50i: فرق 131 جنيه بين متجرين",
+  "video_id": "hMtLAtyYN_c"
  },
- "ez-056:16x9": {
-  "file": "ez-056_16x9.mp4",
-  "title": "شاشة 24 بوصة: فيوسونيك بـ4,333 ولا بينكيو بـ4,888؟",
-  "video_id": "KdArimxo8lA"
+ "gz-011:short": {
+  "file": "gz-011_short.mp4",
+  "title": "غسالتين 7 كيلو: الفرق 5,745 جنيه في السعر",
+  "video_id": "y6amFaOyEh4"
  },
- "ez-056:short": {
-  "file": "ez-056_short.mp4",
-  "title": "شاشة 24 بوصة: 4,333 ولا 4,888؟",
-  "video_id": "JtXtXC2EDPY"
+ "gz-014:short": {
+  "file": "gz-014_short.mp4",
+  "title": "مكنسة برميل: بوش ولا باناسونيك؟ الفرق مش في الواط",
+  "video_id": "TZbmfCs_-b4"
  },
- "ez-057:16x9": {
-  "file": "ez-057_16x9.mp4",
-  "title": "باور بانك 10,000 مللي أمبير: إيرلدوم بـ588 ولا ستارت بـ895؟",
-  "video_id": "AaBwZr5moDQ"
+ "gz-020:16x9": {
+  "file": "gz-020_16x9.mp4",
+  "title": "نفس مكواة تيفال FV2831E2: 1,699 في 2B و1,759 على جوميا",
+  "video_id": "y63YOdDxg-w"
  },
- "ez-057:short": {
-  "file": "ez-057_short.mp4",
-  "title": "باور بانك 10,000: 588 ولا 895؟",
-  "video_id": "bcL3TQ2yzFk"
+ "gz-020:short": {
+  "file": "gz-020_short.mp4",
+  "title": "نفس مكواة تيفال: 1,699 ولا 1,779؟",
+  "video_id": "TDe4y_AEaYY"
  },
- "gz-157:16x9": {
-  "file": "gz-157_16x9.mp4",
-  "title": "هاند بلندر: براون 3,799 ولا فيليبس 5,799؟",
-  "video_id": "FICQ7ecE7uc"
+ "gz-024:16x9": {
+  "file": "gz-024_16x9.mp4",
+  "title": "نفس غلاية فيليبس HD9318/20: 2,459 على جوميا و1,899 على نون",
+  "video_id": "vgj-7TF-ftw"
  },
- "gz-157:short": {
-  "file": "gz-157_short.mp4",
-  "title": "هاند بلندر: الفرق 2,000 جنيه",
-  "video_id": "x5pSfDj6MSs"
+ "gz-024:short": {
+  "file": "gz-024_short.mp4",
+  "title": "نفس الغلاية: 2,459 ولا 1,899؟",
+  "video_id": "x5GE8vJtCWU"
+ },
+ "gz-037:16x9": {
+  "file": "gz-037_16x9.mp4",
+  "title": "قلاية 9 لتر بـ5,649 ولا 9.5 لتر بـ13,999؟",
+  "video_id": "Ka1i1J1IVEo"
+ },
+ "gz-037:short": {
+  "file": "gz-037_short.mp4",
+  "title": "نص لتر بـ8,350 جنيه فرق؟",
+  "video_id": "ig6js486OJI"
  },
  "gz-123:16x9": {
   "file": "gz-123_16x9.mp4",
@@ -353,6 +343,16 @@
   "title": "نفس المقاس: 899 ولا 1,069؟",
   "video_id": "H3ixcr8gsKo"
  },
+ "gz-157:16x9": {
+  "file": "gz-157_16x9.mp4",
+  "title": "هاند بلندر: براون 3,799 ولا فيليبس 5,799؟",
+  "video_id": "FICQ7ecE7uc"
+ },
+ "gz-157:short": {
+  "file": "gz-157_short.mp4",
+  "title": "هاند بلندر: الفرق 2,000 جنيه",
+  "video_id": "x5pSfDj6MSs"
+ },
  "gz-158:16x9": {
   "file": "gz-158_16x9.mp4",
   "title": "كينوود 2,099 ولا 3,479؟ الفرق مش في الضمان",
@@ -363,14 +363,24 @@
   "title": "بلندرين من كينوود: 2,099 ولا 3,479؟",
   "video_id": "EjEbpMDYbOc"
  },
- "aw-051:short": {
-  "file": "aw-051_short.mp4",
-  "title": "مصر بتزرع القمح وبتستورد قمح كمان",
-  "video_id": "-_Y-ee9EQCE"
+ "gz-160:16x9": {
+  "file": "gz-160_16x9.mp4",
+  "title": "ميكروويف 30 لتر: أريون بـ5,899 ولا إل جي بـ10,990؟",
+  "video_id": "mAOs8i5FmRA"
  },
- "aw-042:short": {
-  "file": "aw-042_short.mp4",
-  "title": "ليه دلتا النيل شكلها مثلث؟",
-  "video_id": "kbkzQOMtUUU"
+ "gz-160:short": {
+  "file": "gz-160_short.mp4",
+  "title": "نفس الـ30 لتر: الفرق 5,091 جنيه",
+  "video_id": "upb9PXtS_Sk"
+ },
+ "sk1:9x16": {
+  "file": "sk1_9x16.mp4",
+  "title": "أول كلمة نزلت من القرآن",
+  "video_id": "pUmMtv9ipX0"
+ },
+ "sk2:9x16": {
+  "file": "sk2_9x16.mp4",
+  "title": "الصبر مش استسلام: الآية بتقول استعينوا",
+  "video_id": "WUTZJOnUDMU"
  }
 }

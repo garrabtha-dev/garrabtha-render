@@ -2683,8 +2683,12 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-15T01:38:00Z",
-   "note": "الاتنين اتقروا لايف 2026-12-15 01:34-01:35 القاهرة: فيليبس DLP7721C 20000mAh 20W PD، EGP 999.00 وكان 2,000.00، Add to cart؛ أنكر Prime 20000mAh 200W بشاشة، EGP 7,377.00 وكان 8,143.00، Add to cart. الفرق 6,378 جنيه وهو حسابنا.",
-   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
+   "note": "الاتنين اتقروا لايف 2026-12-15 01:34-01:35 القاهرة: فيليبس DLP7721C 20000mAh 20W PD، EGP 999.00 وكان 2,000.00، Add to cart؛ أنكر Prime 20000mAh 200W بشاشة، EGP 7,377.00 وكان 8,143.00، Add to cart. الفرق 6,378 جنيه وهو حسابنا. | رفع 2026-12-15 01:44 القاهرة، publishAt 2026-12-15T00:00:00Z (02:00 القاهرة)، private لحد الميعاد.",
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway.",
+   "published_ids": {
+    "16x9": "LC4V36IsyRU",
+    "short": "O3XIt3DXLN4"
+   }
   },
   {
    "id": "ez-122",

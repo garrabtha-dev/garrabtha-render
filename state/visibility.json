@@ -972,6 +972,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared at upload 2026-12-14T22:37 UTC: scheduled with publishAt 2026-12-14T23:15:00Z"
+  },
+  "LC4V36IsyRU": {
+   "episode": "ez-121",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "O3XIt3DXLN4": {
+   "episode": "ez-121",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
   }
  }
 }

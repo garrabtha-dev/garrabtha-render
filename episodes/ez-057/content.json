@@ -1,0 +1,93 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/earldom_{shape}.png",
+   "cards/start_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "سعرين",
+    "bullets": [
+     "نفس السعة",
+     "نفس سرعة الشحن"
+    ],
+    "image": "img/earldom.jpg"
+   },
+   null,
+   null,
+   null,
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "حسابي أنا من السعرين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "السعة",
+    "bullets": [
+     "10,000 مللي أمبير"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الشحن",
+    "bullets": [
+     "22.5 واط في الاتنين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الكابل",
+    "bullets": [
+     "مدمج في الأرخص",
+     "وشاشة نسبة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "وقت بناء الفيديو",
+     "السعر بيتغير"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "الفرق 307 جنيه",
+  "spec_label": "مراجعة مواصفات - مش تجربة عملية",
+  "spec_footnote": "أرقام المتجرين لحظة القراءة، والأسعار بتتغير"
+ }
+}

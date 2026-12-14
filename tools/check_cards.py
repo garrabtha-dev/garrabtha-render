@@ -151,8 +151,16 @@ def parse_int(ws):
     return (total + cur) if started else None
 
 
+# "الاتنين" is usually the pronoun both, not the number two: "سعة الاتنين عشر آلاف"
+# read as twelve thousand, because strip_prefix turned the pronoun into a two that
+# then multiplied the thousands. Dropped before the article strip, so the number
+# the line actually says is the one that survives.
+PRONOUN_BOTH = re.compile(r"(?<![^\s،.؟!:؛])ال(?:اتنين|اثنين)(?![^\s،.؟!:؛])")
+
+
 def parse_numbers(text):
     """Every number the line says, as a set of floats."""
+    text = PRONOUN_BOTH.sub(" ", str(text))
     text = ARTICLE_ONE.sub("", str(text))
     found = set()
     run = []

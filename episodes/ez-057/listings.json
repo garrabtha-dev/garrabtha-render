@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-14T15:12:00+02:00",
+ "footer": "الأسعار يوم 14 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/earldom.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "earldom",
+  "03": "start"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مش متاح للقراءة دلوقتي، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "earldom",
+   "img": "img/earldom.jpg",
+   "store": "Jumia",
+   "price": 588,
+   "was": 1000,
+   "host": "jumia.com.eg",
+   "name": "إيرلدوم",
+   "url": "https://www.jumia.com.eg/earldom-earldom-10000mah-22.5w-fast-charging-power-bank-with-built-in-cable-led-digital-display-portable-charger-135332541.html",
+   "note": "إيرلدوم 10,000 مللي أمبير 22.5 واط، كابل 4 في 1 مدمج وشاشة LED، الصفحة كاتبة 1,000 جنيه قبل الخصم، ومفيش سطر عدد قطع متبقي."
+  },
+  {
+   "id": "start",
+   "img": "img/start.jpg",
+   "store": "Jumia",
+   "price": 895,
+   "was": 1880,
+   "host": "jumia.com.eg",
+   "name": "ستارت",
+   "url": "https://www.jumia.com.eg/start-pocket-power-bank-22.5w-fast-charging-with-10000mah-capacity-compact-portable-charger-for-smartphones-compact-design-for-travel-135233853.html",
+   "note": "ستارت ES06 عدد 10,000 مللي أمبير 22.5 واط، الصفحة بتقول 9 units left، والصفحة كاتبة 1,880 جنيه قبل الخصم."
+  }
+ ]
+}

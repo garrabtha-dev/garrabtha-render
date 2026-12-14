@@ -2643,6 +2643,26 @@
    "note": "harvested 2026-12-14 13:34 Cairo from a live Jumia search page (قلاية هوائية). Pages read the same minute: GOTECH 6.0L EGP 3,888, 9 units left; Philips NA231/09 6.2L EGP 10,000 (the harvest said 6,499, the page says 10,000), 2 units left, no warranty. A B+D 8L pair was dropped because its page returned only seller blurb and no Jumia stock control.",
    "vote": {},
    "video_id": "pD2eNQP25Hg"
+  },
+  {
+   "id": "ez-060",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "دفاية زيت 9 رياش 2000 واط: Raslan بـ4,990 ولا Heller بـ7,195؟ (موقوفة)",
+   "hook": "مقارنة مبدئية، مش جاهزة للبناء.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "pending_source",
+   "check_urls": "https://www.jumia.com.eg/raslan-9-fin-oil-heater-3heat-levels-24-hour-timer-and-thermostat-2000w-134186612.html|https://www.jumia.com.eg/heller-oil-heater-9-fins-2000-watt-beige-mav-2009-130574153.html",
+   "note": "held back 2026-12-14: the Raslan page title says 9 fins while its own description says 11 heating elements, and the Heller page title says MAV 2009 while its spec field says 334. Both read live. Not buildable until one model is pinned on each page; the price gap itself (2,205) is arithmetic on 4,990 and 7,195, both read live twice.",
+   "vote": {
+    "chatgpt": "تمام (on the numbers)",
+    "gemini": "عدّل سعر هيلر إلى 6,600 — rebutted: the Heller page reads 7,195 at 16:35 and 16:37",
+    "meta": "متحفظ — نفس التناقض في راسلان (9 رياش مقابل 11 heating elements)",
+    "grok": "missing"
+   },
+   "voted_at": "2026-12-14T14:38:00Z"
   }
  ]
 }

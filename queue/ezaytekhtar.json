@@ -2606,6 +2606,20 @@
    "note": "harvested 2026-12-14 09:03 Cairo from a live Jumia search page (تليفزيون 43). Hoho HO4306S2 EGP 8,899 Few units left Warranty 1 Year; Castle CT2543S EGP 10,199 Few units left Warranty 2 years. A Hisense 43Q5S at 12,499 was dropped because its price was a flash sale with four hours left, which would not have been true by the time anyone watched.",
    "vote": {},
    "video_id": "FR_OqYfs0DE"
+  },
+  {
+   "id": "ez-120",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "قلاية 6 لتر: جوتك بـ3,888 ولا فيليبس بـ10,000؟",
+   "hook": "جوتك 6 لتر بـ3,888 وفيليبس 6.2 لتر بـ10,000: نفس السعة تقريبًا، والفرق 6,112، وصفحة فيليبس كاتبة بدون ضمان.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "ready_to_upload",
+   "check_urls": "https://www.jumia.com.eg/gotech-6.0l-air-fryer-1500w-oil-free-cooking-60-min-timer-adjustable-80-200c-temperature-304-stainless-steel-heating-tube-non-stick-pot-grill-tray-included-rapid-air-circulation-technology-134534897.html|https://www.jumia.com.eg/philips-airfryerna23109-1700w-6.2l-black-133845955.html",
+   "note": "harvested 2026-12-14 13:34 Cairo from a live Jumia search page (قلاية هوائية). Pages read the same minute: GOTECH 6.0L EGP 3,888, 9 units left; Philips NA231/09 6.2L EGP 10,000 (the harvest said 6,499, the page says 10,000), 2 units left, no warranty. A B+D 8L pair was dropped because its page returned only seller blurb and no Jumia stock control.",
+   "vote": {}
   }
  ]
 }

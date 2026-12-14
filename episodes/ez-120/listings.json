@@ -1,0 +1,46 @@
+{
+ "read_at": "2026-12-14T13:35:00+02:00",
+ "footer": "الأسعار يوم 14 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/gotech.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "gotech",
+  "03": "philips"
+ },
+ "line_cards": {
+  "01": "philips"
+ },
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "gotech",
+   "img": "img/gotech.jpg",
+   "store": "Jumia",
+   "price": 3888,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "جوتك",
+   "url": "https://www.jumia.com.eg/gotech-6.0l-air-fryer-1500w-oil-free-cooking-60-min-timer-adjustable-80-200c-temperature-304-stainless-steel-heating-tube-non-stick-pot-grill-tray-included-rapid-air-circulation-technology-134534897.html",
+   "note": "جوتك قلاية هوائية 6 لتر 1500 واط، الصفحة بتقول 9 units left، ومفيش سطر ضمان على الصفحة."
+  },
+  {
+   "id": "philips",
+   "img": "img/philips.jpg",
+   "store": "Jumia",
+   "price": 10000,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "فيليبس",
+   "url": "https://www.jumia.com.eg/philips-airfryerna23109-1700w-6.2l-black-133845955.html",
+   "note": "فيليبس NA231/09 قلاية 6.2 لتر 1700 واط، الصفحة بتقول 2 units left، والضمان مكتوب no warranty. السعر القديم 15,000 سيبته بره الكارت."
+  }
+ ]
+}

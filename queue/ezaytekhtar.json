@@ -2709,8 +2709,12 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-15T01:38:00Z",
-   "note": "سوني HT-S100F 120W قناتين، EGP 8,999.00، Add to cart؛ أكسيرا AX68 120W بستة سماعات وصب ووفر وHDMI ARC، EGP 15,000.00 وكان 18,600.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
-   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
+   "note": "سوني HT-S100F 120W قناتين، EGP 8,999.00، Add to cart؛ أكسيرا AX68 120W بستة سماعات وصب ووفر وHDMI ARC، EGP 15,000.00 وكان 18,600.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة. | رفع 2026-12-15 01:51 القاهرة، publishAt 2026-12-15T00:15:00Z (02:15 القاهرة). صفحة السوني اتقرت تاني وقت البناء وطلعت Add to cart، يعني كلام ميتا إنها sold out مش صح.",
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway.",
+   "published_ids": {
+    "16x9": "bOFnEhN7320",
+    "short": "hdX12MZ0vl4"
+   }
   },
   {
    "id": "ez-123",

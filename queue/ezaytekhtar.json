@@ -2591,6 +2591,20 @@
    "note": "harvested 2026-12-14 07:33 Cairo from a live Jumia search page (ميكروويف). Pages re-read the same minute: AR-MWM-25B EGP 4,999 In stock; AR-MWD-25 S EGP 6,099 In stock; both Warranty Type: Repair by Vendor. The harvest had 4,499 and 5,499, so the page won both times.",
    "vote": {},
    "video_id": "BYvtmaR0s_c"
+  },
+  {
+   "id": "ez-119",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "تليفزيون 43 بوصة: 8,899 ولا 10,199؟ الفرق في الضمان",
+   "hook": "هوهو 43 بوصة FHD سمارت بـ8,899 بضمان سنة، وكاسل 43 بوصة FHD سمارت بـ10,199 بضمان سنتين.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "ready_to_upload",
+   "check_urls": "https://www.jumia.com.eg/hoho-43-inch-smart-led-tv-fhd-ho4306s2-black-133675110.html|https://www.jumia.com.eg/43-inch-fhd-smart-led-tv-ct2543s-castle-mpg3965135.html",
+   "note": "harvested 2026-12-14 09:03 Cairo from a live Jumia search page (تليفزيون 43). Hoho HO4306S2 EGP 8,899 Few units left Warranty 1 Year; Castle CT2543S EGP 10,199 Few units left Warranty 2 years. A Hisense 43Q5S at 12,499 was dropped because its price was a flash sale with four hours left, which would not have been true by the time anyone watched.",
+   "vote": {}
   }
  ]
 }

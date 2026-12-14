@@ -1,0 +1,46 @@
+{
+ "read_at": "2026-12-14T09:04:00+02:00",
+ "footer": "الأسعار يوم 14 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/hoho.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "hoho",
+  "03": "castle"
+ },
+ "line_cards": {
+  "01": "castle"
+ },
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "hoho",
+   "img": "img/hoho.jpg",
+   "store": "Jumia",
+   "price": 8899,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "هوهو",
+   "url": "https://www.jumia.com.eg/hoho-43-inch-smart-led-tv-fhd-ho4306s2-black-133675110.html",
+   "note": "هوهو HO4306S2 تليفزيون 43 بوصة FHD سمارت، الصفحة بتقول Few units left، والضمان سنة."
+  },
+  {
+   "id": "castle",
+   "img": "img/castle.jpg",
+   "store": "Jumia",
+   "price": 10199,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "كاسل",
+   "url": "https://www.jumia.com.eg/43-inch-fhd-smart-led-tv-ct2543s-castle-mpg3965135.html",
+   "note": "كاسل CT2543S تليفزيون 43 بوصة FHD سمارت، الصفحة بتقول Few units left، والضمان سنتين."
+  }
+ ]
+}

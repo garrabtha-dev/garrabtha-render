@@ -2677,13 +2677,14 @@
    "check_urls": "https://www.jumia.com.eg/philips-dlp7721c-20000mah-power-bank-with-20w-pd-qc3.0-usb-a-type-c-ports-compatible-with-iphone-1615-series-galaxy-s25s24s23-ultra-airpods-type-c-cable-included-black-134984958.html|https://www.jumia.com.eg/anker-prime-power-bank-20000mah-portable-charger-with-200w-output-smart-digital-display-2-usb-c-and-1-usb-a-port-compatible-with-macbook-proair-iphone-1716-series-samsung-huaiwei-dell-134491314.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": "unverified - said it needs the two page links before it counts the prices",
+    "gemini": "no - cites Philips at 1,050 and Anker Prime 5,600-8,143, not 7,377",
+    "meta": "reserved - saw Philips 999, could not find Anker 7,377",
     "grok": "missing"
    },
-   "voted_at": null,
-   "note": "الاتنين اتقروا لايف 2026-12-15 01:34-01:35 القاهرة: فيليبس DLP7721C 20000mAh 20W PD، EGP 999.00 وكان 2,000.00، Add to cart؛ أنكر Prime 20000mAh 200W بشاشة، EGP 7,377.00 وكان 8,143.00، Add to cart. الفرق 6,378 جنيه وهو حسابنا."
+   "voted_at": "2026-12-15T01:38:00Z",
+   "note": "الاتنين اتقروا لايف 2026-12-15 01:34-01:35 القاهرة: فيليبس DLP7721C 20000mAh 20W PD، EGP 999.00 وكان 2,000.00، Add to cart؛ أنكر Prime 20000mAh 200W بشاشة، EGP 7,377.00 وكان 8,143.00، Add to cart. الفرق 6,378 جنيه وهو حسابنا.",
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
   },
   {
    "id": "ez-122",
@@ -2698,13 +2699,14 @@
    "check_urls": "https://www.jumia.com.eg/sony-2.0ch-120w-single-soundbar-with-bluetooth-bass-reflex-speaker-s-force-surround-black-ht-s100f-135393173.html|https://www.jumia.com.eg/axira-axiera-ax68-soundbar-120w-6-speaker-system-with-subwoofer-bluetooth-5.0-hdmi-arc-wireless-with-2-microphone-home-theater-audio-bar-135271497.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": "unverified - said it needs the two page links",
+    "gemini": "no - says Axira AX68 is 16,740, not 15,000; Sony 8,999 confirmed",
+    "meta": "reserved - says Sony HT-S100F shows sold out and Axira 18,600",
     "grok": "missing"
    },
-   "voted_at": null,
-   "note": "سوني HT-S100F 120W قناتين، EGP 8,999.00، Add to cart؛ أكسيرا AX68 120W بستة سماعات وصب ووفر وHDMI ARC، EGP 15,000.00 وكان 18,600.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+   "voted_at": "2026-12-15T01:38:00Z",
+   "note": "سوني HT-S100F 120W قناتين، EGP 8,999.00، Add to cart؛ أكسيرا AX68 120W بستة سماعات وصب ووفر وHDMI ARC، EGP 15,000.00 وكان 18,600.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
   },
   {
    "id": "ez-123",
@@ -2719,13 +2721,14 @@
    "check_urls": "https://www.jumia.com.eg/philips-series-3000-hair-dryer-1600-watts-with-thermoprotect-attachment-bhd30210-133541305.html|https://www.jumia.com.eg/philips-professional-hair-dryer-bhd274-133541277.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": "unverified - said it needs the two page links",
+    "gemini": "yes - both prices match two different Philips models",
+    "meta": "reserved - no model pinned, Philips prices vary by model",
     "grok": "missing"
    },
-   "voted_at": null,
-   "note": "Philips BHD302/10 سيريز 3000، 1600 واط مع ملحق ThermoProtect، EGP 1,599.00 وكان 2,000.00، Add to cart؛ Philips BHD274 بروفيشنال، EGP 3,149.00 وكان 7,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+   "voted_at": "2026-12-15T01:38:00Z",
+   "note": "Philips BHD302/10 سيريز 3000، 1600 واط مع ملحق ThermoProtect، EGP 1,599.00 وكان 2,000.00، Add to cart؛ Philips BHD274 بروفيشنال، EGP 3,149.00 وكان 7,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
   },
   {
    "id": "ez-124",
@@ -2740,13 +2743,14 @@
    "check_urls": "https://www.jumia.com.eg/jac-ngwd-2225s-water-dispenser-2-faucets-hot-cold-white-black-135356862.html|https://www.jumia.com.eg/arion-water-dispenser-3-taps-with-cabinet-black-ar-wd1-133645391.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": "unverified - said it needs the two page links",
+    "gemini": "not read in full",
+    "meta": "reserved - says the 4,999 it saw was a Jac model, not the Arion",
     "grok": "missing"
    },
-   "voted_at": null,
-   "note": "Jac NGWD-2225S حنفيتين سخن وبارد، EGP 4,474.00 وكان 4,999.00، Add to cart؛ Arion AR-WD1 تلات حنفيات بخزانة، EGP 4,999.00 وكان 7,599.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+   "voted_at": "2026-12-15T01:38:00Z",
+   "note": "Jac NGWD-2225S حنفيتين سخن وبارد، EGP 4,474.00 وكان 4,999.00، Add to cart؛ Arion AR-WD1 تلات حنفيات بخزانة، EGP 4,999.00 وكان 7,599.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
   },
   {
    "id": "ez-125",
@@ -2761,13 +2765,14 @@
    "check_urls": "https://www.jumia.com.eg/arion-food-processor-1000w-food-processor-1.2l-bowl-6-in-1-functions-dual-speed-pulse-control-model-ar-1000w-133659326.html|https://www.jumia.com.eg/kenwood-multipro-food-processor-650w-1.3l-model-fdp22.130gy-134033252.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": "unverified - said it needs the two page links",
+    "gemini": "not read in full",
+    "meta": "reserved - says Arion shows 3,699 and Kenwood FDP65 5,398",
     "grok": "missing"
    },
-   "voted_at": null,
-   "note": "Arion AR-1000W، 1000 واط ووعاء 1.2 لتر و6 وظائف، EGP 2,749.00 وكان 3,000.00، Add to cart. صفحة البحث كانت كاتبة 1,999 والصفحة نفسها 2,749، والصفحة هي المعتمدة؛ Kenwood FDP22.130GY، 650 واط و1.3 لتر، EGP 4,499.00 وكان 6,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+   "voted_at": "2026-12-15T01:38:00Z",
+   "note": "Arion AR-1000W، 1000 واط ووعاء 1.2 لتر و6 وظائف، EGP 2,749.00 وكان 3,000.00، Add to cart. صفحة البحث كانت كاتبة 1,999 والصفحة نفسها 2,749، والصفحة هي المعتمدة؛ Kenwood FDP22.130GY، 650 واط و1.3 لتر، EGP 4,499.00 وكان 6,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
   },
   {
    "id": "ez-126",
@@ -2782,13 +2787,14 @@
    "check_urls": "https://www.jumia.com.eg/braun-all-in-one-series-3-8-in-1-grooming-kit-ultra-sharp-blade-14-lengths-aio3540-grey-134070684.html|https://www.jumia.com.eg/vgr-professional-waterproof-3-in-1-shaver-v-633-135284817.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": "unverified - said it needs the two page links",
+    "gemini": "not read in full",
+    "meta": "reserved - Braun 2,399 confirmed, VGR prices 694-899 by model",
     "grok": "missing"
    },
-   "voted_at": null,
-   "note": "Braun All-in-One Series 3 AIO3540، 8 في 1 و14 طول، EGP 2,399.00 وكان 4,500.00، Add to cart؛ VGR V-633 مقاوم للماء 3 في 1، EGP 803.00 وكان 1,045.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+   "voted_at": "2026-12-15T01:38:00Z",
+   "note": "Braun All-in-One Series 3 AIO3540، 8 في 1 و14 طول، EGP 2,399.00 وكان 4,500.00، Add to cart؛ VGR V-633 مقاوم للماء 3 في 1، EGP 803.00 وكان 1,045.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
   },
   {
    "id": "ez-127",
@@ -2803,13 +2809,14 @@
    "check_urls": "https://www.jumia.com.eg/kenwood-coffee-machine-up-to-12-cup-coffee-maker-for-drip-coffee-900w-40-min-auto-shut-off-reusable-filter-anti-drip-feature-up-to-12-cups-warming-plate-cmm10.000bm-blacksilver.-135107198.html|https://www.jumia.com.eg/blackdecker-dcm85-b5-900w-programmable-coffee-maker-with-lcd-display-900-w-blacksliver-135129464.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": "unverified - said it needs the two page links",
+    "gemini": "not read in full",
+    "meta": "reserved - Kenwood 2,389 confirmed, Black+Decker 3,099 not seen",
     "grok": "missing"
    },
-   "voted_at": null,
-   "note": "Kenwood CMM10.000BM، 900 واط و12 كوب وفلتر قابل لإعادة الاستخدام، EGP 2,389.00 وكان 3,999.00، Add to cart؛ Black+Decker DCM85-B5، 900 واط وشاشة LCD وبرمجة 24 ساعة و1.5 لتر، EGP 3,099.00 وكان 15,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+   "voted_at": "2026-12-15T01:38:00Z",
+   "note": "Kenwood CMM10.000BM، 900 واط و12 كوب وفلتر قابل لإعادة الاستخدام، EGP 2,389.00 وكان 3,999.00، Add to cart؛ Black+Decker DCM85-B5، 900 واط وشاشة LCD وبرمجة 24 ساعة و1.5 لتر، EGP 3,099.00 وكان 15,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
   },
   {
    "id": "ez-128",
@@ -2824,13 +2831,14 @@
    "check_urls": "https://www.jumia.com.eg/midea-vacuum-cleaner-16a-silence-system-large-dust-capacity-dust-full-indicator-variable-power-control-outlet-hepa-filter-3-liters-black-and-red-134040741.html|https://www.jumia.com.eg/toshiba-liter-vacuum-cleaner-with-precise-and-adjustable-airflow-21-liter-capacity-2000-watts-blackaqua-blue-vc-dr200acmeb-134481323.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": "unverified - said it needs the two page links",
+    "gemini": "not read in full",
+    "meta": "reserved - says Toshiba shows 6,390 and 8,090, Midea 3,699 unconfirmed",
     "grok": "missing"
    },
-   "voted_at": null,
-   "note": "Midea 16A بفلتر HEPA وخزان 3 لتر، EGP 3,699.00 وكان 3,994.92، Add to cart؛ Toshiba VC-DR200ACME بخزان 21 لتر و2000 واط، EGP 7,717.63 وكان 8,335.04، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+   "voted_at": "2026-12-15T01:38:00Z",
+   "note": "Midea 16A بفلتر HEPA وخزان 3 لتر، EGP 3,699.00 وكان 3,994.92، Add to cart؛ Toshiba VC-DR200ACME بخزان 21 لتر و2000 واط، EGP 7,717.63 وكان 8,335.04، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
   },
   {
    "id": "ez-129",
@@ -2845,13 +2853,14 @@
    "check_urls": "https://www.jumia.com.eg/blackdecker-steam-mop-for-floor-cleaning-1300w-whiteblue-fsm13e1-380ml-135114965.html|https://www.jumia.com.eg/arshia-portable-handheld-steam-cleaner-950-1100w-3-bar-high-pressure-steam-0.35l-boiler-fast-34-min-heat-up-chemical-free-cleaning-whitebluesc050-3306-135467198.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": "unverified - said it needs the two page links",
+    "gemini": "not read in full",
+    "meta": "reserved - both numbers unconfirmed without a model",
     "grok": "missing"
    },
-   "voted_at": null,
-   "note": "Black+Decker FSM13E1 ممسحة أرضيات 1300 واط وخزان 380 مللي، EGP 3,899.00 وكان 15,000.00، Add to cart؛ Arshia SC050 محمول 950-1100 واط و3 بار وخزان 0.35 لتر، EGP 2,199.00 وكان 4,999.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة."
+   "voted_at": "2026-12-15T01:38:00Z",
+   "note": "Black+Decker FSM13E1 ممسحة أرضيات 1300 واط وخزان 380 مللي، EGP 3,899.00 وكان 15,000.00، Add to cart؛ Arshia SC050 محمول 950-1100 واط و3 بار وخزان 0.35 لتر، EGP 2,199.00 وكان 4,999.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
   },
   {
    "id": "ez-130",
@@ -2866,13 +2875,26 @@
    "check_urls": "https://www.jumia.com.eg/braun-citrusquick-5-cj-5050-direct-citrus-juicer-drip-proof-spout-automatic-startstop-easy-to-clean-direct-service-system-with-protective-cover-60-w-black-133541198.html|https://www.jumia.com.eg/kenwood-juice-extractor-700w-220-240v-1l-jug-capacity-silverblack-jem50.000bs-135178409.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": "unverified - said it needs the two page links",
+    "gemini": "not read in full",
+    "meta": "not read in full",
     "grok": "missing"
    },
-   "voted_at": null,
-   "note": "Braun CitrusQuick 5 CJ 5050، عصارة موالح 60 واط بتشغيل أوتوماتيك، EGP 1,999.00 وكان 3,000.00، Add to cart؛ Kenwood JEM50.000BS عصارة فواكه 700 واط و1 لتر، EGP 3,999.00 وكان 15,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة. ملاحظة: Kenwood JE290 اتشافت كمان بس صفحته بترجع لصفحة العصارات يعني مش متاح، فمش دخل."
+   "voted_at": "2026-12-15T01:38:00Z",
+   "note": "Braun CitrusQuick 5 CJ 5050، عصارة موالح 60 واط بتشغيل أوتوماتيك، EGP 1,999.00 وكان 3,000.00، Add to cart؛ Kenwood JEM50.000BS عصارة فواكه 700 واط و1 لتر، EGP 3,999.00 وكان 15,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة. ملاحظة: Kenwood JE290 اتشافت كمان بس صفحته بترجع لصفحة العصارات يعني مش متاح، فمش دخل.",
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
+  }
+ ],
+ "vote_batches": [
+  {
+   "batch": "ez-121..ez-130",
+   "at": "2026-12-15T01:38-01:40Z",
+   "route": "cloud browser, config-h, one prompt with the ten pairs and their prices",
+   "chatgpt": "ChatGPT said:\n\nهراجع الـ10 كمواضيع مقارنة أسعار، لكن فيه فرق مهم: السعر المعقول مش دليل إن المنتج موجود فعلًا أو إن الموديل مطابق. من غير روابط صفحات جوميا أو أرقام الموديلات، مش هاعتبر أي سعر متحقق منه لمجرد إنه وارد في رسالتك.\n\nكمان هفرّق بين مقارنة منتجين مختلفين في الفئة نفسها، ومقارنة منتجين المفروض يكونوا نفس النوع والمواصفات.\n\nنتيجة المراجعة\n\nمؤكد جزئيًا 121\n\n121 — موافق بشروط: فيليبس 999 جنيه ظهر على جوميا لباور بانك 20,000 مللي أمبير، لكن أنكر 7,377 لم أتمكن من تأكيده؛ لازم رابط صفحة أنكر تحديدًا. \nJumia Egypt\n+1\n\n122 — غير موافق حاليًا: سوني 8,999 وأكسيرا 15,000 لم أتحقق من وجود المنتجين والسعرين على صفحات جوميا؛ رقم أكسيرا يحتاج مراجعة خاصة.\n\n123 — غير موافق حاليًا: أسعار فيليبس 1,599 و3,149 غير متحققة؛ لازم التأكد إنهما سيشواران فعلًا، مش منتجان مختلفان من نفس العلامة.\n\n124 — موافق بشروط: أريون 4,999 ظهر بالفعل لموزع مياه بثلاثة صنابير؛ جاك 4,474 غير متحقق منه. \nجوميا مصر\n\n125 — موافق بشروط: أريون 2,749 ظهر بالفعل لمحضر طعام 1000 واط؛ كينوود 4,499 لم أتحقق من صفحته. \nجوميا مصر\n+1\n\n126 — غير موافق حاليًا: براون 2,399 وVGR 803 غير متحقق منهما؛ لا تعتمد المقارنة قبل تأكيد نوع ماكينة الحلاقة والموديلين.\n\n127 — غير موافق حاليًا: كينوود 2,389 وبلاك أند ديكر 3,099 غير متحقق منهما؛ شرط أساسي التأكد أن الاثنين ماكينات قهوة بقدرة 900 واط، وليس أحدهما غلاية أو جهازًا مختلفًا.\n\n128 — غير موافق حاليًا: ميديا 3,699 وتوشيبا 7,717 غير متحقق منهما؛ كلمة مكنسة وحدها لا تكفي، لأن النوع والموديل مهمان للمقارنة.\n\n129 — موافق بشروط: الفكرة قابلة للمقارنة السعرية، لكن ممسحة البخار 3,899 ومنظف البخار 2,199 جهازان قد يختلفان في الفئة والاستخدام؛ لا تعرضهما كأنهما نفس المنتج.\n\n130 — غير موافق حاليًا: براون 1,999 وكينوود 3,999 غير متحقق منهما؛ يلزم التأكد أن الاثنين عصارات، وتحديد نوع العصارة والموديل.\n\nالخلاصة: لا أنصح باعتماد أي من المقارنات العشر للنشر بصورتها الحالية قبل إرفاق الروابط. الأرقام التي أمكن ربطها بمنتجات ظاهرة على جوميا هي فيليبس باور بانك 999، أريون موزع المياه 4,999، وأريون محضرة الطعام 2,749؛ وهذا لا يثبت بقية الأرقام أو توافرها بنفس السعر وقت التصوير.\n\nابعت روابط المنتجات العشرين، وسأرجع لك بحكم نهائي لكل مقارنة: موافق أو غير موافق، مع تحديد أي سعر أو موديل أو حالة مخزون فيها مشكلة.\n\nChatGPT can make mistakes. Check important info.\nLatest response\n\n\n\n\nThink",
+   "gemini": "قال Gemini\n\nراجعنا الأسعار والمنتجات في قائمة جوميا مصر، وإليك التقييم واحدة بواحدة:\n   \nJumia\n\n121 باور بانك 20000 مللي أمبير (فيليبس 999 / أنكر 7377): لأ — السعران غير مطابقين للنتائج الحالية؛ باور بانك فيليبس مسجل بسعر 1,050 جنيه، بينما أنكر 20000 مللي أمبير (إصدار Prime 200 واط) يتراوح بين 5,600 و8,143 جنيه ولم يظهر بسعر 7,377 جنيه.\n   \nJumia\n\n122 ساوند بار 120 واط (سوني 8999 / أكسيرا 15000): لأ — سوني 120 واط موجود فعلاً بسعر 8,999 جنيه، لكن أكسيرا AX68 120 واط مسجل بسعر 16,740 جنيه وليس 15,000 جنيه.\n\n123 سيشوار فيليبس (1599 / 3149): موافق — السعران موجودان ومطابقان لموديلين مختلفين من فيليبس (1,599 جنيه لموديل BHD302/10 بقوة 1600 واط، و3,149 جنيه للمجفف الاحترافي BHD274/03).\n\n124 ديسبنسر مياه (جاك 4474 / أريون 4999): لأ — أريون 3 حنفيات موجود بسعر 4,999 جنيه، أما مبردات مياه جاك فأسعارها القريبة المسجلة هي 4,444 أو 4,599 جنيه ولم يظهر رقم 4,474 جنيه لمبرد مياه (أقرب رقم هو 4,470 لمبرد هواء).\n   \nJumia\n\n125 محضرة طعام (أريون 2749 / كينوود 4499): لأ — محضرة طعام كينوود مالتي برو 650 واط موجودة بسعر 4,499 جنيه، لكن أريون 1000 واط مسجلة بسعر 2,639 جنيه وليس 2,749 جنيه.\n\n126 ماكينة حلاقة (براون 2399 / VGR 803): موافق\n — السعران دقيقان ومطابقان لموديل براون Series 3 AIO3540 بسعر 2,399 جنيه، وموديل VGR V-633 بسعر 803 جنيهات.\n   \nJumia\n\n127 ماكينة قهوة 900 واط (كينوود 2389 / بلاك أند ديكر 3099): لأ — السعران أعلى قليلاً في النتائج الحالية؛ كينوود 900 واط CMM10.000BM مسجلة بسعر 2,499 جنيه، وبلاك أند ديكر 900 واط DCM85-B5 تبدأ من 3,300 جنيه.\n   \nJumia\n\n128 مكنسة (ميديا 3699 / توشيبا 7717): موافق — مكنسة ميديا 3 لتر متوفرة بسعر 3,699 جنيه، ومكنسة توشيبا البرميل 21 لتر (2000 واط) مسجلة بسعر 7,717.63 جنيه.\n\n129 ممسحة بخار 3899 / منظف بخار 2199: موافق — ممسحة البخار بلاك أند ديكر FSM13E1 مسجلة بسعر 3,899 جنيه، ومنظف البخار المحمول أرشيا SC050-3306 مسجل بسعر 2,199 جنيه.\n   \nJumia\n\n130 عصارة (براون 1999 / كينوود 3999): لأ — عصارة كينوود 700 واط JEM50 موجودة بسعر 3,999 جنيه، لكن لم يظهر تأكيد لسعر 1,999 جنيه لعصارة براون في القوائم الحالية.\n   \nJumia\n\nتحب أساعدك في البحث عن روابط مباشرة أو موديلات بديلة لأي رقم من البنود اللي أسعارها اختلفت؟\n\nNew\n\n\n\n\nالمُتكيّف\n\n‫Gemini هو نموذج ذكاء اصطناعي وقد يعرض معلومات خاطئة.\n\nترقية\nجارٍ البحث على الويب",
+   "meta": "ة: براون 1999 / كينوود 3999.\nToday\nShow thinking\n\n121: متحفظ — فيليبس 999 ظهرت فعلًا، لكن سعر أنكر 7377 لم أجده ولم يظهر موديل محدد للتحقق منه.\n122: متحفظ — سوني HT-S100F ظهر «تم نفاذ المخزون»، وأكسيرا ظهرت بـ 18,600 وليس 15,000.\n123: متحفظ — لا يوجد موديل محدد، وأسعار سيشوار فيليبس على جوميا تختلف حسب الموديل، فلا يمكن تأكيد 1599 مقابل 3149.\n124: متحفظ — جاك ظهرت بأسعار مختلفة حسب الموديل، و4999 ظهرت لموديل جاك وليس أريون، فالمقارنة مختلطة.\n125: متحفظ — أريون ظهرت بـ 3,699 وليس 2,749، وكينوود FDP65 ظهرت بـ 5,398 وليس 4,499.\n126: متحفظ — براون 2,399 ظهرت فعلًا، لكن VGR بدون موديل وأسعارها تتراوح بين 694 و899 حسب الموديل.\n127: متحفظ — كينوود 2,389 ظهرت فعلًا، لكن بلاك أند ديكر 3,099 لم تظهر في النتائج بدون موديل محدد.\n128: متحفظ — توشيبا ظهرت بـ 6,390 و8,090 وليس 7,717، وميديا لم تتأكد بـ 3,699 بدون موديل.\n129: متحفظ — الرقمان موجودان لكن لمنتجين مختلفين: ممسحة بلاك أند ديكر 3,899 ومنظف أرشيا المحمول 2,199، وليست مقارنة نفس النوع.\n130: متحفظ — براون 1,999 ظهرت لعصارة حمضيات CJ5050، لكن كينوود 3,999 لم تتأكد وظهرت موديلاتها بأسعار أخرى. \n\nSources\n\n\n\n\nAsk Meta AI...\nInstant",
+   "grok": "missing - not run",
+   "settled": "no verdict named a fact that blocks a build. Gemini and Meta quote prices from their own search results (Philips 1,050, Axira 16,740/18,600, Arion 3,699, Toshiba 6,390/8,090) that differ from the product pages this agent opened live; per the standing rule the page wins and the build re-reads both prices before dispatch. ChatGPT declined to confirm any price without the page links, which is a limit on its side, not a finding."
   }
  ]
 }

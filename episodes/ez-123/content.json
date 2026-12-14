@@ -1,0 +1,69 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/small_{shape}.png",
+   "cards/big_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس البراند",
+    "bullets": [
+     "فرق 1,550 جنيه"
+    ],
+    "image": "img/small.jpg"
+   },
+   {
+    "headline": "الأرخص",
+    "bullets": [
+     "1600 واط",
+     "ThermoProtect"
+    ],
+    "image": "img/small.jpg"
+   },
+   null,
+   null,
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "1,550 جنيه",
+     "حسابي أنا من السعرين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "صفحتين جوميا",
+     "وقت بناء الفيديو"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "نفس البراند فرق كبير",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير"
+ }
+}

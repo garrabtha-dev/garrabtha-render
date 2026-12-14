@@ -2718,14 +2718,14 @@
   },
   {
    "id": "ez-123",
-   "day": null,
+   "day": "2026-12-15",
    "channel": "ezaytekhtar",
    "title": "سيشوار: فيليبس 1,600 واط بـ1,599 ولا فيليبس BHD274 بـ3,149؟",
    "hook": "نفس البراند، والفرق 1,550 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-123",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/philips-series-3000-hair-dryer-1600-watts-with-thermoprotect-attachment-bhd30210-133541305.html|https://www.jumia.com.eg/philips-professional-hair-dryer-bhd274-133541277.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
@@ -2735,7 +2735,7 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-15T01:38:00Z",
-   "note": "Philips BHD302/10 سيريز 3000، 1600 واط مع ملحق ThermoProtect، EGP 1,599.00 وكان 2,000.00، Add to cart؛ Philips BHD274 بروفيشنال، EGP 3,149.00 وكان 7,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
+   "note": "Philips BHD302/10 سيريز 3000، 1600 واط مع ملحق ThermoProtect، EGP 1,599.00 وكان 2,000.00، Add to cart؛ Philips BHD274 بروفيشنال، EGP 3,149.00 وكان 7,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة. | الشورت بيتنشر لوحده (upload_only=short) عشان القناة خدت لونجين النهاردة؛ الفيديو الطويل بيفضل private.",
    "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
   },
   {

@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-15T01:52:00+02:00",
+ "footer": "الأسعار يوم 15 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/big.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "small",
+  "03": "big"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "small",
+   "img": "img/small.jpg",
+   "store": "Jumia",
+   "price": 1599,
+   "was": 2000,
+   "host": "jumia.com.eg",
+   "name": "فيليبس سيريز 3000 — 1600 واط",
+   "url": "https://www.jumia.com.eg/philips-series-3000-hair-dryer-1600-watts-with-thermoprotect-attachment-bhd30210-133541305.html",
+   "note": "الصفحة كاتبة 1600W drying power وملحق ThermoProtect، وفيه Add to cart."
+  },
+  {
+   "id": "big",
+   "img": "img/big.jpg",
+   "store": "Jumia",
+   "price": 3149,
+   "was": 7000,
+   "host": "jumia.com.eg",
+   "name": "فيليبس بروفيشنال — موتور AC",
+   "url": "https://www.jumia.com.eg/philips-professional-hair-dryer-bhd274-133541277.html",
+   "note": "الصفحة كاتبة موتور AC احترافي وسرعة هوا لحد 130 كيلومتر في الساعة وThermoProtect، وفيه Add to cart."
+  }
+ ]
+}

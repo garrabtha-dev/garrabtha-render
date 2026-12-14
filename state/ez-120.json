@@ -1,0 +1,38 @@
+{
+ "episode": "ez-120",
+ "slot": null,
+ "ids": {
+  "16x9": "pD2eNQP25Hg",
+  "short": "3maURg4AUjs"
+ },
+ "published_at": "2026-12-14T11:40:00Z",
+ "videos": {
+  "pD2eNQP25Hg": {
+   "kind": "16x9",
+   "privacyStatus": "public",
+   "publishAt": null,
+   "publishedAt": "2026-12-14T11:38:21Z",
+   "duration": "PT40S",
+   "read_back_at": "2026-12-14T11:48:19Z",
+   "affiliate": {
+    "description": "tag present",
+    "first_comment": "posted by the workflow",
+    "commentCount": "1"
+   }
+  },
+  "3maURg4AUjs": {
+   "kind": "short",
+   "privacyStatus": "public",
+   "publishAt": null,
+   "publishedAt": "2026-12-14T11:38:26Z",
+   "duration": "PT20S",
+   "read_back_at": "2026-12-14T11:48:19Z",
+   "affiliate": {
+    "description": "tag present",
+    "first_comment": "posted by the workflow",
+    "commentCount": "1"
+   }
+  }
+ },
+ "note": "render run 49277194331: every gate green, visibility declaration and comment steps succeeded."
+}

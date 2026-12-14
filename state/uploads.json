@@ -280,5 +280,15 @@
   "file": "ez-119_short.mp4",
   "title": "تليفزيون 43 بوصة: 8,899 ولا 10,199؟",
   "video_id": "hC805wtnD14"
+ },
+ "ez-120:16x9": {
+  "file": "ez-120_16x9.mp4",
+  "title": "قلاية 6 لتر: جوتك بـ3,888 ولا فيليبس بـ10,000؟",
+  "video_id": "pD2eNQP25Hg"
+ },
+ "ez-120:short": {
+  "file": "ez-120_short.mp4",
+  "title": "قلاية 6 لتر: 3,888 ولا 10,000؟",
+  "video_id": "3maURg4AUjs"
  }
 }

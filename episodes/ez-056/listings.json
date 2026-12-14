@@ -1,0 +1,46 @@
+{
+ "read_at": "2026-12-14T15:07:00+02:00",
+ "footer": "الأسعار يوم 14 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/viewsonic.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "viewsonic",
+  "03": "benq"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مش متاح للقراءة دلوقتي، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين دول."
+ },
+ "cards": [
+  {
+   "id": "viewsonic",
+   "img": "img/viewsonic.jpg",
+   "store": "Jumia",
+   "price": 4333,
+   "was": 5299,
+   "host": "jumia.com.eg",
+   "name": "فيوسونيك",
+   "hz": 120,
+   "url": "https://www.jumia.com.eg/viewsonic-va24e1-h-flat-panel-monitor-24-inch-full-hd-superclear-black-133930826.html",
+   "note": "ViewSonic VA24E1-H شاشة 24 بوصة فل إتش دي IPS 120 هرتز، الصفحة بتقول 3 units left، ومفيش سطر ضمان عليها. الصفحة كاتبة 5,299 قبل الخصم."
+  },
+  {
+   "id": "benq",
+   "img": "img/benq.jpg",
+   "store": "Jumia",
+   "price": 4888,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "بينكيو",
+   "hz": 100,
+   "url": "https://www.jumia.com.eg/benq-gw2491-23.8-1080p-fhd-100hz-ips-eye-care-monitor-hdmi-displayport-ultra-slim-bezel-tuv-certified-flicker-free-low-blue-light-plus-3-years-warranty-134640990.html",
+   "note": "BenQ GW2491 شاشة 23.8 بوصة فل إتش دي IPS 100 هرتز، الصفحة بتقول 1 units left، والضمان 3 سنين مكتوب في عنوان الصفحة."
+  }
+ ]
+}

@@ -55,6 +55,11 @@ def to_words(value):
         value = value.strip().replace(",", "")
         value = float(value)
     n = float(value)
+    if n < 0:
+        # A negative fact is always a mistake upstream (a gap written the wrong way
+        # round after a price moved). Say so instead of dying in a list index.
+        raise ValueError("to_words got a negative number (%r): a difference is written "
+                         "the wrong way round somewhere upstream" % value)
     whole = int(n)
     half = abs(n - whole - 0.5) < 1e-9
     if whole == 0 and half:

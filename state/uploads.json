@@ -34,16 +34,6 @@
   "title": "أسوان كان اسمها سييني",
   "video_id": "uMGohAveepc"
  },
- "aw-042:16x9": {
-  "file": "aw-042_16x9.mp4",
-  "title": "ليه دلتا النيل شكلها مثلث؟",
-  "video_id": "4nevQ19RTog"
- },
- "aw-042:short": {
-  "file": "aw-042_short.mp4",
-  "title": "ليه دلتا النيل شكلها مثلث؟",
-  "video_id": "E6nzpssxre0"
- },
  "aw-045:short": {
   "file": "aw-045_short.mp4",
   "title": "الكسوف مش كل شهر: السبب في ميل المدار",
@@ -290,5 +280,37 @@
   "file": "ez-120_short.mp4",
   "title": "قلاية 6 لتر: 3,888 ولا 10,000؟",
   "video_id": "3maURg4AUjs"
+ },
+ "aw-033:superseded": {
+  "video_id": "tLqmioajrqg",
+  "episode": "aw-033",
+  "variant": "16x9",
+  "title": "إيه اللي بيعمل الرطوبة العالية في إسكندرية؟",
+  "note": "uploaded 2026-12-13 with the broken card (literal {fact.*} placeholders on screen), set private 2026-12-14; the corrected cut is a new upload",
+  "at": "2026-12-14T13:06:00Z"
+ },
+ "aw-052:superseded": {
+  "video_id": "gqCsjlwvBFU",
+  "episode": "aw-052",
+  "variant": "16x9",
+  "title": "الفيضان مبقاش يوصل الأرض بنفس الشكل",
+  "note": "uploaded 2026-12-13 with the broken card, set private 2026-12-14; the corrected cut is a new upload",
+  "at": "2026-12-14T13:06:00Z"
+ },
+ "aw-042:16x9:superseded": {
+  "video_id": "4nevQ19RTog",
+  "episode": "aw-042",
+  "variant": "16x9",
+  "title": "ليه دلتا النيل شكلها مثلث؟",
+  "note": "uploaded 2026-12-09 with the broken card, set private 2026-12-14; the corrected cut is a new upload",
+  "at": "2026-12-14T13:06:00Z"
+ },
+ "aw-042:short:superseded": {
+  "video_id": "E6nzpssxre0",
+  "episode": "aw-042",
+  "variant": "short",
+  "title": "ليه دلتا النيل شكلها مثلث؟",
+  "note": "uploaded 2026-12-09 with the broken card, set private 2026-12-14; the corrected cut is a new upload",
+  "at": "2026-12-14T13:06:00Z"
  }
 }

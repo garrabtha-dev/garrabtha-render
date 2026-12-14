@@ -1,0 +1,70 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/sony_{shape}.png",
+   "cards/axira_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "الاسم واحد",
+    "bullets": [
+     "120 واط",
+     "فرق 6,001 جنيه"
+    ],
+    "image": "img/sony.jpg"
+   },
+   {
+    "headline": "سوني",
+    "bullets": [
+     "بلوتوث",
+     "باس ريفلكس"
+    ],
+    "image": "img/sony.jpg"
+   },
+   null,
+   null,
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "6,001 جنيه",
+     "حسابي أنا من السعرين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "صفحتين جوميا",
+     "وقت بناء الفيديو"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "نفس الاسم فرق كبير",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير"
+ }
+}

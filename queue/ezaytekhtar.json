@@ -2692,14 +2692,14 @@
   },
   {
    "id": "ez-122",
-   "day": null,
+   "day": "2026-12-15",
    "channel": "ezaytekhtar",
    "title": "ساوند بار 120 واط: سوني بـ8,999 ولا أكسيرا بـ15,000؟",
    "hook": "نفس القدرة المكتوبة، والفرق 6,001 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-122",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/sony-2.0ch-120w-single-soundbar-with-bluetooth-bass-reflex-speaker-s-force-surround-black-ht-s100f-135393173.html|https://www.jumia.com.eg/axira-axiera-ax68-soundbar-120w-6-speaker-system-with-subwoofer-bluetooth-5.0-hdmi-arc-wireless-with-2-microphone-home-theater-audio-bar-135271497.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {

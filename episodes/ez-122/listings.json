@@ -1,0 +1,43 @@
+{
+ "read_at": "2026-12-15T01:48:00+02:00",
+ "footer": "الأسعار يوم 15 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/axira.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "sony",
+  "03": "axira"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "sony",
+   "img": "img/sony.jpg",
+   "store": "Jumia",
+   "price": 8999,
+   "host": "jumia.com.eg",
+   "name": "سوني HT-S100F — 120 واط في اسم الصفحة",
+   "url": "https://www.jumia.com.eg/sony-2.0ch-120w-single-soundbar-with-bluetooth-bass-reflex-speaker-s-force-surround-black-ht-s100f-135393173.html",
+   "note": "الصفحة كاتبة Bluetooth وBass Reflex و2.0ch، وفيه Add to cart. المواصفات فيها كمان Speaker Maximum Output Power 400 Watts، فالاسم والمواصفات مش متفقين على نفس الرقم، والفيديو بيقول كده."
+  },
+  {
+   "id": "axira",
+   "img": "img/axira.jpg",
+   "store": "Jumia",
+   "price": 15000,
+   "was": 18600,
+   "host": "jumia.com.eg",
+   "name": "أكسيرا AX68 — 120 واط وصب ووفر",
+   "url": "https://www.jumia.com.eg/axira-axiera-ax68-soundbar-120w-6-speaker-system-with-subwoofer-bluetooth-5.0-hdmi-arc-wireless-with-2-microphone-home-theater-audio-bar-135271497.html",
+   "note": "الصفحة كاتبة 120W وHDMI ARC وصب ووفر وBluetooth 5.0 ومايكروفونين، وفيه Add to cart."
+  }
+ ]
+}

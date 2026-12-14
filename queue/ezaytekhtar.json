@@ -2601,10 +2601,11 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/hoho-43-inch-smart-led-tv-fhd-ho4306s2-black-133675110.html|https://www.jumia.com.eg/43-inch-fhd-smart-led-tv-ct2543s-castle-mpg3965135.html",
    "note": "harvested 2026-12-14 09:03 Cairo from a live Jumia search page (تليفزيون 43). Hoho HO4306S2 EGP 8,899 Few units left Warranty 1 Year; Castle CT2543S EGP 10,199 Few units left Warranty 2 years. A Hisense 43Q5S at 12,499 was dropped because its price was a flash sale with four hours left, which would not have been true by the time anyone watched.",
-   "vote": {}
+   "vote": {},
+   "video_id": "FR_OqYfs0DE"
   }
  ]
 }

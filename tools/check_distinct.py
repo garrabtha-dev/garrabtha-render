@@ -225,7 +225,7 @@ def public_titles(channel, hours=24, now=None):
 # a few videos use is what names a subject (إسكندرية, رطوبة, طريق), while a word
 # half the channel uses (بحر, مصر, رمل) names nothing.
 SUBJECT_COUNT = 30
-RARE_DF = 2          # a word in this many of the last 30 videos or fewer is distinctive
+RARE_DF = 3          # a word in this many of the last 30 videos or fewer is distinctive
 FAIL_SHARED = 2      # two shared distinctive words, one of them in both titles: same subject
 TITLE_OVERLAP = 0.6  # or the titles themselves are mostly the same words
 
@@ -239,23 +239,35 @@ AR_STOP = set("""في من علي على عن اللي الي هو هي ان ا�
 وكانت وهي وهو به بها له لها ولم فلن سوف حين بشكل خلال دون ضمن حول ضد نحو وفق حسب اي انت انا احنا هم
 لما وعشان وممكن نفسه اعلي اعلى كتير وقت مكان جنب واحد بيتحرك ولما بسرعه سريع عاليه عالي والصيف الجو
 بيقول شكل تاني تانية فيها بيبقي بتبقي بيخلي بيخليها بيعمل بتعمل بتتكون ويروي محفور طبيعي اعرف تعرف
-فيه بيها عليه اول مرة مش ازاي ايه اللي حاجه حاجة نوع تلاته اتنين واحدة كتير شويه حوالي تقريبا""".split())
+فيه بيها عليه اول مرة مش ازاي ايه اللي حاجه حاجة نوع تلاته اتنين واحدة كتير شويه حوالي تقريبا
+امازون لينك لينكات تسويق بالعموله عموله اشتريت بتاخد بتدفعه بسببها بيتغير قناه مصدر منها يوصل بيتحدد
+بيتجمع معينه حكايه فوقها لانها معظمها بتشوفه زمان ينفع تفيد تنفع بتعمل يبقي تبقي هتكون بتقول""".split())
+
+
+AFFILIATE_CUT = ("لينك امازون", "لينك أمازون", "تسويق بالعموله", "تسويق بالعمولة")
 
 
 def ar_tokens(text):
+    """Arabic content words in one field of text, with the affiliate block removed.
+
+    The affiliate block is stripped per field, before anything is joined: cutting
+    the joined text dropped every line after the first description and hid a real
+    repeat (aw-024 / aw-095, measured 2026-12-15).
+    """
     t = str(text or "")
+    for cut in AFFILIATE_CUT:
+        if cut in t:
+            t = t.split(cut)[0]
     t = re.sub(r"[\u064B-\u0652\u0670\u0640]", "", t)
     t = (t.replace("أ", "ا").replace("إ", "ا").replace("آ", "ا")
           .replace("ى", "ي").replace("ة", "ه").replace("ؤ", "و").replace("ئ", "ي"))
-    t = re.sub(r"[^\u0600-\u06FF\s]", " ", t)   # Arabic letters only: no English, no digits
+    t = re.sub(r"[^\u0600-\u06FF\s]", " ", t)
     out = []
     for w in t.split():
         if w.startswith("و") and len(w) > 4:
             w = w[1:]
         if w.startswith("ال") and len(w) > 4:
             w = w[2:]
-        if w.startswith("ب") and len(w) > 5:
-            pass
         if len(w) < 4 or w in AR_STOP:
             continue
         out.append(w)
@@ -350,24 +362,32 @@ def check_subject(channel, episode, count=SUBJECT_COUNT):
                 titles.append(str(t.get("title") or ""))
                 body.append(str(t.get("hook") or ""))
                 body.append(json.dumps(t.get("script") or {}, ensure_ascii=False))
-    mine = set(ar_tokens(" ".join(titles) + " " + " ".join(body)))
-    my_title = set(ar_tokens(" ".join(titles)))
+    # Cut the affiliate block per field, never on the joined text: cutting the
+    # blob dropped every line that came after the first description and hid a real
+    # repeat (aw-024 / aw-095, measured 2026-12-15).
+    mine = set(w for f in (titles + body) for w in ar_tokens(f))
+    my_title = set(w for f in titles for w in ar_tokens(f))
     if not mine:
         print("subject check: %s carries no Arabic words to compare" % episode)
         return
 
     df = {}
     for vid, title, desc in hist:
-        for w in set(ar_tokens(title + " " + desc)):
+        for w in set(ar_tokens(title)) | set(ar_tokens(desc)):
             df[w] = df.get(w, 0) + 1
 
     fails, reviews = [], []
     for vid, title, desc in hist:
         if vid in mine_ids:
             continue
-        their = set(ar_tokens(title + " " + desc))
+        their = set(ar_tokens(title)) | set(ar_tokens(desc))
         their_title = set(ar_tokens(title))
-        shared = sorted(w for w in (mine & their) if df.get(w, 99) <= RARE_DF)
+        # No rarity filter: the words that name a repeated subject (إسكندرية, طريق)
+        # are common on this channel precisely because the subject was done before,
+        # so "rare word" quietly hid the repeats this gate exists to catch. The
+        # stoplist does the noise control, and the review list is ranked by how
+        # many words are shared, so the real match sits at the top.
+        shared = sorted(mine & their)
         in_both_titles = [w for w in shared if w in my_title and w in their_title]
         t_ov = 0.0
         if my_title and their_title:
@@ -402,9 +422,12 @@ def check_subject(channel, episode, count=SUBJECT_COUNT):
         lines = ["%s already published %r - %s" % (vid, title, why) for vid, title, _, why in fails]
         fail("%s is not a new subject for this channel:\n  " % episode + "\n  ".join(lines))
     if reviews:
+        reviews.sort(key=lambda r: -len(r[2]))
         print("subject check: read these before publishing, they may be the same subject:")
-        for vid, title, sh in reviews:
+        for vid, title, sh in reviews[:6]:
             print("  %s %r shares %s" % (vid, title, " / ".join(sh)))
+        if len(reviews) > 6:
+            print("  ... and %d more with one shared word each" % (len(reviews) - 6))
     print("subject check ok: %s compared with %d published video(s); %d near-miss(es) to read"
           % (episode, len(hist), len(reviews)))
 

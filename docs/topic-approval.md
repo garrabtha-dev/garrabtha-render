@@ -59,3 +59,23 @@ output, and it outranks a bigger approved count.
 
 The rule this leaves behind: a matching number is not a matching product. Read the page for what the
 thing *is* before writing a topic, not just for its wattage and its price.
+
+## The subject check, and why it is not enough on its own
+
+`tools/check_distinct.py` now compares a candidate against the channel's last 30
+published videos, titles and descriptions, not just titles. It fails on strong
+evidence only: the titles are mostly the same words, or two distinctive words are
+shared and one of them is in both titles. Everything weaker is printed as a
+"read these before publishing" list, ranked by how many words are shared, because
+"possibly the same subject" is a decision and not a string comparison.
+
+It is a reading aid, not a verdict. On 2026-12-15 two of ten new aw topics were
+repeats of published videos under new titles (aw-085, aw-095); the gate passed all
+ten before this change, and after it the near-miss list still ranks the wrong video
+first when several share a word. What actually caught them was listing the
+channel's last 30 published titles and reading them.
+
+So, before approving a batch for any channel: list the last 30 published titles
+from the API and read them against the batch by hand. A topic may carry
+`subject_waiver` with the reason a person decided the overlap is not the same
+subject; the gate prints the waiver and what it found rather than going silent.

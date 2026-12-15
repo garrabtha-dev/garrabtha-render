@@ -1,8 +1,29 @@
 {
-  "episode": "gz-161",
-  "slot": "2026-12-15T06:04:00Z",
-  "ids": {
-    "short": "FgBjXXWcQDY"
-  },
-  "published_at": null
+ "episode": "gz-161",
+ "slot": "2026-12-15T06:04:00Z",
+ "ids": {
+  "short": "FgBjXXWcQDY"
+ },
+ "published_at": "2026-12-15T06:04:00Z",
+ "read_back": {
+  "at": "2026-12-15T06:05:06Z",
+  "videos": {
+   "FgBjXXWcQDY": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-15T08:06:43+02:00",
+  "route": "cloud browser UI as @ganyahziyada, switched back to @ezaytekhtar and read back",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 via videos.list, text read back on the Shorts page",
+  "ids": [
+   "FgBjXXWcQDY"
+  ]
+ },
+ "note": "short-only run; Short title 'نفس اللتر: الفرق 1,800 جنيه'; first run that needed the sources.json fact entries"
 }

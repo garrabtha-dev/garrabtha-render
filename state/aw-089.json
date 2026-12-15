@@ -1,8 +1,29 @@
 {
-  "episode": "aw-089",
-  "slot": "2026-12-15T02:58:00Z",
-  "ids": {
-    "short": "mniv1dcla64"
-  },
-  "published_at": null
+ "episode": "aw-089",
+ "slot": "2026-12-15T02:58:00Z",
+ "ids": {
+  "short": "mniv1dcla64"
+ },
+ "published_at": "2026-12-15T02:58:00Z",
+ "read_back": {
+  "at": "2026-12-15T02:58:59Z",
+  "videos": {
+   "mniv1dcla64": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-15T04:59:01+02:00",
+  "route": "tools/yt_comment.py with the aw token",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 via videos.list, comment id Ugz6xQV_B9FKiXi5vG14AaABAg",
+  "ids": [
+   "mniv1dcla64"
+  ]
+ },
+ "note": "short-only run; Short title 'الجو الحر شرط' from the last clip the Short keeps"
 }

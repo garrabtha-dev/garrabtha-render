@@ -3734,7 +3734,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "published",
    "source_hint": "https://en.wikipedia.org/wiki/Oasis",
    "note": "held for review: 'الواحة اللي فيها حديد' (2026-12-12) is also an oasis. This one is the mechanism, not one oasis, but the subject overlaps. Script and sources are written and stay with the topic.",
    "vote": {
@@ -3743,7 +3743,8 @@
     "meta": null,
     "grok": "missing"
    },
-   "subject_waiver": "no video on this channel explains how an oasis forms; the 2026-12-12 video 'الواحة اللي فيها حديد' is about one place (iron in Bahariya), not the mechanism. Decided 2026-12-15, kept public. Any future oasis topic gets the same scrutiny."
+   "subject_waiver": "no video on this channel explains how an oasis forms; the 2026-12-12 video 'الواحة اللي فيها حديد' is about one place (iron in Bahariya), not the mechanism. Decided 2026-12-15, kept public. Any future oasis topic gets the same scrutiny.",
+   "published_at": "2026-12-15T01:37:00Z"
   },
   {
    "id": "aw-061",
@@ -4496,7 +4497,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "source_hint": "https://en.wikipedia.org/wiki/Date_palm",
    "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Date_palm): \"They do not all ripen at the same time so several harvests are required.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
@@ -4504,7 +4505,8 @@
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "published_at": "2026-12-15T02:58:00Z"
   },
   {
    "id": "aw-090",
@@ -4585,7 +4587,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "source_hint": "https://en.wikipedia.org/wiki/Salt_evaporation_pond",
    "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Salt_evaporation_pond): \"During the process of salt winning, seawater or brine is fed into artificially created ponds from which water is drawn out by evaporation, allowing the salt to be subsequently harvested.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
@@ -4593,7 +4595,8 @@
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "published_at": "2026-12-15T04:28:00Z"
   },
   {
    "id": "aw-091",

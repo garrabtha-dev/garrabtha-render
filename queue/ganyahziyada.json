@@ -3473,7 +3473,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/black-and-decker-rice-cooker-1.8-liters-700w-rc1860b5-132031027.html|https://www.jumia.com.eg/philips-rice-cooker-1000-series-1.8l-capacity-3d-heating-system-cooksteamkeep-warm-model-hd300840-134042001.html",
    "source_hint": "الأسعار والمواصفات من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 00:25 القاهرة",
    "vote": {
@@ -3483,7 +3483,8 @@
     "grok": "missing"
    },
    "voted_at": null,
-   "note": "اتكتبت 2026-12-15 00:25 القاهرة من صفحة نتايج البحث على جوميا، والصفحتين اتقروا لايف في المتصفح: بلاك أند ديكر RC1860-B5 1.8 لتر 700 واط 'up to 6 cups'، EGP 2,199.00 وكان 6,999.00، '1 units left'، Add to cart؛ فيليبس HD3008/40 1.8 لتر بنظام تسخين 3D و'cook, steam, and keep warm for up to 48 hours' و'up to 10 cups'، EGP 3,999.00 وكان 6,000.00، '4 units left'، Add to cart. الأسعار تتقرا تاني وقت البناء."
+   "note": "اتكتبت 2026-12-15 00:25 القاهرة من صفحة نتايج البحث على جوميا، والصفحتين اتقروا لايف في المتصفح: بلاك أند ديكر RC1860-B5 1.8 لتر 700 واط 'up to 6 cups'، EGP 2,199.00 وكان 6,999.00، '1 units left'، Add to cart؛ فيليبس HD3008/40 1.8 لتر بنظام تسخين 3D و'cook, steam, and keep warm for up to 48 hours' و'up to 10 cups'، EGP 3,999.00 وكان 6,000.00، '4 units left'، Add to cart. الأسعار تتقرا تاني وقت البناء.",
+   "published_at": "2026-12-15T06:04:00Z"
   },
   {
    "id": "gz-162",

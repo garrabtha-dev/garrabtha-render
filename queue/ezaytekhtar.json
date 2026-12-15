@@ -2673,7 +2673,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/ez-121",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/philips-dlp7721c-20000mah-power-bank-with-20w-pd-qc3.0-usb-a-type-c-ports-compatible-with-iphone-1615-series-galaxy-s25s24s23-ultra-airpods-type-c-cable-included-black-134984958.html|https://www.jumia.com.eg/anker-prime-power-bank-20000mah-portable-charger-with-200w-output-smart-digital-display-2-usb-c-and-1-usb-a-port-compatible-with-macbook-proair-iphone-1716-series-samsung-huaiwei-dell-134491314.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
@@ -2688,7 +2688,8 @@
    "published_ids": {
     "16x9": "LC4V36IsyRU",
     "short": "O3XIt3DXLN4"
-   }
+   },
+   "published_at": "2026-12-15T00:00:00Z"
   },
   {
    "id": "ez-122",
@@ -2699,7 +2700,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/ez-122",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/sony-2.0ch-120w-single-soundbar-with-bluetooth-bass-reflex-speaker-s-force-surround-black-ht-s100f-135393173.html|https://www.jumia.com.eg/axira-axiera-ax68-soundbar-120w-6-speaker-system-with-subwoofer-bluetooth-5.0-hdmi-arc-wireless-with-2-microphone-home-theater-audio-bar-135271497.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
@@ -2714,7 +2715,8 @@
    "published_ids": {
     "16x9": "bOFnEhN7320",
     "short": "hdX12MZ0vl4"
-   }
+   },
+   "published_at": "2026-12-15T00:15:00Z"
   },
   {
    "id": "ez-123",
@@ -2725,7 +2727,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/ez-123",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/philips-series-3000-hair-dryer-1600-watts-with-thermoprotect-attachment-bhd30210-133541305.html|https://www.jumia.com.eg/philips-professional-hair-dryer-bhd274-133541277.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
@@ -2739,7 +2741,8 @@
    "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway.",
    "published_ids": {
     "short": "dYA4NssPgIM"
-   }
+   },
+   "published_at": "2026-12-15T00:35:00Z"
   },
   {
    "id": "ez-124",
@@ -2750,7 +2753,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/ez-124",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/jac-ngwd-2225s-water-dispenser-2-faucets-hot-cold-white-black-135356862.html|https://www.jumia.com.eg/arion-water-dispenser-3-taps-with-cabinet-black-ar-wd1-133645391.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
@@ -2761,7 +2764,8 @@
    },
    "voted_at": "2026-12-15T01:38:00Z",
    "note": "Jac NGWD-2225S حنفيتين سخن وبارد، EGP 4,474.00 وكان 4,999.00، Add to cart؛ Arion AR-WD1 تلات حنفيات بخزانة، EGP 4,999.00 وكان 7,599.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة. | الشورت بيتنشر لوحده (upload_only=short)؛ الفيديو الطويل بيفضل private.",
-   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway.",
+   "published_at": "2026-12-15T01:05:00Z"
   },
   {
    "id": "ez-125",
@@ -2948,7 +2952,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/sokany-sk-1910-professional-hair-straightener-black-134319721.html|https://www.jumia.com.eg/philips-hair-straightener-bhs52000-thermoshield-technology-to-lower-heat-damage-argan-oil-infused-plates-2x-ionic-care-for-frizz-free-smooth-shiny-hair-new-model-blue-134879664.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:57-10:58 القاهرة",
    "vote": {
@@ -2960,7 +2964,8 @@
    "voted_at": null,
    "note": "سوكاني SK-1910 مكواة شعر: EGP 349.00 وكان 600.00، '1 units left'، Add to cart؛ فيليبس BHS520/00 مكواة شعر بألواح أرغان أويل وتقنية ThermoShield: EGP 3,299.00 وكان 10,000.00، '2 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:57-10:58 القاهرة. الفئة جديدة على قناة إزاي تختار: مفيش مكواة شعر في آخر 30 فيديو (اللي اتعمل مكواة بخار ملابس).",
    "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 10:58 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices.",
-   "subject_waiver": "'مكواة' في العنوان بتاعة مكواة بخار الملابس (wm_3D03aCvE, 2026-12-13) مش مكواة شعر. المنتجين مختلفين تمامًا وطريقة الاستخدام مختلفة، والكلمة المشتركة هي الاسم العام للأداة. قرار 2026-12-15."
+   "subject_waiver": "'مكواة' في العنوان بتاعة مكواة بخار الملابس (wm_3D03aCvE, 2026-12-13) مش مكواة شعر. المنتجين مختلفين تمامًا وطريقة الاستخدام مختلفة، والكلمة المشتركة هي الاسم العام للأداة. قرار 2026-12-15.",
+   "published_at": "2026-12-15T10:31:00Z"
   },
   {
    "id": "ez-134",
@@ -2993,7 +2998,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/hp-laserjet-mfp-137fnw-multifunctional-laser-printer-17457384.html|https://www.jumia.com.eg/xerox-b235-multifunction-printer-33190454.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:59 القاهرة",
    "vote": {
@@ -3004,7 +3009,8 @@
    },
    "voted_at": null,
    "note": "HP LaserJet MFP 137fnw ماكينة ليزر متعددة الوظائف: EGP 12,999.00 وكان 14,999.00، '5 units left'، Add to cart؛ Xerox B235 multifunction printer: EGP 22,000.00، 'Few units left'، Add to cart، والصفحة مش كاتبة سعر قبل الخصم. الاتنين مقروءين لايف 2026-12-15 10:59 القاهرة. الفئة جديدة على قناة إزاي تختار: مفيش طابعة في آخر 30 فيديو. الفرق 9,001 جنيه على نفس النوع.",
-   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:59 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing."
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:59 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing.",
+   "published_at": "2026-12-15T12:01:00Z"
   }
  ],
  "vote_batches": [

@@ -3616,6 +3616,28 @@
    "voted_at": null,
    "note": "نفس الموديل Sokany SK-312 مفرمة لحمة 2500 واط على إعلانين مختلفين على جوميا: الأول EGP 2,399.00 وكان 3,000.00، '7 units left'، Add to cart؛ التاني EGP 3,599.10 وكان 3,999.00، '4 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:51 القاهرة، والموديل مكتوب SK-312 في عنوان الاتنين. الفئة جديدة على القناة: مفيش مفرمة لحمة في آخر 30 فيديو. الفرق 1,200.10 جنيه على نفس الحاجة.",
    "condition_met": "build gate is the live page read: both listings opened 2026-12-15 10:51 Cairo, price, was-price, stock and Add to cart from the page, and the model code read from both titles. Voters not asked yet, grok missing."
+  },
+  {
+   "id": "gz-168",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "تليفزيون 55 بوصة 4K: ATA بـ15,299 ولا إل جي بـ21,899؟",
+   "hook": "نفس المقاس ونفس 4K، والفرق 6,600 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/ata-smart-tv-55-inches-ata55uos-4k-uhd-135246270.html|https://www.jumia.com.eg/lg-nano-4k-uhd-smart-55-inch-55nu830b6la-135285636.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:52 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "ATA Smart TV 55 بوصة 4K UHD، موديل ATA55UOS: EGP 15,299.00 وكان 17,099.00، 'Few units left'، Add to cart؛ إل جي NANO 4K UHD Smart 55 بوصة، موديل 55NU830B6LA: EGP 21,899.00 وكان 29,999.00، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:52 القاهرة. نفس المقاس ونفس وصف 4K على الصفحتين، والفرق 6,600 جنيه. الفئة جديدة على القناة: مفيش تليفزيون في آخر 30 فيديو (ez عمل 43 بوصة، والقنوات منفصلة).",
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:52 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing."
   }
  ]
 }

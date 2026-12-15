@@ -28,6 +28,41 @@ def load(path, default):
     return json.loads(p.read_text(encoding="utf-8"))
 
 
+def prune(cal, now):
+    """Drop reservations that can never be taken again.
+
+    A past minute is dead, and so is any row whose episode already has a
+    published_at in state/. Left in place they do nothing but push the next
+    free slot further out: on 2026-12-16 a calendar full of dead rows put a
+    fresh episode on 2026-12-19 while it was ready to publish that night.
+    """
+    keep, dropped = [], []
+    for s in cal.get("slots") or []:
+        ep = s.get("episode") or ""
+        try:
+            when = dt.datetime.strptime(s.get("slot", ""), "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+        except ValueError:
+            dropped.append(s)
+            continue
+        st = ROOT / "state" / ("%s.json" % ep)
+        published = False
+        if st.exists():
+            try:
+                published = bool(json.loads(st.read_text(encoding="utf-8")).get("published_at"))
+            except ValueError:
+                published = False
+        if when <= now or published:
+            dropped.append(s)
+        else:
+            keep.append(s)
+    if dropped:
+        cal["slots"] = keep
+        CAL.write_text(json.dumps(cal, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        for s in dropped:
+            print("pruned %s %s %s" % (s.get("slot"), s.get("channel"), s.get("episode")), file=sys.stderr)
+    return cal
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--channel", required=True)
@@ -41,11 +76,12 @@ def main():
     hhmm = upload.get("publish_slot_utc", "14:00")
     days = upload.get("publish_days") or DEFAULT_DAYS
     cal = load(CAL, {"slots": []})
-    slots = cal.setdefault("slots", [])
 
     now = dt.datetime.fromisoformat(args.now) if args.now else dt.datetime.now(dt.timezone.utc)
     if now.tzinfo is None:
         now = now.replace(tzinfo=dt.timezone.utc)
+    cal = prune(cal, now)
+    slots = cal.setdefault("slots", [])
     hour, minute = [int(x) for x in hhmm.split(":")]
 
     taken = {}

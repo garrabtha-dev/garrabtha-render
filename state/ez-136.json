@@ -1,8 +1,29 @@
 {
-  "episode": "ez-136",
-  "slot": "2026-12-15T22:33:00Z",
-  "ids": {
-    "short": "9wdp9gD_VPg"
-  },
-  "published_at": null
+ "episode": "ez-136",
+ "slot": "2026-12-15T22:33:00Z",
+ "ids": {
+  "short": "9wdp9gD_VPg"
+ },
+ "published_at": "2026-12-15T22:33:00Z",
+ "read_back": {
+  "at": "2026-12-15T22:34:48Z",
+  "videos": {
+   "9wdp9gD_VPg": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-15T22:34:36Z",
+  "route": "cloud browser UI as the ezaytekhtar channel (account page read back 'إزاي تختار' before typing)",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 via videos.list and the text read on the watch page",
+  "ids": [
+   "9wdp9gD_VPg"
+  ]
+ },
+ "note": "short-only run; uploaded private with publishAt 22:33Z, public at read back. Prices read live 2026-12-16 00:23 Cairo. Vertical 1080x1920 20.40s"
 }

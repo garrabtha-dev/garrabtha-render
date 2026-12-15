@@ -3022,7 +3022,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/blackdecker-digital-air-fryer-5.8-liters1700-watt-af700-b5-133621938.html|https://www.jumia.com.eg/philips-airfryerna23109-1700w-6.2l-black-133845955.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 15:24 القاهرة",
    "vote": {
@@ -3034,7 +3034,8 @@
    },
    "voted_at": "2026-12-15T17:58:00Z",
    "note": "BLACK+DECKER AF700-B5، 5.8 لتر و1700 واط، EGP 5,399.00 وكان 10,000.00 (خصم 46%)، '3 units left'، 4.5 من 5 من 11 تقييم، ومكتوب 'no warranty'؛ Philips NA231/09، 6.2 لتر و1700 واط، EGP 6,499.00 وكان 15,000.00، '3 units left'، 5 من 5، ومكتوب 'no warranty' كمان. الاتنين مقروءين لايف من صفحة المنتج 2026-12-15 15:24 القاهرة. الفئة جديدة على القناة: مفيش إير فراير في آخر 30 فيديو.",
-   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 15:24 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
+   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 15:24 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices.",
+   "published_at": "2026-12-15T22:33:00Z"
   },
   {
    "id": "ez-137",

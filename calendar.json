@@ -125,7 +125,9 @@
   {
    "channel": "ezaytekhtar",
    "episode": "ez-136",
-   "slot": "2026-12-19T14:00:00Z"
+   "slot": "2026-12-19T14:00:00Z",
+   "at": "2026-12-15T22:33:00Z",
+   "note": " | moved to the real publish time: the calendar had booked 2026-12-19 because the ledger was full of stale reservations"
   }
  ]
 }

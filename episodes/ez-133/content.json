@@ -1,0 +1,81 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/sokany_{shape}.png",
+   "cards/philips_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس الوظيفة",
+    "bullets": [
+     "مكواة شعر",
+     "سعرين مختلفين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "سوكاني",
+    "bullets": [
+     "349 جنيه",
+     "كان 600"
+    ],
+    "image": "img/sokany.jpg"
+   },
+   {
+    "headline": "فيليبس",
+    "bullets": [
+     "3,299 جنيه",
+     "كان 10,000"
+    ],
+    "image": "img/philips.jpg"
+   },
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "2,950 جنيه",
+     "حسابي أنا من السعرين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "فيليبس",
+    "bullets": [
+     "ألواح أرغان أويل",
+     "حماية من الحرارة"
+    ],
+    "image": "img/philips.jpg"
+   },
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "صفحتين جوميا",
+     "وقت بناء الفيديو"
+    ],
+    "image": null
+   }
+  ]
+ }
+}

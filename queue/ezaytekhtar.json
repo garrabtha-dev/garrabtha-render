@@ -2959,7 +2959,8 @@
    },
    "voted_at": null,
    "note": "سوكاني SK-1910 مكواة شعر: EGP 349.00 وكان 600.00، '1 units left'، Add to cart؛ فيليبس BHS520/00 مكواة شعر بألواح أرغان أويل وتقنية ThermoShield: EGP 3,299.00 وكان 10,000.00، '2 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:57-10:58 القاهرة. الفئة جديدة على قناة إزاي تختار: مفيش مكواة شعر في آخر 30 فيديو (اللي اتعمل مكواة بخار ملابس).",
-   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 10:58 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
+   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 10:58 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices.",
+   "subject_waiver": "'مكواة' في العنوان بتاعة مكواة بخار الملابس (wm_3D03aCvE, 2026-12-13) مش مكواة شعر. المنتجين مختلفين تمامًا وطريقة الاستخدام مختلفة، والكلمة المشتركة هي الاسم العام للأداة. قرار 2026-12-15."
   },
   {
    "id": "ez-134",

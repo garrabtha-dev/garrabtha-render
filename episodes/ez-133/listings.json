@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-15T12:20:00+02:00",
+ "footer": "الأسعار يوم 15 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/philips.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "sokany",
+  "02": "philips"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "sokany",
+   "img": "img/sokany.jpg",
+   "store": "Jumia",
+   "price": 349,
+   "was": 600,
+   "host": "jumia.com.eg",
+   "name": "سوكاني SK-1910 — مكواة شعر",
+   "url": "https://www.jumia.com.eg/sokany-sk-1910-professional-hair-straightener-black-134319721.html",
+   "note": "الصفحة كاتبة SK-1910، EGP 349.00 وكان 600.00، '1 units left'، Add to cart."
+  },
+  {
+   "id": "philips",
+   "img": "img/philips.jpg",
+   "store": "Jumia",
+   "price": 3299,
+   "was": 10000,
+   "host": "jumia.com.eg",
+   "name": "فيليبس BHS520/00 — ألواح أرغان أويل",
+   "url": "https://www.jumia.com.eg/philips-hair-straightener-bhs52000-thermoshield-technology-to-lower-heat-damage-argan-oil-infused-plates-2x-ionic-care-for-frizz-free-smooth-shiny-hair-new-model-blue-134879664.html",
+   "note": "الصفحة كاتبة ThermoShield وألواح أرغان أويل و2x ionic، EGP 3,299.00 وكان 10,000.00، '2 units left'، Add to cart."
+  }
+ ]
+}

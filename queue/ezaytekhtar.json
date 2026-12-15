@@ -3011,6 +3011,50 @@
    "note": "HP LaserJet MFP 137fnw ماكينة ليزر متعددة الوظائف: EGP 12,999.00 وكان 14,999.00، '5 units left'، Add to cart؛ Xerox B235 multifunction printer: EGP 22,000.00، 'Few units left'، Add to cart، والصفحة مش كاتبة سعر قبل الخصم. الاتنين مقروءين لايف 2026-12-15 10:59 القاهرة. الفئة جديدة على قناة إزاي تختار: مفيش طابعة في آخر 30 فيديو. الفرق 9,001 جنيه على نفس النوع.",
    "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:59 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing.",
    "published_at": "2026-12-15T12:01:00Z"
+  },
+  {
+   "id": "ez-136",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "إير فراير 1700 واط: بلاك أند ديكر 5.8 لتر بـ5,399 ولا فيليبس 6.2 لتر بـ6,499؟",
+   "hook": "نفس القدرة بالظبط، وفيليبس أغلى 1,100 جنيه مقابل نص لتر زيادة.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/blackdecker-digital-air-fryer-5.8-liters1700-watt-af700-b5-133621938.html|https://www.jumia.com.eg/philips-airfryerna23109-1700w-6.2l-black-133845955.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 15:24 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "BLACK+DECKER AF700-B5، 5.8 لتر و1700 واط، EGP 5,399.00 وكان 10,000.00 (خصم 46%)، '3 units left'، 4.5 من 5 من 11 تقييم، ومكتوب 'no warranty'؛ Philips NA231/09، 6.2 لتر و1700 واط، EGP 6,499.00 وكان 15,000.00، '3 units left'، 5 من 5، ومكتوب 'no warranty' كمان. الاتنين مقروءين لايف من صفحة المنتج 2026-12-15 15:24 القاهرة. الفئة جديدة على القناة: مفيش إير فراير في آخر 30 فيديو.",
+   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 15:24 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
+  },
+  {
+   "id": "ez-137",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "ميكروويف أريون: 25 لتر بـ5,499 ولا 30 لتر بـ5,899؟",
+   "hook": "نفس الماركة ونفس السلسلة، و5 لتر زيادة بـ400 جنيه بس.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html|https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-30-l1520-w-ar-mwd-30-s-black-135126436.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 15:25 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "Arion AR-MWD-25 S، جريل وديجيتال، 25 لتر و1320 واط، EGP 5,499.00 وكان 6,099.00، 'No ratings available'، Add to cart؛ Arion AR-MWD-30 S، جريل وديجيتال، 30 لتر و1520 واط، EGP 5,899.00 وكان 6,799.00، 'Few units left'، 'No ratings available'، Add to cart. الاتنين مقروءين لايف 2026-12-15 15:25 القاهرة، والاتنين ضمانهم 'Repair by Vendor'. الفئة جديدة: مفيش ميكروويف في آخر 30 فيديو.",
+   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 15:25 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
   }
  ],
  "vote_batches": [

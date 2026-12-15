@@ -3865,19 +3865,22 @@
    "day": null,
    "channel": "awelmarra-eg",
    "title": "ليه الخماسين بتيجي في الربيع؟",
-   "hook": "منخفضات جوية بتمر على الصحرا فتشيل الرمل معاها.",
+   "hook": "اسمها من الخمسين يوم اللي بعد دخول الربيع، وسرعتها بتوصل 140 كم في الساعة.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
-   "source_hint": "https://en.wikipedia.org/wiki/Khamsin",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "status": "approved",
+   "source_hint": "ويكيبيديا العربية، رياح الخماسين، مقروءة 2026-12-15 15:25 القاهرة",
+   "note": "اقتباس: 'رياح جنوبية شرقية فصلية جافة وحارة تأتي من الصحراء الكبرى محملة بآلاف الأطنان من الرمال تصل إلى مصر وبلاد الشام'، و'سميت بالخماسين لأنها تنشط في شهر أبريل بعد خمسين يوماً من الدخول في فصل الربيع'، و'تصل سرعة رياح الخماسين إلى 140 كم/س وتؤدي إلى ارتفاع سريع في درجات الحرارة وانخفاض في معدلات الرؤية'. المصدر https://ar.wikipedia.org/wiki/رياح_الخماسين",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "check_urls": null,
+   "voted_at": null,
+   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render."
   },
   {
    "id": "aw-068",
@@ -3922,19 +3925,22 @@
    "day": null,
    "channel": "awelmarra-eg",
    "title": "فيه كهوف تحت الصحرا؟",
-   "hook": "الصخر الجيري بيتحلل بالميه ويكوّن كهوف.",
+   "hook": "فيه كهف في مصر بيتقال إنه أطول كهف فيها، وقاعته الوحيدة طولها 700 متر.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
-   "source_hint": "https://en.wikipedia.org/wiki/Karst",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "status": "approved",
+   "source_hint": "Wikipedia، Sannur Cave، مقروء 2026-12-15 15:25 القاهرة",
+   "note": "اقتباس: 'Sannur Cave has only one chamber which is about 2,300 ft (700 m) long and 50 ft (20 m) in diameter. It is a limestone cave overlaid with alabaster created by thermal springs'، و'It is believed to be the longest cave in Egypt'، واكتشف في التمانينات على بعد 115 كم جنوب شرق القاهرة. المصدر https://en.wikipedia.org/wiki/Sannur_Cave",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "check_urls": null,
+   "voted_at": null,
+   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render."
   },
   {
    "id": "aw-071",
@@ -3979,19 +3985,22 @@
    "day": null,
    "channel": "awelmarra-eg",
    "title": "ليه مية الآبار في الصحرا بتبقى سخنة؟",
-   "hook": "المية بتيجي من عمق كبير فبتطلع بسخونة الأرض.",
+   "hook": "مية البئر بتسخن لأنها جاية من عمق كبير، والحرارة بتزيد مع العمق.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
-   "source_hint": "https://en.wikipedia.org/wiki/Artesian_well",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "status": "approved",
+   "source_hint": "Brazilian Journal of Geophysics، geothermal gradients in East Oweinat water wells، مقروء 2026-12-15 15:25 القاهرة",
+   "note": "اقتباس: 'temperatures were measured inside seven water wells in a remote area in the south Western Desert at East Oweinat. The average calculated temperature gradient was found to amount to 12 mK/m' — يعني حوالي 1.2 درجة مئوية كل 100 متر عمق. المصدر https://sbgf.org.br/revista/index.php/rbgf/article/view/2237",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "check_urls": null,
+   "voted_at": null,
+   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render."
   },
   {
    "id": "aw-074",
@@ -4036,19 +4045,22 @@
    "day": null,
    "channel": "awelmarra-eg",
    "title": "فيه غابات مانجروف في مصر؟",
-   "hook": "على ساحل البحر الأحمر فيه نباتات بتتحمل الملوحة.",
+   "hook": "فيه مانجروف في مصر على ساحل البحر الأحمر، ونوعين بس في الشرق الأوسط كله.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
-   "source_hint": "https://en.wikipedia.org/wiki/Mangrove",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "status": "approved",
+   "source_hint": "Springer، Mangroves in Egypt and the Middle East (2024)، مقروء 2026-12-15 15:25 القاهرة",
+   "note": "اقتباس: 'Only two mangrove species exist in the Middle East: Avicennia marina and Rhizophora mucronata'، و'Egypt … planted 0.3 million mangrove trees'، وإن مانجروف المنطقة قزمي وينمو متفرقاً وقليل المية الحلوة. المصدر https://link.springer.com/article/10.1007/s13762-024-05788-1",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "check_urls": null,
+   "voted_at": null,
+   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render."
   },
   {
    "id": "aw-077",
@@ -4074,19 +4086,22 @@
    "day": null,
    "channel": "awelmarra-eg",
    "title": "إيه اللي بيعمل الحفريات في وادي الحيتان؟",
-   "hook": "بحر قديم غطى المكان وساب حيواناته في الصخر.",
+   "hook": "وادي الحيتان فيه حفريات حيتان في آخر مرحلة إنها تفقد رجليها الخلفيتين.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
-   "source_hint": "https://en.wikipedia.org/wiki/Wadi_al-Hitan",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "status": "approved",
+   "source_hint": "UNESCO World Heritage Centre، Wadi Al-Hitan، مقروء 2026-12-15 15:25 القاهرة",
+   "note": "اقتباس: 'contains invaluable fossil remains of the earliest, and now extinct, suborder of whales, Archaeoceti'، و'The fossils of Al-Hitan show the youngest archaeocetes, in the last stages of losing their hind limbs'. المصدر https://whc.unesco.org/en/list/1186/",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "check_urls": null,
+   "voted_at": null,
+   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render."
   },
   {
    "id": "aw-079",
@@ -4188,19 +4203,22 @@
    "day": null,
    "channel": "awelmarra-eg",
    "title": "فيه زلازل في مصر؟",
-   "hook": "فيه نشاط ضعيف على حدود الصفائح وصدوع محلية.",
+   "hook": "مصر مش بعيدة عن الزلازل: أخطر منطقة عندها جنوب خليج السويس وشمال البحر الأحمر، وزلزال 365 دمر الإسكندرية.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
-   "source_hint": "https://en.wikipedia.org/wiki/List_of_earthquakes_in_Egypt",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "status": "approved",
+   "source_hint": "ويكيبيديا العربية، قائمة الزلازل في مصر، مقروءة 2026-12-15 15:25 القاهرة",
+   "note": "اقتباس من الصفحة: 'الخطر الزلزالي الأعلى في مصر يقع في الطرف الجنوبي لخليج السويس وشمال البحر الأحمر وحول خليج العقبة'. وفي جدول الزلازل: '21 يوليو 365، الإسكندرية (زلزال كريت 365)، عدة الآلاف، أكثر من 8.5 ميغاواط، شعر سكان مصر بآثار التسونامي وتضررت الإسكندرية بشدة'. المصدر https://ar.wikipedia.org/wiki/قائمة_الزلازل_في_مصر",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "check_urls": null,
+   "voted_at": null,
+   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render."
   },
   {
    "id": "aw-085",
@@ -4603,7 +4621,7 @@
    "day": null,
    "channel": "awelmarra-eg",
    "title": "إيه اللي بيعمل الرمل الأسود على شط رشيد؟",
-   "hook": "معادن ثقيلة جاية مع النيل وبيجمّعها الموج.",
+   "hook": "الرمل الأسود فيه معدن اسمه مونازايت، وفيه ثوريوم ويورانيوم ومعادن أرضية نادرة.",
    "script": {
     "facts": {},
     "clips": [
@@ -4677,15 +4695,18 @@
    },
    "cards": null,
    "package": null,
-   "status": "candidate",
-   "source_hint": "https://en.wikipedia.org/wiki/Black_sand",
-   "note": "held for review: 'لون الرمل بيقول لك جاي من إيه' and 'ليه الرمل بيصفر... وبيبيض' (2026-12-12/13) already covered what sand is made of. Black sand may read as the same lesson. Script and sources are written and stay with the topic.",
+   "status": "approved",
+   "source_hint": "Scientific Reports (Nature)، monazite in Egyptian black sand، مقروء 2026-12-15 15:25 القاهرة",
+   "note": "اقتباس: 'In Egyptian black sands, monazite is a precious mineral characterized by its composition, which includes crucial constituents such as thorium, trace amounts of uranium, and rare earth elements'. المصدر https://www.nature.com/articles/s41598-023-42287-8",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "check_urls": null,
+   "voted_at": null,
+   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render."
   },
   {
    "id": "aw-092",

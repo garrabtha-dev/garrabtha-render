@@ -1,0 +1,81 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/cheap_{shape}.png",
+   "cards/dear_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس الموديل",
+    "bullets": [
+     "إعلانين على جوميا",
+     "نفس القدرة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الإعلان الأول",
+    "bullets": [
+     "2,399 جنيه",
+     "كان 3,000"
+    ],
+    "image": "img/cheap.jpg"
+   },
+   {
+    "headline": "الإعلان التاني",
+    "bullets": [
+     "3,599 جنيه",
+     "كان 3,999"
+    ],
+    "image": "img/dear.jpg"
+   },
+   {
+    "headline": "القدرة",
+    "bullets": [
+     "2500 واط",
+     "على الصفحتين"
+    ],
+    "image": "img/cheap.jpg"
+   },
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "نفس الحاجة",
+     "على المتجر نفسه"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "صفحتين جوميا",
+     "وقت بناء الفيديو"
+    ],
+    "image": null
+   }
+  ]
+ }
+}

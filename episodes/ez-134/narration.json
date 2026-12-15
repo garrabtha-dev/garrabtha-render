@@ -1,0 +1,25 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "gap": {
+   "expr": "listing.kisonli.price - listing.sodo.price"
+  }
+ },
+ "lines": {
+  "00": "هيدفونين بلوتوث، والفرق بينهم مش في السعر بس.",
+  "01": "SODO سعرها {listing.sodo.price} جنيه، وكانت {listing.sodo.was}.",
+  "02": "Kisonli سعرها {listing.kisonli.price} جنيه، وكانت {listing.kisonli.was}.",
+  "03": "الفرق بينهم {fact.gap} جنيه، وده حسابي أنا من السعرين.",
+  "04": "SODO أوفر إير للسمع والكلام، وKisonli هيدسِت جيمنج بميك وإضاءة ملوّنة.",
+  "05": "SODO عندها {listing.sodo.reviews} تقييم بمتوسط {listing.sodo.rating} من {listing.sodo.rating_max}، وKisonli لسه مفيش عليها تقييمات.",
+  "06": "الأسعار وقت بناء الفيديو، والسعر لوحده مش كفاية تحدد الاستخدام."
+ }
+}

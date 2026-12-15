@@ -1,8 +1,29 @@
 {
-  "episode": "aw-090",
-  "slot": "2026-12-15T04:28:00Z",
-  "ids": {
-    "short": "72hnHH6JfFk"
-  },
-  "published_at": null
+ "episode": "aw-090",
+ "slot": "2026-12-15T04:28:00Z",
+ "ids": {
+  "short": "72hnHH6JfFk"
+ },
+ "published_at": "2026-12-15T04:28:00Z",
+ "read_back": {
+  "at": "2026-12-15T04:29:02Z",
+  "videos": {
+   "72hnHH6JfFk": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-15T06:29:05+02:00",
+  "route": "tools/yt_comment.py with the aw token",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 via videos.list",
+  "ids": [
+   "72hnHH6JfFk"
+  ]
+ },
+ "note": "short-only run; Short title 'الملح هو اللي بيفضل' from the last clip the Short keeps"
 }

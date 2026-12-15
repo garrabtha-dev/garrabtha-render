@@ -2982,6 +2982,28 @@
    "voted_at": null,
    "note": "SODO SD-1004 هيدفون بلوتوث أوفر إير: EGP 318.00 وكان 750.00، '9 units left'، Add to cart؛ Kisonli A16 هيدسِت جيمنج بلوتوث بميك وRGB: EGP 756.00 وكان 840.00، '1 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:57-10:58 القاهرة. الفئة جديدة على قناة إزاي تختار: مفيش هيدفون في آخر 30 فيديو (اللي اتعمل ساوند بار).",
    "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 10:58 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
+  },
+  {
+   "id": "ez-135",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "ماكينة طباعة متعددة الوظائف: HP بـ12,999 ولا Xerox بـ22,000؟",
+   "hook": "الاتنين ليزر ومتعددة الوظائف، والفرق 9,001 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/hp-laserjet-mfp-137fnw-multifunctional-laser-printer-17457384.html|https://www.jumia.com.eg/xerox-b235-multifunction-printer-33190454.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:59 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "HP LaserJet MFP 137fnw ماكينة ليزر متعددة الوظائف: EGP 12,999.00 وكان 14,999.00، '5 units left'، Add to cart؛ Xerox B235 multifunction printer: EGP 22,000.00، 'Few units left'، Add to cart، والصفحة مش كاتبة سعر قبل الخصم. الاتنين مقروءين لايف 2026-12-15 10:59 القاهرة. الفئة جديدة على قناة إزاي تختار: مفيش طابعة في آخر 30 فيديو. الفرق 9,001 جنيه على نفس النوع.",
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:59 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing."
   }
  ],
  "vote_batches": [

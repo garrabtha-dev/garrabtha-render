@@ -12,9 +12,18 @@
     "kind": "short",
     "privacyStatus": "public",
     "publishAt": null,
-    "commentCount": null
+    "commentCount": "1"
    }
   }
  },
- "note": "short-only run: the long master was never uploaded; public at 01:06:58Z read-back after the 01:05:00Z publishAt"
+ "note": "short-only run: the long master was never uploaded; public at 01:06:58Z read-back after the 01:05:00Z publishAt",
+ "comment": {
+  "posted_at": "2026-12-15T03:19:46+02:00",
+  "route": "cloud browser UI as @ezaytekhtar",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 via videos.list, text read back on the Shorts page",
+  "ids": [
+   "vn2GWwqeoPc"
+  ]
+ }
 }

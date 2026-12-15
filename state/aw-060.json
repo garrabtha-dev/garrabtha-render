@@ -4,6 +4,26 @@
  "ids": {
   "short": "C5IcekMxqgs"
  },
- "published_at": null,
- "note": "short-only run. Short title set to 'المياه بترسم الخريطة' through the API at 01:28Z because topic_package had written the long title into every variant; the package and topic_package.py were fixed the same night."
+ "published_at": "2026-12-15T01:37:00Z",
+ "note": "short-only run. Short title set to 'المياه بترسم الخريطة' through the API at 01:28Z because topic_package had written the long title into every variant; the package and topic_package.py were fixed the same night.",
+ "read_back": {
+  "at": "2026-12-15T01:38:13Z",
+  "videos": {
+   "C5IcekMxqgs": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-15T03:38:16+02:00",
+  "route": "tools/yt_comment.py with the aw token (force-ssl grant)",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 via videos.list, comment id Ugy1WlfiqQmvIMx4WRl4AaABAg",
+  "ids": [
+   "C5IcekMxqgs"
+  ]
+ }
 }

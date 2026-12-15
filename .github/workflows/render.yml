@@ -73,7 +73,7 @@ concurrency:
 
 jobs:
   render:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
@@ -87,86 +87,40 @@ jobs:
       - name: Validate repo data files
         run: python3 tools/validate_repo.py
 
-      - name: Restore a cached ffmpeg
-        id: ffcache
-        uses: actions/cache@v4
-        with:
-          path: ~/ffbin
-          key: ffmpeg-static-${{ runner.os }}-${{ runner.arch }}-v2
-
       - name: Install ffmpeg
-        # Three renders on 2026-12-15 sat in this step for 10-16 minutes while their
-        # publishAt passed: the runner image has no ffmpeg, so every run fell through
-        # to apt-get update against a slow mirror with no bound. Now the step takes a
-        # static build (cached after the first run), bounds every network call, and
-        # falls back to apt without an update first. A missing ffmpeg fails the run in
-        # minutes instead of eating the slot.
+        # The distro package, not a downloaded binary. This step runs on a runner
+        # that then holds the channel's YouTube credentials, so the ffmpeg it
+        # executes comes from Canonical, is pinned by the runner image below, and
+        # is the same build every time - not whatever "latest" a third party
+        # published overnight.
         #
-        # 2026-12-15 01:22Z: the first version of this step died here in 13 seconds.
-        # johnvansickle.com answered with something that was not an xz archive, and
-        # `src=$(find ...)` returned find's non-zero status (permission-denied dirs
-        # under /tmp), which killed the script under bash -e before the apt fallback
-        # ever ran. Every step of the chain is now tolerant, and the archive is
-        # verified before it is extracted.
-        timeout-minutes: 10
+        # History: on 2026-12-15 three renders sat in this step for 10-16 minutes
+        # because the image has no ffmpeg and the step called apt-get update with
+        # no bound. Every call is bounded now, and `install` is tried before
+        # `update` because the image usually still has usable package lists.
+        timeout-minutes: 12
         run: |
           set -uo pipefail
-          if [ -x "$HOME/ffbin/ffmpeg" ]; then
-            export PATH="$HOME/ffbin:$PATH"
-            echo "$HOME/ffbin" >> "$GITHUB_PATH"
-          fi
-          have_ff() {
-            command -v ffmpeg >/dev/null 2>&1 && command -v ffprobe >/dev/null 2>&1
-          }
+          have_ff() { command -v ffmpeg >/dev/null 2>&1 && command -v ffprobe >/dev/null 2>&1; }
           if have_ff; then
-            echo "ffmpeg ready: $(command -v ffmpeg)"
+            echo "ffmpeg already on the runner: $(command -v ffmpeg)"
             ffmpeg -version | head -1
             exit 0
           fi
-          mkdir -p "$HOME/ffbin" /tmp/ffx
-          for url in \
-            https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz \
-            https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz ; do
-            echo "trying $url"
-            rm -f /tmp/ff.tar.xz
-            if ! curl -fsSL --retry 2 --max-time 150 "$url" -o /tmp/ff.tar.xz; then
-              echo "download failed: $url"
-              continue
-            fi
-            if ! tar -tJf /tmp/ff.tar.xz >/dev/null 2>&1; then
-              echo "not an xz archive: $url"
-              continue
-            fi
-            rm -rf /tmp/ffx/* 2>/dev/null || true
-            tar -xJf /tmp/ff.tar.xz -C /tmp/ffx 2>/dev/null || true
-            bin=$(find /tmp/ffx -type f -name ffmpeg 2>/dev/null | head -1 || true)
-            if [ -n "$bin" ]; then
-              dir=$(dirname "$bin")
-              cp "$dir/ffmpeg" "$HOME/ffbin/ffmpeg" || true
-              if [ -f "$dir/ffprobe" ]; then cp "$dir/ffprobe" "$HOME/ffbin/ffprobe" || true; fi
-              chmod +x "$HOME/ffbin/ffmpeg" 2>/dev/null || true
-              chmod +x "$HOME/ffbin/ffprobe" 2>/dev/null || true
-              echo "static build taken from $url"
-              break
-            fi
-            echo "no ffmpeg binary inside $url"
-          done
-          export PATH="$HOME/ffbin:$PATH"
-          echo "$HOME/ffbin" >> "$GITHUB_PATH"
+          echo "installing the distro package"
+          timeout 240 sudo apt-get install -y --no-install-recommends ffmpeg || true
           if ! have_ff; then
-            echo "no static build landed; trying apt without an update first"
-            timeout 150 sudo apt-get install -y ffmpeg || true
-          fi
-          if ! have_ff; then
-            echo "apt install did not land it; updating lists and retrying"
-            timeout 240 sudo apt-get update || true
-            timeout 240 sudo apt-get install -y ffmpeg || true
+            echo "install did not land it; refreshing package lists and retrying"
+            timeout 300 sudo apt-get update || true
+            timeout 300 sudo apt-get install -y --no-install-recommends ffmpeg || true
           fi
           if ! command -v ffmpeg >/dev/null 2>&1; then
-            echo "::error::no ffmpeg on this runner and no static build landed"; exit 1
+            echo "::error::no ffmpeg on this runner and the distro install did not land it"
+            exit 1
           fi
           if ! command -v ffprobe >/dev/null 2>&1; then
-            echo "::error::ffmpeg is present but ffprobe is not"; exit 1
+            echo "::error::ffmpeg is present but ffprobe is not"
+            exit 1
           fi
           ffmpeg -version | head -3
           ffprobe -version | head -1

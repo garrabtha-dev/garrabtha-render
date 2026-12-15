@@ -1,0 +1,58 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "طمي مش تراب محلي",
+    "bullets": [
+     "طمي النيل",
+     "نزل مع المياه"
+    ]
+   },
+   {
+    "headline": "بعد السد العالي",
+    "bullets": [
+     "طمي أقل",
+     "ومغذيات أقل"
+    ]
+   },
+   {
+    "headline": "التربة بقت أفقر",
+    "bullets": [
+     "تربة أفقر",
+     "سماد أكتر"
+    ]
+   },
+   {
+    "headline": "هدية النيل",
+    "bullets": [
+     "هدية النيل",
+     "قلّت"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Nile Delta — read 2026-12-15"
+ }
+}

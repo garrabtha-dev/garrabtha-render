@@ -1,0 +1,58 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "مش درجة واحدة",
+    "bullets": [
+     "مش نفس الدرجة",
+     "في كل مكان"
+    ]
+   },
+   {
+    "headline": "البخر بيسيب الملح",
+    "bullets": [
+     "بخر أعلى في الشرق",
+     "ويسيب الملح"
+    ]
+   },
+   {
+    "headline": "كل ما تروح شرق",
+    "bullets": [
+     "مستوى أقل",
+     "ملوحة أكتر"
+    ]
+   },
+   {
+    "headline": "بخر ومياه داخلة",
+    "bullets": [
+     "بخر",
+     "ومياه داخلة"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Mediterranean Sea — read 2026-12-15"
+ }
+}

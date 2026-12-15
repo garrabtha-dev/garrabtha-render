@@ -1,0 +1,58 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "بتنمو مش بتيتمر",
+    "bullets": [
+     "بتنمو في أماكن كتير",
+     "بس مش كلها بتمر"
+    ]
+   },
+   {
+    "headline": "زينة مش تمر",
+    "bullets": [
+     "في إيطاليا",
+     "زينة بس"
+    ]
+   },
+   {
+    "headline": "الجو الحر شرط",
+    "bullets": [
+     "محتاج حر",
+     "مش جو معتدل"
+    ]
+   },
+   {
+    "headline": "حصاد على مرات",
+    "bullets": [
+     "مش بتستوي مع بعض",
+     "حصاد على مرات"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Date palm — read 2026-12-15"
+ }
+}

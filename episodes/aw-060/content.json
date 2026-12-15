@@ -1,0 +1,58 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "مياه تحت الأرض",
+    "bullets": [
+     "مياه جوفية",
+     "بتطلع للسطح"
+    ]
+   },
+   {
+    "headline": "المياه جاية منين",
+    "bullets": [
+     "عين أو نهر",
+     "أو خزان جوفي"
+    ]
+   },
+   {
+    "headline": "طبيعي أو ببير",
+    "bullets": [
+     "بشكل طبيعي",
+     "أو ببير محفور"
+    ]
+   },
+   {
+    "headline": "المياه بترسم الخريطة",
+    "bullets": [
+     "المياه",
+     "هي اللي بتحكم"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Oasis — read 2026-12-15"
+ }
+}

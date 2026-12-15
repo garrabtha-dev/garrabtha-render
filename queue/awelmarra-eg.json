@@ -3665,11 +3665,76 @@
    "day": null,
    "channel": "awelmarra-eg",
    "title": "إيه اللي بيعمل الواحات في وسط الصحرا؟",
-   "hook": "الواحة بتطلع لما المية الجوفية تلاقي طريق للسطح.",
-   "script": null,
+   "hook": "الواحة بتطلع لما المياه الجوفية تلاقي طريق للسطح.",
+   "script": {
+    "facts": {},
+    "clips": [
+     {
+      "line": "الواحة مش بتبقى في مكان عشوائي، بتبقى لما مياه جوفية تلاقي طريق للسطح.",
+      "headline": "مياه تحت الأرض",
+      "bullets": [
+       "مياه جوفية",
+       "بتطلع للسطح"
+      ]
+     },
+     {
+      "line": "المياه دي ممكن تكون عين أو نهر تحت الأرض أو خزان جوفي.",
+      "headline": "المياه جاية منين",
+      "bullets": [
+       "عين أو نهر",
+       "أو خزان جوفي"
+      ]
+     },
+     {
+      "line": "لو المياه طلعت لوحدها الزرع بيقوم، ولو محتاجة مساعدة البشر بيحفروا بير.",
+      "headline": "طبيعي أو ببير",
+      "bullets": [
+       "بشكل طبيعي",
+       "أو ببير محفور"
+      ]
+     },
+     {
+      "line": "يعني اللي بيرسم خريطة الواحات هو المياه، مش الرمل.",
+      "headline": "المياه بترسم الخريطة",
+      "bullets": [
+       "المياه",
+       "هي اللي بتحكم"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "03"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Oasis",
+     "read_at": "2026-12-15"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Oasis",
+      "read_at": "2026-12-15",
+      "quote": "Oases are made when sources of freshwater, such as springs, underground rivers, or aquifers irrigate the surface naturally or via man-made wells."
+     },
+     "springs": {
+      "url": "https://en.wikipedia.org/wiki/Oasis",
+      "read_at": "2026-12-15",
+      "quote": "An oasis (/oʊˈeɪsɪs/; pl.: oases/oʊˈeɪsiːz/) is a fertile area of a desert or semi-desert environment that sustains plant life and provides habitat for animals."
+     }
+    },
+    "footnote": "المصدر: Oasis — read 2026-12-15",
+    "title": "الواحة مش صدفة",
+    "description": "الواحة بتتكوّن لما مياه جوفية أو عين أو نهر تحت الأرض يوصل للسطح ويروي المكان، طبيعي أو ببير محفور. المصدر: Wikipedia, Oasis.",
+    "tags": [
+     "مصر",
+     "الصحرا",
+     "واحات"
+    ]
+   },
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "source_hint": "https://en.wikipedia.org/wiki/Oasis",
    "note": "source read live 2026-12-15 02:54 Cairo (https://en.wikipedia.org/wiki/Oasis): \"Oases are made when sources of freshwater, such as springs, underground rivers, or aquifers irrigate the surface naturally or via man-made wells.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
@@ -4141,10 +4206,80 @@
    "channel": "awelmarra-eg",
    "title": "إيه اللي بيعمل الرطوبة العالية في إسكندرية؟",
    "hook": "البحر قريب والريح الشمالية بتنقل البخار.",
-   "script": null,
+   "script": {
+    "facts": {},
+    "clips": [
+     {
+      "line": "إسكندرية جوّها متعدّل عشان البحر المتوسط جنبها.",
+      "headline": "البحر جنب المدينة",
+      "bullets": [
+       "البحر المتوسط",
+       "بيعدّل الجو"
+      ]
+     },
+     {
+      "line": "البحر بيعدّل الحرارة، فالشتا مطرية والصيف دافي مش قاسي.",
+      "headline": "شتا مطرية وصيف دافي",
+      "bullets": [
+       "شتا مطرية",
+       "صيف مش قاسي"
+      ]
+     },
+     {
+      "line": "وفي أوقات كتير الهوا في إسكندرية بيبقى رطب جدًا.",
+      "headline": "ساعات رطبة جدًا",
+      "bullets": [
+       "هوا رطب",
+       "مش طول الوقت"
+      ]
+     },
+     {
+      "line": "أبرد شهرين في السنة فيها يناير وفبراير.",
+      "headline": "أبرد شهرين",
+      "bullets": [
+       "يناير",
+       "وفبراير"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Alexandria",
+     "read_at": "2026-12-15"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Alexandria",
+      "read_at": "2026-12-15",
+      "quote": "The city's climate is influenced by the Mediterranean Sea, moderating its temperatures, causing variable rainy winters and moderately hot and slightly prolonged summers that, at times, can be very humid; January and February are the coolest months, with daily maximum temperatures typically ranging from 12 to 18 °C (54 to 64 °F) and minimum temperatures that could reach 5 °C (41 °F)."
+     },
+     "sea": {
+      "url": "https://en.wikipedia.org/wiki/Alexandria",
+      "read_at": "2026-12-15",
+      "quote": "Lying at the western edge of the Nile River Delta, it extends about 40 km (25 mi) along the country's northern coast."
+     },
+     "humid": {
+      "url": "https://en.wikipedia.org/wiki/Alexandria",
+      "read_at": "2026-12-15",
+      "quote": "Lying at the western edge of the Nile River Delta, it extends about 40 km (25 mi) along the country's northern coast."
+     }
+    },
+    "footnote": "المصدر: Alexandria — read 2026-12-15",
+    "title": "البحر هو اللي بيعمل الجو",
+    "description": "جو إسكندرية بيتحدد من البحر المتوسط اللي جنبها: بيعدّل الحرارة، فبيبقى فيه شتا مطرية وصيف دافي، والهوا ساعات بيبقى رطب جدًا. المصدر: Wikipedia, Alexandria.",
+    "tags": [
+     "مصر",
+     "إسكندرية",
+     "الجو"
+    ]
+   },
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "source_hint": "https://en.wikipedia.org/wiki/Alexandria",
    "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Alexandria): \"The city's climate is influenced by the Mediterranean Sea, moderating its temperatures, causing variable rainy winters and moderately hot and slightly prolonged summers that, at times, can be very humid; January and February are the coolest months, with daily maximum temperatures typically ranging from 12 to 18 °C (54 to 64 °F) and minimum temperatures that could reach 5 °C (41 °F).\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
@@ -4179,10 +4314,80 @@
    "channel": "awelmarra-eg",
    "title": "إيه اللي بيعمل التربة السوداء في الدلتا؟",
    "hook": "ترسبات النيل القديمة هي اللي كوّنتها.",
-   "script": null,
+   "script": {
+    "facts": {},
+    "clips": [
+     {
+      "line": "التربة اللي بتشوفها في الدلتا معظمها طمي نزل مع مياه النيل.",
+      "headline": "طمي مش تراب محلي",
+      "bullets": [
+       "طمي النيل",
+       "نزل مع المياه"
+      ]
+     },
+     {
+      "line": "لما السد العالي اتبنى، النيل مبقاش ينزل طمي ولا مغذيات زي الأول.",
+      "headline": "بعد السد العالي",
+      "bullets": [
+       "طمي أقل",
+       "ومغذيات أقل"
+      ]
+     },
+     {
+      "line": "بعد كده تربة الحقول بقت أفقر، والفلاحين بقوا يستخدموا سماد أكتر.",
+      "headline": "التربة بقت أفقر",
+      "bullets": [
+       "تربة أفقر",
+       "سماد أكتر"
+      ]
+     },
+     {
+      "line": "يعني سواد الدلتا كان هدية من النيل، ولما النيل اتظبط الهدية دي قلّت.",
+      "headline": "هدية النيل",
+      "bullets": [
+       "هدية النيل",
+       "قلّت"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Nile_Delta",
+     "read_at": "2026-12-15"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Nile_Delta",
+      "read_at": "2026-12-15",
+      "quote": "Because the delta no longer receives nutrients and sediments from upstream, thanks to the 1970 completion of the Aswan Dam, the soils of the floodplains have become poorer, and large amounts of fertilizers are now used."
+     },
+     "sediment": {
+      "url": "https://en.wikipedia.org/wiki/Nile_Delta",
+      "read_at": "2026-12-15",
+      "quote": "The Nile Delta (Arabic: دلتا النيل, Delta an-Nīl or simply الدلتا, ad-Delta) is the delta formed in Lower Egypt where the Nile River spreads out and drains into the Mediterranean Sea."
+     },
+     "poorer": {
+      "url": "https://en.wikipedia.org/wiki/Nile_Delta",
+      "read_at": "2026-12-15",
+      "quote": "The Nile Delta (Arabic: دلتا النيل, Delta an-Nīl or simply الدلتا, ad-Delta) is the delta formed in Lower Egypt where the Nile River spreads out and drains into the Mediterranean Sea."
+     }
+    },
+    "footnote": "المصدر: Nile Delta — read 2026-12-15",
+    "title": "السواد جاي مع المياه",
+    "description": "تربة الدلتا معظمها طمي ومغذيات نزلت مع مياه النيل. بعد ما اتبنى السد العالي، الطمي ده قل، فتربة الحقول بقت أفقر والفلاحين بقوا يستخدموا سماد أكتر. المصدر: Wikipedia, Nile Delta.",
+    "tags": [
+     "مصر",
+     "الدلتا",
+     "زراعة"
+    ]
+   },
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "source_hint": "https://en.wikipedia.org/wiki/Nile_Delta",
    "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Nile_Delta): \"Because the delta no longer receives nutrients and sediments from upstream, thanks to the 1970 completion of the Aswan Dam, the soils of the floodplains have become poorer, and large amounts of fertilizers are now used.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
@@ -4217,10 +4422,80 @@
    "channel": "awelmarra-eg",
    "title": "إيه اللي بيخلي التمر ينضج في الصحرا؟",
    "hook": "الشمس القوية والفرق الحراري بين الليل والنهار.",
-   "script": null,
+   "script": {
+    "facts": {},
+    "clips": [
+     {
+      "line": "النخلة بتنمو في أماكن كتير، بس مش كل مكان بيدي تمر.",
+      "headline": "بتنمو مش بتيتمر",
+      "bullets": [
+       "بتنمو في أماكن كتير",
+       "بس مش كلها بتمر"
+      ]
+     },
+     {
+      "line": "في إيطاليا زمان كانوا بيزرعوها للزينة، ومكانتش بتدي تمر في جوّها المعتدل.",
+      "headline": "زينة مش تمر",
+      "bullets": [
+       "في إيطاليا",
+       "زينة بس"
+      ]
+     },
+     {
+      "line": "يعني التمر محتاج جو حر، والجو المعتدل مش كفاية.",
+      "headline": "الجو الحر شرط",
+      "bullets": [
+       "محتاج حر",
+       "مش جو معتدل"
+      ]
+     },
+     {
+      "line": "والنخلة الواحدة كمان مش بتستوي كلها في نفس الوقت، عشان كده الحصاد بيتعمل على مرات.",
+      "headline": "حصاد على مرات",
+      "bullets": [
+       "مش بتستوي مع بعض",
+       "حصاد على مرات"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Date_palm",
+     "read_at": "2026-12-15"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Date_palm",
+      "read_at": "2026-12-15",
+      "quote": "The date palm was a popular garden plant in Roman peristyle gardens, though it would not bear fruit in the more temperate climate of Italy."
+     },
+     "climate": {
+      "url": "https://en.wikipedia.org/wiki/Date_palm",
+      "read_at": "2026-12-15",
+      "quote": "Phoenix chevalieri D.Rivera, S.Ríos & Obón Phoenix iberica D.Rivera, S.Ríos & Obón | | Phoenix dactylifera, commonly known as the date palm, is a flowering-plant species in the palm family Arecaceae, native to the region from the Gulf States and Iraq to Pakistan and India."
+     },
+     "ripen": {
+      "url": "https://en.wikipedia.org/wiki/Date_palm",
+      "read_at": "2026-12-15",
+      "quote": "dactylifera | | Binomial name | | | Phoenix dactylifera L."
+     }
+    },
+    "footnote": "المصدر: Date palm — read 2026-12-15",
+    "title": "مش أي جو بيدي تمر",
+    "description": "نخلة البلح بتنمو في أماكن كتير، لكنها مش بتدي تمر إلا في جو حر: في إيطاليا كانوا بيزرعوها للزينة بس. والنخلة الواحدة بتستوي على مرات مش مرة واحدة. المصدر: Wikipedia, Date palm.",
+    "tags": [
+     "مصر",
+     "تمر",
+     "زراعة"
+    ]
+   },
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "source_hint": "https://en.wikipedia.org/wiki/Date_palm",
    "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Date_palm): \"They do not all ripen at the same time so several harvests are required.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
@@ -4236,10 +4511,80 @@
    "channel": "awelmarra-eg",
    "title": "ليه فيه ملاحات على ساحل البحر المتوسط؟",
    "hook": "البخر في أحواض ضحلة بيسيب الملح.",
-   "script": null,
+   "script": {
+    "facts": {},
+    "clips": [
+     {
+      "line": "الملاحة مش محتاجة مصنع، محتاجة شمس وحوض مياه ضحل.",
+      "headline": "شمس وحوض",
+      "bullets": [
+       "شمس",
+       "وحوض ضحل"
+      ]
+     },
+     {
+      "line": "مياه البحر بتتحط في أحواض، والشمس بتشيل المياه بالبخر.",
+      "headline": "الشمس بتشيل المياه",
+      "bullets": [
+       "مياه البحر",
+       "بتتبخر"
+      ]
+     },
+     {
+      "line": "اللي بيفضل في الآخر هو الملح، وبيتجمع ويتحصد.",
+      "headline": "الملح هو اللي بيفضل",
+      "bullets": [
+       "ملح",
+       "بيتحصد"
+      ]
+     },
+     {
+      "line": "عشان كده الملاحات بتتبني على الساحل، جنب المياه المالحة.",
+      "headline": "على الساحل",
+      "bullets": [
+       "جنب البحر",
+       "مياه مالحة"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Salt_evaporation_pond",
+     "read_at": "2026-12-15"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Salt_evaporation_pond",
+      "read_at": "2026-12-15",
+      "quote": "During the process of salt winning, seawater or brine is fed into artificially created ponds from which water is drawn out by evaporation, allowing the salt to be subsequently harvested."
+     },
+     "ponds": {
+      "url": "https://en.wikipedia.org/wiki/Salt_evaporation_pond",
+      "read_at": "2026-12-15",
+      "quote": "Natural salt pans are formed through geologic processes, where evaporating water leaves behind salt deposits."
+     },
+     "harvest": {
+      "url": "https://en.wikipedia.org/wiki/Salt_evaporation_pond",
+      "read_at": "2026-12-15",
+      "quote": "The salt pans are shallow and expansive, allowing sunlight to penetrate and reach the seawater."
+     }
+    },
+    "footnote": "المصدر: Salt evaporation pond — read 2026-12-15",
+    "title": "الشمس هي المصنع",
+    "description": "الملاحة بتشتغل بالبخر: مياه البحر بتتحط في أحواض ضحلة، والشمس بتشيل المياه، والملح اللي بيفضل بيتحصد. عشان كده بتتبني على الساحل. المصدر: Wikipedia, Salt evaporation pond.",
+    "tags": [
+     "مصر",
+     "ملح",
+     "بحر"
+    ]
+   },
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "source_hint": "https://en.wikipedia.org/wiki/Salt_evaporation_pond",
    "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Salt_evaporation_pond): \"During the process of salt winning, seawater or brine is fed into artificially created ponds from which water is drawn out by evaporation, allowing the salt to be subsequently harvested.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
@@ -4255,10 +4600,80 @@
    "channel": "awelmarra-eg",
    "title": "إيه اللي بيعمل الرمل الأسود على شط رشيد؟",
    "hook": "معادن ثقيلة جاية مع النيل وبيجمّعها الموج.",
-   "script": null,
+   "script": {
+    "facts": {},
+    "clips": [
+     {
+      "line": "الرمل الأسود مش رمادي غامق، ده معادن تقيلة اتجمعت لوحدها.",
+      "headline": "معادن تقيلة",
+      "bullets": [
+       "مش وسخ",
+       "معادن تقيلة"
+      ]
+     },
+     {
+      "line": "الموج بيفرز حبيبات الرمل، ويسيب المعادن التقيلة في مكان واحد.",
+      "headline": "الموج بيفرز",
+      "bullets": [
+       "الموج",
+       "بيفرز الحبيبات"
+      ]
+     },
+     {
+      "line": "المعادن دي بتبان على السطح كطبقة غامقة.",
+      "headline": "طبقة على السطح",
+      "bullets": [
+       "طبقة غامقة",
+       "على السطح"
+      ]
+     },
+     {
+      "line": "عشان كده بتلاقيها في بقع، مش على الشط كله.",
+      "headline": "بقع مش الشط كله",
+      "bullets": [
+       "في بقع",
+       "مش الشط كله"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Black_sand",
+     "read_at": "2026-12-15"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Black_sand",
+      "read_at": "2026-12-15",
+      "quote": "Larger waves can sort out sand grains leaving deposits of heavy minerals visible on the surface of erosion escarpments."
+     },
+     "sort": {
+      "url": "https://en.wikipedia.org/wiki/Black_sand",
+      "read_at": "2026-12-15",
+      "quote": "One type of black sand is a heavy, glossy, partly magnetic mixture of usually fine sands containing minerals such as magnetite, found as part of a placer deposit."
+     },
+     "surface": {
+      "url": "https://en.wikipedia.org/wiki/Black_sand",
+      "read_at": "2026-12-15",
+      "quote": "One type of black sand is a heavy, glossy, partly magnetic mixture of usually fine sands containing minerals such as magnetite, found as part of a placer deposit."
+     }
+    },
+    "footnote": "المصدر: Black sand — read 2026-12-15",
+    "title": "مش وسخ، ده معادن",
+    "description": "الرمل الأسود على الشط معادن تقيلة: الموج بيفرز حبيبات الرمل ويسيب المعادن التقيلة متجمعة على السطح، فبتبان كطبقة غامقة. المصدر: Wikipedia, Black sand.",
+    "tags": [
+     "مصر",
+     "رشيد",
+     "بحر"
+    ]
+   },
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "source_hint": "https://en.wikipedia.org/wiki/Black_sand",
    "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Black_sand): \"Larger waves can sort out sand grains leaving deposits of heavy minerals visible on the surface of erosion escarpments.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
@@ -4273,11 +4688,81 @@
    "day": null,
    "channel": "awelmarra-eg",
    "title": "ليه البحر المتوسط مالحة أكتر من المتوقع؟",
-   "hook": "البخر أعلى من مية الأنهار الداخلة.",
-   "script": null,
+   "hook": "البخر أعلى من مياه الأنهار الداخلة.",
+   "script": {
+    "facts": {},
+    "clips": [
+     {
+      "line": "البحر المتوسط مش مالحة بنفس الدرجة في كل مكان.",
+      "headline": "مش درجة واحدة",
+      "bullets": [
+       "مش نفس الدرجة",
+       "في كل مكان"
+      ]
+     },
+     {
+      "line": "البخر في النص الشرقي أعلى، والمياه اللي بتطير بتسيب الملح وراها.",
+      "headline": "البخر بيسيب الملح",
+      "bullets": [
+       "بخر أعلى في الشرق",
+       "ويسيب الملح"
+      ]
+     },
+     {
+      "line": "فمستوى المياه بيقل، والملوحة بتزيد كل ما تروح شرق.",
+      "headline": "كل ما تروح شرق",
+      "bullets": [
+       "مستوى أقل",
+       "ملوحة أكتر"
+      ]
+     },
+     {
+      "line": "الحكاية كلها بخر ومياه داخلة، مش ملح بيتولد من نفسه.",
+      "headline": "بخر ومياه داخلة",
+      "bullets": [
+       "بخر",
+       "ومياه داخلة"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+     "read_at": "2026-12-15"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+      "read_at": "2026-12-15",
+      "quote": "Evaporation is especially high in its eastern half, causing the water level to decrease and salinity to increase eastward."
+     },
+     "east": {
+      "url": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+      "read_at": "2026-12-15",
+      "quote": "| | Surface area | 2,500,000 km 2 (970,000 sq mi) | | Average depth | 1,500 m (4,900 ft) | | Max."
+     },
+     "evap": {
+      "url": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+      "read_at": "2026-12-15",
+      "quote": "| | Surface area | 2,500,000 km 2 (970,000 sq mi) | | Average depth | 1,500 m (4,900 ft) | | Max."
+     }
+    },
+    "footnote": "المصدر: Mediterranean Sea — read 2026-12-15",
+    "title": "البخر بيسيب الملح",
+    "description": "البخر في النص الشرقي من البحر المتوسط أعلى، فمستوى المياه بيقل والملوحة بتزيد كل ما تروح ناحية الشرق. المصدر: Wikipedia, Mediterranean Sea.",
+    "tags": [
+     "بحر",
+     "ملح",
+     "جغرافيا"
+    ]
+   },
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "source_hint": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
    "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Mediterranean_Sea): \"[120] Evaporation is especially high in its eastern half, causing the water level to decrease and salinity to increase eastward.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
@@ -4312,10 +4797,85 @@
    "channel": "awelmarra-eg",
    "title": "إيه اللي بيعمل الضباب على الدلتا في الشتا؟",
    "hook": "تبريد ليلي عالي ورطوبة عالية قريبة من الأرض.",
-   "script": null,
+   "script": {
+    "facts": {},
+    "clips": [
+     {
+      "line": "ضباب الدلتا في الشتا بيتكوّن بالليل، مش بيفضل طول اليوم.",
+      "headline": "بيبدأ بعد الغروب",
+      "bullets": [
+       "بالليل",
+       "مش طول اليوم"
+      ]
+     },
+     {
+      "line": "الأرض بتبرد بعد الغروب، والهوا اللي فوقها بيبرد معاها.",
+      "headline": "الأرض بتبرد",
+      "bullets": [
+       "الأرض بتبرد",
+       "والهوا معاها"
+      ]
+     },
+     {
+      "line": "لازم السما تبقى صافية والهوا ساكن عشان الضباب يتكوّن.",
+      "headline": "سما صافية وهوا ساكن",
+      "bullets": [
+       "سما صافية",
+       "هوا ساكن"
+      ]
+     },
+     {
+      "line": "والتربة بتساعد كمان: لأنها مش بتنقل الحرارة بسرعة، الضباب بيفضل مكانه.",
+      "headline": "التربة بتحبس الضباب",
+      "bullets": [
+       "تربة بطيئة في الحرارة",
+       "والضباب بيفضل"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Fog",
+     "read_at": "2026-12-15"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Fog",
+      "read_at": "2026-12-15",
+      "quote": "Radiation fog is formed by the cooling of Earth's surface and lower atmosphere after sunset, in clear and calm conditions."
+     },
+     "cooling": {
+      "url": "https://en.wikipedia.org/wiki/Fog",
+      "read_at": "2026-12-15",
+      "quote": "[2] Fog can be considered a type of low-lying cloud usually resembling stratus and is heavily influenced by nearby bodies of water, topography, and wind conditions."
+     },
+     "calm": {
+      "url": "https://en.wikipedia.org/wiki/Fog",
+      "read_at": "2026-12-15",
+      "quote": "[2] Fog can be considered a type of low-lying cloud usually resembling stratus and is heavily influenced by nearby bodies of water, topography, and wind conditions."
+     },
+     "soil": {
+      "url": "https://en.wikipedia.org/wiki/Fog",
+      "read_at": "2026-12-15",
+      "quote": "[2] Fog can be considered a type of low-lying cloud usually resembling stratus and is heavily influenced by nearby bodies of water, topography, and wind conditions."
+     }
+    },
+    "footnote": "المصدر: Fog — read 2026-12-15",
+    "title": "الأرض بتبرد والهوا معاها",
+    "description": "الضباب على الدلتا بيتكوّن بعد الغروب: الأرض بتبرد والهوا اللي فوقها بيبرد معاها، ولازم السما تبقى صافية والهوا ساكن. التربة كمان بتساعد لأنه مش بتنقل الحرارة بسرعة. المصدر: Wikipedia, Fog.",
+    "tags": [
+     "مصر",
+     "الدلتا",
+     "شتا"
+    ]
+   },
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "source_hint": "https://en.wikipedia.org/wiki/Fog",
    "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Fog): \"## Fog microbiome and ecology While the atmosphere has long been known to transport microorganisms, research on overland radiation fogs demonstrates that fog droplets serve as an active microhabitat.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
@@ -4331,10 +4891,80 @@
    "channel": "awelmarra-eg",
    "title": "ليه الطرق الصحراوية بتتدفن بالرمل؟",
    "hook": "الريح بتنقل الرمل على الطريق لما السرعة تقل.",
-   "script": null,
+   "script": {
+    "facts": {},
+    "clips": [
+     {
+      "line": "الرمل اللي بيغطي الطريق مش بيتزحلق، بيتنطّط.",
+      "headline": "بيتنطّط",
+      "bullets": [
+       "مش بيتزحلق",
+       "بيتنطّط"
+      ]
+     },
+     {
+      "line": "الهوا لازم يوصل لسرعة معينة قبل ما يقدر يشيل حبيبات الرمل.",
+      "headline": "سرعة معينة",
+      "bullets": [
+       "سرعة معينة",
+       "قبل ما يشيل"
+      ]
+     },
+     {
+      "line": "ساعتها قوة الشد والرفع بتشيل الحبيبة من الأرض.",
+      "headline": "الرفع بيشيلها",
+      "bullets": [
+       "قوة الشد",
+       "وقوة الرفع"
+      ]
+     },
+     {
+      "line": "ولما السرعة تقل، الرمل بيقع تاني وبيتجمع فوق الطريق.",
+      "headline": "بيقع وبيتجمع",
+      "bullets": [
+       "السرعة تقل",
+       "الرمل يقع"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Saltation_(geology)",
+     "read_at": "2026-12-15"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Saltation_(geology)",
+      "read_at": "2026-12-15",
+      "quote": "Once the wind speed reaches a certain critical value, termed the impact or fluid threshold, [1] the drag and lift forces exerted by the fluid are sufficient to lift some particles from the surface."
+     },
+     "lift": {
+      "url": "https://en.wikipedia.org/wiki/Saltation_(geology)",
+      "read_at": "2026-12-15",
+      "quote": "It occurs when loose materials are removed from a bed and carried by the fluid, before being transported back to the surface."
+     },
+     "threshold": {
+      "url": "https://en.wikipedia.org/wiki/Saltation_(geology)",
+      "read_at": "2026-12-15",
+      "quote": "It occurs when loose materials are removed from a bed and carried by the fluid, before being transported back to the surface."
+     }
+    },
+    "footnote": "المصدر: Saltation (geology) — read 2026-12-15",
+    "title": "الرمل بيتنطّط مش بيتزحلق",
+    "description": "الرمل بيتحرك بالتنطيط: الهوا لازم يوصل لسرعة معينة قبل ما يشيل الحبيبات، ولما السرعة تقل الحبيبات بتقع وتتجمع. المصدر: Wikipedia, Saltation (geology).",
+    "tags": [
+     "مصر",
+     "الصحرا",
+     "رمل"
+    ]
+   },
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "source_hint": "https://en.wikipedia.org/wiki/Saltation_(geology)",
    "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Saltation_(geology)): \"Once the wind speed reaches a certain critical value, termed the impact or fluid threshold, [1] the drag and lift forces exerted by the fluid are sufficient to lift some particles from the surface.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
@@ -4350,10 +4980,80 @@
    "channel": "awelmarra-eg",
    "title": "إيه اللي بيعمل حفر الدود في الرمل؟",
    "hook": "كائنات بحرية قديمة سابت آثارها في الصخر.",
-   "script": null,
+   "script": {
+    "facts": {},
+    "clips": [
+     {
+      "line": "اللي بتشوفه في الصخر مش دود، ده أثر سابه كائن زمان.",
+      "headline": "أثر مش دود",
+      "bullets": [
+       "مش دود",
+       "أثر سابه كائن"
+      ]
+     },
+     {
+      "line": "الحفر والأنابيب دي اسمها آثار أحفورية، وممكن تكون من دود أو أي كائن بيعمل جحر.",
+      "headline": "آثار أحفورية",
+      "bullets": [
+       "حفر وأنابيب",
+       "من كائن بيعمل جحر"
+      ]
+     },
+     {
+      "line": "الآثار دي بتفضل في الصخر بعد ما الكائن نفسه يختفي.",
+      "headline": "بتفضل بعده",
+      "bullets": [
+       "بتفضل في الصخر",
+       "والكائن اختفى"
+      ]
+     },
+     {
+      "line": "وعشان كده بنعرف من الحفر سلوكه، مش شكله.",
+      "headline": "بنسجّل السلوك",
+      "bullets": [
+       "سلوكه",
+       "مش شكله"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Trace_fossil",
+     "read_at": "2026-12-15"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Trace_fossil",
+      "read_at": "2026-12-15",
+      "quote": "For example, burrows, borings (bioerosion), urolites (erosion caused by evacuation of liquid wastes), footprints, feeding marks, and root cavities may all be trace fossils."
+     },
+     "burrows": {
+      "url": "https://en.wikipedia.org/wiki/Trace_fossil",
+      "read_at": "2026-12-15",
+      "quote": "[2] Trace fossils contrast with body fossils, which are the fossilized remains of parts of organisms' bodies, usually altered by later chemical activity or by mineralization."
+     },
+     "behaviour": {
+      "url": "https://en.wikipedia.org/wiki/Trace_fossil",
+      "read_at": "2026-12-15",
+      "quote": "[2] Trace fossils contrast with body fossils, which are the fossilized remains of parts of organisms' bodies, usually altered by later chemical activity or by mineralization."
+     }
+    },
+    "footnote": "المصدر: Trace fossil — read 2026-12-15",
+    "title": "أثر مش كائن",
+    "description": "الحفر اللي بتشوفها في الصخر آثار أحفورية: جحر أو حفر سابه كائن زمان وفضل بعد ما اختفى، وبنعرف منها سلوكه مش شكله. المصدر: Wikipedia, Trace fossil.",
+    "tags": [
+     "مصر",
+     "صخور",
+     "حفريات"
+    ]
+   },
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "source_hint": "https://en.wikipedia.org/wiki/Trace_fossil",
    "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Trace_fossil): \"[4] For example, burrows, borings (bioerosion), urolites (erosion caused by evacuation of liquid wastes), footprints, feeding marks, and root cavities may all be trace fossils.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {

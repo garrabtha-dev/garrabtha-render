@@ -2976,7 +2976,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/sodo-sodo-sd-1004-wireless-over-ear-headphone-black-47595463.html|https://www.jumia.com.eg/kisonli-kisonlii-a16-wireless-gaming-headset-bluetooth-rgb-headphones-with-microphone-stereo-sound-foldable-design-compatible-with-mobile-pc-ps4ps5-134534950.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:57-10:58 القاهرة",
    "vote": {
@@ -2987,7 +2987,8 @@
    },
    "voted_at": null,
    "note": "SODO SD-1004 هيدفون بلوتوث أوفر إير: EGP 318.00 وكان 750.00، '9 units left'، Add to cart؛ Kisonli A16 هيدسِت جيمنج بلوتوث بميك وRGB: EGP 756.00 وكان 840.00، '1 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:57-10:58 القاهرة. الفئة جديدة على قناة إزاي تختار: مفيش هيدفون في آخر 30 فيديو (اللي اتعمل ساوند بار).",
-   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 10:58 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
+   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 10:58 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices.",
+   "published_at": "2026-12-15T13:25:42Z"
   },
   {
    "id": "ez-135",

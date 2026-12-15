@@ -1,0 +1,32 @@
+{
+ "episode": "ez-134",
+ "slot": "2026-12-15T13:25:42Z",
+ "ids": {
+  "short": "_VFmth3psHE"
+ },
+ "published_at": "2026-12-15T13:25:42Z",
+ "read_back": {
+  "at": "2026-12-15T13:26:38Z",
+  "videos": {
+   "_VFmth3psHE": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "uploadStatus": "processed",
+    "commentCount": "1",
+    "viewCount": "0"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-15T13:25:45Z",
+  "route": "render.yml Post the first comment step",
+  "text_source": "tools/first_comment.py",
+  "comment_id": "Ugy0wt82zOgxv0OpmNl4AaABAg",
+  "verified": "commentCount 1 via videos.list after upload",
+  "ids": [
+   "_VFmth3psHE"
+  ]
+ },
+ "note": "short-only run; Short title 'الفرق 438 جنيه بين هيدفونين'; vertical 1080x1920 19.16s"
+}

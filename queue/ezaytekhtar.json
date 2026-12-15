@@ -2916,6 +2916,72 @@
    "voted_at": null,
    "note": "Arion Max Pro 1600 واط كوارتز (موديل AR-301Q)، EGP 849.00 وكان 975.00، تقييم 4 من واحد، Jumia Express، Add to cart؛ Grouhy Electric Heater 2200 واط 4 شمعات (GFT2160PBX)، EGP 749.00 وكان 1,050.00، تقييم 4 من 57، 'Few units left'، Add to cart. الاتنين مقروءين لايف من صفحة المنتج 2026-12-15 04:59 القاهرة. الواط مكتوب في اسم المنتج على الصفحة نفسها. الأسعار تتقرا تاني وقت البناء.",
    "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 04:59 Cairo, price, was-price, stock and Add to cart taken from the page. Voters were not asked for this one yet, so all four are open and grok is missing; the build re-reads both prices anyway."
+  },
+  {
+   "id": "ez-132",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "غلاية 1.7 لتر: فريش بـ849 ولا كينوود 2200 واط بـ1,899؟",
+   "hook": "نفس الحجم، والفرق 1,050 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/fresh-epk17051p-1.7l-electric-kettle-black-130320739.html|https://www.jumia.com.eg/kenwood-owzjm10.000ss-metallic-kettle-1.7l-2200w-silver-133883220.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:57-10:58 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "فريش EPK17051P غلاية 1.7 لتر: EGP 849.00 وكان 916.92، Add to cart؛ كينوود OWZJM10.000SS غلاية 1.7 لتر 2200 واط: EGP 1,899.00 وكان 3,000.00، '1 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:57-10:58 القاهرة. الفئة جديدة على قناة إزاي تختار: مفيش غلاية في آخر 30 فيديو.",
+   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 10:57 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
+  },
+  {
+   "id": "ez-133",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "مكواة شعر: سوكاني بـ349 ولا فيليبس بـ3,299؟",
+   "hook": "نفس الوظيفة، والفرق 2,950 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/sokany-sk-1910-professional-hair-straightener-black-134319721.html|https://www.jumia.com.eg/philips-hair-straightener-bhs52000-thermoshield-technology-to-lower-heat-damage-argan-oil-infused-plates-2x-ionic-care-for-frizz-free-smooth-shiny-hair-new-model-blue-134879664.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:57-10:58 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "سوكاني SK-1910 مكواة شعر: EGP 349.00 وكان 600.00، '1 units left'، Add to cart؛ فيليبس BHS520/00 مكواة شعر بألواح أرغان أويل وتقنية ThermoShield: EGP 3,299.00 وكان 10,000.00، '2 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:57-10:58 القاهرة. الفئة جديدة على قناة إزاي تختار: مفيش مكواة شعر في آخر 30 فيديو (اللي اتعمل مكواة بخار ملابس).",
+   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 10:58 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
+  },
+  {
+   "id": "ez-134",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "هيدفون بلوتوث: SODO بـ318 ولا Kisonli جيمنج بـ756؟",
+   "hook": "الاتنين بلوتوث، والفرق 438 جنيه، والاستخدام هو اللي يفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/sodo-sodo-sd-1004-wireless-over-ear-headphone-black-47595463.html|https://www.jumia.com.eg/kisonli-kisonlii-a16-wireless-gaming-headset-bluetooth-rgb-headphones-with-microphone-stereo-sound-foldable-design-compatible-with-mobile-pc-ps4ps5-134534950.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:57-10:58 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "SODO SD-1004 هيدفون بلوتوث أوفر إير: EGP 318.00 وكان 750.00، '9 units left'، Add to cart؛ Kisonli A16 هيدسِت جيمنج بلوتوث بميك وRGB: EGP 756.00 وكان 840.00، '1 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:57-10:58 القاهرة. الفئة جديدة على قناة إزاي تختار: مفيش هيدفون في آخر 30 فيديو (اللي اتعمل ساوند بار).",
+   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 10:58 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
   }
  ],
  "vote_batches": [

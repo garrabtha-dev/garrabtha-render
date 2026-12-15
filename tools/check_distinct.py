@@ -216,6 +216,199 @@ def public_titles(channel, hours=24, now=None):
     return out
 
 
+# ---------------------------------------------------------------- subject check
+# 2026-12-15: a title comparison is not a distinctness check. aw-085 and aw-095
+# went through this gate as "distinct" while the channel had already published
+# those two subjects under different titles (twice each). The gate now reads the
+# channel's last SUBJECT_COUNT published videos, titles AND descriptions, and
+# compares subjects by the words that are rare on that channel: a word that only
+# a few videos use is what names a subject (إسكندرية, رطوبة, طريق), while a word
+# half the channel uses (بحر, مصر, رمل) names nothing.
+SUBJECT_COUNT = 30
+RARE_DF = 2          # a word in this many of the last 30 videos or fewer is distinctive
+FAIL_SHARED = 2      # two shared distinctive words, one of them in both titles: same subject
+TITLE_OVERLAP = 0.6  # or the titles themselves are mostly the same words
+
+# Function words, so the check compares subjects and not grammar. Everything a
+# first cut of this gate flagged by mistake (وعشان, وممكن, نفسه, اعلي, كتير,
+# وقت, مكان, جنب, واحد, لما) is here, and the leading و is stripped before the
+# lookup because Egyptian titles chain clauses with it.
+AR_STOP = set("""في من علي على عن اللي الي هو هي ان انه انها ما مش لا ده دي كده مع بعد قبل كل او ثم لكن بين
+زي عشان ليه ايه ازاي امتي فين ممكن يكون كانت كان بقي بقى نفس غير اكتر اقل جدا برضه كمان بس طول عند فيه
+فيها منه منها عليه عليها لان اذا لو ولا وما هذا هذه تلك التي الذي الذين عندما حيث ايضا حتي قد لقد وكان
+وكانت وهي وهو به بها له لها ولم فلن سوف حين بشكل خلال دون ضمن حول ضد نحو وفق حسب اي انت انا احنا هم
+لما وعشان وممكن نفسه اعلي اعلى كتير وقت مكان جنب واحد بيتحرك ولما بسرعه سريع عاليه عالي والصيف الجو
+بيقول شكل تاني تانية فيها بيبقي بتبقي بيخلي بيخليها بيعمل بتعمل بتتكون ويروي محفور طبيعي اعرف تعرف
+فيه بيها عليه اول مرة مش ازاي ايه اللي حاجه حاجة نوع تلاته اتنين واحدة كتير شويه حوالي تقريبا""".split())
+
+
+def ar_tokens(text):
+    t = str(text or "")
+    t = re.sub(r"[\u064B-\u0652\u0670\u0640]", "", t)
+    t = (t.replace("أ", "ا").replace("إ", "ا").replace("آ", "ا")
+          .replace("ى", "ي").replace("ة", "ه").replace("ؤ", "و").replace("ئ", "ي"))
+    t = re.sub(r"[^\u0600-\u06FF\s]", " ", t)   # Arabic letters only: no English, no digits
+    out = []
+    for w in t.split():
+        if w.startswith("و") and len(w) > 4:
+            w = w[1:]
+        if w.startswith("ال") and len(w) > 4:
+            w = w[2:]
+        if w.startswith("ب") and len(w) > 5:
+            pass
+        if len(w) < 4 or w in AR_STOP:
+            continue
+        out.append(w)
+    return out
+
+
+def subject_history(channel, count=SUBJECT_COUNT):
+    """[(video_id, title, text)] for the channel's newest `count` uploads, or None."""
+    cid = CHANNEL_ID.get(channel)
+    if not cid:
+        return None
+    prefix = {"ezaytekhtar": "YT_", "awelmarra-eg": "AW_",
+              "ganyahziyada": "GZ_", "sakina-egypt": "SK_"}.get(channel, "YT_")
+    token = _token(prefix)
+    if not token:
+        return None
+    try:
+        pl = _get(API + "/playlistItems?part=contentDetails&maxResults=%d&playlistId=UU%s"
+                  % (count, cid[2:]), token)
+        ids = [i["contentDetails"]["videoId"] for i in pl.get("items", [])]
+        if not ids:
+            return []
+        vids = _get(API + "/videos?part=snippet&id=" + ",".join(ids), token)
+    except Exception:
+        return None
+    by_id = {}
+    for v in vids.get("items", []):
+        sn = v.get("snippet") or {}
+        by_id[v["id"]] = (sn.get("title") or "", sn.get("description") or "")
+    return [(vid, by_id.get(vid, ("", ""))[0], by_id.get(vid, ("", ""))[1]) for vid in ids]
+
+
+def own_video_ids(episode):
+    """Ids this episode already owns, so the gate never compares it with itself."""
+    out = set()
+    for name in ("%s.json" % episode, "uploads.json"):
+        p = ROOT / "state" / name
+        if not p.exists():
+            continue
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if name == "uploads.json":
+            for key, rec in (d or {}).items():
+                if str(key).split(":")[0] == episode and (rec or {}).get("video_id"):
+                    out.add(rec["video_id"])
+        else:
+            for vid in ((d.get("ids") or {}).values()):
+                if vid:
+                    out.add(vid)
+            for vid in ((d.get("read_back") or {}).get("videos") or {}):
+                out.add(vid)
+    return out
+
+
+def check_subject(channel, episode, count=SUBJECT_COUNT):
+    """Compare the subject of this episode with the channel's newest uploads.
+
+    Fails on strong evidence: the titles are mostly the same words, or two
+    distinctive words are shared and one of them is in both titles. Otherwise it
+    prints the near-misses - one shared distinctive word - as a short list for a
+    person to read, because "possibly the same subject" is a decision, not a
+    string comparison.
+    """
+    hist = subject_history(channel, count)
+    if hist is None:
+        print("subject check: no credential for %s, subject comparison SKIPPED - "
+              "read the queue against the channel by hand before publishing" % channel)
+        return
+    mine_ids = own_video_ids(episode)
+    pkg = ROOT / "episodes" / episode
+    titles, body = [], []
+    yt = pkg / "youtube.json"
+    if yt.exists():
+        d = json.loads(yt.read_text(encoding="utf-8"))
+        for k in ("16x9", "9x16", "short"):
+            titles.append(str((d.get(k) or {}).get("title") or ""))
+            body.append(str((d.get(k) or {}).get("description") or ""))
+    nr = pkg / "narration.json"
+    if nr.exists():
+        try:
+            body.append(" ".join(str(v) for v in (json.loads(nr.read_text(encoding="utf-8")).get("lines") or {}).values()))
+        except Exception:
+            pass
+    if not any(titles) and not any(body):
+        qp = ROOT / "queue" / ("%s.json" % channel)
+        if qp.exists():
+            q = json.loads(qp.read_text(encoding="utf-8"))
+            t = next((x for x in q.get("topics") or [] if x.get("id") == episode), None)
+            if t:
+                titles.append(str(t.get("title") or ""))
+                body.append(str(t.get("hook") or ""))
+                body.append(json.dumps(t.get("script") or {}, ensure_ascii=False))
+    mine = set(ar_tokens(" ".join(titles) + " " + " ".join(body)))
+    my_title = set(ar_tokens(" ".join(titles)))
+    if not mine:
+        print("subject check: %s carries no Arabic words to compare" % episode)
+        return
+
+    df = {}
+    for vid, title, desc in hist:
+        for w in set(ar_tokens(title + " " + desc)):
+            df[w] = df.get(w, 0) + 1
+
+    fails, reviews = [], []
+    for vid, title, desc in hist:
+        if vid in mine_ids:
+            continue
+        their = set(ar_tokens(title + " " + desc))
+        their_title = set(ar_tokens(title))
+        shared = sorted(w for w in (mine & their) if df.get(w, 99) <= RARE_DF)
+        in_both_titles = [w for w in shared if w in my_title and w in their_title]
+        t_ov = 0.0
+        if my_title and their_title:
+            t_ov = len(my_title & their_title) / min(len(my_title), len(their_title))
+        if t_ov >= TITLE_OVERLAP:
+            fails.append((vid, title, sorted(my_title & their_title), "titles %.0f%% the same" % (t_ov * 100)))
+        elif len(shared) >= FAIL_SHARED and in_both_titles:
+            fails.append((vid, title, shared, "shares %s" % " / ".join(shared)))
+        elif shared:
+            reviews.append((vid, title, shared))
+
+    if fails:
+        # A topic may carry subject_waiver with the reason a person decided the
+        # overlap is not the same subject. It is recorded on the topic, printed
+        # here, and never silent: the gate still lists what it found.
+        qp = ROOT / "queue" / ("%s.json" % channel)
+        waiver = ""
+        if qp.exists():
+            try:
+                q = json.loads(qp.read_text(encoding="utf-8"))
+                t = next((x for x in q.get("topics") or [] if x.get("id") == episode), None)
+                waiver = str((t or {}).get("subject_waiver") or "").strip()
+            except Exception:
+                waiver = ""
+        if waiver:
+            print("subject check: %s overlaps what the channel already published, waived on the topic: %s"
+                  % (episode, waiver))
+            for vid, title, _, why in fails:
+                print("  %s %r - %s" % (vid, title, why))
+            print("subject check ok: %s (waived)" % episode)
+            return
+        lines = ["%s already published %r - %s" % (vid, title, why) for vid, title, _, why in fails]
+        fail("%s is not a new subject for this channel:\n  " % episode + "\n  ".join(lines))
+    if reviews:
+        print("subject check: read these before publishing, they may be the same subject:")
+        for vid, title, sh in reviews:
+            print("  %s %r shares %s" % (vid, title, " / ".join(sh)))
+    print("subject check ok: %s compared with %d published video(s); %d near-miss(es) to read"
+          % (episode, len(hist), len(reviews)))
+
+
 def check_episode(channel, episode, hours=24):
     pkg = ROOT / "episodes" / episode
     yt = pkg / "youtube.json"
@@ -237,6 +430,7 @@ def check_episode(channel, episode, hours=24):
             fail("%s overlaps %s by %.0f%%: that is one video cut twice" % (episode, ep, ov * 100))
     print("distinct ok: %s checked against %d public episode(s) on %s in the last %dh"
           % (episode, len(recent), channel, hours))
+    check_subject(channel, episode)
 
 
 def main():

@@ -1,8 +1,20 @@
 {
-  "episode": "ez-124",
-  "slot": "2026-12-15T01:05:00Z",
-  "ids": {
-    "short": "vn2GWwqeoPc"
-  },
-  "published_at": null
+ "episode": "ez-124",
+ "slot": "2026-12-15T01:05:00Z",
+ "ids": {
+  "short": "vn2GWwqeoPc"
+ },
+ "published_at": "2026-12-15T01:05:00Z",
+ "read_back": {
+  "at": "2026-12-15T01:07:00Z",
+  "videos": {
+   "vn2GWwqeoPc": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": null
+   }
+  }
+ },
+ "note": "short-only run: the long master was never uploaded; public at 01:06:58Z read-back after the 01:05:00Z publishAt"
 }

@@ -87,22 +87,60 @@ jobs:
       - name: Validate repo data files
         run: python3 tools/validate_repo.py
 
+      - name: Restore a cached ffmpeg
+        id: ffcache
+        uses: actions/cache@v4
+        with:
+          path: ~/ffbin
+          key: ffmpeg-static-${{ runner.os }}-${{ runner.arch }}-v1
+
       - name: Install ffmpeg
-        # The runner image usually ships ffmpeg already. On 2026-12-10 21:13Z the
-        # apt step failed with "Unable to locate package ffmpeg" on a runner that
-        # had it installed hours earlier, so the step now prefers whatever the
-        # image already has and only falls back to apt.
+        # Three renders on 2026-12-15 sat in this step for 10-16 minutes while their
+        # publishAt passed: the runner image has no ffmpeg, so every run fell through
+        # to apt-get update against a slow mirror with no bound. Now the step takes a
+        # static build (cached after the first run), bounds every network call, and
+        # only touches apt as a last resort. A missing ffmpeg fails the run in
+        # minutes instead of eating the slot.
+        timeout-minutes: 8
         run: |
-          if command -v ffmpeg >/dev/null 2>&1; then
-            echo "ffmpeg already on the runner: $(command -v ffmpeg)"
-          else
-            sudo apt-get update || true
-            sudo apt-get install -y ffmpeg || true
+          set -uo pipefail
+          if [ -x "$HOME/ffbin/ffmpeg" ]; then
+            echo "$HOME/ffbin" >> "$GITHUB_PATH"
+            export PATH="$HOME/ffbin:$PATH"
+          fi
+          if command -v ffmpeg >/dev/null 2>&1 && command -v ffprobe >/dev/null 2>&1; then
+            echo "ffmpeg ready: $(command -v ffmpeg)"
+            ffmpeg -version | head -1
+            exit 0
+          fi
+          mkdir -p "$HOME/ffbin"
+          for url in \
+            https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz \
+            https://johnvansickle.com/ffmpeg/releases/ffmpeg-7.0.2-amd64-static.tar.xz ; do
+            echo "trying $url"
+            if curl -fsSL --retry 2 --max-time 150 "$url" -o /tmp/ff.tar.xz; then
+              if tar -xJf /tmp/ff.tar.xz -C /tmp; then break; fi
+            fi
+          done
+          src=$(find /tmp -maxdepth 2 -type d -name 'ffmpeg-*-amd64-static' | head -1)
+          if [ -n "$src" ]; then
+            cp "$src/ffmpeg" "$src/ffprobe" "$HOME/ffbin/" && chmod +x "$HOME/ffbin/ffmpeg" "$HOME/ffbin/ffprobe"
+          fi
+          export PATH="$HOME/ffbin:$PATH"
+          echo "$HOME/ffbin" >> "$GITHUB_PATH"
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            echo "no static build landed; trying apt with a hard bound"
+            timeout 240 sudo apt-get update || true
+            timeout 240 sudo apt-get install -y ffmpeg || true
           fi
           if ! command -v ffmpeg >/dev/null 2>&1; then
-            echo "::error::no ffmpeg on this runner and apt could not install it"; exit 1
+            echo "::error::no ffmpeg on this runner and the static build did not land"; exit 1
+          fi
+          if ! command -v ffprobe >/dev/null 2>&1; then
+            echo "::error::ffmpeg is present but ffprobe is not"; exit 1
           fi
           ffmpeg -version | head -3
+          ffprobe -version | head -1
           ffmpeg -hide_banner -filters 2>/dev/null | grep -E " (ass|zoompan|subtitles) " || true
 
       - name: Resolve episode slug

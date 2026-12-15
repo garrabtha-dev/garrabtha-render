@@ -2894,6 +2894,28 @@
    "voted_at": "2026-12-15T01:38:00Z",
    "note": "Braun CitrusQuick 5 CJ 5050، عصارة موالح 60 واط بتشغيل أوتوماتيك، EGP 1,999.00 وكان 3,000.00، Add to cart؛ Kenwood JEM50.000BS عصارة فواكه 700 واط و1 لتر، EGP 3,999.00 وكان 15,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة. ملاحظة: Kenwood JE290 اتشافت كمان بس صفحته بترجع لصفحة العصارات يعني مش متاح، فمش دخل.",
    "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
+  },
+  {
+   "id": "ez-131",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "دفاية 1,600 واط بـ849 ولا 2,200 واط بـ749؟",
+   "hook": "الأرخص هنا أقوى، والفرق في الواط مش في الجودة.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/arion-max-pro-1600w-quartz-heater-instant-warmth-energy-efficient-model-ar-301q-133889728.html|https://www.jumia.com.eg/grouhy-electric-heater-2200-watt-4-candles-gft2160pbx-55450328.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 04:59 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "Arion Max Pro 1600 واط كوارتز (موديل AR-301Q)، EGP 849.00 وكان 975.00، تقييم 4 من واحد، Jumia Express، Add to cart؛ Grouhy Electric Heater 2200 واط 4 شمعات (GFT2160PBX)، EGP 749.00 وكان 1,050.00، تقييم 4 من 57، 'Few units left'، Add to cart. الاتنين مقروءين لايف من صفحة المنتج 2026-12-15 04:59 القاهرة. الواط مكتوب في اسم المنتج على الصفحة نفسها. الأسعار تتقرا تاني وقت البناء.",
+   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 04:59 Cairo, price, was-price, stock and Add to cart taken from the page. Voters were not asked for this one yet, so all four are open and grok is missing; the build re-reads both prices anyway."
   }
  ],
  "vote_batches": [

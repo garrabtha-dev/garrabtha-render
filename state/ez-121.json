@@ -20,5 +20,15 @@
     "publishAt": null
    }
   }
+ },
+ "comment": {
+  "posted_at": "2026-12-15T02:40:46+02:00",
+  "route": "cloud browser UI as @ezaytekhtar",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 on both ids, text read back on the watch pages",
+  "ids": [
+   "LC4V36IsyRU",
+   "O3XIt3DXLN4"
+  ]
  }
 }

@@ -1,8 +1,29 @@
 {
-  "episode": "ez-123",
-  "slot": "2026-12-15T00:35:00Z",
-  "ids": {
-    "short": "dYA4NssPgIM"
-  },
-  "published_at": null
+ "episode": "ez-123",
+ "slot": "2026-12-15T00:35:00Z",
+ "ids": {
+  "short": "dYA4NssPgIM"
+ },
+ "published_at": "2026-12-15T00:35:00Z",
+ "read_back": {
+  "at": "2026-12-15T00:43:00Z",
+  "videos": {
+   "dYA4NssPgIM": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-15T02:42:53+02:00",
+  "route": "cloud browser UI as @ezaytekhtar",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1, text read back on the watch page",
+  "ids": [
+   "dYA4NssPgIM"
+  ]
+ },
+ "note": "short-only run: the long master was never uploaded"
 }

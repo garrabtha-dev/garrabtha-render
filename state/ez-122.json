@@ -1,9 +1,36 @@
 {
-  "episode": "ez-122",
-  "slot": "2026-12-15T00:15:00Z",
-  "ids": {
-    "16x9": "bOFnEhN7320",
-    "short": "hdX12MZ0vl4"
-  },
-  "published_at": null
+ "episode": "ez-122",
+ "slot": "2026-12-15T00:15:00Z",
+ "ids": {
+  "16x9": "bOFnEhN7320",
+  "short": "hdX12MZ0vl4"
+ },
+ "published_at": "2026-12-15T00:15:00Z",
+ "read_back": {
+  "at": "2026-12-15T00:43:00Z",
+  "videos": {
+   "bOFnEhN7320": {
+    "kind": "16x9",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   },
+   "hdX12MZ0vl4": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-15T02:41:49+02:00",
+  "route": "cloud browser UI as @ezaytekhtar",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 on both ids, text read back on the watch pages",
+  "ids": [
+   "bOFnEhN7320",
+   "hdX12MZ0vl4"
+  ]
+ }
 }

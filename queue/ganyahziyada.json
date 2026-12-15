@@ -193,7 +193,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -210,7 +210,7 @@
     "grok": "missing"
    },
    "check_urls": "https://www.amazon.eg/-/en/Fairy-Ultra-Concentrated-Original-Liquid/dp/B09VFKCY35?tag=1234560c6b-21|https://www.carrefouregypt.com/mafegy/en/auto-dishwash-gel/fairy-ultra-dishwashing-orgnl-620ml/p/71|https://www.jumia.com.eg/fairy-ultra-concentrated-original-scent-dish-wash-liquid-620-ml-134220",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls. | checked 2026-12-11 20:30 Cairo: the Jumia URL for the Fairy 620 ml listing answers Not Found, so the topic needs a fresh Jumia link (or Carrefour + another live store) before it can be built.",
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim, and every price must be read live from check_urls. | checked 2026-12-11 20:30 Cairo: the Jumia URL for the Fairy 620 ml listing answers Not Found, so the topic needs a fresh Jumia link (or Carrefour + another live store) before it can be built. | dropped 2026-12-15 on main's instruction: the Jumia URL had moved when it was checked on 2026-12-11, so it is not buildable as written. Kept as a record, does not build.",
    "voted_at": "2026-12-07T23:05:00Z"
   },
   {
@@ -3356,9 +3356,9 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/hotel-style-german-blender-2.5-liters-crushes-ice-4500-watts-15-speeds-with-control-function-jar-one-year-warranty-from-silver-crescent-generic-mpg3924964.html|https://www.jumia.com.eg/sokany-sk-999n-2.5l-6000w-stainless-steel-blender-134498642.html",
-   "note": "Written 2026-12-13 17:10 Cairo from the live blenders category page, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Hotel-style German 2.5L EGP 999 (was 1,298.70), 5 units left; Sokany SK-999N 2.5L EGP 2,600, few units left; both Add to cart. | هولد 2026-12-15: الصفحتين لسه شغالين (999 و2,600) بس آخر خمس حلقات على القناة كلها بلندرات (gz-153/154/155/157/158)، فمش هنعمل سادس بلندر ورا بعض.",
+   "note": "Written 2026-12-13 17:10 Cairo from the live blenders category page, then every product page read live in the same pass. Fact gate passed; prices must be re-read at build. Hotel-style German 2.5L EGP 999 (was 1,298.70), 5 units left; Sokany SK-999N 2.5L EGP 2,600, few units left; both Add to cart. | هولد 2026-12-15: الصفحتين لسه شغالين (999 و2,600) بس آخر خمس حلقات على القناة كلها بلندرات (gz-153/154/155/157/158)، فمش هنعمل سادس بلندر ورا بعض. | dropped 2026-12-15 on main's instruction: sixth blender in a row on this channel. Kept as a record, does not build.",
    "vote": {
     "chatgpt": null,
     "gemini": null,

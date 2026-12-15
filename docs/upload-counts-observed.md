@@ -8,7 +8,7 @@ refuses an upload or when a channel gets through more than the row already says.
 |---|---|---|---|
 | awelmarra-eg | 2026-12-07 19:00Z, HTTP 400 `uploadLimitExceeded` on the next upload | 10 | the section above; the refusal is what the doc was written from |
 | ezaytekhtar | none seen | 5 uploaded on 2026-12-15 (ez-121 2, ez-122 2, ez-123 1) after 14 videos went public on 2026-12-14; ez-124 dispatched and still rendering, not counted until its id reads back | state/ez-1xx.json read-backs, `tools/shipped_today.py --detail` |
-| ganyahziyada | none seen | 6 public on 2026-12-14, plus 2 uploaded on 2026-12-15 | state/gz-*.json, shipped_today |
+| ganyahziyada | 2026-12-15 08:56Z, HTTP 403 `uploadLimitExceeded` on the next upload | 4 in that window (gz-160 long, gz-160 re-cut Short, the retired gz-160 duplicate, gz-161 Short) | run 49502117154 failed at the upload step with the verbatim reason |
 | sakina-egypt | none seen | 1 public total, gated on the religious review | state rows |
 
 ## How to read this
@@ -24,3 +24,5 @@ refuses an upload or when a channel gets through more than the row already says.
   with a second account.
 
 Last updated 2026-12-15 02:54 Cairo.
+
+Update 2026-12-15 08:56Z: gz refused an upload for the first time in our records. The four uploads that got through in the same rolling 24 hours were gz-160's long, gz-160's re-cut Short, the retired duplicate of gz-160 (private), and gz-161's Short. gz-167 was built and gated and is waiting for the cap to clear; the channel is stopped for 24 hours from 2026-12-15 08:56Z.

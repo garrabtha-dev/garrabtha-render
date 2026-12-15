@@ -2926,7 +2926,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/fresh-epk17051p-1.7l-electric-kettle-black-130320739.html|https://www.jumia.com.eg/kenwood-owzjm10.000ss-metallic-kettle-1.7l-2200w-silver-133883220.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:57-10:58 القاهرة",
    "vote": {
@@ -2936,7 +2936,7 @@
     "grok": "missing"
    },
    "voted_at": null,
-   "note": "فريش EPK17051P غلاية 1.7 لتر: EGP 849.00 وكان 916.92، Add to cart؛ كينوود OWZJM10.000SS غلاية 1.7 لتر 2200 واط: EGP 1,899.00 وكان 3,000.00، '1 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:57-10:58 القاهرة. الفئة جديدة على قناة إزاي تختار: مفيش غلاية في آخر 30 فيديو.",
+   "note": "فريش EPK17051P غلاية 1.7 لتر: EGP 849.00 وكان 916.92، Add to cart؛ كينوود OWZJM10.000SS غلاية 1.7 لتر 2200 واط: EGP 1,899.00 وكان 3,000.00، '1 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:57-10:58 القاهرة. الفئة جديدة على قناة إزاي تختار: مفيش غلاية في آخر 30 فيديو. | REJECTED 2026-12-15: the channel already published 'غلاية بـ770 وغلاية بـ1,899: نفس السعة، بتدفع في إيه؟' (23Q644gRJvg). The subject gate caught it: same subject, and it shares كينوود. Kept as a record.",
    "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 10:57 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
   },
   {

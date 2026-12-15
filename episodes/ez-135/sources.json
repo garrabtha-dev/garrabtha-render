@@ -1,0 +1,37 @@
+{
+ "gap": {
+  "url": "https://www.jumia.com.eg/xerox-b235-multifunction-printer-33190454.html",
+  "read_at": "2026-12-15",
+  "quote": "EGP 22,000.00"
+ },
+ "price_hp": {
+  "url": "https://www.jumia.com.eg/hp-laserjet-mfp-137fnw-multifunctional-laser-printer-17457384.html",
+  "read_at": "2026-12-15",
+  "quote": "EGP 12,999.00"
+ },
+ "was_hp": {
+  "url": "https://www.jumia.com.eg/hp-laserjet-mfp-137fnw-multifunctional-laser-printer-17457384.html",
+  "read_at": "2026-12-15",
+  "quote": "EGP 14,999.00"
+ },
+ "stock_hp": {
+  "url": "https://www.jumia.com.eg/hp-laserjet-mfp-137fnw-multifunctional-laser-printer-17457384.html",
+  "read_at": "2026-12-15",
+  "quote": "5 units left"
+ },
+ "price_xerox": {
+  "url": "https://www.jumia.com.eg/xerox-b235-multifunction-printer-33190454.html",
+  "read_at": "2026-12-15",
+  "quote": "EGP 22,000.00"
+ },
+ "stock_xerox": {
+  "url": "https://www.jumia.com.eg/xerox-b235-multifunction-printer-33190454.html",
+  "read_at": "2026-12-15",
+  "quote": "Add to cart"
+ },
+ "card_source": {
+  "url": "https://www.jumia.com.eg/hp-laserjet-mfp-137fnw-multifunctional-laser-printer-17457384.html",
+  "read_at": "2026-12-15",
+  "quote": "EGP 12,999.00"
+ }
+}

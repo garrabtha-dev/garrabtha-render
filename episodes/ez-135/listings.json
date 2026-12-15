@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-15T13:50:00+02:00",
+ "footer": "الأسعار يوم 15 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/hp.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "hp",
+  "02": "xerox"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "hp",
+   "img": "img/hp.jpg",
+   "store": "Jumia",
+   "price": 12999,
+   "was": 14999,
+   "host": "jumia.com.eg",
+   "name": "HP LaserJet MFP 137fnw — ليزر متعددة الوظائف",
+   "url": "https://www.jumia.com.eg/hp-laserjet-mfp-137fnw-multifunctional-laser-printer-17457384.html",
+   "note": "الصفحة كاتبة MFP 137fnw، EGP 12,999.00 وكان 14,999.00، '5 units left'."
+  },
+  {
+   "id": "xerox",
+   "img": "img/xerox.jpg",
+   "store": "Jumia",
+   "price": 22000,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "Xerox B235 — متعددة الوظائف",
+   "url": "https://www.jumia.com.eg/xerox-b235-multifunction-printer-33190454.html",
+   "note": "الصفحة كاتبة B235، EGP 22,000.00، 'Few units left'، Add to cart، ومفيش سعر قبل الخصم على الصفحة."
+  }
+ ]
+}

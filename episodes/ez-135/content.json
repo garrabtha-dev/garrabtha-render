@@ -1,0 +1,81 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/hp_{shape}.png",
+   "cards/xerox_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس النوع",
+    "bullets": [
+     "ليزر متعددة الوظائف",
+     "سعرين مختلفين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "HP",
+    "bullets": [
+     "12,999 جنيه",
+     "كان 14,999"
+    ],
+    "image": "img/hp.jpg"
+   },
+   {
+    "headline": "Xerox",
+    "bullets": [
+     "22,000 جنيه",
+     "مفيش سعر قبل الخصم"
+    ],
+    "image": "img/xerox.jpg"
+   },
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "9,001 جنيه",
+     "حسابي أنا من السعرين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "نفس النوع",
+    "bullets": [
+     "ليزر",
+     "متعددة الوظائف"
+    ],
+    "image": null
+   },
+   {
+    "headline": "قبل ما تدفع",
+    "bullets": [
+     "اسأل على التونر",
+     "مش السعر بس"
+    ],
+    "image": null
+   }
+  ]
+ }
+}

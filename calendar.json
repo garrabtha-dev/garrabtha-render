@@ -79,7 +79,7 @@
   },
   {
    "channel": "awelmarra-eg",
-   "episode": "aw-051",
+   "episode": "aw-024",
    "slot": "2026-12-14T16:00:00Z"
   },
   {
@@ -111,26 +111,6 @@
    "channel": "ezaytekhtar",
    "episode": "ez-103",
    "slot": "2026-12-17T14:00:00Z"
-  },
-  {
-   "channel": "ganyahziyada",
-   "episode": "gz-161",
-   "slot": "2026-12-17T18:00:00Z"
-  },
-  {
-   "channel": "ezaytekhtar",
-   "episode": "ez-113",
-   "slot": "2026-12-18T14:00:00Z"
-  },
-  {
-   "channel": "ganyahziyada",
-   "episode": "gz-167",
-   "slot": "2026-12-18T18:00:00Z"
-  },
-  {
-   "channel": "ezaytekhtar",
-   "episode": "ez-133",
-   "slot": "2026-12-19T14:00:00Z"
   }
  ]
 }

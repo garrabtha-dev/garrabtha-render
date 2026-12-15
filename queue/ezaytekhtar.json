@@ -3056,6 +3056,28 @@
    "voted_at": null,
    "note": "Arion AR-MWD-25 S، جريل وديجيتال، 25 لتر و1320 واط، EGP 5,499.00 وكان 6,099.00، 'No ratings available'، Add to cart؛ Arion AR-MWD-30 S، جريل وديجيتال، 30 لتر و1520 واط، EGP 5,899.00 وكان 6,799.00، 'Few units left'، 'No ratings available'، Add to cart. الاتنين مقروءين لايف 2026-12-15 15:25 القاهرة، والاتنين ضمانهم 'Repair by Vendor'. الفئة جديدة: مفيش ميكروويف في آخر 30 فيديو.",
    "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 15:25 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
+  },
+  {
+   "id": "ez-138",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "سخان كهرباء 50 لتر: زانوسي بـ3,999 ولا أوليمبيك بـ4,699؟",
+   "hook": "نفس السعة بالظبط، والفرق 700 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/zanussi-zye05031wn-electric-termo-plus-water-heater-50-liter-power-1500-w-44388557.html|https://www.jumia.com.eg/olympic-electric-water-heater-oye05021wn-hero-plus-turbo-50-litre-689768.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 16:53 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "Zanussi ZYE05031WN، 50 لتر و1500 واط، EGP 3,999.00 وكان 4,318.92، 4.5 من 5 من 51 تقييم، Add to cart؛ Olympic OYE05021WN Hero Plus Turbo، 50 لتر، EGP 4,699.00 وكان 5,074.92، '7 units left'، 4 من 5 من 100 تقييم، Add to cart. الاتنين مقروءين لايف من صفحة المنتج 2026-12-15 16:53 القاهرة. مفيش سخان في آخر 30 فيديو على القناة.",
+   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 16:53 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
   }
  ],
  "vote_batches": [

@@ -3484,6 +3484,28 @@
    },
    "voted_at": null,
    "note": "اتكتبت 2026-12-15 00:25 القاهرة من صفحة نتايج البحث على جوميا، والصفحتين اتقروا لايف في المتصفح: بلاك أند ديكر RC1860-B5 1.8 لتر 700 واط 'up to 6 cups'، EGP 2,199.00 وكان 6,999.00، '1 units left'، Add to cart؛ فيليبس HD3008/40 1.8 لتر بنظام تسخين 3D و'cook, steam, and keep warm for up to 48 hours' و'up to 10 cups'، EGP 3,999.00 وكان 6,000.00، '4 units left'، Add to cart. الأسعار تتقرا تاني وقت البناء."
+  },
+  {
+   "id": "gz-162",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "فرن كهربائي 36 لتر بـ2,915 ولا 50 لتر بـ5,499؟",
+   "hook": "مش نفس المقاس، والفرق 2,584 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/fresh-fr-36r-oven-with-grill-36-litres-black-49216422.html|https://www.jumia.com.eg/arion-electric-double-glass-oven-50l-ar-5200-pdg-2000-w-133632644.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 08:08 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "Fresh FR-36R فرن بجريل 36 لتر: EGP 2,915.00 وكان 3,147.01، '2 units left'، Add to cart؛ Arion AR-5200 PDG فرن كهربائي دبل جلاس 50 لتر 2000 واط: EGP 5,499.00، 'Few units left'، Add to cart، والصفحة مش كاتبة سعر قبل الخصم. الاتنين مقروءين لايف 2026-12-15 08:08 القاهرة. الفئة جديدة على القناة: مفيش فرن كهربائي في آخر 30 فيديو. الأسعار تتقرا تاني وقت البناء.",
+   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 08:08 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
   }
  ]
 }

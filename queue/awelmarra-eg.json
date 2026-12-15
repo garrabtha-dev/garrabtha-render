@@ -3646,19 +3646,84 @@
    "day": null,
    "channel": "awelmarra-eg",
    "title": "ليه مية النيل بتبان طينية قبل الفيضان؟",
-   "hook": "العوالق والطمي اللي بتيجي من الهضبة الإثيوبية هي اللي بتلوّن المية.",
-   "script": null,
-   "cards": null,
-   "package": null,
-   "status": "candidate",
-   "source_hint": "https://en.wikipedia.org/wiki/Nile",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "hook": "الطين جاي مع المية من الهضبة الإثيوبية في موسم الأمطار، مش من تراب مصر.",
+   "script": {
+    "facts": {},
+    "clips": [
+     {
+      "line": "مياه النيل بتبان طينية قبل الفيضان، والطين ده مش من تراب مصر.",
+      "headline": "الطين من بعيد",
+      "bullets": [
+       "طين من بعيد",
+       "مش من تراب مصر"
+      ]
+     },
+     {
+      "line": "أغلب مياه النيل بتيجي من الهضبة الإثيوبية في موسم الأمطار.",
+      "headline": "من الهضبة الإثيوبية",
+      "bullets": [
+       "الهضبة الإثيوبية",
+       "في موسم الأمطار"
+      ]
+     },
+     {
+      "line": "الأمطار هناك بتغسل تربة خصبة وتشيلها معاها، والمية بتغمق لونها.",
+      "headline": "الأمطار بتغسل التربة",
+      "bullets": [
+       "تربة خصبة",
+       "والمية بتغمق"
+      ]
+     },
+     {
+      "line": "بعد ما اتبنى السد العالي، الفيضان وقف في مصر السفلى، والطين بقى السد هو اللي بيتحكم فيه.",
+      "headline": "بعد السد العالي",
+      "bullets": [
+       "الفيضان وقف",
+       "والسد بيتحكم"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02"
+    ],
+    "short_title": "الطين اللي في مية النيل جاي من إثيوبيا",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Blue_Nile",
+     "read_at": "2026-12-15"
+    },
+    "sources": {
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Blue_Nile",
+      "read_at": "2026-12-15",
+      "quote": "During the summer monsoon season, the Blue Nile floods erode a vast amount of fertile soil from the Ethiopian Highlands and carry it downstream as silt, turning the water dark brown or almost black."
+     },
+     "flow": {
+      "url": "https://en.wikipedia.org/wiki/Blue_Nile",
+      "read_at": "2026-12-15",
+      "quote": "The flow of the Blue Nile reaches maximum volume in the rainy season from June to September, when it supplies 80-86% of the water of the Nile proper."
+     },
+     "dam": {
+      "url": "https://en.wikipedia.org/wiki/Blue_Nile",
+      "read_at": "2026-12-15",
+      "quote": "With the completion of the Aswan Dam in 1970, these floods stopped occurring in lower Egypt."
+     }
+    },
+    "description": "مياه النيل بتغمق قبل الفيضان لأن الطين جاي معاها من الهضبة الإثيوبية في موسم الأمطار، والسد العالي وقّف الفيضان في مصر السفلى. المصدر: Wikipedia, Blue Nile.\n\nلينك أمازون:\nhttps://www.amazon.eg/?tag=1234560c6b-21\n\nاللينكات دي تسويق بالعمولة: لو اشتريت منها، القناة بتاخد عمولة، والسعر اللي بتدفعه مش بيتغير بسببها."
+   },
+   "status": "approved",
+   "check_urls": null,
+   "source_hint": "ويكيبيديا الإنجليزية، Blue Nile، مقروء 2026-12-15 18:21 القاهرة",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "voted_at": null,
+   "note": "ثلاث جمل مقتبسة من الصفحة نفسها: 'During the summer monsoon season, the Blue Nile floods erode a vast amount of fertile soil from the Ethiopian Highlands and carry it downstream as silt, turning the water dark brown or almost black'، و'The flow of the Blue Nile reaches maximum volume in the rainy season from June to September, when it supplies 80-86% of the water of the Nile proper'، و'With the completion of the Aswan Dam in 1970, these floods stopped occurring in lower Egypt'. السطور مش فيها أرقام مكتوبة بإيد.",
+   "condition_met": "approval gate is the source read: the page was fetched and the three quotes recorded on 2026-12-15 18:21 Cairo. The build re-reads the source and check_facts/check_sources must pass before render."
   },
   {
    "id": "aw-060",

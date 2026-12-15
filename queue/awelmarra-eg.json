@@ -4804,7 +4804,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "source_hint": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
    "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Mediterranean_Sea): \"[120] Evaporation is especially high in its eastern half, causing the water level to decrease and salinity to increase eastward.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build. | النشر 2026-12-15: الشورت اتسمّى ليه البحر المتوسط مالحة أكتر من المتوقع؟ بعد ما اتصلح قبل الميعاد.",
    "vote": {
@@ -4812,7 +4812,8 @@
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "published_at": "2026-12-15T15:02:00Z"
   },
   {
    "id": "aw-093",

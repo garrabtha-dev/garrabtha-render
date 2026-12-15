@@ -1,8 +1,30 @@
 {
-  "episode": "aw-092",
-  "slot": "2026-12-15T15:02:00Z",
-  "ids": {
-    "short": "jT6Ra6FkcUk"
-  },
-  "published_at": null
+ "episode": "aw-092",
+ "slot": "2026-12-15T15:02:00Z",
+ "ids": {
+  "short": "jT6Ra6FkcUk"
+ },
+ "published_at": "2026-12-15T15:02:00Z",
+ "read_back": {
+  "at": "2026-12-15T15:02:36Z",
+  "videos": {
+   "jT6Ra6FkcUk": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-15T15:02:29Z",
+  "route": "tools/yt_comment.py with the awelmarra token",
+  "text_source": "tools/first_comment.py",
+  "comment_id": "UgwGs-YiEyT7VKS16nJ4AaABAg",
+  "verified": "commentCount 1 and the text read back via commentThreads",
+  "ids": [
+   "jT6Ra6FkcUk"
+  ]
+ },
+ "note": "short-only run; uploaded private with publishAt 15:02Z and went public at 15:02:23Z. Title fixed before publish: the build had written the clip headline 'كل ما تروح شرق' into youtube.json, the live title is the topic title. Vertical 1080x1920 15.64s"
 }

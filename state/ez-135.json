@@ -1,8 +1,29 @@
 {
-  "episode": "ez-135",
-  "slot": "2026-12-15T12:01:00Z",
-  "ids": {
-    "short": "UTVliZI6P_s"
-  },
-  "published_at": null
+ "episode": "ez-135",
+ "slot": "2026-12-15T12:01:00Z",
+ "ids": {
+  "short": "UTVliZI6P_s"
+ },
+ "published_at": "2026-12-15T12:01:00Z",
+ "read_back": {
+  "at": "2026-12-15T12:02:10Z",
+  "videos": {
+   "UTVliZI6P_s": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-15T14:02:59+02:00",
+  "route": "cloud browser UI as @ezaytekhtar",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 via videos.list, text read back on the Shorts page",
+  "ids": [
+   "UTVliZI6P_s"
+  ]
+ },
+ "note": "short-only run; Short title 'نفس النوع: 9,001 جنيه فرق'"
 }

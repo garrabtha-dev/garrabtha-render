@@ -1,0 +1,25 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "gap": {
+   "expr": "listing.philips.price - listing.bd.price"
+  }
+ },
+ "lines": {
+  "00": "إير فرايرين، والقدرة واحدة بالظبط، والسعر مختلف.",
+  "01": "بلاك أند ديكر سعرها {listing.bd.price} جنيه، وكانت {listing.bd.was}.",
+  "02": "فيليبس سعرها {listing.philips.price} جنيه، وكانت {listing.philips.was}.",
+  "03": "الفرق بينهم {fact.gap} جنيه، وده حسابي أنا من السعرين.",
+  "04": "الاتنين {listing.bd.watt} واط، وفيليبس سعتها أكبر بحاجة بسيطة.",
+  "05": "بلاك أند ديكر عندها {listing.bd.reviews} تقييم بمتوسط {listing.bd.rating} من {listing.bd.rating_max}، وفيليبس مكتوب عليها من غير عدد تقييمات.",
+  "06": "والاتنين مكتوب على صفحتهم إن مفيش ضمان، فالسعر مش بيشتري ضمان."
+ }
+}

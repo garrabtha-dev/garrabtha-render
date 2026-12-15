@@ -1,8 +1,29 @@
 {
-  "episode": "ez-133",
-  "slot": "2026-12-15T10:31:00Z",
-  "ids": {
-    "short": "HkaxKT1XxkE"
-  },
-  "published_at": null
+ "episode": "ez-133",
+ "slot": "2026-12-15T10:31:00Z",
+ "ids": {
+  "short": "HkaxKT1XxkE"
+ },
+ "published_at": "2026-12-15T10:31:00Z",
+ "read_back": {
+  "at": "2026-12-15T10:32:13Z",
+  "videos": {
+   "HkaxKT1XxkE": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-15T12:33:06+02:00",
+  "route": "cloud browser UI as @ezaytekhtar",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 via videos.list, text read back on the Shorts page",
+  "ids": [
+   "HkaxKT1XxkE"
+  ]
+ },
+ "note": "short-only run; Short title 'نفس الوظيفة: 2,950 جنيه فرق'; subject waiver recorded on ez-133 because مكواة is shared with the clothes-iron video"
 }

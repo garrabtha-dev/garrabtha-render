@@ -242,7 +242,18 @@ AR_STOP = set("""في من علي على عن اللي الي هو هي ان ا�
 فيه بيها عليه اول مرة مش ازاي ايه اللي حاجه حاجة نوع تلاته اتنين واحدة كتير شويه حوالي تقريبا
 امازون لينك لينكات تسويق بالعموله عموله اشتريت بتاخد بتدفعه بسببها بيتغير قناه مصدر منها يوصل بيتحدد
 بيتجمع معينه حكايه فوقها لانها معظمها بتشوفه زمان ينفع تفيد تنفع بتعمل يبقي تبقي هتكون بتقول
-يعني يعنى بس لكن كذلك برضو وهكذا ممكن مشابه شبه بدل عوض الا كدا كدة هناك هنا كمان تاني""".split())
+يعني يعنى بس لكن كذلك برضو وهكذا ممكن مشابه شبه بدل عوض الا كدا كدة هناك هنا كمان تاني
+اسعار جنيه جوميا حسابي ديسمبر قراءه لحظه للقراءه بتتغير بناء فيديو متاح للموديل معرفناش مكانش نتحقق
+نفسها تجربه صفحه عمليه مجربتش مراجعه كاتبه سعرين رقمين كاتبه مواصفات موديل صفحتين الصفحتين
+الاسعار السعرين بالعموله الموديلين الاتنين اتنين برضه دلوقتي كده بينهم الاتنين""".split())
+
+# A brand is not a subject. Two videos can both be about Philips products and be
+# two different episodes (a kettle and a blender); the subject check must not read
+# the brand name as the subject. Measured 2026-12-15: gz-161 was refused because
+# it shared "فيليبس" with a published kettle.
+AR_BRAND = set("""فيليبس براون بلاك ديكر كينوود سوني توشيبا ميديا اريون جوميا نون فيوسونيك بينكيو
+اكسيرا انكر شارب ال جي إل lg سامسونج هونر ريلمي زيرو هايسنس فريش مولينكس تيفال بوش ارزوم
+كولمان هيتاشي باناسونيك وستنجهاوس كاريير اوليمبيك تورنيدو فريش اليكترولوكس""".split())
 
 
 AFFILIATE_CUT = ("لينك امازون", "لينك أمازون", "تسويق بالعموله", "تسويق بالعمولة")
@@ -389,7 +400,7 @@ def check_subject(channel, episode, count=SUBJECT_COUNT):
         # stoplist does the noise control, and the review list is ranked by how
         # many words are shared, so the real match sits at the top.
         shared = sorted(mine & their)
-        in_both_titles = [w for w in shared if w in my_title and w in their_title]
+        in_both_titles = [w for w in shared if w in my_title and w in their_title and w not in AR_BRAND]
         t_ov = 0.0
         if my_title and their_title:
             t_ov = len(my_title & their_title) / min(len(my_title), len(their_title))

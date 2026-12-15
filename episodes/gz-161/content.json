@@ -1,0 +1,81 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/bd_{shape}.png",
+   "cards/philips_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "1,800 جنيه",
+     "بين السعرين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "بلاك أند ديكر",
+    "bullets": [
+     "6 أكواب",
+     "700 واط"
+    ],
+    "image": "img/bd.jpg"
+   },
+   {
+    "headline": "بلاك أند ديكر",
+    "bullets": [
+     "2,199 جنيه",
+     "كان 6,999"
+    ],
+    "image": "img/bd.jpg"
+   },
+   {
+    "headline": "فيليبس",
+    "bullets": [
+     "10 أكواب",
+     "تسخين تلاتي الأبعاد"
+    ],
+    "image": "img/philips.jpg"
+   },
+   {
+    "headline": "فيليبس",
+    "bullets": [
+     "3,999 جنيه",
+     "كان 6,000"
+    ],
+    "image": "img/philips.jpg"
+   },
+   {
+    "headline": "نفس الحجم",
+    "bullets": [
+     "نفس السعة",
+     "الفرق مش في الحجم"
+    ],
+    "image": null
+   }
+  ]
+ }
+}

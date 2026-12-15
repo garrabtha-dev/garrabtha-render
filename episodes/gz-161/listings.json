@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-15T07:49:00+02:00",
+ "footer": "الأسعار يوم 15 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/philips.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "bd",
+  "04": "philips"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "bd",
+   "img": "img/bd.jpg",
+   "store": "Jumia",
+   "price": 2199,
+   "was": 6999,
+   "host": "jumia.com.eg",
+   "name": "بلاك أند ديكر RC1860B5 — 1.8 لتر، 700 واط",
+   "url": "https://www.jumia.com.eg/black-and-decker-rice-cooker-1.8-liters-700w-rc1860b5-132031027.html",
+   "note": "الصفحة كاتبة 1.8 لتر و700 واط و'up to 6 cups'، وفيها Add to cart و'1 units left'."
+  },
+  {
+   "id": "philips",
+   "img": "img/philips.jpg",
+   "store": "Jumia",
+   "price": 3999,
+   "was": 6000,
+   "host": "jumia.com.eg",
+   "name": "فيليبس HD3008/40 — 1.8 لتر، تسخين 3D",
+   "url": "https://www.jumia.com.eg/philips-rice-cooker-1000-series-1.8l-capacity-3d-heating-system-cooksteamkeep-warm-model-hd300840-134042001.html",
+   "note": "الصفحة كاتبة 1.8 لتر و'up to 10 cups' ونظام تسخين 3D ووظايف cook/steam/keep warm لحد 48 ساعة، وفيها Add to cart و'4 units left'."
+  }
+ ]
+}

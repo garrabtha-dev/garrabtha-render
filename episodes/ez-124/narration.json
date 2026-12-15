@@ -1,0 +1,26 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "gap": {
+   "expr": "listing.arion.price - listing.jac.price"
+  },
+  "taps_jac": 2,
+  "taps_arion": 3
+ },
+ "lines": {
+  "00": "ديسپنسرين مياه، والفرق في السعر بينهم {fact.gap} جنيه.",
+  "01": "جاك الصفحة كاتبة {fact.taps_jac} حنفيات، سخن وبارد، وخزان استانلس ستيل.",
+  "02": "سعره على جوميا {listing.jac.price} جنيه، وكان {listing.jac.was}.",
+  "03": "أريون الصفحة كاتبة {fact.taps_arion} حنفيات وخزانة تحت، وسعره {listing.arion.price} جنيه وكان {listing.arion.was}.",
+  "04": "الفرق بين الاتنين {fact.gap} جنيه، وده حسابي أنا من السعرين اللي على الصفحتين.",
+  "05": "الأسعار دي وقت بناء الفيديو، والحنفية الزيادة مش هي كل حاجة."
+ }
+}

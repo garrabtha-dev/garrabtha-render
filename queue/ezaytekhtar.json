@@ -2743,14 +2743,14 @@
   },
   {
    "id": "ez-124",
-   "day": null,
+   "day": "2026-12-15",
    "channel": "ezaytekhtar",
    "title": "ديسپنسر مياه: جاك بـ4,474 ولا أريون بـ4,999؟",
    "hook": "حنفيتين مقابل تلاتة وخزانة، والفرق 525 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-124",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/jac-ngwd-2225s-water-dispenser-2-faucets-hot-cold-white-black-135356862.html|https://www.jumia.com.eg/arion-water-dispenser-3-taps-with-cabinet-black-ar-wd1-133645391.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
@@ -2760,7 +2760,7 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-15T01:38:00Z",
-   "note": "Jac NGWD-2225S حنفيتين سخن وبارد، EGP 4,474.00 وكان 4,999.00، Add to cart؛ Arion AR-WD1 تلات حنفيات بخزانة، EGP 4,999.00 وكان 7,599.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
+   "note": "Jac NGWD-2225S حنفيتين سخن وبارد، EGP 4,474.00 وكان 4,999.00، Add to cart؛ Arion AR-WD1 تلات حنفيات بخزانة، EGP 4,999.00 وكان 7,599.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة. | الشورت بيتنشر لوحده (upload_only=short)؛ الفيديو الطويل بيفضل private.",
    "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
   },
   {

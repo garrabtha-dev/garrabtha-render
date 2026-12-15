@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-15T02:43:00+02:00",
+ "footer": "الأسعار يوم 15 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/arion.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "jac",
+  "03": "arion"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "jac",
+   "img": "img/jac.jpg",
+   "store": "Jumia",
+   "price": 4474,
+   "was": 4999,
+   "host": "jumia.com.eg",
+   "name": "جاك NGWD-2225S — حنفيتين",
+   "url": "https://www.jumia.com.eg/jac-ngwd-2225s-water-dispenser-2-faucets-hot-cold-white-black-135356862.html",
+   "note": "الصفحة كاتبة حنفيتين سخن وبارد وخزان استانلس ستيل، وفيه Add to cart."
+  },
+  {
+   "id": "arion",
+   "img": "img/arion.jpg",
+   "store": "Jumia",
+   "price": 4999,
+   "was": 7599,
+   "host": "jumia.com.eg",
+   "name": "أريون AR-WD1 — تلات حنفيات بخزانة",
+   "url": "https://www.jumia.com.eg/arion-water-dispenser-3-taps-with-cabinet-black-ar-wd1-133645391.html",
+   "note": "الصفحة كاتبة تلات حنفيات سخن وبارد وعادي وخزانة تخزين، وفيه Add to cart."
+  }
+ ]
+}

@@ -3866,7 +3866,9 @@
    "channel": "awelmarra-eg",
    "title": "ليه الخماسين بتيجي في الربيع؟",
    "hook": "اسمها من الخمسين يوم اللي بعد دخول الربيع، وسرعتها بتوصل 140 كم في الساعة.",
-   "script": null,
+   "script": {
+    "short_title": "الخماسين: خمسين يوم ورا الربيع"
+   },
    "cards": null,
    "package": null,
    "status": "approved",
@@ -3926,7 +3928,9 @@
    "channel": "awelmarra-eg",
    "title": "فيه كهوف تحت الصحرا؟",
    "hook": "فيه كهف في مصر بيتقال إنه أطول كهف فيها، وقاعته الوحيدة طولها 700 متر.",
-   "script": null,
+   "script": {
+    "short_title": "كهف مصري قاعته الوحيدة 700 متر"
+   },
    "cards": null,
    "package": null,
    "status": "approved",
@@ -3986,7 +3990,9 @@
    "channel": "awelmarra-eg",
    "title": "ليه مية الآبار في الصحرا بتبقى سخنة؟",
    "hook": "مية البئر بتسخن لأنها جاية من عمق كبير، والحرارة بتزيد مع العمق.",
-   "script": null,
+   "script": {
+    "short_title": "مية البئر في الصحرا بتسخن ليه؟"
+   },
    "cards": null,
    "package": null,
    "status": "approved",
@@ -4046,7 +4052,9 @@
    "channel": "awelmarra-eg",
    "title": "فيه غابات مانجروف في مصر؟",
    "hook": "فيه مانجروف في مصر على ساحل البحر الأحمر، ونوعين بس في الشرق الأوسط كله.",
-   "script": null,
+   "script": {
+    "short_title": "مانجروف على ساحل البحر الأحمر في مصر"
+   },
    "cards": null,
    "package": null,
    "status": "approved",
@@ -4087,7 +4095,9 @@
    "channel": "awelmarra-eg",
    "title": "إيه اللي بيعمل الحفريات في وادي الحيتان؟",
    "hook": "وادي الحيتان فيه حفريات حيتان في آخر مرحلة إنها تفقد رجليها الخلفيتين.",
-   "script": null,
+   "script": {
+    "short_title": "وادي الحيتان: حيتان في الصحرا الغربية"
+   },
    "cards": null,
    "package": null,
    "status": "approved",
@@ -4204,7 +4214,9 @@
    "channel": "awelmarra-eg",
    "title": "فيه زلازل في مصر؟",
    "hook": "مصر مش بعيدة عن الزلازل: أخطر منطقة عندها جنوب خليج السويس وشمال البحر الأحمر، وزلزال 365 دمر الإسكندرية.",
-   "script": null,
+   "script": {
+    "short_title": "الزلازل بتوصل مصر منين؟"
+   },
    "cards": null,
    "package": null,
    "status": "approved",
@@ -4691,7 +4703,8 @@
      "مصر",
      "رشيد",
      "بحر"
-    ]
+    ],
+    "short_title": "الرمل الأسود في رشيد فيه إيه؟"
    },
    "cards": null,
    "package": null,
@@ -4783,13 +4796,14 @@
      "بحر",
      "ملح",
      "جغرافيا"
-    ]
+    ],
+    "short_title": "ليه البحر المتوسط مالحة أكتر من المتوقع؟"
    },
    "cards": null,
    "package": null,
    "status": "approved",
    "source_hint": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
-   "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Mediterranean_Sea): \"[120] Evaporation is especially high in its eastern half, causing the water level to decrease and salinity to increase eastward.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
+   "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Mediterranean_Sea): \"[120] Evaporation is especially high in its eastern half, causing the water level to decrease and salinity to increase eastward.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build. | النشر 2026-12-15: الشورت اتسمّى ليه البحر المتوسط مالحة أكتر من المتوقع؟ بعد ما اتصلح قبل الميعاد.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -4896,7 +4910,8 @@
      "مصر",
      "الدلتا",
      "شتا"
-    ]
+    ],
+    "short_title": "الضباب على الدلتا: ليه بيقعد بالليل؟"
    },
    "cards": null,
    "package": null,
@@ -5074,7 +5089,8 @@
      "مصر",
      "صخور",
      "حفريات"
-    ]
+    ],
+    "short_title": "حفر الدود في الصخر مش دود أصلاً"
    },
    "cards": null,
    "package": null,

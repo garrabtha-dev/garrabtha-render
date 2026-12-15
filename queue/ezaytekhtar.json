@@ -3026,12 +3026,13 @@
    "check_urls": "https://www.jumia.com.eg/blackdecker-digital-air-fryer-5.8-liters1700-watt-af700-b5-133621938.html|https://www.jumia.com.eg/philips-airfryerna23109-1700w-6.2l-black-133845955.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 15:24 القاهرة",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
-    "grok": "missing"
+    "chatgpt": "NO - said AF700-B5 has a 4.3 L basket, not 5.8 L",
+    "gemini": "KEEP",
+    "meta": "KEEP",
+    "grok": "missing",
+    "settled": "the product page states 5.8 L three times (title, description, 'Capacity: 5.8 Liters'); the 4.3 L figure is not on the page, so the page wins and the build uses 5.8 L"
    },
-   "voted_at": null,
+   "voted_at": "2026-12-15T17:58:00Z",
    "note": "BLACK+DECKER AF700-B5، 5.8 لتر و1700 واط، EGP 5,399.00 وكان 10,000.00 (خصم 46%)، '3 units left'، 4.5 من 5 من 11 تقييم، ومكتوب 'no warranty'؛ Philips NA231/09، 6.2 لتر و1700 واط، EGP 6,499.00 وكان 15,000.00، '3 units left'، 5 من 5، ومكتوب 'no warranty' كمان. الاتنين مقروءين لايف من صفحة المنتج 2026-12-15 15:24 القاهرة. الفئة جديدة على القناة: مفيش إير فراير في آخر 30 فيديو.",
    "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 15:24 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
   },
@@ -3048,12 +3049,13 @@
    "check_urls": "https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html|https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-30-l1520-w-ar-mwd-30-s-black-135126436.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 15:25 القاهرة",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
-    "grok": "missing"
+    "chatgpt": "KEEP",
+    "gemini": "NO - could not confirm the two Arion specs or live prices from search",
+    "meta": "NO - said the prices are 5,299 and 6,799",
+    "grok": "missing",
+    "settled": "both pages were read live at 15:25 Cairo: 25 L at 5,499.00 (was 6,099.00) and 30 L at 5,899.00 (was 6,799.00). Meta quoted the 30 L was-price, Gemini only failed to reach the pages; the page wins, the build re-reads both prices"
    },
-   "voted_at": null,
+   "voted_at": "2026-12-15T17:58:00Z",
    "note": "Arion AR-MWD-25 S، جريل وديجيتال، 25 لتر و1320 واط، EGP 5,499.00 وكان 6,099.00، 'No ratings available'، Add to cart؛ Arion AR-MWD-30 S، جريل وديجيتال، 30 لتر و1520 واط، EGP 5,899.00 وكان 6,799.00، 'Few units left'، 'No ratings available'، Add to cart. الاتنين مقروءين لايف 2026-12-15 15:25 القاهرة، والاتنين ضمانهم 'Repair by Vendor'. الفئة جديدة: مفيش ميكروويف في آخر 30 فيديو.",
    "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 15:25 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
   },
@@ -3070,12 +3072,13 @@
    "check_urls": "https://www.jumia.com.eg/zanussi-zye05031wn-electric-termo-plus-water-heater-50-liter-power-1500-w-44388557.html|https://www.jumia.com.eg/olympic-electric-water-heater-oye05021wn-hero-plus-turbo-50-litre-689768.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 16:53 القاهرة",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
-    "grok": "missing"
+    "chatgpt": "KEEP",
+    "gemini": "KEEP",
+    "meta": "KEEP",
+    "grok": "missing",
+    "settled": "no condition raised"
    },
-   "voted_at": null,
+   "voted_at": "2026-12-15T17:58:00Z",
    "note": "Zanussi ZYE05031WN، 50 لتر و1500 واط، EGP 3,999.00 وكان 4,318.92، 4.5 من 5 من 51 تقييم، Add to cart؛ Olympic OYE05021WN Hero Plus Turbo، 50 لتر، EGP 4,699.00 وكان 5,074.92، '7 units left'، 4 من 5 من 100 تقييم، Add to cart. الاتنين مقروءين لايف من صفحة المنتج 2026-12-15 16:53 القاهرة. مفيش سخان في آخر 30 فيديو على القناة.",
    "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 16:53 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
   }

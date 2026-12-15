@@ -3716,12 +3716,13 @@
    "check_urls": null,
    "source_hint": "ويكيبيديا الإنجليزية، Blue Nile، مقروء 2026-12-15 18:21 القاهرة",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
-    "grok": "missing"
+    "chatgpt": "NO - said 80-86% refers to the combined Ethiopian tributaries, not the Blue Nile alone",
+    "gemini": "KEEP",
+    "meta": "KEEP",
+    "grok": "missing",
+    "settled": "the percentage is quoted from the page and is never spoken: the line says most of the Nile's water comes from the Ethiopian highlands, which the same page states separately (59% of the water reaching Egypt). No change to the script"
    },
-   "voted_at": null,
+   "voted_at": "2026-12-15T17:58:00Z",
    "note": "ثلاث جمل مقتبسة من الصفحة نفسها: 'During the summer monsoon season, the Blue Nile floods erode a vast amount of fertile soil from the Ethiopian Highlands and carry it downstream as silt, turning the water dark brown or almost black'، و'The flow of the Blue Nile reaches maximum volume in the rainy season from June to September, when it supplies 80-86% of the water of the Nile proper'، و'With the completion of the Aswan Dam in 1970, these floods stopped occurring in lower Egypt'. السطور مش فيها أرقام مكتوبة بإيد.",
    "condition_met": "approval gate is the source read: the page was fetched and the three quotes recorded on 2026-12-15 18:21 Cairo. The build re-reads the source and check_facts/check_sources must pass before render."
   },

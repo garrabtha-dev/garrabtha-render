@@ -3697,12 +3697,13 @@
    "check_urls": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html|https://www.jumia.com.eg/blackdecker-glass-blender-six-blade-system-variable-speed-pulse-function-includes-accessories-modern-chrome-design-1.5-l-600-w-bx600g-b5-silverblack-135115650.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 19:51 القاهرة",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
-    "grok": "missing"
+    "chatgpt": "NO - said the Kenwood BLM45.240SS has a 1.5 L jug, not 2 L",
+    "gemini": "NO - could not confirm the BLACK+DECKER price from search",
+    "meta": "NO - said the prices are 2,999 and 2,799",
+    "grok": "missing",
+    "settled": "the Kenwood page says '2L Capacity' and 'Capacity: 2 liters'; both pages were read live at 19:51 Cairo at 3,099.00 and 2,899.00. Three voters disagree with the pages, none of them read the pages; the page wins"
    },
-   "voted_at": null,
+   "voted_at": "2026-12-15T17:58:00Z",
    "note": "Kenwood BLM45.240SS، 1000 واط و2 لتر بجرن ومطحنة، EGP 3,099.00 وكان 4,000.00، '4 units left'، 4.6 من 5 من 12 تقييم، Add to cart؛ BLACK+DECKER BX600G-B5، 600 واط و1.5 لتر ستة شفرات، EGP 2,899.00 وكان 15,000.00، '1 units left'، 5 من 5، Add to cart، ومكتوب 'no warranty'. الاتنين مقروءين لايف من صفحة المنتج 2026-12-15 19:51 القاهرة. الخلاط فئة مش موجودة في gz-162..170.",
    "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 19:51 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
   }

@@ -3631,9 +3631,9 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "rejected",
    "source_hint": "https://en.wikipedia.org/wiki/Red_Sea",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "note": "rejected 2026-12-15 02:54 Cairo: the premise is false against its own source. Wikipedia's Red Sea infobox gives Max. depth 2,730 m (8,960 ft); the Mediterranean Sea infobox gives Max. depth 5,109 m (16,762 ft). The Mediterranean is the deeper of the two, so the question 'why is the Red Sea deeper' has no true answer to build on. Both read live with tools/web_fetch 2026-12-15.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -3671,7 +3671,7 @@
    "package": null,
    "status": "candidate",
    "source_hint": "https://en.wikipedia.org/wiki/Oasis",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "note": "source read live 2026-12-15 02:54 Cairo (https://en.wikipedia.org/wiki/Oasis): \"Oases are made when sources of freshwater, such as springs, underground rivers, or aquifers irrigate the surface naturally or via man-made wells.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
     "chatgpt": null,
     "gemini": null,

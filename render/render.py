@@ -51,6 +51,29 @@ CANVASES = {
 }
 
 
+_FILTER_SCRIPT_FLAG = None
+
+
+def filter_script_flag():
+    """Which flag this ffmpeg wants for a filtergraph read from a file.
+
+    FFmpeg 8 removed -filter_complex_script and replaced it with -/filter_complex
+    <file>. Pinning the old spelling made the pipeline depend on which ffmpeg was
+    installed: the static build on 2026-12-15 was 9.x and every render died at the
+    first encode with "Error splitting the argument list: Option not found".
+    """
+    global _FILTER_SCRIPT_FLAG
+    if _FILTER_SCRIPT_FLAG is None:
+        try:
+            out = subprocess.run(["ffmpeg", "-hide_banner", "-h", "full"],
+                                 capture_output=True, text=True).stdout
+        except Exception:
+            out = ""
+        _FILTER_SCRIPT_FLAG = ("-filter_complex_script" if "filter_complex_script" in out
+                               else "-/filter_complex")
+    return _FILTER_SCRIPT_FLAG
+
+
 def run(cmd, **kw):
     p = subprocess.run(cmd, capture_output=True, text=True, **kw)
     if p.returncode != 0:
@@ -280,7 +303,7 @@ def render_variant(package, episode, canvas_name, out_path, fonts_dir,
     cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error"]
     for inp in inputs:
         cmd += inp
-    cmd += ["-filter_complex_script", "filter.txt", "-map", "[outv]", "-map", "[outa]",
+    cmd += [filter_script_flag(), "filter.txt", "-map", "[outv]", "-map", "[outa]",
             "-t", "%.3f" % total, "-r", str(fps),
             "-c:v", "libx264", "-preset", preset, "-crf", str(crf),
             "-profile:v", "high", "-pix_fmt", "yuv420p",

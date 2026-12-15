@@ -3638,6 +3638,50 @@
    "voted_at": null,
    "note": "ATA Smart TV 55 بوصة 4K UHD، موديل ATA55UOS: EGP 15,299.00 وكان 17,099.00، 'Few units left'، Add to cart؛ إل جي NANO 4K UHD Smart 55 بوصة، موديل 55NU830B6LA: EGP 21,899.00 وكان 29,999.00، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:52 القاهرة. نفس المقاس ونفس وصف 4K على الصفحتين، والفرق 6,600 جنيه. الفئة جديدة على القناة: مفيش تليفزيون في آخر 30 فيديو (ez عمل 43 بوصة، والقنوات منفصلة).",
    "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:52 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing."
+  },
+  {
+   "id": "gz-169",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "مضرب بيض: كينوود 450 واط بـ1,799 ولا سوكاني 800 واط بـ924؟",
+   "hook": "الأرخص هنا أقوى بالواط، والفرق 875 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/kenwood-quick-mix-hand-mixer-450w-silver-hmp30.a0si-133911228.html|https://www.jumia.com.eg/sokany-sk-6630-electric-hand-mixer-800-watt-whiskingmixing-5-speeds-49125428.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:53 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "كينوود Quick Mix HMP30.A0SI مضرب بيض 450 واط: EGP 1,799.00 وكان 3,000.00، '1 units left'، Add to cart؛ سوكاني SK-6630 مضرب بيض 800 واط، 5 سرعات: EGP 924.00 وكان 999.00، '4 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:53 القاهرة. الفئة جديدة على القناة: مفيش مضرب بيض في آخر 30 فيديو. الواط على الصفحتين من عنوان المنتج نفسه، والأرخص هو الأعلى واط.",
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:53 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing."
+  },
+  {
+   "id": "gz-170",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "مبرد مياه: أريون 3 حنفيات بـ4,999 ولا Jac حنفيتين بـ4,474؟",
+   "hook": "الفرق 525 جنيه، والزيادة في الحنفية التالتة والخزانة.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/arion-water-dispenser-3-taps-with-cabinet-black-ar-wd1-133645391.html|https://www.jumia.com.eg/jac-ngwd-2225s-water-dispenser-2-faucets-hot-cold-white-black-135356862.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:53 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "أريون AR-WD1 مبرد مياه 3 حنفيات بخزانة: EGP 4,999.00 وكان 7,599.00، '2 units left'، Add to cart؛ Jac NGWD-2225S مبرد مياه حنفيتين سخن وبارد: EGP 4,474.00 وكان 4,999.00، 'Few units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:53 القاهرة. الفئة جديدة على القناة: مفيش مبرد مياه في آخر 30 فيديو (ez عمل ديسپنسر مياه، والقنوات منفصلة والمنتجات مختلفة).",
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:53 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing."
   }
  ]
 }

@@ -3730,13 +3730,14 @@
      "مصر",
      "الصحرا",
      "واحات"
-    ]
+    ],
+    "short_title": "المياه بترسم الخريطة"
    },
    "cards": null,
    "package": null,
    "status": "published",
    "source_hint": "https://en.wikipedia.org/wiki/Oasis",
-   "note": "held for review: 'الواحة اللي فيها حديد' (2026-12-12) is also an oasis. This one is the mechanism, not one oasis, but the subject overlaps. Script and sources are written and stay with the topic.",
+   "note": "held for review: 'الواحة اللي فيها حديد' (2026-12-12) is also an oasis. This one is the mechanism, not one oasis, but the subject overlaps. Script and sources are written and stay with the topic. | عنوان الشورت على يوتيوب: المياه بترسم الخريطة",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -4523,13 +4524,14 @@
      "مصر",
      "تمر",
      "زراعة"
-    ]
+    ],
+    "short_title": "التمر بينضج في الصحرا إزاي؟"
    },
    "cards": null,
    "package": null,
    "status": "published",
    "source_hint": "https://en.wikipedia.org/wiki/Date_palm",
-   "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Date_palm): \"They do not all ripen at the same time so several harvests are required.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
+   "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Date_palm): \"They do not all ripen at the same time so several harvests are required.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build. | عنوان الشورت على يوتيوب: التمر بينضج في الصحرا إزاي؟",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -4613,13 +4615,14 @@
      "مصر",
      "ملح",
      "بحر"
-    ]
+    ],
+    "short_title": "الملاحات على ساحل البحر المتوسط"
    },
    "cards": null,
    "package": null,
    "status": "published",
    "source_hint": "https://en.wikipedia.org/wiki/Salt_evaporation_pond",
-   "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Salt_evaporation_pond): \"During the process of salt winning, seawater or brine is fed into artificially created ponds from which water is drawn out by evaporation, allowing the salt to be subsequently harvested.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
+   "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Salt_evaporation_pond): \"During the process of salt winning, seawater or brine is fed into artificially created ponds from which water is drawn out by evaporation, allowing the salt to be subsequently harvested.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build. | عنوان الشورت على يوتيوب: الملاحات على ساحل البحر المتوسط",
    "vote": {
     "chatgpt": null,
     "gemini": null,

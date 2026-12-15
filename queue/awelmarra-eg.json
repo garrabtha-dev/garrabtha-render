@@ -4146,7 +4146,7 @@
    "package": null,
    "status": "candidate",
    "source_hint": "https://en.wikipedia.org/wiki/Alexandria",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Alexandria): \"The city's climate is influenced by the Mediterranean Sea, moderating its temperatures, causing variable rainy winters and moderately hot and slightly prolonged summers that, at times, can be very humid; January and February are the coolest months, with daily maximum temperatures typically ranging from 12 to 18 °C (54 to 64 °F) and minimum temperatures that could reach 5 °C (41 °F).\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -4184,7 +4184,7 @@
    "package": null,
    "status": "candidate",
    "source_hint": "https://en.wikipedia.org/wiki/Nile_Delta",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Nile_Delta): \"Because the delta no longer receives nutrients and sediments from upstream, thanks to the 1970 completion of the Aswan Dam, the soils of the floodplains have become poorer, and large amounts of fertilizers are now used.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -4222,7 +4222,7 @@
    "package": null,
    "status": "candidate",
    "source_hint": "https://en.wikipedia.org/wiki/Date_palm",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Date_palm): \"They do not all ripen at the same time so several harvests are required.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -4241,7 +4241,7 @@
    "package": null,
    "status": "candidate",
    "source_hint": "https://en.wikipedia.org/wiki/Salt_evaporation_pond",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Salt_evaporation_pond): \"During the process of salt winning, seawater or brine is fed into artificially created ponds from which water is drawn out by evaporation, allowing the salt to be subsequently harvested.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -4260,7 +4260,7 @@
    "package": null,
    "status": "candidate",
    "source_hint": "https://en.wikipedia.org/wiki/Black_sand",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Black_sand): \"Larger waves can sort out sand grains leaving deposits of heavy minerals visible on the surface of erosion escarpments.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -4279,7 +4279,7 @@
    "package": null,
    "status": "candidate",
    "source_hint": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Mediterranean_Sea): \"[120] Evaporation is especially high in its eastern half, causing the water level to decrease and salinity to increase eastward.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -4317,7 +4317,7 @@
    "package": null,
    "status": "candidate",
    "source_hint": "https://en.wikipedia.org/wiki/Fog",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Fog): \"## Fog microbiome and ecology While the atmosphere has long been known to transport microorganisms, research on overland radiation fogs demonstrates that fog droplets serve as an active microhabitat.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -4335,8 +4335,8 @@
    "cards": null,
    "package": null,
    "status": "candidate",
-   "source_hint": "https://en.wikipedia.org/wiki/Sand_drift",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "source_hint": "https://en.wikipedia.org/wiki/Saltation_(geology)",
+   "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Saltation_(geology)): \"Once the wind speed reaches a certain critical value, termed the impact or fluid threshold, [1] the drag and lift forces exerted by the fluid are sufficient to lift some particles from the surface.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -4355,7 +4355,7 @@
    "package": null,
    "status": "candidate",
    "source_hint": "https://en.wikipedia.org/wiki/Trace_fossil",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Trace_fossil): \"[4] For example, burrows, borings (bioerosion), urolites (erosion caused by evacuation of liquid wastes), footprints, feeding marks, and root cavities may all be trace fossils.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
     "chatgpt": null,
     "gemini": null,

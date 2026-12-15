@@ -1,8 +1,9 @@
 {
-  "episode": "aw-060",
-  "slot": "2026-12-15T01:37:00Z",
-  "ids": {
-    "short": "C5IcekMxqgs"
-  },
-  "published_at": null
+ "episode": "aw-060",
+ "slot": "2026-12-15T01:37:00Z",
+ "ids": {
+  "short": "C5IcekMxqgs"
+ },
+ "published_at": null,
+ "note": "short-only run. Short title set to 'المياه بترسم الخريطة' through the API at 01:28Z because topic_package had written the long title into every variant; the package and topic_package.py were fixed the same night."
 }

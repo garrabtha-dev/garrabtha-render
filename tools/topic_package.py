@@ -272,13 +272,41 @@ def main():
     title = script.get("title") or topic["title"]
     desc = script.get("description") or topic.get("hook") or ""
     tags = script.get("tags") or ["مصر", "حقائق", "أول مرة أعرف"]
+    # A Short gets its own title, never the long video's (Marwan's rule). The
+    # Short is cut from a few clips, so the headline of the last clip it keeps is
+    # its own words; a topic may override with script.short_title. Before
+    # 2026-12-15 this wrote the long title into all three variants, and aw-060
+    # shipped its Short under the long episode's name.
+    short_title = (script.get("short_title") or "").strip()
+    if not short_title:
+        ids = [str(x) for x in (script.get("short_clips") or [])]
+        pick = None
+        for cid in reversed(ids):
+            for c in clips:
+                if str(c.get("id")) == cid:
+                    pick = c
+                    break
+            if pick:
+                break
+        if pick is None and ids:
+            try:
+                pick = clips[int(ids[-1])]
+            except (ValueError, IndexError):
+                pick = None
+        if pick is None:
+            pick = clips[-1]
+        short_title = str(pick.get("headline") or "").strip()
+    if not short_title or short_title == title:
+        raise SystemExit("topic %s: the Short needs its own title, and it would be the long one (%r); "
+                         "set script.short_title" % (topic["id"], title))
+
     youtube = {
         "_note": "%s metadata. مفيش أي سطر عن الذكاء الاصطناعي في الوصف." % topic["id"],
         "16x9": {"title": title, "description": desc, "tags": tags,
                  "categoryId": "27", "madeForKids": False},
         "9x16": {"title": title, "description": desc, "tags": tags,
                  "categoryId": "27", "madeForKids": False},
-        "short": {"title": title, "description": desc, "tags": tags,
+        "short": {"title": short_title, "description": desc, "tags": tags,
                   "categoryId": "27", "madeForKids": False},
     }
     (ep / "youtube.json").write_text(json.dumps(youtube, ensure_ascii=False, indent=1), encoding="utf-8")

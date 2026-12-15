@@ -3550,6 +3550,50 @@
    "voted_at": null,
    "note": "شاومي S40C روبوت مكنسة: EGP 12,299.00 وكان 15,469.00، '1 units left'، Add to cart؛ شاومي S40 روبوت مكنسة ومسح بشفط 10,000 Pa وقدرة 70 واط ونافيجيشن ليزر: EGP 13,222.00 وكان 19,000.00، '4 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 09:19 القاهرة. الفئة جديدة على القناة: المكنسة اللي اتعملت كانت مكنسة برميل، مش روبوت. صفحة S40C مش كاتبة الشفط بالـPa، فالفرق في المواصفات مش هنقوله من غير رقم على الصفحة.",
    "condition_met": "build gate is the live page read: both pages opened 2026-12-15 09:19 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing; the build re-reads both prices."
+  },
+  {
+   "id": "gz-165",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "صانع ساندويتش 750 واط: كينوود بـ1,899 ولا فيليبس بـ3,099؟",
+   "hook": "نفس الواط بالظبط، والفرق 1,200 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/kenwood-3-in-1-sandwich-maker-blackstainless-steel-750-watts-smm01.aobk-132481629.html|https://www.jumia.com.eg/philips-5000-series-sandwich-maker-3-plate-sets-for-paninis-sandwiches-and-waffles.-nonstick-grill-plates.-cut-and-seal.-750w-power.-black-hd235080-133538631.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:49 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "كينوود SMM01.AOBK صانع ساندويتش 3 في 1، 750 واط: EGP 1,899.00 وكان 3,000.00، '5 units left'، Add to cart؛ فيليبس HD235080 سيريس 5000، 3 أطقم أطباق للبانيني والساندويتش والوافل، 750 واط: EGP 3,099.00 وكان 5,000.00، '3 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:49 القاهرة. الفئة جديدة على القناة: مفيش صانع ساندويتش في آخر 30 فيديو. الواط متساوي، والفرق في عدد الأطقم اللي على الصفحة مش في القدرة.",
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:49 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing."
+  },
+  {
+   "id": "gz-166",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "سطح طبخ كهربائي: إنفراريد 2,465 ولا إندكشن 2,249؟",
+   "hook": "نوعين مختلفين، والسعر قريب، والفرق اللي بيهمك مش في السعر.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/winning-star-2000w-infrared-cooker-135291692.html|https://www.jumia.com.eg/lexical-induction-cooker-lic-2782-135427582.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:50 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "WINNING STAR سطح طبخ إنفراريد 2000 واط: EGP 2,465.00 وكان 2,900.00، '5 units left'، Add to cart؛ LEXICAL LIC-2782 سطح إندكشن: EGP 2,249.00 وكان 3,650.00، '6 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:50 القاهرة. الفئة جديدة على القناة: مفيش سطح طبخ كهربائي في آخر 30 فيديو. صفحة LEXICAL مش كاتبة الواط في العنوان، فمش هنقول رقم قدرة ليها من غير ما يكون على الصفحة.",
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:50 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing."
   }
  ]
 }

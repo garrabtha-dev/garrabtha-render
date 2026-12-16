@@ -30,6 +30,31 @@ CHANNELS = [
 LONG_SECONDS = 60
 
 
+def kind_map():
+    """id -> "long" | "short", from the state rows the uploader writes.
+
+    Duration is a bad classifier here: ez-127's long master is a 16x9 video that runs
+    34 seconds, shorter than the 60-second guess, so it was counted as a Short and the
+    channel still read NO LONG with its long live (2026-12-16). The state row knows
+    which key it uploaded the id under, and that is the truth.
+    """
+    m = {}
+    for f in (ROOT / "state").glob("*.json"):
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        ids = d.get("ids") or {}
+        for k, v in ids.items():
+            if not isinstance(v, str):
+                continue
+            m[v] = "short" if k == "short" else "long"
+        for sup in (d.get("superseded") or []):
+            if isinstance(sup, dict) and sup.get("id"):
+                m.setdefault(sup["id"], "short")
+    return m
+
+
 def token(refresh):
     data = urllib.parse.urlencode({"client_id": os.environ["WID"], "client_secret": os.environ["WSEC"],
                                    "refresh_token": refresh, "grant_type": "refresh_token"}).encode()
@@ -59,6 +84,7 @@ def main():
     tz = ZoneInfo("Africa/Cairo")
     day = a.date or dt.datetime.now(tz).date().isoformat()
     caps = json.loads((ROOT / "state" / "upload_caps.json").read_text(encoding="utf-8"))
+    kinds = kind_map()
     problems = []
     for name, tokfile in CHANNELS:
         if not Path(tokfile).exists():
@@ -91,8 +117,8 @@ def main():
                 dur = seconds(it.get("contentDetails", {}).get("duration"))
                 rows.append((it["id"], when.strftime("%H:%M"), dur, it["status"].get("privacyStatus"),
                              it["snippet"]["title"]))
-        longs = [r for r in rows if r[2] >= LONG_SECONDS]
-        shorts = [r for r in rows if r[2] < LONG_SECONDS]
+        longs = [r for r in rows if kinds.get(r[0], "long" if r[2] >= LONG_SECONDS else "short") == "long"]
+        shorts = [r for r in rows if kinds.get(r[0], "long" if r[2] >= LONG_SECONDS else "short") == "short"]
         cap = caps.get(name, {})
         used = len(rows)
         obs = cap.get("observed_max")

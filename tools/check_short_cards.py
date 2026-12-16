@@ -6,8 +6,9 @@ first price: its short.json was cut from clips 00, 01 and 03, and the second
 listing's card lives on clip 02. The template was right, the package was right,
 and no gate looked at the relationship between the two.
 
-The rule: if the package has a Short, every clip that carries a listing card
-(listings.json "clip_cards") must be in the Short's clip list. A fact episode
+The rule: if the package has a Short and two or more listings, every clip that
+carries a listing card (listings.json "clip_cards") must be in the Short's clip
+list. One listing is a warning (no comparison, nothing false). A fact episode
 with no listings is untouched.
 
 Usage:
@@ -56,6 +57,15 @@ def main():
             key = clip
         if key not in norm:
             missing.append((key, card_id))
+
+    # One listing means no comparison, so a Short that skips its card is weak,
+    # not false. Two or more listings is the "two prices side by side" premise,
+    # and there a missing card is the gz-167 defect.
+    if missing and len(clip_cards) < 2:
+        for clip, card_id in missing:
+            print("WARN %s: the Short skips clip %s (the %s card); single listing, not a false claim"
+                  % (args.episode, clip, card_id))
+        return 0
 
     if missing:
         for clip, card_id in missing:

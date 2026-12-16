@@ -12,10 +12,10 @@
   "gap": 525
  },
  "lines": {
-  "00": "الفرق {fact.gap} جنيه، والتاني فيه حنفية زيادة.",
+  "00": "الفرق {fact.gap} جنيه، وحنفية زيادة.",
   "01": "مبرد مياه Jac بـ{listing.cheap.taps} حنفيات، وأريون بـ{listing.dear.taps}.",
-  "02": "Jac {listing.cheap.price} جنيه، وكان {listing.cheap.was}.",
-  "03": "وأريون {listing.dear.price} جنيه، وكان {listing.dear.was}.",
+  "02": "Jac {listing.cheap.price} جنيه.",
+  "03": "وأريون {listing.dear.price} جنيه.",
   "04": "يعني الأرخص هنا حنفية أقل، والفرق مش في السعر بس.",
   "05": "الأسعار دي وقت بناء الفيديو، ومفيش تجربة عملية للاتنين."
  },

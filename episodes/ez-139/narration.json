@@ -1,0 +1,28 @@
+{
+ "note": "المرجع النهائي هو الصوت.",
+ "voice": "Salma",
+ "second_beat": "number_first",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "tts_rate_by_clip": {
+  "00": "+25%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "gap": {
+   "expr": "listing.dear.price - listing.cheap.price"
+  }
+ },
+ "lines": {
+  "00": "الفرق {fact.gap}.",
+  "01": "نفس المضرب بالظبط، بإعلانين على نفس المتجر.",
+  "02": "الأول بـ{listing.cheap.price} جنيه، وكان {listing.cheap.was}.",
+  "03": "والتاني بـ{listing.dear.price} جنيه، وكان {listing.dear.was}.",
+  "04": "الموديل واحد، {listing.cheap.watt} واط على الصفحتين.",
+  "05": "الأسعار وقت بناء الفيديو، والفرق مش في الحاجة، هو في الإعلان."
+ }
+}

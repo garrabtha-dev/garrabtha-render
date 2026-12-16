@@ -1,0 +1,47 @@
+{
+ "read_at": "2026-12-16T13:55:00+02:00",
+ "footer": "الأسعار يوم 16 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/cheap.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "cheap",
+  "03": "dear"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "cheap",
+   "img": "img/cheap.jpg",
+   "store": "Jumia",
+   "price": 1499,
+   "was": null,
+   "host": "jumia.com.eg",
+   "watt": 3000,
+   "name": "Arion AR-606 — مكواة بخار 3000 واط",
+   "url": "https://www.jumia.com.eg/arion-ceramic-steam-iron-3000w-ar-606-133633376.html",
+   "note": "الصفحة كاتبة Arion Ceramic Steam Iron 3000W AR-606، Price 1499 EGP، In stock، 4.2 من 5 تقييمات."
+  },
+  {
+   "id": "dear",
+   "img": "img/dear.jpg",
+   "store": "Jumia",
+   "price": 1699,
+   "was": 2000,
+   "host": "jumia.com.eg",
+   "watt": 3000,
+   "name": "Arion AR-606 — نفس المكواة، إعلان تاني",
+   "url": "https://www.jumia.com.eg/arion-ceramic-steam-iron-3000w-ar-606.-134793511.html",
+   "note": "الصفحة كاتبة EGP 1,699.00 وكان 2,000.00، '1 units left'، 5 من 5 من تقييم واحد."
+  }
+ ],
+ "facts": {}
+}

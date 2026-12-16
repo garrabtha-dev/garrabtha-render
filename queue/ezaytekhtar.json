@@ -2798,7 +2798,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/braun-all-in-one-series-3-8-in-1-grooming-kit-ultra-sharp-blade-14-lengths-aio3540-grey-134070684.html|https://www.jumia.com.eg/vgr-professional-waterproof-3-in-1-shaver-v-633-135284817.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
@@ -2809,7 +2809,8 @@
    },
    "voted_at": "2026-12-15T01:38:00Z",
    "note": "Braun All-in-One Series 3 AIO3540، 8 في 1 و14 طول، EGP 2,399.00 وكان 4,500.00، Add to cart؛ VGR V-633 مقاوم للماء 3 في 1، EGP 803.00 وكان 1,045.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
-   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway.",
+   "rejected_reason": "براون AIO3540: الصفحة قرأت النهاردة 2026-12-16 12:26 القاهرة 'Currently Out of Stock / Sold out'. البناء محتاج مخزون على الصفحتين، فالتوبيك مش قابل للبناء."
   },
   {
    "id": "ez-127",
@@ -2908,7 +2909,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/arion-max-pro-1600w-quartz-heater-instant-warmth-energy-efficient-model-ar-301q-133889728.html|https://www.jumia.com.eg/grouhy-electric-heater-2200-watt-4-candles-gft2160pbx-55450328.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 04:59 القاهرة",
    "vote": {
@@ -2919,7 +2920,8 @@
    },
    "voted_at": null,
    "note": "Arion Max Pro 1600 واط كوارتز (موديل AR-301Q)، EGP 849.00 وكان 975.00، تقييم 4 من واحد، Jumia Express، Add to cart؛ Grouhy Electric Heater 2200 واط 4 شمعات (GFT2160PBX)، EGP 749.00 وكان 1,050.00، تقييم 4 من 57، 'Few units left'، Add to cart. الاتنين مقروءين لايف من صفحة المنتج 2026-12-15 04:59 القاهرة. الواط مكتوب في اسم المنتج على الصفحة نفسها. الأسعار تتقرا تاني وقت البناء.",
-   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 04:59 Cairo, price, was-price, stock and Add to cart taken from the page. Voters were not asked for this one yet, so all four are open and grok is missing; the build re-reads both prices anyway."
+   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 04:59 Cairo, price, was-price, stock and Add to cart taken from the page. Voters were not asked for this one yet, so all four are open and grok is missing; the build re-reads both prices anyway.",
+   "rejected_reason": "جروحي GFT2160PBX: الصفحة قرأت النهاردة 2026-12-16 12:25 القاهرة 'Currently Out of Stock / Sold out' بسعر 679 وكان 899. الأريون 849 متاح، بس الاتنين لازم يكونوا متاحين."
   },
   {
    "id": "ez-132",
@@ -3083,6 +3085,28 @@
    "note": "Zanussi ZYE05031WN، 50 لتر و1500 واط، EGP 3,999.00 وكان 4,318.92، 4.5 من 5 من 51 تقييم، Add to cart؛ Olympic OYE05021WN Hero Plus Turbo، 50 لتر، EGP 4,699.00 وكان 5,074.92، '7 units left'، 4 من 5 من 100 تقييم، Add to cart. الاتنين مقروءين لايف من صفحة المنتج 2026-12-15 16:53 القاهرة. مفيش سخان في آخر 30 فيديو على القناة.",
    "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 16:53 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices.",
    "published_at": "2026-12-16T03:14:00Z"
+  },
+  {
+   "id": "ez-140",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "نفس المكواة أريون AR-606: بـ1,499 ولا بـ1,699؟",
+   "hook": "نفس الموديل 3000 واط، والفرق 200 جنيه بين إعلانين على جوميا.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/arion-ceramic-steam-iron-3000w-ar-606-133633376.html|https://www.jumia.com.eg/arion-ceramic-steam-iron-3000w-ar-606.-134793511.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف 2026-12-16 13:55 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "Arion Ceramic Steam Iron 3000W AR-606 (SKU AR876HA2RMJGHNAFAMZ): الإعلان الأول Price 1499 EGP، In stock، 4.2 من 5؛ الإعلان التاني EGP 1,699.00 وكان 2,000.00، '1 units left'، 5 من 5 من تقييم واحد. الاتنين مقروءين لايف من صفحة المنتج 2026-12-16 13:55 القاهرة. نفس الموديل بالظبط، فرق 200 جنيه.",
+   "condition_met": "build gate is the live page read: both listings opened 2026-12-16 13:55 Cairo, price, was-price and stock from the page itself. Voters not asked yet; the build re-reads both prices anyway."
   }
  ],
  "vote_batches": [

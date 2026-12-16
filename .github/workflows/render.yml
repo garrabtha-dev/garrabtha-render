@@ -19,6 +19,10 @@ on:
         description: "Upload the rendered files to YouTube (needs the YT_* secrets)"
         type: boolean
         default: false
+      allow_rebuild:
+        description: "Deliberate re-cut of an already-published episode: let check_released through (the upload still inserts a new video and retires the old one)"
+        type: boolean
+        default: false
       privacy:
         description: "Privacy for the YouTube upload: private, unlisted or public"
         required: false
@@ -385,7 +389,15 @@ jobs:
         if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.upload == 'true' }}
         run: |
           set -euo pipefail
-          python3 tools/check_released.py --episode "${{ steps.slug.outputs.name }}"
+          # allow_rebuild: a deliberate re-cut of a published episode (gz-167 on
+          # 2026-12-16 went out without its second listing card). The refusal is
+          # still printed; the upload then inserts a NEW video and retires the old
+          # cut to private.
+          if [ "${{ github.event.inputs.allow_rebuild }}" = "true" ]; then
+            python3 tools/check_released.py --episode "${{ steps.slug.outputs.name }}" --allow-rebuild
+          else
+            python3 tools/check_released.py --episode "${{ steps.slug.outputs.name }}"
+          fi
 
       - name: Upload to YouTube
         id: upload

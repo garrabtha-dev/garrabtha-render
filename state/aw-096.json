@@ -1,8 +1,30 @@
 {
-  "episode": "aw-096",
-  "slot": "2026-12-16T15:12:00Z",
-  "ids": {
-    "short": "bct32Gu6hSQ"
-  },
-  "published_at": null
+ "episode": "aw-096",
+ "slot": "2026-12-16T15:12:00Z",
+ "ids": {
+  "short": "bct32Gu6hSQ"
+ },
+ "published_at": "2026-12-16T15:12:00Z",
+ "read_back": {
+  "at": "2026-12-16T15:12:40Z",
+  "videos": {
+   "bct32Gu6hSQ": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-16T15:12:44Z",
+  "route": "tools/yt_comment.py (aw grant has youtube.force-ssl)",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 via videos.list",
+  "comment_id": "UgpzSSEy5oel4206UpV4AaABAg",
+  "ids": [
+   "bct32Gu6hSQ"
+  ]
+ },
+ "note": "trace fossils: the holes in the rock are the animal's work, not the animal; 13.80s, answer card from frame one, payoff_clip 00"
 }

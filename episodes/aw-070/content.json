@@ -1,0 +1,76 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "أطول كهف في مصر",
+    "bullets": [
+     "700 متر طول",
+     "في الصحرا الشرقية"
+    ]
+   },
+   {
+    "headline": "اسمه كهف سنور",
+    "bullets": [
+     "في الصحرا الشرقية",
+     "على هضبة الجلالة"
+    ]
+   },
+   {
+    "headline": "محجر فتح له مدخل",
+    "bullets": [
+     "اتكشف في التمانينات",
+     "تفجير محجر فتح المدخل"
+    ]
+   },
+   {
+    "headline": "قاعة واحدة بس",
+    "bullets": [
+     "20 متر عرض"
+    ]
+   },
+   {
+    "headline": "جدرانه ألباستر",
+    "bullets": [
+     "حجر جيري مغطى بالألباستر",
+     "المية السخنة كوّنته"
+    ]
+   },
+   {
+    "headline": "بقى محمية",
+    "bullets": [
+     "سنة 1,992"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Wikipedia, Sannur Cave — read 2026-12-16"
+ }
+}

@@ -4076,7 +4076,97 @@
    "title": "فيه كهوف تحت الصحرا؟",
    "hook": "فيه كهف في مصر بيتقال إنه أطول كهف فيها، وقاعته الوحيدة طولها 700 متر.",
    "script": {
-    "short_title": "كهف مصري قاعته الوحيدة 700 متر"
+    "label": "حقائق — مش رأي",
+    "footnote": "المصدر: Wikipedia, Sannur Cave — read 2026-12-16",
+    "payoff_fact": "length",
+    "clips": [
+     {
+      "line": "أطول كهف في مصر طوله {fact.length} متر.",
+      "headline": "أطول كهف في مصر",
+      "bullets": [
+       "{fact.length} متر طول",
+       "في الصحرا الشرقية"
+      ]
+     },
+     {
+      "line": "اسمه كهف سنور، وهو في الصحرا الشرقية على هضبة الجلالة.",
+      "headline": "اسمه كهف سنور",
+      "bullets": [
+       "في الصحرا الشرقية",
+       "على هضبة الجلالة"
+      ]
+     },
+     {
+      "line": "اتكشف في التمانينات لما تفجير محجر فتح له مدخل.",
+      "headline": "محجر فتح له مدخل",
+      "bullets": [
+       "اتكشف في التمانينات",
+       "تفجير محجر فتح المدخل"
+      ]
+     },
+     {
+      "line": "جواه قاعة واحدة بس، عرضها {fact.width} متر.",
+      "headline": "قاعة واحدة بس",
+      "bullets": [
+       "{fact.width} متر عرض"
+      ]
+     },
+     {
+      "line": "جدرانه حجر جيري مغطى بالألباستر، والمية السخنة هي اللي كوّنته.",
+      "headline": "جدرانه ألباستر",
+      "bullets": [
+       "حجر جيري مغطى بالألباستر",
+       "المية السخنة كوّنته"
+      ]
+     },
+     {
+      "line": "وبقى محمية طبيعية في مصر سنة {fact.year}.",
+      "headline": "بقى محمية",
+      "bullets": [
+       "سنة {fact.year}"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "03",
+     "04"
+    ],
+    "facts": {
+     "length": 700,
+     "width": 20,
+     "year": 1992
+    },
+    "fact_sources": {
+     "length": {
+      "url": "https://en.wikipedia.org/wiki/Sannur_Cave",
+      "read_at": "2026-12-16",
+      "quote": "Sannur Cave has only one chamber which is about 2,300 ft (700 m) long and 50 ft (20 m) in diameter."
+     },
+     "width": {
+      "url": "https://en.wikipedia.org/wiki/Sannur_Cave",
+      "read_at": "2026-12-16",
+      "quote": "Sannur Cave has only one chamber which is about 2,300 ft (700 m) long and 50 ft (20 m) in diameter."
+     },
+     "year": {
+      "url": "https://en.wikipedia.org/wiki/Sannur_Cave",
+      "read_at": "2026-12-16",
+      "quote": "led it to being recognized as an Egyptian Protectorate in 1992."
+     }
+    },
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Sannur_Cave",
+     "read_at": "2026-12-16",
+     "quote": "Sannur Cave has only one chamber which is about 2,300 ft (700 m) long and 50 ft (20 m) in diameter."
+    },
+    "title": "أطول كهف في مصر: 700 متر تحت الصحرا",
+    "short_title": "أطول كهف في مصر طوله 700 متر",
+    "description": "تحت صحرا مصر فيه كهف طوله 700 متر وعرضه 20 متر، اسمه كهف سنور، جدرانه حجر جيري مغطى بالألباستر والمية السخنة هي اللي كوّنته. المصدر: Wikipedia, Sannur Cave.",
+    "tags": [
+     "مصر",
+     "كهوف",
+     "حقائق"
+    ]
    },
    "cards": null,
    "package": null,

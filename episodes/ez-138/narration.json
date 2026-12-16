@@ -1,0 +1,25 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "second_beat": "number_first",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "gap": {
+   "expr": "listing.olympic.price - listing.zanussi.price"
+  }
+ },
+ "lines": {
+  "00": "الفرق {fact.gap} جنيه، والسعة واحدة.",
+  "01": "زانوسي {listing.zanussi.capacity} لتر بـ{listing.zanussi.price} جنيه.",
+  "02": "أوليمبيك {listing.olympic.capacity} لتر بـ{listing.olympic.price} جنيه.",
+  "03": "الاتنين {listing.zanussi.capacity} لتر، والفرق في السعر بس.",
+  "04": "زانوسي عندها {listing.zanussi.reviews} تقييم، وأوليمبيك {listing.olympic.reviews} تقييم.",
+  "05": "الأسعار وقت بناء الفيديو، وقبل ما تدفع اسأل على الضمان والتركيب."
+ }
+}

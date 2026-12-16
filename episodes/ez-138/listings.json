@@ -1,0 +1,49 @@
+{
+ "read_at": "2026-12-16T04:53:00+02:00",
+ "footer": "الأسعار يوم 16 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/zanussi.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "zanussi",
+  "02": "olympic"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "zanussi",
+   "img": "img/zanussi.jpg",
+   "store": "Jumia",
+   "price": 3999,
+   "was": 4318.92,
+   "host": "jumia.com.eg",
+   "capacity": 50,
+   "watt": 1500,
+   "reviews": 51,
+   "name": "Zanussi ZYE05031WN — سخان كهرباء 50 لتر",
+   "url": "https://www.jumia.com.eg/zanussi-zye05031wn-electric-termo-plus-water-heater-50-liter-power-1500-w-44388557.html",
+   "note": "الصفحة كاتبة ZYE05031WN، 50 لتر و1500 واط، EGP 3,999.00 وكان 4,318.92، 4.5 من 5 من 51 تقييم، Add to cart."
+  },
+  {
+   "id": "olympic",
+   "img": "img/olympic.jpg",
+   "store": "Jumia",
+   "price": 4699,
+   "was": 5074.92,
+   "host": "jumia.com.eg",
+   "capacity": 50,
+   "reviews": 100,
+   "name": "Olympic OYE05021WN — سخان كهرباء 50 لتر",
+   "url": "https://www.jumia.com.eg/olympic-electric-water-heater-oye05021wn-hero-plus-turbo-50-litre-689768.html",
+   "note": "الصفحة كاتبة OYE05021WN Hero Plus Turbo، 50 لتر، EGP 4,699.00 وكان 5,074.92، '7 units left'، 4 من 5 من 100 تقييم، Add to cart."
+  }
+ ]
+}

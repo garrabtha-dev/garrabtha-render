@@ -1,8 +1,30 @@
 {
-  "episode": "aw-067",
-  "slot": "2026-12-16T04:42:00Z",
-  "ids": {
-    "short": "5AaLn1FsgsU"
-  },
-  "published_at": null
+ "episode": "aw-067",
+ "slot": "2026-12-16T04:42:00Z",
+ "ids": {
+  "short": "5AaLn1FsgsU"
+ },
+ "published_at": "2026-12-16T04:42:00Z",
+ "read_back": {
+  "at": "2026-12-16T04:42:35Z",
+  "videos": {
+   "5AaLn1FsgsU": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-16T04:42:35Z",
+  "route": "tools/yt_comment.py with the awelmarra token",
+  "text_source": "tools/first_comment.py",
+  "comment_id": "UgykrxmyNOkXan-9PPV4AaABAg",
+  "verified": "commentCount 1 via videos.list",
+  "ids": [
+   "5AaLn1FsgsU"
+  ]
+ },
+ "note": "second-beat test on a fact channel: opening clip at +40% so 140 km/h lands inside two seconds. Vertical 1080x1920 13.84s"
 }

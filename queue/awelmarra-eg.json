@@ -4017,7 +4017,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "source_hint": "ويكيبيديا العربية، رياح الخماسين، مقروءة 2026-12-15 15:25 القاهرة",
    "note": "اقتباس: 'رياح جنوبية شرقية فصلية جافة وحارة تأتي من الصحراء الكبرى محملة بآلاف الأطنان من الرمال تصل إلى مصر وبلاد الشام'، و'سميت بالخماسين لأنها تنشط في شهر أبريل بعد خمسين يوماً من الدخول في فصل الربيع'، و'تصل سرعة رياح الخماسين إلى 140 كم/س وتؤدي إلى ارتفاع سريع في درجات الحرارة وانخفاض في معدلات الرؤية'. المصدر https://ar.wikipedia.org/wiki/رياح_الخماسين",
    "vote": {
@@ -4028,7 +4028,8 @@
    },
    "check_urls": null,
    "voted_at": null,
-   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render."
+   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render.",
+   "published_at": "2026-12-16T04:42:00Z"
   },
   {
    "id": "aw-068",

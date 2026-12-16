@@ -1,0 +1,48 @@
+{
+ "read_at": "2026-12-16T03:22:00+02:00",
+ "footer": "الأسعار يوم 16 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/small.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "small",
+  "02": "big"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "small",
+   "img": "img/small.jpg",
+   "store": "Jumia",
+   "price": 5499,
+   "was": 6099,
+   "host": "jumia.com.eg",
+   "capacity": 25,
+   "watt": 1320,
+   "name": "Arion AR-MWD-25 S — ميكروويف جريل 25 لتر",
+   "url": "https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html",
+   "note": "الصفحة كاتبة AR-MWD-25 S، 25 لتر و1320 واط جريل ديجيتال، EGP 5,499.00 وكان 6,099.00، 'No ratings available'، Add to cart."
+  },
+  {
+   "id": "big",
+   "img": "img/big.jpg",
+   "store": "Jumia",
+   "price": 5899,
+   "was": 6799,
+   "host": "jumia.com.eg",
+   "capacity": 30,
+   "watt": 1520,
+   "name": "Arion AR-MWD-30 S — ميكروويف جريل 30 لتر",
+   "url": "https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-30-l1520-w-ar-mwd-30-s-black-135126436.html",
+   "note": "الصفحة كاتبة AR-MWD-30 S، 30 لتر و1520 واط جريل ديجيتال، EGP 5,899.00 وكان 6,799.00، 'Few units left'، 'No ratings available'، Add to cart."
+  }
+ ]
+}

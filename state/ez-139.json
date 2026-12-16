@@ -1,8 +1,29 @@
 {
-  "episode": "ez-139",
-  "slot": "2026-12-16T07:38:00Z",
-  "ids": {
-    "short": "SdDm8Roew2Q"
-  },
-  "published_at": null
+ "episode": "ez-139",
+ "slot": "2026-12-16T07:38:00Z",
+ "ids": {
+  "short": "SdDm8Roew2Q"
+ },
+ "published_at": "2026-12-16T07:38:00Z",
+ "read_back": {
+  "at": "2026-12-16T07:39:30Z",
+  "videos": {
+   "SdDm8Roew2Q": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-16T07:39:20Z",
+  "route": "cloud browser UI as the ezaytekhtar channel",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 via videos.list",
+  "ids": [
+   "SdDm8Roew2Q"
+  ]
+ },
+ "note": "same-model pair on one store: Kenwood HMP20 at 1,399 and HMP20.000WH at 1,599. Second-beat opener 1.97s at +25%. Vertical 1080x1920 16.00s"
 }

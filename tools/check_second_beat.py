@@ -32,7 +32,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OPENER_BUDGET = 2.0   # seconds from the start of the video to the first number
-WORDS_PER_SECOND = 3.4  # Egyptian Arabic at the voice's normal rate, measured on the clips
+WORDS_PER_SECOND = 1.2  # measured: a 5-word opener came out at 4.32s in the ez-138 render
 REF = re.compile(r"\{[a-z]+\.[^}]+\}")
 
 

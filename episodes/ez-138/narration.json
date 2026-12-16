@@ -15,7 +15,7 @@
   }
  },
  "lines": {
-  "00": "الفرق {fact.gap} جنيه، والسعة واحدة.",
+  "00": "الفرق {fact.gap}.",
   "01": "زانوسي {listing.zanussi.capacity} لتر بـ{listing.zanussi.price} جنيه.",
   "02": "أوليمبيك {listing.olympic.capacity} لتر بـ{listing.olympic.price} جنيه.",
   "03": "الاتنين {listing.zanussi.capacity} لتر، والفرق في السعر بس.",

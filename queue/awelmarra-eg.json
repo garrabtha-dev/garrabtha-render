@@ -5262,76 +5262,78 @@
    "title": "إيه اللي بيعمل حفر الدود في الرمل؟",
    "hook": "كائنات بحرية قديمة سابت آثارها في الصخر.",
    "script": {
-    "facts": {},
+    "label": "حقائق — مش رأي",
+    "footnote": "المصدر: Wikipedia, Trace fossil — read 2026-12-16",
+    "payoff_clip": "00",
     "clips": [
      {
-      "line": "اللي بتشوفه في الصخر مش دود، ده أثر سابه كائن زمان.",
-      "headline": "أثر مش دود",
+      "line": "الحفر اللي في الرمل دي آثار حيوانات، مش الحيوان نفسه.",
+      "headline": "آثار مش حيوانات",
       "bullets": [
-       "مش دود",
-       "أثر سابه كائن"
+       "أثر مش جسم",
+       "حيوان عاش زمان"
       ]
      },
      {
-      "line": "الحفر والأنابيب دي اسمها آثار أحفورية، وممكن تكون من دود أو أي كائن بيعمل جحر.",
-      "headline": "آثار أحفورية",
+      "line": "الحيوان بيمشي أو بيحفر في الطين، والطين بيتحول لصخر بعدها.",
+      "headline": "الطين بيتحول لصخر",
       "bullets": [
-       "حفر وأنابيب",
-       "من كائن بيعمل جحر"
+       "الحيوان بيمشي أو بيحفر",
+       "والطين بيتحول لصخر"
       ]
      },
      {
-      "line": "الآثار دي بتفضل في الصخر بعد ما الكائن نفسه يختفي.",
-      "headline": "بتفضل بعده",
+      "line": "الأثر بيفضل في الصخر، وده اللي بنسميه حفرية أثرية.",
+      "headline": "اسمها حفرية أثرية",
       "bullets": [
-       "بتفضل في الصخر",
-       "والكائن اختفى"
+       "الأثر بيفضل في الصخر",
+       "واسمها حفرية أثرية"
       ]
      },
      {
-      "line": "وعشان كده بنعرف من الحفر سلوكه، مش شكله.",
-      "headline": "بنسجّل السلوك",
+      "line": "وبتتحفظ أحسن حاجة في الحجر الرملي.",
+      "headline": "بتتحفظ في الحجر الرملي",
       "bullets": [
-       "سلوكه",
+       "الحجر الرملي",
+       "أحسن مكان للتحفظ"
+      ]
+     },
+     {
+      "line": "ومعظمها بيورينا سلوك الحيوان، مش شكله.",
+      "headline": "بتورينا السلوك",
+      "bullets": [
+       "سلوك الحيوان",
        "مش شكله"
+      ]
+     },
+     {
+      "line": "وعشان كده صعب نعرف الحيوان ده كان إيه بالظبط.",
+      "headline": "مش سهل نعرف الحيوان",
+      "bullets": [
+       "صعب نحدد الحيوان",
+       "من الأثر لوحده"
       ]
      }
     ],
     "short_clips": [
      "00",
-     "01",
-     "02"
+     "02",
+     "03"
     ],
+    "facts": {},
     "source": {
      "url": "https://en.wikipedia.org/wiki/Trace_fossil",
-     "read_at": "2026-12-15"
+     "read_at": "2026-12-16",
+     "quote": "A trace fossil, also called an ichnofossil, is a fossil record of biological activity by lifeforms, but not the preserved remains of the organism itself."
     },
-    "sources": {
-     "card_source": {
-      "url": "https://en.wikipedia.org/wiki/Trace_fossil",
-      "read_at": "2026-12-15",
-      "quote": "For example, burrows, borings (bioerosion), urolites (erosion caused by evacuation of liquid wastes), footprints, feeding marks, and root cavities may all be trace fossils."
-     },
-     "burrows": {
-      "url": "https://en.wikipedia.org/wiki/Trace_fossil",
-      "read_at": "2026-12-15",
-      "quote": "[2] Trace fossils contrast with body fossils, which are the fossilized remains of parts of organisms' bodies, usually altered by later chemical activity or by mineralization."
-     },
-     "behaviour": {
-      "url": "https://en.wikipedia.org/wiki/Trace_fossil",
-      "read_at": "2026-12-15",
-      "quote": "[2] Trace fossils contrast with body fossils, which are the fossilized remains of parts of organisms' bodies, usually altered by later chemical activity or by mineralization."
-     }
-    },
-    "footnote": "المصدر: Trace fossil — read 2026-12-15",
-    "title": "أثر مش كائن",
-    "description": "الحفر اللي بتشوفها في الصخر آثار أحفورية: جحر أو حفر سابه كائن زمان وفضل بعد ما اختفى، وبنعرف منها سلوكه مش شكله. المصدر: Wikipedia, Trace fossil.\n\nلينك أمازون:\nhttps://www.amazon.eg/?tag=1234560c6b-21\n\nاللينكات دي تسويق بالعمولة: لو اشتريت منها، القناة بتاخد عمولة، والسعر اللي بتدفعه مش بيتغير بسببها.",
+    "title": "الحفر اللي في الرمل: آثار حيوانات مش الحيوان",
+    "short_title": "الحفر في الرمل: آثار مش حيوانات",
+    "description": "الحفر اللي بتشوفها في الرمل دي آثار حيوانات عاشت زمان، مش الحيوان نفسه. الحيوان بيمشي أو بيحفر في الطين، والطين بيتحول لصخر، والأثر بيفضل جواه واسمه حفرية أثرية. المصدر: Wikipedia, Trace fossil.",
     "tags": [
      "مصر",
-     "صخور",
-     "حفريات"
-    ],
-    "short_title": "حفر الدود في الصخر مش دود أصلاً"
+     "جيولوجيا",
+     "حقائق"
+    ]
    },
    "cards": null,
    "package": null,

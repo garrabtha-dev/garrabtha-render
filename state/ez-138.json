@@ -1,8 +1,29 @@
 {
-  "episode": "ez-138",
-  "slot": "2026-12-16T03:14:00Z",
-  "ids": {
-    "short": "-9AdjZlp5wA"
-  },
-  "published_at": null
+ "episode": "ez-138",
+ "slot": "2026-12-16T03:14:00Z",
+ "ids": {
+  "short": "-9AdjZlp5wA"
+ },
+ "published_at": "2026-12-16T03:14:00Z",
+ "read_back": {
+  "at": "2026-12-16T03:15:56Z",
+  "videos": {
+   "-9AdjZlp5wA": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-16T03:15:45Z",
+  "route": "cloud browser UI as the ezaytekhtar channel",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 via videos.list",
+  "ids": [
+   "-9AdjZlp5wA"
+  ]
+ },
+ "note": "first second-beat test episode: opening clip 1.94s at +25% rate, the number is the first thing heard and the first thing on screen. Vertical 1080x1920 12.88s"
 }

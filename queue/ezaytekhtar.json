@@ -3069,7 +3069,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/zanussi-zye05031wn-electric-termo-plus-water-heater-50-liter-power-1500-w-44388557.html|https://www.jumia.com.eg/olympic-electric-water-heater-oye05021wn-hero-plus-turbo-50-litre-689768.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 16:53 القاهرة",
    "vote": {
@@ -3081,7 +3081,8 @@
    },
    "voted_at": "2026-12-15T17:58:00Z",
    "note": "Zanussi ZYE05031WN، 50 لتر و1500 واط، EGP 3,999.00 وكان 4,318.92، 4.5 من 5 من 51 تقييم، Add to cart؛ Olympic OYE05021WN Hero Plus Turbo، 50 لتر، EGP 4,699.00 وكان 5,074.92، '7 units left'، 4 من 5 من 100 تقييم، Add to cart. الاتنين مقروءين لايف من صفحة المنتج 2026-12-15 16:53 القاهرة. مفيش سخان في آخر 30 فيديو على القناة.",
-   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 16:53 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
+   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 16:53 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices.",
+   "published_at": "2026-12-16T03:14:00Z"
   }
  ],
  "vote_batches": [

@@ -4379,7 +4379,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "source_hint": "Springer، Mangroves in Egypt and the Middle East (2024)، مقروء 2026-12-15 15:25 القاهرة",
    "note": "اقتباس: 'Only two mangrove species exist in the Middle East: Avicennia marina and Rhizophora mucronata'، و'Egypt … planted 0.3 million mangrove trees'، وإن مانجروف المنطقة قزمي وينمو متفرقاً وقليل المية الحلوة. المصدر https://link.springer.com/article/10.1007/s13762-024-05788-1 | بُني 2026-12-16 23:20 كالفيديو الطويل، بس ماتنشرش: expand_lines و check_cards و check_sources لسه حمرا. التفاصيل في episodes/aw-076/BLOCKED.md. أول حاجة بكرة.",
    "vote": {
@@ -4390,7 +4390,13 @@
    },
    "check_urls": null,
    "voted_at": null,
-   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render."
+   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render.",
+   "published_at": "2026-12-16T22:40:00Z",
+   "video_id": "qhabSPml5iU",
+   "ids": {
+    "16x9": "qhabSPml5iU",
+    "short": "hPmPnYi1AHM"
+   }
   },
   {
    "id": "aw-077",

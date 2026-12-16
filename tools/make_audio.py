@@ -67,7 +67,11 @@ def main():
         text = expand(lines[k], narration, listings)
         with tempfile.TemporaryDirectory() as td:
             mp3 = Path(td) / "clip.mp3"
-            cmd = ["edge-tts", "--voice", tts["voice"], "--rate", tts["rate"],
+            # a clip may override the rate: the second-beat test (docs/retention-
+            # baseline-2026-12-16.md) needs the opening number to land inside two
+            # seconds, and at the normal rate a two-word Arabic line measured 2.42s.
+            rate = (narration.get("tts_rate_by_clip") or {}).get(k) or tts["rate"]
+            cmd = ["edge-tts", "--voice", tts["voice"], "--rate", rate,
                    "--text", text, "--write-media", str(mp3)]
             # the free endpoint drops bursts of connections (close code 1006) for
             # a few seconds at a time, measured 2026-12-07: one batch gave 1 of 3

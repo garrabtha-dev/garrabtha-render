@@ -1,8 +1,29 @@
 {
-  "episode": "gz-170",
-  "slot": "2026-12-16T16:45:00Z",
-  "ids": {
-    "short": "Y0kpNAZ3jv4"
-  },
-  "published_at": null
+ "episode": "gz-170",
+ "slot": "2026-12-16T16:45:00Z",
+ "ids": {
+  "short": "Y0kpNAZ3jv4"
+ },
+ "published_at": "2026-12-16T16:45:00Z",
+ "read_back": {
+  "at": "2026-12-16T16:48:10Z",
+  "videos": {
+   "Y0kpNAZ3jv4": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-16T16:48:02Z",
+  "route": "cloud browser UI as the gz channel (config-h), channel name read back as جنيه زيادة",
+  "text_source": "tools/first_comment.py, joined to one line",
+  "verified": "commentCount 1 via videos.list",
+  "ids": [
+   "Y0kpNAZ3jv4"
+  ]
+ },
+ "note": "water dispensers: Jac 4,474 (2 taps) vs Arion 4,999 (3 taps), gap 525; 17.04s. First build the 20s ceiling stopped (26.09s) and then passed after trimming"
 }

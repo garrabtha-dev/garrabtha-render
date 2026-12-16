@@ -3708,6 +3708,28 @@
    "voted_at": "2026-12-15T17:58:00Z",
    "note": "Kenwood BLM45.240SS، 1000 واط و2 لتر بجرن ومطحنة، EGP 3,099.00 وكان 4,000.00، '4 units left'، 4.6 من 5 من 12 تقييم، Add to cart؛ BLACK+DECKER BX600G-B5، 600 واط و1.5 لتر ستة شفرات، EGP 2,899.00 وكان 15,000.00، '1 units left'، 5 من 5، Add to cart، ومكتوب 'no warranty'. الاتنين مقروءين لايف من صفحة المنتج 2026-12-15 19:51 القاهرة. الخلاط فئة مش موجودة في gz-162..170. | الهوك على الواط مش على الفرق: 200 جنيه تجيبلك 400 واط ونص لتر.",
    "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 19:51 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
+  },
+  {
+   "id": "gz-172",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "قلاية فيليبس 6.2 لتر 1700 واط: بـ6,279 ولا بـ10,000؟",
+   "hook": "نفس البراند ونفس السعة، والفرق 3,721 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/philips-1000-series-airfryer-6.2l-capacity-1700w-power-rapidair-technology-12-in-1-cooking-methods-manual-dial-control-black-na13009-135407998.html|https://www.jumia.com.eg/philips-airfryerna23109-1700w-6.2l-black-133845955.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف 2026-12-16 19:59 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "Philips 1000 Series NA130/09 قلاية 6.2 لتر 1700 واط: EGP 6,279.00 وكان 15,000.00، '1 units left'، من غير تقييمات. Philips NA231/09 قلاية 6.2 لتر 1700 واط: EGP 10,000.00 وكان 15,000.00، '2 units left'، 5 من 5. الاتنين مقروءين لايف من صفحة المنتج 2026-12-16 19:59 القاهرة. نفس البراند ونفس السعة ونفس القدرة، فرق 3,721 جنيه.",
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-16 19:59 Cairo, price, was-price, stock and rating from the page. Voters not asked yet; the build re-reads both prices anyway."
   }
  ]
 }

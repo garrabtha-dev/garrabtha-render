@@ -343,6 +343,9 @@ jobs:
           # seconds. An episode that does not opt in is not judged, so the
           # before/after comparison stays honest.
           python3 tools/check_second_beat.py --episode "$slug"
+          # A Short that claims a gap must show both prices: gz-167 went public
+          # on 2026-12-16 with the second listing cut out of the Short entirely.
+          python3 tools/check_short_cards.py --episode "$slug"
 
       - name: Render
         run: |

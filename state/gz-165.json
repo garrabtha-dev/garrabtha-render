@@ -1,8 +1,28 @@
 {
-  "episode": "gz-165",
-  "slot": "2026-12-16T13:44:00Z",
-  "ids": {
-    "short": "Zkw943noyco"
-  },
-  "published_at": null
+ "episode": "gz-165",
+ "published_at": "2026-12-16T13:44:00Z",
+ "ids": {
+  "short": "Zkw943noyco"
+ },
+ "read_back": {
+  "at": "2026-12-16T13:52:44Z",
+  "videos": {
+   "Zkw943noyco": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-16T13:52:30Z",
+  "route": "cloud browser UI as the gz channel (config-h), channel name read back as جنيه زيادة",
+  "text_source": "tools/first_comment.py, joined to one line",
+  "verified": "commentCount 1 via videos.list",
+  "ids": [
+   "Zkw943noyco"
+  ]
+ },
+ "note": "two 750W sandwich makers, Kenwood 1,899 vs Philips 2,899 (was 4,000), gap 1,000; 18.20s, both cards, payoff on the opening card"
 }

@@ -80,6 +80,20 @@ def main():
         if dur is None:
             print("%s: could not read %s; falling back to the word count" % (args.episode, audio.name))
         else:
+            rate = (nar.get("tts_rate_by_clip") or {}).get("00") or (nar.get("tts") or {}).get("rate") or "+0%"
+            log = ROOT / "state" / "second_beat_log.json"
+            entries = []
+            if log.exists():
+                try:
+                    entries = json.loads(log.read_text(encoding="utf-8")).get("videos") or []
+                except ValueError:
+                    entries = []
+            entries = [e for e in entries if e.get("episode") != args.episode]
+            entries.append({"episode": args.episode, "opener_seconds": round(dur, 2),
+                            "rate": rate, "budget_seconds": OPENER_BUDGET,
+                            "at": __import__("datetime").datetime.now(__import__("datetime").timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")})
+            log.write_text(json.dumps({"note": "every second-beat measurement, so the twenty-video comparison can tell timing from speed",
+                                       "videos": entries}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
             print("%s: opening clip %.2fs (budget %.1fs)" % (args.episode, dur, OPENER_BUDGET))
             if dur > OPENER_BUDGET:
                 print("FAIL the opening clip runs %.2fs, so the first number lands after %.1fs" % (dur, OPENER_BUDGET))

@@ -29,29 +29,15 @@
   ],
   "card_text": [
    {
-    "headline": "نفس الموديل",
+    "headline": "الفرق",
     "bullets": [
-     "إعلانين على جوميا",
-     "نفس القدرة"
+     "1,200 جنيه",
+     "ونفس الموديل"
     ],
     "image": null
    },
-   {
-    "headline": "الإعلان الأول",
-    "bullets": [
-     "2,399 جنيه",
-     "كان 3,000"
-    ],
-    "image": "img/cheap.jpg"
-   },
-   {
-    "headline": "الإعلان التاني",
-    "bullets": [
-     "3,599 جنيه",
-     "كان 3,999"
-    ],
-    "image": "img/dear.jpg"
-   },
+   null,
+   null,
    {
     "headline": "القدرة",
     "bullets": [
@@ -60,14 +46,7 @@
     ],
     "image": "img/cheap.jpg"
    },
-   {
-    "headline": "الفرق",
-    "bullets": [
-     "نفس الحاجة",
-     "على المتجر نفسه"
-    ],
-    "image": null
-   },
+   null,
    {
     "headline": "مصدر الأرقام",
     "bullets": [
@@ -76,6 +55,9 @@
     ],
     "image": null
    }
-  ]
+  ],
+  "badge": "نفس الموديل سعرين",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير"
  }
 }

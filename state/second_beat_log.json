@@ -1,0 +1,19 @@
+{
+ "note": "every second-beat measurement, so the twenty-video comparison can tell timing from speed",
+ "videos": [
+  {
+   "episode": "ez-138",
+   "opener_seconds": 1.94,
+   "rate": "+25%",
+   "budget_seconds": 2.0,
+   "at": "2026-12-16T03:01:54Z"
+  },
+  {
+   "episode": "aw-067",
+   "opener_seconds": 1.94,
+   "rate": "+40%",
+   "budget_seconds": 2.0,
+   "at": "2026-12-16T04:29:19Z"
+  }
+ ]
+}

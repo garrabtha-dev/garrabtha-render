@@ -1,0 +1,48 @@
+{
+ "read_at": "2026-12-16T22:56:00+02:00",
+ "footer": "الأسعار يوم 16 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/cheap.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "cheap",
+  "03": "dear"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "cheap",
+   "img": "img/cheap.jpg",
+   "store": "Jumia",
+   "price": 2389,
+   "was": 3999,
+   "host": "jumia.com.eg",
+   "watt": 900,
+   "cups": "12",
+   "name": "Kenwood CMM10.000BM — ماكينة قهوة 900 واط 12 كوب",
+   "url": "https://www.jumia.com.eg/kenwood-coffee-machine-up-to-12-cup-coffee-maker-for-drip-coffee-900w-40-min-auto-shut-off-reusable-filter-anti-drip-feature-up-to-12-cups-warming-plate-cmm10.000bm-blacksilver.-135107198.html",
+   "note": "الصفحة كاتبة Kenwood CMM10.000BM، 900 واط، حتى 12 كوب، EGP 2,389.00 وكان 3,999.00، '2 units left'، 3 من 5."
+  },
+  {
+   "id": "dear",
+   "img": "img/dear.jpg",
+   "store": "Jumia",
+   "price": 3099,
+   "was": 15000,
+   "host": "jumia.com.eg",
+   "watt": 900,
+   "cups": "12",
+   "name": "Black+Decker DCM85-B5 — ماكينة قهوة 900 واط 12 كوب",
+   "url": "https://www.jumia.com.eg/blackdecker-dcm85-b5-900w-programmable-coffee-maker-with-lcd-display-900-w-blacksliver-135129464.html",
+   "note": "الصفحة كاتبة Black+Decker DCM85-B5، 900 واط، حتى 12 كوب، EGP 3,099.00 وكان 15,000.00، '3 units left'، من غير تقييمات."
+  }
+ ]
+}

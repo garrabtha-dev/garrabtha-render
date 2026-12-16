@@ -1,0 +1,23 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "gap": 525
+ },
+ "lines": {
+  "00": "الفرق {fact.gap} جنيه، والتاني فيه حنفية زيادة.",
+  "01": "مبرد مياه Jac بـ{listing.cheap.taps} حنفيات، وأريون بـ{listing.dear.taps}.",
+  "02": "Jac {listing.cheap.price} جنيه، وكان {listing.cheap.was}.",
+  "03": "وأريون {listing.dear.price} جنيه، وكان {listing.dear.was}.",
+  "04": "يعني الأرخص هنا حنفية أقل، والفرق مش في السعر بس.",
+  "05": "الأسعار دي وقت بناء الفيديو، ومفيش تجربة عملية للاتنين."
+ },
+ "payoff_fact": "gap"
+}

@@ -1,0 +1,42 @@
+{
+ "gap": {
+  "url": "https://www.jumia.com.eg/arion-water-dispenser-3-taps-with-cabinet-black-ar-wd1-133645391.html",
+  "read_at": "2026-12-16",
+  "quote": "EGP 4,999.00"
+ },
+ "price_cheap": {
+  "url": "https://www.jumia.com.eg/jac-ngwd-2225s-water-dispenser-2-faucets-hot-cold-white-black-135356862.html",
+  "read_at": "2026-12-16",
+  "quote": "EGP 4,474.00"
+ },
+ "price_dear": {
+  "url": "https://www.jumia.com.eg/arion-water-dispenser-3-taps-with-cabinet-black-ar-wd1-133645391.html",
+  "read_at": "2026-12-16",
+  "quote": "EGP 4,999.00"
+ },
+ "was_cheap": {
+  "url": "https://www.jumia.com.eg/jac-ngwd-2225s-water-dispenser-2-faucets-hot-cold-white-black-135356862.html",
+  "read_at": "2026-12-16",
+  "quote": "EGP 4,999.00"
+ },
+ "was_dear": {
+  "url": "https://www.jumia.com.eg/arion-water-dispenser-3-taps-with-cabinet-black-ar-wd1-133645391.html",
+  "read_at": "2026-12-16",
+  "quote": "EGP 7,599.00"
+ },
+ "stock_cheap": {
+  "url": "https://www.jumia.com.eg/jac-ngwd-2225s-water-dispenser-2-faucets-hot-cold-white-black-135356862.html",
+  "read_at": "2026-12-16",
+  "quote": "Few units left"
+ },
+ "stock_dear": {
+  "url": "https://www.jumia.com.eg/arion-water-dispenser-3-taps-with-cabinet-black-ar-wd1-133645391.html",
+  "read_at": "2026-12-16",
+  "quote": "2 units left"
+ },
+ "card_source": {
+  "url": "https://www.jumia.com.eg/arion-water-dispenser-3-taps-with-cabinet-black-ar-wd1-133645391.html",
+  "read_at": "2026-12-16",
+  "quote": "Arion Water Dispenser 3 Taps AR-WD1"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "read_at": "2026-12-16T18:25:00+02:00",
+ "footer": "الأسعار يوم 16 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/cheap.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "cheap",
+  "03": "dear"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "cheap",
+   "img": "img/cheap.jpg",
+   "store": "Jumia",
+   "price": 4474,
+   "was": 4999,
+   "host": "jumia.com.eg",
+   "taps": 2,
+   "name": "Jac NGWD-2225S — مبرد مية حنفيتين",
+   "url": "https://www.jumia.com.eg/jac-ngwd-2225s-water-dispenser-2-faucets-hot-cold-white-black-135356862.html",
+   "note": "الصفحة كاتبة Jac NGWD-2225S، حنفيتين، EGP 4,474.00 وكان 4,999.00، 'Few units left'."
+  },
+  {
+   "id": "dear",
+   "img": "img/dear.jpg",
+   "store": "Jumia",
+   "price": 4999,
+   "was": 7599,
+   "host": "jumia.com.eg",
+   "taps": 3,
+   "name": "Arion AR-WD1 — مبرد مية 3 حنفيات",
+   "url": "https://www.jumia.com.eg/arion-water-dispenser-3-taps-with-cabinet-black-ar-wd1-133645391.html",
+   "note": "الصفحة كاتبة Arion Water Dispenser 3 Taps AR-WD1، EGP 4,999.00 وكان 7,599.00، '2 units left'."
+  }
+ ]
+}

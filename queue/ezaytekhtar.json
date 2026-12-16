@@ -3108,6 +3108,28 @@
    "note": "Arion Ceramic Steam Iron 3000W AR-606 (SKU AR876HA2RMJGHNAFAMZ): الإعلان الأول Price 1499 EGP، In stock، 4.2 من 5؛ الإعلان التاني EGP 1,699.00 وكان 2,000.00، '1 units left'، 5 من 5 من تقييم واحد. الاتنين مقروءين لايف من صفحة المنتج 2026-12-16 13:55 القاهرة. نفس الموديل بالظبط، فرق 200 جنيه.",
    "condition_met": "build gate is the live page read: both listings opened 2026-12-16 13:55 Cairo, price, was-price and stock from the page itself. Voters not asked yet; the build re-reads both prices anyway.",
    "subject_waiver": "نفس الموديل أريون AR-606 في إعلانين على جوميا، فرق 200 جنيه. اللي اتشبه بيه: مكواة بخار بـ999 ولا 1,349 (2026-12-13) - دي مقارنة بين موديلين مختلفين بسعرين مختلفين، والكلمات المشتركة هي 'مكواه' و'بخار' اللي هما اسم المنتج نفسه. الفيديو ده موضوعه سعر واحد لنفس الموديل في إعلانين، مش موديل ضد موديل، وبينهم 3 أيام وفيه أجهزة تانية بينهم."
+  },
+  {
+   "id": "ez-141",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "غلاية 2200 واط و1.7 لتر: كينوود بـ1,549 ولا فيليبس بـ2,349؟",
+   "hook": "نفس القدرة ونفس السعة، والفرق 800 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/kenwood-electric-kettle-2200w-1.7l-capacity-model-zjp00.000bk-sleek-design-powerful-performance-131406325.html|https://www.jumia.com.eg/philips-electric-kettle-daily-collection-2200w-1.7-liter-stainless-steel-hd935090-silver-and-black-133535107.html",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف 2026-12-16 19:58 القاهرة",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "voted_at": null,
+   "note": "Kenwood ZJP00.000BK غلاية 2200 واط 1.7 لتر: EGP 1,549.00 وكان 2,200.00، '2 units left'، 4.1 من 5. Philips HD9350/90 غلاية 2200 واط 1.7 لتر ستانلس: EGP 2,349.00 وكان 5,000.00، '8 units left'، 4.4 من 5. الاتنين مقروءين لايف من صفحة المنتج 2026-12-16 19:58 القاهرة. نفس القدرة ونفس السعة، فرق 800 جنيه.",
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-16 19:58 Cairo, price, was-price, stock and rating taken from the page itself. Voters not asked yet; the build re-reads both prices anyway."
   }
  ],
  "vote_batches": [

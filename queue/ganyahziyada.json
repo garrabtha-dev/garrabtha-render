@@ -3650,7 +3650,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/kenwood-quick-mix-hand-mixer-450w-silver-hmp30.a0si-133911228.html|https://www.jumia.com.eg/sokany-sk-6630-electric-hand-mixer-800-watt-whiskingmixing-5-speeds-49125428.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:53 القاهرة",
    "vote": {
@@ -3661,7 +3661,8 @@
    },
    "voted_at": null,
    "note": "كينوود Quick Mix HMP30.A0SI مضرب بيض 450 واط: EGP 1,799.00 وكان 3,000.00، '1 units left'، Add to cart؛ سوكاني SK-6630 مضرب بيض 800 واط، 5 سرعات: EGP 924.00 وكان 999.00، '4 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:53 القاهرة. الفئة جديدة على القناة: مفيش مضرب بيض في آخر 30 فيديو. الواط على الصفحتين من عنوان المنتج نفسه، والأرخص هو الأعلى واط.",
-   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:53 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing."
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:53 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing.",
+   "rejected_reason": "كينوود HMP30: الصفحة قرأت النهاردة 2026-12-16 18:25 القاهرة 'Currently Out of Stock / Sold out' بسعر 1,619 وكان 3,000. السوكاني متاح بـ924، بس البناء محتاج مخزون على الصفحتين."
   },
   {
    "id": "gz-170",

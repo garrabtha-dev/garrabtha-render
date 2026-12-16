@@ -134,3 +134,14 @@ channel: the window is not simply freeing old slots, the ceiling is higher than 
 13 gz showed. Treat 17 as aw's measured number until a later refusal says otherwise,
 keep gz's 12-13 as its own, and stop a channel for 24 hours from its own refusal
 time (aw is out until 2026-12-14T17:50Z).
+
+## Product images: the Jumia CDN answers plain HTTPS (2026-12-16)
+
+The product page is behind a bot wall - curl gets a 5.7 KB block page - but the image CDN is
+not: `https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/<xx>/<digits>/1.jpg`
+downloads with curl from the workspace box. The path is the SKU reversed in pairs: SKU
+133633376 -> `product/67/3336331`, SKU 134793511 -> `product/11/5397431`.
+
+Read the `og:image` off the page through the cloud browser to get the exact URL, then fetch
+the bytes with curl. That replaces the base64-through-the-browser route for ez-140 and every
+price package after it.

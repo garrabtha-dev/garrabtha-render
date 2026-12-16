@@ -1,0 +1,46 @@
+{
+ "read_at": "2026-12-16T15:25:00+02:00",
+ "footer": "الأسعار يوم 16 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/cheap.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "cheap",
+  "03": "dear"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "cheap",
+   "img": "img/cheap.jpg",
+   "store": "Jumia",
+   "price": 1899,
+   "was": null,
+   "host": "jumia.com.eg",
+   "watt": 750,
+   "name": "Kenwood SMM01.AOBK — صانع ساندويتش 750 واط",
+   "url": "https://www.jumia.com.eg/kenwood-3-in-1-sandwich-maker-blackstainless-steel-750-watts-smm01.aobk-132481629.html",
+   "note": "الصفحة كاتبة Kenwood 3-in-1 Sandwich Maker SMM01.AOBK، 750 واط، Price 1899 EGP، In stock، 4.2 من 18 تقييم."
+  },
+  {
+   "id": "dear",
+   "img": "img/dear.jpg",
+   "store": "Jumia",
+   "price": 2899,
+   "was": 4000,
+   "host": "jumia.com.eg",
+   "watt": 750,
+   "name": "Philips HD2350/80 — صانع ساندويتش 750 واط",
+   "url": "https://www.jumia.com.eg/philips-5000-series-sandwich-maker-3-plate-sets-for-paninis-sandwiches-and-waffles.-nonstick-grill-plates.-cut-and-seal.-750w-power.-black-hd235080-133538631.html",
+   "note": "الصفحة كاتبة Philips 5000 Series HD2350/80، 750 واط، 3 أطقم أطباق، EGP 2,899.00 وكان 4,000.00، '1 units left'، 4.8 من 5."
+  }
+ ]
+}

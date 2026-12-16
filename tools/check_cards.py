@@ -155,13 +155,18 @@ def parse_int(ws):
 # read as twelve thousand, because strip_prefix turned the pronoun into a two that
 # then multiplied the thousands. Dropped before the article strip, so the number
 # the line actually says is the one that survives.
-PRONOUN_BOTH = re.compile(r"(?<![^\s،.؟!:؛])ال(?:اتنين|اثنين)(?![^\s،.؟!:؛])")
+# "الاتنين" is "both", not the number two, and it is said with a و in front of it
+# as often as not: "والاتنين 750 واط" was read as 752 (gz-165, 2026-12-16).
+PRONOUN_BOTH = re.compile(r"(?<![^\s،.؟!:؛])و?ال(?:اتنين|اثنين)(?![^\s،.؟!:؛])")
 
 
 def parse_numbers(text):
     """Every number the line says, as a set of floats."""
     text = PRONOUN_BOTH.sub(" ", str(text))
     text = ARTICLE_ONE.sub("", str(text))
+    # "سبعمية وخمسين واط" parsed as 752: the watt unit's leading و was being read
+    # as part of the number (gz-165, 2026-12-16). The unit is never a number.
+    text = text.replace("واط", " ").replace("وات", " ")
     found = set()
     run = []
     last = [None]

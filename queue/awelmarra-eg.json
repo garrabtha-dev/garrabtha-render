@@ -4291,13 +4291,99 @@
    "title": "فيه غابات مانجروف في مصر؟",
    "hook": "فيه مانجروف في مصر على ساحل البحر الأحمر، ونوعين بس في الشرق الأوسط كله.",
    "script": {
-    "short_title": "مانجروف على ساحل البحر الأحمر في مصر"
+    "label": "حقائق — مش رأي",
+    "footnote": "المصدر: Wikipedia, Mangrove — read 2026-12-16",
+    "payoff_clip": "00",
+    "clips": [
+     {
+      "line": "شجر المانجروف بيقف في مية مالحة، وده اللي بيخليه مختلف.",
+      "headline": "بيقف في المالح",
+      "bullets": [
+       "شجر في مية مالحة",
+       "مش زي باقي الشجر"
+      ]
+     },
+     {
+      "line": "عنده فلتر بيمنع الملح إنه يدخل، وده اللي بيخليه يعيش.",
+      "headline": "بيمنع الملح",
+      "bullets": [
+       "فلتر ضد الملح",
+       "وعشان كده بيعيش"
+      ]
+     },
+     {
+      "line": "بينمو في الطين اللي مافيهوش أكسجين، فبياخد الهوا من جذوره.",
+      "headline": "بياخد هوا من الجذور",
+      "bullets": [
+       "الطين مافيهوش أكسجين",
+       "والجذور بتاخد الهوا"
+      ]
+     },
+     {
+      "line": "مساحته في الدنيا حوالي {fact.area} كيلومتر مربع.",
+      "headline": "مساحته في الدنيا",
+      "bullets": [
+       "{fact.area} كيلومتر مربع",
+       "في 2010"
+      ]
+     },
+     {
+      "line": "ومساحته بتنقص، والنقص وصل {fact.loss} كيلومتر مربع.",
+      "headline": "وبينقص",
+      "bullets": [
+       "{fact.loss} كيلومتر مربع",
+       "نقص في عشرين سنة"
+      ]
+     },
+     {
+      "line": "وفيه محاولات لزراعته تاني عشان يحمي السواحل.",
+      "headline": "وبيزرعوه تاني",
+      "bullets": [
+       "لحماية السواحل",
+       "ومحاولات استعادة"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "03"
+    ],
+    "facts": {
+     "area": 137600,
+     "loss": 3700
+    },
+    "fact_sources": {
+     "area": {
+      "url": "https://en.wikipedia.org/wiki/Mangrove",
+      "read_at": "2026-12-16",
+      "quote": "estimates the total mangrove forest area of the world as of 2010 at 137,600 km2"
+     },
+     "loss": {
+      "url": "https://en.wikipedia.org/wiki/Mangrove",
+      "read_at": "2026-12-16",
+      "quote": "A 2022 study on losses and gains of tidal wetlands estimates a 3,700 km2 (1,400 sq mi) net decrease in global mangrove extent from 1999 to 2019"
+     }
+    },
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Mangrove",
+     "read_at": "2026-12-16",
+     "quote": "Mangroves are salt-tolerant (halophytic) and are adapted to live in harsh coastal conditions."
+    },
+    "title": "المانجروف: شجر بيعيش في المية المالحة",
+    "short_title": "شجر بيعيش في المية المالحة",
+    "description": "شجر المانجروف بينمو في مية مالحة، وعنده فلتر بيمنع الملح، وبياخد الهوا من جذوره في الطين اللي مافيهوش أكسجين. ومساحته في الدنيا بتنقص. المصدر: Wikipedia, Mangrove.",
+    "tags": [
+     "مصر",
+     "بحر",
+     "حقائق"
+    ]
    },
    "cards": null,
    "package": null,
    "status": "approved",
    "source_hint": "Springer، Mangroves in Egypt and the Middle East (2024)، مقروء 2026-12-15 15:25 القاهرة",
-   "note": "اقتباس: 'Only two mangrove species exist in the Middle East: Avicennia marina and Rhizophora mucronata'، و'Egypt … planted 0.3 million mangrove trees'، وإن مانجروف المنطقة قزمي وينمو متفرقاً وقليل المية الحلوة. المصدر https://link.springer.com/article/10.1007/s13762-024-05788-1",
+   "note": "اقتباس: 'Only two mangrove species exist in the Middle East: Avicennia marina and Rhizophora mucronata'، و'Egypt … planted 0.3 million mangrove trees'، وإن مانجروف المنطقة قزمي وينمو متفرقاً وقليل المية الحلوة. المصدر https://link.springer.com/article/10.1007/s13762-024-05788-1 | بُني 2026-12-16 23:20 كالفيديو الطويل، بس ماتنشرش: expand_lines و check_cards و check_sources لسه حمرا. التفاصيل في episodes/aw-076/BLOCKED.md. أول حاجة بكرة.",
    "vote": {
     "chatgpt": null,
     "gemini": null,

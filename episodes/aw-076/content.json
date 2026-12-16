@@ -1,0 +1,78 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "بيقف في المالح",
+    "bullets": [
+     "شجر في مية مالحة",
+     "مش زي باقي الشجر"
+    ]
+   },
+   {
+    "headline": "بيمنع الملح",
+    "bullets": [
+     "فلتر ضد الملح",
+     "وعشان كده بيعيش"
+    ]
+   },
+   {
+    "headline": "بياخد هوا من الجذور",
+    "bullets": [
+     "الطين مافيهوش أكسجين",
+     "والجذور بتاخد الهوا"
+    ]
+   },
+   {
+    "headline": "مساحته في الدنيا",
+    "bullets": [
+     "137,600 كيلومتر مربع",
+     "في 2010"
+    ]
+   },
+   {
+    "headline": "وبينقص",
+    "bullets": [
+     "3,700 كيلومتر مربع",
+     "نقص في عشرين سنة"
+    ]
+   },
+   {
+    "headline": "وبيزرعوه تاني",
+    "bullets": [
+     "لحماية السواحل",
+     "ومحاولات استعادة"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Wikipedia, Mangrove — read 2026-12-16"
+ }
+}

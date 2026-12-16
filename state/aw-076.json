@@ -1,9 +1,26 @@
 {
-  "episode": "aw-076",
-  "slot": "2026-12-16T22:40:00Z",
-  "ids": {
-    "16x9": "qhabSPml5iU",
-    "short": "hPmPnYi1AHM"
+ "episode": "aw-076",
+ "slot": "2026-12-16T22:40:00Z",
+ "ids": {
+  "16x9": "qhabSPml5iU",
+  "short": "hPmPnYi1AHM"
+ },
+ "published_at": null,
+ "read_back": {
+  "at": "2026-12-16T22:43Z",
+  "qhabSPml5iU": {
+   "privacyStatus": "public",
+   "publishAt": null,
+   "duration": "PT35S"
   },
-  "published_at": null
+  "hPmPnYi1AHM": {
+   "privacyStatus": "public",
+   "publishAt": null,
+   "duration": "PT18S"
+  }
+ },
+ "comment": {
+  "qhabSPml5iU": "UgzOfu_lPaoyvgmSFC14AaABAg",
+  "hPmPnYi1AHM": "UgyM2Cw3Gc-pRYxkExh4AaABAg"
+ }
 }

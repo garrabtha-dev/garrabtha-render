@@ -4181,7 +4181,8 @@
    },
    "check_urls": null,
    "voted_at": null,
-   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render."
+   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render.",
+   "subject_waiver": "كهف سنور جيولوجيا تحت هضبة الجلالة: قاعة واحدة، ألباستر من مية سخنة، محمية 1992. اللي اتشبه بيه: 'التمر بينضج في الصحرا إزاي؟' و'ليه الرمل بيصفر' - الاتنين عن سطح الصحرا، والكلمة المشتركة الوحيدة هي 'صحرا' اللي هي موضوع القناة كلها. مش نفس الموضوع."
   },
   {
    "id": "aw-071",

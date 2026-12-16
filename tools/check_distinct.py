@@ -403,8 +403,13 @@ def check_subject(channel, episode, count=SUBJECT_COUNT):
         in_both_titles = [w for w in shared if w in my_title and w in their_title and w not in AR_BRAND]
         t_ov = 0.0
         if my_title and their_title:
-            t_ov = len(my_title & their_title) / min(len(my_title), len(their_title))
-        if t_ov >= TITLE_OVERLAP:
+            # Divide by the LARGER title. Dividing by the smaller one made a single
+            # shared word read as "100% the same" whenever the other title reduced
+            # to one distinctive token: aw-070 (a cave under the Eastern Desert)
+            # was blocked on 2026-12-16 by "الصحرا مش بحر رمل واحد", one word in
+            # common. Two shared title words are still required for a fail.
+            t_ov = len(my_title & their_title) / max(len(my_title), len(their_title))
+        if t_ov >= TITLE_OVERLAP and len(my_title & their_title) >= 2:
             fails.append((vid, title, sorted(my_title & their_title), "titles %.0f%% the same" % (t_ov * 100)))
         elif len(shared) >= FAIL_SHARED and in_both_titles:
             fails.append((vid, title, shared, "shares %s" % " / ".join(shared)))

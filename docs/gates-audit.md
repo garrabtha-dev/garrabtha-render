@@ -40,3 +40,23 @@ Other gate tools on the render path: `validate_repo.py`, `expand_lines.py --chec
 
 A gate that only exists in a doc is not a gate. When one is added, the commit that adds
 the tool also adds the line to `render.yml`, and the run log is the evidence it ran.
+
+## A Short must carry every listing card the package carries (2026-12-16)
+
+gz-167 went public on 2026-12-16 claiming a 1,200 gap while its Short showed only the
+first price. Its `short.json` clips were `00,01,03`; `listings.json` `clip_cards` maps
+`01 -> cheap` and `02 -> dear`, so the only clip carrying the second listing's card was
+the one clip the Short skipped. The template was right, the package was right, and no
+gate looked at the relationship between the two.
+
+`tools/check_short_cards.py` closes it: for a package with two or more listings, every
+clip that carries a listing card must be in the Short's clip list. One listing is a
+warning (no comparison, nothing false). Wired into the fact-check step of `render.yml`
+next to `check_second_beat.py`.
+
+Scope when it was added: 51 two-listing packages in the repo skip a card clip, and 48 of
+them are published. The pattern is not random - the hand-picked Short list kept
+`00,02,04` (hook, first price, the gap line) and dropped `03`, the second price, in every
+one of them. The long videos are unaffected: they render every clip. gz-167 was the first
+re-cut; the rest are queued for a decision, since each re-cut costs one upload and
+retires one public Short.

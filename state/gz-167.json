@@ -1,8 +1,19 @@
 {
-  "episode": "gz-167",
-  "slot": "2026-12-16T09:34:00Z",
-  "ids": {
-    "short": "r0WZnQDrtzU"
-  },
-  "published_at": null
+ "episode": "gz-167",
+ "slot": "2026-12-16T09:34:00Z",
+ "ids": {
+  "short": "r0WZnQDrtzU"
+ },
+ "published_at": null,
+ "superseded": [
+  {
+   "id": "iMXn77gdurU",
+   "retired_at": "2026-12-16T09:26:06Z",
+   "privacy": "private",
+   "publishAt": null,
+   "why": "its Short was cut from clips 00,01,03 and the second listing card (3,599) lives on clip 02; the video claimed a 1,200 gap and showed one price",
+   "replaced_by": "r0WZnQDrtzU"
+  }
+ ],
+ "note": "re-cut 2026-12-16: Short now clips 00,01,02 (both listing cards on screen, verified at 7s and 11s); description date 16 December to match the card footers; opener untouched (second-beat test)"
 }

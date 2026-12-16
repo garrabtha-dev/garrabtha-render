@@ -1,8 +1,30 @@
 {
-  "episode": "aw-070",
-  "slot": "2026-12-16T10:52:00Z",
-  "ids": {
-    "short": "rIyvfBz4OEY"
-  },
-  "published_at": null
+ "episode": "aw-070",
+ "slot": "2026-12-16T10:52:00Z",
+ "ids": {
+  "short": "rIyvfBz4OEY"
+ },
+ "published_at": "2026-12-16T10:52:00Z",
+ "read_back": {
+  "at": "2026-12-16T10:55:29Z",
+  "videos": {
+   "rIyvfBz4OEY": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-16T10:55:39Z",
+  "route": "tools/yt_comment.py (aw grant has youtube.force-ssl)",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 via videos.list",
+  "comment_id": "UgwvNRd7SPBcky1Bjed4AaABAg",
+  "ids": [
+   "rIyvfBz4OEY"
+  ]
+ },
+ "note": "first build under the 20s ceiling and the payoff-before-ten rule: rendered Short 14.88s, payoff 700 on the opening card from frame one"
 }

@@ -338,6 +338,11 @@ jobs:
           # as the first comment (docs/first-comment-scope.md). sk2 shipped without
           # it on 2026-12-13 because this check was documented but never wired in.
           python3 tools/affiliate_link.py --episode "$slug" --check
+          # The second-beat test (docs/retention-baseline-2026-12-16.md): an
+          # episode that opts in must say its first number inside the first two
+          # seconds. An episode that does not opt in is not judged, so the
+          # before/after comparison stays honest.
+          python3 tools/check_second_beat.py --episode "$slug"
 
       - name: Render
         run: |

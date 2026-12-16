@@ -3106,7 +3106,8 @@
    },
    "voted_at": null,
    "note": "Arion Ceramic Steam Iron 3000W AR-606 (SKU AR876HA2RMJGHNAFAMZ): الإعلان الأول Price 1499 EGP، In stock، 4.2 من 5؛ الإعلان التاني EGP 1,699.00 وكان 2,000.00، '1 units left'، 5 من 5 من تقييم واحد. الاتنين مقروءين لايف من صفحة المنتج 2026-12-16 13:55 القاهرة. نفس الموديل بالظبط، فرق 200 جنيه.",
-   "condition_met": "build gate is the live page read: both listings opened 2026-12-16 13:55 Cairo, price, was-price and stock from the page itself. Voters not asked yet; the build re-reads both prices anyway."
+   "condition_met": "build gate is the live page read: both listings opened 2026-12-16 13:55 Cairo, price, was-price and stock from the page itself. Voters not asked yet; the build re-reads both prices anyway.",
+   "subject_waiver": "نفس الموديل أريون AR-606 في إعلانين على جوميا، فرق 200 جنيه. اللي اتشبه بيه: مكواة بخار بـ999 ولا 1,349 (2026-12-13) - دي مقارنة بين موديلين مختلفين بسعرين مختلفين، والكلمات المشتركة هي 'مكواه' و'بخار' اللي هما اسم المنتج نفسه. الفيديو ده موضوعه سعر واحد لنفس الموديل في إعلانين، مش موديل ضد موديل، وبينهم 3 أيام وفيه أجهزة تانية بينهم."
   }
  ],
  "vote_batches": [

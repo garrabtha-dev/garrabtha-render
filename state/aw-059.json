@@ -1,8 +1,30 @@
 {
-  "episode": "aw-059",
-  "slot": "2026-12-16T00:02:00Z",
-  "ids": {
-    "short": "hoVrBFCj2Ys"
-  },
-  "published_at": null
+ "episode": "aw-059",
+ "slot": "2026-12-16T00:02:00Z",
+ "ids": {
+  "short": "hoVrBFCj2Ys"
+ },
+ "published_at": "2026-12-16T00:02:00Z",
+ "read_back": {
+  "at": "2026-12-16T00:02:22Z",
+  "videos": {
+   "hoVrBFCj2Ys": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-16T00:02:29Z",
+  "route": "tools/yt_comment.py with the awelmarra token",
+  "text_source": "tools/first_comment.py",
+  "comment_id": "Ugz5KFYnPxc6lxQBZh14AaABAg",
+  "verified": "commentCount 1 via videos.list after posting",
+  "ids": [
+   "hoVrBFCj2Ys"
+  ]
+ },
+ "note": "short-only run; uploaded private with publishAt 00:02Z, public at 00:02:22Z. Vertical 1080x1920 17.28s"
 }

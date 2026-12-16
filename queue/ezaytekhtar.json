@@ -3118,7 +3118,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/kenwood-electric-kettle-2200w-1.7l-capacity-model-zjp00.000bk-sleek-design-powerful-performance-131406325.html|https://www.jumia.com.eg/philips-electric-kettle-daily-collection-2200w-1.7-liter-stainless-steel-hd935090-silver-and-black-133535107.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف 2026-12-16 19:58 القاهرة",
    "vote": {
@@ -3129,7 +3129,8 @@
    },
    "voted_at": null,
    "note": "Kenwood ZJP00.000BK غلاية 2200 واط 1.7 لتر: EGP 1,549.00 وكان 2,200.00، '2 units left'، 4.1 من 5. Philips HD9350/90 غلاية 2200 واط 1.7 لتر ستانلس: EGP 2,349.00 وكان 5,000.00، '8 units left'، 4.4 من 5. الاتنين مقروءين لايف من صفحة المنتج 2026-12-16 19:58 القاهرة. نفس القدرة ونفس السعة، فرق 800 جنيه.",
-   "condition_met": "build gate is the live page read: both pages opened 2026-12-16 19:58 Cairo, price, was-price, stock and rating taken from the page itself. Voters not asked yet; the build re-reads both prices anyway."
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-16 19:58 Cairo, price, was-price, stock and rating taken from the page itself. Voters not asked yet; the build re-reads both prices anyway.",
+   "rejected_reason": "check_distinct رفضها 2026-12-16 21:28: فيه حلقة غلايات نزلت على ez خلال 24 ساعة: 'غلاية بـ770 وغلاية بـ1,899: نفس السعة، بتدفع في إيه؟' - نفس الموضوع (غلايتين، نفس السعة، فرق سعر) وبتشترك في كلمات غلايه/كينوود/لتر/سعه. مش هعملها waiver: دي تكرار رقيق، مش موضوع جديد."
   }
  ],
  "vote_batches": [

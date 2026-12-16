@@ -1,0 +1,70 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/cheap_{shape}.png",
+   "cards/dear_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "800 جنيه",
+     "ونفس القدرة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "غلايتين",
+    "bullets": [
+     "كينوود",
+     "وفيليبس"
+    ],
+    "image": null
+   },
+   null,
+   null,
+   {
+    "headline": "نفس السعة",
+    "bullets": [
+     "1.7 لتر",
+     "في الاتنين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الأسعار وقت البناء",
+    "bullets": [
+     "بتتغير",
+     "ومفيش تجربة عملية"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "مراجعة أسعار",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير"
+ }
+}

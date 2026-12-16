@@ -1,0 +1,42 @@
+{
+ "gap": {
+  "url": "https://www.jumia.com.eg/philips-electric-kettle-daily-collection-2200w-1.7-liter-stainless-steel-hd935090-silver-and-black-133535107.html",
+  "read_at": "2026-12-16",
+  "quote": "EGP 2,349.00"
+ },
+ "price_cheap": {
+  "url": "https://www.jumia.com.eg/kenwood-electric-kettle-2200w-1.7l-capacity-model-zjp00.000bk-sleek-design-powerful-performance-131406325.html",
+  "read_at": "2026-12-16",
+  "quote": "EGP 1,549.00"
+ },
+ "price_dear": {
+  "url": "https://www.jumia.com.eg/philips-electric-kettle-daily-collection-2200w-1.7-liter-stainless-steel-hd935090-silver-and-black-133535107.html",
+  "read_at": "2026-12-16",
+  "quote": "EGP 2,349.00"
+ },
+ "was_cheap": {
+  "url": "https://www.jumia.com.eg/kenwood-electric-kettle-2200w-1.7l-capacity-model-zjp00.000bk-sleek-design-powerful-performance-131406325.html",
+  "read_at": "2026-12-16",
+  "quote": "EGP 2,200.00"
+ },
+ "was_dear": {
+  "url": "https://www.jumia.com.eg/philips-electric-kettle-daily-collection-2200w-1.7-liter-stainless-steel-hd935090-silver-and-black-133535107.html",
+  "read_at": "2026-12-16",
+  "quote": "EGP 5,000.00"
+ },
+ "stock_cheap": {
+  "url": "https://www.jumia.com.eg/kenwood-electric-kettle-2200w-1.7l-capacity-model-zjp00.000bk-sleek-design-powerful-performance-131406325.html",
+  "read_at": "2026-12-16",
+  "quote": "2 units left"
+ },
+ "stock_dear": {
+  "url": "https://www.jumia.com.eg/philips-electric-kettle-daily-collection-2200w-1.7-liter-stainless-steel-hd935090-silver-and-black-133535107.html",
+  "read_at": "2026-12-16",
+  "quote": "8 units left"
+ },
+ "card_source": {
+  "url": "https://www.jumia.com.eg/kenwood-electric-kettle-2200w-1.7l-capacity-model-zjp00.000bk-sleek-design-powerful-performance-131406325.html",
+  "read_at": "2026-12-16",
+  "quote": "Kenwood ZJP00.000BK 2200W 1.7L"
+ }
+}

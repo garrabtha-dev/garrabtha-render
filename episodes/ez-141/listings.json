@@ -1,0 +1,48 @@
+{
+ "read_at": "2026-12-16T19:58:00+02:00",
+ "footer": "الأسعار يوم 16 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/cheap.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "cheap",
+  "03": "dear"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "cheap",
+   "img": "img/cheap.jpg",
+   "store": "Jumia",
+   "price": 1549,
+   "was": 2200,
+   "host": "jumia.com.eg",
+   "watt": 2200,
+   "litre": "1.7",
+   "name": "Kenwood ZJP00.000BK — غلاية 2200 واط 1.7 لتر",
+   "url": "https://www.jumia.com.eg/kenwood-electric-kettle-2200w-1.7l-capacity-model-zjp00.000bk-sleek-design-powerful-performance-131406325.html",
+   "note": "الصفحة كاتبة Kenwood ZJP00.000BK، 2200 واط، 1.7 لتر، EGP 1,549.00 وكان 2,200.00، '2 units left'، 4.1 من 5."
+  },
+  {
+   "id": "dear",
+   "img": "img/dear.jpg",
+   "store": "Jumia",
+   "price": 2349,
+   "was": 5000,
+   "host": "jumia.com.eg",
+   "watt": 2200,
+   "litre": "1.7",
+   "name": "Philips HD9350/90 — غلاية 2200 واط 1.7 لتر",
+   "url": "https://www.jumia.com.eg/philips-electric-kettle-daily-collection-2200w-1.7-liter-stainless-steel-hd935090-silver-and-black-133535107.html",
+   "note": "الصفحة كاتبة Philips HD9350/90، 2200 واط، 1.7 لتر ستانلس، EGP 2,349.00 وكان 5,000.00، '8 units left'، 4.4 من 5."
+  }
+ ]
+}

@@ -1080,6 +1080,12 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared by the upload step at public"
+  },
+  "SdDm8Roew2Q": {
+   "episode": "ez-139",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
   }
  }
 }

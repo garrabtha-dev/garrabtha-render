@@ -3605,7 +3605,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/sokany-sk-312-stainless-steel-electric-meat-grinder-2500-watts-133871668.html|https://www.jumia.com.eg/sokany-stainless-steel-electric-meat-grinder-2500-watts-sk-312-134266757.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:51 القاهرة",
    "vote": {
@@ -3616,7 +3616,8 @@
    },
    "voted_at": null,
    "note": "نفس الموديل Sokany SK-312 مفرمة لحمة 2500 واط على إعلانين مختلفين على جوميا: الأول EGP 2,399.00 وكان 3,000.00، '7 units left'، Add to cart؛ التاني EGP 3,599.10 وكان 3,999.00، '4 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:51 القاهرة، والموديل مكتوب SK-312 في عنوان الاتنين. الفئة جديدة على القناة: مفيش مفرمة لحمة في آخر 30 فيديو. الفرق 1,200.10 جنيه على نفس الحاجة.",
-   "condition_met": "build gate is the live page read: both listings opened 2026-12-15 10:51 Cairo, price, was-price, stock and Add to cart from the page, and the model code read from both titles. Voters not asked yet, grok missing."
+   "condition_met": "build gate is the live page read: both listings opened 2026-12-15 10:51 Cairo, price, was-price, stock and Add to cart from the page, and the model code read from both titles. Voters not asked yet, grok missing.",
+   "published_at": "2026-12-16T09:18:00Z"
   },
   {
    "id": "gz-168",

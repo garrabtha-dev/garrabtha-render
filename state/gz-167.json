@@ -1,8 +1,29 @@
 {
-  "episode": "gz-167",
-  "slot": "2026-12-16T09:18:00Z",
-  "ids": {
-    "short": "iMXn77gdurU"
-  },
-  "published_at": null
+ "episode": "gz-167",
+ "slot": "2026-12-16T09:18:00Z",
+ "ids": {
+  "short": "iMXn77gdurU"
+ },
+ "published_at": "2026-12-16T09:18:00Z",
+ "read_back": {
+  "at": "2026-12-16T09:19:00Z",
+  "videos": {
+   "iMXn77gdurU": {
+    "kind": "short",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "commentCount": "1"
+   }
+  }
+ },
+ "comment": {
+  "posted_at": "2026-12-16T09:18:45Z",
+  "route": "cloud browser UI as the ganyahziyada channel",
+  "text_source": "tools/first_comment.py",
+  "verified": "commentCount 1 via videos.list",
+  "ids": [
+   "iMXn77gdurU"
+  ]
+ },
+ "note": "the cap window opened: refused at 2026-12-15T08:56Z, accepted 2026-12-16T09:08Z. Prices re-read at 11:03 Cairo. Opener 1.94s at +40%. Vertical 1080x1920 15.12s"
 }

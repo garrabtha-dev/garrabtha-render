@@ -3046,7 +3046,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html|https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-30-l1520-w-ar-mwd-30-s-black-135126436.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 15:25 القاهرة",
    "vote": {
@@ -3057,8 +3057,8 @@
     "settled": "both pages were read live at 15:25 Cairo: 25 L at 5,499.00 (was 6,099.00) and 30 L at 5,899.00 (was 6,799.00). Meta quoted the 30 L was-price, Gemini only failed to reach the pages; the page wins, the build re-reads both prices"
    },
    "voted_at": "2026-12-15T17:58:00Z",
-   "note": "Arion AR-MWD-25 S، جريل وديجيتال، 25 لتر و1320 واط، EGP 5,499.00 وكان 6,099.00، 'No ratings available'، Add to cart؛ Arion AR-MWD-30 S، جريل وديجيتال، 30 لتر و1520 واط، EGP 5,899.00 وكان 6,799.00، 'Few units left'، 'No ratings available'، Add to cart. الاتنين مقروءين لايف 2026-12-15 15:25 القاهرة، والاتنين ضمانهم 'Repair by Vendor'. الفئة جديدة: مفيش ميكروويف في آخر 30 فيديو.",
-   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 15:25 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
+   "note": "Arion AR-MWD-25 S، جريل وديجيتال، 25 لتر و1320 واط، EGP 5,499.00 وكان 6,099.00، 'No ratings available'، Add to cart؛ Arion AR-MWD-30 S، جريل وديجيتال، 30 لتر و1520 واط، EGP 5,899.00 وكان 6,799.00، 'Few units left'، 'No ratings available'، Add to cart. الاتنين مقروءين لايف 2026-12-15 15:25 القاهرة، والاتنين ضمانهم 'Repair by Vendor'. الفئة جديدة: مفيش ميكروويف في آخر 30 فيديو. | اترفض 2026-12-16: check_distinct لقى BYvtmaR0s_c 'ميكروويف 25 لتر: ميكانيكي بـ4,999 ولا ديجيتال بـ6,099؟' منشور على القناة في آخر 24 ساعة، فالموضوع مش جديد. الصفحتين كانوا مقروءين صح، بس الفكرة مكررة.",
+   "condition_met": "rejected by the distinctness gate on 2026-12-16 01:25Z: the channel already published a 25-litre microwave comparison (BYvtmaR0s_c) in the last 24 hours."
   },
   {
    "id": "ez-138",

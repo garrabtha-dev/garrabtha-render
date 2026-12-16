@@ -1,45 +1,54 @@
 {
- "episode": "gz-167",
- "slot": "2026-12-16T09:34:00Z",
- "ids": {
-  "short": "r0WZnQDrtzU"
- },
- "published_at": null,
- "superseded": [
-  {
-   "id": "iMXn77gdurU",
-   "retired_at": "2026-12-16T09:26:06Z",
-   "privacy": "private",
-   "publishAt": null,
-   "why": "its Short was cut from clips 00,01,03 and the second listing card (3,599) lives on clip 02; the video claimed a 1,200 gap and showed one price",
-   "replaced_by": "r0WZnQDrtzU"
+  "episode": "gz-167",
+  "slot": "2026-12-16T09:34:00Z",
+  "ids": {
+    "short": "r0WZnQDrtzU"
+  },
+  "published_at": "2026-12-16T14:45:37Z",
+  "superseded": [
+    {
+      "id": "iMXn77gdurU",
+      "retired_at": "2026-12-16T09:26:06Z",
+      "privacy": "private",
+      "publishAt": null,
+      "why": "its Short was cut from clips 00,01,03 and the second listing card (3,599) lives on clip 02; the video claimed a 1,200 gap and showed one price",
+      "replaced_by": "r0WZnQDrtzU"
+    }
+  ],
+  "note": "re-cut 2026-12-16: Short now clips 00,01,02 (both listing cards on screen, verified at 7s and 11s); description date 16 December to match the card footers; opener untouched (second-beat test)",
+  "read_back": {
+    "at": "2026-12-16T09:39:41Z",
+    "videos": {
+      "r0WZnQDrtzU": {
+        "kind": "short",
+        "privacyStatus": "public",
+        "publishAt": null,
+        "commentCount": "1"
+      },
+      "iMXn77gdurU": {
+        "kind": "short",
+        "privacyStatus": "private",
+        "publishAt": null,
+        "note": "retired cut"
+      }
+    }
+  },
+  "comment": {
+    "posted_at": "2026-12-16T09:39:20Z",
+    "route": "cloud browser UI as the ganyahziyada channel (config-h)",
+    "text_source": "tools/first_comment.py, joined to one line",
+    "verified": "commentCount 1 via videos.list at 09:39:41Z",
+    "ids": [
+      "r0WZnQDrtzU"
+    ]
+  },
+  "last_flip": {
+    "at": "2026-12-16T14:45:37Z",
+    "results": {
+      "short": {
+        "id": "r0WZnQDrtzU",
+        "privacy": "public"
+      }
+    }
   }
- ],
- "note": "re-cut 2026-12-16: Short now clips 00,01,02 (both listing cards on screen, verified at 7s and 11s); description date 16 December to match the card footers; opener untouched (second-beat test)",
- "read_back": {
-  "at": "2026-12-16T09:39:41Z",
-  "videos": {
-   "r0WZnQDrtzU": {
-    "kind": "short",
-    "privacyStatus": "public",
-    "publishAt": null,
-    "commentCount": "1"
-   },
-   "iMXn77gdurU": {
-    "kind": "short",
-    "privacyStatus": "private",
-    "publishAt": null,
-    "note": "retired cut"
-   }
-  }
- },
- "comment": {
-  "posted_at": "2026-12-16T09:39:20Z",
-  "route": "cloud browser UI as the ganyahziyada channel (config-h)",
-  "text_source": "tools/first_comment.py, joined to one line",
-  "verified": "commentCount 1 via videos.list at 09:39:41Z",
-  "ids": [
-   "r0WZnQDrtzU"
-  ]
- }
 }

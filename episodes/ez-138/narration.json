@@ -24,5 +24,6 @@
  },
  "tts_rate_by_clip": {
   "00": "+25%"
- }
+ },
+ "payoff_fact": "gap"
 }

@@ -6,16 +6,23 @@ about 9.5s in every group whatever the video's length, so most of the audience
 is gone by ten seconds. Whatever the video is for - the number, the answer, the
 payoff - has to be on screen and in the audio before then.
 
-This gate finds the first clip of the Short whose line carries a field
-reference (a number the package owns, not a typed one) and measures how far into
-the Short that clip starts:
+Every package with a Short names its payoff, in narration.json:
+
+  * "payoff_fact": "gap"  - the fact the video is built around; the clip whose line
+    says {fact.gap} is the payoff, whether or not it carries a digit. A fact
+    channel's payoff is the answer sentence ("ليه خماسين"), not a figure.
+  * "payoff_clip": "05"   - for a payoff that is prose and references no fact.
+
+The gate measures how far into the Short that clip starts:
 
   * audio/<clip>.<ext> is the evidence when the render has produced it;
   * otherwise the line's own word count at 1.2 words per second is used, scaled
     by narration.json "tts_rate_by_clip", and the check says it estimated.
 
-It applies to every package with a Short, opt-in or not. check_second_beat.py
-still measures the tighter 2.0 s opener budget for the test batch.
+A package that names neither fails: thirty-three packages on 2026-12-16 said no
+number at all in their Short and would have sailed through a check that only
+looked for the first number. check_second_beat.py still measures the tighter
+2.0 s opener budget for the test batch.
 
 Usage:
   python3 tools/check_payoff.py --episode gz-167
@@ -76,6 +83,14 @@ def main():
     # is built around ("payoff_fact": "gap"), and then the clip that says that fact
     # is the one measured. Without it the first field reference stands in.
     payoff_fact = (nar.get("payoff_fact") or "").strip()
+    payoff_clip = str(nar.get("payoff_clip") or "").strip()
+    if payoff_clip:
+        payoff_clip = "%02d" % int(payoff_clip) if payoff_clip.isdigit() else payoff_clip
+    if not payoff_fact and not payoff_clip:
+        print("FAIL %s: the package does not name its payoff. Put \"payoff_fact\": \"<fact key>\" "
+              "or \"payoff_clip\": \"<clip>\" in narration.json, so the payoff rule can be judged"
+              % a.episode)
+        return 1
     payoff_ref = re.compile(r"\{fact\." + re.escape(payoff_fact) + r"\}") if payoff_fact else None
     found_any = False
     measured = 0
@@ -94,10 +109,11 @@ def main():
         if secs is None:
             words = len([w for w in re.split(r"\s+", text.strip()) if w])
             secs = (words / WORDS_PER_SECOND) * rate_multiplier(rates.get(key, "+0%"))
-        hit = bool(payoff_ref.search(text)) if payoff_ref else bool(REF.search(text))
-        if not payoff_ref and REF.search(text):
-            found_any = True
-        if payoff_ref and REF.search(text):
+        if payoff_clip:
+            hit = key == payoff_clip
+        else:
+            hit = bool(payoff_ref.search(text))
+        if REF.search(text):
             found_any = True
         if hit:
             how = "measured" if measured else "estimated"
@@ -105,7 +121,7 @@ def main():
                 print("FAIL %s: the first number lands at %.2fs of the Short, over the %.0fs budget "
                       "(clip %s, %s)" % (a.episode, elapsed, PAYOFF_BUDGET, key, how))
                 return 1
-            label = ("the payoff ({fact.%s})" % payoff_fact) if payoff_fact else "the first number"
+            label = ("the payoff ({fact.%s})" % payoff_fact) if payoff_fact else ("the payoff (clip %s)" % payoff_clip)
             print("%s: %s lands at %.2fs (budget %.0fs, %s)"
                   % (a.episode, label, elapsed, PAYOFF_BUDGET, how))
             return 0
@@ -117,6 +133,10 @@ def main():
     if payoff_ref:
         print("FAIL %s: the Short never says {fact.%s}, the payoff the package is built "
               "around" % (a.episode, payoff_fact))
+        return 1
+    if payoff_clip:
+        print("FAIL %s: the Short skips clip %s, which the package names as its payoff"
+              % (a.episode, payoff_clip))
         return 1
     print("WARN %s: no clip in the Short carries a field reference, so the Short says no "
           "number from the package" % a.episode)

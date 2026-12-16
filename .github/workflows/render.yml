@@ -235,6 +235,18 @@ jobs:
             echo "no content.json for $slug: its audio is committed as it is"
           fi
 
+      - name: Short length, measured on the audio
+        # Before anything renders: the Short's own clip audio is on disk now, so an
+        # over-long Short fails in a minute instead of after a render (2026-12-16).
+        run: |
+          set -euo pipefail
+          slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
+          if [ -d "episodes/$slug/audio" ]; then
+            python3 tools/check_short_length.py --episode "$slug" --from-audio
+          else
+            echo "no audio directory for $slug: the length is measured on the rendered master"
+          fi
+
       # The listing cards are drawn from listings.json (each store's own product
       # image, the price read off its page), so a price that moves is one number in
       # one file and this step redraws it. Nothing here is hand-drawn art.

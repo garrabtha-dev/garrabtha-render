@@ -241,6 +241,17 @@ def main():
         "facts": script.get("facts") or {},
         "lines": lines,
     }
+    # Every package names its payoff, so tools/check_payoff.py can judge where it
+    # lands. A two-price comparison is built around the gap; otherwise the topic
+    # names its own fact, and the first fact key stands in.
+    _facts = list((script.get("facts") or {}).keys())
+    narration["payoff_fact"] = (script.get("payoff_fact")
+                                or ("gap" if "gap" in _facts else (_facts[0] if _facts else "")))
+    if script.get("payoff_clip"):
+        narration["payoff_clip"] = str(script["payoff_clip"])
+    if not narration["payoff_fact"] and not narration.get("payoff_clip"):
+        raise SystemExit("topic %s: it names no payoff. Set script.payoff_fact or payoff_clip, "
+                         "or give the topic a fact, so check_payoff.py can judge it" % topic["id"])
     (ep / "narration.json").write_text(json.dumps(narration, ensure_ascii=False, indent=1), encoding="utf-8")
     (ep / "lines_cards.json").write_text(json.dumps(
         {"note": "كارت لكل سطر منطوق. كل كلمة هنا مأخوذة من السطر في narration.json.",

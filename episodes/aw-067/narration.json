@@ -21,5 +21,6 @@
  "second_beat": "number_first",
  "tts_rate_by_clip": {
   "00": "+40%"
- }
+ },
+ "payoff_fact": "speed"
 }

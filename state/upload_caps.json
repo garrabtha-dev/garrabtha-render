@@ -1,0 +1,7 @@
+{
+ "_note": "The cap is whatever YouTube refuses at, per channel. observed_max is the most uploads a channel has taken inside one rolling 24h window without a refusal; it is a floor, not a limit. refused_at is the last time the channel answered uploadLimitExceeded, and lifted_at when it accepted again.",
+ "ezaytekhtar": {"observed_max": 10, "refused_at": null, "lifted_at": null, "note": "took 10 in the window ending 2026-12-16 with no refusal; publish until it refuses"},
+ "awelmarra": {"observed_max": 10, "refused_at": "2026-12-07", "lifted_at": "2026-12-08", "note": "refused after 10 on 2026-12-07"},
+ "ganyahziyada": {"observed_max": 4, "refused_at": "2026-12-15", "lifted_at": "2026-12-16T09:08:00Z", "note": "refused after 4 on 2026-12-15, accepted again 2026-12-16T09:08Z"},
+ "sakina": {"observed_max": 0, "refused_at": null, "lifted_at": null, "note": "gated on the religious review; no uploads until that gate has something to pass"}
+}

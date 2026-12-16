@@ -145,3 +145,18 @@ downloads with curl from the workspace box. The path is the SKU reversed in pair
 Read the `og:image` off the page through the cloud browser to get the exact URL, then fetch
 the bytes with curl. That replaces the base64-through-the-browser route for ez-140 and every
 price package after it.
+
+## The rule from 2026-12-16: the long first, the cap is the only brake
+
+Marwan's correction, after a day where ez and aw each shipped four Shorts and no long:
+
+- The daily long is the FIRST dispatch on every channel, before any Short. The long is what
+  carries the full comparison and the description where the affiliate link converts. Shorts
+  fill whatever upload room is left after it.
+- If a channel can only afford one upload in a day, that upload is the long.
+- There is no four-a-day ceiling. It was invented here, it is not Marwan's limit and not the
+  platform's. The only brake is the channel's own cap: publish until YouTube refuses, then
+  stop that channel and record it in `state/upload_caps.json`.
+- `tools/daily_report.py` is the nightly count in that shape: per channel, how many longs and
+  Shorts went public, how many uploads were used against the observed cap, and whether the day
+  is a failure. A day with no long on a channel that still has room is the failure to report.

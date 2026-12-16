@@ -266,7 +266,7 @@ def main():
     short_ids = script.get("short_clips") or [("%02d" % i) for i in range(len(clips))]
     (ep / "short.json").write_text(json.dumps(
         {"note": "الشورت قطعة لوحدها: السطور دي بالترتيب من نفس الحلقة.",
-         "max_seconds": 55, "clips": short_ids, "title": topic["title"]},
+         "max_seconds": 20, "clips": short_ids, "title": topic["title"]},
         ensure_ascii=False, indent=1), encoding="utf-8")
 
     title = script.get("title") or topic["title"]

@@ -350,6 +350,9 @@ jobs:
           # A Short that claims a gap must show both prices: gz-167 went public
           # on 2026-12-16 with the second listing cut out of the Short entirely.
           python3 tools/check_short_cards.py --episode "$slug"
+          # Seconds watched is about 9.5s whatever the length, so the payoff - the
+          # number, the answer - has to land before ten seconds (2026-12-16).
+          python3 tools/check_payoff.py --episode "$slug"
 
       - name: Render
         run: |
@@ -367,6 +370,22 @@ jobs:
           echo "render wall time: $(( $(date +%s) - t0 ))s"
           ls -lh out
           du -h out/*.mp4
+
+      - name: Short length ceiling
+        # A 40-second Short and a 20-second Short both hold about 9.5 seconds of
+        # audience, so the percentage halves. Cap it at 20 (2026-12-16).
+        run: |
+          set -euo pipefail
+          slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
+          shopt -s nullglob
+          files=(out/*short*.mp4)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "no Short in this render, nothing to measure"
+          else
+            for f in "${files[@]}"; do
+              python3 tools/check_short_length.py --episode "$slug" --video "$f"
+            done
+          fi
 
       - name: Verify audio
         run: |

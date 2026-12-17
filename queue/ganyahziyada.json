@@ -3567,7 +3567,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/kenwood-3-in-1-sandwich-maker-blackstainless-steel-750-watts-smm01.aobk-132481629.html|https://www.jumia.com.eg/philips-5000-series-sandwich-maker-3-plate-sets-for-paninis-sandwiches-and-waffles.-nonstick-grill-plates.-cut-and-seal.-750w-power.-black-hd235080-133538631.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:49 القاهرة",
    "vote": {
@@ -3578,7 +3578,8 @@
    },
    "voted_at": null,
    "note": "كينوود SMM01.AOBK صانع ساندويتش 3 في 1، 750 واط: EGP 1,899.00 وكان 3,000.00، '5 units left'، Add to cart؛ فيليبس HD235080 سيريس 5000، 3 أطقم أطباق للبانيني والساندويتش والوافل، 750 واط: EGP 3,099.00 وكان 5,000.00، '3 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:49 القاهرة. الفئة جديدة على القناة: مفيش صانع ساندويتش في آخر 30 فيديو. الواط متساوي، والفرق في عدد الأطقم اللي على الصفحة مش في القدرة.",
-   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:49 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing."
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:49 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing.",
+   "published_at": "2026-12-16T13:44:00Z"
   },
   {
    "id": "gz-166",
@@ -3679,7 +3680,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/arion-water-dispenser-3-taps-with-cabinet-black-ar-wd1-133645391.html|https://www.jumia.com.eg/jac-ngwd-2225s-water-dispenser-2-faucets-hot-cold-white-black-135356862.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:53 القاهرة",
    "vote": {
@@ -3690,7 +3691,8 @@
    },
    "voted_at": null,
    "note": "أريون AR-WD1 مبرد مياه 3 حنفيات بخزانة: EGP 4,999.00 وكان 7,599.00، '2 units left'، Add to cart؛ Jac NGWD-2225S مبرد مياه حنفيتين سخن وبارد: EGP 4,474.00 وكان 4,999.00، 'Few units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:53 القاهرة. الفئة جديدة على القناة: مفيش مبرد مياه في آخر 30 فيديو (ez عمل ديسپنسر مياه، والقنوات منفصلة والمنتجات مختلفة).",
-   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:53 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing."
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:53 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing.",
+   "published_at": "2026-12-16T16:45:00Z"
   },
   {
    "id": "gz-171",

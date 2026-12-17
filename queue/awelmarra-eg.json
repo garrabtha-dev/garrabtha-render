@@ -4170,7 +4170,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "source_hint": "Wikipedia، Sannur Cave، مقروء 2026-12-15 15:25 القاهرة",
    "note": "اقتباس: 'Sannur Cave has only one chamber which is about 2,300 ft (700 m) long and 50 ft (20 m) in diameter. It is a limestone cave overlaid with alabaster created by thermal springs'، و'It is believed to be the longest cave in Egypt'، واكتشف في التمانينات على بعد 115 كم جنوب شرق القاهرة. المصدر https://en.wikipedia.org/wiki/Sannur_Cave",
    "vote": {
@@ -4182,7 +4182,8 @@
    "check_urls": null,
    "voted_at": null,
    "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render.",
-   "subject_waiver": "كهف سنور جيولوجيا تحت هضبة الجلالة: قاعة واحدة، ألباستر من مية سخنة، محمية 1992. اللي اتشبه بيه: 'التمر بينضج في الصحرا إزاي؟' و'ليه الرمل بيصفر' - الاتنين عن سطح الصحرا، والكلمة المشتركة الوحيدة هي 'صحرا' اللي هي موضوع القناة كلها. مش نفس الموضوع."
+   "subject_waiver": "كهف سنور جيولوجيا تحت هضبة الجلالة: قاعة واحدة، ألباستر من مية سخنة، محمية 1992. اللي اتشبه بيه: 'التمر بينضج في الصحرا إزاي؟' و'ليه الرمل بيصفر' - الاتنين عن سطح الصحرا، والكلمة المشتركة الوحيدة هي 'صحرا' اللي هي موضوع القناة كلها. مش نفس الموضوع.",
+   "published_at": "2026-12-16T10:52:00Z"
   },
   {
    "id": "aw-071",
@@ -5715,7 +5716,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "source_hint": "https://en.wikipedia.org/wiki/Trace_fossil",
    "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Trace_fossil): \"[4] For example, burrows, borings (bioerosion), urolites (erosion caused by evacuation of liquid wastes), footprints, feeding marks, and root cavities may all be trace fossils.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
@@ -5723,7 +5724,8 @@
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "published_at": "2026-12-16T15:12:00Z"
   },
   {
    "id": "aw-097",

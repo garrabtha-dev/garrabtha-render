@@ -5528,7 +5528,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "source_hint": "Wikipedia, Fog, مقروء 2026-12-17 13:59 القاهرة",
    "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Fog): \"## Fog microbiome and ecology While the atmosphere has long been known to transport microorganisms, research on overland radiation fogs demonstrates that fog droplets serve as an active microhabitat.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
@@ -5536,6 +5536,12 @@
     "gemini": null,
     "meta": null,
     "grok": "missing"
+   },
+   "published_at": "2026-12-17T12:15:00Z",
+   "video_id": "wUiPLU2mHTY",
+   "ids": {
+    "16x9": "wUiPLU2mHTY",
+    "short": "6PJy5Pc5rJ4"
    }
   },
   {

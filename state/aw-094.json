@@ -1,9 +1,16 @@
 {
-  "episode": "aw-094",
-  "slot": "2026-12-17T12:15:00Z",
-  "ids": {
-    "16x9": "wUiPLU2mHTY",
-    "short": "6PJy5Pc5rJ4"
-  },
-  "published_at": null
+ "episode": "aw-094",
+ "slot": "2026-12-17T12:15:00Z",
+ "ids": {
+  "16x9": "wUiPLU2mHTY",
+  "short": "6PJy5Pc5rJ4"
+ },
+ "published_at": null,
+ "upload": {
+  "at": "2026-12-17T12:06Z",
+  "privacyStatus": "private",
+  "publishAt": "2026-12-17T12:15:00Z",
+  "run": "50047860652"
+ },
+ "comment_pending": true
 }

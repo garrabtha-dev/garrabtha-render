@@ -5844,6 +5844,129 @@
     "meta": null,
     "grok": "missing"
    }
+  },
+  {
+   "id": "aw-98",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "title": "بحيرة قارون تحت مستوى البحر؟",
+   "hook": "بحيرة قارون سطحها 43 متر تحت مستوى البحر، وكانت في يوم من الأيام أكبر بكتير.",
+   "script": {
+    "label": "حقائق — مش رأي",
+    "footnote": "المصدر: Wikipedia, Lake Qarun — read 2026-12-17",
+    "title": "تحت مستوى البحر",
+    "payoff_clip": "01",
+    "payoff_fact": "below",
+    "short_title": "بحيرة قارون تحت مستوى البحر",
+    "facts": {
+     "below": 43,
+     "now": 202,
+     "then_low": 1270,
+     "then_high": 1700
+    },
+    "clips": [
+     {
+      "line": "بحيرة قارون تحت مستوى البحر.",
+      "headline": "تحت مستوى البحر",
+      "bullets": [
+       "في الفيوم",
+       "بحيرة قارون"
+      ]
+     },
+     {
+      "line": "سطحها على عمق {fact.below} متر تحت البحر.",
+      "headline": "43 متر",
+      "bullets": [
+       "تحت سطح البحر",
+       "سطحها"
+      ]
+     },
+     {
+      "line": "ومساحتها دلوقتي حوالي {fact.now} كيلومتر مربع.",
+      "headline": "202 كيلومتر مربع",
+      "bullets": [
+       "مساحتها دلوقتي"
+      ]
+     },
+     {
+      "line": "وقبل ما تنكمش، بحيرة موريس اللي كانت في نفس المكان كانت مساحتها بين {fact.then_low} و{fact.then_high} كيلومتر مربع.",
+      "headline": "بحيرة موريس",
+      "bullets": [
+       "1,270 إلى 1,700",
+       "كيلومتر مربع"
+      ]
+     },
+     {
+      "line": "اتصالها المباشر بالنيل اتقطع، والوارد قل، فالمية بقت تتبخر والملح بيتركز.",
+      "headline": "الملح بيتركز",
+      "bullets": [
+       "الوارد قل",
+       "والتبخر زاد"
+      ]
+     },
+     {
+      "line": "وعشان كده معظم أسماك المية العذبة اختفت، واللي فضل أسماك بتتحمل الملوحة.",
+      "headline": "الأسماك اتغيرت",
+      "bullets": [
+       "العذبة اختفت",
+       "والباقي بيتحمل الملوحة"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Lake_Qarun",
+     "read_at": "2026-12-17"
+    },
+    "sources": {
+     "below": {
+      "url": "https://en.wikipedia.org/wiki/Lake_Qarun",
+      "read_at": "2026-12-17",
+      "quote": "The modern lake's surface is 43 m (141 ft) below sea-level, and covers about 202 km2 (78 sq mi)."
+     },
+     "now": {
+      "url": "https://en.wikipedia.org/wiki/Lake_Qarun",
+      "read_at": "2026-12-17",
+      "quote": "The modern lake's surface is 43 m (141 ft) below sea-level, and covers about 202 km2 (78 sq mi)."
+     },
+     "then_low": {
+      "url": "https://en.wikipedia.org/wiki/Lake_Qarun",
+      "read_at": "2026-12-17",
+      "quote": "The prehistoric Lake Moeris spanned much of the area of the modern Faiyum Oasis, with a total area estimated at between 1,270 km2 (490 sq mi) and 1,700 km2 (660 sq mi)."
+     },
+     "then_high": {
+      "url": "https://en.wikipedia.org/wiki/Lake_Qarun",
+      "read_at": "2026-12-17",
+      "quote": "The prehistoric Lake Moeris spanned much of the area of the modern Faiyum Oasis, with a total area estimated at between 1,270 km2 (490 sq mi) and 1,700 km2 (660 sq mi)."
+     },
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Lake_Qarun",
+      "read_at": "2026-12-17",
+      "quote": "The impeded flow of the Nile into Lake Moeris following the construction of the dam marked the beginning of the lake's gradual evaporative shrinkage, a process that would ultimately result in the diminished Lake Qarun of the modern era."
+     }
+    },
+    "description": "بحيرة قارون في الفيوم سطحها على عمق 43 متر تحت مستوى البحر، ومساحتها دلوقتي حوالي 202 كيلومتر مربع. وقبل ما تنكمش، بحيرة موريس اللي كانت في نفس المكان كانت مساحتها بين 1,270 و1,700 كيلومتر مربع. اتصالها المباشر بالنيل اتقطع والوارد قل، فالمية بقت تتبخر والملح بيتركز، ومعظم أسماك المية العذبة اختفت. المصدر: Wikipedia, Lake Qarun — read 2026-12-17.\n\nلينك أمازون:\nhttps://www.amazon.eg/?tag=1234560c6b-21\n\nاللينكات دي تسويق بالعمولة: لو اشتريت منها، القناة بتاخد عمولة، والسعر اللي بتدفعه مش بيتغير بسببها.",
+    "tags": [
+     "مصر",
+     "الفيوم",
+     "بحيرة قارون"
+    ]
+   },
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "source_hint": "https://en.wikipedia.org/wiki/Lake_Qarun",
+   "note": "مصدره صفحة ويكيبيديا Lake Qarun مقروءة 2026-12-17 20:04. ChatGPT أكد الأرقام وطلب حاجتين: (1) توضيح إن 1,270-1,700 دي مساحة بحيرة موريس القديمة مش قارون الحديثة - اتعمل في السطر 03، (2) إن 202 كم² رقم من مرجع، وفيه دراسات بتقول 226-240، فقلنا 'حوالي'. وقال كمان إن الأسماك الأدق 'معظم أسماك المية العذبة' مش 'أسماك النيل' - اتعدل. Gemini أكد الأرقام كلها وقال إن الاتصال المباشر بالنيل هو اللي اتقطع والبحيرة لسه بتاخد صرف زراعي - فالسطر 04 بيقول 'اتصالها المباشر' والوارد قل. Meta مش مسؤول في الجولة دي. grok: missing.",
+   "vote": {
+    "chatgpt": "numbers consistent; the 1,270-1,700 figure belongs to ancient Lake Moeris, not modern Qarun (clarified in the line); 202 km2 is one source's figure (said 'about'); say most freshwater fish, not Nile fish (changed)",
+    "gemini": "all figures consistent with Wikipedia; the lake lost its direct natural Nile connection but still receives agricultural drainage - worded as 'direct connection'",
+    "meta": null,
+    "grok": "missing"
+   }
   }
  ],
  "upload_cap": {

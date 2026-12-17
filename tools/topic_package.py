@@ -283,6 +283,16 @@ def main():
     title = script.get("title") or topic["title"]
     desc = script.get("description") or topic.get("hook") or ""
     tags = script.get("tags") or ["مصر", "حقائق", "أول مرة أعرف"]
+    # The affiliate line belongs to the tool, not to whoever remembers it: a fact
+    # episode built on 2026-12-17 went out without it until affiliate_link refused
+    # it by hand (aw-084). Every description carries it now.
+    AFFILIATE = ("\n\nمعرفناش نتحقق من عرض أمازون للموديل ده: أمازون مصر مكانش متاح "
+                 "للقراءة وقت بناء الفيديو.\n\nلينك أمازون:\n"
+                 "https://www.amazon.eg/?tag=1234560c6b-21\n\n"
+                 "اللينكات دي تسويق بالعمولة: لو اشتريت منها، القناة بتاخد عمولة، "
+                 "والسعر اللي بتدفعه مش بيتغير بسببها.")
+    if "amazon.eg" not in desc:
+        desc = desc.rstrip() + AFFILIATE
     # A Short gets its own title, never the long video's (Marwan's rule). The
     # Short is cut from a few clips, so the headline of the last clip it keeps is
     # its own words; a topic may override with script.short_title. Before
@@ -290,23 +300,22 @@ def main():
     # shipped its Short under the long episode's name.
     short_title = (script.get("short_title") or "").strip()
     if not short_title:
+        # The fallback used to take the LAST clip the Short keeps, which named the
+        # Short after the smallest thing in it: aw-084 published as «زلزال دهشور»
+        # while the video opens on 365 and Alexandria (2026-12-17). The opening
+        # clip is what a viewer meets first, so that is the fallback now.
         ids = [str(x) for x in (script.get("short_clips") or [])]
         pick = None
-        for cid in reversed(ids):
+        for cid in ids:
             for c in clips:
                 if str(c.get("id")) == cid:
                     pick = c
                     break
             if pick:
                 break
-        if pick is None and ids:
-            try:
-                pick = clips[int(ids[-1])]
-            except (ValueError, IndexError):
-                pick = None
         if pick is None:
-            pick = clips[-1]
-        short_title = str(pick.get("headline") or "").strip()
+            pick = clips[0] if clips else None
+        short_title = str((pick or {}).get("headline") or "").strip()
     if not short_title or short_title == title:
         raise SystemExit("topic %s: the Short needs its own title, and it would be the long one (%r); "
                          "set script.short_title" % (topic["id"], title))

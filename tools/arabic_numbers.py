@@ -75,6 +75,14 @@ def to_words(value):
             words += " و" + _under_1000(rest)
     if half:
         words += " ونص"
+    elif abs(n - whole) > 1e-9:
+        # A decimal that is not a half used to vanish: 5.8 was said "خمسة" and the
+        # card check then read the line as five (aw-084, 2026-12-17). Say the
+        # fraction digit as its own number: "خمسة فاصلة تمانية".
+        digits = "0123456789"
+        frac = ("%f" % (n - whole)).split(".")[1].rstrip("0")
+        spoken = " ".join(UNITS[int(d)] if int(d) else "صفر" for d in frac)
+        words += " فاصلة " + spoken
     return words
 
 

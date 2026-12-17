@@ -166,7 +166,11 @@ def parse_numbers(text):
     text = ARTICLE_ONE.sub("", str(text))
     # "سبعمية وخمسين واط" parsed as 752: the watt unit's leading و was being read
     # as part of the number (gz-165, 2026-12-16). The unit is never a number.
-    text = text.replace("واط", " ").replace("وات", " ")
+    # The unit is never a number, but a blanket replace ate the "وات" inside
+    # "واتنين" and turned 1992 into 1900 + 90 (aw-084, 2026-12-17). Only a
+    # standalone unit token, or one glued to digits, is removed now.
+    text = re.sub(r"(\d)\s*(?:واط|وات)", r"\1 ", text)
+    text = re.sub(r"(?<![^\s،.؟!:؛])(?:واط|وات)(?![^\s،.؟!:؛])", " ", text)
     found = set()
     run = []
     last = [None]

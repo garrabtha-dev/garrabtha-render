@@ -1,0 +1,48 @@
+{
+ "_note": "نفس المكنسة على إعلانين على جوميا. كل رقم من صفحة المنتج نفسها، مقروءة لايف 2026-12-17 21:30 القاهرة.",
+ "read_at": "2026-12-17T21:30:00+02:00",
+ "footer": "الأسعار يوم 17 ديسمبر 2026 الساعة 21:30 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/panA.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "panA",
+  "03": "panB"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للمكنسة دي."
+ },
+ "cards": [
+  {
+   "id": "panA",
+   "img": "img/panA.jpg",
+   "store": "Jumia",
+   "price": 8999,
+   "was": 12000,
+   "host": "jumia.com.eg",
+   "name": "باناسونيك MC-YL635 — 2200 وات، 21 لتر",
+   "url": "https://www.jumia.com.eg/panasonic-vacuum-cleaner-mc-yl635-2200w-black-21l-133876354.html",
+   "note": "الصفحة كاتبة EGP 8,999.00 وكان 12,000.00، خصم 25%، 1 units left، توصيل مجاني لـ6 أكتوبر."
+  },
+  {
+   "id": "panB",
+   "img": "img/panB.jpg",
+   "store": "Jumia",
+   "price": 9699,
+   "was": 10999,
+   "host": "jumia.com.eg",
+   "name": "نفس المكنسة، إعلان تاني",
+   "url": "https://www.jumia.com.eg/panasonic-drum-vacuum-cleaner-2200-watts-black-mc-yl635-133550546.html",
+   "note": "الصفحة كاتبة EGP 9,699.00 وكان 10,999.00، خصم 12%، 3 units left، توصيل مجاني."
+  }
+ ],
+ "facts": {
+  "gap": 700
+ }
+}

@@ -5,5 +5,27 @@
     "16x9": "3TcfiPIqUv0",
     "short": "EQAzdAM7lYA"
   },
-  "published_at": null
+  "published_at": "2026-12-17T19:55:00Z",
+  "read_back": {
+    "at": "2026-12-17T19:57Z",
+    "3TcfiPIqUv0": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT33S",
+      "size": "1920x1080"
+    },
+    "EQAzdAM7lYA": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT20S",
+      "size": "1080x1920"
+    }
+  },
+  "comment": {
+    "method": "cloud-browser UI, ezaytekhtar session",
+    "3TcfiPIqUv0": "posted, visible in the video's own list as @ezaytekhtar",
+    "EQAzdAM7lYA": "posted, visible in the video's own list as @ezaytekhtar",
+    "confirmed": "commentCount=1 on both read from the API at 19:59Z",
+    "note": "the in-run API comment failed 403 while the video was scheduled/private; posted after publish"
+  }
 }

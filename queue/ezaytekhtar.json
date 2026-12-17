@@ -3198,7 +3198,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/panasonic-vacuum-cleaner-mc-yl635-2200w-black-21l-133876354.html|https://www.jumia.com.eg/panasonic-drum-vacuum-cleaner-2200-watts-black-mc-yl635-133550546.html",
    "note": "مقروء لايف 2026-12-17 20:01 القاهرة. إعلان A (133876354): EGP 8,999.00 وكان 12,000.00 (خصم 25%)، '1 units left'، توصيل مجاني لـ6 أكتوبر. إعلان B (133550546): EGP 9,699.00 وكان 10,999.00 (خصم 12%)، '3 units left'، توصيل مجاني. نفس الموديل بالحرف MC-YL635، 2200 واط، برميل 21 لتر. الفرق 700 جنيه (7.8%). الشكل: نفس الموديل على إعلانين. اتلقى من بحث جوميا بالعربي 'مكنسة كهربائية' وتجميع العناوين المتطابقة. قناة ez ما عملتش مكنسة قبل كده.",
    "vote": {
@@ -3206,7 +3206,8 @@
     "gemini": "arithmetic consistent; vacuum and steamer worth a short; the 640 processor gap probably does not need a video unless it is about the accessories - a judgment, no wrong fact named",
     "meta": "not asked this round",
     "grok": "missing"
-   }
+   },
+   "published_at": "2026-12-17T19:55:00Z"
   }
  ],
  "vote_batches": [

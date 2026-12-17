@@ -34,3 +34,27 @@ ez-143 (published 2026-12-17 19:55Z) showed two of those listings, 8,999 against
 at 21:30 and re-read unchanged at 21:46. It is accurate and it understates the story; it was
 left alone because it was already scheduled, and the next episode on this model - if there is
 one - is the range.
+
+## The category map (2026-12-18)
+
+One price channel cannot publish ten a day out of distinct categories: ten a day for a week
+is seventy categories, and Jumia does not have seventy categories that carry a real
+same-model spread. So the harvest reads a map instead of searching from scratch.
+
+`state/category_map.json`, built by `tools/category_map.py` from probe rows plus the channel's
+own last-seven-days history:
+
+- **available** - a model on three or more listings with a spread worth a video, and nothing
+  in that category published in the last seven days;
+- **used** - published inside the seven-day window, with the date;
+- **empty** - no model group with a real spread on the search page;
+- **rejected** - a group that looked like a model but is not one.
+
+A group only counts when the listings are actually the same thing: same model code and the
+titles share two content words. Spec tokens ("BANK10000MAH", "POTS18", "PRO80") otherwise
+group ten different products and report a spread that is not a spread - three of them were
+caught this way on the first pass.
+
+The consequence is a publishing rule, not just a tool: **ez publishes fewer than ten when the
+map has fewer than ten available categories.** Filling the day with repeats is the thing the
+owner ruled out.

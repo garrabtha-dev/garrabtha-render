@@ -1,0 +1,139 @@
+{
+ "_note": "خريطة أقسام ez: قسم قابل للبناء = نفس الموديل على 3+ إعلانات بفرق 300+ جنيه. قسم مستخدم = نزل فيه فيديو خلال آخر 7 أيام. | ملاحظة 2026-12-18: الموديل لازم يتأكد من العنوان (نفس الموديل بالحرف) مش من كود زي POTS18/PRO80 اللي بيجمع منتجات مختلفة.",
+ "generated": "2026-12-18",
+ "window_days": 7,
+ "categories": [
+  {
+   "category": "airfryer",
+   "status": "used",
+   "last_used": "2026-12-14",
+   "days_since": 4,
+   "best": {
+    "model": "SAF80W-B5",
+    "listings": 5,
+    "min": 5099.0,
+    "max": 6149.0,
+    "spread": 1050.0
+   }
+  },
+  {
+   "category": "cookware",
+   "status": "rejected",
+   "last_used": null,
+   "days_since": null,
+   "best": {
+    "model": "POTS18",
+    "listings": 6,
+    "min": 1999.0,
+    "max": 9750.0,
+    "spread": 7751.0
+   },
+   "why": "الـ\"موديل\" اللي الجمعه (POTS18 / PRO80) مش موديل: طقمات مقاسات مختلفة وأريستون موديلين (PRO 80 H مقابل RUBIS PRO 80 V). مش زوج حقيقي."
+  },
+  {
+   "category": "grill",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "headphones",
+   "status": "empty",
+   "last_used": "2026-12-15",
+   "days_since": 3,
+   "best": null
+  },
+  {
+   "category": "heater",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "join",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "kettle",
+   "status": "empty",
+   "last_used": "2026-12-13",
+   "days_since": 5,
+   "best": null
+  },
+  {
+   "category": "mixer",
+   "status": "empty",
+   "last_used": "2026-12-16",
+   "days_since": 2,
+   "best": null
+  },
+  {
+   "category": "powerbank",
+   "status": "used",
+   "last_used": "2026-12-15",
+   "days_since": 3,
+   "best": {
+    "model": "BANK10000MAH",
+    "listings": 10,
+    "min": 444.0,
+    "max": 2999.0,
+    "spread": 2555.0
+   }
+  },
+  {
+   "category": "sandwich",
+   "status": "available",
+   "last_used": null,
+   "days_since": null,
+   "best": {
+    "model": "SMM02",
+    "listings": 3,
+    "min": 1979.0,
+    "max": 2699.0,
+    "spread": 720.0
+   },
+   "why": "كينوود SMM02 3 في 1: 1,979 / 2,205 / 2,699 على 3 إعلانات (فرق 720). محتاج قراءة صفحات قبل البناء."
+  },
+  {
+   "category": "toaster",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "vacuum",
+   "status": "empty",
+   "last_used": "2026-12-17",
+   "days_since": 1,
+   "best": null
+  },
+  {
+   "category": "waterfilter",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "waterheater",
+   "status": "rejected",
+   "last_used": null,
+   "days_since": null,
+   "best": {
+    "model": "PRO80",
+    "listings": 3,
+    "min": 4808.0,
+    "max": 8363.0,
+    "spread": 3555.0
+   },
+   "why": "الـ\"موديل\" اللي الجمعه (POTS18 / PRO80) مش موديل: طقمات مقاسات مختلفة وأريستون موديلين (PRO 80 H مقابل RUBIS PRO 80 V). مش زوج حقيقي."
+  }
+ ],
+ "available_now": 1
+}

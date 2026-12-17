@@ -1,9 +1,16 @@
 {
-  "episode": "aw-078",
-  "slot": "2026-12-17T07:45:00Z",
-  "ids": {
-    "16x9": "cAJImvjiIvI",
-    "short": "8BASm0WU7pY"
-  },
-  "published_at": null
+ "episode": "aw-078",
+ "slot": "2026-12-17T07:45:00Z",
+ "ids": {
+  "16x9": "cAJImvjiIvI",
+  "short": "8BASm0WU7pY"
+ },
+ "published_at": null,
+ "upload": {
+  "at": "2026-12-17T07:34Z",
+  "privacyStatus": "private",
+  "publishAt": "2026-12-17T07:45:00Z",
+  "run": "50001375671"
+ },
+ "comment_pending": true
 }

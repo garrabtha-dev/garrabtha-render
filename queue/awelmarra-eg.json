@@ -4580,7 +4580,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "source_hint": "UNESCO World Heritage, Wadi Al-Hitan (Whale Valley), مقروء 2026-12-17 09:29 القاهرة",
    "note": "اقتباس: 'contains invaluable fossil remains of the earliest, and now extinct, suborder of whales, Archaeoceti'، و'The fossils of Al-Hitan show the youngest archaeocetes, in the last stages of losing their hind limbs'. المصدر https://whc.unesco.org/en/list/1186/",
    "vote": {
@@ -4591,7 +4591,13 @@
    },
    "check_urls": null,
    "voted_at": null,
-   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render."
+   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render.",
+   "published_at": "2026-12-17T07:45:00Z",
+   "video_id": "cAJImvjiIvI",
+   "ids": {
+    "16x9": "cAJImvjiIvI",
+    "short": "8BASm0WU7pY"
+   }
   },
   {
    "id": "aw-079",

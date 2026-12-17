@@ -12,5 +12,24 @@
   "publishAt": "2026-12-17T00:25:00Z",
   "run": "49937770862"
  },
- "comment_pending": true
+ "read_back": {
+  "at": "2026-12-17T00:35Z",
+  "9SB3DyMuGpk": {
+   "privacyStatus": "public",
+   "publishAt": null,
+   "duration": "PT38S",
+   "commentCount": 1
+  },
+  "oa8_cHF5OiI": {
+   "privacyStatus": "public",
+   "publishAt": null,
+   "duration": "PT19S",
+   "commentCount": 1
+  }
+ },
+ "comment": {
+  "method": "cloud-browser UI",
+  "at": "2026-12-17T00:34Z",
+  "confirmed": "commentCount=1 on both"
+ }
 }

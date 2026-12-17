@@ -1,0 +1,51 @@
+{
+ "_note": "نفس الساندوتش ميكر SMM02 على تلات إعلانات. كل رقم من صفحة الإعلان نفسه، مقروءة لايف 2026-12-18 00:38 القاهرة.",
+ "read_at": "2026-12-18T00:38:00+02:00",
+ "footer": "الأسعار يوم 18 ديسمبر 2026 الساعة 00:38 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/cheap.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "cheap",
+  "02": "dear"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للساندوتش ميكر ده."
+ },
+ "cards": [
+  {
+   "id": "cheap",
+   "img": "img/cheap.jpg",
+   "store": "Jumia",
+   "price": 1979,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "أرخص إعلان — كينوود SMM02",
+   "url": "https://www.jumia.com.eg/kenwood-3-in-1-sandwich-maker-grill-waffle-maker-750-watt-smm02-133578955.html",
+   "note": "صفحة الإعلان: Price: 1979 EGP، In stock."
+  },
+  {
+   "id": "dear",
+   "img": "img/dear.jpg",
+   "store": "Jumia",
+   "price": 2699,
+   "was": 3459,
+   "host": "jumia.com.eg",
+   "name": "أغلى إعلان — نفس الموديل",
+   "url": "https://www.jumia.com.eg/kenwood-sandwich-maker-3-in-1-grill-waffle-toasted-sandwich-silverblack-smm02.000si-131933646.html",
+   "note": "صفحة الإعلان: EGP 2,699.00 وكان 3,459.00، 5 units left."
+  }
+ ],
+ "facts": {
+  "low": 1979,
+  "high": 2699,
+  "spread": 720,
+  "listings": 3
+ }
+}

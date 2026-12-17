@@ -1,0 +1,48 @@
+{
+ "_note": "كل رقم من صفحة المنتج نفسها، مقروءة لايف 2026-12-17 10:59 القاهرة.",
+ "read_at": "2026-12-17T10:59:00+02:00",
+ "footer": "الأسعار يوم 17 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/samsung.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "samsung",
+  "03": "aoc"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "samsung",
+   "img": "img/samsung.jpg",
+   "store": "Jumia",
+   "price": 9099,
+   "was": 30000,
+   "host": "jumia.com.eg",
+   "name": "Samsung Odyssey G5 G55C S27CG552EM — 27 بوصة QHD منحني، بانل VA",
+   "url": "https://www.jumia.com.eg/samsung-monitor-odyssey-g5-g55c-s27cg552em-27-inch-165hz-1ms-qhd-va-curved-gaming-monitor-134236476.html",
+   "note": "الصفحة كاتبة EGP 9,099.00 وكان 30,000.00، خصم 70%، 3 units left، Add to cart."
+  },
+  {
+   "id": "aoc",
+   "img": "img/aoc.jpg",
+   "store": "Jumia",
+   "price": 11220,
+   "was": 13999,
+   "host": "jumia.com.eg",
+   "name": "AOC Q27G42ZE — 27 بوصة QHD، بانل Fast IPS",
+   "url": "https://www.jumia.com.eg/aoc-gaming-monitor-q27g42ze-27-inch-qhd-fast-ips-featuring-240hz-refresh-rate-260hz-oc-0.3-ms-mprt-and-g-sync-135393652.html",
+   "note": "الصفحة كاتبة EGP 11,220.00 وكان 13,999.00، خصم 20%، 4 units left، Add to cart."
+  }
+ ],
+ "facts": {
+  "gap": 2121
+ }
+}

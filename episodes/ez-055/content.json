@@ -1,0 +1,70 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/apple_{shape}.png",
+   "cards/huawei_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "6,322 جنيه",
+     "بين ساعتين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "ساعتين",
+    "bullets": [
+     "اقتصادية",
+     "ورائدة"
+    ],
+    "image": null
+   },
+   null,
+   null,
+   {
+    "headline": "الأرخص",
+    "bullets": [
+     "آيفون بس",
+     "وبطارية أطول"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الأسعار وقت البناء",
+    "bullets": [
+     "بتتغير",
+     "ومفيش تجربة عملية"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "ساعتين فئتين",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير"
+ }
+}

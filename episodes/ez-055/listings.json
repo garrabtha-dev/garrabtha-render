@@ -1,0 +1,48 @@
+{
+ "_note": "كل رقم من صفحة المنتج نفسها، مقروءة لايف 2026-12-17 11:01 القاهرة.",
+ "read_at": "2026-12-17T11:01:00+02:00",
+ "footer": "الأسعار يوم 17 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/apple.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "apple",
+  "03": "huawei"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "apple",
+   "img": "img/apple.jpg",
+   "store": "Jumia",
+   "price": 15900,
+   "was": 16299,
+   "host": "jumia.com.eg",
+   "name": "Apple Watch SE الجيل التاني — 44 مم GPS",
+   "url": "https://www.jumia.com.eg/apple-watch-se-2nd-gen-gps-44mm-smartwatch-with-midnight-aluminum-case-with-ink-sport-loop-one-size.-fitness-and-sleep-trackers-crash-detection-heart-rate-monitor-carbon-neutral-135255769.html",
+   "note": "الصفحة كاتبة EGP 15,900.00 وكان 16,299.00، خصم 2%، 1 units left، Add to cart."
+  },
+  {
+   "id": "huawei",
+   "img": "img/huawei.jpg",
+   "store": "Jumia",
+   "price": 22222,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "Huawei Watch GT 7 Pro — 46 مم",
+   "url": "https://www.jumia.com.eg/huawei-watch-gt-7-pro-46mm-smart-watch-battery-up-to-21-daysblack-titanium-alloy-case-and-nano-tech-ceramic-bezel-ecg-heart-rate-monitoring-golf-skiing-cycling-135354216.html",
+   "note": "الصفحة كاتبة EGP 22,222.00 من غير سعر قديم، 1 units left، من غير تقييمات، Add to cart."
+  }
+ ],
+ "facts": {
+  "gap": 6322
+ }
+}

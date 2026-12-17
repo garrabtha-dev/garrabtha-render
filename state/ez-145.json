@@ -5,5 +5,28 @@
     "16x9": "N4UNo1hEInw",
     "short": "ncIDFN8Fhv0"
   },
-  "published_at": null
+  "published_at": "2026-12-17T22:50:00Z",
+  "read_back": {
+    "at": "2026-12-17T22:52Z",
+    "N4UNo1hEInw": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT32S",
+      "size": "1920x1080",
+      "commentCount": "1"
+    },
+    "ncIDFN8Fhv0": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT17S",
+      "size": "1080x1920",
+      "commentCount": "1"
+    }
+  },
+  "comment": {
+    "method": "cloud-browser UI, ezaytekhtar session",
+    "N4UNo1hEInw": "posted, visible in the video's own list as @ezaytekhtar",
+    "ncIDFN8Fhv0": "posted, visible in the video's own list as @ezaytekhtar",
+    "confirmed": "commentCount=1 on both from the API at 22:53Z"
+  }
 }

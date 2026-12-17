@@ -369,6 +369,9 @@ jobs:
           # name what the Short opens on or its payoff: aw-084 published as
           # «زلزال دهشور» while the video led on 365 and Alexandria (2026-12-17).
           python3 tools/check_short_title.py --episode "$slug"
+          # A percentage on a card has to name what it is a percentage of:
+          # aw-091's cards said "من 6 لـ10 في المية" with no base (2026-12-17).
+          python3 tools/check_card_basis.py --episode "$slug"
 
       - name: Render
         run: |

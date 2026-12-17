@@ -5232,16 +5232,16 @@
       "line": "نسبة الثوريوم فيه من {fact.th_min} لحد {fact.th_max} في المية.",
       "headline": "الثوريوم",
       "bullets": [
-       "من 6",
-       "لـ10 في المية"
+       "من 6 لـ10 في المية",
+       "من المونازايت"
       ]
      },
      {
       "line": "وأكسيد اليورانيوم من {fact.u_min} لحد {fact.u_max} في المية.",
-      "headline": "اليورانيوم",
+      "headline": "أكسيد اليورانيوم",
       "bullets": [
-       "من 0.2",
-       "لـ0.4 في المية"
+       "من 0.2 لـ0.4 في المية",
+       "من المونازايت"
       ]
      },
      {
@@ -5310,7 +5310,7 @@
    "package": null,
    "status": "published",
    "source_hint": "Nature Scientific Reports, monazite grades from Rosetta black sand, مقروء 2026-12-17 12:29 القاهرة",
-   "note": "اقتباس: 'In Egyptian black sands, monazite is a precious mineral characterized by its composition, which includes crucial constituents such as thorium, trace amounts of uranium, and rare earth elements'. المصدر https://www.nature.com/articles/s41598-023-42287-8",
+   "note": "اقتباس: 'In Egyptian black sands, monazite is a precious mineral characterized by its composition, which includes crucial constituents such as thorium, trace amounts of uranium, and rare earth elements'. المصدر https://www.nature.com/articles/s41598-023-42287-8 | FIXED 2026-12-17: the cards said 'الثوريوم من 6 لـ10 في المية' and 'اليورانيوم من 0.2 لـ0.4 في المية' with no base and with the element instead of the oxide. Cards now read 'من المونازايت' and 'أكسيد اليورانيوم'. Descriptions on both published videos carry the correction; no re-render.",
    "vote": {
     "chatgpt": null,
     "gemini": null,

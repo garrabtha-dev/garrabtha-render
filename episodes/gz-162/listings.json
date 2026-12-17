@@ -1,0 +1,50 @@
+{
+ "_note": "كل رقم من صفحة المنتج نفسها، مقروءة لايف 2026-12-17 04:57 القاهرة.",
+ "read_at": "2026-12-17T04:57:00+02:00",
+ "footer": "الأسعار يوم 17 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/fresh.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "fresh",
+  "03": "arion"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "fresh",
+   "img": "img/fresh.jpg",
+   "store": "Jumia",
+   "price": 2915,
+   "was": 3147.01,
+   "host": "jumia.com.eg",
+   "watt": null,
+   "name": "Fresh FR-36R — فرن كهربائي بجريل، 36 لتر",
+   "url": "https://www.jumia.com.eg/fresh-fr-36r-oven-with-grill-36-litres-black-49216422.html",
+   "note": "الصفحة كاتبة EGP 2,915.00 وكان 3,147.01، خصم 7%، 2 units left، Add to cart."
+  },
+  {
+   "id": "arion",
+   "img": "img/arion.jpg",
+   "store": "Jumia",
+   "price": 5499,
+   "was": null,
+   "host": "jumia.com.eg",
+   "watt": 2000,
+   "name": "Arion AR-5200 PDG — فرن كهربائي دبل جلاس، 50 لتر، 2000 واط",
+   "url": "https://www.jumia.com.eg/arion-electric-double-glass-oven-50l-ar-5200-pdg-2000-w-133632644.html",
+   "note": "الصفحة كاتبة EGP 5,499.00 من غير سعر قديم، Few units left، من غير تقييمات، Add to cart."
+  }
+ ],
+ "facts": {
+  "gap": 2584
+ }
+}

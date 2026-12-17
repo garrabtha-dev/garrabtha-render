@@ -1,0 +1,37 @@
+{
+ "gap": {
+  "url": "https://www.jumia.com.eg/arion-electric-double-glass-oven-50l-ar-5200-pdg-2000-w-133632644.html",
+  "read_at": "2026-12-17",
+  "quote": "EGP 5,499.00"
+ },
+ "price_fresh": {
+  "url": "https://www.jumia.com.eg/fresh-fr-36r-oven-with-grill-36-litres-black-49216422.html",
+  "read_at": "2026-12-17",
+  "quote": "EGP 2,915.00"
+ },
+ "price_arion": {
+  "url": "https://www.jumia.com.eg/arion-electric-double-glass-oven-50l-ar-5200-pdg-2000-w-133632644.html",
+  "read_at": "2026-12-17",
+  "quote": "EGP 5,499.00"
+ },
+ "was_fresh": {
+  "url": "https://www.jumia.com.eg/fresh-fr-36r-oven-with-grill-36-litres-black-49216422.html",
+  "read_at": "2026-12-17",
+  "quote": "EGP 3,147.01"
+ },
+ "stock_fresh": {
+  "url": "https://www.jumia.com.eg/fresh-fr-36r-oven-with-grill-36-litres-black-49216422.html",
+  "read_at": "2026-12-17",
+  "quote": "2 units left"
+ },
+ "stock_arion": {
+  "url": "https://www.jumia.com.eg/arion-electric-double-glass-oven-50l-ar-5200-pdg-2000-w-133632644.html",
+  "read_at": "2026-12-17",
+  "quote": "Few units left"
+ },
+ "card_source": {
+  "url": "https://www.jumia.com.eg/fresh-fr-36r-oven-with-grill-36-litres-black-49216422.html",
+  "read_at": "2026-12-17",
+  "quote": "EGP 2,915.00"
+ }
+}

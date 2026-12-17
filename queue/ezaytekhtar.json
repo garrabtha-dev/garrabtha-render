@@ -1204,20 +1204,27 @@
    "id": "ez-047",
    "day": null,
    "channel": "ezaytekhtar",
-   "title": "Oraimo Smart Watch 5 Lite OSW-804, 2.0 ولا Aukey SW-2S Smart Watch 2 S, 1.83-inch: فرق 345 جنيه",
-   "hook": "Oraimo Smart Watch 5 Lite OSW- بـ1270 وAukey SW-2S Smart Watch 2 S, 1 بـ1615، والفرق 345 جنيه.",
+   "title": "ساعة اقتصادية: أورايمو واتش 5 لايت بـ1,270 ولا أوكي SW-2S بـ1,615؟",
+   "hook": "الفرق 345 جنيه في نفس الفئة.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": {
+    "chatgpt": "pair 2 useful, both 27\" QHD gaming, must state the spec difference; pairs 1 and 3 consistent numbers but different product class",
+    "gemini": "same: pair 2 useful, pair 1 different class (QHD gaming vs FHD office), pair 3 class mismatch, pair 4 useful in the budget band",
+    "meta": "reserved on pair 2: said S27CG552EM is the same model as pair 1's G55C, and that the AOC 11,220 was not visible to it (my page read says 11,220)",
+    "grok": "missing"
+   },
    "check_urls": "https://www.jumia.com.eg/oraimo-smart-watch-5-lite-osw-804-2.01-tft-display-ip68-black-135164426.html|https://www.jumia.com.eg/aukey-sw-2s-smart-watch-2-s-1.83-inch-tft-screen-pink-135160085.html",
-   "note": "harvested e_smart watches 2026-12-13 from a live category page: Oraimo Smart Watch 5 Lite OSW-804, 2.01\" 1270 EGP, Aukey SW-2S Smart Watch 2 S, 1.83-inch T 1615 EGP. Stock and price must be re-read at build.",
+   "note": "Oraimo Watch 5 Lite OSW-804، شاشة 2.01 بوصة، IP68: EGP 1,270.00 وكان 1,350.00، '1 units left'. Aukey SW-2S، شاشة 1.83 بوصة TFT (لون بمبي): EGP 1,615.00 وكان 1,700.00، '5 units left'. مقروءين لايف 2026-12-17 03:27-03:28 القاهرة. الفرق 345. ChatGPT وGemini قالوا المقارنة مفيدة، وChatGPT نبه إن سعر الأورايمو ظهر بعروض أقل على جوميا فالسعر يتقرأ تاني وقت البناء.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-17 03:27-03:28 القاهرة",
+   "condition_met": "both pages in stock, prices read live"
   },
   {
    "id": "ez-048",
@@ -1356,20 +1363,27 @@
    "id": "ez-055",
    "day": null,
    "channel": "ezaytekhtar",
-   "title": "Apple Watch SE (2nd Gen) GPS 44mm Smar ولا Huawei WATCH GT 7 Pro 46mm Smart Watch: فرق 3100 جنيه",
-   "hook": "Apple Watch SE (2nd Gen) GPS 4 بـ15900 وHuawei WATCH GT 7 Pro 46mm Sma بـ19000، والفرق 3100 جنيه.",
+   "title": "ساعة ذكية: أبل واتش SE بـ15,900 ولا هواوي واتش GT 7 Pro بـ19,000؟",
+   "hook": "الفرق 3,100 جنيه، وساعتين بوظايف مختلفة.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": {
+    "chatgpt": "pair 2 useful, both 27\" QHD gaming, must state the spec difference; pairs 1 and 3 consistent numbers but different product class",
+    "gemini": "same: pair 2 useful, pair 1 different class (QHD gaming vs FHD office), pair 3 class mismatch, pair 4 useful in the budget band",
+    "meta": "reserved on pair 2: said S27CG552EM is the same model as pair 1's G55C, and that the AOC 11,220 was not visible to it (my page read says 11,220)",
+    "grok": "missing"
+   },
    "check_urls": "https://www.jumia.com.eg/apple-watch-se-2nd-gen-gps-44mm-smartwatch-with-midnight-aluminum-case-with-ink-sport-loop-one-size.-fitness-and-sleep-trackers-crash-detection-heart-rate-monitor-carbon-neutral-135255769.html|https://www.jumia.com.eg/huawei-watch-gt-7-pro-46mm-smart-watch-battery-up-to-21-daysblack-titanium-alloy-case-and-nano-tech-ceramic-bezel-ecg-heart-rate-monitoring-golf-skiing-cycling-135354216.html",
-   "note": "harvested e_smart watches 2026-12-13 from a live category page: Apple Watch SE (2nd Gen) GPS 44mm Smartw 15900 EGP, Huawei WATCH GT 7 Pro 46mm Smart Watch,  19000 EGP. Stock and price must be re-read at build.",
+   "note": "Apple Watch SE الجيل التاني 44 مم GPS: EGP 15,900.00 وكان 16,299.00، '1 units left'. Huawei Watch GT 7 Pro 46 مم: EGP 19,000.00 وكان 22,222.00، '1 units left'. مقروءين لايف 2026-12-17 03:27-03:28 القاهرة. الفرق 3,100. ChatGPT وGemini قالوا الأرقام متسقة بس الفئتين مختلفتين (SE اقتصادية وآيفون بس، GT 7 Pro رائدة) فلازم الاختلاف ده يتقال.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-17 03:27-03:28 القاهرة",
+   "condition_met": "both pages in stock, prices read live"
   },
   {
    "id": "ez-056",
@@ -1630,20 +1644,23 @@
    "id": "ez-067",
    "day": null,
    "channel": "ezaytekhtar",
-   "title": "Samsung Odyssey G5 G55C QHD 27-inch 16 ولا DELL MONITOR 27 INCH P2725H ( Display : فرق 1366 جنيه",
-   "hook": "Samsung Odyssey G5 G55C QHD 27 بـ8790 وDELL MONITOR 27 INCH P2725H (  بـ10156، والفرق 1366 جنيه.",
+   "title": "",
+   "hook": "",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
-   "check_urls": "https://www.jumia.com.eg/samsung-odyssey-g5-g55c-qhd-27-inch-165hz-curved-gaming-monitor-ls27cg552emxeg-129971858.html|https://www.jumia.com.eg/dell-monitor-27-inch-p2725h-display-port-hdmi-vga-3year-warranty-134725882.html",
-   "note": "harvested e_monitors 2026-12-13 from a live category page: Samsung Odyssey G5 G55C QHD 27-inch 165H 8790 EGP, DELL MONITOR 27 INCH P2725H ( Display Po 10156 EGP. Stock and price must be re-read at build.",
+   "status": "rejected",
+   "check_urls": "",
+   "note": "REJECTED 2026-12-17: السامسونج LS27CG552EMXEG هو نفس موديل ez-069 بالظبط (G55C S27CG552EM)، فالاتنين مشروعين لنفس المنتج. وكمان ChatGPT وGemini قالوا الديل P2725H شاشة مكتبية FHD والفرق في الفئة جوهري. مخليها مرفوضة ومعاها الدليل.",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": "pair 2 useful, both 27\" QHD gaming, must state the spec difference; pairs 1 and 3 consistent numbers but different product class",
+    "gemini": "same: pair 2 useful, pair 1 different class (QHD gaming vs FHD office), pair 3 class mismatch, pair 4 useful in the budget band",
+    "meta": "reserved on pair 2: said S27CG552EM is the same model as pair 1's G55C, and that the AOC 11,220 was not visible to it (my page read says 11,220)",
     "grok": "missing"
-   }
+   },
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-17 03:27-03:28 القاهرة",
+   "condition_met": "both pages in stock, prices read live",
+   "voted_at": "2026-12-17T01:32:00Z"
   },
   {
    "id": "ez-068",
@@ -1668,20 +1685,27 @@
    "id": "ez-069",
    "day": null,
    "channel": "ezaytekhtar",
-   "title": "Samsung MONITOR Odyssey G5 G55C S27CG5 ولا Aoc Gaming Monitor Q27G42ZE 27-inch QH: فرق 2121 جنيه",
-   "hook": "Samsung MONITOR Odyssey G5 G55 بـ9099 وAoc Gaming Monitor Q27G42ZE 27 بـ11220، والفرق 2121 جنيه.",
+   "title": "شاشة ألعاب: سامسونج أوديسي G5 27 بوصة بـ9,099 ولا إيه أو سي 240 هرتز بـ11,220؟",
+   "hook": "الفرق 2,121 جنيه، والاتنين 27 بوصة QHD للألعاب.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": {
+    "chatgpt": "pair 2 useful, both 27\" QHD gaming, must state the spec difference; pairs 1 and 3 consistent numbers but different product class",
+    "gemini": "same: pair 2 useful, pair 1 different class (QHD gaming vs FHD office), pair 3 class mismatch, pair 4 useful in the budget band",
+    "meta": "reserved on pair 2: said S27CG552EM is the same model as pair 1's G55C, and that the AOC 11,220 was not visible to it (my page read says 11,220)",
+    "grok": "missing"
+   },
    "check_urls": "https://www.jumia.com.eg/samsung-monitor-odyssey-g5-g55c-s27cg552em-27-inch-165hz-1ms-qhd-va-curved-gaming-monitor-134236476.html|https://www.jumia.com.eg/aoc-gaming-monitor-q27g42ze-27-inch-qhd-fast-ips-featuring-240hz-refresh-rate-260hz-oc-0.3-ms-mprt-and-g-sync-135393652.html",
-   "note": "harvested e_monitors 2026-12-13 from a live category page: Samsung MONITOR Odyssey G5 G55C S27CG552 9099 EGP, Aoc Gaming Monitor Q27G42ZE 27-inch QHD  11220 EGP. Stock and price must be re-read at build.",
+   "note": "Samsung Odyssey G5 G55C S27CG552EM، 27 بوصة QHD VA منحني 165 هرتز: EGP 9,099.00 وكان 30,000.00، '3 units left'. AOC Q27G42ZE، 27 بوصة QHD Fast IPS 240 هرتز: EGP 11,220.00 وكان 13,999.00، '4 units left'. الاتنين مقروءين لايف 2026-12-17 03:27-03:28 القاهرة. الفرق 2,121. ChatGPT وGemini قالوا المقارنة دي المفيدة لأن الاتنين نفس الفئة، وبس لازم الفرق في البانل والتردد يتقال في السكريبت.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-17 03:27-03:28 القاهرة",
+   "condition_met": "both pages in stock, prices read live"
   },
   {
    "id": "ez-070",
@@ -2827,7 +2851,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/kenwood-coffee-machine-up-to-12-cup-coffee-maker-for-drip-coffee-900w-40-min-auto-shut-off-reusable-filter-anti-drip-feature-up-to-12-cups-warming-plate-cmm10.000bm-blacksilver.-135107198.html|https://www.jumia.com.eg/blackdecker-dcm85-b5-900w-programmable-coffee-maker-with-lcd-display-900-w-blacksliver-135129464.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
@@ -2838,7 +2862,8 @@
    },
    "voted_at": "2026-12-15T01:38:00Z",
    "note": "Kenwood CMM10.000BM، 900 واط و12 كوب وفلتر قابل لإعادة الاستخدام، EGP 2,389.00 وكان 3,999.00، Add to cart؛ Black+Decker DCM85-B5، 900 واط وشاشة LCD وبرمجة 24 ساعة و1.5 لتر، EGP 3,099.00 وكان 15,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
-   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway.",
+   "published_at": "2026-12-16T21:14:00Z"
   },
   {
    "id": "ez-128",
@@ -3101,7 +3126,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/arion-ceramic-steam-iron-3000w-ar-606-133633376.html|https://www.jumia.com.eg/arion-ceramic-steam-iron-3000w-ar-606.-134793511.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف 2026-12-16 13:55 القاهرة",
    "vote": {
@@ -3113,7 +3138,8 @@
    "voted_at": null,
    "note": "Arion Ceramic Steam Iron 3000W AR-606 (SKU AR876HA2RMJGHNAFAMZ): الإعلان الأول Price 1499 EGP، In stock، 4.2 من 5؛ الإعلان التاني EGP 1,699.00 وكان 2,000.00، '1 units left'، 5 من 5 من تقييم واحد. الاتنين مقروءين لايف من صفحة المنتج 2026-12-16 13:55 القاهرة. نفس الموديل بالظبط، فرق 200 جنيه.",
    "condition_met": "build gate is the live page read: both listings opened 2026-12-16 13:55 Cairo, price, was-price and stock from the page itself. Voters not asked yet; the build re-reads both prices anyway.",
-   "subject_waiver": "نفس الموديل أريون AR-606 في إعلانين على جوميا، فرق 200 جنيه. اللي اتشبه بيه: مكواة بخار بـ999 ولا 1,349 (2026-12-13) - دي مقارنة بين موديلين مختلفين بسعرين مختلفين، والكلمات المشتركة هي 'مكواه' و'بخار' اللي هما اسم المنتج نفسه. الفيديو ده موضوعه سعر واحد لنفس الموديل في إعلانين، مش موديل ضد موديل، وبينهم 3 أيام وفيه أجهزة تانية بينهم."
+   "subject_waiver": "نفس الموديل أريون AR-606 في إعلانين على جوميا، فرق 200 جنيه. اللي اتشبه بيه: مكواة بخار بـ999 ولا 1,349 (2026-12-13) - دي مقارنة بين موديلين مختلفين بسعرين مختلفين، والكلمات المشتركة هي 'مكواه' و'بخار' اللي هما اسم المنتج نفسه. الفيديو ده موضوعه سعر واحد لنفس الموديل في إعلانين، مش موديل ضد موديل، وبينهم 3 أيام وفيه أجهزة تانية بينهم.",
+   "published_at": "2026-12-16T12:14:00Z"
   },
   {
    "id": "ez-141",

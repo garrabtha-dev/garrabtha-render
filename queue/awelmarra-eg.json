@@ -4624,7 +4624,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "source_hint": "ويكيبيديا العربية، قائمة الزلازل في مصر، مقروءة 2026-12-17 07:58 القاهرة",
    "note": "اقتباس من الصفحة: 'الخطر الزلزالي الأعلى في مصر يقع في الطرف الجنوبي لخليج السويس وشمال البحر الأحمر وحول خليج العقبة'. وفي جدول الزلازل: '21 يوليو 365، الإسكندرية (زلزال كريت 365)، عدة الآلاف، أكثر من 8.5 ميغاواط، شعر سكان مصر بآثار التسونامي وتضررت الإسكندرية بشدة'. المصدر https://ar.wikipedia.org/wiki/قائمة_الزلازل_في_مصر",
    "vote": {
@@ -4635,7 +4635,13 @@
    },
    "check_urls": null,
    "voted_at": null,
-   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render."
+   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render.",
+   "published_at": "2026-12-17T05:15:00Z",
+   "video_id": "nV9ABm8LI50",
+   "ids": {
+    "16x9": "nV9ABm8LI50",
+    "short": "mrwjYe5zBBc"
+   }
   },
   {
    "id": "aw-085",

@@ -91,3 +91,53 @@ not for getting past a topic nobody wants.
 Rule from here: when `check_distinct` refuses a subject, either write the reason it is a
 different subject on the topic as `subject_waiver` and say so in the report, or drop the
 topic. Never queue it "until the window clears".
+
+## The subject check stopped reading boilerplate (2026-12-17, owner ruling)
+
+`check_distinct` refused ez-143 (a Panasonic vacuum on two listings) as "not a new
+subject" against ez-142 (the Arion fan on two listings, published four hours earlier).
+The products shared nothing. What the gate matched was the shape and the boilerplate:
+
+```
+1MPU01wFNL0 shares اسعار، / اعلان / اعلانين / بالحرف / حاجه، / ساعه / فاضل / قاهره / متجر / منتج
+```
+
+Every price episode carries the same opener ("مراجعة أسعار، مش تجربة عملية"), the same
+read-time line (الساعة … القاهرة), the same stock phrasing (فاضل منها …), the same Amazon
+block, and the same shape vocabulary (إعلانين / نفس / بالحرف). So the channel's own
+winning format refused itself the second time it was used. A format that cannot pass its
+own gate is a tool fault, not a content fault.
+
+What changed:
+
+- **Arabic punctuation is stripped from tokens.** `،` sits inside the \u0600-\u06FF block,
+  so "اسعار،" and "اسعار" were two different words and the stoplist never matched the
+  punctuated one.
+- **The description is no longer compared verbatim.** This episode's side is its titles
+  and its narration lines; the history's side is its titles plus its description with the
+  boilerplate lines cut (`strip_boiler`).
+- **Shape and qualifier vocabulary is stoplisted**: اعلان/اعلانين/بالحرف/متجر/فاضل/منتج/
+  ارقام/قاهره, and the units بوصه/واط/لتر/كيلو/امبير/كهربايي.
+- **A brand no longer counts toward the title-overlap ratio** (gz-163, a pressure cooker,
+  read as "titles 75% the same" as a Kenwood blender because both titles carry two brands).
+- **A word in both titles counts twice** toward the fail threshold, so one product noun is
+  enough. Two kettle comparisons share only "غلايه" once the brands are set aside, and the
+  owner's ruling is that a gate which passes everything is worse than one that refuses too
+  much.
+
+Evidence it still refuses what it is for (`tools/test_distinct_subject.py`):
+
+```
+ok   ez-143 count=30  got PASS   (vacuum pair, different product in the same format)
+ok   ez-069 count=30  got FAIL   (27-inch monitors; monitors published 3 days before)
+ok   ez-137 count=200 got FAIL   (microwave; the channel published microwaves)
+ok   ez-141 count=200 got FAIL   (kettle)
+ok   ez-132 count=200 got FAIL   (kettle)
+```
+
+The three queue topics run with `--subject-count 200` because their repeat has scrolled out
+of the 30-video window; that is the proof the rule still fires. `--subject-count` is a test
+knob only: the gate itself still reads the newest 30.
+
+Second finding the same evening: the subject half has no time bound at all, so "wait for
+the 24h window" is never the answer to a subject refusal (see the section above).

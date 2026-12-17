@@ -245,6 +245,11 @@ AR_STOP = set("""في من علي على عن اللي الي هو هي ان ا�
 يعني يعنى بس لكن كذلك برضو وهكذا ممكن مشابه شبه بدل عوض الا كدا كدة هناك هنا كمان تاني
 اسعار جنيه جوميا حسابي ديسمبر قراءه لحظه للقراءه بتتغير بناء فيديو متاح للموديل معرفناش مكانش نتحقق
 نفسها تجربه صفحه عمليه مجربتش مراجعه كاتبه سعرين رقمين كاتبه مواصفات موديل صفحتين الصفحتين
+اعلان اعلانين اعلانات بالحرف حرف متجر متاجر فاضل فاضله ساعه منتج منتجات ارقام رقم قاهره احده حدات
+مفيش ارخص اغلي قدره ونفس بنفس لنفس ولنفس
+بوصه بوصات واط وات لتر لترات كيلو كيلوجرام مللي امبير كهربايي كهرباء كهربائيه مايكروويف فولت
+متوفر متوفره توصيل مجاني اكتوبر بنفسه شحن ضمان ضمانه الاصلي اصلي عروض عرض خصم
+الجديد جديد قديم قبلها بعدها كمان تانيين زياده بردو الكلام جمله سطور سطر كلمه كلمات
 الاسعار السعرين بالعموله الموديلين الاتنين اتنين برضه دلوقتي كده بينهم الاتنين""".split())
 
 # A brand is not a subject. Two videos can both be about Philips products and be
@@ -257,6 +262,25 @@ AR_BRAND = set("""فيليبس براون بلاك ديكر كينوود سون�
 
 
 AFFILIATE_CUT = ("لينك امازون", "لينك أمازون", "تسويق بالعموله", "تسويق بالعمولة")
+
+# Boilerplate is not a subject (owner ruling 2026-12-17). Every price episode carries
+# the same opener, the same read-time line, the same stock phrasing and the same
+# Amazon note, so comparing descriptions verbatim made the channel's own winning
+# format - one item on two listings - refuse itself the second time it was used
+# (ez-143 against ez-142: the products shared nothing, the boilerplate shared ten
+# words). These phrases are cut out of a history description before it is compared.
+BOILER_PHRASES = ("مراجعه اسعار", "مراجعة أسعار", "الاسعار لحظه القراءه", "الأسعار لحظة القراءة",
+                  "معرفناش نتحقق", "اللينكات دي تسويق")
+
+
+def strip_boiler(text):
+    """Drop the lines of a description that every episode of the channel carries."""
+    out = []
+    for line in str(text or "").splitlines():
+        if any(p in line for p in BOILER_PHRASES):
+            continue
+        out.append(line)
+    return "\n".join(out)
 
 
 def ar_tokens(text):
@@ -273,6 +297,10 @@ def ar_tokens(text):
     t = re.sub(r"[\u064B-\u0652\u0670\u0640]", "", t)
     t = (t.replace("أ", "ا").replace("إ", "ا").replace("آ", "ا")
           .replace("ى", "ي").replace("ة", "ه").replace("ؤ", "و").replace("ئ", "ي"))
+    # Arabic punctuation sits inside the \u0600-\u06FF block, so it used to survive
+    # inside tokens: "اسعار،" and "اسعار" were two different words and the stoplist
+    # never matched the punctuated one (measured 2026-12-17).
+    t = re.sub(r"[\u060C\u061B\u061F\u066A\u066B\u066C\u06D4]", " ", t)
     t = re.sub(r"[^\u0600-\u06FF\s]", " ", t)
     out = []
     for w in t.split():
@@ -356,9 +384,10 @@ def check_subject(channel, episode, count=SUBJECT_COUNT):
     yt = pkg / "youtube.json"
     if yt.exists():
         d = json.loads(yt.read_text(encoding="utf-8"))
+        # Titles only from the metadata (owner ruling 2026-12-17): the descriptions
+        # are boilerplate plus stock, and the subject is what the video says.
         for k in ("16x9", "9x16", "short"):
             titles.append(str((d.get(k) or {}).get("title") or ""))
-            body.append(str((d.get(k) or {}).get("description") or ""))
     nr = pkg / "narration.json"
     if nr.exists():
         try:
@@ -392,7 +421,7 @@ def check_subject(channel, episode, count=SUBJECT_COUNT):
     for vid, title, desc in hist:
         if vid in mine_ids:
             continue
-        their = set(ar_tokens(title)) | set(ar_tokens(desc))
+        their = set(ar_tokens(title)) | set(ar_tokens(strip_boiler(desc)))
         their_title = set(ar_tokens(title))
         # No rarity filter: the words that name a repeated subject (إسكندرية, طريق)
         # are common on this channel precisely because the subject was done before,
@@ -402,16 +431,26 @@ def check_subject(channel, episode, count=SUBJECT_COUNT):
         shared = sorted(mine & their)
         in_both_titles = [w for w in shared if w in my_title and w in their_title and w not in AR_BRAND]
         t_ov = 0.0
-        if my_title and their_title:
+        # A brand is not a subject here either: gz-163 (a pressure cooker) read as
+        # "titles 75% the same" as a Kenwood blender because both titles carry two
+        # brand names (measured 2026-12-17).
+        my_title_nb = my_title - AR_BRAND
+        their_title_nb = their_title - AR_BRAND
+        if my_title_nb and their_title_nb:
             # Divide by the LARGER title. Dividing by the smaller one made a single
             # shared word read as "100% the same" whenever the other title reduced
             # to one distinctive token: aw-070 (a cave under the Eastern Desert)
             # was blocked on 2026-12-16 by "الصحرا مش بحر رمل واحد", one word in
             # common. Two shared title words are still required for a fail.
-            t_ov = len(my_title & their_title) / max(len(my_title), len(their_title))
-        if t_ov >= TITLE_OVERLAP and len(my_title & their_title) >= 2:
-            fails.append((vid, title, sorted(my_title & their_title), "titles %.0f%% the same" % (t_ov * 100)))
-        elif len(shared) >= FAIL_SHARED and in_both_titles:
+            t_ov = len(my_title_nb & their_title_nb) / max(len(my_title_nb), len(their_title_nb))
+        if t_ov >= TITLE_OVERLAP and len(my_title_nb & their_title_nb) >= 2:
+            fails.append((vid, title, sorted(my_title_nb & their_title_nb), "titles %.0f%% the same" % (t_ov * 100)))
+        elif (len(shared) + len(in_both_titles)) >= FAIL_SHARED and in_both_titles:
+            # A word in both titles names the subject, so it counts twice: two kettle
+            # comparisons share only "غلايه" once the brands are set aside, and a
+            # single product word is enough evidence that the channel has done this
+            # subject (owner ruling 2026-12-17: a gate that passes everything is
+            # worse than one that refuses too much).
             fails.append((vid, title, shared, "shares %s" % " / ".join(shared)))
         elif shared:
             reviews.append((vid, title, shared))
@@ -449,7 +488,7 @@ def check_subject(channel, episode, count=SUBJECT_COUNT):
           % (episode, len(hist), len(reviews)))
 
 
-def check_episode(channel, episode, hours=24):
+def check_episode(channel, episode, hours=24, subject_count=SUBJECT_COUNT):
     pkg = ROOT / "episodes" / episode
     yt = pkg / "youtube.json"
     if not yt.exists():
@@ -470,7 +509,7 @@ def check_episode(channel, episode, hours=24):
             fail("%s overlaps %s by %.0f%%: that is one video cut twice" % (episode, ep, ov * 100))
     print("distinct ok: %s checked against %d public episode(s) on %s in the last %dh"
           % (episode, len(recent), channel, hours))
-    check_subject(channel, episode)
+    check_subject(channel, episode, count=subject_count)
 
 
 def main():
@@ -480,6 +519,10 @@ def main():
     ap.add_argument("--episode", default=None)
     ap.add_argument("--hours", type=int, default=24)
     ap.add_argument("--queue", default=None)
+    # How many of the channel's newest uploads the subject half reads. 30 is the
+    # gate; a larger number is for testing that the check still catches a repeat
+    # that has scrolled out of the window (owner asked for that evidence 2026-12-17).
+    ap.add_argument("--subject-count", type=int, default=SUBJECT_COUNT)
     args = ap.parse_args()
 
     if args.episode:
@@ -494,7 +537,7 @@ def main():
         if not ch:
             print("distinct ok: %s names no channel, nothing to compare" % args.episode)
             return
-        check_episode(ch, args.episode, args.hours)
+        check_episode(ch, args.episode, args.hours, args.subject_count)
         return
 
     if not args.channel or not args.date:

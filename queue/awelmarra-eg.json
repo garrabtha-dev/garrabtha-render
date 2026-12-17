@@ -5308,7 +5308,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "source_hint": "Nature Scientific Reports, monazite grades from Rosetta black sand, مقروء 2026-12-17 12:29 القاهرة",
    "note": "اقتباس: 'In Egyptian black sands, monazite is a precious mineral characterized by its composition, which includes crucial constituents such as thorium, trace amounts of uranium, and rare earth elements'. المصدر https://www.nature.com/articles/s41598-023-42287-8",
    "vote": {
@@ -5319,7 +5319,13 @@
    },
    "check_urls": null,
    "voted_at": null,
-   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render."
+   "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render.",
+   "published_at": "2026-12-17T10:50:00Z",
+   "video_id": "7E-xddodKy0",
+   "ids": {
+    "16x9": "7E-xddodKy0",
+    "short": "zJo4gdp-4qs"
+   }
   },
   {
    "id": "aw-092",

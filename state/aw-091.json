@@ -1,9 +1,16 @@
 {
-  "episode": "aw-091",
-  "slot": "2026-12-17T10:50:00Z",
-  "ids": {
-    "16x9": "7E-xddodKy0",
-    "short": "zJo4gdp-4qs"
-  },
-  "published_at": null
+ "episode": "aw-091",
+ "slot": "2026-12-17T10:50:00Z",
+ "ids": {
+  "16x9": "7E-xddodKy0",
+  "short": "zJo4gdp-4qs"
+ },
+ "published_at": null,
+ "upload": {
+  "at": "2026-12-17T10:41Z",
+  "privacyStatus": "private",
+  "publishAt": "2026-12-17T10:50:00Z",
+  "run": "50032591741"
+ },
+ "comment_pending": true
 }

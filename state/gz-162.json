@@ -1,9 +1,16 @@
 {
-  "episode": "gz-162",
-  "slot": "2026-12-17T03:15:00Z",
-  "ids": {
-    "16x9": "5qxyqMSWY2Q",
-    "short": "ILQxxtBrqVc"
-  },
-  "published_at": null
+ "episode": "gz-162",
+ "slot": "2026-12-17T03:15:00Z",
+ "ids": {
+  "16x9": "5qxyqMSWY2Q",
+  "short": "ILQxxtBrqVc"
+ },
+ "published_at": null,
+ "upload": {
+  "at": "2026-12-17T03:03Z",
+  "privacyStatus": "private",
+  "publishAt": "2026-12-17T03:15:00Z",
+  "run": "49964079029"
+ },
+ "comment_pending": true
 }

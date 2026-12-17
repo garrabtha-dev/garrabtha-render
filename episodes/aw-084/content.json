@@ -1,0 +1,76 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "فيه زلازل",
+    "bullets": [
+     "في مصر",
+     "وأشهر واحد 365"
+    ]
+   },
+   {
+    "headline": "الخطر الأعلى",
+    "bullets": [
+     "جنوب خليج السويس",
+     "وشمال البحر الأحمر"
+    ]
+   },
+   {
+    "headline": "وضرب الإسكندرية",
+    "bullets": [
+     "ومركزه في البحر"
+    ]
+   },
+   {
+    "headline": "زلزال دهشور",
+    "bullets": [
+     "561 وفاة"
+    ]
+   },
+   {
+    "headline": "أعلى خطر",
+    "bullets": [
+     "على صدع البحر الميت",
+     "ومش في القاهرة"
+    ]
+   },
+   {
+    "headline": "المصدر",
+    "bullets": [
+     "قائمة الزلازل في مصر",
+     "ويكيبيديا"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: ويكيبيديا العربية، قائمة الزلازل في مصر — read 2026-12-17"
+ }
+}

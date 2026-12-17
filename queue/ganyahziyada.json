@@ -3695,7 +3695,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-171",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html|https://www.jumia.com.eg/blackdecker-glass-blender-six-blade-system-variable-speed-pulse-function-includes-accessories-modern-chrome-design-1.5-l-600-w-bx600g-b5-silverblack-135115650.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 19:51 القاهرة",
    "vote": {
@@ -3707,7 +3707,13 @@
    },
    "voted_at": "2026-12-15T17:58:00Z",
    "note": "Kenwood BLM45.240SS، 1000 واط و2 لتر بجرن ومطحنة، EGP 3,099.00 وكان 4,000.00، '4 units left'، 4.6 من 5 من 12 تقييم، Add to cart؛ BLACK+DECKER BX600G-B5، 600 واط و1.5 لتر ستة شفرات، EGP 2,899.00 وكان 15,000.00، '1 units left'، 5 من 5، Add to cart، ومكتوب 'no warranty'. الاتنين مقروءين لايف من صفحة المنتج 2026-12-15 19:51 القاهرة. الخلاط فئة مش موجودة في gz-162..170. | الهوك على الواط مش على الفرق: 200 جنيه تجيبلك 400 واط ونص لتر.",
-   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 19:51 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices."
+   "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 19:51 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices.",
+   "published_at": "2026-12-17T00:50:00Z",
+   "video_id": "l4rVGt7W1TI",
+   "ids": {
+    "16x9": "l4rVGt7W1TI",
+    "short": "ROPztpngVGM"
+   }
   },
   {
    "id": "gz-172",

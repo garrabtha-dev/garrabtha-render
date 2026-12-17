@@ -1,9 +1,29 @@
 {
-  "episode": "gz-171",
-  "slot": "2026-12-17T00:50:00Z",
-  "ids": {
-    "16x9": "l4rVGt7W1TI",
-    "short": "ROPztpngVGM"
+ "episode": "gz-171",
+ "slot": "2026-12-17T00:50:00Z",
+ "ids": {
+  "16x9": "l4rVGt7W1TI",
+  "short": "ROPztpngVGM"
+ },
+ "published_at": null,
+ "read_back": {
+  "at": "2026-12-17T00:53Z",
+  "l4rVGt7W1TI": {
+   "privacyStatus": "public",
+   "publishAt": null,
+   "duration": "PT36S",
+   "commentCount": 1
   },
-  "published_at": null
+  "ROPztpngVGM": {
+   "privacyStatus": "public",
+   "publishAt": null,
+   "duration": "PT19S",
+   "commentCount": 1
+  }
+ },
+ "comment": {
+  "method": "cloud-browser UI",
+  "at": "2026-12-17T00:53Z",
+  "confirmed": "commentCount=1 on both"
+ }
 }

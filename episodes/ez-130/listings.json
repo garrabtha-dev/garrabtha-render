@@ -1,0 +1,50 @@
+{
+ "_note": "كل رقم من صفحة المنتج نفسها، مقروءة لايف 2026-12-17 06:28 القاهرة.",
+ "read_at": "2026-12-17T06:28:00+02:00",
+ "footer": "الأسعار يوم 17 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/braun.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "braun",
+  "03": "kenwood"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "braun",
+   "img": "img/braun.jpg",
+   "store": "Jumia",
+   "price": 1999,
+   "was": 3000,
+   "host": "jumia.com.eg",
+   "watt": 60,
+   "name": "Braun CitrusQuick 5 CJ 5050 — عصارة موالح 60 واط",
+   "url": "https://www.jumia.com.eg/braun-citrusquick-5-cj-5050-direct-citrus-juicer-drip-proof-spout-automatic-startstop-easy-to-clean-direct-service-system-with-protective-cover-60-w-black-133541198.html",
+   "note": "الصفحة كاتبة EGP 1,999.00 وكان 3,000.00، خصم 33%، 2 units left، Add to cart."
+  },
+  {
+   "id": "kenwood",
+   "img": "img/kenwood.jpg",
+   "store": "Jumia",
+   "price": 3999,
+   "was": 15000,
+   "host": "jumia.com.eg",
+   "watt": 700,
+   "name": "Kenwood JEM50.000BS — عصارة فواكه 700 واط، 1 لتر",
+   "url": "https://www.jumia.com.eg/kenwood-juice-extractor-700w-220-240v-1l-jug-capacity-silverblack-jem50.000bs-135178409.html",
+   "note": "الصفحة كاتبة EGP 3,999.00 وكان 15,000.00، خصم 73%، 2 units left، Add to cart."
+  }
+ ],
+ "facts": {
+  "gap": 2000
+ }
+}

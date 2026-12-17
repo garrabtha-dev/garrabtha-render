@@ -1236,6 +1236,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared by the upload step at public"
+  },
+  "7E-xddodKy0": {
+   "episode": "aw-091",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "zJo4gdp-4qs": {
+   "episode": "aw-091",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
   }
  }
 }

@@ -1,0 +1,36 @@
+{
+  "episode": "ez-142",
+  "ids": {
+    "16x9": "1MPU01wFNL0",
+    "short": "54Yrd4YgSiA"
+  },
+  "published_at": "2026-12-17T15:17:00Z",
+  "upload": {
+    "at": "2026-12-17T15:16Z",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "run": "50085951337"
+  },
+  "read_back": {
+    "at": "2026-12-17T15:18Z",
+    "1MPU01wFNL0": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT32S",
+      "size": "1920x1080"
+    },
+    "54Yrd4YgSiA": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT20S",
+      "size": "1080x1920"
+    }
+  },
+  "comment": {
+    "method": "API first comment in the render run",
+    "1MPU01wFNL0": "UgxBVR-lN2i2mTTD1O14AaABAg",
+    "54Yrd4YgSiA": "UgzaTZD9mJfR07yxNsR4AaABAg",
+    "confirmed": "commentCount=1 on both, read from the API at 15:18Z"
+  },
+  "note": "first upload dispatched at public; no slot flip needed."
+}

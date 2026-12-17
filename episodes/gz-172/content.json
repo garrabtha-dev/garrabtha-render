@@ -1,0 +1,70 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/na130_{shape}.png",
+   "cards/na231_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "220 جنيه",
+     "على قلايتين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "نفس الحاجة",
+    "bullets": [
+     "نفس البراند",
+     "نفس السعة"
+    ],
+    "image": null
+   },
+   null,
+   null,
+   {
+    "headline": "الأرخص",
+    "bullets": [
+     "فيه وظايف أكتر",
+     "والفرق مش كبير"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الأسعار وقت البناء",
+    "bullets": [
+     "بتتغير",
+     "ومفيش تجربة عملية"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "نفس البراند سعرين",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير"
+ }
+}

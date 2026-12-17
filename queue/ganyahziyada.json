@@ -3694,8 +3694,8 @@
    "hook": "بـ200 جنيه زيادة بتاخد 400 واط زيادة ونص لتر برطمان أكبر.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/gz-171",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html|https://www.jumia.com.eg/blackdecker-glass-blender-six-blade-system-variable-speed-pulse-function-includes-accessories-modern-chrome-design-1.5-l-600-w-bx600g-b5-silverblack-135115650.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 19:51 القاهرة",
    "vote": {
@@ -3718,7 +3718,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/philips-1000-series-airfryer-6.2l-capacity-1700w-power-rapidair-technology-12-in-1-cooking-methods-manual-dial-control-black-na13009-135407998.html|https://www.jumia.com.eg/philips-airfryerna23109-1700w-6.2l-black-133845955.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف 2026-12-16 19:59 القاهرة",
    "vote": {
@@ -3728,7 +3728,7 @@
     "grok": "missing"
    },
    "voted_at": null,
-   "note": "Philips 1000 Series NA130/09 قلاية 6.2 لتر 1700 واط: EGP 6,279.00 وكان 15,000.00، '1 units left'، من غير تقييمات. Philips NA231/09 قلاية 6.2 لتر 1700 واط: EGP 10,000.00 وكان 15,000.00، '2 units left'، 5 من 5. الاتنين مقروءين لايف من صفحة المنتج 2026-12-16 19:59 القاهرة. نفس البراند ونفس السعة ونفس القدرة، فرق 3,721 جنيه.",
+   "note": "Philips 1000 Series NA130/09 قلاية 6.2 لتر 1700 واط: EGP 6,279.00 وكان 15,000.00، '1 units left'، من غير تقييمات. Philips NA231/09 قلاية 6.2 لتر 1700 واط: EGP 10,000.00 وكان 15,000.00، '2 units left'، 5 من 5. الاتنين مقروءين لايف من صفحة المنتج 2026-12-16 19:59 القاهرة. نفس البراند ونفس السعة ونفس القدرة، فرق 3,721 جنيه. | REJECTED 2026-12-17: repeat subject of Ka1i1J1IVEo (air fryer price comparison, published inside 24h); package kept at episodes/gz-172 with BLOCKED.md.",
    "condition_met": "build gate is the live page read: both pages opened 2026-12-16 19:59 Cairo, price, was-price, stock and rating from the page. Voters not asked yet; the build re-reads both prices anyway."
   }
  ]

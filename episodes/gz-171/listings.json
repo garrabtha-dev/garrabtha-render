@@ -1,0 +1,50 @@
+{
+ "_note": "كل رقم من صفحة المنتج نفسها، مقروءة لايف 2026-12-17 02:37 القاهرة.",
+ "read_at": "2026-12-17T02:37:00+02:00",
+ "footer": "الأسعار يوم 17 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/kenwood.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "kenwood",
+  "03": "bd"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "kenwood",
+   "img": "img/kenwood.jpg",
+   "store": "Jumia",
+   "price": 3099,
+   "was": 4000,
+   "host": "jumia.com.eg",
+   "watt": 1000,
+   "name": "Kenwood BLM45.240SS — خلاط 1000 واط، 2 لتر، بجرن ومطحنة",
+   "url": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html",
+   "note": "الصفحة كاتبة EGP 3,099.00 وكان 4,000.00، خصم 23%، 4 units left، 4.6 من 5 من 12 تقييم، Add to cart."
+  },
+  {
+   "id": "bd",
+   "img": "img/bd.jpg",
+   "store": "Jumia",
+   "price": 2899,
+   "was": 15000,
+   "host": "jumia.com.eg",
+   "watt": 600,
+   "name": "BLACK+DECKER BX600G-B5 — خلاط 600 واط، 1.5 لتر، ست شفرات",
+   "url": "https://www.jumia.com.eg/blackdecker-glass-blender-six-blade-system-variable-speed-pulse-function-includes-accessories-modern-chrome-design-1.5-l-600-w-bx600g-b5-silverblack-135115650.html",
+   "note": "الصفحة كاتبة EGP 2,899.00 وكان 15,000.00، خصم 81%، 1 units left، 5 من 5 من تقييم واحد، Add to cart."
+  }
+ ],
+ "facts": {
+  "gap": 200
+ }
+}

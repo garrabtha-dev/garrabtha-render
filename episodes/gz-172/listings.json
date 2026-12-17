@@ -1,0 +1,50 @@
+{
+ "_note": "كل رقم من صفحة المنتج نفسها، مقروءة لايف 2026-12-17 02:36 القاهرة.",
+ "read_at": "2026-12-17T02:36:00+02:00",
+ "footer": "الأسعار يوم 17 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/na130.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "na130",
+  "03": "na231"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "na130",
+   "img": "img/na130.jpg",
+   "store": "Jumia",
+   "price": 6279,
+   "was": 15000,
+   "host": "jumia.com.eg",
+   "watt": 1700,
+   "name": "Philips 1000 Series NA130/09 — قلاية هوائية 6.2 لتر 1700 واط، 12 وظيفة",
+   "url": "https://www.jumia.com.eg/philips-1000-series-airfryer-6.2l-capacity-1700w-power-rapidair-technology-12-in-1-cooking-methods-manual-dial-control-black-na13009-135407998.html",
+   "note": "الصفحة كاتبة EGP 6,279.00 وكان 15,000.00، خصم 58%، 1 units left، من غير تقييمات، Add to cart."
+  },
+  {
+   "id": "na231",
+   "img": "img/na231.jpg",
+   "store": "Jumia",
+   "price": 6499,
+   "was": 15000,
+   "host": "jumia.com.eg",
+   "watt": 1700,
+   "name": "Philips NA231/09 — قلاية هوائية 6.2 لتر 1700 واط",
+   "url": "https://www.jumia.com.eg/philips-airfryerna23109-1700w-6.2l-black-133845955.html",
+   "note": "الصفحة كاتبة EGP 6,499.00 وكان 15,000.00، خصم 57%، 3 units left، 5 من 5 من تقييم واحد، Add to cart."
+  }
+ ],
+ "facts": {
+  "gap": 220
+ }
+}

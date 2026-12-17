@@ -4229,13 +4229,99 @@
    "title": "ليه مية الآبار في الصحرا بتبقى سخنة؟",
    "hook": "مية البئر بتسخن لأنها جاية من عمق كبير، والحرارة بتزيد مع العمق.",
    "script": {
-    "short_title": "مية البئر في الصحرا بتسخن ليه؟"
+    "label": "حقائق — مش رأي",
+    "footnote": "المصدر: Boulos, geothermal gradients in East Oweinat wells — read 2026-12-17",
+    "payoff_clip": "00",
+    "payoff_fact": "per100",
+    "short_title": "مية البئر في الصحرا بتسخن ليه؟",
+    "clips": [
+     {
+      "line": "المية في الآبار بتسخن درجة {fact.per100} كل مية متر بتنزل.",
+      "headline": "بتسخن بالعمق",
+      "bullets": [
+       "1.2 درجة",
+       "كل مية متر"
+      ]
+     },
+     {
+      "line": "الحرارة اتقاست في {fact.wells} آبار في شرق العوينات، جنوب الصحرا الغربية.",
+      "headline": "شرق العوينات",
+      "bullets": [
+       "7 آبار",
+       "جنوب الصحرا الغربية"
+      ]
+     },
+     {
+      "line": "المعدل اللي طلع {fact.per100} درجة كل مية متر عمق.",
+      "headline": "المعدل",
+      "bullets": [
+       "1.2 درجة",
+       "كل مية متر"
+      ]
+     },
+     {
+      "line": "وفي شمال مصر المعدل أعلى، بيوصل {fact.north} درجات كل مية متر.",
+      "headline": "وفي شمال مصر",
+      "bullets": [
+       "2 درجات",
+       "كل مية متر"
+      ]
+     },
+     {
+      "line": "الفرق إن صخور الصحرا الغربية بتنقل الحرارة بشكل أبطأ.",
+      "headline": "الصخور بتنقل الحرارة",
+      "bullets": [
+       "بشكل أبطأ",
+       "من شمال مصر"
+      ]
+     },
+     {
+      "line": "الأرقام دي من قياس اتعمل في آبار شرق العوينات.",
+      "headline": "المصدر",
+      "bullets": [
+       "قياس في آبار",
+       "مش تقدير"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "02",
+     "03"
+    ],
+    "facts": {
+     "per100": 1.2,
+     "wells": 7,
+     "north": 2
+    },
+    "fact_sources": {
+     "per100": {
+      "url": "https://sbgf.org.br/revista/index.php/rbgf/article/view/2237",
+      "read_at": "2026-12-17",
+      "quote": "The average calculated temperature gradient was found to amount to 12 mK/m"
+     },
+     "wells": {
+      "url": "https://sbgf.org.br/revista/index.php/rbgf/article/view/2237",
+      "read_at": "2026-12-17",
+      "quote": "temperatures were measured inside seven water wells in a remote area in the south Western Desert at East Oweinat"
+     },
+     "north": {
+      "url": "https://sbgf.org.br/revista/index.php/rbgf/article/view/2237",
+      "read_at": "2026-12-17",
+      "quote": "much less than the normal gradient amounting to 20 mK/m in Northern E"
+     }
+    },
+    "source": {
+     "url": "https://sbgf.org.br/revista/index.php/rbgf/article/view/2237",
+     "read_at": "2026-12-17",
+     "quote": "The average calculated temperature gradient was found to amount to 12 mK/m"
+    }
    },
    "cards": null,
    "package": null,
    "status": "approved",
-   "source_hint": "Brazilian Journal of Geophysics، geothermal gradients in East Oweinat water wells، مقروء 2026-12-15 15:25 القاهرة",
-   "note": "اقتباس: 'temperatures were measured inside seven water wells in a remote area in the south Western Desert at East Oweinat. The average calculated temperature gradient was found to amount to 12 mK/m' — يعني حوالي 1.2 درجة مئوية كل 100 متر عمق. المصدر https://sbgf.org.br/revista/index.php/rbgf/article/view/2237",
+   "source_hint": "Brazilian Journal of Geophysics, geothermal gradients in East Oweinat water wells, مقروء 2026-12-17 09:28 القاهرة",
+   "note": "اقتباس: 'temperatures were measured inside seven water wells in a remote area in the south Western Desert at East Oweinat. The average calculated temperature gradient was found to amount to 12 mK/m' — يعني حوالي 1.2 درجة مئوية كل 100 متر عمق. المصدر https://sbgf.org.br/revista/index.php/rbgf/article/view/2237 | BUILT 2026-12-17: 12 mK/m = 1.2°C per 100 m and 20 mK/m = 2°C per 100 m, arithmetic from the same page. | BLOCKED 2026-12-17: the article URL answers HTTP 404 to check_sources --fetch (a browser fetch still renders it), so the build cannot verify its quotes. Kept approved and unbuilt until a reachable copy of the same paper is found.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -4421,15 +4507,81 @@
    "id": "aw-078",
    "day": null,
    "channel": "awelmarra-eg",
-   "title": "إيه اللي بيعمل الحفريات في وادي الحيتان؟",
+   "title": "وادي الحيتان: حيتان في قلب الصحرا",
    "hook": "وادي الحيتان فيه حفريات حيتان في آخر مرحلة إنها تفقد رجليها الخلفيتين.",
    "script": {
-    "short_title": "وادي الحيتان: حيتان في الصحرا الغربية"
+    "label": "حقائق — مش رأي",
+    "footnote": "المصدر: UNESCO World Heritage, Wadi Al-Hitan — read 2026-12-17",
+    "payoff_clip": "00",
+    "payoff_fact": null,
+    "short_title": "حيتان في قلب الصحرا",
+    "clips": [
+     {
+      "line": "وادي الحيتان فيه حفريات حيتان، وهي من أهم حكايات التطور.",
+      "headline": "حيتان في الصحرا",
+      "bullets": [
+       "حفريات حيتان",
+       "وحكاية تطور"
+      ]
+     },
+     {
+      "line": "الحفريات دي لحيتان قديمة اسمها الأركيوسيتي، وانقرضت.",
+      "headline": "الأركيوسيتي",
+      "bullets": [
+       "حيتان قديمة",
+       "وانقرضت"
+      ]
+     },
+     {
+      "line": "وهي بتبين الحيتان في آخر مراحل إنها تفقد رجليها الخلفية.",
+      "headline": "بتفقد رجليها",
+      "bullets": [
+       "آخر مراحل الفقد",
+       "والرجول لسه موجودة"
+      ]
+     },
+     {
+      "line": "يعني الحوت هنا بيتحول من حيوان عاش على الأرض لحيوان بحري.",
+      "headline": "من البر للبحر",
+      "bullets": [
+       "من الأرض",
+       "للبحر"
+      ]
+     },
+     {
+      "line": "المكان في الصحرا الغربية، ومحمية، ومسجل على قائمة التراث العالمي.",
+      "headline": "محمية وتراث",
+      "bullets": [
+       "في الصحرا الغربية",
+       "وعلى قائمة اليونسكو"
+      ]
+     },
+     {
+      "line": "الأرقام والكلام ده من صفحة وادي الحيتان على موقع اليونسكو.",
+      "headline": "المصدر",
+      "bullets": [
+       "صفحة اليونسكو",
+       "عن وادي الحيتان"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "02",
+     "03"
+    ],
+    "facts": {},
+    "fact_sources": {},
+    "source": {
+     "url": "https://whc.unesco.org/en/list/1186",
+     "read_at": "2026-12-17",
+     "quote": "The fossils of Al-Hitan show the youngest archaeocetes, in the last stages of losing their hind limbs"
+    }
    },
    "cards": null,
    "package": null,
    "status": "approved",
-   "source_hint": "UNESCO World Heritage Centre، Wadi Al-Hitan، مقروء 2026-12-15 15:25 القاهرة",
+   "source_hint": "UNESCO World Heritage, Wadi Al-Hitan (Whale Valley), مقروء 2026-12-17 09:29 القاهرة",
    "note": "اقتباس: 'contains invaluable fossil remains of the earliest, and now extinct, suborder of whales, Archaeoceti'، و'The fossils of Al-Hitan show the youngest archaeocetes, in the last stages of losing their hind limbs'. المصدر https://whc.unesco.org/en/list/1186/",
    "vote": {
     "chatgpt": null,

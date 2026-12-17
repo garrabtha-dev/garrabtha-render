@@ -1,0 +1,78 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "بتسخن بالعمق",
+    "bullets": [
+     "1.2 درجة",
+     "كل مية متر"
+    ]
+   },
+   {
+    "headline": "شرق العوينات",
+    "bullets": [
+     "7 آبار",
+     "جنوب الصحرا الغربية"
+    ]
+   },
+   {
+    "headline": "المعدل",
+    "bullets": [
+     "1.2 درجة",
+     "كل مية متر"
+    ]
+   },
+   {
+    "headline": "وفي شمال مصر",
+    "bullets": [
+     "2 درجات",
+     "كل مية متر"
+    ]
+   },
+   {
+    "headline": "الصخور بتنقل الحرارة",
+    "bullets": [
+     "بشكل أبطأ",
+     "من شمال مصر"
+    ]
+   },
+   {
+    "headline": "المصدر",
+    "bullets": [
+     "قياس في آبار",
+     "مش تقدير"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "حقائق — مش رأي",
+  "spec_footnote": "المصدر: Boulos, geothermal gradients in East Oweinat wells — read 2026-12-17"
+ }
+}

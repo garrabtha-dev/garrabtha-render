@@ -12,5 +12,23 @@
   "publishAt": "2026-12-17T04:45:00Z",
   "run": "49976463814"
  },
- "comment_pending": true
+ "read_back": {
+  "at": "2026-12-17T04:47Z",
+  "VrBSpWfR62U": {
+   "privacyStatus": "public",
+   "publishAt": null,
+   "duration": "PT38S"
+  },
+  "n-MJ1LvX1H8": {
+   "privacyStatus": "public",
+   "publishAt": null,
+   "duration": "PT19S"
+  }
+ },
+ "comment": {
+  "method": "cloud-browser UI",
+  "at": "2026-12-17T04:48Z",
+  "handle_seen": "@ezaytekhtar",
+  "confirmed": "visible in each video's own comment list"
+ }
 }

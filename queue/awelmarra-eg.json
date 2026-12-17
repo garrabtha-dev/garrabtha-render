@@ -4320,9 +4320,9 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "source_hint": "Brazilian Journal of Geophysics, geothermal gradients in East Oweinat water wells, مقروء 2026-12-17 09:28 القاهرة",
-   "note": "اقتباس: 'temperatures were measured inside seven water wells in a remote area in the south Western Desert at East Oweinat. The average calculated temperature gradient was found to amount to 12 mK/m' — يعني حوالي 1.2 درجة مئوية كل 100 متر عمق. المصدر https://sbgf.org.br/revista/index.php/rbgf/article/view/2237 | BUILT 2026-12-17: 12 mK/m = 1.2°C per 100 m and 20 mK/m = 2°C per 100 m, arithmetic from the same page. | BLOCKED 2026-12-17: the article URL answers HTTP 404 to check_sources --fetch (a browser fetch still renders it), so the build cannot verify its quotes. Kept approved and unbuilt until a reachable copy of the same paper is found.",
+   "note": "اقتباس: 'temperatures were measured inside seven water wells in a remote area in the south Western Desert at East Oweinat. The average calculated temperature gradient was found to amount to 12 mK/m' — يعني حوالي 1.2 درجة مئوية كل 100 متر عمق. المصدر https://sbgf.org.br/revista/index.php/rbgf/article/view/2237 | BUILT 2026-12-17: 12 mK/m = 1.2°C per 100 m and 20 mK/m = 2°C per 100 m, arithmetic from the same page. | BLOCKED 2026-12-17: the article URL answers HTTP 404 to check_sources --fetch (a browser fetch still renders it), so the build cannot verify its quotes. Kept approved and unbuilt until a reachable copy of the same paper is found. | REJECTED 2026-12-17 18:33: المصدر https://sbgf.org.br/revista/index.php/rbgf/article/view/2237 بيرجع 404 لـcheck_sources، فالسكريبت مبني على مصدر مش مقروء. قاعدة 2026-12-17 18:33: الطابور لازم يقول الحقيقة عن عمقه - أي موضوع مش قابل للبناء بيتسجل مرفوض في نفس السيكشن، مش بيفضل معتمد.",
    "vote": {
     "chatgpt": null,
     "gemini": null,

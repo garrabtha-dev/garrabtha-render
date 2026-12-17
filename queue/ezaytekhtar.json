@@ -1691,9 +1691,9 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/samsung-monitor-odyssey-g5-g55c-s27cg552em-27-inch-165hz-1ms-qhd-va-curved-gaming-monitor-134236476.html|https://www.jumia.com.eg/aoc-gaming-monitor-q27g42ze-27-inch-qhd-fast-ips-featuring-240hz-refresh-rate-260hz-oc-0.3-ms-mprt-and-g-sync-135393652.html",
-   "note": "Samsung Odyssey G5 G55C S27CG552EM، 27 بوصة QHD VA منحني 165 هرتز: EGP 9,099.00 وكان 30,000.00، '3 units left'. AOC Q27G42ZE، 27 بوصة QHD Fast IPS 240 هرتز: EGP 11,220.00 وكان 13,999.00، '4 units left'. الاتنين مقروءين لايف 2026-12-17 03:27-03:28 القاهرة. الفرق 2,121. ChatGPT وGemini قالوا المقارنة دي المفيدة لأن الاتنين نفس الفئة، وبس لازم الفرق في البانل والتردد يتقال في السكريبت. | DO NOT BUILD 2026-12-17 18:31 - owner ruling: check_distinct refused it against two 24-inch monitor comparisons published on this channel inside 24h (JtXtXC2EDPY, KdArimxo8lA). Package kept at episodes/ez-069 with every other gate green; retry when the window clears. | OWNER RULING 2026-12-17 18:31: سيبها من غير بناء. مش بسبب الجيت: القناة نزلت مقارنة شاشتين 14 ديسمبر، ومقارنة تانيتين بعدها بتلات أيام هي نفس الحاجة للمشاهد مهما اختلف المقاس والسعر. وكمان ده الشكل الضعيف (موديلين مختلفين بسعرين) والشكل اللي بيشتغل هو نفس الحاجة على إعلانين. ومفيش waiver: مش هندّي حاجة مش عايزينها. ملاحظة تصحيح: check_distinct بيقارن بآخر 30 فيديو مش بـ24 ساعة - مفيش نافذة هتفتح لوحدها (docs/gates-audit.md).",
+   "note": "Samsung Odyssey G5 G55C S27CG552EM، 27 بوصة QHD VA منحني 165 هرتز: EGP 9,099.00 وكان 30,000.00، '3 units left'. AOC Q27G42ZE، 27 بوصة QHD Fast IPS 240 هرتز: EGP 11,220.00 وكان 13,999.00، '4 units left'. الاتنين مقروءين لايف 2026-12-17 03:27-03:28 القاهرة. الفرق 2,121. ChatGPT وGemini قالوا المقارنة دي المفيدة لأن الاتنين نفس الفئة، وبس لازم الفرق في البانل والتردد يتقال في السكريبت. | DO NOT BUILD 2026-12-17 18:31 - owner ruling: check_distinct refused it against two 24-inch monitor comparisons published on this channel inside 24h (JtXtXC2EDPY, KdArimxo8lA). Package kept at episodes/ez-069 with every other gate green; retry when the window clears. | OWNER RULING 2026-12-17 18:31: سيبها من غير بناء. مش بسبب الجيت: القناة نزلت مقارنة شاشتين 14 ديسمبر، ومقارنة تانيتين بعدها بتلات أيام هي نفس الحاجة للمشاهد مهما اختلف المقاس والسعر. وكمان ده الشكل الضعيف (موديلين مختلفين بسعرين) والشكل اللي بيشتغل هو نفس الحاجة على إعلانين. ومفيش waiver: مش هندّي حاجة مش عايزينها. ملاحظة تصحيح: check_distinct بيقارن بآخر 30 فيديو مش بـ24 ساعة - مفيش نافذة هتفتح لوحدها (docs/gates-audit.md). | REJECTED 2026-12-17 18:33 بقرار المالك: مش هيتبني، والحزمة قاعدة في episodes/ez-069 للتاريخ. قاعدة 2026-12-17 18:33: الطابور لازم يقول الحقيقة عن عمقه - أي موضوع مش قابل للبناء بيتسجل مرفوض في نفس السيكشن، مش بيفضل معتمد.",
    "vote": {
     "chatgpt": "pair 2 useful, both 27\" QHD gaming, must state the spec difference; pairs 1 and 3 consistent numbers but different product class",
     "gemini": "same: pair 2 useful, pair 1 different class (QHD gaming vs FHD office), pair 3 class mismatch, pair 4 useful in the budget band",
@@ -2874,7 +2874,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/midea-vacuum-cleaner-16a-silence-system-large-dust-capacity-dust-full-indicator-variable-power-control-outlet-hepa-filter-3-liters-black-and-red-134040741.html|https://www.jumia.com.eg/toshiba-liter-vacuum-cleaner-with-precise-and-adjustable-airflow-21-liter-capacity-2000-watts-blackaqua-blue-vc-dr200acmeb-134481323.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
@@ -2884,7 +2884,7 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-15T01:38:00Z",
-   "note": "Midea 16A بفلتر HEPA وخزان 3 لتر، EGP 3,699.00 وكان 3,994.92، Add to cart؛ Toshiba VC-DR200ACME بخزان 21 لتر و2000 واط، EGP 7,717.63 وكان 8,335.04، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
+   "note": "Midea 16A بفلتر HEPA وخزان 3 لتر، EGP 3,699.00 وكان 3,994.92، Add to cart؛ Toshiba VC-DR200ACME بخزان 21 لتر و2000 واط، EGP 7,717.63 وكان 8,335.04، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة. | REJECTED 2026-12-17 18:33: الصفحة رافضة التوصيل لـ6 أكتوبر (Not deliverable) عند آخر قراءة، فالموضوع مش قابل للبناء. الزوج نفسه حقيقي؛ لو الصفحة رجعت متاحة يتكتب توبيك جديد بنفس الزوج. قاعدة 2026-12-17 18:33: الطابور لازم يقول الحقيقة عن عمقه - أي موضوع مش قابل للبناء بيتسجل مرفوض في نفس السيكشن، مش بيفضل معتمد.",
    "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
   },
   {
@@ -2896,7 +2896,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/blackdecker-steam-mop-for-floor-cleaning-1300w-whiteblue-fsm13e1-380ml-135114965.html|https://www.jumia.com.eg/arshia-portable-handheld-steam-cleaner-950-1100w-3-bar-high-pressure-steam-0.35l-boiler-fast-34-min-heat-up-chemical-free-cleaning-whitebluesc050-3306-135467198.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
@@ -2906,7 +2906,7 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-15T01:38:00Z",
-   "note": "Black+Decker FSM13E1 ممسحة أرضيات 1300 واط وخزان 380 مللي، EGP 3,899.00 وكان 15,000.00، Add to cart؛ Arshia SC050 محمول 950-1100 واط و3 بار وخزان 0.35 لتر، EGP 2,199.00 وكان 4,999.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
+   "note": "Black+Decker FSM13E1 ممسحة أرضيات 1300 واط وخزان 380 مللي، EGP 3,899.00 وكان 15,000.00، Add to cart؛ Arshia SC050 محمول 950-1100 واط و3 بار وخزان 0.35 لتر، EGP 2,199.00 وكان 4,999.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة. | REJECTED 2026-12-17 18:33: الصفحة رافضة التوصيل لـ6 أكتوبر (Not deliverable) عند آخر قراءة، فالموضوع مش قابل للبناء. الزوج نفسه حقيقي؛ لو الصفحة رجعت متاحة يتكتب توبيك جديد بنفس الزوج. قاعدة 2026-12-17 18:33: الطابور لازم يقول الحقيقة عن عمقه - أي موضوع مش قابل للبناء بيتسجل مرفوض في نفس السيكشن، مش بيفضل معتمد.",
    "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
   },
   {

@@ -23,7 +23,8 @@
  },
  "comment": {
   "method": "cloud-browser UI",
-  "at": "2026-12-17T00:53Z",
-  "confirmed": "commentCount=1 on both"
+  "at": "2026-12-17T00:54Z",
+  "confirmed": "visible in each video's comment list as @ezaytekhtar, 'قبل 0 ثانية'; the API commentCount still read 0 at 00:54Z (lagging)",
+  "author_handle_seen": "@ezaytekhtar on both videos - the signed-in Google account's default channel, not جنيه زيادة"
  }
 }

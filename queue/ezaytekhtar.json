@@ -2906,7 +2906,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/braun-citrusquick-5-cj-5050-direct-citrus-juicer-drip-proof-spout-automatic-startstop-easy-to-clean-direct-service-system-with-protective-cover-60-w-black-133541198.html|https://www.jumia.com.eg/kenwood-juice-extractor-700w-220-240v-1l-jug-capacity-silverblack-jem50.000bs-135178409.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
@@ -2917,7 +2917,13 @@
    },
    "voted_at": "2026-12-15T01:38:00Z",
    "note": "Braun CitrusQuick 5 CJ 5050، عصارة موالح 60 واط بتشغيل أوتوماتيك، EGP 1,999.00 وكان 3,000.00، Add to cart؛ Kenwood JEM50.000BS عصارة فواكه 700 واط و1 لتر، EGP 3,999.00 وكان 15,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة. ملاحظة: Kenwood JE290 اتشافت كمان بس صفحته بترجع لصفحة العصارات يعني مش متاح، فمش دخل.",
-   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway.",
+   "published_at": "2026-12-17T04:45:00Z",
+   "video_id": "VrBSpWfR62U",
+   "ids": {
+    "16x9": "VrBSpWfR62U",
+    "short": "n-MJ1LvX1H8"
+   }
   },
   {
    "id": "ez-131",

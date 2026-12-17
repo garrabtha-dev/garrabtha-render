@@ -60,3 +60,34 @@ them are published. The pattern is not random - the hand-picked Short list kept
 one of them. The long videos are unaffected: they render every clip. gz-167 was the first
 re-cut; the rest are queued for a decision, since each re-cut costs one upload and
 retires one public Short.
+
+## `check_distinct` compares the last 30 videos, not the last 24 hours (2026-12-17)
+
+The queue note on ez-069 said "retry when the 24h window clears". That was wrong, and it
+sent the pipeline waiting for a window that does not exist.
+
+`tools/check_distinct.py` has two halves:
+
+- the **overlap** half (`--hours 24`, default 24) compares this episode's script against the
+  channel's recent uploads for near-identical wording;
+- the **subject** half (`SUBJECT_COUNT = 30`) compares this episode's titles, descriptions and
+  lines against the channel's **newest 30 published videos**, with no time bound at all. It
+  fails when two distinctive words are shared and both sit in the titles, or when the titles
+  are mostly the same words.
+
+So a subject refusal is not a timer. Nothing opens it except a person deciding, through the
+`subject_waiver` field on the queue topic, or a different topic.
+
+Evidence: on 2026-12-17 at 18:30 the gate still refused ez-069 against `JtXtXC2EDPY` and
+`KdArimxo8lA`, two 24-inch monitor comparisons **published 2026-12-14T13:11Z** - three days
+old and still inside the 30-video history.
+
+The owner's ruling the same evening: ez-069 stays unbuilt. Not because of the gate, but
+because a second two-different-models-at-two-prices monitor comparison three days after the
+first is the same thing to a viewer whatever the size and the price, and the shape that works
+on this channel is one item on two listings. A waiver is for a genuinely different subject,
+not for getting past a topic nobody wants.
+
+Rule from here: when `check_distinct` refuses a subject, either write the reason it is a
+different subject on the topic as `subject_waiver` and say so in the report, or drop the
+topic. Never queue it "until the window clears".

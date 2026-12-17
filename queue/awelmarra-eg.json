@@ -5423,17 +5423,116 @@
    "id": "aw-093",
    "day": null,
    "channel": "awelmarra-eg",
-   "title": "فيه عيون كبريتية في حلوان؟",
-   "hook": "المية بتعدي على صخور فيها كبريتات.",
-   "script": null,
+   "title": "فيه عيون كبريتية تحت حلوان؟",
+   "hook": "العيون الكبريتية في حلوان مستغلة من قبل 1849، ولما بنوا حمام سنة 1868 لقوا حوض أقدم تحت الأرض.",
+   "script": {
+    "label": "حقائق — مش رأي",
+    "footnote": "المصدر: Wikipedia, Helwan — read 2026-12-17",
+    "title": "حوض تحت الأرض",
+    "payoff_clip": "01",
+    "payoff_fact": "basin",
+    "short_title": "حوض تحت الأرض في حلوان",
+    "facts": {
+     "basin": 8,
+     "year1": 1849,
+     "year2": 1868
+    },
+    "clips": [
+     {
+      "line": "تحت شوارع حلوان عيون كبريتية.",
+      "headline": "عيون تحت المدينة",
+      "bullets": [
+       "ميه كبريتية",
+       "سخنة"
+      ]
+     },
+     {
+      "line": "ولما حفروا أساس حمام لقوا حوض قطره {fact.basin} متر.",
+      "headline": "حوض تحت الأرض",
+      "bullets": [
+       "8 متر قطر",
+       "تحت حمام"
+      ]
+     },
+     {
+      "line": "ده كان سنة {fact.year2} وهما بيبنوا حمام جديد، والحوض كان طوب أحمر مبطن بحجر جيري.",
+      "headline": "سنة 1868",
+      "bullets": [
+       "طوب أحمر",
+       "مبطن بحجر جيري"
+      ]
+     },
+     {
+      "line": "وقبل كده، في {fact.year1}، دكتور في مدرسة الطب كتب عن فوائد المية، والحكومة بعتت عساكر تستغلها.",
+      "headline": "سنة 1849",
+      "bullets": [
+       "مدرسة الطب",
+       "عساكر تستغلها"
+      ]
+     },
+     {
+      "line": "يعني العيون كانت مستغلة قبل الحمام اللي كانوا بيبنوه بزمن.",
+      "headline": "أقدم من الحمام",
+      "bullets": [
+       "العيون مستغلة",
+       "قبل البناء"
+      ]
+     },
+     {
+      "line": "والعيون لسه في حلوان لحد النهاردة.",
+      "headline": "لسه موجودة",
+      "bullets": [
+       "في حلوان",
+       "لحد النهاردة"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "05"
+    ],
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Helwan",
+     "read_at": "2026-12-17"
+    },
+    "sources": {
+     "basin": {
+      "url": "https://en.wikipedia.org/wiki/Helwan",
+      "read_at": "2026-12-17",
+      "quote": "While laying the foundation, workers found a circular basin about eight meters in diameter built of 25-centimeter red brick lined with limestone along with broken columns, bases, and capitals."
+     },
+     "year2": {
+      "url": "https://en.wikipedia.org/wiki/Helwan",
+      "read_at": "2026-12-17",
+      "quote": "In 1868, Ismail, the Khedive of Egypt, sent a scientific committee to study the springs and ordered the Public Works Department to build a bathhouse."
+     },
+     "year1": {
+      "url": "https://en.wikipedia.org/wiki/Helwan",
+      "read_at": "2026-12-17",
+      "quote": "In 1849, a professor at the Cairo School of Medicine promoted the health benefits of sulfur springs, and the government of Khedive Abbas I sent soldiers to exploit the sulfur springs at Helwan."
+     },
+     "card_source": {
+      "url": "https://en.wikipedia.org/wiki/Helwan",
+      "read_at": "2026-12-17",
+      "quote": "The area has hot sulphur springs, an astronomical observatory, Helwan University and a burial chamber (discovered in 1946)."
+     }
+    },
+    "description": "حلوان فيها عيون مية كبريتية سخنة، ولما حفروا أساس حمام سنة 1868 لقوا تحت الأرض حوض دائري قطره حوالي 8 متر، مبني بطوب أحمر ومبطن بحجر جيري. وقبل كده، في 1849، دكتور في مدرسة الطب بالقاهرة كتب عن فوائد المية، والحكومة بعتت عساكر تستغلها. المصدر: Wikipedia, Helwan — read 2026-12-17.\n\nلينك أمازون:\nhttps://www.amazon.eg/?tag=1234560c6b-21\n\nاللينكات دي تسويق بالعمولة: لو اشتريت منها، القناة بتاخد عمولة، والسعر اللي بتدفعه مش بيتغير بسببها.",
+    "tags": [
+     "مصر",
+     "حلوان",
+     "عيون كبريتية"
+    ]
+   },
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "source_hint": "https://en.wikipedia.org/wiki/Helwan",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "note": "كتبه الويك 2026-12-17 18:32. المصدر صفحة ويكيبيديا Helwan مقروءة 18:30. الأرقام: حوض قطره 8 متر (1868)، و1849 دكتور مدرسة الطب. المراجعين: ChatGPT أكد إن الأرقام متسقة وطلب حاجتين: (1) مانقولش إن الدكتور أثبت العلاج - قلنا 'كتب عن فوائد المية'، (2) أصل اسم حلوان من 'عين السمك' مش مؤكد، فشيلت سطر الاشتقاق من الحلقة خالص. Gemini أكد إن 1849 و1868 و8 متر متسقة، ونبه على وصف تبطين الحوض؛ الاقتباس من الصفحة نفسه بيقول 'lined with limestone' فالسطر مطابق للمصدر. Meta مش مسؤول في الجولة دي. grok: missing.",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
+    "chatgpt": "numbers consistent; drop the etymology as fact (cut), and do not claim the doctor proved a cure (wording softened to 'wrote about the benefits')",
+    "gemini": "1849 / 1868 / 8 m consistent; check the lining wording - the page's own sentence says 'lined with limestone', which is what the line says",
     "meta": null,
     "grok": "missing"
    }

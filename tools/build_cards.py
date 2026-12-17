@@ -40,7 +40,25 @@ def main() -> None:
     lines_cards = json.loads((ep / "lines_cards.json").read_text(encoding="utf-8"))
     narration = json.loads((ep / "narration.json").read_text(encoding="utf-8"))
     chart_by_id = {c["id"]: c for c in charts["cards"]}
+    # The footer and every description say WHEN the price was read, to the minute,
+    # not just which day: a listing can move inside the hour, and a viewer
+    # comparing the video to a page that has since changed needs to see that the
+    # video is older rather than wrong (Marwan, 2026-12-17).
     footer = listings["footer"]
+    _read_at = str(listings.get("read_at") or "")
+    if _read_at and "الساعة" not in footer:
+        _date, _time = (_read_at.split("T") + [""])[:2]
+        _hm = _time[:5]
+        _y, _m, _d = _date.split("-")
+        _MONTHS = {"01": "يناير", "02": "فبراير", "03": "مارس", "04": "أبريل", "05": "مايو",
+                   "06": "يونيو", "07": "يوليو", "08": "أغسطس", "09": "سبتمبر", "10": "أكتوبر",
+                   "11": "نوفمبر", "12": "ديسمبر"}
+        if _hm:
+            footer = "الأسعار يوم %d %s %s الساعة %s القاهرة — لحظة قراءة، وبتتغير" % (
+                int(_d), _MONTHS.get(_m, _m), _y, _hm)
+    listings["footer"] = footer
+    (ep / "listings.json").write_text(json.dumps(listings, ensure_ascii=False, indent=1) + "\n",
+                                      encoding="utf-8")
 
     made = 0
     for card in listings["cards"]:

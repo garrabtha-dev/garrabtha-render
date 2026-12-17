@@ -1209,22 +1209,18 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": {
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/oraimo-smart-watch-5-lite-osw-804-2.01-tft-display-ip68-black-135164426.html|https://www.jumia.com.eg/aukey-sw-2s-smart-watch-2-s-1.83-inch-tft-screen-pink-135160085.html",
+   "note": "Oraimo Watch 5 Lite OSW-804، شاشة 2.01 بوصة، IP68: EGP 1,270.00 وكان 1,350.00، '1 units left'. Aukey SW-2S، شاشة 1.83 بوصة TFT (لون بمبي): EGP 1,615.00 وكان 1,700.00، '5 units left'. مقروءين لايف 2026-12-17 03:27-03:28 القاهرة. الفرق 345. ChatGPT وGemini قالوا المقارنة مفيدة، وChatGPT نبه إن سعر الأورايمو ظهر بعروض أقل على جوميا فالسعر يتقرأ تاني وقت البناء.",
+   "vote": {
     "chatgpt": "pair 2 useful, both 27\" QHD gaming, must state the spec difference; pairs 1 and 3 consistent numbers but different product class",
     "gemini": "same: pair 2 useful, pair 1 different class (QHD gaming vs FHD office), pair 3 class mismatch, pair 4 useful in the budget band",
     "meta": "reserved on pair 2: said S27CG552EM is the same model as pair 1's G55C, and that the AOC 11,220 was not visible to it (my page read says 11,220)",
     "grok": "missing"
    },
-   "check_urls": "https://www.jumia.com.eg/oraimo-smart-watch-5-lite-osw-804-2.01-tft-display-ip68-black-135164426.html|https://www.jumia.com.eg/aukey-sw-2s-smart-watch-2-s-1.83-inch-tft-screen-pink-135160085.html",
-   "note": "Oraimo Watch 5 Lite OSW-804، شاشة 2.01 بوصة، IP68: EGP 1,270.00 وكان 1,350.00، '1 units left'. Aukey SW-2S، شاشة 1.83 بوصة TFT (لون بمبي): EGP 1,615.00 وكان 1,700.00، '5 units left'. مقروءين لايف 2026-12-17 03:27-03:28 القاهرة. الفرق 345. ChatGPT وGemini قالوا المقارنة مفيدة، وChatGPT نبه إن سعر الأورايمو ظهر بعروض أقل على جوميا فالسعر يتقرأ تاني وقت البناء.",
-   "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
-    "grok": "missing"
-   },
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-17 03:27-03:28 القاهرة",
-   "condition_met": "both pages in stock, prices read live"
+   "condition_met": "both pages in stock, prices read live",
+   "voted_at": "2026-12-17T01:32:00Z"
   },
   {
    "id": "ez-048",
@@ -1368,22 +1364,18 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": {
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/apple-watch-se-2nd-gen-gps-44mm-smartwatch-with-midnight-aluminum-case-with-ink-sport-loop-one-size.-fitness-and-sleep-trackers-crash-detection-heart-rate-monitor-carbon-neutral-135255769.html|https://www.jumia.com.eg/huawei-watch-gt-7-pro-46mm-smart-watch-battery-up-to-21-daysblack-titanium-alloy-case-and-nano-tech-ceramic-bezel-ecg-heart-rate-monitoring-golf-skiing-cycling-135354216.html",
+   "note": "Apple Watch SE الجيل التاني 44 مم GPS: EGP 15,900.00 وكان 16,299.00، '1 units left'. Huawei Watch GT 7 Pro 46 مم: EGP 19,000.00 وكان 22,222.00، '1 units left'. مقروءين لايف 2026-12-17 03:27-03:28 القاهرة. الفرق 3,100. ChatGPT وGemini قالوا الأرقام متسقة بس الفئتين مختلفتين (SE اقتصادية وآيفون بس، GT 7 Pro رائدة) فلازم الاختلاف ده يتقال.",
+   "vote": {
     "chatgpt": "pair 2 useful, both 27\" QHD gaming, must state the spec difference; pairs 1 and 3 consistent numbers but different product class",
     "gemini": "same: pair 2 useful, pair 1 different class (QHD gaming vs FHD office), pair 3 class mismatch, pair 4 useful in the budget band",
     "meta": "reserved on pair 2: said S27CG552EM is the same model as pair 1's G55C, and that the AOC 11,220 was not visible to it (my page read says 11,220)",
     "grok": "missing"
    },
-   "check_urls": "https://www.jumia.com.eg/apple-watch-se-2nd-gen-gps-44mm-smartwatch-with-midnight-aluminum-case-with-ink-sport-loop-one-size.-fitness-and-sleep-trackers-crash-detection-heart-rate-monitor-carbon-neutral-135255769.html|https://www.jumia.com.eg/huawei-watch-gt-7-pro-46mm-smart-watch-battery-up-to-21-daysblack-titanium-alloy-case-and-nano-tech-ceramic-bezel-ecg-heart-rate-monitoring-golf-skiing-cycling-135354216.html",
-   "note": "Apple Watch SE الجيل التاني 44 مم GPS: EGP 15,900.00 وكان 16,299.00، '1 units left'. Huawei Watch GT 7 Pro 46 مم: EGP 19,000.00 وكان 22,222.00، '1 units left'. مقروءين لايف 2026-12-17 03:27-03:28 القاهرة. الفرق 3,100. ChatGPT وGemini قالوا الأرقام متسقة بس الفئتين مختلفتين (SE اقتصادية وآيفون بس، GT 7 Pro رائدة) فلازم الاختلاف ده يتقال.",
-   "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
-    "grok": "missing"
-   },
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-17 03:27-03:28 القاهرة",
-   "condition_met": "both pages in stock, prices read live"
+   "condition_met": "both pages in stock, prices read live",
+   "voted_at": "2026-12-17T01:32:00Z"
   },
   {
    "id": "ez-056",
@@ -1690,22 +1682,18 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": {
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/samsung-monitor-odyssey-g5-g55c-s27cg552em-27-inch-165hz-1ms-qhd-va-curved-gaming-monitor-134236476.html|https://www.jumia.com.eg/aoc-gaming-monitor-q27g42ze-27-inch-qhd-fast-ips-featuring-240hz-refresh-rate-260hz-oc-0.3-ms-mprt-and-g-sync-135393652.html",
+   "note": "Samsung Odyssey G5 G55C S27CG552EM، 27 بوصة QHD VA منحني 165 هرتز: EGP 9,099.00 وكان 30,000.00، '3 units left'. AOC Q27G42ZE، 27 بوصة QHD Fast IPS 240 هرتز: EGP 11,220.00 وكان 13,999.00، '4 units left'. الاتنين مقروءين لايف 2026-12-17 03:27-03:28 القاهرة. الفرق 2,121. ChatGPT وGemini قالوا المقارنة دي المفيدة لأن الاتنين نفس الفئة، وبس لازم الفرق في البانل والتردد يتقال في السكريبت.",
+   "vote": {
     "chatgpt": "pair 2 useful, both 27\" QHD gaming, must state the spec difference; pairs 1 and 3 consistent numbers but different product class",
     "gemini": "same: pair 2 useful, pair 1 different class (QHD gaming vs FHD office), pair 3 class mismatch, pair 4 useful in the budget band",
     "meta": "reserved on pair 2: said S27CG552EM is the same model as pair 1's G55C, and that the AOC 11,220 was not visible to it (my page read says 11,220)",
     "grok": "missing"
    },
-   "check_urls": "https://www.jumia.com.eg/samsung-monitor-odyssey-g5-g55c-s27cg552em-27-inch-165hz-1ms-qhd-va-curved-gaming-monitor-134236476.html|https://www.jumia.com.eg/aoc-gaming-monitor-q27g42ze-27-inch-qhd-fast-ips-featuring-240hz-refresh-rate-260hz-oc-0.3-ms-mprt-and-g-sync-135393652.html",
-   "note": "Samsung Odyssey G5 G55C S27CG552EM، 27 بوصة QHD VA منحني 165 هرتز: EGP 9,099.00 وكان 30,000.00، '3 units left'. AOC Q27G42ZE، 27 بوصة QHD Fast IPS 240 هرتز: EGP 11,220.00 وكان 13,999.00، '4 units left'. الاتنين مقروءين لايف 2026-12-17 03:27-03:28 القاهرة. الفرق 2,121. ChatGPT وGemini قالوا المقارنة دي المفيدة لأن الاتنين نفس الفئة، وبس لازم الفرق في البانل والتردد يتقال في السكريبت.",
-   "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
-    "grok": "missing"
-   },
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-17 03:27-03:28 القاهرة",
-   "condition_met": "both pages in stock, prices read live"
+   "condition_met": "both pages in stock, prices read live",
+   "voted_at": "2026-12-17T01:32:00Z"
   },
   {
    "id": "ez-070",

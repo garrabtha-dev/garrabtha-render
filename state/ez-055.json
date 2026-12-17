@@ -1,9 +1,16 @@
 {
-  "episode": "ez-055",
-  "slot": "2026-12-17T09:25:00Z",
-  "ids": {
-    "16x9": "zBxsAH6fZB4",
-    "short": "gMrPpnqgcTM"
-  },
-  "published_at": null
+ "episode": "ez-055",
+ "slot": "2026-12-17T09:25:00Z",
+ "ids": {
+  "16x9": "zBxsAH6fZB4",
+  "short": "gMrPpnqgcTM"
+ },
+ "published_at": null,
+ "upload": {
+  "at": "2026-12-17T09:07Z",
+  "privacyStatus": "private",
+  "publishAt": "2026-12-17T09:25:00Z",
+  "run": "50016523141"
+ },
+ "comment_pending": true
 }

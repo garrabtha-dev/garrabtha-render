@@ -1364,7 +1364,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/apple-watch-se-2nd-gen-gps-44mm-smartwatch-with-midnight-aluminum-case-with-ink-sport-loop-one-size.-fitness-and-sleep-trackers-crash-detection-heart-rate-monitor-carbon-neutral-135255769.html|https://www.jumia.com.eg/huawei-watch-gt-7-pro-46mm-smart-watch-battery-up-to-21-daysblack-titanium-alloy-case-and-nano-tech-ceramic-bezel-ecg-heart-rate-monitoring-golf-skiing-cycling-135354216.html",
    "note": "Apple Watch SE الجيل التاني 44 مم GPS: EGP 15,900.00 وكان 16,299.00، '1 units left'. Huawei Watch GT 7 Pro 46 مم: EGP 19,000.00 وكان 22,222.00، '1 units left'. مقروءين لايف 2026-12-17 03:27-03:28 القاهرة. الفرق 3,100. ChatGPT وGemini قالوا الأرقام متسقة بس الفئتين مختلفتين (SE اقتصادية وآيفون بس، GT 7 Pro رائدة) فلازم الاختلاف ده يتقال.",
    "vote": {
@@ -1375,7 +1375,13 @@
    },
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-17 03:27-03:28 القاهرة",
    "condition_met": "both pages in stock, prices read live",
-   "voted_at": "2026-12-17T01:32:00Z"
+   "voted_at": "2026-12-17T01:32:00Z",
+   "published_at": "2026-12-17T09:25:00Z",
+   "video_id": "zBxsAH6fZB4",
+   "ids": {
+    "16x9": "zBxsAH6fZB4",
+    "short": "gMrPpnqgcTM"
+   }
   },
   {
    "id": "ez-056",

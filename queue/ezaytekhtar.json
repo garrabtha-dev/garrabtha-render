@@ -3208,6 +3208,121 @@
     "grok": "missing"
    },
    "published_at": "2026-12-17T19:55:00Z"
+  },
+  {
+   "id": "ez-144",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "نفس القلاية على خمس إعلانات: من 5,403 لـ6,499",
+   "hook": "نفس موديل بلاك أند ديكر SAF80W-B5، خمس إعلانات على جوميا، والفرق 1,096 جنيه.",
+   "script": {
+    "label": "مراجعة أسعار - مش تجربة عملية",
+    "footnote": "الأسعار من صفحات الإعلانات نفسها — read 2026-12-17 23:03",
+    "title": "خمس إعلانات",
+    "payoff_clip": "01",
+    "payoff_fact": "low",
+    "short_title": "نفس القلاية من 5,403 لـ6,499",
+    "facts": {
+     "low": 5403,
+     "high": 6499,
+     "spread": 1096,
+     "listings": 5
+    },
+    "clips": [
+     {
+      "line": "نفس القلاية، خمس إعلانات.",
+      "headline": "خمس إعلانات",
+      "bullets": [
+       "نفس الموديل",
+       "على جوميا"
+      ]
+     },
+     {
+      "line": "أرخص إعلان {fact.low} جنيه، وأغلى إعلان {fact.high} جنيه.",
+      "headline": "الأرخص والأغلى",
+      "bullets": [
+       "5,403 جنيه",
+       "6,499 جنيه"
+      ]
+     },
+     {
+      "line": "الفرق {fact.spread} جنيه على نفس الموديل.",
+      "headline": "الفرق",
+      "bullets": [
+       "1,096 جنيه",
+       "نفس الموديل"
+      ]
+     },
+     {
+      "line": "ونفس الموديل بالحرف، نفس السعة ونفس القدرة.",
+      "headline": "نفس الحاجة",
+      "bullets": [
+       "8 لتر",
+       "1700 وات"
+      ]
+     },
+     {
+      "line": "الأسعار دي من صفحات الإعلانات نفسها، مش من كروت البحث.",
+      "headline": "من الصفحات",
+      "bullets": [
+       "مش كروت البحث",
+       "وقت القراءة"
+      ]
+     },
+     {
+      "line": "وقبل ما تشتري راجع الصفحة، الأسعار بتتغير.",
+      "headline": "راجع الصفحة",
+      "bullets": [
+       "الأسعار بتتغير"
+      ]
+     }
+    ],
+    "short_clips": [
+     "00",
+     "01",
+     "02"
+    ],
+    "sources": {
+     "low": {
+      "url": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html",
+      "read_at": "2026-12-17",
+      "quote": "Price: 5403 EGP. | Availability: In stock."
+     },
+     "high": {
+      "url": "https://www.jumia.com.eg/blackdecker-digital-air-fryer-8l-1700w-hot-air-fryer-transparent-drawer-healthy-low-fat-cooking-black-model-saf80w-b5-134149772.html",
+      "read_at": "2026-12-17",
+      "quote": "EGP 6,499.00 | EGP 7,499.00 | 9 units left"
+     },
+     "spread": {
+      "url": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html",
+      "read_at": "2026-12-17",
+      "quote": "Price: 5403 EGP."
+     },
+     "listings": {
+      "url": "https://www.jumia.com.eg/black-and-decker-air-fryer-8l-1700w-saf80w-b5-black-133657541.html",
+      "read_at": "2026-12-17",
+      "quote": "Price: 5599 EGP. | Availability: In stock."
+     }
+    },
+    "description": "نفس موديل بلاك أند ديكر SAF80W-B5 (8 لتر، 1700 وات) على خمس إعلانات على جوميا: 5,403 / 5,599 / 5,999 / 6,149 / 6,499 جنيه. الفرق 1,096 جنيه على نفس الحاجة. الأرقام دي من صفحة كل إعلان نفسه، مش من كارت البحث. وقت القراءة: 17 ديسمبر 2026 الساعة 23:03 القاهرة.\n\nلينك أمازون:\nhttps://www.amazon.eg/?tag=1234560c6b-21\n\nاللينكات دي تسويق بالعمولة: لو اشتريت منها، القناة بتاخد عمولة، والسعر اللي بتدفعه مش بيتغير بسببها.",
+    "tags": [
+     "مصر",
+     "أسعار",
+     "قلاية هوائية",
+     "جوميا"
+    ]
+   },
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "check_urls": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html|https://www.jumia.com.eg/black-and-decker-air-fryer-8l-1700w-saf80w-b5-black-133657541.html|https://www.jumia.com.eg/blackbecker-8l-air-fryer-1700w-power-saf80w-b5-black-133495953.html|https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-spacious-basket-digital-touch-control-7-preset-functions-rapid-air-convection-perfect-for-large-meals-smokeless-cooking-saf80w-b5-133574802.html|https://www.jumia.com.eg/blackdecker-digital-air-fryer-8l-1700w-hot-air-fryer-transparent-drawer-healthy-low-fat-cooking-black-model-saf80w-b5-134149772.html",
+   "note": "أول توبيك بالشكل الجديد اللي المالك طلبه: المدى مش الزوج. نفس الموديل SAF80W-B5 على 5 إعلانات. كل رقم مقروء من صفحة الإعلان نفسه الساعة 23:03Z: 5,403 (In stock) / 5,599 (In stock) / 5,999 وكان 8,999 (Few units left) / 6,149 (In stock) / 6,499 وكان 7,499 (9 units left). الفرق 1,096 جنيه (20.3%). ملاحظة مهمة: كارت البحث كان بيقول 5,099 لنفس الإعلان اللي صفحته 5,999 — فالكروت مش مصدر. والفيديو بيقوم على سعر البيع مش على المشطوب، زي قاعدة 2026-12-17. المراجعين: مش مسؤولين في الجولة دي - الادعاء كله عدد وأقل وأعلى وفرق، وكلهم مقروءين من الصفحات؛ الحساب 6,499-5,403=1,096. grok: missing.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
   }
  ],
  "vote_batches": [

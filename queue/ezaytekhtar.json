@@ -1109,20 +1109,23 @@
    "id": "ez-042",
    "day": null,
    "channel": "ezaytekhtar",
-   "title": "T1000 Smart Watch Wireless Bluetooth F ولا Watch T900 Ultra 3-Black: فرق 360 جنيه",
-   "hook": "T1000 Smart Watch Wireless Blu بـ339 وWatch T900 Ultra 3-Black بـ700، والفرق 360 جنيه.",
+   "title": "ساعة ذكية: T1000 بـ339.92 ولا T900 Ultra 3 بـ700؟",
+   "hook": "الفرق 360.08 جنيه، والاتنين ساعات اقتصادية.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/generic-t1000-smart-watch-wireless-bluetooth-fitness-tracker-134507519.html|https://www.jumia.com.eg/generic-watch-t900-ultra-3-black-133954245.html",
-   "note": "harvested e_smart watches 2026-12-13 from a live category page: T1000 Smart Watch Wireless Bluetooth Fit 339 EGP, Watch T900 Ultra 3-Black\nEGP 700.00\nLow  700 EGP. Stock and price must be re-read at build.",
+   "note": "T1000 Smart Watch: EGP 339.92 وكان 1,178.80 (خصم 71%)، 'Few units left'. Watch T900 Ultra 3-Black: EGP 700.00، '1 units left'. مقروءين لايف 2026-12-17 17:01 القاهرة. الفرق 360.08. الملاحظة اللي لازم تتقال في الفيديو: الاتنين موديلين مختلفين، فالمقارنة سعرية مش مقارنة مواصفات (ChatGPT وMeta قالوا نفس الحاجة).",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": "pair 1 numbers consistent, but a price-only comparison between two different models and only useful if the video says so; pair 2 answer was cut short by my paste",
+    "gemini": "said the request is beyond its abilities - no verdict given",
+    "meta": "both consistent (360.08 and 400); a price-only comparison between different models is not useful without the page links; the 61 vs 54 key difference needs the rest of the specs",
     "grok": "missing"
-   }
+   },
+   "voted_at": "2026-12-17T15:05:00Z",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-17 17:01 القاهرة",
+   "condition_met": "both pages in stock, prices read live"
   },
   {
    "id": "ez-043",
@@ -1743,20 +1746,23 @@
    "id": "ez-072",
    "day": null,
    "channel": "ezaytekhtar",
-   "title": "YM-6100 Electronic Keyboard 61 Keys Po ولا Angelet XTS-5469 54-Key Electronic Key: فرق 400 جنيه",
-   "hook": "YM-6100 Electronic Keyboard 61 بـ3249 وAngelet XTS-5469 54-Key Electr بـ3649، والفرق 400 جنيه.",
+   "title": "كيبورد بيانو: YM-6100 بـ3,249 ولا Angelet XTS-5469 بـ3,649؟",
+   "hook": "الفرق 400 جنيه، وواحد 61 مفتاح والتاني 54.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/generic-ym-6100-electronic-keyboard-61-keys-portable-piano-organ-with-headphone-output-mic-input-note-stand-adapter-for-beginners-students-5-octaves-134962749.html|https://www.jumia.com.eg/angelet-xts-5469-54-key-electronic-keyboard-portable-piano-organ-100-tones-100-rhythms-educational-musical-keyboard-for-practice-students-beginners-4.5-octaves-135341994.html",
-   "note": "harvested e_keyboards 2026-12-13 from a live category page: YM-6100 Electronic Keyboard 61 Keys Port 3249 EGP, Angelet XTS-5469 54-Key Electronic Keybo 3649 EGP. Stock and price must be re-read at build.",
+   "note": "YM-6100 Electronic Keyboard 61 keys: EGP 3,249.00، '4 units left'. Angelet XTS-5469 54-key: EGP 3,649.00، '2 units left'. مقروءين لايف 2026-12-17 17:01 القاهرة. الفرق 400. Meta نبه إن فرق عدد المفاتيح 61 مقابل 54 لازم يتقال، فالفرق ده هيتقال في السكريبت.",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": "pair 1 numbers consistent, but a price-only comparison between two different models and only useful if the video says so; pair 2 answer was cut short by my paste",
+    "gemini": "said the request is beyond its abilities - no verdict given",
+    "meta": "both consistent (360.08 and 400); a price-only comparison between different models is not useful without the page links; the 61 vs 54 key difference needs the rest of the specs",
     "grok": "missing"
-   }
+   },
+   "voted_at": "2026-12-17T15:05:00Z",
+   "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-17 17:01 القاهرة",
+   "condition_met": "both pages in stock, prices read live"
   },
   {
    "id": "ez-073",

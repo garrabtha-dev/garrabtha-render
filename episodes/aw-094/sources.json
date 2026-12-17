@@ -1,22 +1,17 @@
 {
  "card_source": {
   "url": "https://en.wikipedia.org/wiki/Fog",
-  "read_at": "2026-12-15",
-  "quote": "Radiation fog is formed by the cooling of Earth's surface and lower atmosphere after sunset, in clear and calm conditions."
+  "read_at": "2026-12-17",
+  "quote": "By definition, fog reduces visibility to less than 1 km"
  },
- "cooling": {
+ "spread": {
   "url": "https://en.wikipedia.org/wiki/Fog",
-  "read_at": "2026-12-15",
-  "quote": "[2] Fog can be considered a type of low-lying cloud usually resembling stratus and is heavily influenced by nearby bodies of water, topography, and wind conditions."
+  "read_at": "2026-12-17",
+  "quote": "Fog forms when the difference between air temperature and dew point is less than 2.5"
  },
- "calm": {
+ "vis": {
   "url": "https://en.wikipedia.org/wiki/Fog",
-  "read_at": "2026-12-15",
-  "quote": "[2] Fog can be considered a type of low-lying cloud usually resembling stratus and is heavily influenced by nearby bodies of water, topography, and wind conditions."
- },
- "soil": {
-  "url": "https://en.wikipedia.org/wiki/Fog",
-  "read_at": "2026-12-15",
-  "quote": "[2] Fog can be considered a type of low-lying cloud usually resembling stratus and is heavily influenced by nearby bodies of water, topography, and wind conditions."
+  "read_at": "2026-12-17",
+  "quote": "fog reduces visibility to less than 1 km"
  }
 }

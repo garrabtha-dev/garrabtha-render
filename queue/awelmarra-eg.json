@@ -5441,89 +5441,95 @@
    "id": "aw-094",
    "day": null,
    "channel": "awelmarra-eg",
-   "title": "إيه اللي بيعمل الضباب على الدلتا في الشتا؟",
+   "title": "الضباب على الدلتا في الشتا بيحصل ليه؟",
    "hook": "تبريد ليلي عالي ورطوبة عالية قريبة من الأرض.",
    "script": {
-    "facts": {},
+    "label": "حقائق — مش رأي",
+    "footnote": "المصدر: Wikipedia, Fog — read 2026-12-17",
+    "payoff_clip": "00",
+    "payoff_fact": null,
+    "short_title": "الأرض بتبرد بالليل",
     "clips": [
      {
-      "line": "ضباب الدلتا في الشتا بيتكوّن بالليل، مش بيفضل طول اليوم.",
-      "headline": "بيبدأ بعد الغروب",
-      "bullets": [
-       "بالليل",
-       "مش طول اليوم"
-      ]
-     },
-     {
-      "line": "الأرض بتبرد بعد الغروب، والهوا اللي فوقها بيبرد معاها.",
+      "line": "الضباب على الدلتا في الشتا سببه إن الأرض بتبرد بالليل.",
       "headline": "الأرض بتبرد",
       "bullets": [
-       "الأرض بتبرد",
-       "والهوا معاها"
+       "بالليل",
+       "والهوا يقرب من الندى"
       ]
      },
      {
-      "line": "لازم السما تبقى صافية والهوا ساكن عشان الضباب يتكوّن.",
-      "headline": "سما صافية وهوا ساكن",
+      "line": "الهوا اللي فوق الأرض الباردة بيقرب من درجة الندى.",
+      "headline": "قرب درجة الندى",
       "bullets": [
-       "سما صافية",
-       "هوا ساكن"
+       "تبريد ليلي",
+       "ورطوبة عالية"
       ]
      },
      {
-      "line": "والتربة بتساعد كمان: لأنها مش بتنقل الحرارة بسرعة، الضباب بيفضل مكانه.",
-      "headline": "التربة بتحبس الضباب",
+      "line": "وبيتحول لضباب لما الفرق بين الحرارة والندى يبقى أقل من {fact.spread} درجة.",
+      "headline": "الفرق أقل من 2.5",
       "bullets": [
-       "تربة بطيئة في الحرارة",
-       "والضباب بيفضل"
+       "بين الحرارة",
+       "والندى"
+      ]
+     },
+     {
+      "line": "وتعريف الضباب إنه بيقلل الرؤية لأقل من {fact.vis} كيلومتر.",
+      "headline": "أقل من كيلومتر",
+      "bullets": [
+       "الرؤية تنقص",
+       "لأقل من 1 كيلومتر"
+      ]
+     },
+     {
+      "line": "وعشان كده بيحصل في الشتا، لما الليل يطول والأرض تبرد أكتر.",
+      "headline": "بيحصل في الشتا",
+      "bullets": [
+       "الليل طويل",
+       "والأرض تبرد"
+      ]
+     },
+     {
+      "line": "المصدر صفحة الضباب على ويكيبيديا.",
+      "headline": "المصدر",
+      "bullets": [
+       "صفحة الضباب",
+       "ويكيبيديا"
       ]
      }
     ],
     "short_clips": [
      "00",
-     "01",
-     "02"
+     "02",
+     "03"
     ],
-    "source": {
-     "url": "https://en.wikipedia.org/wiki/Fog",
-     "read_at": "2026-12-15"
+    "facts": {
+     "spread": 2.5,
+     "vis": 1
     },
-    "sources": {
-     "card_source": {
+    "fact_sources": {
+     "spread": {
       "url": "https://en.wikipedia.org/wiki/Fog",
-      "read_at": "2026-12-15",
-      "quote": "Radiation fog is formed by the cooling of Earth's surface and lower atmosphere after sunset, in clear and calm conditions."
+      "read_at": "2026-12-17",
+      "quote": "Fog forms when the difference between air temperature and dew point is less than 2.5"
      },
-     "cooling": {
+     "vis": {
       "url": "https://en.wikipedia.org/wiki/Fog",
-      "read_at": "2026-12-15",
-      "quote": "[2] Fog can be considered a type of low-lying cloud usually resembling stratus and is heavily influenced by nearby bodies of water, topography, and wind conditions."
-     },
-     "calm": {
-      "url": "https://en.wikipedia.org/wiki/Fog",
-      "read_at": "2026-12-15",
-      "quote": "[2] Fog can be considered a type of low-lying cloud usually resembling stratus and is heavily influenced by nearby bodies of water, topography, and wind conditions."
-     },
-     "soil": {
-      "url": "https://en.wikipedia.org/wiki/Fog",
-      "read_at": "2026-12-15",
-      "quote": "[2] Fog can be considered a type of low-lying cloud usually resembling stratus and is heavily influenced by nearby bodies of water, topography, and wind conditions."
+      "read_at": "2026-12-17",
+      "quote": "fog reduces visibility to less than 1 km"
      }
     },
-    "footnote": "المصدر: Fog — read 2026-12-15",
-    "title": "الأرض بتبرد والهوا معاها",
-    "description": "الضباب على الدلتا بيتكوّن بعد الغروب: الأرض بتبرد والهوا اللي فوقها بيبرد معاها، ولازم السما تبقى صافية والهوا ساكن. التربة كمان بتساعد لأنه مش بتنقل الحرارة بسرعة. المصدر: Wikipedia, Fog.\n\nلينك أمازون:\nhttps://www.amazon.eg/?tag=1234560c6b-21\n\nاللينكات دي تسويق بالعمولة: لو اشتريت منها، القناة بتاخد عمولة، والسعر اللي بتدفعه مش بيتغير بسببها.",
-    "tags": [
-     "مصر",
-     "الدلتا",
-     "شتا"
-    ],
-    "short_title": "الضباب على الدلتا: ليه بيقعد بالليل؟"
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/Fog",
+     "read_at": "2026-12-17",
+     "quote": "By definition, fog reduces visibility to less than 1 km"
+    }
    },
    "cards": null,
    "package": null,
    "status": "approved",
-   "source_hint": "https://en.wikipedia.org/wiki/Fog",
+   "source_hint": "Wikipedia, Fog, مقروء 2026-12-17 13:59 القاهرة",
    "note": "source read live 2026-12-15 03:07 Cairo (https://en.wikipedia.org/wiki/Fog): \"## Fog microbiome and ecology While the atmosphere has long been known to transport microorganisms, research on overland radiation fogs demonstrates that fog droplets serve as an active microhabitat.\" Still needs its script block (clips, short_clips, per-fact source quotes) before it can build.",
    "vote": {
     "chatgpt": null,

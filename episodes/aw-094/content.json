@@ -7,15 +7,21 @@
    "cards/00_{shape}.png",
    "cards/01_{shape}.png",
    "cards/02_{shape}.png",
-   "cards/03_{shape}.png"
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png"
   ],
   "voice": [
    "audio/00.m4a",
    "audio/01.m4a",
    "audio/02.m4a",
-   "audio/03.m4a"
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
   ],
   "chart_data": [
+   null,
+   null,
    null,
    null,
    null,
@@ -23,36 +29,50 @@
   ],
   "card_text": [
    {
-    "headline": "بيبدأ بعد الغروب",
-    "bullets": [
-     "بالليل",
-     "مش طول اليوم"
-    ]
-   },
-   {
     "headline": "الأرض بتبرد",
     "bullets": [
-     "الأرض بتبرد",
-     "والهوا معاها"
+     "بالليل",
+     "والهوا يقرب من الندى"
     ]
    },
    {
-    "headline": "سما صافية وهوا ساكن",
+    "headline": "قرب درجة الندى",
     "bullets": [
-     "سما صافية",
-     "هوا ساكن"
+     "تبريد ليلي",
+     "ورطوبة عالية"
     ]
    },
    {
-    "headline": "التربة بتحبس الضباب",
+    "headline": "الفرق أقل من 2.5",
     "bullets": [
-     "تربة بطيئة في الحرارة",
-     "والضباب بيفضل"
+     "بين الحرارة",
+     "والندى"
+    ]
+   },
+   {
+    "headline": "أقل من كيلومتر",
+    "bullets": [
+     "الرؤية تنقص",
+     "لأقل من 1 كيلومتر"
+    ]
+   },
+   {
+    "headline": "بيحصل في الشتا",
+    "bullets": [
+     "الليل طويل",
+     "والأرض تبرد"
+    ]
+   },
+   {
+    "headline": "المصدر",
+    "bullets": [
+     "صفحة الضباب",
+     "ويكيبيديا"
     ]
    }
   ],
   "badge": "أول مرة أعرف",
   "spec_label": "حقائق — مش رأي",
-  "spec_footnote": "المصدر: Fog — read 2026-12-15"
+  "spec_footnote": "المصدر: Wikipedia, Fog — read 2026-12-17"
  }
 }

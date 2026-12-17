@@ -372,6 +372,10 @@ jobs:
           # A percentage on a card has to name what it is a percentage of:
           # aw-091's cards said "من 6 لـ10 في المية" with no base (2026-12-17).
           python3 tools/check_card_basis.py --episode "$slug"
+          # A word on a card that appears in neither the narration nor the source
+          # quotes is a signal, not a failure: aw-094's "بتبريد" scare (2026-12-17)
+          # was a misread, and this check prints the real strays instead.
+          python3 tools/check_card_words.py --episode "$slug" || true
 
       - name: Render
         run: |

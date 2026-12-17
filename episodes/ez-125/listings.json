@@ -1,0 +1,50 @@
+{
+ "_note": "كل رقم من صفحة المنتج نفسها، مقروءة لايف 2026-12-17 01:57-01:58 القاهرة.",
+ "read_at": "2026-12-17T01:58:00+02:00",
+ "footer": "الأسعار يوم 17 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/arion.jpg",
+ "channel": "ezaytekhtar",
+ "template": "compare_two",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "arion",
+  "03": "kenwood"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديل ده."
+ },
+ "cards": [
+  {
+   "id": "arion",
+   "img": "img/arion.jpg",
+   "store": "Jumia",
+   "price": 1999,
+   "was": 3000,
+   "host": "jumia.com.eg",
+   "watt": 1000,
+   "name": "Arion AR-1000W — محضرة طعام 1000 واط، وعاء 1.2 لتر",
+   "url": "https://www.jumia.com.eg/arion-food-processor-1000w-food-processor-1.2l-bowl-6-in-1-functions-dual-speed-pulse-control-model-ar-1000w-133659326.html",
+   "note": "الصفحة كاتبة EGP 1,999.00 وكان 3,000.00، خصم 33%، In stock، Add to cart."
+  },
+  {
+   "id": "kenwood",
+   "img": "img/kenwood.jpg",
+   "store": "Jumia",
+   "price": 4499,
+   "was": 6000,
+   "host": "jumia.com.eg",
+   "watt": 650,
+   "name": "Kenwood MultiPro FDP22.130GY — محضرة طعام 650 واط، وعاء 1.3 لتر",
+   "url": "https://www.jumia.com.eg/kenwood-multipro-food-processor-650w-1.3l-model-fdp22.130gy-134033252.html",
+   "note": "الصفحة كاتبة EGP 4,499.00 وكان 6,000.00، خصم 25%، 1 units left، Add to cart، 5 من 5 من تقييم واحد."
+  }
+ ],
+ "facts": {
+  "gap": 2500
+ }
+}

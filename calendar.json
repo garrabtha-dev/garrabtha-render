@@ -2,9 +2,9 @@
  "note": "Which episode holds which minute. tools/slot.py books a slot here before an episode aims at it, so two agents on one channel cannot collide. From 2026-12-07 every channel publishes daily at its own minute (Cairo 16/18/20/22 = UTC 14/16/18/20); the channel files carry the schedule, this file carries the actual reservations.",
  "slots": [
   {
-   "channel": "awelmarra",
-   "episode": "aw-076",
-   "slot": "2026-12-16T22:40:00Z"
+   "channel": "ezaytekhtar",
+   "episode": "ez-125",
+   "slot": "2026-12-17T14:00:00Z"
   }
  ]
 }

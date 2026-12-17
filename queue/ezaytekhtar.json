@@ -2776,7 +2776,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/arion-food-processor-1000w-food-processor-1.2l-bowl-6-in-1-functions-dual-speed-pulse-control-model-ar-1000w-133659326.html|https://www.jumia.com.eg/kenwood-multipro-food-processor-650w-1.3l-model-fdp22.130gy-134033252.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 01:34-01:35 القاهرة",
    "vote": {
@@ -2787,7 +2787,13 @@
    },
    "voted_at": "2026-12-15T01:38:00Z",
    "note": "Arion AR-1000W، 1000 واط ووعاء 1.2 لتر و6 وظائف، EGP 2,749.00 وكان 3,000.00، Add to cart. صفحة البحث كانت كاتبة 1,999 والصفحة نفسها 2,749، والصفحة هي المعتمدة؛ Kenwood FDP22.130GY، 650 واط و1.3 لتر، EGP 4,499.00 وكان 6,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
-   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway."
+   "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway.",
+   "published_at": "2026-12-17T00:25:00Z",
+   "video_id": "9SB3DyMuGpk",
+   "ids": {
+    "16x9": "9SB3DyMuGpk",
+    "short": "oa8_cHF5OiI"
+   }
   },
   {
    "id": "ez-126",

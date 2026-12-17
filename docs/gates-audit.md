@@ -141,3 +141,37 @@ knob only: the gate itself still reads the newest 30.
 
 Second finding the same evening: the subject half has no time bound at all, so "wait for
 the 24h window" is never the answer to a subject refusal (see the section above).
+
+## The subject window is seven days, not the newest 30 videos (2026-12-18, owner ruling)
+
+The subject half compared against the channel's newest 30 uploads. On a channel that
+publishes ten a day that is a **three-day** window, so a category was locked for three days
+every time it was used - and with a handful of categories the channel runs out of subjects.
+
+The window is time now: **the same subject is refused for the last seven days**
+(`SUBJECT_DAYS = 7`). Same comparison, same stoplists, same "a word in both titles counts
+twice" rule; only the window changed. The history fetch pages through the playlist and
+stops when the uploads run past the window, because seven days at ten a day is about seventy
+videos and one page of fifty would silently miss the oldest.
+
+`--subject-days` replaces `--subject-count` for testing; the gate always uses seven.
+
+Evidence it still refuses what it is for, and still lets new subjects through
+(`tools/test_distinct_subject.py`, run 2026-12-18 00:35):
+
+```
+ok   ganyahziyada gz-173   got PASS   (a garment steamer - not done recently)
+ok   awelmarra-eg aw-093   got PASS   (Helwan springs - not done recently)
+ok   ezaytekhtar  ez-069   got FAIL   (monitors published 4 days before)
+ok   ezaytekhtar  ez-144   got FAIL   (air fryers published 4 days before)
+ok   ezaytekhtar  ez-137   got FAIL   (microwave)
+ok   ezaytekhtar  ez-141   got FAIL   (kettle)
+distinct subject self-test: 0 case(s) wrong
+```
+
+The wider window catches more, not less: ez-137 now fails against three published microwave
+episodes where the 30-video window only found one.
+
+Consequence for the harvest: a candidate category is only usable if nothing in that category
+was published in the last seven days. Run `check_distinct` on the topic before writing it,
+not after building it.

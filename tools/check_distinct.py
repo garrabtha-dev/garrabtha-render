@@ -224,7 +224,8 @@ def public_titles(channel, hours=24, now=None):
 # compares subjects by the words that are rare on that channel: a word that only
 # a few videos use is what names a subject (إسكندرية, رطوبة, طريق), while a word
 # half the channel uses (بحر, مصر, رمل) names nothing.
-SUBJECT_COUNT = 30
+SUBJECT_COUNT = 30      # kept for the older count-based callers; the gate uses days now
+SUBJECT_DAYS = 7        # owner ruling 2026-12-18: the same subject is refused for 7 days
 RARE_DF = 3          # a word in this many of the last 30 videos or fewer is distinctive
 FAIL_SHARED = 2      # two shared distinctive words, one of them in both titles: same subject
 TITLE_OVERLAP = 0.6  # or the titles themselves are mostly the same words
@@ -314,8 +315,14 @@ def ar_tokens(text):
     return out
 
 
-def subject_history(channel, count=SUBJECT_COUNT):
-    """[(video_id, title, text)] for the channel's newest `count` uploads, or None."""
+def subject_history(channel, days=SUBJECT_DAYS, count=50):
+    """[(video_id, title, text)] for uploads published in the last `days` days, or None.
+
+    The window is time, not a number of videos (owner ruling 2026-12-18): a channel that
+    uploads ten a day made "the newest 30" a three-day window, which locked a category for
+    three days every time it was used. Seven days is a period a viewer would also call
+    "recently", and it lets a category come back on a sane cadence.
+    """
     cid = CHANNEL_ID.get(channel)
     if not cid:
         return None
@@ -324,20 +331,57 @@ def subject_history(channel, count=SUBJECT_COUNT):
     token = _token(prefix)
     if not token:
         return None
+    cut = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=days)
     try:
-        pl = _get(API + "/playlistItems?part=contentDetails&maxResults=%d&playlistId=UU%s"
-                  % (count, cid[2:]), token)
-        ids = [i["contentDetails"]["videoId"] for i in pl.get("items", [])]
+        # Page until the uploads run past the window: ten uploads a day makes seven days
+        # seventy videos, and one page of fifty would silently miss the oldest of them.
+        ids, page, pages = [], None, 0
+        while pages < 6:
+            q = API + "/playlistItems?part=contentDetails&maxResults=50&playlistId=UU%s" % cid[2:]
+            if page:
+                q += "&pageToken=" + page
+            pl = _get(q, token)
+            batch = [i["contentDetails"]["videoId"] for i in pl.get("items", [])]
+            ids.extend(batch)
+            page = pl.get("nextPageToken")
+            pages += 1
+            if not page or len(batch) < 50:
+                break
+            # stop early when the whole page is older than the window
+            chk = _get(API + "/videos?part=snippet&id=" + ",".join(batch), token)
+            when = []
+            for v in chk.get("items", []):
+                try:
+                    when.append(datetime.datetime.fromisoformat(
+                        str((v.get("snippet") or {}).get("publishedAt") or "").replace("Z", "+00:00")))
+                except Exception:
+                    pass
+            if when and max(when) < cut:
+                break
         if not ids:
             return []
-        vids = _get(API + "/videos?part=snippet&id=" + ",".join(ids), token)
+        # videos.list takes at most 50 ids per call
+        vids = {"items": []}
+        for i in range(0, len(ids), 50):
+            part = _get(API + "/videos?part=snippet&id=" + ",".join(ids[i:i + 50]), token)
+            vids["items"].extend(part.get("items", []))
     except Exception:
         return None
-    by_id = {}
+    by_id, when = {}, {}
     for v in vids.get("items", []):
         sn = v.get("snippet") or {}
         by_id[v["id"]] = (sn.get("title") or "", sn.get("description") or "")
-    return [(vid, by_id.get(vid, ("", ""))[0], by_id.get(vid, ("", ""))[1]) for vid in ids]
+        try:
+            when[v["id"]] = datetime.datetime.fromisoformat(str(sn.get("publishedAt") or "").replace("Z", "+00:00"))
+        except Exception:
+            when[v["id"]] = None
+    out = []
+    for vid in ids:
+        t = when.get(vid)
+        if t is None or t < cut:
+            continue
+        out.append((vid, by_id.get(vid, ("", ""))[0], by_id.get(vid, ("", ""))[1]))
+    return out
 
 
 def own_video_ids(episode):
@@ -364,7 +408,7 @@ def own_video_ids(episode):
     return out
 
 
-def check_subject(channel, episode, count=SUBJECT_COUNT):
+def check_subject(channel, episode, days=SUBJECT_DAYS, count=None):
     """Compare the subject of this episode with the channel's newest uploads.
 
     Fails on strong evidence: the titles are mostly the same words, or two
@@ -373,7 +417,7 @@ def check_subject(channel, episode, count=SUBJECT_COUNT):
     person to read, because "possibly the same subject" is a decision, not a
     string comparison.
     """
-    hist = subject_history(channel, count)
+    hist = subject_history(channel, days=days)
     if hist is None:
         print("subject check: no credential for %s, subject comparison SKIPPED - "
               "read the queue against the channel by hand before publishing" % channel)
@@ -484,11 +528,11 @@ def check_subject(channel, episode, count=SUBJECT_COUNT):
             print("  %s %r shares %s" % (vid, title, " / ".join(sh)))
         if len(reviews) > 6:
             print("  ... and %d more with one shared word each" % (len(reviews) - 6))
-    print("subject check ok: %s compared with %d published video(s); %d near-miss(es) to read"
-          % (episode, len(hist), len(reviews)))
+    print("subject check ok: %s compared with %d published video(s) in the last %d day(s); %d near-miss(es) to read"
+          % (episode, len(hist), days, len(reviews)))
 
 
-def check_episode(channel, episode, hours=24, subject_count=SUBJECT_COUNT):
+def check_episode(channel, episode, hours=24, subject_days=SUBJECT_DAYS):
     pkg = ROOT / "episodes" / episode
     yt = pkg / "youtube.json"
     if not yt.exists():
@@ -509,7 +553,7 @@ def check_episode(channel, episode, hours=24, subject_count=SUBJECT_COUNT):
             fail("%s overlaps %s by %.0f%%: that is one video cut twice" % (episode, ep, ov * 100))
     print("distinct ok: %s checked against %d public episode(s) on %s in the last %dh"
           % (episode, len(recent), channel, hours))
-    check_subject(channel, episode, count=subject_count)
+    check_subject(channel, episode, days=subject_days)
 
 
 def main():
@@ -522,7 +566,7 @@ def main():
     # How many of the channel's newest uploads the subject half reads. 30 is the
     # gate; a larger number is for testing that the check still catches a repeat
     # that has scrolled out of the window (owner asked for that evidence 2026-12-17).
-    ap.add_argument("--subject-count", type=int, default=SUBJECT_COUNT)
+    ap.add_argument("--subject-days", type=int, default=SUBJECT_DAYS)
     args = ap.parse_args()
 
     if args.episode:
@@ -537,7 +581,7 @@ def main():
         if not ch:
             print("distinct ok: %s names no channel, nothing to compare" % args.episode)
             return
-        check_episode(ch, args.episode, args.hours, args.subject_count)
+        check_episode(ch, args.episode, args.hours, args.subject_days)
         return
 
     if not args.channel or not args.date:

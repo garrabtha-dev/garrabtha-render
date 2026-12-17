@@ -169,6 +169,9 @@ def parse_numbers(text):
     # The unit is never a number, but a blanket replace ate the "وات" inside
     # "واتنين" and turned 1992 into 1900 + 90 (aw-084, 2026-12-17). Only a
     # standalone unit token, or one glued to digits, is removed now.
+    # "في المية" is the word percent, not the number 100: "من 0.2 لـ0.4 في المية"
+    # was read as 0.2, 0.4 and 100 (aw-091, 2026-12-17).
+    text = re.sub(r"(?:في\s+المية|بالمية|في\s+مية)", " ", text)
     text = re.sub(r"(\d)\s*(?:واط|وات)", r"\1 ", text)
     text = re.sub(r"(?<![^\s،.؟!:؛])(?:واط|وات)(?![^\s،.؟!:؛])", " ", text)
     found = set()
@@ -196,6 +199,10 @@ def parse_numbers(text):
 
     for w in words(text):
         if w == "فاصلة":
+            # A second decimal separator means a second number: "بين صفر فاصلة
+            # اتنين وصفر فاصلة أربعة" was read as 0.6 (aw-091, 2026-12-17).
+            if "." in run:
+                flush()
             run.append(".")
             continue
         if w == "نص":

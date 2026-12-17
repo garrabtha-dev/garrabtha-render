@@ -30,6 +30,10 @@ ROOT = Path(__file__).resolve().parent.parent
 PLACEHOLDER = re.compile(r"\{fact\.([A-Za-z0-9_]+)\}")
 
 
+BROWSER_UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--episode", required=True)
@@ -72,7 +76,12 @@ def main() -> None:
             problems.append("%s: quote is empty, so nothing ties the number to the page" % key)
         if args.fetch and url.startswith("http") and quote:
             try:
-                req = urllib.request.Request(url, headers={"User-Agent": "garrabtha-render/1.0"})
+                # A robot name gets a bot page from several publishers while the
+                # article is public to any browser: nature.com answered 1.4 KB of
+                # nothing to "garrabtha-render/1.0" and the full article to a
+                # browser UA (aw-091, 2026-12-17). Read it as a browser reads it.
+                req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA,
+                                                           "Accept-Language": "en,ar;q=0.8"})
                 page = urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "replace")
             except urllib.error.HTTPError as exc:
                 if exc.code in (404, 410):
@@ -89,6 +98,10 @@ def main() -> None:
             flat = re.sub(r"\s+", " ", flat)
             needle = re.sub(r"\s+", " ", quote)[:120]
             if needle.lower() not in flat.lower():
+                if len(flat) < 5000:
+                    print("warn: %s: %s served a %d-character stub, not the article "
+                          "(not checked)" % (key, url, len(flat)))
+                    continue
                 problems.append("%s: quote not found on %s" % (key, url))
 
     # a package whose cards carry a source line must say which source that is

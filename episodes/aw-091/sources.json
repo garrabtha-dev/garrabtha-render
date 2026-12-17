@@ -1,17 +1,32 @@
 {
  "card_source": {
-  "url": "https://en.wikipedia.org/wiki/Black_sand",
-  "read_at": "2026-12-15",
-  "quote": "Larger waves can sort out sand grains leaving deposits of heavy minerals visible on the surface of erosion escarpments."
+  "url": "https://www.nature.com/articles/s41598-023-42287-8",
+  "read_at": "2026-12-17",
+  "quote": "In Egyptian black sands, monazite is a precious mineral characterized by its composition, which includes crucial constituents such as thorium, trace amounts of uranium, and rare earth elements"
  },
- "sort": {
-  "url": "https://en.wikipedia.org/wiki/Black_sand",
-  "read_at": "2026-12-15",
-  "quote": "One type of black sand is a heavy, glossy, partly magnetic mixture of usually fine sands containing minerals such as magnetite, found as part of a placer deposit."
+ "th_min": {
+  "url": "https://www.nature.com/articles/s41598-023-42287-8",
+  "read_at": "2026-12-17",
+  "quote": "The thorium ratio in the monazite resource ranges from 6 to 10%"
  },
- "surface": {
-  "url": "https://en.wikipedia.org/wiki/Black_sand",
-  "read_at": "2026-12-15",
-  "quote": "One type of black sand is a heavy, glossy, partly magnetic mixture of usually fine sands containing minerals such as magnetite, found as part of a placer deposit."
+ "th_max": {
+  "url": "https://www.nature.com/articles/s41598-023-42287-8",
+  "read_at": "2026-12-17",
+  "quote": "The thorium ratio in the monazite resource ranges from 6 to 10%"
+ },
+ "u_min": {
+  "url": "https://www.nature.com/articles/s41598-023-42287-8",
+  "read_at": "2026-12-17",
+  "quote": "0.2–0.4% uranium oxide (U3O8)"
+ },
+ "u_max": {
+  "url": "https://www.nature.com/articles/s41598-023-42287-8",
+  "read_at": "2026-12-17",
+  "quote": "0.2–0.4% uranium oxide (U3O8)"
+ },
+ "km": {
+  "url": "https://www.nature.com/articles/s41598-023-42287-8",
+  "read_at": "2026-12-17",
+  "quote": "approximately 7 km east of the Rosetta estuary"
  }
 }

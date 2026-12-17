@@ -64,6 +64,13 @@ def to_words(value):
     half = abs(n - whole - 0.5) < 1e-9
     if whole == 0 and half:
         return "نص"
+    if whole == 0 and abs(n) > 1e-9:
+        # A number below one used to come back as a bare "صفر", so 0.2 and 0.4
+        # vanished from the line and the card check could not find them (aw-091,
+        # 2026-12-17).
+        frac = ("%f" % n).split(".")[1].rstrip("0")
+        spoken = " ".join(UNITS[int(d)] if int(d) else "صفر" for d in frac)
+        return "صفر فاصلة " + spoken
     if whole == 0:
         return "صفر"
     if whole < 1000:

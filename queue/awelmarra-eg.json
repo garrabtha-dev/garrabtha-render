@@ -5203,84 +5203,113 @@
    "id": "aw-091",
    "day": null,
    "channel": "awelmarra-eg",
-   "title": "إيه اللي بيعمل الرمل الأسود على شط رشيد؟",
+   "title": "الرمل الأسود: فيه مونازايت وثوريوم",
    "hook": "الرمل الأسود فيه معدن اسمه مونازايت، وفيه ثوريوم ويورانيوم ومعادن أرضية نادرة.",
    "script": {
-    "facts": {},
+    "label": "حقائق — مش رأي",
+    "footnote": "المصدر: Scientific Reports, monazite from Rosetta black sand — read 2026-12-17",
+    "payoff_clip": "00",
+    "payoff_fact": null,
+    "short_title": "مونازايت في الرمل الأسود",
     "clips": [
      {
-      "line": "الرمل الأسود مش رمادي غامق، ده معادن تقيلة اتجمعت لوحدها.",
-      "headline": "معادن تقيلة",
+      "line": "الرمل الأسود على شط رشيد فيه معدن اسمه مونازايت.",
+      "headline": "رمل أسود",
       "bullets": [
-       "مش وسخ",
-       "معادن تقيلة"
+       "على شط رشيد",
+       "وفيه مونازايت"
       ]
      },
      {
-      "line": "الموج بيفرز حبيبات الرمل، ويسيب المعادن التقيلة في مكان واحد.",
-      "headline": "الموج بيفرز",
+      "line": "المونازايت فيه ثوريوم ويورانيوم ومعادن أرضية نادرة.",
+      "headline": "المونازايت",
       "bullets": [
-       "الموج",
-       "بيفرز الحبيبات"
+       "ثوريوم",
+       "ويورانيوم"
       ]
      },
      {
-      "line": "المعادن دي بتبان على السطح كطبقة غامقة.",
-      "headline": "طبقة على السطح",
+      "line": "نسبة الثوريوم فيه من {fact.th_min} لحد {fact.th_max} في المية.",
+      "headline": "الثوريوم",
       "bullets": [
-       "طبقة غامقة",
-       "على السطح"
+       "من 6",
+       "لـ10 في المية"
       ]
      },
      {
-      "line": "عشان كده بتلاقيها في بقع، مش على الشط كله.",
-      "headline": "بقع مش الشط كله",
+      "line": "وأكسيد اليورانيوم من {fact.u_min} لحد {fact.u_max} في المية.",
+      "headline": "اليورانيوم",
       "bullets": [
-       "في بقع",
-       "مش الشط كله"
+       "من 0.2",
+       "لـ0.4 في المية"
+      ]
+     },
+     {
+      "line": "العينات اتاخدت من شط رملي قريب من مصب رشيد، بحوالي {fact.km} كيلومتر.",
+      "headline": "قريب من رشيد",
+      "bullets": [
+       "7 كيلومتر",
+       "من المصب"
+      ]
+     },
+     {
+      "line": "الأرقام دي من دراسة على رمل أبو خشبة، منشورة في Scientific Reports.",
+      "headline": "المصدر",
+      "bullets": [
+       "دراسة على رمل أبو خشبة",
+       "في Scientific Reports"
       ]
      }
     ],
     "short_clips": [
      "00",
-     "01",
-     "02"
+     "02",
+     "03"
     ],
-    "source": {
-     "url": "https://en.wikipedia.org/wiki/Black_sand",
-     "read_at": "2026-12-15"
+    "facts": {
+     "th_min": 6,
+     "th_max": 10,
+     "u_min": 0.2,
+     "u_max": 0.4,
+     "km": 7
     },
-    "sources": {
-     "card_source": {
-      "url": "https://en.wikipedia.org/wiki/Black_sand",
-      "read_at": "2026-12-15",
-      "quote": "Larger waves can sort out sand grains leaving deposits of heavy minerals visible on the surface of erosion escarpments."
+    "fact_sources": {
+     "th_min": {
+      "url": "https://www.nature.com/articles/s41598-023-42287-8",
+      "read_at": "2026-12-17",
+      "quote": "The thorium ratio in the monazite resource ranges from 6 to 10%"
      },
-     "sort": {
-      "url": "https://en.wikipedia.org/wiki/Black_sand",
-      "read_at": "2026-12-15",
-      "quote": "One type of black sand is a heavy, glossy, partly magnetic mixture of usually fine sands containing minerals such as magnetite, found as part of a placer deposit."
+     "th_max": {
+      "url": "https://www.nature.com/articles/s41598-023-42287-8",
+      "read_at": "2026-12-17",
+      "quote": "The thorium ratio in the monazite resource ranges from 6 to 10%"
      },
-     "surface": {
-      "url": "https://en.wikipedia.org/wiki/Black_sand",
-      "read_at": "2026-12-15",
-      "quote": "One type of black sand is a heavy, glossy, partly magnetic mixture of usually fine sands containing minerals such as magnetite, found as part of a placer deposit."
+     "u_min": {
+      "url": "https://www.nature.com/articles/s41598-023-42287-8",
+      "read_at": "2026-12-17",
+      "quote": "0.2–0.4% uranium oxide (U3O8)"
+     },
+     "u_max": {
+      "url": "https://www.nature.com/articles/s41598-023-42287-8",
+      "read_at": "2026-12-17",
+      "quote": "0.2–0.4% uranium oxide (U3O8)"
+     },
+     "km": {
+      "url": "https://www.nature.com/articles/s41598-023-42287-8",
+      "read_at": "2026-12-17",
+      "quote": "approximately 7 km east of the Rosetta estuary"
      }
     },
-    "footnote": "المصدر: Black sand — read 2026-12-15",
-    "title": "مش وسخ، ده معادن",
-    "description": "الرمل الأسود على الشط معادن تقيلة: الموج بيفرز حبيبات الرمل ويسيب المعادن التقيلة متجمعة على السطح، فبتبان كطبقة غامقة. المصدر: Wikipedia, Black sand.\n\nلينك أمازون:\nhttps://www.amazon.eg/?tag=1234560c6b-21\n\nاللينكات دي تسويق بالعمولة: لو اشتريت منها، القناة بتاخد عمولة، والسعر اللي بتدفعه مش بيتغير بسببها.",
-    "tags": [
-     "مصر",
-     "رشيد",
-     "بحر"
-    ],
-    "short_title": "الرمل الأسود في رشيد فيه إيه؟"
+    "source": {
+     "url": "https://www.nature.com/articles/s41598-023-42287-8",
+     "read_at": "2026-12-17",
+     "quote": "In Egyptian black sands, monazite is a precious mineral characterized by its composition, which includes crucial constituents such as thorium, trace amounts of uranium, and rare earth elements"
+    }
    },
    "cards": null,
    "package": null,
    "status": "approved",
-   "source_hint": "Scientific Reports (Nature)، monazite in Egyptian black sand، مقروء 2026-12-15 15:25 القاهرة",
+   "source_hint": "Nature Scientific Reports, monazite grades from Rosetta black sand, مقروء 2026-12-17 12:29 القاهرة",
    "note": "اقتباس: 'In Egyptian black sands, monazite is a precious mineral characterized by its composition, which includes crucial constituents such as thorium, trace amounts of uranium, and rare earth elements'. المصدر https://www.nature.com/articles/s41598-023-42287-8",
    "vote": {
     "chatgpt": null,

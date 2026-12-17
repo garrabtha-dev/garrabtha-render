@@ -1,34 +1,49 @@
 {
- "episode": "aw-078",
- "slot": "2026-12-17T07:45:00Z",
- "ids": {
-  "16x9": "cAJImvjiIvI",
-  "short": "8BASm0WU7pY"
- },
- "published_at": null,
- "upload": {
-  "at": "2026-12-17T07:34Z",
-  "privacyStatus": "private",
-  "publishAt": "2026-12-17T07:45:00Z",
-  "run": "50001375671"
- },
- "read_back": {
-  "at": "2026-12-17T07:44Z",
-  "cAJImvjiIvI": {
-   "privacyStatus": "public",
-   "publishAt": null,
-   "duration": "PT33S"
+  "episode": "aw-078",
+  "slot": "2026-12-17T07:45:00Z",
+  "ids": {
+    "16x9": "cAJImvjiIvI",
+    "short": "8BASm0WU7pY"
   },
-  "8BASm0WU7pY": {
-   "privacyStatus": "public",
-   "publishAt": null,
-   "duration": "PT16S"
+  "published_at": "2026-12-17T14:43:17Z",
+  "upload": {
+    "at": "2026-12-17T07:34Z",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-17T07:45:00Z",
+    "run": "50001375671"
+  },
+  "read_back": {
+    "at": "2026-12-17T07:44Z",
+    "cAJImvjiIvI": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT33S"
+    },
+    "8BASm0WU7pY": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT16S"
+    }
+  },
+  "comment": {
+    "method": "API yt_comment",
+    "cAJImvjiIvI": "UgyqSsSxSGqAKNZXH9t4AaABAg",
+    "8BASm0WU7pY": "UgxU_uD1Bm3B07_wpx94AaABAg",
+    "confirmed": "commentCount=1 on both"
+  },
+  "last_flip": {
+    "at": "2026-12-17T14:43:17Z",
+    "results": {
+      "16x9": {
+        "id": "cAJImvjiIvI",
+        "privacy": "public",
+        "comment": "UgyoDtulnSy2DPspeat4AaABAg"
+      },
+      "short": {
+        "id": "8BASm0WU7pY",
+        "privacy": "public",
+        "comment": "UgyPS2QbY_nEHRTOGrJ4AaABAg"
+      }
+    }
   }
- },
- "comment": {
-  "method": "API yt_comment",
-  "cAJImvjiIvI": "UgyqSsSxSGqAKNZXH9t4AaABAg",
-  "8BASm0WU7pY": "UgxU_uD1Bm3B07_wpx94AaABAg",
-  "confirmed": "commentCount=1 on both"
- }
 }

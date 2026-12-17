@@ -1,33 +1,46 @@
 {
- "episode": "gz-162",
- "slot": "2026-12-17T03:15:00Z",
- "ids": {
-  "16x9": "5qxyqMSWY2Q",
-  "short": "ILQxxtBrqVc"
- },
- "published_at": null,
- "upload": {
-  "at": "2026-12-17T03:03Z",
-  "privacyStatus": "private",
-  "publishAt": "2026-12-17T03:15:00Z",
-  "run": "49964079029"
- },
- "read_back": {
-  "at": "2026-12-17T03:15Z",
-  "5qxyqMSWY2Q": {
-   "privacyStatus": "public",
-   "publishAt": null,
-   "duration": "PT35S"
+  "episode": "gz-162",
+  "slot": "2026-12-17T03:15:00Z",
+  "ids": {
+    "16x9": "5qxyqMSWY2Q",
+    "short": "ILQxxtBrqVc"
   },
-  "ILQxxtBrqVc": {
-   "privacyStatus": "public",
-   "publishAt": null,
-   "duration": "PT19S"
+  "published_at": "2026-12-17T14:43:17Z",
+  "upload": {
+    "at": "2026-12-17T03:03Z",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-17T03:15:00Z",
+    "run": "49964079029"
+  },
+  "read_back": {
+    "at": "2026-12-17T03:15Z",
+    "5qxyqMSWY2Q": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT35S"
+    },
+    "ILQxxtBrqVc": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT19S"
+    }
+  },
+  "comment": {
+    "method": "cloud-browser UI",
+    "at": "2026-12-17T03:19Z",
+    "confirmed": "visible in each video's own comment list as @ezaytekhtar, 'قبل 0 ثانية'"
+  },
+  "last_flip": {
+    "at": "2026-12-17T14:43:17Z",
+    "results": {
+      "16x9": {
+        "id": "5qxyqMSWY2Q",
+        "privacy": "public"
+      },
+      "short": {
+        "id": "ILQxxtBrqVc",
+        "privacy": "public"
+      }
+    }
   }
- },
- "comment": {
-  "method": "cloud-browser UI",
-  "at": "2026-12-17T03:19Z",
-  "confirmed": "visible in each video's own comment list as @ezaytekhtar, 'قبل 0 ثانية'"
- }
 }

@@ -1,34 +1,49 @@
 {
- "episode": "ez-130",
- "slot": "2026-12-17T04:45:00Z",
- "ids": {
-  "16x9": "VrBSpWfR62U",
-  "short": "n-MJ1LvX1H8"
- },
- "published_at": null,
- "upload": {
-  "at": "2026-12-17T04:34Z",
-  "privacyStatus": "private",
-  "publishAt": "2026-12-17T04:45:00Z",
-  "run": "49976463814"
- },
- "read_back": {
-  "at": "2026-12-17T04:47Z",
-  "VrBSpWfR62U": {
-   "privacyStatus": "public",
-   "publishAt": null,
-   "duration": "PT38S"
+  "episode": "ez-130",
+  "slot": "2026-12-17T04:45:00Z",
+  "ids": {
+    "16x9": "VrBSpWfR62U",
+    "short": "n-MJ1LvX1H8"
   },
-  "n-MJ1LvX1H8": {
-   "privacyStatus": "public",
-   "publishAt": null,
-   "duration": "PT19S"
+  "published_at": "2026-12-17T14:43:17Z",
+  "upload": {
+    "at": "2026-12-17T04:34Z",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-17T04:45:00Z",
+    "run": "49976463814"
+  },
+  "read_back": {
+    "at": "2026-12-17T04:47Z",
+    "VrBSpWfR62U": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT38S"
+    },
+    "n-MJ1LvX1H8": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT19S"
+    }
+  },
+  "comment": {
+    "method": "cloud-browser UI",
+    "at": "2026-12-17T04:48Z",
+    "handle_seen": "@ezaytekhtar",
+    "confirmed": "visible in each video's own comment list"
+  },
+  "last_flip": {
+    "at": "2026-12-17T14:43:17Z",
+    "results": {
+      "16x9": {
+        "id": "VrBSpWfR62U",
+        "privacy": "public",
+        "comment": "Ugw78LhZLs_pgMGDTJB4AaABAg"
+      },
+      "short": {
+        "id": "n-MJ1LvX1H8",
+        "privacy": "public",
+        "comment": "UgxY4IlUoDaevyf8llB4AaABAg"
+      }
+    }
   }
- },
- "comment": {
-  "method": "cloud-browser UI",
-  "at": "2026-12-17T04:48Z",
-  "handle_seen": "@ezaytekhtar",
-  "confirmed": "visible in each video's own comment list"
- }
 }

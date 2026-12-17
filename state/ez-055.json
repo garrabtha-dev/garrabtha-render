@@ -1,39 +1,54 @@
 {
- "episode": "ez-055",
- "slot": "2026-12-17T09:25:00Z",
- "ids": {
-  "16x9": "zBxsAH6fZB4",
-  "short": "gMrPpnqgcTM"
- },
- "published_at": null,
- "upload": {
-  "at": "2026-12-17T09:07Z",
-  "privacyStatus": "private",
-  "publishAt": "2026-12-17T09:25:00Z",
-  "run": "50016523141"
- },
- "read_back": {
-  "at": "2026-12-17T09:25Z",
-  "zBxsAH6fZB4": {
-   "privacyStatus": "public",
-   "publishAt": null,
-   "duration": "PT37S"
+  "episode": "ez-055",
+  "slot": "2026-12-17T09:25:00Z",
+  "ids": {
+    "16x9": "zBxsAH6fZB4",
+    "short": "gMrPpnqgcTM"
   },
-  "gMrPpnqgcTM": {
-   "privacyStatus": "public",
-   "publishAt": null,
-   "duration": "PT18S"
+  "published_at": "2026-12-17T14:43:17Z",
+  "upload": {
+    "at": "2026-12-17T09:07Z",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-17T09:25:00Z",
+    "run": "50016523141"
+  },
+  "read_back": {
+    "at": "2026-12-17T09:25Z",
+    "zBxsAH6fZB4": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT37S"
+    },
+    "gMrPpnqgcTM": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT18S"
+    }
+  },
+  "comment": {
+    "method": "cloud-browser UI",
+    "handle_seen": "@ezaytekhtar",
+    "at": "2026-12-17T09:32Z",
+    "confirmed": "visible in each video's own comment list"
+  },
+  "description_update": {
+    "at": "2026-12-17T09:29Z",
+    "line": "price note: Huawei read 19,000 with 22,222 struck earlier the same day, build read 22,222 with nothing struck; gap at the earlier read 3,100",
+    "read_back": "present on both descriptions"
+  },
+  "last_flip": {
+    "at": "2026-12-17T14:43:17Z",
+    "results": {
+      "16x9": {
+        "id": "zBxsAH6fZB4",
+        "privacy": "public",
+        "comment": "UgwKrjQEPcJ0dAImL0N4AaABAg"
+      },
+      "short": {
+        "id": "gMrPpnqgcTM",
+        "privacy": "public",
+        "comment": "Ugwq-db5TLxP5DFVgkB4AaABAg"
+      }
+    }
   }
- },
- "comment": {
-  "method": "cloud-browser UI",
-  "handle_seen": "@ezaytekhtar",
-  "at": "2026-12-17T09:32Z",
-  "confirmed": "visible in each video's own comment list"
- },
- "description_update": {
-  "at": "2026-12-17T09:29Z",
-  "line": "price note: Huawei read 19,000 with 22,222 struck earlier the same day, build read 22,222 with nothing struck; gap at the earlier read 3,100",
-  "read_back": "present on both descriptions"
- }
 }

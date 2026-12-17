@@ -1,35 +1,50 @@
 {
- "episode": "ez-125",
- "slot": "2026-12-17T00:25:00Z",
- "ids": {
-  "16x9": "9SB3DyMuGpk",
-  "short": "oa8_cHF5OiI"
- },
- "published_at": null,
- "upload": {
-  "at": "2026-12-17T00:07Z",
-  "privacyStatus": "private",
-  "publishAt": "2026-12-17T00:25:00Z",
-  "run": "49937770862"
- },
- "read_back": {
-  "at": "2026-12-17T00:35Z",
-  "9SB3DyMuGpk": {
-   "privacyStatus": "public",
-   "publishAt": null,
-   "duration": "PT38S",
-   "commentCount": 1
+  "episode": "ez-125",
+  "slot": "2026-12-17T00:25:00Z",
+  "ids": {
+    "16x9": "9SB3DyMuGpk",
+    "short": "oa8_cHF5OiI"
   },
-  "oa8_cHF5OiI": {
-   "privacyStatus": "public",
-   "publishAt": null,
-   "duration": "PT19S",
-   "commentCount": 1
+  "published_at": "2026-12-17T14:43:17Z",
+  "upload": {
+    "at": "2026-12-17T00:07Z",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-17T00:25:00Z",
+    "run": "49937770862"
+  },
+  "read_back": {
+    "at": "2026-12-17T00:35Z",
+    "9SB3DyMuGpk": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT38S",
+      "commentCount": 1
+    },
+    "oa8_cHF5OiI": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT19S",
+      "commentCount": 1
+    }
+  },
+  "comment": {
+    "method": "cloud-browser UI",
+    "at": "2026-12-17T00:34Z",
+    "confirmed": "commentCount=1 on both"
+  },
+  "last_flip": {
+    "at": "2026-12-17T14:43:17Z",
+    "results": {
+      "16x9": {
+        "id": "9SB3DyMuGpk",
+        "privacy": "public",
+        "comment": "UgzPLD4a39c4WnYyu6d4AaABAg"
+      },
+      "short": {
+        "id": "oa8_cHF5OiI",
+        "privacy": "public",
+        "comment": "UgyH6A8dk1DXKJxsPXp4AaABAg"
+      }
+    }
   }
- },
- "comment": {
-  "method": "cloud-browser UI",
-  "at": "2026-12-17T00:34Z",
-  "confirmed": "commentCount=1 on both"
- }
 }

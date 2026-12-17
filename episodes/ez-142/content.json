@@ -1,0 +1,63 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/fanA_{shape}.png",
+   "cards/fanB_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   null,
+   {
+    "headline": "الفرق",
+    "bullets": [
+     "51 جنيه",
+     "بين إعلانين"
+    ],
+    "image": null
+   },
+   null,
+   null,
+   {
+    "headline": "نفس الحاجة",
+    "bullets": [
+     "نفس المقاس",
+     "نفس القدرة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الأسعار وقت البناء",
+    "bullets": [
+     "بتتغير",
+     "راجع الصفحة"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "مروحة واحدة",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير"
+ }
+}

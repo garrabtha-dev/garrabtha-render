@@ -1224,6 +1224,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared by the upload step at public"
+  },
+  "zBxsAH6fZB4": {
+   "episode": "ez-055",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "gMrPpnqgcTM": {
+   "episode": "ez-055",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
   }
  }
 }

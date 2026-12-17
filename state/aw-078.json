@@ -12,5 +12,23 @@
   "publishAt": "2026-12-17T07:45:00Z",
   "run": "50001375671"
  },
- "comment_pending": true
+ "read_back": {
+  "at": "2026-12-17T07:44Z",
+  "cAJImvjiIvI": {
+   "privacyStatus": "public",
+   "publishAt": null,
+   "duration": "PT33S"
+  },
+  "8BASm0WU7pY": {
+   "privacyStatus": "public",
+   "publishAt": null,
+   "duration": "PT16S"
+  }
+ },
+ "comment": {
+  "method": "API yt_comment",
+  "cAJImvjiIvI": "UgyqSsSxSGqAKNZXH9t4AaABAg",
+  "8BASm0WU7pY": "UgxU_uD1Bm3B07_wpx94AaABAg",
+  "confirmed": "commentCount=1 on both"
+ }
 }

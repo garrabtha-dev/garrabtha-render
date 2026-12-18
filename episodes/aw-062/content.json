@@ -1,0 +1,71 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "براكين؟",
+    "bullets": [
+     "في مصر"
+    ]
+   },
+   {
+    "headline": "مفيش نشطة",
+    "bullets": [
+     "بس فيه حمم قديمة"
+    ]
+   },
+   {
+    "headline": "مش مخروط",
+    "bullets": [
+     "بازلت فرش الأرض"
+    ]
+   },
+   {
+    "headline": "شمال الصحرا",
+    "bullets": [
+     "ثورات قديمة"
+    ]
+   },
+   {
+    "headline": "جبل قطراني",
+    "bullets": [
+     "قمته بازلت"
+    ]
+   },
+   {
+    "headline": "أثر بركان",
+    "bullets": [
+     "مش بركان"
+    ]
+   }
+  ],
+  "badge": "مصر",
+  "spec_label": "معلومة - مش تجربة عملية"
+ }
+}

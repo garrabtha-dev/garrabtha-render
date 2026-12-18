@@ -1,0 +1,50 @@
+{
+ "_note": "كارت لكل سطر منطوق.",
+ "badge": "مصر",
+ "label": "معلومة - مش تجربة عملية",
+ "footnote": "المصادر مقروءة 18 ديسمبر 2026: محمية قارون، وورقة في Arabian Journal of Geosciences",
+ "cards": {
+  "00": {
+   "headline": "براكين؟",
+   "bullets": [
+    "في مصر"
+   ],
+   "image": null
+  },
+  "01": {
+   "headline": "مفيش نشطة",
+   "bullets": [
+    "بس فيه حمم قديمة"
+   ],
+   "image": null
+  },
+  "02": {
+   "headline": "مش مخروط",
+   "bullets": [
+    "بازلت فرش الأرض"
+   ],
+   "image": null
+  },
+  "03": {
+   "headline": "شمال الصحرا",
+   "bullets": [
+    "ثورات قديمة"
+   ],
+   "image": null
+  },
+  "04": {
+   "headline": "جبل قطراني",
+   "bullets": [
+    "قمته بازلت"
+   ],
+   "image": null
+  },
+  "05": {
+   "headline": "أثر بركان",
+   "bullets": [
+    "مش بركان"
+   ],
+   "image": null
+  }
+ }
+}

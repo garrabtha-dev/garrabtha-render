@@ -1308,6 +1308,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared by the upload step at public"
+  },
+  "RLsI6ZWH3mw": {
+   "episode": "ez-147",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "-6GKq_M550g": {
+   "episode": "ez-147",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
   }
  }
 }

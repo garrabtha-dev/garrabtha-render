@@ -1,0 +1,51 @@
+{
+ "_note": "سطح طبخ كهربائي نوعين على إعلانين. كل رقم من صفحة الإعلان نفسه، مقروءة لايف 2026-12-18 06:35 القاهرة.",
+ "read_at": "2026-12-18T06:35:00+02:00",
+ "footer": "الأسعار يوم 18 ديسمبر 2026 الساعة 06:35 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "a",
+  "03": "b"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون لسطح الطبخ ده."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 2465,
+   "was": 2900,
+   "host": "jumia.com.eg",
+   "name": "الإعلان الأول — وينينج ستار إنفراريد 2000 وات",
+   "url": "https://www.jumia.com.eg/winning-star-2000w-infrared-cooker-135291692.html",
+   "note": "الصفحة: EGP 2,465.00، وكان EGP 2,900.00، 15%، 5 units left، Add to cart."
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 2249,
+   "was": 3650,
+   "host": "jumia.com.eg",
+   "name": "الإعلان التاني — ليكسال إندكشن LIC-2782",
+   "url": "https://www.jumia.com.eg/lexical-induction-cooker-lic-2782-135427582.html",
+   "note": "الصفحة: EGP 2,249.00، وكان EGP 3,650.00، 38%، 6 units left، Add to cart."
+  }
+ ],
+ "facts": {
+  "low": 2249,
+  "high": 2465,
+  "gap": 216,
+  "listings": 2
+ }
+}

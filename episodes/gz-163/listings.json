@@ -1,0 +1,51 @@
+{
+ "_note": "حلتين ضغط كهربائية 6 لتر. كل رقم من صفحة الإعلان نفسه، مقروءة لايف 2026-12-18 07:01 القاهرة.",
+ "read_at": "2026-12-18T07:01:00+02:00",
+ "footer": "الأسعار يوم 18 ديسمبر 2026 الساعة 07:01 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "a",
+  "03": "b"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للحلتين دول."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 5399,
+   "was": 7999,
+   "host": "jumia.com.eg",
+   "name": "الإعلان الأول — بلاك أند ديكر PCP1000-B5",
+   "url": "https://www.jumia.com.eg/black-and-decker-electric-pressure-cooker-6-liters-1000w-blacksilver-pcp1000-b5-132031032.html",
+   "note": "الصفحة: EGP 5,399.00، وكان EGP 7,999.00، 33%، 2 units left، Add to cart، تقييم 5 من 5 (5 تقييمات)."
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 5499,
+   "was": 6300,
+   "host": "jumia.com.eg",
+   "name": "الإعلان التاني — كينوود PCM90.000BK",
+   "url": "https://www.jumia.com.eg/kenwood-16-in-1-electric-pressure-cooker-6l-1000w-multifunctional-black-pcm90.000bk-deigetal-132035522.html",
+   "note": "الصفحة: EGP 5,499.00، وكان EGP 6,300.00، 13%، 2 units left، Add to cart، تقييم 5 من 5 (6 تقييمات)."
+  }
+ ],
+ "facts": {
+  "low": 5399,
+  "high": 5499,
+  "gap": 100,
+  "listings": 2
+ }
+}

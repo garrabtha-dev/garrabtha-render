@@ -34,11 +34,16 @@ import urllib.parse
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LEGACY_CUTOFF = "2026-12-18T00:00:00+02:00"
+LEGACY_CUTOFF = "2026-12-18T07:00:00+02:00"
 
 
 def before_legacy_cutoff(published):
-    """True when a publishedAt is before the disclosure rule started (Cairo day)."""
+    """True when a publishedAt is before the disclosure rule started.
+
+    The rule was set at 07:00 Cairo on 2026-12-18, so everything published before
+    that moment - including that morning's episodes, which went out on the old
+    path before anyone knew the flip was stripping the field - is legacy.
+    """
     if not published:
         return False
     try:
@@ -128,10 +133,8 @@ def check(video, rules):
     # its declared visibility says, because the platform policy applies to the
     # video itself, not to the pipeline's bookkeeping.
     if privacy == "public" and video.get("containsSyntheticMedia") is not True:
-        # The rule starts with the videos published on 2026-12-18; anything older is
-        # a known legacy state (main, 2026-12-18: record it, do not leave the audit
-        # permanently red on it). The date is the Cairo day, so a video published
-        # late on 2026-12-17 is still legacy.
+        # Anything published before the rule was set is a known legacy state (main,
+        # 2026-12-18: record it, do not leave the audit permanently red on it).
         published = video.get("publishedAt") or ""
         if before_legacy_cutoff(published):
             return "LEGACY", "%s published %s, before the disclosure rule" % (

@@ -8,7 +8,6 @@
    "cards/main_{shape}.png",
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
    "cards/product_{shape}.png"
   ],
   "voice": [
@@ -16,11 +15,9 @@
    "audio/01.m4a",
    "audio/02.m4a",
    "audio/03.m4a",
-   "audio/04.m4a",
-   "audio/05.m4a"
+   "audio/04.m4a"
   ],
   "chart_data": [
-   null,
    null,
    null,
    null,
@@ -46,17 +43,10 @@
     "image": null
    },
    {
-    "headline": "من 150 لـ357",
+    "headline": "357 كيلو وات ساعة",
     "bullets": [
-     "كيلو وات ساعة",
-     "في الشهر"
-    ],
-    "image": null
-   },
-   {
-    "headline": "الشريحة على الكمية كلها",
-    "bullets": [
-     "مش شريحة شريحة"
+     "بعد الدفاية",
+     "الكمية كلها مش شريحة شريحة"
     ],
     "image": null
    },

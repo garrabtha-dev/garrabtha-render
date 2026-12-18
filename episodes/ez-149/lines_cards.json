@@ -12,44 +12,51 @@
    "thumb": "img/main.jpg"
   },
   "02": {
-   "headline": "2300 وات",
-   "bullets": [
-    "3 ساعات في اليوم"
-   ],
-   "thumb": "img/main.jpg"
-  },
-  "03": {
-   "headline": "207 كيلو وات",
+   "headline": "207 كيلو",
    "bullets": [
     "في الشهر"
    ],
    "thumb": "img/main.jpg"
   },
-  "04": {
+  "03": {
    "headline": "150 كيلو",
    "bullets": [
     "قبل الدفاية"
    ],
    "thumb": "img/main.jpg"
   },
-  "05": {
+  "04": {
    "headline": "357 كيلو",
    "bullets": [
     "فالشريحة اتغيرت"
    ],
    "thumb": "img/main.jpg"
   },
-  "06": {
+  "05": {
    "headline": "1860 جنيه",
    "bullets": [
     "في الموسم"
    ],
    "thumb": "img/main.jpg"
   },
+  "06": {
+   "headline": "2300 وات",
+   "bullets": [
+    "3 ساعات في اليوم"
+   ],
+   "thumb": "img/main.jpg"
+  },
   "07": {
    "headline": "الكمية كلها",
    "bullets": [
-    "أقصى استهلاك مش فاتورة"
+    "مش شريحة شريحة"
+   ],
+   "thumb": "img/main.jpg"
+  },
+  "08": {
+   "headline": "أقصى استهلاك",
+   "bullets": [
+    "مش فاتورة"
    ],
    "thumb": "img/main.jpg"
   }

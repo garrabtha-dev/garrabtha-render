@@ -11,6 +11,7 @@
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
    "cards/product_{shape}.png"
   ],
   "voice": [
@@ -21,9 +22,11 @@
    "audio/04.m4a",
    "audio/05.m4a",
    "audio/06.m4a",
-   "audio/07.m4a"
+   "audio/07.m4a",
+   "audio/08.m4a"
   ],
   "chart_data": [
+   null,
    null,
    null,
    null,
@@ -43,14 +46,7 @@
    },
    null,
    {
-    "headline": "2300 وات",
-    "bullets": [
-     "3 ساعات في اليوم"
-    ],
-    "thumb": "img/main.jpg"
-   },
-   {
-    "headline": "207 كيلو وات",
+    "headline": "207 كيلو",
     "bullets": [
      "في الشهر"
     ],
@@ -78,9 +74,23 @@
     "thumb": "img/main.jpg"
    },
    {
+    "headline": "2300 وات",
+    "bullets": [
+     "3 ساعات في اليوم"
+    ],
+    "thumb": "img/main.jpg"
+   },
+   {
     "headline": "الكمية كلها",
     "bullets": [
-     "أقصى استهلاك مش فاتورة"
+     "مش شريحة شريحة"
+    ],
+    "thumb": "img/main.jpg"
+   },
+   {
+    "headline": "أقصى استهلاك",
+    "bullets": [
+     "مش فاتورة"
     ],
     "thumb": "img/main.jpg"
    }

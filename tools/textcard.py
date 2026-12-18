@@ -715,7 +715,7 @@ def compose_listing(img_path, out_path, size=(1920, 1080), font_path=FONT_DEFAUL
 
 
 def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
-                 headline="", bullets=(), badge="إزاي تختار",
+                 headline="", bullets=(), thumb=None, badge="إزاي تختار",
                  label="مراجعة مواصفات - مش تجربة عملية",
                  footnote="دي أرقام الشركة وصفحات المتاجر، مش قياسي"):
     """One finished card per line: badge, honesty label, headline, up to four bullets.
@@ -735,6 +735,9 @@ def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
     d = ImageDraw.Draw(img, "RGBA")
 
     has_img = image_path is not None and Path(image_path).exists()
+    # a small fixed product thumbnail on every card: a text-only frame with one
+    # flat background is what made the first cost-of-use cut feel static
+    has_thumb = thumb is not None and Path(thumb).exists()
     pad = int(W * (0.055 if landscape else 0.065))
 
     def font(frac, floor, mult=1.0):
@@ -746,8 +749,14 @@ def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
     f_badge = fit_font(d, shape(str(badge)), font_path, f_badge.size, W - 2 * pad,
                        min_px=max(14, int(W * 0.020)), direction=DIR.get("direction"))
     f_label = font(0.018 if landscape else 0.029, 15)
-    f_head = font(0.044 if landscape else 0.066, 30, 1.0 if has_img else 1.40)
-    f_bul = font(0.027 if landscape else 0.040, 20, 1.0 if has_img else 1.26)
+    _hm = 1.0 if has_img else 1.40
+    _bm = 1.0 if has_img else 1.26
+    if has_thumb:
+        # the thumbnail is small, so the words take the frame: a 9x16 card whose
+        # text sits in the middle third wastes the tallest thing we have
+        _hm, _bm = (1.25, 1.20) if landscape else (2.05, 1.75)
+    f_head = font(0.044 if landscape else 0.066, 30, _hm)
+    f_bul = font(0.027 if landscape else 0.040, 20, _bm)
     f_foot = font(0.017 if landscape else 0.025, 14)
 
     def balance(lines):
@@ -757,7 +766,12 @@ def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
             lines[-1] = words[-1] + " " + lines[-1]
         return lines
 
-    text_w = (W - 2 * pad) if not landscape else (int(W * 0.44) if has_img else int(W * 0.80))
+    if has_thumb and landscape:
+        text_w = int(W * 0.62)
+    elif has_thumb:
+        text_w = W - 2 * pad
+    else:
+        text_w = (W - 2 * pad) if not landscape else (int(W * 0.44) if has_img else int(W * 0.80))
     head_lines = balance(wrap(d, str(headline), f_head, text_w, direction=DIR.get("direction")))
     bul_blocks = [balance(wrap(d, str(b), f_bul, text_w - int(f_bul.size * 1.6),
                               direction=DIR.get("direction"))) for b in list(bullets)[:4]]
@@ -841,6 +855,25 @@ def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
                 img.paste(art, (tx0 + (tile - art.width) // 2, ty0 + (tile - art.height) // 2))
             except Exception:
                 pass
+
+    if has_thumb:
+        tile = int(W * (0.150 if landscape else 0.215))
+        if landscape:
+            tx0, ty0 = pad, H - int(H * 0.16) - tile
+        else:
+            tx0, ty0 = pad, H - int(H * 0.075) - tile
+        ty0 = min(ty0, H - int(H * 0.055) - tile)
+        d.rounded_rectangle([tx0, ty0, tx0 + tile, ty0 + tile],
+                            radius=int(tile * 0.06), fill=(255, 255, 255))
+        try:
+            art = Image.open(thumb).convert("RGB")
+            inner = int(tile * 0.86)
+            sc = min(inner / art.width, inner / art.height)
+            art = art.resize((max(1, int(art.width * sc)), max(1, int(art.height * sc))),
+                             Image.LANCZOS)
+            img.paste(art, (tx0 + (tile - art.width) // 2, ty0 + (tile - art.height) // 2))
+        except Exception:
+            pass
 
     if footnote:
         # see topic_package.fact_card: an Arabic label plus a Latin source in one

@@ -213,6 +213,7 @@ def main():
                     pkg / source, size=canvas, font_path=font,
                     headline=spec.get("headline", ""),
                     bullets=spec.get("bullets") or [],
+                    thumb=spec.get("thumb"),
                     badge=slots.get("badge") or "إزاي تختار",
                     label=slots.get("spec_label") or "مراجعة مواصفات - مش تجربة عملية",
                     footnote=spec.get("footnote") or slots.get("spec_footnote"))

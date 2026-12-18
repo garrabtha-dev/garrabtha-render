@@ -7,34 +7,51 @@
   "00": {
    "headline": "620 جنيه في الشهر",
    "bullets": [
-    "زيادة على الفاتورة",
-    "مش تمن الدفاية"
+    "زيادة على الفاتورة"
    ],
-   "image": null
+   "thumb": "img/main.jpg"
   },
   "02": {
-   "headline": "207 كيلو وات",
+   "headline": "2300 وات",
    "bullets": [
-    "2300 وات",
     "3 ساعات في اليوم"
    ],
-   "image": null
+   "thumb": "img/main.jpg"
   },
   "03": {
-   "headline": "357 كيلو وات ساعة",
+   "headline": "207 كيلو وات",
    "bullets": [
-    "بعد الدفاية",
-    "الكمية كلها مش شريحة شريحة"
+    "في الشهر"
    ],
-   "image": null
+   "thumb": "img/main.jpg"
   },
   "04": {
-   "headline": "1860 جنيه في الموسم",
+   "headline": "150 كيلو",
    "bullets": [
-    "3 شهور",
+    "قبل الدفاية"
+   ],
+   "thumb": "img/main.jpg"
+  },
+  "05": {
+   "headline": "357 كيلو",
+   "bullets": [
+    "فالشريحة اتغيرت"
+   ],
+   "thumb": "img/main.jpg"
+  },
+  "06": {
+   "headline": "1860 جنيه",
+   "bullets": [
+    "في الموسم"
+   ],
+   "thumb": "img/main.jpg"
+  },
+  "07": {
+   "headline": "الكمية كلها",
+   "bullets": [
     "أقصى استهلاك مش فاتورة"
    ],
-   "image": null
+   "thumb": "img/main.jpg"
   }
  }
 }

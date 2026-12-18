@@ -8,6 +8,9 @@
    "cards/main_{shape}.png",
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
    "cards/product_{shape}.png"
   ],
   "voice": [
@@ -15,9 +18,15 @@
    "audio/01.m4a",
    "audio/02.m4a",
    "audio/03.m4a",
-   "audio/04.m4a"
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a"
   ],
   "chart_data": [
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -28,35 +37,52 @@
    {
     "headline": "620 جنيه في الشهر",
     "bullets": [
-     "زيادة على الفاتورة",
-     "مش تمن الدفاية"
+     "زيادة على الفاتورة"
     ],
-    "image": null
+    "thumb": "img/main.jpg"
    },
    null,
    {
-    "headline": "207 كيلو وات",
+    "headline": "2300 وات",
     "bullets": [
-     "2300 وات",
      "3 ساعات في اليوم"
     ],
-    "image": null
+    "thumb": "img/main.jpg"
    },
    {
-    "headline": "357 كيلو وات ساعة",
+    "headline": "207 كيلو وات",
     "bullets": [
-     "بعد الدفاية",
-     "الكمية كلها مش شريحة شريحة"
+     "في الشهر"
     ],
-    "image": null
+    "thumb": "img/main.jpg"
    },
    {
-    "headline": "1860 جنيه في الموسم",
+    "headline": "150 كيلو",
     "bullets": [
-     "3 شهور",
+     "قبل الدفاية"
+    ],
+    "thumb": "img/main.jpg"
+   },
+   {
+    "headline": "357 كيلو",
+    "bullets": [
+     "فالشريحة اتغيرت"
+    ],
+    "thumb": "img/main.jpg"
+   },
+   {
+    "headline": "1860 جنيه",
+    "bullets": [
+     "في الموسم"
+    ],
+    "thumb": "img/main.jpg"
+   },
+   {
+    "headline": "الكمية كلها",
+    "bullets": [
      "أقصى استهلاك مش فاتورة"
     ],
-    "image": null
+    "thumb": "img/main.jpg"
    }
   ],
   "badge": "دفاية واحدة",

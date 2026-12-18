@@ -1,0 +1,51 @@
+{
+ "_note": "نفس ممسحة البخار FSMH13E10-B5 على أربع إعلانات. كل رقم من صفحة الإعلان نفسه، مقروءة لايف 2026-12-18 02:22 القاهرة.",
+ "read_at": "2026-12-18T02:22:00+02:00",
+ "footer": "الأسعار يوم 18 ديسمبر 2026 الساعة 02:22 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/cheap.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "cheap",
+  "02": "dear"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للممسحة دي."
+ },
+ "cards": [
+  {
+   "id": "cheap",
+   "img": "img/cheap.jpg",
+   "store": "Jumia",
+   "price": 5389,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "أرخص إعلان — بلاك أند ديكر FSMH13E10-B5",
+   "url": "https://www.jumia.com.eg/blackdecker-1300w-10-in-1-electric-steam-mop-with-10-attachments-white-fsmh13e10-b5-134040542.html",
+   "note": "صفحة الإعلان: Price: 5389 EGP، In stock."
+  },
+  {
+   "id": "dear",
+   "img": "img/dear.jpg",
+   "store": "Jumia",
+   "price": 10999,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "أغلى إعلان — نفس الموديل",
+   "url": "https://www.jumia.com.eg/blackdecker-10-in-1-steam-mop-1300w-fsmh13e10-b5-135443421.html",
+   "note": "صفحة الإعلان: EGP 10,999.00، 4 units left، من غير سعر مشطوب."
+  }
+ ],
+ "facts": {
+  "low": 5389,
+  "high": 10999,
+  "spread": 5610,
+  "listings": 4
+ }
+}

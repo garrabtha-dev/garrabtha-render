@@ -3772,10 +3772,10 @@
    "hook": "نفس الموديل على إعلانين، والفرق 640 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/gz-174",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/arion-food-processor-1000w-food-processor-1.2l-bowl-6-in-1-functions-dual-speed-pulse-control-model-ar-1000w-133659326.html|https://www.jumia.com.eg/arion-food-processor-1000w-food-processor-1.2l-bowl-6-in-1-functions-dual-speed-pulse-control-model-ar-1000w-133936590.html",
-   "note": "مقروء لايف 2026-12-17 20:02 القاهرة. إعلان A (133659326): الصفحة كاتبة Price: 1999 EGP وAvailability: In stock. إعلان B (133936590): EGP 2,639.00 وكان 3,000.00، '4 units left'، توصيل مجاني لـ6 أكتوبر. نفس الموديل AR-1000W، 1000 واط، 1.2 لتر، 6 وظايف. الفرق 640 جنيه (32% من الأرخص). Gemini شايف إن الفرق مش مستاهل فيديو، وده رأي مش خطأ في رقم، فاتسجل.",
+   "note": "مقروء لايف 2026-12-17 20:02 القاهرة. إعلان A (133659326): الصفحة كاتبة Price: 1999 EGP وAvailability: In stock. إعلان B (133936590): EGP 2,639.00 وكان 3,000.00، '4 units left'، توصيل مجاني لـ6 أكتوبر. نفس الموديل AR-1000W، 1000 واط، 1.2 لتر، 6 وظايف. الفرق 640 جنيه (32% من الأرخص). Gemini شايف إن الفرق مش مستاهل فيديو، وده رأي مش خطأ في رقم، فاتسجل. | اتعادت القراءة لايف 2026-12-18 06:01 القاهرة: A = 1999 EGP وIn stock (مفيش سعر قديم على الصفحة)، B = 2,639 وكان 3,000 و4 units left. الفرق 640.",
    "vote": {
     "chatgpt": "all three consistent (700 / 1,100 / 640); priority Arion (32%), B+D steamer (20.4%), Panasonic (7.8%); condition: same model, re-confirm price and stock at publish",
     "gemini": "arithmetic consistent; vacuum and steamer worth a short; the 640 processor gap probably does not need a video unless it is about the accessories - a judgment, no wrong fact named",

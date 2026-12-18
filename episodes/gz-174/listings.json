@@ -1,0 +1,51 @@
+{
+ "_note": "نفس محضرة الطعام أريون AR-1000W على إعلانين. كل رقم من صفحة الإعلان نفسه، مقروءة لايف 2026-12-18 06:01 القاهرة.",
+ "read_at": "2026-12-18T06:01:00+02:00",
+ "footer": "الأسعار يوم 18 ديسمبر 2026 الساعة 06:01 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "a",
+  "03": "b"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للمحضرة دي."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 1999,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "الإعلان الأول — أريون AR-1000W",
+   "url": "https://www.jumia.com.eg/arion-food-processor-1000w-food-processor-1.2l-bowl-6-in-1-functions-dual-speed-pulse-control-model-ar-1000w-133659326.html",
+   "note": "الصفحة: Price: 1999 EGP، وAvailability: In stock. مفيش سعر قديم مكتوب على الصفحة دي."
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 2639,
+   "was": 3000,
+   "host": "jumia.com.eg",
+   "name": "الإعلان التاني — نفس الموديل AR-1000W",
+   "url": "https://www.jumia.com.eg/arion-food-processor-1000w-food-processor-1.2l-bowl-6-in-1-functions-dual-speed-pulse-control-model-ar-1000w-133936590.html",
+   "note": "الصفحة: EGP 2,639.00، وكان EGP 3,000.00، 4 units left، توصيل مجاني لـ6 أكتوبر."
+  }
+ ],
+ "facts": {
+  "low": 1999,
+  "high": 2639,
+  "gap": 640,
+  "listings": 2
+ }
+}

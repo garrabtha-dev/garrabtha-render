@@ -1,0 +1,24 @@
+{
+ "_note": "التعريفة الرسمية للاستخدام المنزلي، مقروءة من صفحة الجهاز الرسمي 2026-12-18 03:13 القاهرة.",
+ "source_url": "https://egyptera.org/ar/TarrifApril2026.aspx",
+ "source_name": "جهاز تنظيم مرفق الكهرباء وحماية المستهلك — تعريفة ابريل 2026",
+ "read_at": "2026-12-18T03:13:00+02:00",
+ "domestic_piasters_per_kwh": {
+  "0-50": 68.0,
+  "51-100": 78.0,
+  "101-1000__0-200": 95.0,
+  "101-1000__201-350": 155.0,
+  "101-1000__351-650": 195.0,
+  "over_650__0-1000": 210.0,
+  "over_1000": 258.0
+ },
+ "reading_note": "الجدول الرسمي مش شريحة واحدة متصلة: الشرائح 95/155/195 بتخص المستهلك اللي استهلاكه بين 101 و1000 ك.و.س، و210 بتخص اللي فوق 650. أي حساب لازم يحدد استهلاك البيت المفترض الأول، وبعد كده يحسب كيلوات الجهاز على الشريحة اللي بتقع فيها.",
+ "heater_candidate": {
+  "product": "Kumtel MH-2300 electric heater, 2300W, adjustable thermostat",
+  "price": 3049,
+  "was": 3999,
+  "stock": "4 units left",
+  "url": "https://www.jumia.com.eg/kumtel-electric-heater-2300w-with-2-heating-elements-adjustable-thermostat-tip-over-safety-protection-turkey-1-year-warranty-mh-2300-135388877.html",
+  "read_at": "2026-12-18T03:13:00+02:00"
+ }
+}

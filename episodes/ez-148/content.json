@@ -6,7 +6,6 @@
   "card": [
    "cards/product_{shape}.png",
    "cards/cheap_{shape}.png",
-   "cards/mid_{shape}.png",
    "cards/dear_{shape}.png",
    "cards/product_{shape}.png",
    "cards/product_{shape}.png"
@@ -16,11 +15,9 @@
    "audio/01.m4a",
    "audio/02.m4a",
    "audio/03.m4a",
-   "audio/04.m4a",
-   "audio/05.m4a"
+   "audio/04.m4a"
   ],
   "chart_data": [
-   null,
    null,
    null,
    null,
@@ -29,14 +26,13 @@
   ],
   "card_text": [
    {
-    "headline": "تلات إعلانات",
+    "headline": "إعلانين",
     "bullets": [
      "نفس الغسالة",
      "على جوميا"
     ],
     "image": null
    },
-   null,
    null,
    null,
    {

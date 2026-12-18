@@ -1,5 +1,5 @@
 {
- "_note": "نفس غسالة بوش SMS46NB20V على تلات إعلانات. كل رقم من صفحة الإعلان نفسه، مقروءة لايف 2026-12-18 02:28 القاهرة.",
+ "_note": "نفس غسالة بوش SMS46NB20V على إعلانين. كل رقم من صفحة الإعلان نفسه، مقروءة لايف 2026-12-18 02:28 القاهرة.",
  "read_at": "2026-12-18T02:28:00+02:00",
  "footer": "الأسعار يوم 18 ديسمبر 2026 الساعة 02:28 القاهرة — لحظة قراءة، وبتتغير",
  "hero": "img/cheap.jpg",
@@ -10,8 +10,7 @@
  "groups": [],
  "clip_cards": {
   "01": "cheap",
-  "02": "mid",
-  "03": "dear"
+  "02": "dear"
  },
  "line_cards": {},
  "charts": {},
@@ -32,17 +31,6 @@
    "note": "صفحة الإعلان: EGP 29,499.00، وكان EGP 31,000.00 (5%)، 4 units left."
   },
   {
-   "id": "mid",
-   "img": "img/mid.jpg",
-   "store": "Jumia",
-   "price": 29999,
-   "was": 40000,
-   "host": "jumia.com.eg",
-   "name": "إعلان تاني — نفس الموديل",
-   "url": "https://www.jumia.com.eg/bosch-series-4-free-standing-dishwasher-60-cm-14-set-6-programs-black-sms46nb20v-135389111.html",
-   "note": "صفحة الإعلان: EGP 29,999.00، وكان EGP 40,000.00 (25%)، 4 units left."
-  },
-  {
    "id": "dear",
    "img": "img/dear.jpg",
    "store": "Jumia",
@@ -58,6 +46,6 @@
   "low": 29499,
   "high": 35999,
   "spread": 6500,
-  "listings": 3
+  "listings": 2
  }
 }

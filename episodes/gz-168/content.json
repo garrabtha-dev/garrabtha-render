@@ -1,0 +1,67 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/a_{shape}.png",
+   "cards/b_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "إعلانين",
+    "bullets": [
+     "تليفزيون",
+     "على جوميا"
+    ],
+    "image": null
+   },
+   {
+    "headline": "نفس المقاس",
+    "bullets": [
+     "ونفس فور كيه"
+    ],
+    "image": null
+   },
+   null,
+   null,
+   {
+    "headline": "الفرق في الاسم",
+    "bullets": [
+     "مش في المقاس"
+    ],
+    "image": null
+   },
+   {
+    "headline": "افتح الصفحة",
+    "bullets": [
+     "السعر بيتغير"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "نفس المقاس",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "الأسعار لحظة القراءة، وبتتغير"
+ }
+}

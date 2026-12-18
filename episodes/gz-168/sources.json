@@ -1,0 +1,32 @@
+{
+ "gap": {
+  "url": "https://www.jumia.com.eg/ata-smart-tv-55-inches-ata55uos-4k-uhd-135246270.html",
+  "read_at": "2026-12-18",
+  "quote": "EGP 15,299.00 | EGP 17,099.00 | Few units left"
+ },
+ "low": {
+  "url": "https://www.jumia.com.eg/ata-smart-tv-55-inches-ata55uos-4k-uhd-135246270.html",
+  "read_at": "2026-12-18",
+  "quote": "EGP 15,299.00"
+ },
+ "high": {
+  "url": "https://www.jumia.com.eg/lg-nano-4k-uhd-smart-55-inch-55nu830b6la-135285636.html",
+  "read_at": "2026-12-18",
+  "quote": "EGP 21,899.00 | EGP 29,999.00 | In stock"
+ },
+ "listings": {
+  "url": "https://www.jumia.com.eg/lg-nano-4k-uhd-smart-55-inch-55nu830b6la-135285636.html",
+  "read_at": "2026-12-18",
+  "quote": "EGP 21,899.00"
+ },
+ "a": {
+  "url": "https://www.jumia.com.eg/ata-smart-tv-55-inches-ata55uos-4k-uhd-135246270.html",
+  "read_at": "2026-12-18",
+  "quote": "EGP 15,299.00"
+ },
+ "b": {
+  "url": "https://www.jumia.com.eg/lg-nano-4k-uhd-smart-55-inch-55nu830b6la-135285636.html",
+  "read_at": "2026-12-18",
+  "quote": "EGP 21,899.00"
+ }
+}

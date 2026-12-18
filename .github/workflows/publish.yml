@@ -32,6 +32,10 @@ on:
     - cron: "10 18 * * *"
   workflow_dispatch:
     inputs:
+      synthetic_only:
+        description: "Only make sure every published video carries containsSyntheticMedia=true, then stop"
+        type: boolean
+        default: false
       episode:
         description: "Episode package whose youtube.json holds the public metadata (e.g. ep12). Empty = use state/*.json"
         required: false
@@ -61,6 +65,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Declare the synthetic-media disclosure on every published video
+        # Marwan's rule, 2026-12-18: every video carries containsSyntheticMedia=true.
+        # A video that went live through publishAt has answered with the field null,
+        # so this sets it on the video itself and reads it back.
+        if: github.event.inputs.synthetic_only == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GZ_CLIENT_ID: ${{ secrets.GZ_CLIENT_ID }}
+          GZ_CLIENT_SECRET: ${{ secrets.GZ_CLIENT_SECRET }}
+          GZ_REFRESH_TOKEN: ${{ secrets.GZ_REFRESH_TOKEN }}
+          AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
+          AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
+          AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
+          EP: ${{ github.event.inputs.episode }}
+        run: |
+          set -euo pipefail
+          args=()
+          [ -n "$EP" ] && args+=(--episode "$EP")
+          python3 tools/declare_synthetic.py "${args[@]+"${args[@]}"}"
 
       - name: Flip the ids named on the dispatch
         if: github.event_name == 'workflow_dispatch' && github.event.inputs.ids != ''

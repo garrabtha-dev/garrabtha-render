@@ -1,48 +1,48 @@
 {
  "monthly": {
-  "url": "https://egyptera.org/ar/BillCalcApp1/billcalc1.aspx",
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
   "read_at": "2026-12-18",
-  "quote": "357 ك.و.س -> الشريحة الخامسة -> 436.15 جنيه قيمة استهلاك على تعريفة ابريل 2026؛ وبزيادة 12% على 2.184 جنيه للكيلو الفرق 620 جنيه في الشهر"
+  "quote": "200 ك.و.س = 230 جنيه، 300 = 403، 400 = 597: التعريفة تصاعدية 1.15 ثم 1.73 ثم 2.14؛ الفرق 331.98 جنيه في الشهر"
  },
  "season": {
-  "url": "https://egyptera.org/ar/BillCalcApp1/billcalc1.aspx",
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
   "read_at": "2026-12-18",
-  "quote": "620 جنيه في الشهر × 3 شهور موسم = 1860 جنيه"
+  "quote": "331.98 × 3 شهور = 995.94 جنيه"
  },
  "kwh": {
-  "url": "https://egyptera.org/ar/BillCalcApp1/billcalc1.aspx",
+  "url": "https://www.jumia.com.eg/kumtel-electric-heater-2300w-with-2-heating-elements-adjustable-thermostat-tip-over-safety-protection-turkey-1-year-warranty-mh-2300-135388877.html",
   "read_at": "2026-12-18",
   "quote": "2300 وات × 3 ساعات × 30 يوم = 207 ك.و.س"
  },
  "before_kwh": {
-  "url": "https://egyptera.org/ar/BillCalcApp1/billcalc1.aspx",
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
   "read_at": "2026-12-18",
-  "quote": "افتراض البيت: 150 ك.و.س في الشهر قبل الدفاية"
+  "quote": "افتراض البيت: 150 ك.و.س قبل الدفاية"
  },
  "after_kwh": {
-  "url": "https://egyptera.org/ar/BillCalcApp1/billcalc1.aspx",
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
   "read_at": "2026-12-18",
-  "quote": "150 + 207 = 357 ك.و.س، الشريحة الخامسة (351-650)"
+  "quote": "150 + 207 = 357 ك.و.س"
  },
  "watts": {
   "url": "https://www.jumia.com.eg/kumtel-electric-heater-2300w-with-2-heating-elements-adjustable-thermostat-tip-over-safety-protection-turkey-1-year-warranty-mh-2300-135388877.html",
   "read_at": "2026-12-18",
-  "quote": "Kumtel Electric Heater 2300W with 2 Heating Elements"
+  "quote": "Kumtel Electric Heater 2300W"
  },
  "hours": {
-  "url": "https://egyptera.org/ar/BillCalcApp1/billcalc1.aspx",
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
   "read_at": "2026-12-18",
   "quote": "افتراض التشغيل: 3 ساعات في اليوم"
  },
  "before_bill": {
-  "url": "https://egyptera.org/ar/BillCalcApp1/billcalc1.aspx",
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
   "read_at": "2026-12-18",
-  "quote": "150 × 1.064 = 159.60 جنيه"
+  "quote": "150 × 1.15 = 172.50 جنيه"
  },
  "after_bill": {
-  "url": "https://egyptera.org/ar/BillCalcApp1/billcalc1.aspx",
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
   "read_at": "2026-12-18",
-  "quote": "357 × 2.184 = 779.69 جنيه"
+  "quote": "230 + 150×1.73 + 7×2.14 = 504.48 جنيه"
  },
  "price": {
   "url": "https://www.jumia.com.eg/kumtel-electric-heater-2300w-with-2-heating-elements-adjustable-thermostat-tip-over-safety-protection-turkey-1-year-warranty-mh-2300-135388877.html",
@@ -55,8 +55,8 @@
   "quote": "EGP 3,049.00"
  },
  "season_months": {
-  "url": "https://egyptera.org/ar/BillCalcApp1/billcalc1.aspx",
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
   "read_at": "2026-12-18",
-  "quote": "افتراض الموسم: 3 شهور (ديسمبر - فبراير)"
+  "quote": "افتراض الموسم: 3 شهور"
  }
 }

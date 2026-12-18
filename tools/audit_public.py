@@ -208,6 +208,7 @@ def main():
                 channels.append({"channel": ch, "videos": [], "error": str(exc), "empty": False})
 
     findings = 0
+    legacy = 0
     unverified = []
     cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=a.undeclared_hours)
     for c in channels:
@@ -234,13 +235,15 @@ def main():
                     fresh = True
                 if not fresh:
                     verdict, why = "undeclared", why + " (older than %dh, not news)" % a.undeclared_hours
-            if verdict not in ("ok", "undeclared"):
+            if verdict == "LEGACY":
+                legacy += 1
+            elif verdict not in ("ok", "undeclared"):
                 findings += 1
             print("  %-18s %s %-7s %s %s | %s" % (
                 verdict, v["id"], v.get("privacy", "?"), v.get("publishedAt", "")[:19],
                 (v.get("title") or "")[:52], why))
-    print("findings: %d | unverified channels: %s" % (
-        findings, ", ".join(unverified) if unverified else "none"))
+    print("findings: %d | legacy: %d | unverified channels: %s" % (
+        findings, legacy, ", ".join(unverified) if unverified else "none"))
     if findings:
         return 1
     return 2 if unverified else 0

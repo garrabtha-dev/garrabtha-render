@@ -5,44 +5,44 @@
  "footnote": "التعريفة الرسمية أغسطس 2026 | بيت 150 ك.و.س | 3 ساعات في اليوم | موسم 3 شهور",
  "cards": {
   "00": {
-   "headline": "620 جنيه في الشهر",
+   "headline": "620",
    "bullets": [
-    "زيادة على الفاتورة"
+    "جنيه في الشهر"
    ],
    "thumb": "img/main.jpg"
   },
   "02": {
-   "headline": "207 كيلو",
+   "headline": "207",
    "bullets": [
-    "في الشهر"
+    "كيلو في الشهر"
    ],
    "thumb": "img/main.jpg"
   },
   "03": {
-   "headline": "150 كيلو",
+   "headline": "150",
    "bullets": [
     "قبل الدفاية"
    ],
    "thumb": "img/main.jpg"
   },
   "04": {
-   "headline": "357 كيلو",
+   "headline": "357",
    "bullets": [
     "فالشريحة اتغيرت"
    ],
    "thumb": "img/main.jpg"
   },
   "05": {
-   "headline": "1860 جنيه",
+   "headline": "1860",
    "bullets": [
-    "في الموسم"
+    "جنيه في الموسم"
    ],
    "thumb": "img/main.jpg"
   },
   "06": {
-   "headline": "2300 وات",
+   "headline": "2300",
    "bullets": [
-    "3 ساعات في اليوم"
+    "وات، 3 ساعات في اليوم"
    ],
    "thumb": "img/main.jpg"
   },

@@ -714,6 +714,93 @@ def compose_listing(img_path, out_path, size=(1920, 1080), font_path=FONT_DEFAUL
     return out_path
 
 
+
+def compose_grid_card(thumb, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
+                      number="", caption="", badge="", label="", footnote=""):
+    """One grid for every card: image on top, the number huge, the caption under it.
+
+    Marwan, 2026-12-18: every card must sit on the same grid so that when the card
+    changes the viewer sees only the number change, not a new design. The number is
+    drawn alone in the headline and sized to the frame; the words live under it.
+    """
+    W, H = size
+    landscape = W > H
+    DIR = {"direction": "rtl"} if HAVE_RAQM else {}
+    BG, GREEN, WHITE, MUTED = (15, 23, 42), (34, 197, 94), (255, 255, 255), (203, 213, 225)
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img, "RGBA")
+    pad = int(W * (0.045 if landscape else 0.060))
+
+    f_label = ImageFont.truetype(str(font_path), max(15, int(W * (0.016 if landscape else 0.026))))
+    lab = shape(str(label))
+    lb = d.textbbox((0, 0), lab, font=f_label)
+    lw, lh = lb[2] - lb[0], lb[3] - lb[1]
+    cpx, cpy = int(f_label.size * 0.55), int(f_label.size * 0.40)
+    d.rounded_rectangle([pad, pad, pad + lw + 2 * cpx, pad + lh + 2 * cpy],
+                        radius=int((lh + 2 * cpy) * 0.30), fill=GREEN)
+    d.text((pad + cpx - lb[0], pad + cpy - lb[1]), lab, font=f_label, fill=(4, 33, 15), **DIR)
+
+    f_badge = ImageFont.truetype(str(font_path), max(20, int(W * (0.026 if landscape else 0.044))))
+    f_badge = fit_font(d, shape(str(badge)), font_path, f_badge.size,
+                       W - pad - (pad + lw + 2 * cpx) - int(W * 0.03),
+                       min_px=max(14, int(W * 0.018)), direction=DIR.get("direction"))
+    d.text((W - pad, pad), shape(str(badge)), font=f_badge, fill=GREEN, anchor="ra", **DIR)
+
+    if landscape:
+        tile_w, tile_h = int(W * 0.30), int(H * 0.66)
+        ix = W - pad - tile_w
+        text_w = ix - 2 * pad
+        cx = pad + text_w // 2
+    else:
+        tile_w, tile_h = int(W * 0.58), int(H * 0.26)
+        ix = (W - tile_w) // 2
+        text_w = W - 2 * pad
+        cx = W // 2
+
+    f_num = fit_font(d, shape(str(number)), font_path,
+                     int(H * (0.34 if landscape else 0.23)), text_w,
+                     min_px=int(W * 0.05), direction=DIR.get("direction"))
+    f_cap = fit_font(d, shape(str(caption)), font_path,
+                     int(W * (0.030 if landscape else 0.050)), text_w,
+                     min_px=max(16, int(W * 0.024)), direction=DIR.get("direction"))
+    nb = d.textbbox((0, 0), shape(str(number)), font=f_num, **DIR)
+    cb = d.textbbox((0, 0), shape(str(caption)), font=f_cap, **DIR)
+    num_h, cap_h = nb[3] - nb[1], cb[3] - cb[1]
+    g2 = int(num_h * 0.16)
+    if landscape:
+        block_h = num_h + g2 + cap_h
+        top = (H - block_h) // 2
+        iy = (H - tile_h) // 2
+    else:
+        g1 = int(H * 0.050)
+        block_h = tile_h + g1 + num_h + g2 + cap_h
+        iy = max(int(H * 0.075), int((H * 0.155 + H * 0.945) / 2 - block_h / 2))
+        top = iy + tile_h + g1
+
+    d.rounded_rectangle([ix, iy, ix + tile_w, iy + tile_h], radius=int(tile_w * 0.05),
+                        fill=(255, 255, 255))
+    try:
+        art = Image.open(thumb).convert("RGB")
+        inner_w, inner_h = int(tile_w * 0.88), int(tile_h * 0.88)
+        sc = min(inner_w / art.width, inner_h / art.height)
+        art = art.resize((max(1, int(art.width * sc)), max(1, int(art.height * sc))), Image.LANCZOS)
+        img.paste(art, (ix + (tile_w - art.width) // 2, iy + (tile_h - art.height) // 2))
+    except Exception:
+        pass
+
+    d.text((cx, top - nb[1]), shape(str(number)), font=f_num, fill=WHITE, anchor="ma", **DIR)
+    d.text((cx, top + num_h + g2 - cb[1]), shape(str(caption)), font=f_cap, fill=MUTED,
+           anchor="ma", **DIR)
+
+    if footnote:
+        f_foot = ImageFont.truetype(str(font_path), max(14, int(W * (0.015 if landscape else 0.024))))
+        d.text((W - pad, H - int(H * (0.055 if landscape else 0.040))), shape(str(footnote)),
+               font=f_foot, fill=MUTED, anchor="ra", **DIR)
+    Path(out_path).parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path)
+    return out_path
+
+
 def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
                  headline="", bullets=(), thumb=None, badge="إزاي تختار",
                  label="مراجعة مواصفات - مش تجربة عملية",
@@ -738,6 +825,12 @@ def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
     # a small fixed product thumbnail on every card: a text-only frame with one
     # flat background is what made the first cost-of-use cut feel static
     has_thumb = thumb is not None and Path(thumb).exists()
+    if has_thumb:
+        # the unified grid replaces the old layout entirely: one card = image,
+        # number, caption, footer, in the same places on every card
+        return compose_grid_card(thumb, out_path, size=size, font_path=font_path,
+                                 number=headline, caption=(bullets[0] if bullets else ""),
+                                 badge=badge, label=label, footnote=footnote)
     pad = int(W * (0.055 if landscape else 0.065))
 
     def font(frac, floor, mult=1.0):

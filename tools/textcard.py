@@ -757,8 +757,14 @@ def compose_grid_card(thumb, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
         text_w = W - 2 * pad
         cx = W // 2
 
-    f_num = fit_font(d, shape(str(number)), font_path,
-                     int(H * (0.34 if landscape else 0.23)), text_w,
+    # a number and a sentence are not the same type: the number is sized to the
+    # frame, a phrase gets a fixed, smaller size and never grows to fill it
+    # (Marwan, 2026-12-18: "سيناريو" came out at number size and read as a title)
+    _is_num = any(ch.isdigit() for ch in str(number)) and not any(
+        "\u0600" <= ch <= "\u06FF" for ch in str(number))
+    _target = (int(H * (0.34 if landscape else 0.23)) if _is_num
+               else int(W * (0.052 if landscape else 0.082)))
+    f_num = fit_font(d, shape(str(number)), font_path, _target, text_w,
                      min_px=int(W * 0.05), direction=DIR.get("direction"))
     f_cap = fit_font(d, shape(str(caption)), font_path,
                      int(W * (0.030 if landscape else 0.050)), text_w,

@@ -10,7 +10,6 @@
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
    "cards/product_{shape}.png"
   ],
   "voice": [
@@ -20,11 +19,9 @@
    "audio/03.m4a",
    "audio/04.m4a",
    "audio/05.m4a",
-   "audio/06.m4a",
-   "audio/07.m4a"
+   "audio/06.m4a"
   ],
   "chart_data": [
-   null,
    null,
    null,
    null,
@@ -73,14 +70,8 @@
    {
     "headline": "996",
     "bullets": [
-     "جنيه في الموسم"
-    ],
-    "thumb": "img/main.jpg"
-   },
-   {
-    "headline": "سيناريو",
-    "bullets": [
-     "مش فاتورة"
+     "جنيه في الموسم",
+     "سيناريو بيت مش فاتورة"
     ],
     "thumb": "img/main.jpg"
    }

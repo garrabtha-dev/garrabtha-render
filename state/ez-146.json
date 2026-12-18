@@ -5,5 +5,28 @@
     "16x9": "y90ADukzbvI",
     "short": "LxZhYQ4vvgs"
   },
-  "published_at": null
+  "published_at": "2026-12-18T00:20:00Z",
+  "read_back": {
+    "at": "2026-12-18T00:20Z",
+    "y90ADukzbvI": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT33S",
+      "size": "1920x1080",
+      "commentCount": "1"
+    },
+    "LxZhYQ4vvgs": {
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT19S",
+      "size": "1080x1920",
+      "commentCount": "1"
+    }
+  },
+  "comment": {
+    "method": "cloud-browser UI, ezaytekhtar session",
+    "y90ADukzbvI": "posted, visible as @ezaytekhtar",
+    "LxZhYQ4vvgs": "posted, visible as @ezaytekhtar",
+    "confirmed": "commentCount=1 on both at 00:21Z"
+  }
 }

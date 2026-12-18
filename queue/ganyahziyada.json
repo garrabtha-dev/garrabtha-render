@@ -3590,7 +3590,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-166",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/winning-star-2000w-infrared-cooker-135291692.html|https://www.jumia.com.eg/lexical-induction-cooker-lic-2782-135427582.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 10:50 القاهرة",
    "vote": {
@@ -3601,7 +3601,12 @@
    },
    "voted_at": null,
    "note": "WINNING STAR سطح طبخ إنفراريد 2000 واط: EGP 2,465.00 وكان 2,900.00، '5 units left'، Add to cart؛ LEXICAL LIC-2782 سطح إندكشن: EGP 2,249.00 وكان 3,650.00، '6 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:50 القاهرة. الفئة جديدة على القناة: مفيش سطح طبخ كهربائي في آخر 30 فيديو. صفحة LEXICAL مش كاتبة الواط في العنوان، فمش هنقول رقم قدرة ليها من غير ما يكون على الصفحة. | اتعادت القراءة لايف 2026-12-18 06:35 القاهرة: إنفراريد 2,465 (وكان 2,900، 5 units left)، إندكشن 2,249 (وكان 3,650، 6 units left). الفرق 216.",
-   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:50 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing."
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:50 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing.",
+   "video_ids": {
+    "16x9": "t9g3XKepdO4",
+    "short": "3WOU20ebjis"
+   },
+   "published_note": "اتنشرت 2026-12-18، الطويل والشورت public مقروءين من الـAPI بعد الفليب. كومنت الأفلييت اتعمل من المتصفح على @ganyahziyada واتأكد."
   },
   {
    "id": "gz-167",

@@ -1360,14 +1360,14 @@
   "S8pV7iTYG04": {
    "episode": "gz-174",
    "shape": "16x9",
-   "allowed": "private",
-   "note": "declared by the upload step at private"
+   "allowed": "public",
+   "note": "uploaded private, flipped to public on purpose by publish.yml run 50222787964 and read back public"
   },
   "Wm4faFGw3L0": {
    "episode": "gz-174",
    "shape": "short",
-   "allowed": "private",
-   "note": "declared by the upload step at private"
+   "allowed": "public",
+   "note": "uploaded private, flipped to public on purpose by publish.yml run 50222787964 and read back public"
   }
  }
 }

@@ -317,6 +317,14 @@ def main():
                 results[shape] = {"id": vid, "error": "not on this channel"}
                 continue
             print("   before: %s" % json.dumps(before, ensure_ascii=False))
+            # A video uploaded public at insert already carries the disclosure, and
+            # every videos.update resends the whole status object - which is what
+            # stripped containsSyntheticMedia on 2026-12-18. Nothing to rewrite here,
+            # so leave it untouched (main's upload path, 2026-12-18).
+            if before["privacy"] == "public" and before.get("containsSyntheticMedia") is True:
+                print("   already public with the disclosure set, leaving it alone")
+                results[shape] = {"id": vid, "privacy": "public", "synthetic": True}
+                continue
             if before["privacy"] == "public":
                 print("   already public, rewriting the metadata only")
                 # drop publishAt so a stale schedule cannot fight the state

@@ -1,0 +1,51 @@
+{
+ "_note": "نفس جهاز البخار GST2400-B5 على إعلانين. كل رقم من صفحة الإعلان نفسه، مقروءة لايف 2026-12-18 04:21 القاهرة.",
+ "read_at": "2026-12-18T04:21:00+02:00",
+ "footer": "الأسعار يوم 18 ديسمبر 2026 الساعة 04:21 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "a",
+  "03": "b"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون لجهاز البخار ده."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 5549,
+   "was": 6708.74,
+   "host": "jumia.com.eg",
+   "name": "الإعلان الأول — بلاك أند ديكر GST2400-B5",
+   "url": "https://www.jumia.com.eg/blackdecker-twin-pole-garment-steamer-2400w-white-gst2400-b5-133497734.html",
+   "note": "الصفحة: EGP 5,549.00، وكان EGP 6,708.74، 8 units left."
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 6999,
+   "was": 8199,
+   "host": "jumia.com.eg",
+   "name": "الإعلان التاني — نفس الموديل، International Warranty",
+   "url": "https://www.jumia.com.eg/blackdecker-twin-pole-garment-steamer-2400w-white-gst2400-b5-international-warranty-131933690.html",
+   "note": "الصفحة: EGP 6,999.00، وكان EGP 8,199.00، 3 units left."
+  }
+ ],
+ "facts": {
+  "low": 5549,
+  "high": 6999,
+  "gap": 1450,
+  "listings": 2
+ }
+}

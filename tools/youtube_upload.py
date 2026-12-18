@@ -374,6 +374,23 @@ def main():
     p.add_argument("--dry-run", action="store_true")
     args = p.parse_args()
 
+    # A publishAt in the past is not a schedule: YouTube accepts it and publishes
+    # the video immediately (aw-093, 2026-12-18 02:15Z: the slot was written as
+    # 01:25Z, one hour behind because Cairo is UTC+2, and both videos went public
+    # at once). Refuse it here, where the mistake is still cheap.
+    if args.publish_at:
+        import datetime as _dt
+        try:
+            _want = _dt.datetime.fromisoformat(args.publish_at.replace("Z", "+00:00"))
+            if _want.tzinfo is None:
+                _want = _want.replace(tzinfo=_dt.timezone.utc)
+        except ValueError:
+            raise SystemExit("publish_at %r is not an RFC3339 instant" % args.publish_at)
+        if _want <= _dt.datetime.now(_dt.timezone.utc):
+            raise SystemExit(
+                "publish_at %s is in the past (now %s) - YouTube would publish at once"
+                % (args.publish_at, _dt.datetime.now(_dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")))
+
     if not os.path.exists(args.file):
         die("no such file: " + args.file)
     with open(args.metadata, encoding="utf-8") as fh:

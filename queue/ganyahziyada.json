@@ -3759,7 +3759,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/blackdecker-twin-pole-garment-steamer-2400w-white-gst2400-b5-133497734.html|https://www.jumia.com.eg/blackdecker-twin-pole-garment-steamer-2400w-white-gst2400-b5-international-warranty-131933690.html",
    "note": "مقروء لايف 2026-12-17 20:02 القاهرة. إعلان A (133497734): EGP 5,399.00 وكان 6,708.74، 'Few units left'، توصيل مجاني لـ6 أكتوبر. إعلان B (131933690): EGP 6,499.00 وكان 8,199.00، '3 units left'، وعنوانه فيه (International Warranty). نفس الموديل GST2400-B5، 2400 واط، قائمين. الفرق 1,100 جنيه (20.4%). قناة gz ما عملتش جهاز بخار ملابس قبل كده.",
    "vote": {
@@ -3767,6 +3767,10 @@
     "gemini": "arithmetic consistent; vacuum and steamer worth a short; the 640 processor gap probably does not need a video unless it is about the accessories - a judgment, no wrong fact named",
     "meta": "not asked this round",
     "grok": "missing"
+   },
+   "video_ids": {
+    "16x9": "5uEhkzjMV5w",
+    "short": "4czPMjzBV7k"
    }
   },
   {

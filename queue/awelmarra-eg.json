@@ -5555,7 +5555,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "source_hint": "https://en.wikipedia.org/wiki/Helwan",
    "note": "كتبه الويك 2026-12-17 18:32. المصدر صفحة ويكيبيديا Helwan مقروءة 18:30. الأرقام: حوض قطره 8 متر (1868)، و1849 دكتور مدرسة الطب. المراجعين: ChatGPT أكد إن الأرقام متسقة وطلب حاجتين: (1) مانقولش إن الدكتور أثبت العلاج - قلنا 'كتب عن فوائد المية'، (2) أصل اسم حلوان من 'عين السمك' مش مؤكد، فشيلت سطر الاشتقاق من الحلقة خالص. Gemini أكد إن 1849 و1868 و8 متر متسقة، ونبه على وصف تبطين الحوض؛ الاقتباس من الصفحة نفسه بيقول 'lined with limestone' فالسطر مطابق للمصدر. Meta مش مسؤول في الجولة دي. grok: missing.",
    "vote": {
@@ -5563,6 +5563,10 @@
     "gemini": "1849 / 1868 / 8 m consistent; check the lining wording - the page's own sentence says 'lined with limestone', which is what the line says",
     "meta": null,
     "grok": "missing"
+   },
+   "video_ids": {
+    "16x9": "MpqaM1P1a2M",
+    "short": "w-0Mm7xtYbA"
    }
   },
   {

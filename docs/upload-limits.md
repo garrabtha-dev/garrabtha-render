@@ -160,3 +160,14 @@ Marwan's correction, after a day where ez and aw each shipped four Shorts and no
 - `tools/daily_report.py` is the nightly count in that shape: per channel, how many longs and
   Shorts went public, how many uploads were used against the observed cap, and whether the day
   is a failure. A day with no long on a channel that still has room is the failure to report.
+
+## قاعدتان بعد 2026-12-18 (من مروان، عبر main)
+
+**١) أي عملية API بالجملة (sweep، إصلاح جماعي، تحديث ميتاداتا لكل الفيديوهات) بتتشغّل على تلات مراحل:**
+   - تتأكد من الكوتة المتبقية قبل ما تبدأ (تشوف الكمية اللي هتتصرف، ومقارنتها باللي فاضل، والرفع محسوب).
+   - تتنفذ على ٢–٣ فيديو الأول، وتتقرا النتيجة من الـAPI — مش «رجع 200» بس، لازم القيمة تتخزن فعلاً.
+   - لو الـ٢–٣ نجحوا فعلاً، تتوسع على الباقي. لو مش بينفع، تتوقف من غير ما تصرف الباقي.
+
+**٢) الرفع أولوية على أي عملية تانية.** لو الكوتة مش كافية للرفع ولسweep مع بعض، الرفع بياخد الكوتة، وأي حاجة تانية تتنفذ في وقت فراغها.
+
+السبب: في 2026-12-18 تشغيل sweep على كل الفيديوهات دفعة واحدة خد الكوتة، وطلع مش نافع أصلاً (يوتيوب مش بيحفظ containsSyntheticMedia من videos.update)، والرفع وقف نص يوم. الـ٢–٣ فيديو كانوا هيكشفوا ده من غير الخسارة دي.

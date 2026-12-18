@@ -774,7 +774,7 @@ def compose_grid_card(thumb, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
     else:
         g1 = int(H * 0.050)
         block_h = tile_h + g1 + num_h + g2 + cap_h
-        iy = max(int(H * 0.075), int((H * 0.155 + H * 0.945) / 2 - block_h / 2))
+        iy = max(int(H * 0.075), int((H * 0.120 + H * 0.950) / 2 - block_h / 2))
         top = iy + tile_h + g1
 
     d.rounded_rectangle([ix, iy, ix + tile_w, iy + tile_h], radius=int(tile_w * 0.05),

@@ -716,7 +716,7 @@ def compose_listing(img_path, out_path, size=(1920, 1080), font_path=FONT_DEFAUL
 
 
 def compose_grid_card(thumb, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
-                      number="", caption="", badge="", label="", footnote=""):
+                      number="", caption="", note="", badge="", label="", footnote=""):
     """One grid for every card: image on top, the number huge, the caption under it.
 
     Marwan, 2026-12-18: every card must sit on the same grid so that when the card
@@ -797,6 +797,11 @@ def compose_grid_card(thumb, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
     d.text((cx, top - nb[1]), shape(str(number)), font=f_num, fill=WHITE, anchor="ma", **DIR)
     d.text((cx, top + num_h + g2 - cb[1]), shape(str(caption)), font=f_cap, fill=MUTED,
            anchor="ma", **DIR)
+    if note:
+        f_note = fit_font(d, shape(str(note)), font_path, int(f_cap.size * 0.72), text_w,
+                          min_px=max(13, int(W * 0.018)), direction=DIR.get("direction"))
+        d.text((cx, top + num_h + g2 + cap_h + int(f_note.size * 0.55)),
+               shape(str(note)), font=f_note, fill=(148, 163, 184), anchor="ma", **DIR)
 
     if footnote:
         f_foot = ImageFont.truetype(str(font_path), max(14, int(W * (0.015 if landscape else 0.024))))
@@ -836,6 +841,7 @@ def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
         # number, caption, footer, in the same places on every card
         return compose_grid_card(thumb, out_path, size=size, font_path=font_path,
                                  number=headline, caption=(bullets[0] if bullets else ""),
+                                 note=(bullets[1] if len(bullets) > 1 else ""),
                                  badge=badge, label=label, footnote=footnote)
     pad = int(W * (0.055 if landscape else 0.065))
 

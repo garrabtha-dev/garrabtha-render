@@ -60,7 +60,10 @@ def probe(path):
             continue
         # every listing must look like the same product: two shared content words
         words = [w for _, w in items]
-        same = [w for w in words if sum(1 for o in words if len(w & o) >= 2) >= len(words) - 1]
+        # three shared content words, not two: a router group built on "AC1200" shares
+        # "router/wireless" and nothing else, and a laptop group built on a chassis code
+        # shares everything except the CPU that makes it a different machine.
+        same = [w for w in words if sum(1 for o in words if len(w & o) >= 3) >= len(words) - 1]
         if len(same) < MIN_LISTINGS:
             continue
         spread = max(prices) - min(prices)

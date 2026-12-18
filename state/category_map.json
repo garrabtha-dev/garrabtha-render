@@ -1,8 +1,15 @@
 {
- "_note": "خريطة أقسام ez: قسم قابل للبناء = نفس الموديل على 3+ إعلانات بفرق 300+ جنيه. قسم مستخدم = نزل فيه فيديو خلال آخر 7 أيام. | ملاحظة 2026-12-18: الموديل لازم يتأكد من العنوان (نفس الموديل بالحرف) مش من كود زي POTS18/PRO80 اللي بيجمع منتجات مختلفة.",
+ "_note": "خريطة أقسام ez: قسم قابل للبناء = نفس الموديل على 3+ إعلانات بفرق 300+ جنيه. قسم مستخدم = نزل فيه فيديو خلال آخر 7 أيام. | 2026-12-18 02:05: الحصاد الآلي بيعرض مرشحين، وكل مرشح بيتأكد من عناوين إعلاناته قبل ما يتحسب متاح. سبعة مرشحين اتراجعوا: 3 متاحين فعلاً (حلة ضغط، ممسحة بخار، غسالة أطباق) و4 مرفوضين (كود مقاس/فئة مش موديل).",
  "generated": "2026-12-18",
  "window_days": 7,
  "categories": [
+  {
+   "category": "aircon",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
   {
    "category": "airfryer",
    "status": "used",
@@ -17,6 +24,39 @@
    }
   },
   {
+   "category": "airfryer2",
+   "status": "used",
+   "last_used": "2026-12-14",
+   "days_since": 4,
+   "best": {
+    "model": "SAF80W-B5",
+    "listings": 3,
+    "min": 5099.0,
+    "max": 5599.0,
+    "spread": 500.0
+   }
+  },
+  {
+   "category": "blender",
+   "status": "used",
+   "last_used": "2026-12-12",
+   "days_since": 6,
+   "best": {
+    "model": "BLM45",
+    "listings": 3,
+    "min": 3099.0,
+    "max": 3499.0,
+    "spread": 400.0
+   }
+  },
+  {
+   "category": "camera",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
    "category": "cookware",
    "status": "rejected",
    "last_used": null,
@@ -28,10 +68,73 @@
     "max": 9750.0,
     "spread": 7751.0
    },
-   "why": "الـ\"موديل\" اللي الجمعه (POTS18 / PRO80) مش موديل: طقمات مقاسات مختلفة وأريستون موديلين (PRO 80 H مقابل RUBIS PRO 80 V). مش زوج حقيقي."
+   "why": "POTS18 كود مقاس مش موديل: طقمات 7/9/10/14/18 قطعة ومن ماركتين."
+  },
+  {
+   "category": "dishwasher",
+   "status": "available",
+   "last_used": null,
+   "days_since": null,
+   "best": {
+    "model": "SMS46NB20V",
+    "listings": 3,
+    "min": 29499.0,
+    "max": 35999.0,
+    "spread": 6500.0
+   },
+   "why": "سامسونج SMS46NB20V: 3 إعلانات 29,499-35,999 — نفس الموديل، محتاج قراءة صفحات."
+  },
+  {
+   "category": "dryer",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "dumbbell",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "epilator",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "fan2",
+   "status": "empty",
+   "last_used": "2026-12-17",
+   "days_since": 1,
+   "best": null
   },
   {
    "category": "grill",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "hairbrush",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "hairdryer",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "handblender",
    "status": "empty",
    "last_used": null,
    "days_since": null,
@@ -52,6 +155,34 @@
    "best": null
   },
   {
+   "category": "highchair",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "hood",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "hosepipe",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "iron",
+   "status": "empty",
+   "last_used": "2026-12-16",
+   "days_since": 2,
+   "best": null
+  },
+  {
    "category": "join",
    "status": "empty",
    "last_used": null,
@@ -66,6 +197,55 @@
    "best": null
   },
   {
+   "category": "kettleelectric",
+   "status": "empty",
+   "last_used": "2026-12-13",
+   "days_since": 5,
+   "best": null
+  },
+  {
+   "category": "keyboard",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "knifeset",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "laptop",
+   "status": "rejected",
+   "last_used": null,
+   "days_since": null,
+   "best": {
+    "model": "LOQ15IRX9",
+    "listings": 5,
+    "min": 62700.0,
+    "max": 76490.0,
+    "spread": 13790.0
+   },
+   "why": "LOQ15IRX9 نفس الشاسيه بمعالجات مختلفة (i5-13450HX مقابل i7-13645HX/13650HX) — مش نفس الماكينة."
+  },
+  {
+   "category": "lawnmower",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "mincer",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
    "category": "mixer",
    "status": "empty",
    "last_used": "2026-12-16",
@@ -73,8 +253,29 @@
    "best": null
   },
   {
+   "category": "mouse",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "oven",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "petcage",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
    "category": "powerbank",
-   "status": "used",
+   "status": "rejected",
    "last_used": "2026-12-15",
    "days_since": 3,
    "best": {
@@ -83,21 +284,112 @@
     "min": 444.0,
     "max": 2999.0,
     "spread": 2555.0
-   }
+   },
+   "why": "BANK10000MAH سعة مش موديل: عشرة منتجات مختلفة."
   },
   {
-   "category": "sandwich",
+   "category": "pressurecooker",
    "status": "available",
    "last_used": null,
    "days_since": null,
+   "best": {
+    "model": "PCP1010-B5",
+    "listings": 3,
+    "min": 6399.0,
+    "max": 11999.0,
+    "spread": 5600.0
+   },
+   "why": "بلاك أند ديكر PCP1010-B5، 10 لتر 1350 وات: 6,399 / 7,199 / 11,999 — نفس الموديل، محتاج قراءة صفحات."
+  },
+  {
+   "category": "printer",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "router",
+   "status": "rejected",
+   "last_used": null,
+   "days_since": null,
+   "best": {
+    "model": "AC1200",
+    "listings": 5,
+    "min": 2239.0,
+    "max": 3999.0,
+    "spread": 1760.0
+   },
+   "why": "AC1200 فئة واي فاي مش موديل: Archer C54/C6/VR300/VR400 وD-Link مختلفة."
+  },
+  {
+   "category": "sandwich",
+   "status": "used",
+   "last_used": "2026-12-17",
+   "days_since": 1,
    "best": {
     "model": "SMM02",
     "listings": 3,
     "min": 1979.0,
     "max": 2699.0,
     "spread": 720.0
+   }
+  },
+  {
+   "category": "shaver",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "smartwatch",
+   "status": "rejected",
+   "last_used": "2026-12-17",
+   "days_since": 1,
+   "best": {
+    "model": "IP68",
+    "listings": 5,
+    "min": 1050.0,
+    "max": 3149.0,
+    "spread": 2099.0
    },
-   "why": "كينوود SMM02 3 في 1: 1,979 / 2,205 / 2,699 على 3 إعلانات (فرق 720). محتاج قراءة صفحات قبل البناء."
+   "why": "IP68 تصنيف مقاومة ماء مش موديل: ساعات مختلفة."
+  },
+  {
+   "category": "soundbar",
+   "status": "empty",
+   "last_used": "2026-12-15",
+   "days_since": 3,
+   "best": null
+  },
+  {
+   "category": "speaker",
+   "status": "empty",
+   "last_used": "2026-12-13",
+   "days_since": 5,
+   "best": null
+  },
+  {
+   "category": "steammop",
+   "status": "available",
+   "last_used": null,
+   "days_since": null,
+   "best": {
+    "model": "FSMH13E10-B5",
+    "listings": 4,
+    "min": 5249.0,
+    "max": 10999.0,
+    "spread": 5750.0
+   },
+   "why": "بلاك أند ديكر FSMH13E10-B5 ممسحة بخار 10 في 1: 5,249 / 5,389 / 10,999 — نفس الموديل، محتاج قراءة صفحات."
+  },
+  {
+   "category": "stroller",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
   },
   {
    "category": "toaster",
@@ -107,10 +399,52 @@
    "best": null
   },
   {
+   "category": "toothbrush",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "treadmill",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "trimmer",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "tv",
+   "status": "empty",
+   "last_used": "2026-12-14",
+   "days_since": 4,
+   "best": null
+  },
+  {
    "category": "vacuum",
    "status": "empty",
    "last_used": "2026-12-17",
    "days_since": 1,
+   "best": null
+  },
+  {
+   "category": "washingmachine",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
+   "best": null
+  },
+  {
+   "category": "waterdispenser",
+   "status": "empty",
+   "last_used": null,
+   "days_since": null,
    "best": null
   },
   {
@@ -132,8 +466,9 @@
     "max": 8363.0,
     "spread": 3555.0
    },
-   "why": "الـ\"موديل\" اللي الجمعه (POTS18 / PRO80) مش موديل: طقمات مقاسات مختلفة وأريستون موديلين (PRO 80 H مقابل RUBIS PRO 80 V). مش زوج حقيقي."
+   "why": "PRO80: أريستون PRO 80 H مقابل RUBIS PRO 80 V — موديلين."
   }
  ],
- "available_now": 1
+ "available_now": 3,
+ "probed": 54
 }

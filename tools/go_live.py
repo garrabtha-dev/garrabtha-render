@@ -162,6 +162,40 @@ def put_video(token, vid, snippet, status):
 
 
 
+def declare_synthetic(token, vid, after):
+    """Set containsSyntheticMedia on a video that is already live.
+
+    The upload asks for the disclosure and videos.update resends the whole status
+    object, but YouTube has answered with containsSyntheticMedia null on videos
+    that flipped through publishAt. Marwan's rule (2026-12-18) is that the field
+    is true on every published video, so the flip verifies it and re-sets it here
+    when it came back null. Returns the value read back, or None.
+    """
+    status = {
+        "privacyStatus": (after or {}).get("privacy") or "public",
+        "selfDeclaredMadeForKids": False,
+        "containsSyntheticMedia": True,
+        "embeddable": (after or {}).get("embeddable", True),
+        "publicStatsViewable": (after or {}).get("publicStatsViewable", True),
+        "license": (after or {}).get("license") or "youtube",
+    }
+    req = urllib.request.Request(
+        "https://www.googleapis.com/youtube/v3/videos?part=status",
+        data=json.dumps({"id": vid, "status": status}).encode("utf-8"),
+        headers={"Authorization": "Bearer " + token,
+                 "Content-Type": "application/json; charset=UTF-8"},
+        method="PUT")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            json.load(r)
+    except urllib.error.HTTPError as e:
+        print("   synthetic: update refused HTTP %s %s"
+              % (e.code, e.read().decode("utf-8", "replace")[:200]))
+        return None
+    back = read_video(token, vid)
+    return (back or {}).get("containsSyntheticMedia")
+
+
 def post_comment(token, vid, text):
     """Post the first comment on a video that has just gone public.
 
@@ -301,6 +335,17 @@ def main():
                 failures.append("%s %s: still %s 60s after the update"
                                 % (shape, vid, (after or {}).get("privacy")))
                 continue
+            if (after or {}).get("containsSyntheticMedia") is not True:
+                val = declare_synthetic(token, vid, after)
+                print("   synthetic: after the flip it read %r, re-set -> %r"
+                      % ((after or {}).get("containsSyntheticMedia"), val))
+                after["containsSyntheticMedia"] = val
+                if val is not True:
+                    failures.append("%s %s: containsSyntheticMedia is not true after a "
+                                    "status-only update" % (shape, vid))
+                    results[shape]["synthetic"] = val
+                    continue
+            results[shape]["synthetic"] = True
             print("   url: https://youtu.be/%s" % vid)
             # the comment belongs after the flip, and the tag must never depend on
             # somebody remembering it

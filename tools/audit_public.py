@@ -79,7 +79,8 @@ def channel_videos(channel, token, max_pages):
             out.append({"id": v["id"], "title": sn.get("title", ""),
                         "privacy": st.get("privacyStatus", ""),
                         "publishAt": st.get("publishAt") or "",
-                        "publishedAt": sn.get("publishedAt", "")})
+                        "publishedAt": sn.get("publishedAt", ""),
+                        "containsSyntheticMedia": st.get("containsSyntheticMedia")})
     return out
 
 
@@ -109,6 +110,13 @@ def check(video, rules):
     vid = video["id"]
     rule = rules.get(vid)
     privacy = video.get("privacy", "")
+    # Marwan's rule, 2026-12-18: every video carries the synthetic-media disclosure.
+    # A public video whose containsSyntheticMedia is not true is a finding whatever
+    # its declared visibility says, because the platform policy applies to the
+    # video itself, not to the pipeline's bookkeeping.
+    if privacy == "public" and video.get("containsSyntheticMedia") is not True:
+        return "FINDING", "public without containsSyntheticMedia=true (reads %r)" % (
+            video.get("containsSyntheticMedia"),)
     publish_at = video.get("publishAt") or ""
     if rule is None:
         if privacy == "public":

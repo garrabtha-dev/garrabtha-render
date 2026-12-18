@@ -4672,15 +4672,18 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
-   "source_hint": "https://en.wikipedia.org/wiki/Mokattam",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "status": "approved",
+   "source_hint": "الاتنين مقروءين لايف 2026-12-18 18:34 القاهرة",
+   "note": "هضبة المقطم طبقات حجر جيري وطين ومارل، وفيها حفريات مجهرية جيرية، ورواسب الإيوسين المتأخر لمجموعة المقطم/المعادي. وعنوان ورقة في متحف الحفريات بجامعة ميشيجان بيوصف ثدييات بحرية (حيتان وأبقار بحر) من الإيوسين في جبل المقطم والفيوم — يعني المكان كان بيئة بحرية. الزاوية: القاهرة قايمة على قاع بحر قديم.",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": "KEEP. تصحيحات: الصخور إيوسينية وبيئة بحرية (صح)، الطبقات فيها جير ومارل وطين بس مش كلها نفس التركيب، و«الحجر الجيري من كائنات بحرية» يتقال إن بقايا الكائنات ساهمت في الرواسب الكربوناتية مش إن الحجر كله بقايا، والمية الضحلة صح مع تحفظ لأن أجزاء كانت أعمق.",
+    "gemini": "KEEP. مفيش معلومات غلط. أضاف: عمر صخور المقطم حوالي 40-45 مليون سنة (إيوسين أوسط)، والبحر كان بحر تيثس، وطبقات المارل بتفسر هشاشة بعض الطبقات والانهيارات — تفصيل ممكن يتلمح له.",
+    "meta": "not asked this round",
     "grok": "missing"
-   }
+   },
+   "check_urls": "https://egyresmag.com/هضبة-المقطّم/|https://lsa.umich.edu/paleontology/publications/papers-on-paleontology/30-Marine-Mammals-Cetacea-and-Sirenia-from-the-Eocene-of-Gebel-Mokattam-and-Fayum-Egypt-Stratigraphy-Age-and-Paleoenvironments.html",
+   "voted_at": "2026-12-18T18:36:00+02:00",
+   "build_notes": "بلاش أرقام: عمر 40-45 مليون سنة جاي من رد Gemini بس ومحتاج مصدر مستقل. الصياغة المسموحة: «بقايا كائنات بحرية ساهمت في الرواسب» مش «الحجر الجيري كله بقايا كائنات». الطبقات مش متساوية، فقول «طبقات جير وطين ومارل» مش «كله جير». والمية الضحلة تتقال مع إن فيه أجزاء كانت أعمق."
   },
   {
    "id": "aw-082",

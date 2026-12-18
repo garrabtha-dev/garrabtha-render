@@ -1368,6 +1368,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "uploaded private, flipped to public on purpose by publish.yml run 50222787964 and read back public"
+  },
+  "t9g3XKepdO4": {
+   "episode": "gz-166",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "3WOU20ebjis": {
+   "episode": "gz-166",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
   }
  }
 }

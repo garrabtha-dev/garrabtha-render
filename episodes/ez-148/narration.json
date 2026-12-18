@@ -1,0 +1,30 @@
+{
+ "note": "المرجع النهائي هو الصوت. | الشكل: المدى مش الزوج.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "tts_rate_by_clip": {
+  "00": "+30%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "low": 29499,
+  "high": 35999,
+  "spread": 6500,
+  "listings": 3
+ },
+ "lines": {
+  "00": "غسالة واحدة في {fact.listings} إعلانات، والفرق {fact.spread} جنيه.",
+  "01": "الأرخص بـ{listing.cheap.price} جنيه.",
+  "02": "وفي إعلان تاني بـ{listing.mid.price} جنيه.",
+  "03": "والأغلى بـ{listing.dear.price} جنيه.",
+  "04": "الأرقام دي مقروءة من جوّا صفحة كل إعلان، مش من نتيجة البحث.",
+  "05": "قبل ما تدفع، افتح الصفحة وشوف السعر الحالي بنفسك."
+ },
+ "payoff_fact": "spread",
+ "payoff_clip": "00"
+}

@@ -1,0 +1,63 @@
+{
+ "_note": "نفس غسالة بوش SMS46NB20V على تلات إعلانات. كل رقم من صفحة الإعلان نفسه، مقروءة لايف 2026-12-18 02:28 القاهرة.",
+ "read_at": "2026-12-18T02:28:00+02:00",
+ "footer": "الأسعار يوم 18 ديسمبر 2026 الساعة 02:28 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/cheap.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "cheap",
+  "02": "mid",
+  "03": "dear"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للغسالة دي."
+ },
+ "cards": [
+  {
+   "id": "cheap",
+   "img": "img/cheap.jpg",
+   "store": "Jumia",
+   "price": 29499,
+   "was": 31000,
+   "host": "jumia.com.eg",
+   "name": "أرخص إعلان — بوش SMS46NB20V",
+   "url": "https://www.jumia.com.eg/bosch-series-4-digital-dishwasher-14-place-settings-60-cm-black-model-sms46nb20v-135460938.html",
+   "note": "صفحة الإعلان: EGP 29,499.00، وكان EGP 31,000.00 (5%)، 4 units left."
+  },
+  {
+   "id": "mid",
+   "img": "img/mid.jpg",
+   "store": "Jumia",
+   "price": 29999,
+   "was": 40000,
+   "host": "jumia.com.eg",
+   "name": "إعلان تاني — نفس الموديل",
+   "url": "https://www.jumia.com.eg/bosch-series-4-free-standing-dishwasher-60-cm-14-set-6-programs-black-sms46nb20v-135389111.html",
+   "note": "صفحة الإعلان: EGP 29,999.00، وكان EGP 40,000.00 (25%)، 4 units left."
+  },
+  {
+   "id": "dear",
+   "img": "img/dear.jpg",
+   "store": "Jumia",
+   "price": 35999,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "أغلى إعلان — نفس الموديل",
+   "url": "https://www.jumia.com.eg/bosch-series-4-freestanding-dishwasher-60-cm14-place-settings-6-programs-stainless-steel-anti-fingerprint-super-silence-44db-sms46nb20v-black-134161897.html",
+   "note": "صفحة الإعلان: EGP 35,999.00، 2 units left، من غير سعر مشطوب."
+  }
+ ],
+ "facts": {
+  "low": 29499,
+  "high": 35999,
+  "spread": 6500,
+  "listings": 3
+ }
+}

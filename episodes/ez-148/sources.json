@@ -1,0 +1,37 @@
+{
+ "low": {
+  "url": "https://www.jumia.com.eg/bosch-series-4-digital-dishwasher-14-place-settings-60-cm-black-model-sms46nb20v-135460938.html",
+  "read_at": "2026-12-18",
+  "quote": "EGP 29,499.00 | EGP 31,000.00 | 5% | 4 units left"
+ },
+ "mid": {
+  "url": "https://www.jumia.com.eg/bosch-series-4-free-standing-dishwasher-60-cm-14-set-6-programs-black-sms46nb20v-135389111.html",
+  "read_at": "2026-12-18",
+  "quote": "EGP 29,999.00 | EGP 40,000.00 | 25% | 4 units left"
+ },
+ "high": {
+  "url": "https://www.jumia.com.eg/bosch-series-4-freestanding-dishwasher-60-cm14-place-settings-6-programs-stainless-steel-anti-fingerprint-super-silence-44db-sms46nb20v-black-134161897.html",
+  "read_at": "2026-12-18",
+  "quote": "EGP 35,999.00 | 2 units left"
+ },
+ "spread": {
+  "url": "https://www.jumia.com.eg/bosch-series-4-digital-dishwasher-14-place-settings-60-cm-black-model-sms46nb20v-135460938.html",
+  "read_at": "2026-12-18",
+  "quote": "EGP 29,499.00"
+ },
+ "listings": {
+  "url": "https://www.jumia.com.eg/bosch-series-4-free-standing-dishwasher-60-cm-14-set-6-programs-black-sms46nb20v-135389111.html",
+  "read_at": "2026-12-18",
+  "quote": "EGP 29,999.00"
+ },
+ "cheap": {
+  "url": "https://www.jumia.com.eg/bosch-series-4-digital-dishwasher-14-place-settings-60-cm-black-model-sms46nb20v-135460938.html",
+  "read_at": "2026-12-18",
+  "quote": "EGP 29,499.00"
+ },
+ "dear": {
+  "url": "https://www.jumia.com.eg/bosch-series-4-freestanding-dishwasher-60-cm14-place-settings-6-programs-stainless-steel-anti-fingerprint-super-silence-44db-sms46nb20v-black-134161897.html",
+  "read_at": "2026-12-18",
+  "quote": "EGP 35,999.00"
+ }
+}

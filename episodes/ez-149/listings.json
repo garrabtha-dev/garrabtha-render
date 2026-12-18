@@ -1,0 +1,47 @@
+{
+ "_note": "دفاية Kumtel MH-2300. السعر من صفحة الإعلان، والتكلفة محسوبة من التعريفة الرسمية. الشكل: تكلفة الاستخدام، مش فرق أسعار.",
+ "read_at": "2026-12-18T03:13:00+02:00",
+ "footer": "الأسعار يوم 18 ديسمبر 2026 الساعة 03:13 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/main.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "main"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للدفاية دي."
+ },
+ "cards": [
+  {
+   "id": "main",
+   "img": "img/main.jpg",
+   "store": "Jumia",
+   "price": 3049,
+   "was": 3999,
+   "host": "jumia.com.eg",
+   "name": "دفاية Kumtel MH-2300",
+   "url": "https://www.jumia.com.eg/kumtel-electric-heater-2300w-with-2-heating-elements-adjustable-thermostat-tip-over-safety-protection-turkey-1-year-warranty-mh-2300-135388877.html",
+   "note": "صفحة الإعلان: EGP 3,049.00، وكان EGP 3,999.00، 4 units left، القدرة 2300 وات مكتوبة على الصفحة."
+  }
+ ],
+ "facts": {
+  "price": 3049,
+  "was": 3999,
+  "watts": 2300,
+  "hours": 3,
+  "kwh": 207,
+  "before_kwh": 150,
+  "after_kwh": 357,
+  "before_bill": 159.6,
+  "after_bill": 779.69,
+  "monthly": 620,
+  "season": 1860,
+  "season_months": 3
+ }
+}

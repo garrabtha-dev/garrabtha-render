@@ -1,0 +1,76 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/main_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "620 جنيه في الشهر",
+    "bullets": [
+     "زيادة على الفاتورة",
+     "مش تمن الدفاية"
+    ],
+    "image": null
+   },
+   null,
+   {
+    "headline": "207 كيلو وات",
+    "bullets": [
+     "2300 وات",
+     "3 ساعات في اليوم"
+    ],
+    "image": null
+   },
+   {
+    "headline": "من 150 لـ357",
+    "bullets": [
+     "كيلو وات ساعة",
+     "في الشهر"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الشريحة على الكمية كلها",
+    "bullets": [
+     "مش شريحة شريحة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "1860 جنيه في الموسم",
+    "bullets": [
+     "3 شهور",
+     "أقصى استهلاك مش فاتورة"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "دفاية واحدة",
+  "spec_label": "تكلفة استخدام - مش تجربة عملية",
+  "spec_footnote": "التعريفة الرسمية أغسطس 2026 | بيت 150 ك.و.س | 3 ساعات في اليوم | موسم 3 شهور"
+ }
+}

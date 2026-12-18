@@ -1,0 +1,36 @@
+{
+ "note": "المرجع النهائي هو الصوت. | الشكل: تكلفة الاستخدام — إعلان واحد، ورقم إحنا حسبناه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "tts_rate_by_clip": {},
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "price": 3049,
+  "was": 3999,
+  "watts": 2300,
+  "hours": 3,
+  "kwh": 207,
+  "before_kwh": 150,
+  "after_kwh": 357,
+  "before_bill": 159.6,
+  "after_bill": 779.69,
+  "monthly": 620,
+  "season": 1860,
+  "season_months": 3
+ },
+ "lines": {
+  "00": "الدفاية دي بتضيف {fact.monthly} جنيه في الشهر على فاتورة الكهربا.",
+  "01": "وتمنها {listing.main.price} جنيه.",
+  "02": "قدرتها {fact.watts} وات، وشغالة {fact.hours} ساعات في اليوم، يعني {fact.kwh} كيلو وات ساعة في الشهر.",
+  "03": "البيت قبلها {fact.before_kwh} كيلو في الشهر، وبعدها {fact.after_kwh}.",
+  "04": "التعريفة الرسمية بتحسب الكمية كلها بسعر الشريحة اللي البيت وصلها، مش شريحة شريحة.",
+  "05": "الموسم {fact.season_months} شهور، يعني {fact.season} جنيه في الموسم، وده أقصى استهلاك لو شغالة بكامل قدرتها، مش فاتورة."
+ },
+ "payoff_fact": "monthly",
+ "payoff_clip": "00"
+}

@@ -3842,15 +3842,29 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
-   "source_hint": "https://en.wikipedia.org/wiki/Geology_of_Egypt",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "status": "pending_vote",
+   "source_hint": "الاتنين مقروءين لايف 2026-12-18 08:03 القاهرة",
+   "note": "مفيش براكين نشطة في مصر، بس فيه حقول بركانية قديمة. الورقة العلمية (Arabian Journal of Geosciences, 2024) بتقول إن شمال الصحرا الغربية فيه تسلسل أوليجو-ميوسيني من الصخور البركانية واللابات المرتبطة بصدع البحر الأحمر. ومحمية قارون بتقول إن منطقة ويدان الفرس قايمة على جبل قطراني، والغطا البازلتي هو اللي حافظ على الشكل ده. الزاوية: البركان اللي في مصر مش جبل مخروطي، هو طبقة بازلت قديمة اتغطت بالحجر.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "check_urls": "https://link.springer.com/article/10.1007/s12517-024-11870-2|https://qarounprotectorate.org/en/widan-el-faras-area/",
+   "condition_met": "المصدرين اتقروا لايف 2026-12-18 08:03 القاهرة، والصفحتين فتحوا. المصوتين لسه ما اتسألوش: ChatGPT وGemini وMeta محتاجين pass، وgrok missing.",
+   "sources": [
+    {
+     "url": "https://link.springer.com/article/10.1007/s12517-024-11870-2",
+     "read_at": "2026-12-18",
+     "quote": "an Oligo-Miocene sequence of pyroclastics and lava flows within a continental rift associated with the tectonic activity of the Red Sea"
+    },
+    {
+     "url": "https://qarounprotectorate.org/en/widan-el-faras-area/",
+     "read_at": "2026-12-18",
+     "quote": "The Widan El Faras Area stands proudly atop Gebel Qatrani"
+    }
+   ]
   },
   {
    "id": "aw-063",

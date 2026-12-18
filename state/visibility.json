@@ -1320,6 +1320,18 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared by the upload step at public"
+  },
+  "2nVElwoIsoQ": {
+   "episode": "ez-148",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "x63Zn6XkwaA": {
+   "episode": "ez-148",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
   }
  }
 }

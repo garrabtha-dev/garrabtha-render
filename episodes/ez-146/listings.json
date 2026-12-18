@@ -1,0 +1,51 @@
+{
+ "_note": "نفس حلة الضغط PCP1010-B5 على تلات إعلانات. كل رقم من صفحة الإعلان نفسه، مقروءة لايف 2026-12-18 02:04 القاهرة.",
+ "read_at": "2026-12-18T02:04:00+02:00",
+ "footer": "الأسعار يوم 18 ديسمبر 2026 الساعة 02:04 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/cheap.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "cheap",
+  "02": "dear"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للحلة دي."
+ },
+ "cards": [
+  {
+   "id": "cheap",
+   "img": "img/cheap.jpg",
+   "store": "Jumia",
+   "price": 6399,
+   "was": 8999,
+   "host": "jumia.com.eg",
+   "name": "أرخص إعلان — بلاك أند ديكر PCP1010-B5",
+   "url": "https://www.jumia.com.eg/black-and-decker-electric-pressure-cooker-10-liters-1350w-blacksilver-pcp1010-b5-132031033.html",
+   "note": "الصفحة: EGP 6,399.00 وكان 8,999.00، 3 units left."
+  },
+  {
+   "id": "dear",
+   "img": "img/dear.jpg",
+   "store": "Jumia",
+   "price": 11999,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "أغلى إعلان — نفس الموديل",
+   "url": "https://www.jumia.com.eg/blackdecker-smart-electric-pressure-cooker-10l-1350w-pcp1010-b5-black-silver-135440480.html",
+   "note": "الصفحة: EGP 11,999.00، 5 units left، من غير سعر مشطوب."
+  }
+ ],
+ "facts": {
+  "low": 6399,
+  "high": 11999,
+  "spread": 5600,
+  "listings": 3
+ }
+}

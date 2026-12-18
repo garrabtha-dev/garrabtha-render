@@ -1,0 +1,68 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/cheap_{shape}.png",
+   "cards/dear_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "تلات إعلانات",
+    "bullets": [
+     "نفس الحلة",
+     "على جوميا"
+    ],
+    "image": null
+   },
+   null,
+   null,
+   {
+    "headline": "نفس الموديل",
+    "bullets": [
+     "بلاك أند ديكر",
+     "بال حرف"
+    ],
+    "image": null
+   },
+   {
+    "headline": "من صفحة كل إعلان",
+    "bullets": [
+     "مش كارت البحث"
+    ],
+    "image": null
+   },
+   {
+    "headline": "راجع الصفحة",
+    "bullets": [
+     "الأسعار بتتغير"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "حلة واحدة",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "أرقام صفحات الإعلانات لحظة القراءة، والأسعار بتتغير"
+ }
+}

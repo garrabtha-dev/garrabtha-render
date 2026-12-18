@@ -34,6 +34,19 @@ import urllib.parse
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LEGACY_CUTOFF = "2026-12-18T00:00:00+02:00"
+
+
+def before_legacy_cutoff(published):
+    """True when a publishedAt is before the disclosure rule started (Cairo day)."""
+    if not published:
+        return False
+    try:
+        ts = datetime.datetime.fromisoformat(published.replace("Z", "+00:00"))
+        cut = datetime.datetime.fromisoformat(LEGACY_CUTOFF)
+    except ValueError:
+        return False
+    return ts < cut
 API = "https://www.googleapis.com/youtube/v3"
 
 
@@ -115,6 +128,14 @@ def check(video, rules):
     # its declared visibility says, because the platform policy applies to the
     # video itself, not to the pipeline's bookkeeping.
     if privacy == "public" and video.get("containsSyntheticMedia") is not True:
+        # The rule starts with the videos published on 2026-12-18; anything older is
+        # a known legacy state (main, 2026-12-18: record it, do not leave the audit
+        # permanently red on it). The date is the Cairo day, so a video published
+        # late on 2026-12-17 is still legacy.
+        published = video.get("publishedAt") or ""
+        if before_legacy_cutoff(published):
+            return "LEGACY", "%s published %s, before the disclosure rule" % (
+                rule.get("episode", "?"), published[:10])
         return "FINDING", "public without containsSyntheticMedia=true (reads %r)" % (
             video.get("containsSyntheticMedia"),)
     publish_at = video.get("publishAt") or ""

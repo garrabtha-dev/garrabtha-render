@@ -950,9 +950,9 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-041",
-   "status": "approved",
+   "status": "candidate",
    "check_urls": "https://www.jumia.com.eg/blackdecker-sports-smoothie-blender-300w-personal-portable-blender-set-stainless-steel-blades-black-model-sbx300-b5-134037767.html|https://www.jumia.com.eg/sokany-sk-999n-2.5l-6000w-stainless-steel-blender-134498642.html",
-   "note": "harvested blenders 2026-12-13 from a live category page: BLACK+DECKER Sports Smoothie Blender 300 1899 EGP, Sokany SK-999N 2.5L 6000W Stainless Stee 2600 EGP. Stock and price must be re-read at build. | RE-READ 2026-12-19 21:38 Cairo: A EGP 1,799.00 (was 5,000, 1 unit left), B EGP 2,600.00 (few units left, no was-price). Gap 801.",
+   "note": "harvested blenders 2026-12-13 from a live category page: BLACK+DECKER Sports Smoothie Blender 300 1899 EGP, Sokany SK-999N 2.5L 6000W Stainless Stee 2600 EGP. Stock and price must be re-read at build. | RE-READ 2026-12-19 21:38 Cairo: A EGP 1,799.00 (was 5,000, 1 unit left), B EGP 2,600.00 (few units left, no was-price). Gap 801. | BUILT 2026-12-19 but the 7-day subject gate refused it: gz already published two بلندرين episodes (EjEbpMDYbOc, O7lFx2ZWD3Y). Hold it until the window passes.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -1232,19 +1232,20 @@
    "day": null,
    "channel": "ganyahziyada",
    "title": "Fresh EGK-17000 Electric Glass Kettle  ولا Fresh EPK17051P 1.7L Electric Kettle -: فرق 102 جنيه",
-   "hook": "Fresh EGK-17000 Electric Glass بـ742 وFresh EPK17051P 1.7L Electric  بـ844، والفرق 102 جنيه.",
+   "hook": "نفس الشركة، غلايتين، والفرق 97 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "candidate",
+   "package": "episodes/gz-056",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/fresh-egk-17000-electric-glass-kettle-1.7-liter-transparent-and-black-2200watt-130320744.html|https://www.jumia.com.eg/fresh-epk17051p-1.7l-electric-kettle-black-130320739.html",
-   "note": "harvested kettles 2026-12-13 from a live category page: Fresh EGK-17000 Electric Glass Kettle -  742 EGP, Fresh EPK17051P 1.7L Electric Kettle - B 844 EGP. Stock and price must be re-read at build.",
+   "note": "harvested kettles 2026-12-13 from a live category page: Fresh EGK-17000 Electric Glass Kettle -  742 EGP, Fresh EPK17051P 1.7L Electric Kettle - B 844 EGP. Stock and price must be re-read at build. | RE-READ 2026-12-19 21:48 Cairo: A EGK-17000 EGP 742.00 (was 801.36, few units left), B EPK17051P EGP 839.00 (was 916.92, 75 in stock). Gap 97.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "source_hint": "الصفحتين مقروءين لايف في المتصفح 2026-12-19 21:48 القاهرة"
   },
   {
    "id": "gz-057",

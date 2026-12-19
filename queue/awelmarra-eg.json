@@ -95,7 +95,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "published",
+   "status": "unverified",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -112,7 +112,7 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-07T16:35:00Z",
-   "note": "package built and gated 2026-12-07; audio and render still to run | reconciled 2026-12-11 21:16 Cairo: already public on the channel as 4g9Lu3i2hBc, title matches this package exactly. Do not upload again.",
+   "note": "package built and gated 2026-12-07; audio and render still to run | reconciled 2026-12-11 21:16 Cairo: already public on the channel as 4g9Lu3i2hBc, title matches this package exactly. Do not upload again. | UNVERIFIED: مسجل published ومفيش فيديو مطابق في القناة، تاريخ المطابقة 19 ديسمبر.",
    "published_at": "2026-12-07T17:02:02Z",
    "published_ids": {
     "4g9Lu3i2hBc": "الأهرامات كانت مغطية بالحجر الأبيض"
@@ -236,7 +236,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "published",
+   "status": "unverified",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -257,7 +257,8 @@
    "published_at": "2026-12-07T17:46:00Z",
    "published_ids": {
     "FKvS85_MFe4": "القطن المصري اسمه في السوق العالمية إيه؟"
-   }
+   },
+   "note": " | UNVERIFIED: مسجل published ومفيش فيديو مطابق في القناة، تاريخ المطابقة 19 ديسمبر."
   },
   {
    "id": "aw-006",
@@ -1061,7 +1062,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "published",
+   "status": "unverified",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1078,7 +1079,7 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-07T16:35:00Z",
-   "note": "package built and gated 2026-12-07; audio and render still to run | reconciled 2026-12-11 21:16 Cairo: already public on the channel as A-zQO3l7MnQ, title matches this package exactly. Do not upload again.",
+   "note": "package built and gated 2026-12-07; audio and render still to run | reconciled 2026-12-11 21:16 Cairo: already public on the channel as A-zQO3l7MnQ, title matches this package exactly. Do not upload again. | UNVERIFIED: مسجل published ومفيش فيديو مطابق في القناة، تاريخ المطابقة 19 ديسمبر.",
    "published_at": "2026-12-07T16:48:40Z",
    "published_ids": {
     "A-zQO3l7MnQ": "الكورال في البحر الأحمر كائن حي مش حجر"
@@ -1438,7 +1439,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "published",
+   "status": "unverified",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1459,7 +1460,8 @@
    "published_at": "2026-12-07T17:46:00Z",
    "published_ids": {
     "TfuTI4nfxDo": "فيه غابات تحت البحر المتوسط"
-   }
+   },
+   "note": " | UNVERIFIED: مسجل published ومفيش فيديو مطابق في القناة، تاريخ المطابقة 19 ديسمبر."
   },
   {
    "id": "aw-028",
@@ -1949,7 +1951,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "published",
+   "status": "unverified",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1970,7 +1972,8 @@
    "published_at": "2026-12-07T17:46:00Z",
    "published_ids": {
     "2gkRKT1p1XM": "الأهرامات في مصر مش تلاتة بس"
-   }
+   },
+   "note": " | UNVERIFIED: مسجل published ومفيش فيديو مطابق في القناة، تاريخ المطابقة 19 ديسمبر."
   },
   {
    "id": "aw-036",
@@ -2066,7 +2069,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "published",
+   "status": "unverified",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2087,7 +2090,8 @@
    "published_at": "2026-12-07T18:21:00Z",
    "published_ids": {
     "EseNXJ_PKhU": "فيه عيون مية حلوة في وسط الصحرا الغربية"
-   }
+   },
+   "note": " | UNVERIFIED: مسجل published ومفيش فيديو مطابق في القناة، تاريخ المطابقة 19 ديسمبر."
   },
   {
    "id": "aw-038",
@@ -2776,7 +2780,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/aw-046",
-   "status": "published",
+   "status": "unverified",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2793,7 +2797,7 @@
     "grok": "missing"
    },
    "source_hint": "Wikipedia Suez Canal",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Suez Canal: a sea-level waterway with no locks, about 193 km, opened 1869. Gates pass. Unpublished.",
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Suez Canal: a sea-level waterway with no locks, about 193 km, opened 1869. Gates pass. Unpublished. | UNVERIFIED: مسجل published ومفيش فيديو مطابق في القناة، تاريخ المطابقة 19 ديسمبر.",
    "voted_at": "2026-12-07T21:36:00Z",
    "video_id": "JlN4iIO7M2Y"
   },
@@ -3350,7 +3354,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/aw-053",
-   "status": "published",
+   "status": "unverified",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -3367,7 +3371,7 @@
     "grok": "missing"
    },
    "source_hint": "Wikipedia Bahariya Oasis",
-   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Bahariya Oasis: iron ore mining is one of the main sectors, and dinosaur fossils in the Bahariya Formation date to about 100 to 95 million years ago. Gates pass. Unpublished.",
+   "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Bahariya Oasis: iron ore mining is one of the main sectors, and dinosaur fossils in the Bahariya Formation date to about 100 to 95 million years ago. Gates pass. Unpublished. | UNVERIFIED: مسجل published ومفيش فيديو مطابق في القناة، تاريخ المطابقة 19 ديسمبر.",
    "voted_at": "2026-12-07T21:36:00Z",
    "video_id": "juPNZ4buP_8"
   },

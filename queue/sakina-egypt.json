@@ -81,7 +81,7 @@
   {
    "id": "sk-005",
    "channel": "sakina-egypt",
-   "status": "briefed",
+   "status": "published",
    "day": null,
    "title": "مثل الكلمة الطيبة: شجرة مش كلمة",
    "hook": "القرآن شبّه الكلمة الطيبة بشجرة، وقال أصلها ثابت وفرعها في السما.",
@@ -100,7 +100,8 @@
    "hadith": [],
    "dates": [],
    "angle": "التشبيه نفسه هو الحلقة: أصل ثابت، فرع مرفوع، وبركة في الوقت. من غير أي زيادة مش منقولة.",
-   "note": "Brief only: verses copied verbatim from references/quran.json. No hadith, no dates."
+   "note": "Brief only: verses copied verbatim from references/quran.json. No hadith, no dates. PUBLISHED 2026-12-19 21:05 Cairo public at insert: IthFkvLjUPg (9x16).",
+   "package": "episodes/sk5"
   }
  ]
 }

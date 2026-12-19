@@ -1428,6 +1428,12 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared by the upload step at public"
+  },
+  "ef0iNqi6QaU": {
+   "episode": "sk3",
+   "shape": "9x16",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
   }
  }
 }

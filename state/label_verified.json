@@ -1,0 +1,17 @@
+{
+ "_note": "Ids whose watch page was opened in the cloud browser and showed the viewer-visible «بالذكاء الاصطناعي» badge. The API's containsSyntheticMedia reads null even when the label is there (gz-163, 2026-12-19), so this file is the evidence the audit reads instead of the field. Written only after looking at the page.",
+ "videos": {
+  "AgPKY4TcpkU": {
+   "episode": "gz-163",
+   "shape": "16x9",
+   "seen_at": "2026-12-19T08:46:00Z",
+   "note": "badge «بالذكاء الاصطناعي» inside ytd-watch-metadata under the title; screenshot cloud-browser-20261219-084645.png"
+  },
+  "Uet8x0QuJ0A": {
+   "episode": "gz-163",
+   "shape": "short",
+   "seen_at": "2026-12-19T08:48:00Z",
+   "note": "same badge on the Short's page"
+  }
+ }
+}

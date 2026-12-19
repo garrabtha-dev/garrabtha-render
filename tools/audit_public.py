@@ -123,6 +123,12 @@ def channel_exists(channel, token):
     return bool(body.get("items"))
 
 
+def label_verified():
+    """Ids whose page was opened and showed the disclosure label (state/label_verified.json)."""
+    data = load_json(os.path.join(ROOT, "state", "label_verified.json"), {})
+    return data.get("videos", {})
+
+
 def check(video, rules):
     """One verdict per video: ok, LEAK, FINDING or UNDECLARED-PUBLIC."""
     vid = video["id"]
@@ -139,6 +145,17 @@ def check(video, rules):
         if before_legacy_cutoff(published):
             return "LEGACY", "%s published %s, before the disclosure rule" % (
                 rule.get("episode", "?"), published[:10])
+        # 2026-12-19: the API field is not readable. gz-163 proved it - uploaded
+        # public at insert with no videos.update, the page shows the
+        # «بالذكاء الاصطناعي» badge to a viewer, and this field still reads None.
+        # So a null here is not evidence of a missing disclosure, and a video whose
+        # page was looked at by hand is recorded in state/label_verified.json.
+        # That file is the only way past this branch: it is written after someone
+        # opened the page and saw the label, never to silence the audit.
+        seen = label_verified().get(vid)
+        if seen:
+            return "ok", "public, the label was seen on the page %s (%s)" % (
+                seen.get("seen_at", "?"), seen.get("note", ""))
         return "FINDING", "public without containsSyntheticMedia=true (reads %r)" % (
             video.get("containsSyntheticMedia"),)
     publish_at = video.get("publishAt") or ""

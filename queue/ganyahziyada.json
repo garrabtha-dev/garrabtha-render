@@ -3915,6 +3915,326 @@
     "62mPABaKtOs",
     "BOdq1oCbU7s"
    ]
+  },
+  {
+   "id": "gz-176",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "‏شامبو هيد آند شولدرز منتول فريش 400 مل بـ247.50 ولا 600 مل بـ299: الصغير أغلى 24% للوحدة",
+   "hook": "شامبو هيد آند شولدرز منتول فريش: 400 مل بـ247.50 جنيه، و600 مل بـ299 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/head-shoulders-head-shoulders-menthol-fresh-anti-dandruff-shampoo-400ml-135293073.html | https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: Head & Shoulders Head & Shoulders- Menthol Fresh Anti-Dandruff Shampoo بـ247.5 جنيه، وHead & Shoulders Menthol Fresh Anti-Dandruff Shampoo 600ml بـ299 جنيه. سعر الوحدة: 0.62 مقابل 0.50 جنيه للملي، فرق 24.2%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
+  },
+  {
+   "id": "gz-177",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "‏شامبو هيد آند شولدرز سموث آند سيلكي: 190 مل بـ173، و600 مل بـ453.18. الفرق 21% في سعر الوحدة",
+   "hook": "شامبو هيد آند شولدرز سموث آند سيلكي: 190 مل بـ173 جنيه، و600 مل بـ453.18 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/head-shoulders-smoothsilky-shampoo-190ml-131314906.html | https://www.jumia.com.eg/head-shoulders-smooth-silky-shampoo-600-ml-134331872.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: Head & Shoulders SMOOTH&SILKY SHAMPOO 190ML بـ173 جنيه، وHead & Shoulders Smooth Silky Shampoo 600 ML بـ453.18 جنيه. سعر الوحدة: 0.91 مقابل 0.76 جنيه للملي، فرق 20.6%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
+  },
+  {
+   "id": "gz-178",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "‏شامبو هيد آند شولدرز سموث آند سيلكي — 1 لتر بـ587 أرخص للوحدة من 400 مل بـ292 بـ24%",
+   "hook": "شامبو هيد آند شولدرز سموث آند سيلكي: 400 مل بـ292 جنيه، و1 لتر بـ587 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/head-shoulders-smoothsilky-400ml-134750277.html | https://www.jumia.com.eg/head-shoulders-smooth-and-silky-anti-dandruff-shampoo-for-women-men-1-l-134357840.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: Head & Shoulders SMOOTH&SILKY 400ML بـ292 جنيه، وHead & Shoulders Smooth and Silky, Anti Dandruff Shampoo for Women & M بـ587 جنيه. سعر الوحدة: 0.73 مقابل 0.59 جنيه للملي، فرق 24.4%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
+  },
+  {
+   "id": "gz-179",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "‏حسبة سريعة: شامبو هيد آند شولدرز كلاسيك كلين، 400 مل بـ268 مقابل 600 مل بـ453.18. الكبير أغلى 13%",
+   "hook": "شامبو هيد آند شولدرز كلاسيك كلين: 400 مل بـ268 جنيه، و600 مل بـ453.18 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/head-shoulders-shampoo-classic-clean-600-ml-134331028.html | https://www.jumia.com.eg/head-shoulders-shampoo-classic-clean-400-ml-130812669.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: Head & Shoulders SHAMPOO CLASSIC CLEAN 600 ML بـ453.18 جنيه، وHead & Shoulders SHAMPOO CLASSIC CLEAN 400 ML بـ268 جنيه. سعر الوحدة: 0.76 مقابل 0.67 جنيه للملي، فرق 12.7%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
+  },
+  {
+   "id": "gz-180",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "‏شامبو هيد آند شولدرز ديلي كلين: الرقم اللي مش مكتوب على الرف. 200 مل بـ165، 400 مل بـ247.50، فرق 33% للوحدة",
+   "hook": "شامبو هيد آند شولدرز ديلي كلين: 200 مل بـ165 جنيه، و400 مل بـ247.50 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/head-shoulders-head-shoulders-daily-clean-anti-dandruff-shampoo-200ml-135292002.html | https://www.jumia.com.eg/head-shoulders-head-shoulders-daily-clean-anti-dandruff-shampoo-400ml-135291263.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: Head & Shoulders Head & Shoulders- Daily Clean Anti-Dandruff Shampoo – بـ165 جنيه، وHead & Shoulders Head & Shoulders- Daily Clean Anti-Dandruff Shampoo – بـ247.5 جنيه. سعر الوحدة: 0.82 مقابل 0.62 جنيه للملي، فرق 33.3%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
+  },
+  {
+   "id": "gz-181",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "‏منظف برسيل السائل 3 لتر بـ270 ولا 2.6 لتر بـ249: الصغير أغلى 6% للوحدة",
+   "hook": "منظف برسيل السائل: 3 لتر بـ270 جنيه، و2.6 لتر بـ249 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/persil-automatic-deep-clean-plus-liquid-laundry-detergent-2.6l-44735608.html | https://www.jumia.com.eg/persil-automatic-deep-clean-plus-liquid-laundry-detergent-3-l-lavender-scent-44735611.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: Persil Automatic Deep Clean Plus Liquid Laundry Detergent - 2.6L بـ249 جنيه، وPersil Automatic Deep Clean Plus Liquid Laundry Detergent - 3 L - Lave بـ270 جنيه. سعر الوحدة: 95.77 مقابل 90.00 جنيه لللتر، فرق 6.4%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
+  },
+  {
+   "id": "gz-182",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "مناديل فاين 480 منديل ×6: 249 جنيه في عبوة و380 في عبوة تانية، نفس المنتج",
+   "hook": "مناديل فاين بريستيج مقابل فلوفي، نفس الـ480 منديل: عبوة 6 بـ249 جنيه، وعبوة 6 بـ380 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/fine-fine-fluffy-facial-tissues-480-sheets-2-ply-pack-of-6-131559869.html | https://www.jumia.com.eg/fine-prestige-tissues-480-tissues-3-ply-6-packs-134343522.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: Fine Fine Fluffy Facial Tissues - 480 Sheets, 2 Ply, Pack of 6 بـ380 جنيه، وFine Prestige Tissues, 480 Tissues - 3 Ply - 6 Packs بـ249 جنيه. سعر الوحدة: 0.13 مقابل 0.09 جنيه للمنشفة، فرق 52.6%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
+  },
+  {
+   "id": "gz-183",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "‏مناديل فاين، 480 منديل مقابل 500 منديل في العبوة السداسية — 500×6 بـ324 أرخص للوحدة من 480×6 بـ249 بـ25%",
+   "hook": "مناديل فاين، 480 منديل مقابل 500 منديل في العبوة السداسية: 480×6 بـ249 جنيه، و500×6 بـ324 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/fine-fine-fluffy-facial-tissue-500-tissue-pack-of-6-51546762.html | https://www.jumia.com.eg/fine-prestige-tissues-480-tissues-3-ply-6-packs-134343522.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: Fine Fine Fluffy Facial Tissue - 500 Tissue - Pack Of 6 بـ324 جنيه، وFine Prestige Tissues, 480 Tissues - 3 Ply - 6 Packs بـ249 جنيه. سعر الوحدة: 0.11 مقابل 0.09 جنيه للمنشفة، فرق 24.9%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
+  },
+  {
+   "id": "gz-184",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "‏حسبة سريعة: معجون أسنان سيجنال، 50 مل بـ43 مقابل 120 مل بـ58. الصغير أغلى 78%",
+   "hook": "معجون أسنان سيجنال: 50 مل بـ43 جنيه، و120 مل بـ58 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/signal-whitening-toothpaste-50ml-134197364.html | https://www.jumia.com.eg/signal-al-anti-caries-toothpaste-120-ml-22679994.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: SIGNAL Whitening Toothpaste 50ml بـ43 جنيه، وSIGNAL al Anti-Caries Toothpaste - 120 ml بـ58 جنيه. سعر الوحدة: 0.86 مقابل 0.48 جنيه للملي، فرق 77.9%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
+  },
+  {
+   "id": "gz-185",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "‏معجون أسنان سيجنال كومبليت 8: الرقم اللي مش مكتوب على الرف. 75 مل بـ59، 120 مل بـ58، فرق 63% للوحدة",
+   "hook": "معجون أسنان سيجنال كومبليت 8: 75 مل بـ59 جنيه، و120 مل بـ58 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/signal-al-complete-8-original-toothpaste-with-zinc-mineral-75ml-24727048.html | https://www.jumia.com.eg/signal-al-anti-caries-toothpaste-120-ml-22679994.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: SIGNAL al Complete 8 Original Toothpaste with Zinc Mineral - 75ml بـ59 جنيه، وSIGNAL al Anti-Caries Toothpaste - 120 ml بـ58 جنيه. سعر الوحدة: 0.79 مقابل 0.48 جنيه للملي، فرق 62.8%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
+  },
+  {
+   "id": "gz-186",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "‏معجون أسنان سيجنال كافيتي فايتر 50 مل بـ32 ولا 75 مل بـ59: الكبير أغلى 23% للوحدة",
+   "hook": "معجون أسنان سيجنال كافيتي فايتر: 50 مل بـ32 جنيه، و75 مل بـ59 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/signal-al-complete-8-original-toothpaste-with-zinc-mineral-75ml-24727048.html | https://www.jumia.com.eg/signal-al-cavity-fighter-toothpaste-50ml-24776876.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: SIGNAL al Complete 8 Original Toothpaste with Zinc Mineral - 75ml بـ59 جنيه، وSIGNAL al Cavity Fighter Toothpaste - 50ml بـ32 جنيه. سعر الوحدة: 0.79 مقابل 0.64 جنيه للملي، فرق 22.9%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
+  },
+  {
+   "id": "gz-187",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "حفاضات بامبرز مقاس 4، 58 حفاضة: 580 جنيه في عبوة و630.60 في التانية، فرق 9% للحفاضة",
+   "hook": "حفاضات بامبرز مقاس 4، 58 حفاضة: 580 جنيه بـ580 جنيه، و630.60 جنيه بـ630.60 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/pampers-baby-dry-diapers-size-4-9-18-kg-58-diapers-134657240.html | https://www.jumia.com.eg/pampers-care-baby-diapers-size-4-9-18-kg-58-diapers-135509469.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: Pampers Baby Dry Diapers Size 4 9-18 kg 58 Diapers بـ630.6 جنيه، وPampers Care Baby Diapers, Size 4 (9-18 Kg) - 58 Diapers بـ580 جنيه. سعر الوحدة: 10.87 مقابل 10.00 جنيه للحفاضة، فرق 8.7%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
+  },
+  {
+   "id": "gz-188",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نفس الحفاضة: 58 بامبرز بـ580 جنيه، ونفس العبوة بـ748 في صفحة تانية، فرق 29%",
+   "hook": "حفاضات بامبرز مقاس 4، 58 حفاضة: 580 جنيه بـ580 جنيه، و748 جنيه بـ748 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/pampers-premium-extra-care-size-4-9-18-kg-58-diapers-135301091.html | https://www.jumia.com.eg/pampers-care-baby-diapers-size-4-9-18-kg-58-diapers-135509469.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: Pampers Premium Extra Care Size 4 (9-18 Kg) 58 Diapers بـ748 جنيه، وPampers Care Baby Diapers, Size 4 (9-18 Kg) - 58 Diapers بـ580 جنيه. سعر الوحدة: 12.90 مقابل 10.00 جنيه للحفاضة، فرق 29.0%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
+  },
+  {
+   "id": "gz-189",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "بامبرز مقاس 4، 44 حفاضة: 549 جنيه مقابل 587، والفرق 7% للحفاضة",
+   "hook": "حفاضات بامبرز مقاس 4، 44 حفاضة: 549 جنيه بـ549 جنيه، و587 جنيه بـ587 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/pampers-premium-extra-care-pants-size-4-9-14kg-44-diapers-91823177.html | https://www.jumia.com.eg/pampers-premium-care-pants-size-4-9-14-kg-44-diapers-38485029.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: Pampers Premium Extra Care Pants, Size 4, 9-14kg, 44 Diapers بـ587 جنيه، وPampers Premium Care Pants, Size 4 , 9-14 KG, 44 Diapers بـ549 جنيه. سعر الوحدة: 13.34 مقابل 12.48 جنيه للحفاضة، فرق 6.9%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
+  },
+  {
+   "id": "gz-190",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نسكافيه 3 في 1، 24 كيس: 243 جنيه في صفحة و220 في تانية، فرق 10% للكيس",
+   "hook": "نسكافيه 3 في 1، 24 كيس: 243 جنيه بـ243 جنيه، و220 جنيه بـ220 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/nescafe-nescafe-3-in-1-coffee-18g-capacity-pack-of-24-sachets-134807391.html | https://www.jumia.com.eg/nescafe-3in1-original-18g-24-sachet-135133689.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: Nescafe Nescafé 3-in-1 coffee, 18g capacity, pack of 24 sachets بـ243 جنيه، وNescafe 3in1 Original 18g - 24 sachet بـ220 جنيه. سعر الوحدة: 10.12 مقابل 9.17 جنيه للكيس، فرق 10.5%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
+  },
+  {
+   "id": "gz-191",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نسكافيه جولد 12 كيس: 243 جنيه مقابل 195، فرق 25% للكيس",
+   "hook": "نسكافيه جولد 3 في 1، 12 كيس: 243 جنيه بـ243 جنيه، و195 جنيه بـ195 جنيه. الحسبة للوحدة هي اللي تفرق.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": "not asked this round",
+    "gemini": "not asked this round",
+    "meta": "not asked this round",
+    "grok": "missing"
+   },
+   "check_urls": "https://www.jumia.com.eg/nescafe-nescafe-gold-3-in-1-12-sachets-134859201.html | https://www.jumia.com.eg/nescafe-gold-3in1-21g-12-sachet-130130976.html",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: Nescafe Nescafé Gold 3 in 1, 12 sachets بـ243 جنيه، وNescafe Gold 3in1 21g - 12 sachet بـ195 جنيه. سعر الوحدة: 20.25 مقابل 16.25 جنيه للكيس، فرق 24.6%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "angle": "unit_price"
   }
  ]
 }

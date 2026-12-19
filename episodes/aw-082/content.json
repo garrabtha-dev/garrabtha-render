@@ -1,0 +1,89 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png",
+   "cards/06_{shape}.png",
+   "cards/07_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "مية إيه؟",
+    "bullets": [
+     "وادي الريان"
+    ]
+   },
+   {
+    "headline": "صرف زراعي",
+    "bullets": [
+     "مش نهر"
+    ]
+   },
+   {
+    "headline": "منسوب قارون",
+    "bullets": [
+     "اتعلا فحفروا قناة"
+    ]
+   },
+   {
+    "headline": "كمية كبيرة",
+    "bullets": [
+     "كل سنة"
+    ]
+   },
+   {
+    "headline": "بحيرتين",
+    "bullets": [
+     "العليا أعمق"
+    ]
+   },
+   {
+    "headline": "السفلى",
+    "bullets": [
+     "أكبر مساحة"
+    ]
+   },
+   {
+    "headline": "الشلالات",
+    "bullets": [
+     "فرق منسوب"
+    ]
+   },
+   {
+    "headline": "مش طبيعة",
+    "bullets": [
+     "شبكة صرف زراعي"
+    ]
+   }
+  ],
+  "badge": "الفيوم",
+  "spec_label": "معلومة - مش تجربة عملية"
+ }
+}

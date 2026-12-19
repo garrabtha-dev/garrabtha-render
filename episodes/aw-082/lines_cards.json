@@ -1,0 +1,64 @@
+{
+ "_note": "كارت لكل سطر منطوق.",
+ "badge": "الفيوم",
+ "label": "معلومة - مش تجربة عملية",
+ "footnote": "المصدر مقروء 19 ديسمبر 2026: Wikipedia — Lake El Rayan",
+ "cards": {
+  "00": {
+   "headline": "مية إيه؟",
+   "bullets": [
+    "وادي الريان"
+   ],
+   "image": null
+  },
+  "01": {
+   "headline": "صرف زراعي",
+   "bullets": [
+    "مش نهر"
+   ],
+   "image": null
+  },
+  "02": {
+   "headline": "منسوب قارون",
+   "bullets": [
+    "اتعلا فحفروا قناة"
+   ],
+   "image": null
+  },
+  "03": {
+   "headline": "كمية كبيرة",
+   "bullets": [
+    "كل سنة"
+   ],
+   "image": null
+  },
+  "04": {
+   "headline": "بحيرتين",
+   "bullets": [
+    "العليا أعمق"
+   ],
+   "image": null
+  },
+  "05": {
+   "headline": "السفلى",
+   "bullets": [
+    "أكبر مساحة"
+   ],
+   "image": null
+  },
+  "06": {
+   "headline": "الشلالات",
+   "bullets": [
+    "فرق منسوب"
+   ],
+   "image": null
+  },
+  "07": {
+   "headline": "مش طبيعة",
+   "bullets": [
+    "شبكة صرف زراعي"
+   ],
+   "image": null
+  }
+ }
+}

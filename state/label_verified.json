@@ -29,6 +29,22 @@
    "seen_at": "2026-12-19T12:39:00+02:00",
    "label_text": "بالذكاء الاصطناعي",
    "where": "same badge on the Short's watch page"
+  },
+  "a_XljSDfNe0": {
+   "episode": "aw-098",
+   "shape": "16x9",
+   "seen_at": "2026-12-19T13:39:00+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "badge inside ytd-watch-metadata, directly under the title «تحت مستوى البحر»",
+   "screenshot": "/downloads/cloud-browser-20261219-114058.png"
+  },
+  "qKRrXRaKMb4": {
+   "episode": "aw-098",
+   "shape": "short",
+   "seen_at": "2026-12-19T13:39:00+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "badge inside ytd-watch-metadata, directly under the title «تحت مستوى البحر» on the Short's watch page",
+   "screenshot": "/downloads/cloud-browser-20261219-114031.png"
   }
  }
 }

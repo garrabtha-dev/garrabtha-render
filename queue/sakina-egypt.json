@@ -61,7 +61,7 @@
   {
    "id": "sk-004",
    "channel": "sakina-egypt",
-   "status": "briefed",
+   "status": "published",
    "day": null,
    "title": "الأمانة آية واحدة بتقول كل حاجة",
    "hook": "آية واحدة في سورة النساء فيها الأمر برد الأمانات والحكم بالعدل في نفس السطر.",
@@ -75,7 +75,8 @@
    "hadith": [],
    "dates": [],
    "angle": "الأمانة مش فلوس بس: الآية بتحط الحكم بالعدل جنبها، فاللي بيخون في حكمه زي اللي بيخون في وديعة.",
-   "note": "Brief only: verse copied verbatim from references/quran.json. One verse keeps the episode short; a second verse can be added only from the same file."
+   "note": "Brief only: verse copied verbatim from references/quran.json. One verse keeps the episode short; a second verse can be added only from the same file. PUBLISHED 2026-12-19 20:57 Cairo public at insert: 4G1PoTUq7W4 (9x16).",
+   "package": "episodes/sk4"
   },
   {
    "id": "sk-005",

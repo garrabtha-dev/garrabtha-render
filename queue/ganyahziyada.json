@@ -66,7 +66,11 @@
    "published_ids": {
     "16x9": "lV1kt_Lgme4",
     "short": "fscLBaTDQFQ"
-   }
+   },
+   "video_ids": [
+    "fscLBaTDQFQ",
+    "lV1kt_Lgme4"
+   ]
   },
   {
    "id": "gz-003",
@@ -274,7 +278,11 @@
    "published_ids": {
     "16x9": "08u-HhdJmHA",
     "short": "hMtLAtyYN_c"
-   }
+   },
+   "video_ids": [
+    "08u-HhdJmHA",
+    "hMtLAtyYN_c"
+   ]
   },
   {
    "id": "gz-010",
@@ -335,7 +343,10 @@
    "voted_at": "2026-12-07T23:02:00Z",
    "note": "approved 3/3 (grok missing), rewrite vote 2026-12-08 02:02 Cairo.",
    "condition_met": "pending build: the script must satisfy all three conditions verbatim",
-   "published_id": "y6amFaOyEh4"
+   "published_id": "y6amFaOyEh4",
+   "video_ids": [
+    "y6amFaOyEh4"
+   ]
   },
   {
    "id": "gz-012",
@@ -428,7 +439,10 @@
    "voted_at": "2026-12-07T23:02:00Z",
    "note": "approved 3/3 (grok missing), rewrite vote 2026-12-08 02:02 Cairo.",
    "condition_met": "pending build: the script must satisfy all three conditions verbatim",
-   "published_id": "TZbmfCs_-b4"
+   "published_id": "TZbmfCs_-b4",
+   "video_ids": [
+    "TZbmfCs_-b4"
+   ]
   },
   {
    "id": "gz-015",
@@ -618,7 +632,11 @@
    "published_ids": {
     "16x9": "y63YOdDxg-w",
     "short": "TDe4y_AEaYY"
-   }
+   },
+   "video_ids": [
+    "TDe4y_AEaYY",
+    "y63YOdDxg-w"
+   ]
   },
   {
    "id": "gz-021",
@@ -738,7 +756,11 @@
     "16x9": "vgj-7TF-ftw",
     "short": "x5GE8vJtCWU"
    },
-   "published_at": "2026-12-10T18:00:02Z"
+   "published_at": "2026-12-10T18:00:02Z",
+   "video_ids": [
+    "vgj-7TF-ftw",
+    "x5GE8vJtCWU"
+   ]
   },
   {
    "id": "gz-025",
@@ -913,7 +935,10 @@
    },
    "voted_at": "2026-12-13T04:29:00Z",
    "video_id": "16WoHBVa-xo",
-   "published_at": "2026-12-13T14:54:21Z"
+   "published_at": "2026-12-13T14:54:21Z",
+   "video_ids": [
+    "16WoHBVa-xo"
+   ]
   },
   {
    "id": "gz-032",
@@ -2524,7 +2549,11 @@
     "long": "MZXtR2ro6N0",
     "short": "H3ixcr8gsKo",
     "note": "read back public, publishAt null, processed, commentCount 1 on both (first comment posted through the browser UI route)."
-   }
+   },
+   "video_ids": [
+    "H3ixcr8gsKo",
+    "MZXtR2ro6N0"
+   ]
   },
   {
    "id": "gz-124",
@@ -3103,7 +3132,10 @@
    },
    "voted_at": "2026-12-13T04:29:00Z",
    "video_id": "k2fp92q6P2c",
-   "published_at": "2026-12-13T15:04:01Z"
+   "published_at": "2026-12-13T15:04:01Z",
+   "video_ids": [
+    "k2fp92q6P2c"
+   ]
   },
   {
    "id": "gz-034",
@@ -3131,7 +3163,10 @@
    },
    "voted_at": "2026-12-13T04:29:00Z",
    "video_id": "qnt6hoJkYps",
-   "published_at": "2026-12-13T15:08:32Z"
+   "published_at": "2026-12-13T15:08:32Z",
+   "video_ids": [
+    "qnt6hoJkYps"
+   ]
   },
   {
    "id": "gz-035",
@@ -3185,7 +3220,10 @@
    },
    "voted_at": "2026-12-13T04:29:00Z",
    "video_id": "xXNPA6JP0-M",
-   "published_at": "2026-12-13T14:58:41Z"
+   "published_at": "2026-12-13T14:58:41Z",
+   "video_ids": [
+    "xXNPA6JP0-M"
+   ]
   },
   {
    "id": "gz-037",
@@ -3215,7 +3253,11 @@
    "published_ids": {
     "16x9": "Ka1i1J1IVEo",
     "short": "ig6js486OJI"
-   }
+   },
+   "video_ids": [
+    "Ka1i1J1IVEo",
+    "ig6js486OJI"
+   ]
   },
   {
    "id": "gz-038",
@@ -3237,7 +3279,10 @@
    },
    "voted_at": null,
    "video_id": "XWwKA_Bn_jo",
-   "published_at": "2026-12-13T11:15:20Z"
+   "published_at": "2026-12-13T11:15:20Z",
+   "video_ids": [
+    "XWwKA_Bn_jo"
+   ]
   },
   {
    "id": "gz-039",
@@ -3259,7 +3304,10 @@
    },
    "voted_at": null,
    "video_id": "3VrTx0sLE_E",
-   "published_at": "2026-12-13T11:32:52Z"
+   "published_at": "2026-12-13T11:32:52Z",
+   "video_ids": [
+    "3VrTx0sLE_E"
+   ]
   },
   {
    "id": "gz-040",
@@ -3281,7 +3329,10 @@
    },
    "voted_at": null,
    "video_id": "EVvD_Tigmbs",
-   "published_at": "2026-12-13T13:07:26Z"
+   "published_at": "2026-12-13T13:07:26Z",
+   "video_ids": [
+    "EVvD_Tigmbs"
+   ]
   },
   {
    "id": "gz-153",
@@ -3303,7 +3354,10 @@
    },
    "voted_at": null,
    "video_id": "RRHrDo3DSkQ",
-   "published_at": "2026-12-13T15:14:14Z"
+   "published_at": "2026-12-13T15:14:14Z",
+   "video_ids": [
+    "RRHrDo3DSkQ"
+   ]
   },
   {
    "id": "gz-154",
@@ -3325,7 +3379,10 @@
    },
    "voted_at": null,
    "video_id": "-76lEt91YxU",
-   "published_at": "2026-12-13T15:18:10Z"
+   "published_at": "2026-12-13T15:18:10Z",
+   "video_ids": [
+    "-76lEt91YxU"
+   ]
   },
   {
    "id": "gz-155",
@@ -3347,7 +3404,10 @@
    },
    "voted_at": null,
    "video_id": "O7lFx2ZWD3Y",
-   "published_at": "2026-12-13T16:03:15Z"
+   "published_at": "2026-12-13T16:03:15Z",
+   "video_ids": [
+    "O7lFx2ZWD3Y"
+   ]
   },
   {
    "id": "gz-156",
@@ -3393,7 +3453,11 @@
     "long": "FICQ7ecE7uc",
     "short": "x5pSfDj6MSs",
     "note": "read back public, publishAt null, processed, commentCount 1 on both (first comment posted through the browser UI route)."
-   }
+   },
+   "video_ids": [
+    "FICQ7ecE7uc",
+    "x5pSfDj6MSs"
+   ]
   },
   {
    "id": "gz-158",
@@ -3419,7 +3483,11 @@
     "long": "QyqRNMfQQdE",
     "short": "EjEbpMDYbOc",
     "note": "read back public, publishAt null, processed, commentCount 1 on both (first comment posted through the browser UI route)."
-   }
+   },
+   "video_ids": [
+    "EjEbpMDYbOc",
+    "QyqRNMfQQdE"
+   ]
   },
   {
    "id": "gz-159",
@@ -3464,7 +3532,11 @@
    "published_ids": {
     "16x9": "mAOs8i5FmRA",
     "short": "7IcYvrxRrvY"
-   }
+   },
+   "video_ids": [
+    "7IcYvrxRrvY",
+    "mAOs8i5FmRA"
+   ]
   },
   {
    "id": "gz-161",
@@ -3486,7 +3558,10 @@
    },
    "voted_at": null,
    "note": "اتكتبت 2026-12-15 00:25 القاهرة من صفحة نتايج البحث على جوميا، والصفحتين اتقروا لايف في المتصفح: بلاك أند ديكر RC1860-B5 1.8 لتر 700 واط 'up to 6 cups'، EGP 2,199.00 وكان 6,999.00، '1 units left'، Add to cart؛ فيليبس HD3008/40 1.8 لتر بنظام تسخين 3D و'cook, steam, and keep warm for up to 48 hours' و'up to 10 cups'، EGP 3,999.00 وكان 6,000.00، '4 units left'، Add to cart. الأسعار تتقرا تاني وقت البناء.",
-   "published_at": "2026-12-15T06:04:00Z"
+   "published_at": "2026-12-15T06:04:00Z",
+   "video_ids": [
+    "FgBjXXWcQDY"
+   ]
   },
   {
    "id": "gz-162",
@@ -3514,7 +3589,11 @@
    "ids": {
     "16x9": "5qxyqMSWY2Q",
     "short": "ILQxxtBrqVc"
-   }
+   },
+   "video_ids": [
+    "5qxyqMSWY2Q",
+    "ILQxxtBrqVc"
+   ]
   },
   {
    "id": "gz-163",
@@ -3536,7 +3615,11 @@
    },
    "voted_at": null,
    "note": "بلاك أند ديكر PCP1000-B5 حلة ضغط كهربائية 6 لتر 1000 واط: EGP 5,399.00 وكان 7,999.00، '2 units left'، Add to cart؛ كينوود PCM90.000BK حلة ضغط كهربائية 16 في 1، 6 لتر، 1000 واط: EGP 5,499.00 وكان 6,300.00، '2 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 09:19 القاهرة. الفئة جديدة على القناة: مفيش حلة ضغط في آخر 30 فيديو. السعر قبل الخصم عند بلاك أند ديكر أعلى بكتير، فالنسبة المعلنة أكبر، والسعر النهائي فرقه 100 جنيه. | اتعادت القراءة لايف 2026-12-18 07:01 القاهرة: بلاك أند ديكر 5,399 (وكان 7,999، 33%، 2 units left)، كينوود 5,499 (وكان 6,300، 13%، 2 units left). الفرق 100. PUBLISHED 2026-12-19 10:43 Cairo by the disclosure test: render.yml upload=true privacy=public, publish_at empty, no publish.yml. Long AgPKY4TcpkU and Short Uet8x0QuJ0A, both public, both showing the viewer-visible «بالذكاء الاصطناعي» badge. First comment posted as @ganyahziyada on the long.",
-   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 09:19 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing; the build re-reads both prices."
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 09:19 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing; the build re-reads both prices.",
+   "video_ids": [
+    "AgPKY4TcpkU",
+    "Uet8x0QuJ0A"
+   ]
   },
   {
    "id": "gz-164",
@@ -3581,7 +3664,10 @@
    "voted_at": null,
    "note": "كينوود SMM01.AOBK صانع ساندويتش 3 في 1، 750 واط: EGP 1,899.00 وكان 3,000.00، '5 units left'، Add to cart؛ فيليبس HD235080 سيريس 5000، 3 أطقم أطباق للبانيني والساندويتش والوافل، 750 واط: EGP 3,099.00 وكان 5,000.00، '3 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:49 القاهرة. الفئة جديدة على القناة: مفيش صانع ساندويتش في آخر 30 فيديو. الواط متساوي، والفرق في عدد الأطقم اللي على الصفحة مش في القدرة.",
    "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:49 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing.",
-   "published_at": "2026-12-16T13:44:00Z"
+   "published_at": "2026-12-16T13:44:00Z",
+   "video_ids": [
+    "Zkw943noyco"
+   ]
   },
   {
    "id": "gz-166",
@@ -3604,10 +3690,10 @@
    "voted_at": null,
    "note": "WINNING STAR سطح طبخ إنفراريد 2000 واط: EGP 2,465.00 وكان 2,900.00، '5 units left'، Add to cart؛ LEXICAL LIC-2782 سطح إندكشن: EGP 2,249.00 وكان 3,650.00، '6 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:50 القاهرة. الفئة جديدة على القناة: مفيش سطح طبخ كهربائي في آخر 30 فيديو. صفحة LEXICAL مش كاتبة الواط في العنوان، فمش هنقول رقم قدرة ليها من غير ما يكون على الصفحة. | اتعادت القراءة لايف 2026-12-18 06:35 القاهرة: إنفراريد 2,465 (وكان 2,900، 5 units left)، إندكشن 2,249 (وكان 3,650، 6 units left). الفرق 216.",
    "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:50 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing.",
-   "video_ids": {
-    "16x9": "t9g3XKepdO4",
-    "short": "3WOU20ebjis"
-   },
+   "video_ids": [
+    "3WOU20ebjis",
+    "t9g3XKepdO4"
+   ],
    "published_note": "اتنشرت 2026-12-18، الطويل والشورت public مقروءين من الـAPI بعد الفليب. كومنت الأفلييت اتعمل من المتصفح على @ganyahziyada واتأكد."
   },
   {
@@ -3631,7 +3717,10 @@
    "voted_at": null,
    "note": "نفس الموديل Sokany SK-312 مفرمة لحمة 2500 واط على إعلانين مختلفين على جوميا: الأول EGP 2,399.00 وكان 3,000.00، '7 units left'، Add to cart؛ التاني EGP 3,599.10 وكان 3,999.00، '4 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:51 القاهرة، والموديل مكتوب SK-312 في عنوان الاتنين. الفئة جديدة على القناة: مفيش مفرمة لحمة في آخر 30 فيديو. الفرق 1,200.10 جنيه على نفس الحاجة.",
    "condition_met": "build gate is the live page read: both listings opened 2026-12-15 10:51 Cairo, price, was-price, stock and Add to cart from the page, and the model code read from both titles. Voters not asked yet, grok missing.",
-   "published_at": "2026-12-16T09:18:00Z"
+   "published_at": "2026-12-16T09:18:00Z",
+   "video_ids": [
+    "r0WZnQDrtzU"
+   ]
   },
   {
    "id": "gz-168",
@@ -3653,7 +3742,11 @@
    },
    "voted_at": null,
    "note": "ATA Smart TV 55 بوصة 4K UHD، موديل ATA55UOS: EGP 15,299.00 وكان 17,099.00، 'Few units left'، Add to cart؛ إل جي NANO 4K UHD Smart 55 بوصة، موديل 55NU830B6LA: EGP 21,899.00 وكان 29,999.00، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:52 القاهرة. نفس المقاس ونفس وصف 4K على الصفحتين، والفرق 6,600 جنيه. الفئة جديدة على القناة: مفيش تليفزيون في آخر 30 فيديو (ez عمل 43 بوصة، والقنوات منفصلة). | اتعادت القراءة لايف 2026-12-18 07:00 القاهرة: ATA 15,299 (وكان 17,099، 11%، Few units left)، إل جي 21,899 (وكان 29,999، 27%، In stock). الفرق 6,600. PUBLISHED 2026-12-19 15:49 Cairo public at insert: long pZgKl9s80XY, Short u-4om7zwjJ8. Prices re-read live 15:46.",
-   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:52 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing."
+   "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:52 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing.",
+   "video_ids": [
+    "pZgKl9s80XY",
+    "u-4om7zwjJ8"
+   ]
   },
   {
    "id": "gz-169",
@@ -3699,7 +3792,10 @@
    "voted_at": null,
    "note": "أريون AR-WD1 مبرد مياه 3 حنفيات بخزانة: EGP 4,999.00 وكان 7,599.00، '2 units left'، Add to cart؛ Jac NGWD-2225S مبرد مياه حنفيتين سخن وبارد: EGP 4,474.00 وكان 4,999.00، 'Few units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:53 القاهرة. الفئة جديدة على القناة: مفيش مبرد مياه في آخر 30 فيديو (ez عمل ديسپنسر مياه، والقنوات منفصلة والمنتجات مختلفة).",
    "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:53 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing.",
-   "published_at": "2026-12-16T16:45:00Z"
+   "published_at": "2026-12-16T16:45:00Z",
+   "video_ids": [
+    "Y0kpNAZ3jv4"
+   ]
   },
   {
    "id": "gz-171",
@@ -3728,7 +3824,11 @@
    "ids": {
     "16x9": "l4rVGt7W1TI",
     "short": "ROPztpngVGM"
-   }
+   },
+   "video_ids": [
+    "ROPztpngVGM",
+    "l4rVGt7W1TI"
+   ]
   },
   {
    "id": "gz-172",
@@ -3770,10 +3870,10 @@
     "meta": "not asked this round",
     "grok": "missing"
    },
-   "video_ids": {
-    "16x9": "5uEhkzjMV5w",
-    "short": "4czPMjzBV7k"
-   }
+   "video_ids": [
+    "4czPMjzBV7k",
+    "5uEhkzjMV5w"
+   ]
   },
   {
    "id": "gz-174",
@@ -3793,10 +3893,10 @@
     "meta": "not asked this round",
     "grok": "missing"
    },
-   "video_ids": {
-    "16x9": "S8pV7iTYG04",
-    "short": "Wm4faFGw3L0"
-   },
+   "video_ids": [
+    "S8pV7iTYG04",
+    "Wm4faFGw3L0"
+   ],
    "published_note": "اتنشرت 2026-12-18، الطويل والشورت public مقروءين من الـAPI. كومنت الأفلييت لسه من المتصفح."
   }
  ]

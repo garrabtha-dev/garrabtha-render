@@ -1,0 +1,191 @@
+{
+ "at": "2026-12-19T21:48:25+02:00",
+ "channels": {
+  "ezaytekhtar": {
+   "queue_rows": 139,
+   "queue_marked_published": 45,
+   "channel_public_videos": 114,
+   "matched_episodes": 45,
+   "queue_rows_marked_with_no_video": 0,
+   "channel_videos_the_queue_does_not_know": 46,
+   "marked_now": 0,
+   "unknown_sample": [
+    [
+     "ncIDFN8Fhv0",
+     "12-18 00:50",
+     "نفس الساندوتش ميكر بـ1,979 ولا 2,699"
+    ],
+    [
+     "N4UNo1hEInw",
+     "12-18 00:50",
+     "نفس الساندوتش ميكر: 1,979 ولا 2,699؟"
+    ],
+    [
+     "LxZhYQ4vvgs",
+     "12-18 02:20",
+     "نفس حلة الضغط بـ6,399 ولا 11,999"
+    ],
+    [
+     "y90ADukzbvI",
+     "12-18 02:20",
+     "نفس حلة الضغط: 6,399 ولا 11,999؟"
+    ],
+    [
+     "RLsI6ZWH3mw",
+     "12-18 02:35",
+     "نفس الممسحة: 5,389 ولا 10,999؟"
+    ],
+    [
+     "-6GKq_M550g",
+     "12-18 02:35",
+     "نفس الممسحة بـ5,389 ولا 10,999"
+    ],
+    [
+     "2nVElwoIsoQ",
+     "12-18 03:05",
+     "نفس الغسالة: 29,499 ولا 35,999؟"
+    ],
+    [
+     "x63Zn6XkwaA",
+     "12-18 03:05",
+     "الغسالة نفسها: 29,499 ولا 35,999"
+    ]
+   ],
+   "stale_sample": []
+  },
+  "awelmarra-eg": {
+   "queue_rows": 98,
+   "queue_marked_published": 49,
+   "channel_public_videos": 65,
+   "matched_episodes": 41,
+   "queue_rows_marked_with_no_video": 12,
+   "channel_videos_the_queue_does_not_know": 6,
+   "marked_now": 0,
+   "unknown_sample": [
+    [
+     "A-zQO3l7MnQ",
+     "12-07 18:48",
+     "الكورال في البحر الأحمر كائن حي مش حجر"
+    ],
+    [
+     "4g9Lu3i2hBc",
+     "12-07 19:02",
+     "الأهرامات كانت مغطية بالحجر الأبيض"
+    ],
+    [
+     "2gkRKT1p1XM",
+     "12-07 19:06",
+     "الأهرامات في مصر مش تلاتة بس"
+    ],
+    [
+     "TfuTI4nfxDo",
+     "12-07 19:17",
+     "فيه غابات تحت البحر المتوسط"
+    ],
+    [
+     "FKvS85_MFe4",
+     "12-07 19:19",
+     "القطن المصري اسمه في السوق العالمية إيه؟"
+    ],
+    [
+     "EseNXJ_PKhU",
+     "12-07 20:21",
+     "فيه عيون مية حلوة في وسط الصحرا الغربية"
+    ]
+   ],
+   "stale_sample": [
+    [
+     "aw-002",
+     "أول مرة تعرف: الأهرامات كانت مغطية بالحجر الأبيض"
+    ],
+    [
+     "aw-005",
+     "أول مرة تعرف: القطن المصري اسمه في السوق العالمية إي"
+    ],
+    [
+     "aw-007",
+     "ليه لون رمل الصحرا الغربية بيختلف عن الشرقية؟"
+    ],
+    [
+     "aw-013",
+     "أعمق نقطة في البحر الأحمر كام متر؟"
+    ],
+    [
+     "aw-020",
+     "أول مرة تعرف: فيه كورال في البحر الأحمر"
+    ],
+    [
+     "aw-027",
+     "أول مرة تعرف: فيه غابات تحت البحر المتوسط"
+    ],
+    [
+     "aw-035",
+     "أول مرة تعرف: الأهرامات مش تلاتة بس"
+    ],
+    [
+     "aw-037",
+     "أول مرة تعرف: فيه عيون مية حلوة في وسط الصحرا الغربي"
+    ]
+   ]
+  },
+  "ganyahziyada": {
+   "queue_rows": 174,
+   "queue_marked_published": 32,
+   "channel_public_videos": 54,
+   "matched_episodes": 32,
+   "queue_rows_marked_with_no_video": 0,
+   "channel_videos_the_queue_does_not_know": 6,
+   "marked_now": 0,
+   "unknown_sample": [
+    [
+     "JvEc7Pq2MrM",
+     "12-06 22:12",
+     "أوكسي أوتوماتيك: سعر الكيلو من 57 لـ88 جنيه في نفس ا"
+    ],
+    [
+     "eWpY8oaHPrY",
+     "12-06 22:12",
+     "نفس المسحوق، وسعر الكيلو من 57 لـ88 جنيه"
+    ],
+    [
+     "FsA-gizeYWk",
+     "12-06 22:12",
+     "الكيلو بـ57 ولا 88؟ نفس المسحوق"
+    ],
+    [
+     "QweniYLI8H0",
+     "12-07 20:00",
+     "نفس العبوة: 15 جنيه لكل 100 مل و28 في متجر تاني"
+    ],
+    [
+     "XyHAa4i8rcs",
+     "12-07 20:00",
+     "نفس العبوة بـ92.96 وبـ175 جنيه"
+    ],
+    [
+     "T7Xwo1vppic",
+     "12-07 20:00",
+     "فيري 620 مل: سعر الـ100 مل من 15 لـ28 جنيه"
+    ]
+   ],
+   "stale_sample": []
+  },
+  "sakina-egypt": {
+   "queue_rows": 4,
+   "queue_marked_published": 4,
+   "channel_public_videos": 5,
+   "matched_episodes": 4,
+   "queue_rows_marked_with_no_video": 0,
+   "channel_videos_the_queue_does_not_know": 1,
+   "marked_now": 0,
+   "unknown_sample": [
+    [
+     "pUmMtv9ipX0",
+     "12-08 22:00",
+     "أول كلمة نزلت من القرآن"
+    ]
+   ],
+   "stale_sample": []
+  }
+ }
+}

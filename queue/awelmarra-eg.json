@@ -370,7 +370,10 @@
    "published_at": "2026-12-07T17:46:00Z",
    "published_ids": {
     "xSVWoFPYLSw": "ليه لون رمل الصحرا الغربية بيختلف عن الشرقية؟"
-   }
+   },
+   "video_ids": [
+    "xSVWoFPYLSw"
+   ]
   },
   {
    "id": "aw-008",
@@ -541,7 +544,11 @@
     "16x9": "UWSgc0ncSV0",
     "short": "Uzt3TCjXHX4"
    },
-   "published_at": "2026-12-10T16:00:00Z"
+   "published_at": "2026-12-10T16:00:00Z",
+   "video_ids": [
+    "UWSgc0ncSV0",
+    "Uzt3TCjXHX4"
+   ]
   },
   {
    "id": "aw-012",
@@ -657,7 +664,10 @@
    "published_at": "2026-12-07T17:46:00Z",
    "published_ids": {
     "timW27tckr8": "أعمق نقطة في البحر الأحمر كام متر؟"
-   }
+   },
+   "video_ids": [
+    "timW27tckr8"
+   ]
   },
   {
    "id": "aw-014",
@@ -829,7 +839,11 @@
     "16x9": "0lOF9ewiO3M",
     "short": "w3rQQKM8yL0"
    },
-   "note": " Published 2026-12-11 18:00 Cairo; both ids read back public at 18:09 Cairo."
+   "note": " Published 2026-12-11 18:00 Cairo; both ids read back public at 18:09 Cairo.",
+   "video_ids": [
+    "0lOF9ewiO3M",
+    "w3rQQKM8yL0"
+   ]
   },
   {
    "id": "aw-018",
@@ -977,7 +991,10 @@
    "note": "script written 2026-12-13 from the cited source; build with tools/topic_package.py | الشورت اتنشر 2026-12-13 (n-ZxaFD1RSE)؛ الحالة اتظبطت 2026-12-15 بعد ما كانت لسه ready_to_upload.",
    "published_ids": {
     "short": "n-ZxaFD1RSE"
-   }
+   },
+   "video_ids": [
+    "n-ZxaFD1RSE"
+   ]
   },
   {
    "id": "aw-020",
@@ -1298,6 +1315,9 @@
      "privacyStatus": "public",
      "read_back_at": "2026-12-13T17:44:57Z"
     }
+   ],
+   "video_ids": [
+    "UQfeqDmeZ0g"
    ]
   },
   {
@@ -1549,7 +1569,10 @@
    },
    "voted_at": "2026-12-07T16:35:00Z",
    "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z",
-   "video_id": "LCoQ6s7cBDU"
+   "video_id": "LCoQ6s7cBDU",
+   "video_ids": [
+    "LCoQ6s7cBDU"
+   ]
   },
   {
    "id": "aw-030",
@@ -1692,7 +1715,11 @@
    "published_ids": {
     "16x9": "GvuB7vaK0WI",
     "short": "uMGohAveepc"
-   }
+   },
+   "video_ids": [
+    "GvuB7vaK0WI",
+    "uMGohAveepc"
+   ]
   },
   {
    "id": "aw-033",
@@ -1826,7 +1853,10 @@
    "published": {
     "short": "67DoxKBi3rg",
     "at": "2026-12-14"
-   }
+   },
+   "video_ids": [
+    "67DoxKBi3rg"
+   ]
   },
   {
    "id": "aw-034",
@@ -2144,7 +2174,10 @@
    "published_at": "2026-12-07T17:46:00Z",
    "published_ids": {
     "4qKNJXFo5wQ": "إيه الفرق بين البحر الأحمر والبحر المتوسط في الملوحة؟"
-   }
+   },
+   "video_ids": [
+    "4qKNJXFo5wQ"
+   ]
   },
   {
    "id": "aw-039",
@@ -2231,7 +2264,10 @@
    "published_at": "2026-12-07T18:21:00Z",
    "published_ids": {
     "KcWmqKH4ndQ": "ليه القمح بيتزرع في الشتاء في مصر؟"
-   }
+   },
+   "video_ids": [
+    "KcWmqKH4ndQ"
+   ]
   },
   {
    "id": "aw-040",
@@ -2399,7 +2435,10 @@
    "short_title": "بحر الرمال العظيم مش بحر مية",
    "published_ids": {
     "short": "VWu_h3oT7N8"
-   }
+   },
+   "video_ids": [
+    "VWu_h3oT7N8"
+   ]
   },
   {
    "id": "aw-042",
@@ -2503,7 +2542,10 @@
    "published": {
     "short": "kbkzQOMtUUU",
     "at": "2026-12-14"
-   }
+   },
+   "video_ids": [
+    "kbkzQOMtUUU"
+   ]
   },
   {
    "id": "aw-043",
@@ -2658,7 +2700,10 @@
    "short_title": "الصخر كان أساس وخامة في نفس الوقت",
    "published_ids": {
     "short": "byMhRa_cbcs"
-   }
+   },
+   "video_ids": [
+    "byMhRa_cbcs"
+   ]
   },
   {
    "id": "aw-044",
@@ -2717,7 +2762,10 @@
    "source_hint": "NASA eclipse pages",
    "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Solar eclipse: the Moon orbit is tilted about 5 degrees, eclipses only near the nodes, at least 2 and up to 5 a year. Gates pass. Unpublished.",
    "voted_at": "2026-12-07T21:36:00Z",
-   "video_id": "D8boD07Xh2I"
+   "video_id": "D8boD07Xh2I",
+   "video_ids": [
+    "D8boD07Xh2I"
+   ]
   },
   {
    "id": "aw-046",
@@ -2878,7 +2926,10 @@
    "note": "reworded 2026-12-13: the source says the Western Desert is mostly ROCKY with one sand sea, so the old premise was wrong; script written with quotes",
    "voted_at": "2026-12-07T21:36:00Z",
    "video_id": "rnEQPw4N_JU",
-   "published_at": "2026-12-13T14:43:42Z"
+   "published_at": "2026-12-13T14:43:42Z",
+   "video_ids": [
+    "rnEQPw4N_JU"
+   ]
   },
   {
    "id": "aw-048",
@@ -2908,7 +2959,11 @@
    "source_hint": "Wikipedia Jabal Katherina",
    "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Mount Catherine: highest mountain in Egypt, occasional snowfall on the summit, average minimum about -3 C in winter. Gates pass. Unpublished.",
    "voted_at": "2026-12-07T21:36:00Z",
-   "video_id": "2a3tQawg5iY"
+   "video_id": "2a3tQawg5iY",
+   "video_ids": [
+    "2a3tQawg5iY",
+    "zeqeJ7bfBXs"
+   ]
   },
   {
    "id": "aw-049",
@@ -3118,7 +3173,10 @@
    "published": {
     "short": "-_Y-ee9EQCE",
     "at": "2026-12-14T20:27:00+02:00"
-   }
+   },
+   "video_ids": [
+    "-_Y-ee9EQCE"
+   ]
   },
   {
    "id": "aw-052",
@@ -3278,7 +3336,10 @@
    "published": {
     "short": "GciDH7TiU80",
     "at": "2026-12-14"
-   }
+   },
+   "video_ids": [
+    "GciDH7TiU80"
+   ]
   },
   {
    "id": "aw-053",
@@ -3338,7 +3399,11 @@
    "source_hint": "Wikipedia Nile Delta - branches",
    "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Nile Delta: the Nile splits into the Damietta and Rosetta distributaries and reaches the Mediterranean at the two port cities of the same names. Gates pass. Unpublished.",
    "voted_at": "2026-12-07T21:36:00Z",
-   "video_id": "PBGY_QVBV0E"
+   "video_id": "PBGY_QVBV0E",
+   "video_ids": [
+    "PBGY_QVBV0E",
+    "adQveV0JIAE"
+   ]
   },
   {
    "id": "aw-055",
@@ -3460,7 +3525,10 @@
    "note": "script written 2026-12-13 with source quotes; build with tools/topic_package.py",
    "voted_at": "2026-12-07T21:36:00Z",
    "video_id": "18X0Fp7_MiY",
-   "published_at": "2026-12-13T16:20:20Z"
+   "published_at": "2026-12-13T16:20:20Z",
+   "video_ids": [
+    "18X0Fp7_MiY"
+   ]
   },
   {
    "id": "aw-056",
@@ -3591,7 +3659,10 @@
    "note": "script written 2026-12-13 with per-fact source quotes",
    "voted_at": "2026-12-07T21:36:00Z",
    "video_id": "5-CvqLMLq6U",
-   "published_at": "2026-12-13T14:41:20Z"
+   "published_at": "2026-12-13T14:41:20Z",
+   "video_ids": [
+    "5-CvqLMLq6U"
+   ]
   },
   {
    "id": "aw-057",
@@ -3725,7 +3796,10 @@
    "voted_at": "2026-12-15T17:58:00Z",
    "note": "ثلاث جمل مقتبسة من الصفحة نفسها: 'During the summer monsoon season, the Blue Nile floods erode a vast amount of fertile soil from the Ethiopian Highlands and carry it downstream as silt, turning the water dark brown or almost black'، و'The flow of the Blue Nile reaches maximum volume in the rainy season from June to September, when it supplies 80-86% of the water of the Nile proper'، و'With the completion of the Aswan Dam in 1970, these floods stopped occurring in lower Egypt'. السطور مش فيها أرقام مكتوبة بإيد.",
    "condition_met": "approval gate is the source read: the page was fetched and the three quotes recorded on 2026-12-15 18:21 Cairo. The build re-reads the source and check_facts/check_sources must pass before render.",
-   "published_at": "2026-12-16T00:02:00Z"
+   "published_at": "2026-12-16T00:02:00Z",
+   "video_ids": [
+    "hoVrBFCj2Ys"
+   ]
   },
   {
    "id": "aw-060",
@@ -3812,7 +3886,10 @@
     "grok": "missing"
    },
    "subject_waiver": "no video on this channel explains how an oasis forms; the 2026-12-12 video 'الواحة اللي فيها حديد' is about one place (iron in Bahariya), not the mechanism. Decided 2026-12-15, kept public. Any future oasis topic gets the same scrutiny.",
-   "published_at": "2026-12-15T01:37:00Z"
+   "published_at": "2026-12-15T01:37:00Z",
+   "video_ids": [
+    "C5IcekMxqgs"
+   ]
   },
   {
    "id": "aw-061",
@@ -3869,7 +3946,11 @@
     }
    ],
    "voted_at": "2026-12-18T08:06:00+02:00",
-   "build_notes": "الصوت يقول «حوالي 23 مليون سنة» مش «أوليجو-ميوسين». الأرقام: 23 مليون سنة و31 مليون سنة و25 متر، كلها من ردود المصوتين ومحتاجة مصدر مستقل وقت البناء قبل ما تتحول لأرقام على الكروت. الزاوية: الحمم فرشت الأرض، مفيش مخروط بركاني."
+   "build_notes": "الصوت يقول «حوالي 23 مليون سنة» مش «أوليجو-ميوسين». الأرقام: 23 مليون سنة و31 مليون سنة و25 متر، كلها من ردود المصوتين ومحتاجة مصدر مستقل وقت البناء قبل ما تتحول لأرقام على الكروت. الزاوية: الحمم فرشت الأرض، مفيش مخروط بركاني.",
+   "video_ids": [
+    "HF82OkHjfos",
+    "PbMY_znhYH4"
+   ]
   },
   {
    "id": "aw-063",
@@ -3891,7 +3972,11 @@
    },
    "check_urls": "https://ar.wikipedia.org/wiki/جبل_كاترين|https://ar.wikipedia.org/wiki/شبه_جزيرة_سيناء",
    "voted_at": "2026-12-18T12:34:00+02:00",
-   "build_notes": "مسموح: جنوب سينا صخور أساس من الدرع العربي النوبي، وسط سينا هضاب (التيه/العجمة) حجر جيري، شمال سينا سهول ساحلية بتنحدر للمتوسط مع تلال متفرقة. ممنوع: «وسط سينا جبال حجر جيري». ارتفاع جبل كاترين: في تعارض بين 2,629 و2,641، فلازم يتقرا من مصدر واحد مسمّى وقت البناء ويتكتب الرقم اللي المصدر ده بيقوله، مش متوسط ولا تخمين."
+   "build_notes": "مسموح: جنوب سينا صخور أساس من الدرع العربي النوبي، وسط سينا هضاب (التيه/العجمة) حجر جيري، شمال سينا سهول ساحلية بتنحدر للمتوسط مع تلال متفرقة. ممنوع: «وسط سينا جبال حجر جيري». ارتفاع جبل كاترين: في تعارض بين 2,629 و2,641، فلازم يتقرا من مصدر واحد مسمّى وقت البناء ويتكتب الرقم اللي المصدر ده بيقوله، مش متوسط ولا تخمين.",
+   "video_ids": [
+    "KPP0N4fB4fY",
+    "gt54QX-QGuk"
+   ]
   },
   {
    "id": "aw-064",
@@ -4054,7 +4139,10 @@
    "check_urls": null,
    "voted_at": null,
    "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render.",
-   "published_at": "2026-12-16T04:42:00Z"
+   "published_at": "2026-12-16T04:42:00Z",
+   "video_ids": [
+    "5AaLn1FsgsU"
+   ]
   },
   {
    "id": "aw-068",
@@ -4208,7 +4296,10 @@
    "voted_at": null,
    "condition_met": "approval gate is the source read: the page was fetched and the fact quoted in the note on 2026-12-15 15:25 Cairo. The build re-reads the source and check_facts/check_sources must pass before render.",
    "subject_waiver": "كهف سنور جيولوجيا تحت هضبة الجلالة: قاعة واحدة، ألباستر من مية سخنة، محمية 1992. اللي اتشبه بيه: 'التمر بينضج في الصحرا إزاي؟' و'ليه الرمل بيصفر' - الاتنين عن سطح الصحرا، والكلمة المشتركة الوحيدة هي 'صحرا' اللي هي موضوع القناة كلها. مش نفس الموضوع.",
-   "published_at": "2026-12-16T10:52:00Z"
+   "published_at": "2026-12-16T10:52:00Z",
+   "video_ids": [
+    "rIyvfBz4OEY"
+   ]
   },
   {
    "id": "aw-071",
@@ -4508,7 +4599,11 @@
    "ids": {
     "16x9": "qhabSPml5iU",
     "short": "hPmPnYi1AHM"
-   }
+   },
+   "video_ids": [
+    "hPmPnYi1AHM",
+    "qhabSPml5iU"
+   ]
   },
   {
    "id": "aw-077",
@@ -4530,7 +4625,11 @@
    },
    "check_urls": "https://artsandculture.google.com/story/the-great-fringing-reef-of-the-red-sea-the-ocean-agency/swUBYdqXSpfdiw?hl=ar",
    "voted_at": "2026-12-19T02:07:00+02:00",
-   "build_notes": "ممنوع: نسبة 20% المستوطنة (الصفحة بتقولها لكن الدراسات بتقول 13-14%)، وممنوع «الشعاب الحاجزية» — الصح شعاب هامشية. مسموح: أكتر من 1100 نوع سمك (بمصدر وقت البناء)، ونسبة الاستيطان تتقال 13-14% بمصدر علمي وقت البناء أو تتشال خالص. الزاوية: أنواع مش موجودة في أي مكان تاني، والغوص."
+   "build_notes": "ممنوع: نسبة 20% المستوطنة (الصفحة بتقولها لكن الدراسات بتقول 13-14%)، وممنوع «الشعاب الحاجزية» — الصح شعاب هامشية. مسموح: أكتر من 1100 نوع سمك (بمصدر وقت البناء)، ونسبة الاستيطان تتقال 13-14% بمصدر علمي وقت البناء أو تتشال خالص. الزاوية: أنواع مش موجودة في أي مكان تاني، والغوص.",
+   "video_ids": [
+    "fBN5KH11nV0",
+    "gzZ8yQijruU"
+   ]
   },
   {
    "id": "aw-078",
@@ -4626,7 +4725,11 @@
    "ids": {
     "16x9": "cAJImvjiIvI",
     "short": "8BASm0WU7pY"
-   }
+   },
+   "video_ids": [
+    "8BASm0WU7pY",
+    "cAJImvjiIvI"
+   ]
   },
   {
    "id": "aw-079",
@@ -4686,7 +4789,11 @@
    },
    "check_urls": "https://egyresmag.com/هضبة-المقطّم/|https://lsa.umich.edu/paleontology/publications/papers-on-paleontology/30-Marine-Mammals-Cetacea-and-Sirenia-from-the-Eocene-of-Gebel-Mokattam-and-Fayum-Egypt-Stratigraphy-Age-and-Paleoenvironments.html",
    "voted_at": "2026-12-18T18:36:00+02:00",
-   "build_notes": "بلاش أرقام: عمر 40-45 مليون سنة جاي من رد Gemini بس ومحتاج مصدر مستقل. الصياغة المسموحة: «بقايا كائنات بحرية ساهمت في الرواسب» مش «الحجر الجيري كله بقايا كائنات». الطبقات مش متساوية، فقول «طبقات جير وطين ومارل» مش «كله جير». والمية الضحلة تتقال مع إن فيه أجزاء كانت أعمق."
+   "build_notes": "بلاش أرقام: عمر 40-45 مليون سنة جاي من رد Gemini بس ومحتاج مصدر مستقل. الصياغة المسموحة: «بقايا كائنات بحرية ساهمت في الرواسب» مش «الحجر الجيري كله بقايا كائنات». الطبقات مش متساوية، فقول «طبقات جير وطين ومارل» مش «كله جير». والمية الضحلة تتقال مع إن فيه أجزاء كانت أعمق.",
+   "video_ids": [
+    "JXCDk845jlE",
+    "zsdTCSDG8CU"
+   ]
   },
   {
    "id": "aw-082",
@@ -4834,7 +4941,11 @@
    "ids": {
     "16x9": "nV9ABm8LI50",
     "short": "mrwjYe5zBBc"
-   }
+   },
+   "video_ids": [
+    "mrwjYe5zBBc",
+    "nV9ABm8LI50"
+   ]
   },
   {
    "id": "aw-085",
@@ -5141,7 +5252,10 @@
     "meta": null,
     "grok": "missing"
    },
-   "published_at": "2026-12-15T02:58:00Z"
+   "published_at": "2026-12-15T02:58:00Z",
+   "video_ids": [
+    "mniv1dcla64"
+   ]
   },
   {
    "id": "aw-090",
@@ -5232,7 +5346,10 @@
     "meta": null,
     "grok": "missing"
    },
-   "published_at": "2026-12-15T04:28:00Z"
+   "published_at": "2026-12-15T04:28:00Z",
+   "video_ids": [
+    "72hnHH6JfFk"
+   ]
   },
   {
    "id": "aw-091",
@@ -5360,7 +5477,11 @@
    "ids": {
     "16x9": "7E-xddodKy0",
     "short": "zJo4gdp-4qs"
-   }
+   },
+   "video_ids": [
+    "7E-xddodKy0",
+    "zJo4gdp-4qs"
+   ]
   },
   {
    "id": "aw-092",
@@ -5451,7 +5572,10 @@
     "meta": null,
     "grok": "missing"
    },
-   "published_at": "2026-12-15T15:02:00Z"
+   "published_at": "2026-12-15T15:02:00Z",
+   "video_ids": [
+    "jT6Ra6FkcUk"
+   ]
   },
   {
    "id": "aw-093",
@@ -5570,10 +5694,10 @@
     "meta": null,
     "grok": "missing"
    },
-   "video_ids": {
-    "16x9": "MpqaM1P1a2M",
-    "short": "w-0Mm7xtYbA"
-   }
+   "video_ids": [
+    "MpqaM1P1a2M",
+    "w-0Mm7xtYbA"
+   ]
   },
   {
    "id": "aw-094",
@@ -5680,7 +5804,11 @@
    "ids": {
     "16x9": "wUiPLU2mHTY",
     "short": "6PJy5Pc5rJ4"
-   }
+   },
+   "video_ids": [
+    "6PJy5Pc5rJ4",
+    "wUiPLU2mHTY"
+   ]
   },
   {
    "id": "aw-095",
@@ -5862,7 +5990,10 @@
     "meta": null,
     "grok": "missing"
    },
-   "published_at": "2026-12-16T15:12:00Z"
+   "published_at": "2026-12-16T15:12:00Z",
+   "video_ids": [
+    "bct32Gu6hSQ"
+   ]
   },
   {
    "id": "aw-097",
@@ -6004,7 +6135,11 @@
     "gemini": "all figures consistent with Wikipedia; the lake lost its direct natural Nile connection but still receives agricultural drainage - worded as 'direct connection'",
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "video_ids": [
+    "a_XljSDfNe0",
+    "qKRrXRaKMb4"
+   ]
   }
  ],
  "upload_cap": {

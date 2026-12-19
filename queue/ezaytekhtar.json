@@ -379,7 +379,10 @@
    "voted_at": "2026-12-07T22:32:00Z",
    "condition_met": "pending build: the script must satisfy all three conditions verbatim",
    "note": "approved 3/3 (grok missing), batch vote 2026-12-08 00:31 Cairo. Build must satisfy every tool condition verbatim.",
-   "published_id": "itgHMUex-OM"
+   "published_id": "itgHMUex-OM",
+   "video_ids": [
+    "itgHMUex-OM"
+   ]
   },
   {
    "id": "ez-014",
@@ -540,7 +543,11 @@
    "published_ids": {
     "16x9": "cisIWIEUfIc",
     "short": "oU-8GolFsYY"
-   }
+   },
+   "video_ids": [
+    "cisIWIEUfIc",
+    "oU-8GolFsYY"
+   ]
   },
   {
    "id": "ez-019",
@@ -603,7 +610,10 @@
    "note": "approved 3/3 (grok missing), rewrite vote 2026-12-08 02:07 Cairo.",
    "voted_at": "2026-12-07T23:07:00Z",
    "condition_met": "pending build: the script must satisfy all three conditions verbatim",
-   "published_id": "TdyfvvXck1U"
+   "published_id": "TdyfvvXck1U",
+   "video_ids": [
+    "TdyfvvXck1U"
+   ]
   },
   {
    "id": "ez-021",
@@ -730,7 +740,11 @@
     "16x9": "YLClbCz84R0",
     "short": "cN0pB9YfREg"
    },
-   "published_at": "2026-12-10T14:00:07Z"
+   "published_at": "2026-12-10T14:00:07Z",
+   "video_ids": [
+    "YLClbCz84R0",
+    "cN0pB9YfREg"
+   ]
   },
   {
    "id": "ez-025",
@@ -766,7 +780,11 @@
    "published_ids": {
     "16x9": "E7Lmlsi0lhg",
     "short": "7J03c1YceyE"
-   }
+   },
+   "video_ids": [
+    "7J03c1YceyE",
+    "E7Lmlsi0lhg"
+   ]
   },
   {
    "id": "ez-026",
@@ -801,7 +819,11 @@
    "published_ids": {
     "16x9": "HYIhQ6bEL-s",
     "short": "3NrhoyNP4Gk"
-   }
+   },
+   "video_ids": [
+    "3NrhoyNP4Gk",
+    "HYIhQ6bEL-s"
+   ]
   },
   {
    "id": "ez-027",
@@ -1385,7 +1407,11 @@
    "ids": {
     "16x9": "zBxsAH6fZB4",
     "short": "gMrPpnqgcTM"
-   }
+   },
+   "video_ids": [
+    "gMrPpnqgcTM",
+    "zBxsAH6fZB4"
+   ]
   },
   {
    "id": "ez-056",
@@ -1425,7 +1451,11 @@
      "gap": 555
     },
     "note": "read back public from the API, publishAt null, first comment count 1 on both. Prices re-read at build 15:07 Cairo: Viewsonic 4,333 (was 5,299, 3 units left), BenQ 4,888 (1 unit left)."
-   }
+   },
+   "video_ids": [
+    "JtXtXC2EDPY",
+    "KdArimxo8lA"
+   ]
   },
   {
    "id": "ez-057",
@@ -1455,7 +1485,11 @@
      "gap": 307
     },
     "note": "read back public, publishAt null, processed, commentCount 1 on both."
-   }
+   },
+   "video_ids": [
+    "AaBwZr5moDQ",
+    "bcL3TQ2yzFk"
+   ]
   },
   {
    "id": "ez-058",
@@ -1779,7 +1813,11 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-19T03:17:00Z",
-   "build_notes": "Voter pass 2026-12-19 (ChatGPT + Gemini through the cloud browser, Meta not asked, grok missing). Both said yes. Neither named a factual error in the price or the spec list; both conditions are wording: ChatGPT: the ports are a connectivity extra, not proof of better playing, and do not call either better for learning without a test. Gemini: name the SD slot and the extra connection features so the 950 is understandable, and do not write «أداة كهربا» (write محول كهرباء). Gemini also listed a pitch bend wheel, 3 teaching modes vs 2 and 40 demo songs vs 30 - NOT verified on the pages we read, so the build must not use them; the only specs allowed are the ones in the live read: 61 keys, 300 tones & rhythms, 5 octaves, and the port lists. Built 2026-12-19 11:11 Cairo as episodes/ez-073; 17 gates green."
+   "build_notes": "Voter pass 2026-12-19 (ChatGPT + Gemini through the cloud browser, Meta not asked, grok missing). Both said yes. Neither named a factual error in the price or the spec list; both conditions are wording: ChatGPT: the ports are a connectivity extra, not proof of better playing, and do not call either better for learning without a test. Gemini: name the SD slot and the extra connection features so the 950 is understandable, and do not write «أداة كهربا» (write محول كهرباء). Gemini also listed a pitch bend wheel, 3 teaching modes vs 2 and 40 demo songs vs 30 - NOT verified on the pages we read, so the build must not use them; the only specs allowed are the ones in the live read: 61 keys, 300 tones & rhythms, 5 octaves, and the port lists. Built 2026-12-19 11:11 Cairo as episodes/ez-073; 17 gates green.",
+   "video_ids": [
+    "35tj7p2uAdc",
+    "j9tXyG-WTkY"
+   ]
   },
   {
    "id": "ez-074",
@@ -2223,7 +2261,10 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-13T03:04:00Z",
-   "published_id": "v28AezaLH9k"
+   "published_id": "v28AezaLH9k",
+   "video_ids": [
+    "v28AezaLH9k"
+   ]
   },
   {
    "id": "ez-101",
@@ -2277,7 +2318,11 @@
    },
    "voted_at": "2026-12-13T04:29:00Z",
    "video_id": "BZN9oTtW16s",
-   "published_at": "2026-12-13T14:00:19Z"
+   "published_at": "2026-12-13T14:00:19Z",
+   "video_ids": [
+    "BZN9oTtW16s",
+    "Eo36uGiJaok"
+   ]
   },
   {
    "id": "ez-103",
@@ -2305,7 +2350,10 @@
    },
    "voted_at": "2026-12-13T04:29:00Z",
    "video_id": "hmtr9deXh5k",
-   "published_at": "2026-12-13T10:20:24Z"
+   "published_at": "2026-12-13T10:20:24Z",
+   "video_ids": [
+    "hmtr9deXh5k"
+   ]
   },
   {
    "id": "ez-104",
@@ -2333,7 +2381,10 @@
    },
    "voted_at": "2026-12-13T04:29:00Z",
    "video_id": "6o98aJALeHY",
-   "published_at": "2026-12-13T14:36:43Z"
+   "published_at": "2026-12-13T14:36:43Z",
+   "video_ids": [
+    "6o98aJALeHY"
+   ]
   },
   {
    "id": "ez-105",
@@ -2361,7 +2412,10 @@
    },
    "voted_at": "2026-12-13T04:29:00Z",
    "video_id": "TCz0ZvjgRxQ",
-   "published_at": "2026-12-13T14:39:21Z"
+   "published_at": "2026-12-13T14:39:21Z",
+   "video_ids": [
+    "TCz0ZvjgRxQ"
+   ]
   },
   {
    "id": "ez-106",
@@ -2383,7 +2437,10 @@
    },
    "voted_at": null,
    "video_id": "4HskMs7vkM4",
-   "published_at": "2026-12-13T13:02:56Z"
+   "published_at": "2026-12-13T13:02:56Z",
+   "video_ids": [
+    "4HskMs7vkM4"
+   ]
   },
   {
    "id": "ez-107",
@@ -2405,7 +2462,10 @@
    },
    "voted_at": null,
    "video_id": "EFxGdXOWmAE",
-   "published_at": "2026-12-13T14:32:59Z"
+   "published_at": "2026-12-13T14:32:59Z",
+   "video_ids": [
+    "EFxGdXOWmAE"
+   ]
   },
   {
    "id": "ez-108",
@@ -2427,7 +2487,10 @@
    },
    "voted_at": null,
    "video_id": "KGU-DDepEeE",
-   "published_at": "2026-12-13T16:07:27Z"
+   "published_at": "2026-12-13T16:07:27Z",
+   "video_ids": [
+    "KGU-DDepEeE"
+   ]
   },
   {
    "id": "ez-109",
@@ -2449,7 +2512,10 @@
    },
    "voted_at": null,
    "video_id": "d8aiwLpBwAE",
-   "published_at": "2026-12-13T16:15:40Z"
+   "published_at": "2026-12-13T16:15:40Z",
+   "video_ids": [
+    "d8aiwLpBwAE"
+   ]
   },
   {
    "id": "ez-110",
@@ -2471,7 +2537,10 @@
    },
    "voted_at": null,
    "video_id": "p8RJNob_ccw",
-   "published_at": "2026-12-13T16:18:26Z"
+   "published_at": "2026-12-13T16:18:26Z",
+   "video_ids": [
+    "p8RJNob_ccw"
+   ]
   },
   {
    "id": "ez-111",
@@ -2496,6 +2565,9 @@
      "privacyStatus": "public",
      "read_back_at": "2026-12-13T16:36:44Z"
     }
+   ],
+   "video_ids": [
+    "kpUTCcPz4Qo"
    ]
   },
   {
@@ -2521,6 +2593,9 @@
      "privacyStatus": "public",
      "read_back_at": "2026-12-13T16:39:40Z"
     }
+   ],
+   "video_ids": [
+    "rzGF8nNNEDs"
    ]
   },
   {
@@ -2546,6 +2621,9 @@
      "privacyStatus": "public",
      "read_back_at": "2026-12-13T17:55:34Z"
     }
+   ],
+   "video_ids": [
+    "3HghGe4tYrs"
    ]
   },
   {
@@ -2561,7 +2639,11 @@
    "check_urls": "https://www.jumia.com.eg/pluto-stainless-steel-electric-kettle-1.7-liter-2200-watts-360-degree-rotational-base-auto-shut-off-boil-dry-protection-134236468.html|https://www.jumia.com.eg/kenwood-owzjm10.000ss-metallic-kettle-1.7l-2200w-silver-133883220.html",
    "note": "harvested 2026-12-13 20:12 Cairo from a live Jumia search page (غلاية). Both product pages read live the same minute: Pluto 1.7 L 2200 W SUS304 EGP 770, 7 units left; Kenwood OWZJM10.000SS 1.7 L 2200 W EGP 1,899, 4 units left, Warranty: no warranty. The Kenwood listing also prints 120 volts; that claim is NOT used in the video because a listing typo is not worth a video claim.",
    "vote": {},
-   "video_id": "23Q644gRJvg"
+   "video_id": "23Q644gRJvg",
+   "video_ids": [
+    "23Q644gRJvg",
+    "eD193MnRo5k"
+   ]
   },
   {
    "id": "ez-115",
@@ -2576,7 +2658,11 @@
    "check_urls": "https://www.jumia.com.eg/handheld-garment-steamer-1200w-260-ml-whiteblue-hst1200-b5-black-and-decker-mpg3851303.html|https://www.jumia.com.eg/philips-handheld-garment-steamer-1090w-120ml-capacity-white-sth302016-133535106.html",
    "note": "harvested 2026-12-13 21:01 Cairo from a live Jumia search page (مكواة بخار). Both pages read live the same minute: B+D HST1200 EGP 1,999, 3 units left, Warranty: Without warranty; Philips STH3020/16 EGP 2,899, 1 unit left, Warranty: no warranty.",
    "vote": {},
-   "video_id": "kEVJsd4eQ7g"
+   "video_id": "kEVJsd4eQ7g",
+   "video_ids": [
+    "kEVJsd4eQ7g",
+    "sTZI4dztzvY"
+   ]
   },
   {
    "id": "ez-116",
@@ -2591,7 +2677,11 @@
    "check_urls": "https://www.jumia.com.eg/grouhy-steam-iron-450ml-3000-watt-black-gfl2306ir3.0c-134030782.html|https://www.jumia.com.eg/panasonic-ni-m250t-titanium-coated-sole-plate-steam-iron-1550-w-pink-135178919.html",
    "note": "harvested 2026-12-13 22:31 Cairo from a live Jumia search page (مكواة). Grouhy GFL2306iR3.0C EGP 999, Few units left, Warranty: 1 Year; Panasonic NI-M250T EGP 1,349, 4 units left, Warranty: no warranty. A third candidate (JAMAKY 899) was dropped because its page said not deliverable and out of stock.",
    "vote": {},
-   "video_id": "wm_3D03aCvE"
+   "video_id": "wm_3D03aCvE",
+   "video_ids": [
+    "3-uBKarJyqA",
+    "wm_3D03aCvE"
+   ]
   },
   {
    "id": "ez-117",
@@ -2606,7 +2696,11 @@
    "check_urls": "https://www.jumia.com.eg/philips-rice-cooker-1000-series-1.8l-capacity-3d-heating-system-cooksteamkeep-warm-model-hd300840-134042001.html|https://www.jumia.com.eg/blackdecker-1.8-liter-rice-cooker-white-rc1860-b5-132048242.html",
    "note": "harvested 2026-12-14 04:32 Cairo from a live Jumia search page (طباخة أرز). Philips HD3008/40 EGP 3,869, 1 unit left, NO WARRANTY; B+D RC1860-B5 EGP 2,399, 9 units left, no warranty. A second B+D listing (132031027) would not load, so the one that did was used and its own page image taken.",
    "vote": {},
-   "video_id": "7RbLUXDpKtA"
+   "video_id": "7RbLUXDpKtA",
+   "video_ids": [
+    "7RbLUXDpKtA",
+    "mhmr0VB9h5I"
+   ]
   },
   {
    "id": "ez-118",
@@ -2621,7 +2715,11 @@
    "check_urls": "https://www.jumia.com.eg/arion-microwave-oven-mechanical-control-25-l1320-w-ar-mwm-25b-black-135126051.html|https://www.jumia.com.eg/arion-microwave-oven-with-grill-digital-control-25-l-1320-w-ar-mwd-25-s-black-135125576.html",
    "note": "harvested 2026-12-14 07:33 Cairo from a live Jumia search page (ميكروويف). Pages re-read the same minute: AR-MWM-25B EGP 4,999 In stock; AR-MWD-25 S EGP 6,099 In stock; both Warranty Type: Repair by Vendor. The harvest had 4,499 and 5,499, so the page won both times.",
    "vote": {},
-   "video_id": "BYvtmaR0s_c"
+   "video_id": "BYvtmaR0s_c",
+   "video_ids": [
+    "BYvtmaR0s_c",
+    "emajyyFsX0s"
+   ]
   },
   {
    "id": "ez-119",
@@ -2636,7 +2734,11 @@
    "check_urls": "https://www.jumia.com.eg/hoho-43-inch-smart-led-tv-fhd-ho4306s2-black-133675110.html|https://www.jumia.com.eg/43-inch-fhd-smart-led-tv-ct2543s-castle-mpg3965135.html",
    "note": "harvested 2026-12-14 09:03 Cairo from a live Jumia search page (تليفزيون 43). Hoho HO4306S2 EGP 8,899 Few units left Warranty 1 Year; Castle CT2543S EGP 10,199 Few units left Warranty 2 years. A Hisense 43Q5S at 12,499 was dropped because its price was a flash sale with four hours left, which would not have been true by the time anyone watched.",
    "vote": {},
-   "video_id": "FR_OqYfs0DE"
+   "video_id": "FR_OqYfs0DE",
+   "video_ids": [
+    "FR_OqYfs0DE",
+    "hC805wtnD14"
+   ]
   },
   {
    "id": "ez-120",
@@ -2651,7 +2753,11 @@
    "check_urls": "https://www.jumia.com.eg/gotech-6.0l-air-fryer-1500w-oil-free-cooking-60-min-timer-adjustable-80-200c-temperature-304-stainless-steel-heating-tube-non-stick-pot-grill-tray-included-rapid-air-circulation-technology-134534897.html|https://www.jumia.com.eg/philips-airfryerna23109-1700w-6.2l-black-133845955.html",
    "note": "harvested 2026-12-14 13:34 Cairo from a live Jumia search page (قلاية هوائية). Pages read the same minute: GOTECH 6.0L EGP 3,888, 9 units left; Philips NA231/09 6.2L EGP 10,000 (the harvest said 6,499, the page says 10,000), 2 units left, no warranty. A B+D 8L pair was dropped because its page returned only seller blurb and no Jumia stock control.",
    "vote": {},
-   "video_id": "pD2eNQP25Hg"
+   "video_id": "pD2eNQP25Hg",
+   "video_ids": [
+    "3maURg4AUjs",
+    "pD2eNQP25Hg"
+   ]
   },
   {
    "id": "ez-060",
@@ -2698,7 +2804,11 @@
     "16x9": "LC4V36IsyRU",
     "short": "O3XIt3DXLN4"
    },
-   "published_at": "2026-12-15T00:00:00Z"
+   "published_at": "2026-12-15T00:00:00Z",
+   "video_ids": [
+    "LC4V36IsyRU",
+    "O3XIt3DXLN4"
+   ]
   },
   {
    "id": "ez-122",
@@ -2725,7 +2835,11 @@
     "16x9": "bOFnEhN7320",
     "short": "hdX12MZ0vl4"
    },
-   "published_at": "2026-12-15T00:15:00Z"
+   "published_at": "2026-12-15T00:15:00Z",
+   "video_ids": [
+    "bOFnEhN7320",
+    "hdX12MZ0vl4"
+   ]
   },
   {
    "id": "ez-123",
@@ -2751,7 +2865,10 @@
    "published_ids": {
     "short": "dYA4NssPgIM"
    },
-   "published_at": "2026-12-15T00:35:00Z"
+   "published_at": "2026-12-15T00:35:00Z",
+   "video_ids": [
+    "dYA4NssPgIM"
+   ]
   },
   {
    "id": "ez-124",
@@ -2774,7 +2891,10 @@
    "voted_at": "2026-12-15T01:38:00Z",
    "note": "Jac NGWD-2225S حنفيتين سخن وبارد، EGP 4,474.00 وكان 4,999.00، Add to cart؛ Arion AR-WD1 تلات حنفيات بخزانة، EGP 4,999.00 وكان 7,599.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة. | الشورت بيتنشر لوحده (upload_only=short)؛ الفيديو الطويل بيفضل private.",
    "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway.",
-   "published_at": "2026-12-15T01:05:00Z"
+   "published_at": "2026-12-15T01:05:00Z",
+   "video_ids": [
+    "vn2GWwqeoPc"
+   ]
   },
   {
    "id": "ez-125",
@@ -2802,7 +2922,11 @@
    "ids": {
     "16x9": "9SB3DyMuGpk",
     "short": "oa8_cHF5OiI"
-   }
+   },
+   "video_ids": [
+    "9SB3DyMuGpk",
+    "oa8_cHF5OiI"
+   ]
   },
   {
    "id": "ez-126",
@@ -2848,7 +2972,11 @@
    "voted_at": "2026-12-15T01:38:00Z",
    "note": "Kenwood CMM10.000BM، 900 واط و12 كوب وفلتر قابل لإعادة الاستخدام، EGP 2,389.00 وكان 3,999.00، Add to cart؛ Black+Decker DCM85-B5، 900 واط وشاشة LCD وبرمجة 24 ساعة و1.5 لتر، EGP 3,099.00 وكان 15,000.00، Add to cart. مقروءين لايف 2026-12-15 01:34-01:35 القاهرة.",
    "condition_met": "build gate is the live page read: both pages opened in the browser 2026-12-15 01:34-01:35 Cairo, price, was-price and Add to cart taken from the page itself. Voter numbers come from search results, not from the product page, so they do not move a topic; the build re-reads both prices anyway.",
-   "published_at": "2026-12-16T21:14:00Z"
+   "published_at": "2026-12-16T21:14:00Z",
+   "video_ids": [
+    "Q_rvKdaIy_w",
+    "pO7N178ZQNc"
+   ]
   },
   {
    "id": "ez-128",
@@ -2920,7 +3048,11 @@
    "ids": {
     "16x9": "VrBSpWfR62U",
     "short": "n-MJ1LvX1H8"
-   }
+   },
+   "video_ids": [
+    "VrBSpWfR62U",
+    "n-MJ1LvX1H8"
+   ]
   },
   {
    "id": "ez-131",
@@ -2989,7 +3121,10 @@
    "note": "سوكاني SK-1910 مكواة شعر: EGP 349.00 وكان 600.00، '1 units left'، Add to cart؛ فيليبس BHS520/00 مكواة شعر بألواح أرغان أويل وتقنية ThermoShield: EGP 3,299.00 وكان 10,000.00، '2 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:57-10:58 القاهرة. الفئة جديدة على قناة إزاي تختار: مفيش مكواة شعر في آخر 30 فيديو (اللي اتعمل مكواة بخار ملابس).",
    "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 10:58 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices.",
    "subject_waiver": "'مكواة' في العنوان بتاعة مكواة بخار الملابس (wm_3D03aCvE, 2026-12-13) مش مكواة شعر. المنتجين مختلفين تمامًا وطريقة الاستخدام مختلفة، والكلمة المشتركة هي الاسم العام للأداة. قرار 2026-12-15.",
-   "published_at": "2026-12-15T10:31:00Z"
+   "published_at": "2026-12-15T10:31:00Z",
+   "video_ids": [
+    "HkaxKT1XxkE"
+   ]
   },
   {
    "id": "ez-134",
@@ -3012,7 +3147,10 @@
    "voted_at": null,
    "note": "SODO SD-1004 هيدفون بلوتوث أوفر إير: EGP 318.00 وكان 750.00، '9 units left'، Add to cart؛ Kisonli A16 هيدسِت جيمنج بلوتوث بميك وRGB: EGP 756.00 وكان 840.00، '1 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 10:57-10:58 القاهرة. الفئة جديدة على قناة إزاي تختار: مفيش هيدفون في آخر 30 فيديو (اللي اتعمل ساوند بار).",
    "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 10:58 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices.",
-   "published_at": "2026-12-15T13:25:42Z"
+   "published_at": "2026-12-15T13:25:42Z",
+   "video_ids": [
+    "_VFmth3psHE"
+   ]
   },
   {
    "id": "ez-135",
@@ -3035,7 +3173,10 @@
    "voted_at": null,
    "note": "HP LaserJet MFP 137fnw ماكينة ليزر متعددة الوظائف: EGP 12,999.00 وكان 14,999.00، '5 units left'، Add to cart؛ Xerox B235 multifunction printer: EGP 22,000.00، 'Few units left'، Add to cart، والصفحة مش كاتبة سعر قبل الخصم. الاتنين مقروءين لايف 2026-12-15 10:59 القاهرة. الفئة جديدة على قناة إزاي تختار: مفيش طابعة في آخر 30 فيديو. الفرق 9,001 جنيه على نفس النوع.",
    "condition_met": "build gate is the live page read: both pages opened 2026-12-15 10:59 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing.",
-   "published_at": "2026-12-15T12:01:00Z"
+   "published_at": "2026-12-15T12:01:00Z",
+   "video_ids": [
+    "UTVliZI6P_s"
+   ]
   },
   {
    "id": "ez-136",
@@ -3059,7 +3200,10 @@
    "voted_at": "2026-12-15T17:58:00Z",
    "note": "BLACK+DECKER AF700-B5، 5.8 لتر و1700 واط، EGP 5,399.00 وكان 10,000.00 (خصم 46%)، '3 units left'، 4.5 من 5 من 11 تقييم، ومكتوب 'no warranty'؛ Philips NA231/09، 6.2 لتر و1700 واط، EGP 6,499.00 وكان 15,000.00، '3 units left'، 5 من 5، ومكتوب 'no warranty' كمان. الاتنين مقروءين لايف من صفحة المنتج 2026-12-15 15:24 القاهرة. الفئة جديدة على القناة: مفيش إير فراير في آخر 30 فيديو.",
    "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 15:24 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices.",
-   "published_at": "2026-12-15T22:33:00Z"
+   "published_at": "2026-12-15T22:33:00Z",
+   "video_ids": [
+    "9wdp9gD_VPg"
+   ]
   },
   {
    "id": "ez-137",
@@ -3106,7 +3250,10 @@
    "voted_at": "2026-12-15T17:58:00Z",
    "note": "Zanussi ZYE05031WN، 50 لتر و1500 واط، EGP 3,999.00 وكان 4,318.92، 4.5 من 5 من 51 تقييم، Add to cart؛ Olympic OYE05021WN Hero Plus Turbo، 50 لتر، EGP 4,699.00 وكان 5,074.92، '7 units left'، 4 من 5 من 100 تقييم، Add to cart. الاتنين مقروءين لايف من صفحة المنتج 2026-12-15 16:53 القاهرة. مفيش سخان في آخر 30 فيديو على القناة.",
    "condition_met": "build gate is the live page read: both product pages opened in the browser 2026-12-15 16:53 Cairo, price, was-price, stock and Add to cart taken from the page. Voters not asked yet, grok missing; the build re-reads both prices.",
-   "published_at": "2026-12-16T03:14:00Z"
+   "published_at": "2026-12-16T03:14:00Z",
+   "video_ids": [
+    "-9AdjZlp5wA"
+   ]
   },
   {
    "id": "ez-140",
@@ -3130,7 +3277,10 @@
    "note": "Arion Ceramic Steam Iron 3000W AR-606 (SKU AR876HA2RMJGHNAFAMZ): الإعلان الأول Price 1499 EGP، In stock، 4.2 من 5؛ الإعلان التاني EGP 1,699.00 وكان 2,000.00، '1 units left'، 5 من 5 من تقييم واحد. الاتنين مقروءين لايف من صفحة المنتج 2026-12-16 13:55 القاهرة. نفس الموديل بالظبط، فرق 200 جنيه.",
    "condition_met": "build gate is the live page read: both listings opened 2026-12-16 13:55 Cairo, price, was-price and stock from the page itself. Voters not asked yet; the build re-reads both prices anyway.",
    "subject_waiver": "نفس الموديل أريون AR-606 في إعلانين على جوميا، فرق 200 جنيه. اللي اتشبه بيه: مكواة بخار بـ999 ولا 1,349 (2026-12-13) - دي مقارنة بين موديلين مختلفين بسعرين مختلفين، والكلمات المشتركة هي 'مكواه' و'بخار' اللي هما اسم المنتج نفسه. الفيديو ده موضوعه سعر واحد لنفس الموديل في إعلانين، مش موديل ضد موديل، وبينهم 3 أيام وفيه أجهزة تانية بينهم.",
-   "published_at": "2026-12-16T12:14:00Z"
+   "published_at": "2026-12-16T12:14:00Z",
+   "video_ids": [
+    "OZuhHDIRHM4"
+   ]
   },
   {
    "id": "ez-141",
@@ -3172,7 +3322,11 @@
     "gemini": "numbers consistent (51), but said the comparison is not useful for a Short because 51 EGP is too weak a gap; suggested a bigger gap or cross-store comparison - a judgment call, it named no wrong fact",
     "meta": "not asked this round"
    },
-   "published_at": "2026-12-17T15:17:00Z"
+   "published_at": "2026-12-17T15:17:00Z",
+   "video_ids": [
+    "1MPU01wFNL0",
+    "54Yrd4YgSiA"
+   ]
   },
   {
    "id": "ez-143",
@@ -3192,7 +3346,11 @@
     "meta": "not asked this round",
     "grok": "missing"
    },
-   "published_at": "2026-12-17T19:55:00Z"
+   "published_at": "2026-12-17T19:55:00Z",
+   "video_ids": [
+    "3TcfiPIqUv0",
+    "EQAzdAM7lYA"
+   ]
   },
   {
    "id": "ez-144",

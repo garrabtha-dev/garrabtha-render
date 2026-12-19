@@ -31,7 +31,10 @@
    "angle": "سطر واحد لكل آية، والمعنى إن الصبر أداة مش صبر على الظلم. ممنوع أي تفسير مش منقول.",
    "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Any hadith added later needs collection + number + grade + who graded it. 2026-12-13: built as episodes/sk2, check_religious passed (3 Quran, 0 hadith, 0 dates, 0 cut), description carries the Tanzil Project credit and link.",
    "package": "episodes/sk2",
-   "video_id": "WUTZJOnUDMU"
+   "video_id": "WUTZJOnUDMU",
+   "video_ids": [
+    "WUTZJOnUDMU"
+   ]
   },
   {
    "id": "sk-003",
@@ -56,7 +59,10 @@
    "dates": [],
    "angle": "الوقفة على إن القرآن بدأ بأصغر حاجة قبل الكبيرة، والآية بتوصلها بالرحمة والدعاء.",
    "note": "Brief only: verses copied verbatim from references/quran.json. No hadith, no dates. PUBLISHED 2026-12-19 15:44 Cairo as episodes/sk3, public at insert, video ef0iNqi6QaU. check_religious passed: 2 Quran verses matching references/quran.json, 0 hadith, 0 dates, 0 cut.",
-   "package": "episodes/sk3"
+   "package": "episodes/sk3",
+   "video_ids": [
+    "ef0iNqi6QaU"
+   ]
   },
   {
    "id": "sk-004",
@@ -76,7 +82,10 @@
    "dates": [],
    "angle": "الأمانة مش فلوس بس: الآية بتحط الحكم بالعدل جنبها، فاللي بيخون في حكمه زي اللي بيخون في وديعة.",
    "note": "Brief only: verse copied verbatim from references/quran.json. One verse keeps the episode short; a second verse can be added only from the same file. PUBLISHED 2026-12-19 20:57 Cairo public at insert: 4G1PoTUq7W4 (9x16).",
-   "package": "episodes/sk4"
+   "package": "episodes/sk4",
+   "video_ids": [
+    "4G1PoTUq7W4"
+   ]
   },
   {
    "id": "sk-005",
@@ -101,7 +110,10 @@
    "dates": [],
    "angle": "التشبيه نفسه هو الحلقة: أصل ثابت، فرع مرفوع، وبركة في الوقت. من غير أي زيادة مش منقولة.",
    "note": "Brief only: verses copied verbatim from references/quran.json. No hadith, no dates. PUBLISHED 2026-12-19 21:05 Cairo public at insert: IthFkvLjUPg (9x16).",
-   "package": "episodes/sk5"
+   "package": "episodes/sk5",
+   "video_ids": [
+    "IthFkvLjUPg"
+   ]
   }
  ]
 }

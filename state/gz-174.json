@@ -1,0 +1,15 @@
+{
+  "episode": "gz-174",
+  "ids": {
+    "16x9": "S8pV7iTYG04",
+    "short": "Wm4faFGw3L0"
+  },
+  "published_at": "2026-12-18T04:11:47Z",
+  "comment": {
+    "method": "cloud-browser UI; the account was switched to @ganyahziyada and read back from the قناتك link before typing",
+    "Wm4faFGw3L0": "posted as @ganyahziyada and read back in the page's own thread (#author-text = @ganyahziyada)",
+    "S8pV7iTYG04": "commentCount 1 via videos.list at 2026-12-19T03:07:19Z",
+    "before": "videos.list at 2026-12-19T03:07:19Z read commentCount 0 on Wm4faFGw3L0, so the Short had no comment until this post",
+    "text_source": "tools/first_comment.py joined to one line (no amazon_links and no amazon.eg card in listings.json, so the tagged store link)"
+  }
+}

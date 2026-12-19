@@ -133,5 +133,35 @@
   "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
   "read_at": "2026-12-19",
   "quote": "EGP 6,499.00"
+ },
+ "disc_a": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19T23:22:00+02:00",
+  "quote": "EGP 6,499.00  EGP 6,763.00 4%"
+ },
+ "disc_b": {
+  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+  "read_at": "2026-12-19T23:22:00+02:00",
+  "quote": "EGP 7,499.00  EGP 9,450.00 21%"
+ },
+ "battery_gap": {
+  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+  "read_at": "2026-12-19T23:22:00+02:00",
+  "quote": "Battery Capacity: 5100 mAh ... Battery Capacity: 7020 mAh"
+ },
+ "cam_front_gap": {
+  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+  "read_at": "2026-12-19T23:22:00+02:00",
+  "quote": "Front Camera: 2 MP ... Front Camera: 5 MP"
+ },
+ "os_a": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19T23:22:00+02:00",
+  "quote": "Operating System Version: Android 14 Upgradable to 15"
+ },
+ "os_b": {
+  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+  "read_at": "2026-12-19T23:22:00+02:00",
+  "quote": "Operating System Version: Android 15, MagicOS 9"
  }
 }

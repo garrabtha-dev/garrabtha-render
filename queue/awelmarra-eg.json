@@ -5996,9 +5996,9 @@
    },
    "cards": null,
    "package": "episodes/aw-098",
-   "status": "ready_to_upload",
+   "status": "published",
    "source_hint": "https://en.wikipedia.org/wiki/Lake_Qarun",
-   "note": "مصدره صفحة ويكيبيديا Lake Qarun مقروءة 2026-12-17 20:04. ChatGPT أكد الأرقام وطلب حاجتين: (1) توضيح إن 1,270-1,700 دي مساحة بحيرة موريس القديمة مش قارون الحديثة - اتعمل في السطر 03، (2) إن 202 كم² رقم من مرجع، وفيه دراسات بتقول 226-240، فقلنا 'حوالي'. وقال كمان إن الأسماك الأدق 'معظم أسماك المية العذبة' مش 'أسماك النيل' - اتعدل. Gemini أكد الأرقام كلها وقال إن الاتصال المباشر بالنيل هو اللي اتقطع والبحيرة لسه بتاخد صرف زراعي - فالسطر 04 بيقول 'اتصالها المباشر' والوارد قل. Meta مش مسؤول في الجولة دي. grok: missing.",
+   "note": "مصدره صفحة ويكيبيديا Lake Qarun مقروءة 2026-12-17 20:04. ChatGPT أكد الأرقام وطلب حاجتين: (1) توضيح إن 1,270-1,700 دي مساحة بحيرة موريس القديمة مش قارون الحديثة - اتعمل في السطر 03، (2) إن 202 كم² رقم من مرجع، وفيه دراسات بتقول 226-240، فقلنا 'حوالي'. وقال كمان إن الأسماك الأدق 'معظم أسماك المية العذبة' مش 'أسماك النيل' - اتعدل. Gemini أكد الأرقام كلها وقال إن الاتصال المباشر بالنيل هو اللي اتقطع والبحيرة لسه بتاخد صرف زراعي - فالسطر 04 بيقول 'اتصالها المباشر' والوارد قل. Meta مش مسؤول في الجولة دي. grok: missing. PUBLISHED 2026-12-19 11:42 Cairo on the new path (public at insert): long a_XljSDfNe0, Short qKRrXRaKMb4. Label visible on the page; comment by @awelmarra-eg confirmed.",
    "vote": {
     "chatgpt": "numbers consistent; the 1,270-1,700 figure belongs to ancient Lake Moeris, not modern Qarun (clarified in the line); 202 km2 is one source's figure (said 'about'); say most freshwater fish, not Nile fish (changed)",
     "gemini": "all figures consistent with Wikipedia; the lake lost its direct natural Nile connection but still receives agricultural drainage - worded as 'direct connection'",

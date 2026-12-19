@@ -1,0 +1,23 @@
+{
+ "episode": "sk3",
+ "quran": [
+  {
+   "line": "01",
+   "surah": 17,
+   "ayah": 23,
+   "text": "وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  },
+  {
+   "line": "02",
+   "surah": 17,
+   "ayah": 24,
+   "text": "وَٱخْفِضْ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحْمَةِ وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًا",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  }
+ ],
+ "hadith": [],
+ "dates": [],
+ "lines": [],
+ "note": "verses copied from references/quran.json, no hadith and no dates in this topic, so nothing else had to be verified"
+}

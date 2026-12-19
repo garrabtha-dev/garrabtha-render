@@ -50,7 +50,13 @@ def main():
     ap.add_argument("--episode", required=True)
     a = ap.parse_args()
     ep = os.path.join("episodes", a.episode)
-    short = json.load(open(os.path.join(ep, "short.json"), encoding="utf-8"))
+    short_path = os.path.join(ep, "short.json")
+    if not os.path.exists(short_path):
+        # A 9x16-only episode (سكينة) is one vertical video: there is no separate
+        # Short cut, so there is no Short title to check. 2026-12-19.
+        print("ok %s: no short.json (a 9x16-only episode), nothing to check" % a.episode)
+        return 0
+    short = json.load(open(short_path, encoding="utf-8"))
     yt = json.load(open(os.path.join(ep, "youtube.json"), encoding="utf-8"))
     cards = json.load(open(os.path.join(ep, "lines_cards.json"), encoding="utf-8")).get("cards", {})
     narr = json.load(open(os.path.join(ep, "narration.json"), encoding="utf-8"))

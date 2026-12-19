@@ -1543,27 +1543,22 @@
    "id": "ez-062",
    "day": null,
    "channel": "ezaytekhtar",
-   "title": "Msi PRO MP246E18 24-Inch FHD 180Hz 1ms ولا Asus TUF Gaming VG249QE5A Gaming Monit: فرق 1443 جنيه",
-   "hook": "Msi PRO MP246E18 24-Inch FHD 1 بـ5999 وAsus TUF Gaming VG249QE5A Gami بـ7442، والفرق 1443 جنيه.",
+   "title": "شاشتين 24 بوصة: MSI بـ5,999 ولا Asus بـ7,442؟ الأغلى بيدي هرتز أقل",
+   "hook": "الاتنين 23.8 بوصة Full HD وIPS. MSI بـ5,999 جنيه و180Hz، وAsus بـ7,442 جنيه و146Hz أوفركلوك. الفرق 1,443 جنيه.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/msi-pro-mp246e18-24-inch-fhd-180hz-1ms-108.58-srgb-ips-business-monitor-hdr-ready-adaptive-sync-135061611.html|https://www.jumia.com.eg/asus-tuf-gaming-vg249qe5a-gaming-monitor-23.8-inch-full-hd1920x1080-overclock-to-146hzabove-144hz-ips-elmb-sync-1ms-mprt-stereo-speaker-variable-overdrive-black-134200941.html",
-   "note": "harvested e_monitors 2026-12-13 from a live category page: Msi PRO MP246E18 24-Inch FHD 180Hz 1ms 1 5999 EGP, Asus TUF Gaming VG249QE5A Gaming Monitor 7442 EGP. Stock and price must be re-read at build.",
+   "note": "live read 2026-12-19 06:38 Cairo, both pages, both in stock (an Add to cart control on each): MSI PRO MP246E18 EGP 5,999, 23.8in FHD IPS 180Hz, 108.58% sRGB, HDR Ready, Adaptive-Sync; Asus TUF VG249QE5A EGP 7,442, 23.8in FHD IPS, 146Hz overclock (above 144Hz), 1ms MPRT, ELMB Sync, stereo speakers. Spread 1,443 and the dearer one is the Asus. The angle that survives the read: the dearer screen has the lower refresh figure.",
    "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "السعران متحقق منهما: MSI بـ5,999 وASUS بـ7,442 جنيه، والفرق 1,443 جنيه"
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "تعذّر الوصول لصفحة شاشة MSI للتحقق من سعرها وتوافرها ومواصفاتها المكتوبة"
-    },
+    "chatgpt": "نعم، المقارنة مفيدة وصالحة لفيديو قصير؛ فرق السعر 1,443 جنيه، والحساب صحيح. وجملة «الأغلى بيدي هرتز أقل» عادلة رقميًا: 146Hz للـAsus مقابل 180Hz للـMSI، بشرط توضيح إن رقم Asus يصل إلى 146Hz بكسر السرعة (Overclock). الشرط: ما تخلطش بين 1ms في الشاشتين؛ MSI لا يوضح هنا نفس معيار القياس المذكور صراحةً لدى Asus وهو MPRT. ملاحظة تحريرية: وضّح إن المقارنة في السعر والهرتز والمواصفات المدرجة، مش حكم إن MSI أفضل إجمالًا؛ لأن Asus عنده مميزات إضافية مثل السماعات وELMB Sync.",
+    "gemini": "نعم، المقارنة صحيحة ومفيدة للمشاهد لكن مع تصحيح خطأ واحد في إعلان MSI وهو عدم وجود منفذ DisplayPort (تحتوي على منفذ HDMI 2.0b ومنفذ VGA فقط، على عكس Asus التي تضم DisplayPort 1.2 و HDMI 2.0). وبالنسبة لجملة «الأغلى بيدي هرتز أقل»، فالإجابة نعم هي عادلة رقميًا (180Hz كسر سرعة في MSI مقابل 146Hz كسر سرعة في Asus). بشرط توضيح أن فرق السعر في Asus يذهب لمزايا ألعاب وألوان إضافية غير موجودة في MSI (تغطية ألوان أوسع 125% sRGB مقابل 108.58%، وتقنية ELMB Sync، وسماعات مدمجة، ومنفذ DisplayPort).",
     "meta": null,
     "grok": "missing"
    },
-   "voted_at": "2026-12-13T03:04:00Z"
+   "voted_at": "2026-12-19T04:40:00Z",
+   "build_notes": "Voter pass 2026-12-19 (ChatGPT + Gemini through the cloud browser, Meta not asked, grok missing). Both said yes. Both agreed the 1,443 spread and the angle (the dearer screen has the lower refresh figure) are sound. Corrections that bind the build: (1) ChatGPT - do not write 1ms for both as if it were the same measure; only Asus names MPRT. Write MPRT only for the Asus, and either leave the MSI response out or say the listing says 1ms without naming the measure. (2) ChatGPT - frame it as price/refresh/specs, not as 'MSI is better overall'; the Asus has speakers and ELMB. (3) Gemini claims the MSI page has no DisplayPort (HDMI 2.0b + VGA only) while the listing description we read lists DisplayPort 1x and HDMI 1x - CONFLICT, unresolved, so the package carries no port claims at all. (4) Gemini's '125% sRGB' for the Asus is not on the page we read - not usable. (5) Say 146Hz is an overclock on the Asus, as its own title does."
   },
   {
    "id": "ez-063",

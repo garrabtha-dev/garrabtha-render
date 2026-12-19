@@ -1,0 +1,20 @@
+{
+ "verdict": "public_at_insert",
+ "label_seen": true,
+ "what_the_page_showed": "the long's watch page shows the badge «بالذكاء الاصطناعي» inside ytd-watch-metadata, under the title, on a video uploaded public at insert with no videos.update and no publish.yml",
+ "ids": {
+  "16x9": "AgPKY4TcpkU",
+  "short": "Uet8x0QuJ0A"
+ },
+ "api": {
+  "privacyStatus": "public",
+  "publishAt": null,
+  "containsSyntheticMedia": null,
+  "uploadStatus": "processed"
+ },
+ "at": "2026-12-19T08:48:43Z",
+ "tested_episode": "gz-163",
+ "route": "render.yml episode=gz-163 upload=true privacy=public publish_at empty; publish.yml NOT dispatched",
+ "run_id": "50466573132",
+ "note": "the API still reads containsSyntheticMedia null, so the null is not evidence the disclosure is missing: the viewer sees the label."
+}

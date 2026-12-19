@@ -350,7 +350,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "published",
+   "status": "unverified",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -374,7 +374,8 @@
    },
    "video_ids": [
     "xSVWoFPYLSw"
-   ]
+   ],
+   "note": " | UNVERIFIED: الفيديو موجود بالـid xSVWoFPYLSw بس مش public في القناة دلوقتي، تاريخ المطابقة 19 ديسمبر."
   },
   {
    "id": "aw-008",
@@ -523,7 +524,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "published",
+   "status": "unverified",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -549,7 +550,8 @@
    "video_ids": [
     "UWSgc0ncSV0",
     "Uzt3TCjXHX4"
-   ]
+   ],
+   "note": " | UNVERIFIED: الفيديو موجود بالـid UWSgc0ncSV0,Uzt3TCjXHX4 بس مش public في القناة دلوقتي، تاريخ المطابقة 19 ديسمبر."
   },
   {
    "id": "aw-012",
@@ -644,7 +646,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "published",
+   "status": "unverified",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -668,7 +670,8 @@
    },
    "video_ids": [
     "timW27tckr8"
-   ]
+   ],
+   "note": " | UNVERIFIED: الفيديو موجود بالـid timW27tckr8 بس مش public في القناة دلوقتي، تاريخ المطابقة 19 ديسمبر."
   },
   {
    "id": "aw-014",
@@ -817,7 +820,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "published",
+   "status": "unverified",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -840,7 +843,7 @@
     "16x9": "0lOF9ewiO3M",
     "short": "w3rQQKM8yL0"
    },
-   "note": " Published 2026-12-11 18:00 Cairo; both ids read back public at 18:09 Cairo.",
+   "note": " Published 2026-12-11 18:00 Cairo; both ids read back public at 18:09 Cairo. | UNVERIFIED: الفيديو موجود بالـid 0lOF9ewiO3M,w3rQQKM8yL0 بس مش public في القناة دلوقتي، تاريخ المطابقة 19 ديسمبر.",
    "video_ids": [
     "0lOF9ewiO3M",
     "w3rQQKM8yL0"
@@ -1694,7 +1697,7 @@
    },
    "cards": null,
    "package": "episodes/aw-032",
-   "status": "published",
+   "status": "unverified",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1712,7 +1715,7 @@
    },
    "voted_at": "2026-12-07T16:35:00Z",
    "blocked_by": "uploadLimitExceeded 2026-12-07T19:00Z",
-   "note": " Uploading for the 2026-12-12 16:00Z slot; Short given its own title \"أسوان كان اسمها سييني\" before upload. Published 2026-12-12 18:00 Cairo; both ids read back public at 18:07 Cairo.",
+   "note": " Uploading for the 2026-12-12 16:00Z slot; Short given its own title \"أسوان كان اسمها سييني\" before upload. Published 2026-12-12 18:00 Cairo; both ids read back public at 18:07 Cairo. | UNVERIFIED: الفيديو موجود بالـid GvuB7vaK0WI,uMGohAveepc بس مش public في القناة دلوقتي، تاريخ المطابقة 19 ديسمبر.",
    "published_at": "2026-12-12T16:00:19Z",
    "published_ids": {
     "16x9": "GvuB7vaK0WI",
@@ -2157,7 +2160,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "published",
+   "status": "unverified",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2181,7 +2184,8 @@
    },
    "video_ids": [
     "4qKNJXFo5wQ"
-   ]
+   ],
+   "note": " | UNVERIFIED: الفيديو موجود بالـid 4qKNJXFo5wQ بس مش public في القناة دلوقتي، تاريخ المطابقة 19 ديسمبر."
   },
   {
    "id": "aw-039",
@@ -2247,7 +2251,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "published",
+   "status": "unverified",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2271,7 +2275,8 @@
    },
    "video_ids": [
     "KcWmqKH4ndQ"
-   ]
+   ],
+   "note": " | UNVERIFIED: الفيديو موجود بالـid KcWmqKH4ndQ بس مش public في القناة دلوقتي، تاريخ المطابقة 19 ديسمبر."
   },
   {
    "id": "aw-040",

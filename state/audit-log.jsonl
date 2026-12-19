@@ -196,3 +196,4 @@
 {"at": "2026-12-19T11:40:12Z", "findings": 0, "unverified": [], "detail": ""}
 {"at": "2026-12-19T12:08:19Z", "findings": 0, "unverified": [], "detail": ""}
 {"at": "2026-12-19T13:46:20Z", "findings": 0, "unverified": [], "detail": ""}
+{"at": "2026-12-19T15:09:38Z", "findings": 2, "unverified": [], "detail": "FINDING            HF82OkHjfos public  2026-12-19T12:17:43 فيه براكين في مصر؟ | public 2.9h with no label check on the page and no containsSyntheticMedia=true (reads None) | FINDING            PbMY_znhYH4 public  2026-12-19T12:17:32 فيه براكين في مصر؟ أثر بركان مش بركان | public 2.9h with no label check on the page and no containsSyntheticMedia=true (reads None)"}

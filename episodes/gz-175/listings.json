@@ -1,0 +1,51 @@
+{
+ "_note": "مكوتين من نفس الماركة (باناسونيك). كل رقم من صفحة الإعلان نفسه، مقروءة لايف في المتصفح 2026-12-19 21:50 القاهرة.",
+ "read_at": "2026-12-19T21:50:00+02:00",
+ "footer": "الأسعار يوم 19 ديسمبر 2026 الساعة 21:50 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "a",
+  "02": "b"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للمكوتين دول."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 1349,
+   "was": 9999,
+   "host": "jumia.com.eg",
+   "name": "الإعلان الأول — باناسونيك NI-M250T",
+   "url": "https://www.jumia.com.eg/panasonic-ni-m250t-titanium-coated-sole-plate-steam-iron-1550-w-pink-135178919.html",
+   "note": "الصفحة 21:50 القاهرة: EGP 1,349.00، وكان EGP 9,999.00، 4 units left."
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 1499,
+   "was": 2000,
+   "host": "jumia.com.eg",
+   "name": "الإعلان التاني — باناسونيك NI-M300T",
+   "url": "https://www.jumia.com.eg/panasonic-ni-m300t-steam-iron-1800-watt-blue-134107906.html",
+   "note": "الصفحة 21:50 القاهرة: EGP 1,499.00، وكان EGP 2,000.00، 3 units left."
+  }
+ ],
+ "facts": {
+  "low": 1349,
+  "high": 1499,
+  "gap": 150,
+  "listings": 2
+ }
+}

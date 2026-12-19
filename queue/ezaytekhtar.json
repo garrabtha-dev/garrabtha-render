@@ -1547,8 +1547,8 @@
    "hook": "الاتنين 23.8 بوصة Full HD وIPS. MSI بـ5,999 جنيه و180Hz، وAsus بـ7,442 جنيه و146Hz أوفركلوك. الفرق 1,443 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/ez-062",
+   "status": "ready_to_upload",
    "check_urls": "https://www.jumia.com.eg/msi-pro-mp246e18-24-inch-fhd-180hz-1ms-108.58-srgb-ips-business-monitor-hdr-ready-adaptive-sync-135061611.html|https://www.jumia.com.eg/asus-tuf-gaming-vg249qe5a-gaming-monitor-23.8-inch-full-hd1920x1080-overclock-to-146hzabove-144hz-ips-elmb-sync-1ms-mprt-stereo-speaker-variable-overdrive-black-134200941.html",
    "note": "live read 2026-12-19 06:38 Cairo, both pages, both in stock (an Add to cart control on each): MSI PRO MP246E18 EGP 5,999, 23.8in FHD IPS 180Hz, 108.58% sRGB, HDR Ready, Adaptive-Sync; Asus TUF VG249QE5A EGP 7,442, 23.8in FHD IPS, 146Hz overclock (above 144Hz), 1ms MPRT, ELMB Sync, stereo speakers. Spread 1,443 and the dearer one is the Asus. The angle that survives the read: the dearer screen has the lower refresh figure.",
    "vote": {
@@ -1558,7 +1558,7 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-19T04:40:00Z",
-   "build_notes": "Voter pass 2026-12-19 (ChatGPT + Gemini through the cloud browser, Meta not asked, grok missing). Both said yes. Both agreed the 1,443 spread and the angle (the dearer screen has the lower refresh figure) are sound. Corrections that bind the build: (1) ChatGPT - do not write 1ms for both as if it were the same measure; only Asus names MPRT. Write MPRT only for the Asus, and either leave the MSI response out or say the listing says 1ms without naming the measure. (2) ChatGPT - frame it as price/refresh/specs, not as 'MSI is better overall'; the Asus has speakers and ELMB. (3) Gemini claims the MSI page has no DisplayPort (HDMI 2.0b + VGA only) while the listing description we read lists DisplayPort 1x and HDMI 1x - CONFLICT, unresolved, so the package carries no port claims at all. (4) Gemini's '125% sRGB' for the Asus is not on the page we read - not usable. (5) Say 146Hz is an overclock on the Asus, as its own title does."
+   "build_notes": "Voter pass 2026-12-19 (ChatGPT + Gemini through the cloud browser, Meta not asked, grok missing). Both said yes. Both agreed the 1,443 spread and the angle (the dearer screen has the lower refresh figure) are sound. Corrections that bind the build: (1) ChatGPT - do not write 1ms for both as if it were the same measure; only Asus names MPRT. Write MPRT only for the Asus, and either leave the MSI response out or say the listing says 1ms without naming the measure. (2) ChatGPT - frame it as price/refresh/specs, not as 'MSI is better overall'; the Asus has speakers and ELMB. (3) Gemini claims the MSI page has no DisplayPort (HDMI 2.0b + VGA only) while the listing description we read lists DisplayPort 1x and HDMI 1x - CONFLICT, unresolved, so the package carries no port claims at all. (4) Gemini's '125% sRGB' for the Asus is not on the page we read - not usable. (5) Say 146Hz is an overclock on the Asus, as its own title does. Built 2026-12-19 08:11 Cairo as episodes/ez-062; every gate green."
   },
   {
    "id": "ez-063",

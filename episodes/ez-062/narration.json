@@ -1,0 +1,25 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Salma",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-SalmaNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "gap": {
+   "expr": "listing.asus.price - listing.msi.price"
+  }
+ },
+ "lines": {
+  "00": "شاشتين، نفس المقاس ونفس الدقة، والسعر مختلف.",
+  "01": "إم إس آي برو بـ{listing.msi.price} جنيه، و{listing.msi.hz} هرتز.",
+  "02": "أسوس تاف بـ{listing.asus.price} جنيه، و{listing.asus.hz} هرتز بالأوفركلوك.",
+  "03": "الفرق بينهم {fact.gap} جنيه، وده حسابي أنا من السعرين.",
+  "04": "الأغلى هرتزه أقل: {listing.asus.hz} مقابل {listing.msi.hz}.",
+  "05": "الأسوس فيه سماعات مدمجة، والاتنين متوفرين على جوميا لحظة القراءة."
+ },
+ "payoff_fact": "gap"
+}

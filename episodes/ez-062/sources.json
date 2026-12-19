@@ -1,0 +1,27 @@
+{
+ "price_msi": {
+  "url": "https://www.jumia.com.eg/msi-pro-mp246e18-24-inch-fhd-180hz-1ms-108.58-srgb-ips-business-monitor-hdr-ready-adaptive-sync-135061611.html",
+  "read_at": "2026-12-19",
+  "quote": "EGP 5,999.00"
+ },
+ "stock_msi": {
+  "url": "https://www.jumia.com.eg/msi-pro-mp246e18-24-inch-fhd-180hz-1ms-108.58-srgb-ips-business-monitor-hdr-ready-adaptive-sync-135061611.html",
+  "read_at": "2026-12-19",
+  "quote": "In stock"
+ },
+ "price_asus": {
+  "url": "https://www.jumia.com.eg/asus-tuf-gaming-vg249qe5a-gaming-monitor-23.8-inch-full-hd1920x1080-overclock-to-146hzabove-144hz-ips-elmb-sync-1ms-mprt-stereo-speaker-variable-overdrive-black-134200941.html",
+  "read_at": "2026-12-19",
+  "quote": "EGP 7,442.00"
+ },
+ "stock_asus": {
+  "url": "https://www.jumia.com.eg/asus-tuf-gaming-vg249qe5a-gaming-monitor-23.8-inch-full-hd1920x1080-overclock-to-146hzabove-144hz-ips-elmb-sync-1ms-mprt-stereo-speaker-variable-overdrive-black-134200941.html",
+  "read_at": "2026-12-19",
+  "quote": "3 units left"
+ },
+ "gap": {
+  "url": "https://www.jumia.com.eg/msi-pro-mp246e18-24-inch-fhd-180hz-1ms-108.58-srgb-ips-business-monitor-hdr-ready-adaptive-sync-135061611.html",
+  "read_at": "2026-12-19",
+  "quote": "EGP 5,999.00 و EGP 7,442.00 على الصفحتين، والفرق 1,443 حسابي أنا"
+ }
+}

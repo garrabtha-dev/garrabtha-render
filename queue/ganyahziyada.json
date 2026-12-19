@@ -3523,7 +3523,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-163",
-   "status": "ready_to_upload",
+   "status": "published",
    "check_urls": "https://www.jumia.com.eg/black-and-decker-electric-pressure-cooker-6-liters-1000w-blacksilver-pcp1000-b5-132031032.html|https://www.jumia.com.eg/kenwood-16-in-1-electric-pressure-cooker-6l-1000w-multifunctional-black-pcm90.000bk-deigetal-132035522.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 09:19 القاهرة",
    "vote": {
@@ -3533,7 +3533,7 @@
     "grok": "missing"
    },
    "voted_at": null,
-   "note": "بلاك أند ديكر PCP1000-B5 حلة ضغط كهربائية 6 لتر 1000 واط: EGP 5,399.00 وكان 7,999.00، '2 units left'، Add to cart؛ كينوود PCM90.000BK حلة ضغط كهربائية 16 في 1، 6 لتر، 1000 واط: EGP 5,499.00 وكان 6,300.00، '2 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 09:19 القاهرة. الفئة جديدة على القناة: مفيش حلة ضغط في آخر 30 فيديو. السعر قبل الخصم عند بلاك أند ديكر أعلى بكتير، فالنسبة المعلنة أكبر، والسعر النهائي فرقه 100 جنيه. | اتعادت القراءة لايف 2026-12-18 07:01 القاهرة: بلاك أند ديكر 5,399 (وكان 7,999، 33%، 2 units left)، كينوود 5,499 (وكان 6,300، 13%، 2 units left). الفرق 100.",
+   "note": "بلاك أند ديكر PCP1000-B5 حلة ضغط كهربائية 6 لتر 1000 واط: EGP 5,399.00 وكان 7,999.00، '2 units left'، Add to cart؛ كينوود PCM90.000BK حلة ضغط كهربائية 16 في 1، 6 لتر، 1000 واط: EGP 5,499.00 وكان 6,300.00، '2 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 09:19 القاهرة. الفئة جديدة على القناة: مفيش حلة ضغط في آخر 30 فيديو. السعر قبل الخصم عند بلاك أند ديكر أعلى بكتير، فالنسبة المعلنة أكبر، والسعر النهائي فرقه 100 جنيه. | اتعادت القراءة لايف 2026-12-18 07:01 القاهرة: بلاك أند ديكر 5,399 (وكان 7,999، 33%، 2 units left)، كينوود 5,499 (وكان 6,300، 13%، 2 units left). الفرق 100. PUBLISHED 2026-12-19 10:43 Cairo by the disclosure test: render.yml upload=true privacy=public, publish_at empty, no publish.yml. Long AgPKY4TcpkU and Short Uet8x0QuJ0A, both public, both showing the viewer-visible «بالذكاء الاصطناعي» badge. First comment posted as @ganyahziyada on the long.",
    "condition_met": "build gate is the live page read: both pages opened 2026-12-15 09:19 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing; the build re-reads both prices."
   },
   {

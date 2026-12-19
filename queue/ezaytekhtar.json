@@ -1853,22 +1853,16 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/honor-honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133980803.html|https://www.jumia.com.eg/infinix-xpad-30e-tablet-128-gb-4-gb-4g-single-sim-dreamy-purple-135229596.html",
-   "note": "harvested e2_tablets 2026-12-13 from a live category page: Honor honor-pad-x7-tablet-128gb-4gb-ram- 7985 EGP, Infinix XPAD 30E Tablet ,128 GB ,4 GB ,4 9333 EGP. Stock and price must be re-read at build.",
+   "note": "live read 2026-12-19 09:38 Cairo: Honor Pad X7 EGP 7,730 (was 8,265), 128GB/4GB, Wi-Fi only, 1 unit left, screen 8.7in 800x1340; Infinix XPAD 30E EGP 9,333 (was 10,999), 128GB/4GB, 4G single SIM, 1 unit left, screen 11in IPS LCD 2000x1920 60Hz. Spread 1,603. REJECTED: the two are different size classes (8.7in vs 11in), so a price gap between them is not a comparison of the same thing. Both voters named it: ChatGPT - مش من العدل تنسب الـ1,603 للـ4G لأن فيه اختلافات تانية منها حجم الشاشة 11 مقابل 8.7; Gemini - لا، الأرقام صحيحة وحسابك سليم، لكن غير عادل إنك تقول إن فرق الـ1,603 رايح للـ4G بس. Same rule as gz-159 (hand blender vs jug blender): a matching storage number is not a matching product.",
    "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "بشرط ذكر اختلاف الاتصال: Honor Wi-Fi فقط وInfinix يدعم 4G، والسعران 7,985 و9,333 جنيه، والفرق 1,348 جنيه"
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "رابط Honor Pad X7 يفتح صفحة تصنيف عامة لأكثر من 40 تابلت وليس صفحة منتج محددة"
-    },
+    "chatgpt": "نعم، المقارنة صحيحة ومفيدة؛ فرق السعر الحسابي 1,603 جنيه، ومواصفات الذاكرة والاتصال المذكورة متوافقة مع المواصفات المنشورة. الشرط: من العدل تقول إن الـ4G ميزة إضافية موجودة في الإنفينكس مقابل الواي فاي فقط في هونر، لكن مش من العدل تنسب الـ1,603 جنيه بالكامل للـ4G؛ لأن فيه اختلافات تانية، منها حجم الشاشة 11 بوصة مقابل 8.7 بوصة. حكمي التحريري: اعرضها باعتبارها مقارنة بين تابلتين بنفس سعة التخزين والرام، مع فرق في الاتصال وحجم الشاشة، مش باعتبار إن الـ4G وحده هو مبرر فرق السعر.",
+    "gemini": "لا، الأرقام صحيحة وحسابك سليم، لكن غير عادل إنك تقول إن فرق الـ1,603 جنيه رايح للـ4G بس. الشرط: لازم توضح في الحلقة إن الإنفينكس بيقدم شاشة أكبر بكتير وأعلى دقة (11 بوصة FHD+ مقارنة بشاشة 8.7 بوصة HD+ في الهونر)، وكمان الهونر بيتفوق في نوع المعالج وتردد الشاشة (Snapdragon 680 و90Hz مقابل Helio G80 و60Hz). بكده تبقى قارنت بين جهازين من فئتين مختلفتين في الحجم والاستخدام بإنصاف ومصداقية كاملة قدام المشاهد.",
     "meta": null,
     "grok": "missing"
    },
-   "voted_at": "2026-12-13T03:04:00Z"
+   "voted_at": "2026-12-19T07:40:00Z"
   },
   {
    "id": "ez-078",

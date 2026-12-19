@@ -150,6 +150,20 @@
    "seen_at": "2026-12-19T21:52:00+02:00",
    "label_text": "بالذكاء الاصطناعي",
    "where": "badge under the title in ytd-watch-metadata"
+  },
+  "LMgotpOYBK8": {
+   "episode": "ez-152",
+   "shape": "16x9",
+   "seen_at": "2026-12-20T00:14:00+02:00",
+   "where": "badge under the title in ytd-watch-metadata",
+   "label_text": "بالذكاء الاصطناعي"
+  },
+  "I2pkoeK8-OM": {
+   "episode": "ez-152",
+   "shape": "short",
+   "seen_at": "2026-12-20T00:14:00+02:00",
+   "where": "badge under the title in ytd-watch-metadata",
+   "label_text": "بالذكاء الاصطناعي"
   }
  }
 }

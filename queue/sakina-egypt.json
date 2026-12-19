@@ -36,7 +36,7 @@
   {
    "id": "sk-003",
    "channel": "sakina-egypt",
-   "status": "briefed",
+   "status": "published",
    "day": null,
    "title": "كلمة «أف» للوالدين: أصغر كلمة في القرآن عنهم",
    "hook": "القرآن مقلش «متضربهم»، قال «متقلهمش أف» — والآية نفسها فيها السبب.",
@@ -55,7 +55,8 @@
    "hadith": [],
    "dates": [],
    "angle": "الوقفة على إن القرآن بدأ بأصغر حاجة قبل الكبيرة، والآية بتوصلها بالرحمة والدعاء.",
-   "note": "Brief only: verses copied verbatim from references/quran.json. No hadith, no dates."
+   "note": "Brief only: verses copied verbatim from references/quran.json. No hadith, no dates. PUBLISHED 2026-12-19 15:44 Cairo as episodes/sk3, public at insert, video ef0iNqi6QaU. check_religious passed: 2 Quran verses matching references/quran.json, 0 hadith, 0 dates, 0 cut.",
+   "package": "episodes/sk3"
   },
   {
    "id": "sk-004",

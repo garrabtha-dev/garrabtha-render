@@ -1236,9 +1236,9 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-056",
-   "status": "approved",
+   "status": "candidate",
    "check_urls": "https://www.jumia.com.eg/fresh-egk-17000-electric-glass-kettle-1.7-liter-transparent-and-black-2200watt-130320744.html|https://www.jumia.com.eg/fresh-epk17051p-1.7l-electric-kettle-black-130320739.html",
-   "note": "harvested kettles 2026-12-13 from a live category page: Fresh EGK-17000 Electric Glass Kettle -  742 EGP, Fresh EPK17051P 1.7L Electric Kettle - B 844 EGP. Stock and price must be re-read at build. | RE-READ 2026-12-19 21:48 Cairo: A EGK-17000 EGP 742.00 (was 801.36, few units left), B EPK17051P EGP 839.00 (was 916.92, 75 in stock). Gap 97.",
+   "note": "harvested kettles 2026-12-13 from a live category page: Fresh EGK-17000 Electric Glass Kettle -  742 EGP, Fresh EPK17051P 1.7L Electric Kettle - B 844 EGP. Stock and price must be re-read at build. | RE-READ 2026-12-19 21:48 Cairo: A EGK-17000 EGP 742.00 (was 801.36, few units left), B EPK17051P EGP 839.00 (was 916.92, 75 in stock). Gap 97. | BUILT 2026-12-19 but the 7-day subject gate refused it: xXNPA6JP0-M 'غلايتين ماية' already published this week. Hold until the window passes.",
    "vote": {
     "chatgpt": null,
     "gemini": null,

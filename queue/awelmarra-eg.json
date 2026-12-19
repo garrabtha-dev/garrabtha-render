@@ -350,7 +350,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "unverified",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -524,7 +524,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "unverified",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -646,7 +646,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "unverified",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -820,7 +820,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "unverified",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -1697,7 +1697,7 @@
    },
    "cards": null,
    "package": "episodes/aw-032",
-   "status": "unverified",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2160,7 +2160,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "unverified",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2251,7 +2251,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "unverified",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",

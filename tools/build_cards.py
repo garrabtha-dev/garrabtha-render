@@ -119,7 +119,15 @@ def main() -> None:
         else:
             chart_data.append(None)
         spec = lines_cards["cards"].get("%02d" % num)
-        card_text.append(spec if (spec and not chart_id and str(key) not in visual_cards) else None)
+        if spec and spec.get("rows"):
+            # a two-column comparison card is drawn by tools/compare_cards.py and
+            # committed as cards/<line>_<shape>.png; compile must use that PNG, not
+            # redraw the spec as a headline-plus-bullets frame (2026-12-19: every
+            # comparison card came out as «الكاميرا / لينوفو / هونر»).
+            cards[-1] = "cards/%s_{shape}.png" % key
+            card_text.append(None)
+        else:
+            card_text.append(spec if (spec and not chart_id and str(key) not in visual_cards) else None)
 
     # the channel decides which grant uploads this episode: it comes from the
     # package, never from a default, or a second channel's episode would upload

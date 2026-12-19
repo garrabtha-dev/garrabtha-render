@@ -923,19 +923,20 @@
    "day": null,
    "channel": "ezaytekhtar",
    "title": "SODO SD 1101 Wireless Headset Bluetoot ولا troy BT Headset V5.4 T402 with LED Mul: فرق 241 جنيه",
-   "hook": "SODO SD 1101 Wireless Headset  بـ314 وtroy BT Headset V5.4 T402 with بـ555، والفرق 241 جنيه.",
+   "hook": "هيدستين على جوميا: واحد بـ314 والتاني بـ555، والفرق 241 جنيه.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/sodo-sd-1101-wireless-headset-bluetooth-v5.3-with-external-microphone-and-support-sd-card-124551182.html|https://www.jumia.com.eg/troy-bt-headset-v5.4-t402-with-led-multicolor-lighting-built-in-microphone-stereo-sound-and-over-ear-cushions-135408694.html",
-   "note": "harvested e_headphones 2026-12-13 from a live category page: SODO SD 1101 Wireless Headset Bluetooth  314 EGP, troy BT Headset V5.4 T402 with LED Multi 555 EGP. Stock and price must be re-read at build.",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: SODO SD 1101 Wireless Headset Bluetooth  314 EGP, troy BT Headset V5.4 T402 with LED Multi 555 EGP. Stock and price must be re-read at build. | RE-READ 2026-12-19 21:53 Cairo: SODO SD-1101 EGP 314.00 (was 599, 8 units left) | Troy T402 EGP 555.00 (3 units left). Gap 241.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "source_hint": "الصفحتين مقروءين لايف 2026-12-19 21:53 القاهرة"
   },
   {
    "id": "ez-032",
@@ -1018,19 +1019,20 @@
    "day": null,
    "channel": "ezaytekhtar",
    "title": "Oraimo OTW-324S Wireless Earbuds in Bl ولا Anker P30i A3959Z21 ANC Earbuds - Whit: فرق 700 جنيه",
-   "hook": "Oraimo OTW-324S Wireless Earbu بـ849 وAnker P30i A3959Z21 ANC Earbud بـ1549، والفرق 700 جنيه.",
+   "hook": "إيربودز أورايمو بـ974 ولا أنكر بـ1,599؟ الفرق 625.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/oraimo-otw-324s-wireless-earbuds-in-black-with-havybass-technology-and-bluetooth-5.4-featuring-a-comfortable-design-and-up-to-38-hours-of-playtime-134744934.html|https://www.jumia.com.eg/anker-p30i-a3959z21-anc-earbuds-white.-124127199.html",
-   "note": "harvested e_headphones 2026-12-13 from a live category page: Oraimo OTW-324S Wireless Earbuds in Blac 849 EGP, Anker P30i A3959Z21 ANC Earbuds - White. 1549 EGP. Stock and price must be re-read at build.",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: Oraimo OTW-324S Wireless Earbuds in Blac 849 EGP, Anker P30i A3959Z21 ANC Earbuds - White. 1549 EGP. Stock and price must be re-read at build. | RE-READ 2026-12-19 21:53 Cairo: Oraimo OTW-324S EGP 974.00 (1 unit left) | Anker P30i EGP 1,599.00 (was 1,979, few units left). Gap 625.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "source_hint": "الصفحتين مقروءين لايف 2026-12-19 21:53 القاهرة"
   },
   {
    "id": "ez-037",
@@ -1075,19 +1077,20 @@
    "day": null,
    "channel": "ezaytekhtar",
    "title": "Philips TAH5209WT Series 5000 Wireless ولا Philips TAA1708BK/97 Sports Open Ear W: فرق 2020 جنيه",
-   "hook": "Philips TAH5209WT Series 5000  بـ3289 وPhilips TAA1708BK/97 Sports Op بـ5309، والفرق 2020 جنيه.",
+   "hook": "نفس الماركة، فيليبس، والفرق 1,250 جنيه.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/philips-tah5209wt-series-5000-wireless-over-ear-headphones-bluetooth-5.3-up-to-65-hours-playtime-fast-charging-built-in-microphone-white-134984523.html|https://www.jumia.com.eg/philips-taa1708bk97-sports-open-ear-wireless-headphones-134895487.html",
-   "note": "harvested e_headphones 2026-12-13 from a live category page: Philips TAH5209WT Series 5000 Wireless O 3289 EGP, Philips TAA1708BK/97 Sports Open Ear Wir 5309 EGP. Stock and price must be re-read at build.",
+   "note": "harvested e_headphones 2026-12-13 from a live category page: Philips TAH5209WT Series 5000 Wireless O 3289 EGP, Philips TAA1708BK/97 Sports Open Ear Wir 5309 EGP. Stock and price must be re-read at build. | RE-READ 2026-12-19 21:53 Cairo: Philips TAH5209WT EGP 2,499.00 (was 5,000, few units left) | Philips TAA1708BK EGP 3,749.00 (was 8,999, few units left). Gap 1,250.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "source_hint": "الصفحتين مقروءين لايف 2026-12-19 21:53 القاهرة"
   },
   {
    "id": "ez-040",

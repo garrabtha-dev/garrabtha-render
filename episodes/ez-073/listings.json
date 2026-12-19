@@ -1,0 +1,48 @@
+{
+ "read_at": "2026-12-19T11:10:00+02:00",
+ "footer": "الأسعار يوم 19 ديسمبر 2026 الساعة 11:10 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/ym.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "ym",
+  "02": "xts"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للأورجين."
+ },
+ "cards": [
+  {
+   "id": "ym",
+   "img": "img/ym.jpg",
+   "store": "Jumia",
+   "price": 3699,
+   "host": "jumia.com.eg",
+   "name": "YongMei YM-823",
+   "url": "https://www.jumia.com.eg/yongmei-ym-823-electronic-keyboard-61-keys-portable-piano-organ-with-usb-port-headphone-output-300-tones-rhythms-power-adapter-note-stand-manual-for-students-beginners-5-octaves-39920887.html",
+   "note": "الصفحة كاتبة EGP 3,699.00، 3 units left، Add to cart، 61 مفتاح، 300 نغمة وإيقاع، 5 أوكتافات، منفذ USB، مخرج سماعة. مفيش سعر قديم مكتوب."
+  },
+  {
+   "id": "xts",
+   "img": "img/xts.jpg",
+   "store": "Jumia",
+   "price": 4649,
+   "host": "jumia.com.eg",
+   "name": "Angelet XTS-690",
+   "url": "https://www.jumia.com.eg/angelet-xts-690-electronic-keyboard-61-keys-portable-piano-organ-with-usb-midi-sd-ports-300-tones-rhythms-adapter-note-stand-manual-5-octaves-135341224.html",
+   "note": "الصفحة كاتبة EGP 4,649.00، 3 units left، Add to cart، 61 مفتاح، 300 نغمة وإيقاع، 5 أوكتافات، منافذ USB وMIDI وSD. مفيش سعر قديم في القراءة دي."
+  }
+ ],
+ "facts": {
+  "low": 3699,
+  "high": 4649,
+  "gap": 950,
+  "listings": 2
+ }
+}

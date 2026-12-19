@@ -4,7 +4,7 @@
  "tts": {
   "engine": "edge-tts",
   "voice": "ar-EG-ShakirNeural",
-  "rate": "-4%"
+  "rate": "+0%"
  },
  "sample_rate": 48000,
  "unused": [],

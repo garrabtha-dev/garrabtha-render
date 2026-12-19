@@ -18,7 +18,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 FLOOR = 300.0        # seconds: below this it is not a long video
 TARGET = 360.0       # what the packages are written for
-WORDS_PER_SECOND = 2.5
+# Measured on the ez-152 render, 2026-12-19: 890 words of Salma's voice ran
+# 556.2s, so 1.6 words a second, not the 2.5 the short-form lines suggested.
+WORDS_PER_SECOND = 1.6
 AUDIO_EXT = (".m4a", ".mp3", ".wav", ".ogg")
 
 

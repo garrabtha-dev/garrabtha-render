@@ -1911,38 +1911,40 @@
    "day": null,
    "channel": "ezaytekhtar",
    "title": "Honor Pad X7 Tablet, 128GB, 4GB RAM, W ولا Huawei Matepad 11 Se Tablet Wi-Fi Only: فرق 4500 جنيه",
-   "hook": "Honor Pad X7 Tablet, 128GB, 4G بـ7990 وHuawei Matepad 11 Se Tablet Wi بـ12490، والفرق 4500 جنيه.",
+   "hook": "تابلوتين: هونر بـ7,499 ولا هواوي بـ8,499؟ الفرق 1,000.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html|https://www.jumia.com.eg/huawei-matepad-11-se-tablet-wi-fi-only-128gb-4gb-ram-nubela-grey-134423871.html",
-   "note": "harvested e2_tablets 2026-12-13 from a live category page: Honor Pad X7 Tablet, 128GB, 4GB RAM, Wi- 7990 EGP, Huawei Matepad 11 Se Tablet Wi-Fi Only,  12490 EGP. Stock and price must be re-read at build.",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Honor Pad X7 Tablet, 128GB, 4GB RAM, Wi- 7990 EGP, Huawei Matepad 11 Se Tablet Wi-Fi Only,  12490 EGP. Stock and price must be re-read at build. | RE-READ 2026-12-19 21:59 Cairo: Honor Pad X7 EGP 7,499.00 (was 9,450, 2 units left) | Huawei Matepad 11 SE EGP 8,499.00 (was 9,770, 3 units left). Gap 1,000. Tablets are fresh on ez: none in the last 7 days.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "source_hint": "الصفحتين مقروءين لايف 2026-12-19 21:59 القاهرة"
   },
   {
    "id": "ez-079",
    "day": null,
    "channel": "ezaytekhtar",
    "title": "Lenovo Tab One Tablet Single SIM, 64GB ولا Honor Pad X9a Tablet, 11.5 Inch, 128GB: فرق 7205 جنيه",
-   "hook": "Lenovo Tab One Tablet Single S بـ8350 وHonor Pad X9a Tablet, 11.5 Inc بـ15555، والفرق 7205 جنيه.",
+   "hook": "تابلوتين بفارق كبير: 6,499 ولا 15,555؟",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html|https://www.jumia.com.eg/honor-pad-x9a-tablet-11.5-inch-128gb-8gb-ram-wi-fi-only-grey-133601449.html",
-   "note": "harvested e2_tablets 2026-12-13 from a live category page: Lenovo Tab One Tablet Single SIM, 64GB,  8350 EGP, Honor Pad X9a Tablet, 11.5 Inch, 128GB,  15555 EGP. Stock and price must be re-read at build.",
+   "note": "harvested e2_tablets 2026-12-13 from a live category page: Lenovo Tab One Tablet Single SIM, 64GB,  8350 EGP, Honor Pad X9a Tablet, 11.5 Inch, 128GB,  15555 EGP. Stock and price must be re-read at build. | RE-READ 2026-12-19 21:59 Cairo: Lenovo Tab One 64GB EGP 6,499.00 (was 6,763, 1 unit left) | Honor Pad X9a EGP 15,555.00 (in stock). Gap 9,056.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "source_hint": "الصفحتين مقروءين لايف 2026-12-19 21:59 القاهرة"
   },
   {
    "id": "ez-080",
@@ -3469,6 +3471,19 @@
     "meta": null,
     "grok": "missing"
    }
+  },
+  {
+   "id": "ez-150",
+   "channel": "ezaytekhtar",
+   "status": "candidate",
+   "day": null,
+   "title": "هيدفونين فيليبس: 2,499 ولا 3,749؟",
+   "hook": "نفس الماركة، والفرق 1,250 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": "episodes/ez-150",
+   "source_hint": "الصفحتين مقروءين لايف 2026-12-19 21:53 القاهرة",
+   "note": "BUILT 2026-12-19 but the 7-day subject gate refused it: _VFmth3psHE 'الفرق 438 جنيه بين هيدفونين' is already published on ez. Hold until the window passes. Prices: TAH5209WT 2,499 (was 5,000), TAA1708BK 3,749 (was 8,999)."
   }
  ],
  "vote_batches": [

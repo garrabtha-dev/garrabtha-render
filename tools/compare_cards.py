@@ -115,9 +115,9 @@ def draw_card(spec, out_path, size, badge, label, footnote, imgs, ep=None):
     pad = int(W * (0.035 if land else 0.05))
     f_label = ImageFont.truetype(str(FONT), max(14, int(W * (0.014 if land else 0.022))))
     f_badge = ImageFont.truetype(str(FONT), max(16, int(W * (0.018 if land else 0.028))))
-    f_name = ImageFont.truetype(str(FONT), max(18, int(W * (0.021 if land else 0.030))))
-    f_row = ImageFont.truetype(str(FONT), max(16, int(W * (0.019 if land else 0.028))))
-    f_head = ImageFont.truetype(str(FONT), max(20, int(W * (0.024 if land else 0.036))))
+    f_name = ImageFont.truetype(str(FONT), max(18, int(W * (0.019 if land else 0.028))))
+    f_row = ImageFont.truetype(str(FONT), max(16, int(W * (0.0215 if land else 0.032))))
+    f_head = ImageFont.truetype(str(FONT), max(20, int(W * (0.026 if land else 0.038))))
     f_gap = ImageFont.truetype(str(FONT), max(14, int(f_row.size * 0.82)))
     f_fn = ImageFont.truetype(str(FONT), max(12, int(W * 0.013)))
 
@@ -131,12 +131,14 @@ def draw_card(spec, out_path, size, badge, label, footnote, imgs, ep=None):
     head = spec.get("headline") or ""
     if head:
         hw = d.textlength(head, font=f_head)
+        # the headline is the card's title: its own line, a clear gap under it, and
+        # the two product photos start below both (main, 2026-12-19 23:56)
         d.text((W / 2, top + f_head.size), head, font=f_head, fill=WHITE, anchor="ms")
-        top += int(f_head.size * 1.75)
+        top += int(f_head.size * 1.45) + int(H * (0.02 if land else 0.012))
 
     col_gap = int(W * 0.02)
     col_w = (W - 2 * pad - col_gap) // 2
-    img_h = int(H * (0.25 if land else 0.32))
+    img_h = int(H * (0.285 if land else 0.30))
     inset = int(col_w * 0.05)
     for i, key in enumerate(("a", "b")):
         x = pad + i * (col_w + col_gap)
@@ -155,11 +157,11 @@ def draw_card(spec, out_path, size, badge, label, footnote, imgs, ep=None):
             f = ImageFont.truetype(str(FONT), f.size - 1)
         d.text((x + col_w, top + img_h + 8 + f.size), nm, font=f, fill=MUTED, anchor="rs")
 
-    names_bottom = top + img_h + int(f_name.size * 2.2)
+    names_bottom = top + img_h + int(f_name.size * 2.0) + int(f_row.size * 0.45)
     rows = (spec.get("rows") or [])[:MAX_ROWS]
     fn_h = f_fn.size * 2 if footnote else 0
     avail = H - pad - int(H * 0.04) - fn_h - names_bottom
-    row_h = int(min(avail / max(1, len(rows)), f_row.size * (4.2 if land else 5.0)))
+    row_h = int(min(avail / max(1, len(rows)), f_row.size * (4.2 if land else 3.2)))
     y = names_bottom + int((avail - row_h * len(rows)) * 0.5)
 
     for r in rows:

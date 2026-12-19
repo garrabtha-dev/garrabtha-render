@@ -11,3 +11,14 @@ Each brief carries:
 Building from a brief: write `episodes/<id>/religious.json` from the brief, add the Tanzil credit block to every description (`docs/sakina-credit.md`), then run `tools/check_religious.py --episode <id>` before any other gate. Nothing on this channel publishes without that gate passing.
 
 Rule for adding to the pool: a verse goes in only from `references/quran.json`, never from memory. A hadith goes in only with collection + number + grade + grader. A date goes in only with a source. If a claim cannot be sourced, it is cut from the brief, not softened.
+
+## الهوك: سؤال أو مفاجأة، مش وصف (main، 2026-12-19 15:46)
+
+مروان على أول حلقة: «اللي يهمني الهوك اللي يجيب مشاهدات وفلوس». الحلقة كانت «الآية بتبدأ بأصغر حاجة» — وصف، مش شد.
+
+القاعدة للقناة كلها: **الكارت الأول يسأل أو يفاجئ، وميكونش ملخص للحلقة.**
+
+- «أصغر كلمة في القرآن، والله حذّر منها» — مفاجأة من نص الآية نفسها.
+- «كلمة واحدة بينك وبين أهلك، القرآن نزل فيها آيتين» — نفس الحكاية من غير مبالغة.
+
+والشرط اللي ميتكسرش: المفاجأة تطلع من النص نفسه. مفيش تفسير مضاف، ومفيش رقم أو وصفة مش في الآية.

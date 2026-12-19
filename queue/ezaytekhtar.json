@@ -1768,27 +1768,22 @@
    "id": "ez-073",
    "day": null,
    "channel": "ezaytekhtar",
-   "title": "YongMei YM-823 Electronic Keyboard 61  ولا Angelet XTS-690 Electronic Keyboard 61: فرق 950 جنيه",
-   "hook": "YongMei YM-823 Electronic Keyb بـ3699 وAngelet XTS-690 Electronic Key بـ4649، والفرق 950 جنيه.",
+   "title": "أورج 61 مفتاح: YongMei بـ3,699 ولا Angelet بـ4,649؟ فرق 950 جنيه",
+   "hook": "الاتنين 61 مفتاح و300 نغمة و5 أوكتافات. YongMei YM-823 بـ3,699 جنيه، وAngelet XTS-690 بـ4,649 جنيه، والفرق 950 جنيه.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/yongmei-ym-823-electronic-keyboard-61-keys-portable-piano-organ-with-usb-port-headphone-output-300-tones-rhythms-power-adapter-note-stand-manual-for-students-beginners-5-octaves-39920887.html|https://www.jumia.com.eg/angelet-xts-690-electronic-keyboard-61-keys-portable-piano-organ-with-usb-midi-sd-ports-300-tones-rhythms-adapter-note-stand-manual-5-octaves-135341224.html",
-   "note": "harvested e_keyboards 2026-12-13 from a live category page: YongMei YM-823 Electronic Keyboard 61 Ke 3699 EGP, Angelet XTS-690 Electronic Keyboard 61 K 4649 EGP. Stock and price must be re-read at build.",
+   "note": "live read 2026-12-19 05:14 Cairo, both pages, both in stock (an Add to cart control on each): YM-823 EGP 3,699; XTS-690 EGP 4,649 (a struck 7,999 sits above it and is not used). Both 61 keys, 300 tones & rhythms, 5 octaves, adapter + note stand + manual. YM-823 lists a USB port and a headphone output; XTS-690 lists USB, MIDI and SD ports. Spread 950, the same as the harvest.",
    "vote": {
-    "chatgpt": {
-     "vote": "yes",
-     "condition": "السعران متحقق منهما: YongMei بـ3,699 وAngelet بـ4,649 جنيه، والفرق 950 جنيه"
-    },
-    "gemini": {
-     "vote": "no",
-     "condition": "تعذّر الوصول لصفحة أورج Angelet للتحقق من سعره وتوافره ومواصفاته المكتوبة"
-    },
+    "chatgpt": "نعم، بشرط. الأسعار والمواصفات الأساسية متطابقة مع إعلانات جوميا الظاهرة: 3,699 و4,649 جنيه، والفرق 950 جنيه. الشرط: وضّح إن منافذ USB/MIDI/SD ميزة اتصال إضافية وليست دليلًا على جودة عزف أعلى؛ والمقارنة مفيدة للمبتدئ بشرط عدم وصف أي منهما بأنه أفضل للتعلّم دون اختبار فعلي.",
+    "gemini": "نعم، المقارنة صحيحة ومفيدة جداً لمشاهد مبتدئ في مصر، وكل الأرقام والمواصفات الأساسية (61 مفتاح، 300 نغمة و300 إيقاع، 5 أوكتافات، وفرق السعر 950 جنيه) مطابقة لمواصفات الجهازين الرسمية. الشرط الوحيد: وضّح للمشاهد إن جهاز Angelet XTS-690 يتفوق في منفذ بطاقة SD وعجلة Pitch Bend و3 أوضاع تعليمية (مقابل 2 في YongMei YM-823) و40 أغنية عرض (مقابل 30)، عشان يفهم هل فرق الـ 950 جنيه يستاهل له ولا لأ؛ وانتبه لتصحيح لفظ «أداة كهربا» إلى «أدابتر / محول كهرباء» في السكريبت.",
     "meta": null,
     "grok": "missing"
    },
-   "voted_at": "2026-12-13T03:04:00Z"
+   "voted_at": "2026-12-19T03:17:00Z",
+   "build_notes": "Voter pass 2026-12-19 (ChatGPT + Gemini through the cloud browser, Meta not asked, grok missing). Both said yes. Neither named a factual error in the price or the spec list; both conditions are wording: ChatGPT: the ports are a connectivity extra, not proof of better playing, and do not call either better for learning without a test. Gemini: name the SD slot and the extra connection features so the 950 is understandable, and do not write «أداة كهربا» (write محول كهرباء). Gemini also listed a pitch bend wheel, 3 teaching modes vs 2 and 40 demo songs vs 30 - NOT verified on the pages we read, so the build must not use them; the only specs allowed are the ones in the live read: 61 keys, 300 tones & rhythms, 5 octaves, and the port lists."
   },
   {
    "id": "ez-074",

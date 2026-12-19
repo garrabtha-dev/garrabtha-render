@@ -10,7 +10,8 @@
    "cards/03_{shape}.png",
    "cards/04_{shape}.png",
    "cards/05_{shape}.png",
-   "cards/06_{shape}.png"
+   "cards/06_{shape}.png",
+   "cards/07_{shape}.png"
   ],
   "voice": [
    "audio/00.m4a",
@@ -19,9 +20,11 @@
    "audio/03.m4a",
    "audio/04.m4a",
    "audio/05.m4a",
-   "audio/06.m4a"
+   "audio/06.m4a",
+   "audio/07.m4a"
   ],
   "chart_data": [
+   null,
    null,
    null,
    null,
@@ -32,15 +35,21 @@
   ],
   "card_text": [
    {
-    "headline": "هامشية",
+    "headline": "نوع سمك",
     "bullets": [
-     "مش حاجزية"
+     "أكتر من ألف ومية"
     ]
    },
    {
-    "headline": "من الساحل",
+    "headline": "عشرين في المية",
     "bullets": [
-     "مش في عرض البحر"
+     "مش موجودين في أي مكان تاني"
+    ]
+   },
+   {
+    "headline": "مش زي أي شعاب",
+    "bullets": [
+     "في العالم"
     ]
    },
    {
@@ -50,9 +59,9 @@
     ]
    },
    {
-    "headline": "نوع سمك",
+    "headline": "من الساحل",
     "bullets": [
-     "مش موجودين في أي مكان تاني"
+     "مش في عرض البحر"
     ]
    },
    {
@@ -62,7 +71,7 @@
     ]
    },
    {
-    "headline": "نفوق مرجاني جماعي",
+    "headline": "مفيش نفوق",
     "bullets": [
      "فضلت سليمة"
     ]
@@ -70,7 +79,7 @@
    {
     "headline": "محمية بحرية",
     "bullets": [
-     "مصر أعلنت"
+     "ديسمبر ألفين وخمسة وعشرين"
     ]
    }
   ],

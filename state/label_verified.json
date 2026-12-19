@@ -59,6 +59,41 @@
    "seen_at": "2026-12-19T17:10:00+02:00",
    "label_text": "بالذكاء الاصطناعي",
    "where": "badge inside ytd-watch-metadata under the title"
+  },
+  "pZgKl9s80XY": {
+   "episode": "gz-168",
+   "shape": "16x9",
+   "seen_at": "2026-12-19T18:40:00+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "badge inside ytd-watch-metadata under the title"
+  },
+  "u-4om7zwjJ8": {
+   "episode": "gz-168",
+   "shape": "short",
+   "seen_at": "2026-12-19T18:40:00+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "badge inside ytd-watch-metadata under the title"
+  },
+  "ef0iNqi6QaU": {
+   "episode": "sk3",
+   "shape": "9x16",
+   "seen_at": "2026-12-19T18:40:00+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "badge inside ytd-watch-metadata under the title"
+  },
+  "JXCDk845jlE": {
+   "episode": "aw-081",
+   "shape": "16x9",
+   "seen_at": "2026-12-19T18:40:00+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "badge inside ytd-watch-metadata under the title"
+  },
+  "zsdTCSDG8CU": {
+   "episode": "aw-081",
+   "shape": "short",
+   "seen_at": "2026-12-19T18:40:00+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "badge inside ytd-watch-metadata under the title"
   }
  }
 }

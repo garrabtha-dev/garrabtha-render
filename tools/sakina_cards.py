@@ -19,7 +19,6 @@ BG = (15, 23, 42)
 GREEN = (34, 197, 94)
 WHITE = (255, 255, 255)
 MUTED = (203, 213, 225)
-W, H = 1080, 1920
 PAD = 56
 
 
@@ -46,7 +45,8 @@ def pill(d, xy, text, font):
     d.text((x + 24, y + (h - font.size) / 2 - 4), text, font=font, fill=BG)
 
 
-def draw(spec, out_path, badge, channel, footnote):
+def draw(spec, out_path, badge, channel, footnote, size=(1080, 1920)):
+    W, H = size
     img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img, "RGBA")
     f_badge = ImageFont.truetype(str(FONT_BOLD), 34)
@@ -55,16 +55,15 @@ def draw(spec, out_path, badge, channel, footnote):
     cw = d.textlength(channel, font=f_chan)
     d.text((W - PAD - cw, PAD + 14), channel, font=f_chan, fill=GREEN)
     if spec.get("verse"):
-        size = 64
-        f = ImageFont.truetype(str(FONT_VERSE), size)
+        fsize = 64 if H > W else 52
         max_w = W - 2 * PAD - 40
-        while size > 30:
-            f = ImageFont.truetype(str(FONT_VERSE), size)
+        while fsize > 26:
+            f = ImageFont.truetype(str(FONT_VERSE), fsize)
             lines = wrap(d, spec["verse"], f, max_w)
-            if len(lines) * int(size * 1.55) <= H * 0.62:
+            if len(lines) * int(fsize * 1.55) <= H * 0.62:
                 break
-            size -= 2
-        lh = int(size * 1.55)
+            fsize -= 2
+        lh = int(fsize * 1.55)
         total = lh * len(lines)
         y = (H - total) // 2
         for ln in lines:
@@ -106,8 +105,11 @@ def main():
     lc = json.loads((ep / "lines_cards.json").read_text(encoding="utf-8"))
     (ep / "cards").mkdir(exist_ok=True)
     badge = lc.get("badge") or "آية وتأمل"
+    shapes = {"9x16": (1080, 1920), "16x9": (1920, 1080)}
     for key, spec in sorted(lc["cards"].items()):
-        draw(spec, ep / "cards" / ("%s_9x16.png" % key), badge, "سكينة", spec.get("footnote") or "")
+        for name, size in shapes.items():
+            draw(spec, ep / "cards" / ("%s_%s.png" % (key, name)), badge, "سكينة",
+                 spec.get("footnote") or "", size=size)
         print("drew", key)
 
 

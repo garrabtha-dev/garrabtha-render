@@ -1,0 +1,16 @@
+{
+ "episode": "sk6",
+ "quran": [
+  {
+   "line": "01",
+   "surah": 13,
+   "ayah": 28,
+   "text": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  }
+ ],
+ "hadith": [],
+ "dates": [],
+ "lines": [],
+ "note": "verse copied from references/quran.json, no hadith and no dates in this topic"
+}

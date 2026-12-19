@@ -114,6 +114,26 @@
    "video_ids": [
     "IthFkvLjUPg"
    ]
+  },
+  {
+   "id": "sk-006",
+   "channel": "sakina-egypt",
+   "status": "approved",
+   "day": null,
+   "title": "القلب بيسكن بإيه؟ الآية بتقول حاجة واحدة",
+   "hook": "آية واحدة بتربط طمأنينة القلب بالذكر، وآخرها جملة بتتكرر.",
+   "quran": [
+    {
+     "surah": 13,
+     "ayah": 28,
+     "text": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الطمأنينة في الذكر، مش في حاجة تانية.",
+   "package": "episodes/sk6",
+   "note": "Pool row sp-010. First سكينة episode in both shapes: 16x9 long + Short from the same lines."
   }
  ]
 }

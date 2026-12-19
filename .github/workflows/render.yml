@@ -365,6 +365,10 @@ jobs:
           # Seconds watched is about 9.5s whatever the length, so the payoff - the
           # number, the answer - has to land before ten seconds (2026-12-16).
           python3 tools/check_payoff.py --episode "$slug"
+          # Owner rule 2026-12-19: the long is minutes, not seconds. Every long
+          # was running 26-51s, which is not a long video and cannot carry a
+          # mid-roll. The floor is 300s measured on the audio.
+          python3 tools/check_long_length.py --episode "$slug" --from-audio
           # The title is the only part of a Short most viewers read, so it has to
           # name what the Short opens on or its payoff: aw-084 published as
           # «زلزال دهشور» while the video led on 365 and Alexandria (2026-12-17).

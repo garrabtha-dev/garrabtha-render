@@ -4519,15 +4519,18 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "candidate",
-   "source_hint": "https://en.wikipedia.org/wiki/Red_Sea_coral_reef",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
+   "status": "approved",
+   "source_hint": "الصفحة مقروءة لايف 2026-12-19 02:06 القاهرة",
+   "note": "صفحة The Ocean Agency عن Great Fringing Reef في البحر الأحمر: أكتر من 1100 نوع سمك في البحر الأحمر، وحوالي 20% منهم مستوطنين (رقم الصفحة نفسها). الشعاب اسمها fringing reefs يعني شعاب هامشية، مش حاجزية. الزاوية: البحر الأحمر فيه أنواع مش موجودة في أي مكان تاني، وده اللي بيخليه مشهور عند الغواصين.",
    "vote": {
-    "chatgpt": null,
-    "gemini": null,
-    "meta": null,
+    "chatgpt": "KEEP مع تصحيح: 1100 نوع مقبول (دراسة 2016 سجلت 1071 ودراسات تانية أعلى). لكن نسبة 20% المستوطنة مبالغة: الدراسات بتقول حوالي 12.9% (2016) و13-14% (2021). الأفضل 13-14%.",
+    "gemini": "KEEP مع تصحيحين: 1100 صح (التقديرات 1100-1200). نسبة 20% فيها مبالغة، والأدق 10-15%، والأفضل «حوالي 15%» أو «واحدة من كل سبع». وكمان «الشعاب الحاجزية» مصطلح غلط — البحر الأحمر شعابه هامشية (fringing) مش حاجزية (barrier).",
+    "meta": "not asked this round",
     "grok": "missing"
-   }
+   },
+   "check_urls": "https://artsandculture.google.com/story/the-great-fringing-reef-of-the-red-sea-the-ocean-agency/swUBYdqXSpfdiw?hl=ar",
+   "voted_at": "2026-12-19T02:07:00+02:00",
+   "build_notes": "ممنوع: نسبة 20% المستوطنة (الصفحة بتقولها لكن الدراسات بتقول 13-14%)، وممنوع «الشعاب الحاجزية» — الصح شعاب هامشية. مسموح: أكتر من 1100 نوع سمك (بمصدر وقت البناء)، ونسبة الاستيطان تتقال 13-14% بمصدر علمي وقت البناء أو تتشال خالص. الزاوية: أنواع مش موجودة في أي مكان تاني، والغوص."
   },
   {
    "id": "aw-078",

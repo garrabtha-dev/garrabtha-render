@@ -1211,10 +1211,10 @@
    "hook": "الفرق 345 جنيه في نفس الفئة.",
    "script": null,
    "cards": null,
-   "package": "episodes/ez-047",
-   "status": "ready_to_upload",
+   "package": null,
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/oraimo-smart-watch-5-lite-osw-804-2.01-tft-display-ip68-black-135164426.html|https://www.jumia.com.eg/aukey-sw-2s-smart-watch-2-s-1.83-inch-tft-screen-pink-135160085.html",
-   "note": "Oraimo Watch 5 Lite OSW-804، شاشة 2.01 بوصة، IP68: EGP 1,270.00 وكان 1,350.00، '1 units left'. Aukey SW-2S، شاشة 1.83 بوصة TFT (لون بمبي): EGP 1,615.00 وكان 1,700.00، '5 units left'. مقروءين لايف 2026-12-17 03:27-03:28 القاهرة. الفرق 345. ChatGPT وGemini قالوا المقارنة مفيدة، وChatGPT نبه إن سعر الأورايمو ظهر بعروض أقل على جوميا فالسعر يتقرأ تاني وقت البناء. | KEPT 2026-12-17: نفس الفئة (ساعة اقتصادية) وبفرق مواصفات مقروء من العنوان: شاشة 2.01 بوصة + IP68 مقابل 1.83 بوصة، والسعرين 1,270 و1,615.",
+   "note": "Oraimo Watch 5 Lite OSW-804، شاشة 2.01 بوصة، IP68: EGP 1,270.00 وكان 1,350.00، '1 units left'. Aukey SW-2S، شاشة 1.83 بوصة TFT (لون بمبي): EGP 1,615.00 وكان 1,700.00، '5 units left'. مقروءين لايف 2026-12-17 03:27-03:28 القاهرة. الفرق 345. ChatGPT وGemini قالوا المقارنة مفيدة، وChatGPT نبه إن سعر الأورايمو ظهر بعروض أقل على جوميا فالسعر يتقرأ تاني وقت البناء. | KEPT 2026-12-17: نفس الفئة (ساعة اقتصادية) وبفرق مواصفات مقروء من العنوان: شاشة 2.01 بوصة + IP68 مقابل 1.83 بوصة، والسعرين 1,270 و1,615. REJECTED 2026-12-19 12:43 by the subject gate: ez-106 «ساعتين أورايمو: 445 جنيه فرق بين الجيلين» is already public (Short 4HskMs7vkM4) and its first listing URL is the same Oraimo Watch 5 Lite OSW-804 page this topic uses. A second video on the same watch against a different opponent is a repeat, so no waiver. The gate also matched 6o98aJALeHY (Oraimo earbuds) on the brand.",
    "vote": {
     "chatgpt": "pair 2 useful, both 27\" QHD gaming, must state the spec difference; pairs 1 and 3 consistent numbers but different product class",
     "gemini": "same: pair 2 useful, pair 1 different class (QHD gaming vs FHD office), pair 3 class mismatch, pair 4 useful in the budget band",

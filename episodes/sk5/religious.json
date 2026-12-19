@@ -1,0 +1,23 @@
+{
+ "episode": "sk5",
+ "quran": [
+  {
+   "line": "01",
+   "surah": 14,
+   "ayah": 24,
+   "text": "أَلَمْ تَرَ كَيْفَ ضَرَبَ ٱللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِى ٱلسَّمَآءِ",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  },
+  {
+   "line": "02",
+   "surah": 14,
+   "ayah": 25,
+   "text": "تُؤْتِىٓ أُكُلَهَا كُلَّ حِينٍۭ بِإِذْنِ رَبِّهَا وَيَضْرِبُ ٱللَّهُ ٱلْأَمْثَالَ لِلنَّاسِ لَعَلَّهُمْ يَتَذَكَّرُونَ",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  }
+ ],
+ "hadith": [],
+ "dates": [],
+ "lines": [],
+ "note": "verses copied from references/quran.json, no hadith and no dates in this topic, so nothing else had to be verified"
+}

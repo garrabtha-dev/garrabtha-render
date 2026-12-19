@@ -159,7 +159,7 @@ def draw_card(spec, out_path, size, badge, label, footnote, imgs, ep=None):
     rows = (spec.get("rows") or [])[:MAX_ROWS]
     fn_h = f_fn.size * 2 if footnote else 0
     avail = H - pad - int(H * 0.04) - fn_h - names_bottom
-    row_h = int(min(avail / max(1, len(rows)), f_row.size * (4.2 if land else 3.0)))
+    row_h = int(min(avail / max(1, len(rows)), f_row.size * (4.2 if land else 5.0)))
     y = names_bottom + int((avail - row_h * len(rows)) * 0.5)
 
     for r in rows:

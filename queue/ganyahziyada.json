@@ -3898,6 +3898,23 @@
     "Wm4faFGw3L0"
    ],
    "published_note": "اتنشرت 2026-12-18، الطويل والشورت public مقروءين من الـAPI. كومنت الأفلييت لسه من المتصفح."
+  },
+  {
+   "id": "gz-175",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "مكوتين باناسونيك: 1,349 ولا 1,499؟",
+   "hook": "نفس الماركة، والفرق 150 جنيه.",
+   "script": null,
+   "cards": null,
+   "package": "episodes/gz-175",
+   "status": "published",
+   "source_hint": "الصفحتين مقروءين لايف في المتصفح 2026-12-19 21:50 القاهرة",
+   "note": "باناسونيك NI-M250T بـ1,349 (كان 9,999، 4 units left) وNI-M300T بـ1,499 (كان 2,000، 3 units left). PUBLISHED 2026-12-19 21:52 Cairo public at insert: long 62mPABaKtOs, Short BOdq1oCbU7s.",
+   "video_ids": [
+    "62mPABaKtOs",
+    "BOdq1oCbU7s"
+   ]
   }
  ]
 }

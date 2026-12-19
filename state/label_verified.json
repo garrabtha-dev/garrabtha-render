@@ -15,6 +15,20 @@
    "seen_at": "2026-12-19T10:48:00+02:00",
    "label_text": "بالذكاء الاصطناعي",
    "where": "same badge on the Short's watch page"
+  },
+  "j9tXyG-WTkY": {
+   "episode": "ez-073",
+   "shape": "16x9",
+   "seen_at": "2026-12-19T11:21:00+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "badge inside ytd-watch-metadata on the watch page"
+  },
+  "35tj7p2uAdc": {
+   "episode": "ez-073",
+   "shape": "short",
+   "seen_at": "2026-12-19T12:39:00+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "same badge on the Short's watch page"
   }
  }
 }

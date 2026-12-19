@@ -1,0 +1,49 @@
+{
+ "read_at": "2026-12-19T12:38:00+02:00",
+ "footer": "الأسعار يوم 19 ديسمبر 2026 الساعة 12:38 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/oraimo.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "oraimo",
+  "02": "aukey"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للساعتين."
+ },
+ "cards": [
+  {
+   "id": "oraimo",
+   "img": "img/oraimo.jpg",
+   "store": "Jumia",
+   "price": 1270,
+   "was": 1350,
+   "host": "jumia.com.eg",
+   "name": "Oraimo Watch 5 Lite",
+   "url": "https://www.jumia.com.eg/oraimo-smart-watch-5-lite-osw-804-2.01-tft-display-ip68-black-135164426.html",
+   "note": "الصفحة كاتبة EGP 1,270.00 وكان EGP 1,350.00 (6%)، 1 units left، شاشة 2.01 بوصة TFT، IP68."
+  },
+  {
+   "id": "aukey",
+   "img": "img/aukey.jpg",
+   "store": "Jumia",
+   "price": 1615,
+   "host": "jumia.com.eg",
+   "name": "Aukey SW-2S",
+   "url": "https://www.jumia.com.eg/aukey-sw-2s-smart-watch-2-s-1.83-inch-tft-screen-pink-135160085.html",
+   "note": "الصفحة كاتبة Price: 1615 EGP، Availability: In stock، شاشة 1.83 بوصة TFT، لون بمبي."
+  }
+ ],
+ "facts": {
+  "low": 1270,
+  "high": 1615,
+  "gap": 345,
+  "listings": 2
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "price_oraimo": {
+  "url": "https://www.jumia.com.eg/oraimo-smart-watch-5-lite-osw-804-2.01-tft-display-ip68-black-135164426.html",
+  "read_at": "2026-12-19",
+  "quote": "EGP 1,270.00"
+ },
+ "stock_oraimo": {
+  "url": "https://www.jumia.com.eg/oraimo-smart-watch-5-lite-osw-804-2.01-tft-display-ip68-black-135164426.html",
+  "read_at": "2026-12-19",
+  "quote": "1 units left"
+ },
+ "price_aukey": {
+  "url": "https://www.jumia.com.eg/aukey-sw-2s-smart-watch-2-s-1.83-inch-tft-screen-pink-135160085.html",
+  "read_at": "2026-12-19",
+  "quote": "Price: 1615 EGP"
+ },
+ "stock_aukey": {
+  "url": "https://www.jumia.com.eg/aukey-sw-2s-smart-watch-2-s-1.83-inch-tft-screen-pink-135160085.html",
+  "read_at": "2026-12-19",
+  "quote": "Availability: In stock"
+ },
+ "gap": {
+  "url": "https://www.jumia.com.eg/oraimo-smart-watch-5-lite-osw-804-2.01-tft-display-ip68-black-135164426.html",
+  "read_at": "2026-12-19",
+  "quote": "EGP 1,270.00 و 1615 EGP على الصفحتين، والفرق 345 حسابي أنا"
+ }
+}

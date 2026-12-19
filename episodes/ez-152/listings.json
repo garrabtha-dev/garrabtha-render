@@ -1,0 +1,70 @@
+{
+ "_note": "تابلوتين 8.7 بوصة. كل رقم من صفحة الإعلان نفسه، مقروءة لايف في المتصفح 2026-12-19 22:16 القاهرة.",
+ "read_at": "2026-12-19T22:16:00+02:00",
+ "footer": "الأسعار يوم 19 ديسمبر 2026 الساعة 22:16 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ezaytekhtar",
+ "template": "card_hold",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {},
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للتابلوتين دول."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 6499,
+   "was": 6763,
+   "host": "jumia.com.eg",
+   "name": "لينوفو Tab One 64GB",
+   "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+   "note": "الصفحة 22:16 القاهرة: EGP 6,499.00، وكان EGP 6,763.00، 1 unit left، تقييم 4.5 من 5 (17 تقييم)."
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 7499,
+   "was": 9450,
+   "host": "jumia.com.eg",
+   "name": "هونر Pad X7 128GB",
+   "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+   "note": "الصفحة 22:16 القاهرة: EGP 7,499.00، وكان EGP 9,450.00، 2 units left، تقييم 4.8 من 5 (6 تقييم)."
+  }
+ ],
+ "facts": {
+  "price_a": 6499,
+  "price_b": 7499,
+  "gap": 1000,
+  "was_a": 6763,
+  "was_b": 9450,
+  "storage_a": 64,
+  "storage_b": 128,
+  "ram": 4,
+  "battery_a": 5100,
+  "battery_b": 7020,
+  "weight_a": 320,
+  "weight_b": 365,
+  "hz_a": 60,
+  "hz_b": 90,
+  "warranty_a": 1,
+  "rating_a": 17,
+  "rating_b": 6,
+  "screen": "8.7",
+  "res": "1340",
+  "units_a": 1,
+  "units_b": 2,
+  "res_short": 800,
+  "cam_main": 8,
+  "cam_front_a": 2,
+  "cam_front_b": 5,
+  "weight_gap": 45
+ }
+}

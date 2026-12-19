@@ -1,0 +1,378 @@
+{
+ "_note": "كارت لكل سطر منطوق.",
+ "badge": "مقارنة كاملة",
+ "label": "مراجعة أسعار - مش تجربة عملية",
+ "footnote": "الأسعار لحظة القراءة، وبتتغير",
+ "cards": {
+  "00": {
+   "headline": "ألف جنيه فرق",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "01": {
+   "headline": "نفس المقاس",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "02": {
+   "headline": "الفرق في حاجة تانية",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "03": {
+   "headline": "الأرخص",
+   "bullets": [
+    "لينوفو ٦٤ جيجا"
+   ],
+   "image": "img/a.jpg",
+   "font": "cairo"
+  },
+  "04": {
+   "headline": "الكمية قربت تخلص",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "05": {
+   "headline": "شاشة لينوفو",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "06": {
+   "headline": "المعالج",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "07": {
+   "headline": "المساحة والرام",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "08": {
+   "headline": "البطارية والوزن",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "09": {
+   "headline": "شريحة ونت",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "10": {
+   "headline": "الكاميرا",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "11": {
+   "headline": "النظام والضمان",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "12": {
+   "headline": "تقييم لينوفو",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "13": {
+   "headline": "التاني",
+   "bullets": [
+    "هونر ١٢٨ جيجا"
+   ],
+   "image": "img/b.jpg",
+   "font": "cairo"
+  },
+  "14": {
+   "headline": "خصم أكبر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "15": {
+   "headline": "شاشة هونر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "16": {
+   "headline": "الدقة واحدة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "17": {
+   "headline": "معالج هونر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "18": {
+   "headline": "ضعف المساحة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "19": {
+   "headline": "بطارية أكبر وأثقل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "20": {
+   "headline": "واي فاي بس",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "21": {
+   "headline": "كاميرا أمامية أوضح",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "22": {
+   "headline": "أندرويد ١٥",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "23": {
+   "headline": "تقييم أقل عددًا",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "24": {
+   "headline": "اقرا التعليقات",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "25": {
+   "headline": "الفرق رايح فين",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "26": {
+   "headline": "المساحة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "27": {
+   "headline": "البطارية",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "28": {
+   "headline": "تردد الشاشة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "29": {
+   "headline": "نظام أحدث",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "30": {
+   "headline": "الكاميرا الأمامية",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "31": {
+   "headline": "الحاجة اللي التاني مفيهاش",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "32": {
+   "headline": "لو بتخرج",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "33": {
+   "headline": "لو للبيت",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "34": {
+   "headline": "الوزن",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "35": {
+   "headline": "فرق بسيط",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "36": {
+   "headline": "الشاشة نفسها",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "37": {
+   "headline": "البطارية في الاستخدام",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "38": {
+   "headline": "لو بتتفرج كتير",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "39": {
+   "headline": "التقييمات",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "40": {
+   "headline": "عدد صغير",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "41": {
+   "headline": "اقرا الشكوى المتكررة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "42": {
+   "headline": "مين يناسبه إيه",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "43": {
+   "headline": "للبيت",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "44": {
+   "headline": "للمساحة والبطارية",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "45": {
+   "headline": "للنت في أي مكان",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "46": {
+   "headline": "استثناء واحد",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "47": {
+   "headline": "مفيش جهاز بياخد الاتنين",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "48": {
+   "headline": "اللي مش مكتوب",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "49": {
+   "headline": "مفيش كلام عن الزجاج",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "50": {
+   "headline": "مفيش كلام عن الشاحن",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "51": {
+   "headline": "مين البائع",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "52": {
+   "headline": "افتح الصفحتين",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "53": {
+   "headline": "السعر بيتحرك",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "54": {
+   "headline": "اقرا التعليقات",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "55": {
+   "headline": "الخلاصة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "56": {
+   "headline": "الاختيار",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "57": {
+   "headline": "أنسب لحالتك",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "58": {
+   "headline": "اكتب على ورقة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "59": {
+   "headline": "التابلت أداة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "60": {
+   "headline": "افتح الصفحة دلوقتي",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  }
+ }
+}

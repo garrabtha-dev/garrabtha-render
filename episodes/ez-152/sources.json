@@ -1,0 +1,137 @@
+{
+ "price_a": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "EGP 6,499.00"
+ },
+ "was_a": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "EGP 6,763.00"
+ },
+ "units_a": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "1 units left"
+ },
+ "price_b": {
+  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+  "read_at": "2026-12-19",
+  "quote": "EGP 7,499.00"
+ },
+ "was_b": {
+  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+  "read_at": "2026-12-19",
+  "quote": "EGP 9,450.00"
+ },
+ "units_b": {
+  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+  "read_at": "2026-12-19",
+  "quote": "2 units left"
+ },
+ "gap": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "EGP 6,499.00 | EGP 7,499.00"
+ },
+ "screen": {
+  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+  "read_at": "2026-12-19",
+  "quote": "Display Size: 8.7 Inch"
+ },
+ "res": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "Display Resolution In Pixels: 1340x800"
+ },
+ "res_short": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "Display Resolution In Pixels: 1340x800"
+ },
+ "ram": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "RAM Capacity: 4GB"
+ },
+ "storage_a": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "Capacity: 64GB"
+ },
+ "storage_b": {
+  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+  "read_at": "2026-12-19",
+  "quote": "Capacity: 128GB"
+ },
+ "battery_a": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "Battery Capacity: 5100 mAh"
+ },
+ "battery_b": {
+  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+  "read_at": "2026-12-19",
+  "quote": "Battery Capacity: 7020 mAh"
+ },
+ "weight_a": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "Weight: 320 gram"
+ },
+ "weight_b": {
+  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+  "read_at": "2026-12-19",
+  "quote": "Weight: 365 gram"
+ },
+ "weight_gap": {
+  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+  "read_at": "2026-12-19",
+  "quote": "Weight: 365 gram | Weight: 320 gram"
+ },
+ "hz_a": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "Display Type: IPS, 60Hz"
+ },
+ "hz_b": {
+  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+  "read_at": "2026-12-19",
+  "quote": "Display Type: IPS LCD, 90Hz"
+ },
+ "cam_main": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "Main Camera: 8 MP"
+ },
+ "cam_front_a": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "Front Camera: 2 MP"
+ },
+ "cam_front_b": {
+  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+  "read_at": "2026-12-19",
+  "quote": "Front Camera: 5 MP"
+ },
+ "rating_a": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "VERIFIED RATINGS (17)"
+ },
+ "rating_b": {
+  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
+  "read_at": "2026-12-19",
+  "quote": "VERIFIED RATINGS (6)"
+ },
+ "warranty_a": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "Warranty : 1 years"
+ },
+ "listings": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
+  "read_at": "2026-12-19",
+  "quote": "EGP 6,499.00"
+ }
+}

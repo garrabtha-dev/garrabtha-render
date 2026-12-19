@@ -123,6 +123,22 @@ def channel_exists(channel, token):
     return bool(body.get("items"))
 
 
+LABEL_GRACE_HOURS = 2.0
+
+
+def hours_since(iso):
+    """Hours since an ISO timestamp, or None if it cannot be read."""
+    if not iso:
+        return None
+    try:
+        when = datetime.datetime.strptime(iso.replace("Z", "+0000")[:19] + "+0000",
+                                          "%Y-%m-%dT%H:%M:%S%z")
+    except ValueError:
+        return None
+    delta = datetime.datetime.now(datetime.timezone.utc) - when
+    return delta.total_seconds() / 3600.0
+
+
 def label_verified():
     """Ids whose page was opened and showed the disclosure label (state/label_verified.json)."""
     data = load_json(os.path.join(ROOT, "state", "label_verified.json"), {})
@@ -152,12 +168,24 @@ def check(video, rules):
         # page was looked at by hand is recorded in state/label_verified.json.
         # That file is the only way past this branch: it is written after someone
         # opened the page and saw the label, never to silence the audit.
+        # main, 2026-12-19 11:09: the record is manual, made after the page was
+        # opened once the video had been public a while, and it carries the label
+        # text seen verbatim - not a bare "ok". A video public for more than two
+        # hours with no such record is a finding, so nothing can be forgotten.
         seen = label_verified().get(vid)
-        if seen:
-            return "ok", "public, the label was seen on the page %s (%s)" % (
-                seen.get("seen_at", "?"), seen.get("note", ""))
-        return "FINDING", "public without containsSyntheticMedia=true (reads %r)" % (
-            video.get("containsSyntheticMedia"),)
+        if seen and (seen.get("label_text") or "").strip():
+            return "ok", "public, label seen on the page %s: %s" % (
+                seen.get("seen_at", "?"), seen.get("label_text", "").strip())
+        published = video.get("publishedAt") or ""
+        age = hours_since(published)
+        if age is not None and age < LABEL_GRACE_HOURS:
+            return "PENDING", ("public %.1fh, the page has not been checked yet "
+                               "(check it, then record it in state/label_verified.json)"
+                               % age)
+        return "FINDING", ("public %s with no label check on the page and no "
+                           "containsSyntheticMedia=true (reads %r)"
+                           % ("%.1fh" % age if age is not None else "(unknown age)",
+                              video.get("containsSyntheticMedia"),))
     publish_at = video.get("publishAt") or ""
     if rule is None:
         if privacy == "public":

@@ -1,17 +1,20 @@
 {
- "_note": "Ids whose watch page was opened in the cloud browser and showed the viewer-visible «بالذكاء الاصطناعي» badge. The API's containsSyntheticMedia reads null even when the label is there (gz-163, 2026-12-19), so this file is the evidence the audit reads instead of the field. Written only after looking at the page.",
+ "_note": "Ids whose watch page was opened in the cloud browser and showed the viewer-visible disclosure badge. The API's containsSyntheticMedia reads null even when the label is there (gz-163, 2026-12-19), so this file is the evidence the audit reads instead of the field. Written by hand, only after opening the page once the video had been public a while, and each row carries the label text seen verbatim. A public video older than two hours with no row here is a FINDING (main, 2026-12-19 11:09).",
  "videos": {
   "AgPKY4TcpkU": {
    "episode": "gz-163",
    "shape": "16x9",
-   "seen_at": "2026-12-19T08:46:00Z",
-   "note": "badge «بالذكاء الاصطناعي» inside ytd-watch-metadata under the title; screenshot cloud-browser-20261219-084645.png"
+   "seen_at": "2026-12-19T10:46:00+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "badge inside ytd-watch-metadata under the title on the watch page",
+   "screenshot": "/downloads/cloud-browser-20261219-084645.png"
   },
   "Uet8x0QuJ0A": {
    "episode": "gz-163",
    "shape": "short",
-   "seen_at": "2026-12-19T08:48:00Z",
-   "note": "same badge on the Short's page"
+   "seen_at": "2026-12-19T10:48:00+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "same badge on the Short's watch page"
   }
  }
 }

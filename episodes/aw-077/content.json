@@ -1,0 +1,80 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png",
+   "cards/06_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "هامشية",
+    "bullets": [
+     "مش حاجزية"
+    ]
+   },
+   {
+    "headline": "من الساحل",
+    "bullets": [
+     "مش في عرض البحر"
+    ]
+   },
+   {
+    "headline": "أطول شعاب",
+    "bullets": [
+     "هامشية في العالم"
+    ]
+   },
+   {
+    "headline": "نوع سمك",
+    "bullets": [
+     "مش موجودين في أي مكان تاني"
+    ]
+   },
+   {
+    "headline": "مية باردة",
+    "bullets": [
+     "من العمق"
+    ]
+   },
+   {
+    "headline": "نفوق مرجاني جماعي",
+    "bullets": [
+     "فضلت سليمة"
+    ]
+   },
+   {
+    "headline": "محمية بحرية",
+    "bullets": [
+     "مصر أعلنت"
+    ]
+   }
+  ],
+  "badge": "البحر الأحمر",
+  "spec_label": "معلومة - مش تجربة عملية"
+ }
+}

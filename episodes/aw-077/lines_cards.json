@@ -1,0 +1,57 @@
+{
+ "_note": "كارت لكل سطر منطوق.",
+ "badge": "البحر الأحمر",
+ "label": "معلومة - مش تجربة عملية",
+ "footnote": "المصادر مقروءة 19 ديسمبر 2026: The Ocean Agency، Mission Blue، Egyptian Streets",
+ "cards": {
+  "00": {
+   "headline": "هامشية",
+   "bullets": [
+    "مش حاجزية"
+   ],
+   "image": null
+  },
+  "01": {
+   "headline": "من الساحل",
+   "bullets": [
+    "مش في عرض البحر"
+   ],
+   "image": null
+  },
+  "02": {
+   "headline": "أطول شعاب",
+   "bullets": [
+    "هامشية في العالم"
+   ],
+   "image": null
+  },
+  "03": {
+   "headline": "نوع سمك",
+   "bullets": [
+    "مش موجودين في أي مكان تاني"
+   ],
+   "image": null
+  },
+  "04": {
+   "headline": "مية باردة",
+   "bullets": [
+    "من العمق"
+   ],
+   "image": null
+  },
+  "05": {
+   "headline": "نفوق مرجاني جماعي",
+   "bullets": [
+    "فضلت سليمة"
+   ],
+   "image": null
+  },
+  "06": {
+   "headline": "محمية بحرية",
+   "bullets": [
+    "مصر أعلنت"
+   ],
+   "image": null
+  }
+ }
+}

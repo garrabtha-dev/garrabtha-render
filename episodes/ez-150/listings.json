@@ -1,0 +1,51 @@
+{
+ "_note": "هيدفونين من نفس الماركة (فيليبس). كل رقم من صفحة الإعلان نفسه، مقروءة لايف 2026-12-19 21:53 القاهرة.",
+ "read_at": "2026-12-19T21:53:00+02:00",
+ "footer": "الأسعار يوم 19 ديسمبر 2026 الساعة 21:53 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "a",
+  "02": "b"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للهيدفونين دول."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 2499,
+   "was": 5000,
+   "host": "jumia.com.eg",
+   "name": "الإعلان الأول — فيليبس TAH5209WT",
+   "url": "https://www.jumia.com.eg/philips-tah5209wt-series-5000-wireless-over-ear-headphones-bluetooth-5.3-up-to-65-hours-playtime-fast-charging-built-in-microphone-white-134984523.html",
+   "note": "الصفحة 21:53 القاهرة: EGP 2,499.00، وكان EGP 5,000.00، Few units left."
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 3749,
+   "was": 8999,
+   "host": "jumia.com.eg",
+   "name": "الإعلان التاني — فيليبس TAA1708BK",
+   "url": "https://www.jumia.com.eg/philips-taa1708bk97-sports-open-ear-wireless-headphones-134895487.html",
+   "note": "الصفحة 21:53 القاهرة: EGP 3,749.00، وكان EGP 8,999.00، Few units left."
+  }
+ ],
+ "facts": {
+  "low": 2499,
+  "high": 3749,
+  "gap": 1250,
+  "listings": 2
+ }
+}

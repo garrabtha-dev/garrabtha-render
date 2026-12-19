@@ -108,6 +108,20 @@
    "seen_at": "2026-12-19T20:10:00+02:00",
    "label_text": "بالذكاء الاصطناعي",
    "where": "badge inside ytd-watch-metadata under the title"
+  },
+  "gzZ8yQijruU": {
+   "episode": "aw-077",
+   "shape": "16x9",
+   "seen_at": "2026-12-19T20:46:00+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "badge under the title in ytd-watch-metadata"
+  },
+  "fBN5KH11nV0": {
+   "episode": "aw-077",
+   "shape": "short",
+   "seen_at": "2026-12-19T20:46:00+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "badge under the title in ytd-watch-metadata"
   }
  }
 }

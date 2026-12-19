@@ -946,19 +946,20 @@
    "day": null,
    "channel": "ganyahziyada",
    "title": "BLACK+DECKER Sports Smoothie Blender 3 ولا Sokany SK-999N 2.5L 6000W Stainless St: فرق 701 جنيه",
-   "hook": "BLACK+DECKER Sports Smoothie B بـ1899 وSokany SK-999N 2.5L 6000W Stai بـ2600، والفرق 701 جنيه.",
+   "hook": "نفس الفئة، بلندر شخصي 300 واط بـ1,799 ولا بلندر 2.5 لتر بـ2,600: الفرق 801 جنيه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "candidate",
+   "package": "episodes/gz-041",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/blackdecker-sports-smoothie-blender-300w-personal-portable-blender-set-stainless-steel-blades-black-model-sbx300-b5-134037767.html|https://www.jumia.com.eg/sokany-sk-999n-2.5l-6000w-stainless-steel-blender-134498642.html",
-   "note": "harvested blenders 2026-12-13 from a live category page: BLACK+DECKER Sports Smoothie Blender 300 1899 EGP, Sokany SK-999N 2.5L 6000W Stainless Stee 2600 EGP. Stock and price must be re-read at build.",
+   "note": "harvested blenders 2026-12-13 from a live category page: BLACK+DECKER Sports Smoothie Blender 300 1899 EGP, Sokany SK-999N 2.5L 6000W Stainless Stee 2600 EGP. Stock and price must be re-read at build. | RE-READ 2026-12-19 21:38 Cairo: A EGP 1,799.00 (was 5,000, 1 unit left), B EGP 2,600.00 (few units left, no was-price). Gap 801.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "source_hint": "الصفحتين مقروءين لايف في المتصفح 2026-12-19 21:38 القاهرة"
   },
   {
    "id": "gz-042",
@@ -3545,7 +3546,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/xiaomi-robot-vacuum-s40c-white-133864784.html|https://www.jumia.com.eg/xiaomi-robot-vacuum-s40-smart-laser-navigation-robot-mop-powerful-10000-pa-suction-for-pet-hair-carpets-hard-floors-70-w-ov81-white-134147639.html",
    "source_hint": "الأسعار والمخزون من صفحة المنتج نفسها، مقروءة لايف في المتصفح 2026-12-15 09:19 القاهرة",
    "vote": {
@@ -3555,7 +3556,7 @@
     "grok": "missing"
    },
    "voted_at": null,
-   "note": "شاومي S40C روبوت مكنسة: EGP 12,299.00 وكان 15,469.00، '1 units left'، Add to cart؛ شاومي S40 روبوت مكنسة ومسح بشفط 10,000 Pa وقدرة 70 واط ونافيجيشن ليزر: EGP 13,222.00 وكان 19,000.00، '4 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 09:19 القاهرة. الفئة جديدة على القناة: المكنسة اللي اتعملت كانت مكنسة برميل، مش روبوت. صفحة S40C مش كاتبة الشفط بالـPa، فالفرق في المواصفات مش هنقوله من غير رقم على الصفحة.",
+   "note": "شاومي S40C روبوت مكنسة: EGP 12,299.00 وكان 15,469.00، '1 units left'، Add to cart؛ شاومي S40 روبوت مكنسة ومسح بشفط 10,000 Pa وقدرة 70 واط ونافيجيشن ليزر: EGP 13,222.00 وكان 19,000.00، '4 units left'، Add to cart. الاتنين مقروءين لايف 2026-12-15 09:19 القاهرة. الفئة جديدة على القناة: المكنسة اللي اتعملت كانت مكنسة برميل، مش روبوت. صفحة S40C مش كاتبة الشفط بالـPa، فالفرق في المواصفات مش هنقوله من غير رقم على الصفحة. | REJECTED 2026-12-19: the S40C page now redirects to /vacuums/?oos=1 (listing gone), so the pair cannot be shown honestly.",
    "condition_met": "build gate is the live page read: both pages opened 2026-12-15 09:19 Cairo, price, was-price, stock and Add to cart from the page. Voters not asked yet, grok missing; the build re-reads both prices."
   },
   {

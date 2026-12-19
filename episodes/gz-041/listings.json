@@ -1,0 +1,54 @@
+{
+ "_note": "بلندرين على جوميا. كل رقم من صفحة الإعلان نفسه، مقروءة لايف في المتصفح 2026-12-19 21:38 القاهرة.",
+ "read_at": "2026-12-19T21:38:00+02:00",
+ "footer": "الأسعار يوم 19 ديسمبر 2026 الساعة 21:38 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "a",
+  "02": "b"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للبلندرين دول."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 1799,
+   "was": 5000,
+   "host": "jumia.com.eg",
+   "name": "الإعلان الأول — بلاك أند ديكر 300 واط",
+   "url": "https://www.jumia.com.eg/blackdecker-sports-smoothie-blender-300w-personal-portable-blender-set-stainless-steel-blades-black-model-sbx300-b5-134037767.html",
+   "note": "الصفحة 21:38 القاهرة: EGP 1,799.00، وكان EGP 5,000.00، 1 units left."
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 2600,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "الإعلان التاني — سونكاني 2.5 لتر",
+   "url": "https://www.jumia.com.eg/sokany-sk-999n-2.5l-6000w-stainless-steel-blender-134498642.html",
+   "note": "الصفحة 21:38 القاهرة: EGP 2,600.00، مفيش سعر قبل الخصم على الصفحة، Few units left."
+  }
+ ],
+ "facts": {
+  "low": 1799,
+  "high": 2600,
+  "gap": 801,
+  "listings": 2,
+  "watt_a": 300,
+  "liters": 2.5,
+  "watt_b": 6000
+ }
+}

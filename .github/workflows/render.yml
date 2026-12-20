@@ -294,6 +294,14 @@ jobs:
           slug="${{ steps.slug.outputs.name }}"
           python3 tools/make_publish.py --episode "$slug" || true
 
+      - name: The opening card must carry a number or a question
+        run: |
+          set -euo pipefail
+          slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
+          if [ -f "episodes/$slug/narration.json" ]; then
+            python3 tools/check_opening_card.py --episode "$slug"
+          fi
+
       - name: Check cards against the narration
         run: |
           set -euo pipefail

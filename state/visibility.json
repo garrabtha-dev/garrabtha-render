@@ -1543,29 +1543,13 @@
    "allowed": "public",
    "note": "declared by the upload step at public"
   },
-  "n4ExNM5W8-s": {
-   "episode": "ez-149",
-   "shape": "16x9",
-   "allowed": "private",
-   "note": "declared by the upload step at private"
-  },
-  "hJbiDxwYN1E": {
-   "episode": "ez-149",
-   "shape": "short",
-   "allowed": "private",
-   "note": "declared by the upload step at private"
-  },
   "7KXfMXo-PD4": {
-   "episode": "ez-149",
-   "shape": "16x9",
-   "allowed": "private",
-   "note": "declared by the upload step at private"
+   "allowed": "public",
+   "note": "published public on the owner's word, 2026-12-20 22:54 Cairo"
   },
   "DELwJ7YquDk": {
-   "episode": "ez-149",
-   "shape": "short",
-   "allowed": "private",
-   "note": "declared by the upload step at private"
+   "allowed": "public",
+   "note": "published public on the owner's word, 2026-12-20 22:54 Cairo"
   }
  }
 }

@@ -119,7 +119,7 @@ def main() -> None:
         else:
             chart_data.append(None)
         spec = lines_cards["cards"].get("%02d" % num)
-        if spec and spec.get("rows"):
+        if spec and (spec.get("rows") or spec.get("table") or spec.get("cmp")):
             # a two-column comparison card is drawn by tools/compare_cards.py and
             # committed as cards/<line>_<shape>.png; compile must use that PNG, not
             # redraw the spec as a headline-plus-bullets frame (2026-12-19: every

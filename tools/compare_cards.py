@@ -136,11 +136,13 @@ def draw_card(spec, out_path, size, badge, label, footnote, imgs, ep=None):
         d.text((W / 2, top + f_head.size), head, font=f_head, fill=WHITE, anchor="ms")
         top += int(f_head.size * 1.45) + int(H * (0.02 if land else 0.012))
 
+    single = bool(spec.get("single"))
     col_gap = int(W * 0.02)
     col_w = (W - 2 * pad - col_gap) // 2
-    img_h = int(H * (0.285 if land else 0.30))
+    has_img = any(imgs.get(k) for k in ("a", "b"))
+    img_h = int(H * (0.285 if land else 0.30)) if (has_img and not single) else 0
     inset = int(col_w * 0.05)
-    for i, key in enumerate(("a", "b")):
+    for i, key in enumerate(() if single else ("a", "b")):
         x = pad + i * (col_w + col_gap)
         d.rounded_rectangle([x, top, x + col_w, top + img_h], radius=18, fill=CARD_WHITE,
                             outline=CARD_EDGE, width=2)
@@ -158,13 +160,27 @@ def draw_card(spec, out_path, size, badge, label, footnote, imgs, ep=None):
         d.text((x + col_w, top + img_h + 8 + f.size), nm, font=f, fill=MUTED, anchor="rs")
 
     names_bottom = top + img_h + int(f_name.size * 2.0) + int(f_row.size * 0.45)
-    rows = (spec.get("rows") or [])[:MAX_ROWS]
+    rows = (spec.get("rows") or [])[:(8 if single else MAX_ROWS)]
+    if single and len(rows) > 6:
+        f_row = ImageFont.truetype(str(FONT), max(14, int(f_row.size * 0.78)))
     fn_h = f_fn.size * 2 if footnote else 0
     avail = H - pad - int(H * 0.04) - fn_h - names_bottom
     row_h = int(min(avail / max(1, len(rows)), f_row.size * (4.2 if land else 3.2)))
     y = names_bottom + int((avail - row_h * len(rows)) * 0.5)
 
-    for r in rows:
+    single = bool(spec.get("single"))
+    active = spec.get("active")
+    for ri, r in enumerate(rows):
+        if single:
+            hot = (active is not None and ri == active)
+            if hot:
+                d.rounded_rectangle([pad - 6, y - 2, W - pad + 6, y + row_h - 2], radius=10, fill=(24, 40, 62))
+            base = y + row_h * 0.5 + f_row.size * 0.36
+            d.text((pad, base), r.get("label", ""), font=f_row, fill=MUTED if hot else DIM, anchor="ls")
+            d.text((W - pad, base), "\u200e" + str(r.get("a", "")), font=f_row,
+                   fill=GREEN if hot else WHITE, anchor="rs")
+            y += row_h
+            continue
         diff = str(r.get("a")) != str(r.get("b"))
         if diff:
             d.rounded_rectangle([pad - 6, y - 2, W - pad + 6, y + row_h - 2], radius=10, fill=(24, 40, 62))
@@ -203,8 +219,15 @@ def main():
     imgs = lc.get("images") or {}
     (ep / "cards").mkdir(exist_ok=True)
     made = 0
-    specs = lc.get("compare") or {k: v for k, v in lc["cards"].items() if v.get("rows")}
+    specs = {k: v for k, v in lc["cards"].items() if v.get("rows") or v.get("table") or v.get("cmp")}
     for key, spec in sorted(specs.items()):
+        spec = spec.get("cmp") or spec
+        if spec.get("table"):
+            tb = spec["table"]
+            spec = {"headline": tb.get("headline", ""), "single": True, "active": tb.get("active"),
+                    "names": {}, "rows": [{"label": r[0], "a": r[1], "b": ""} for r in tb["rows"]]}
+        if spec.get("rows") and isinstance(spec["rows"][0], (list, tuple)):
+            spec["rows"] = [{"label": r[0], "a": r[1], "b": (r[2] if len(r) > 2 else "")} for r in spec["rows"]]
         if not spec.get("rows"):
             continue
         for shape, size in SHAPES.items():

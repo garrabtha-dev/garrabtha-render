@@ -10,6 +10,44 @@
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/08_{shape}.png",
+   "cards/09_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/21_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
    "cards/product_{shape}.png"
   ],
   "voice": [
@@ -19,9 +57,85 @@
    "audio/03.m4a",
    "audio/04.m4a",
    "audio/05.m4a",
-   "audio/06.m4a"
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a"
   ],
   "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -32,54 +146,264 @@
   ],
   "card_text": [
    {
-    "headline": "332",
+    "headline": "350 جنيه في الشهر",
     "bullets": [
-     "جنيه في الشهر (حوالي)",
-     "دفاية 2300 وات، 3 ساعات على أقصى قدرة"
-    ],
-    "thumb": "img/main.jpg"
+     "2300 وات",
+     "3 ساعات يومياً"
+    ]
    },
    null,
    {
-    "headline": "أسوأ حالة",
+    "headline": "الفاتورة مش التمن",
     "bullets": [
-     "مش متوسط"
-    ],
-    "thumb": "img/main.jpg"
+     "السؤال في الشهر"
+    ]
    },
    {
-    "headline": "207",
+    "headline": "حاجتين",
     "bullets": [
-     "كيلو في الشهر",
-     "أقصى قدرة، والترموستات بتقلل"
-    ],
-    "thumb": "img/main.jpg"
+     "السحب",
+     "الشريحة"
+    ]
    },
    {
-    "headline": "150",
+    "headline": "207 ك.و.س",
+    "bullets": [
+     "2300 وات",
+     "3 ساعات"
+    ]
+   },
+   {
+    "headline": "207 ك.و.س",
+    "bullets": [
+     "مكانهم هو المشكلة"
+    ]
+   },
+   {
+    "headline": "خصم 24%",
+    "bullets": [
+     "3049 من 3999"
+    ]
+   },
+   {
+    "headline": "7 شرائح",
+    "bullets": [
+     "جدول رسمي"
+    ]
+   },
+   null,
+   null,
+   {
+    "headline": "طريقة الحساب مش منشورة",
+    "bullets": [
+     "فرق في الرقم"
+    ]
+   },
+   {
+    "headline": "150 لـ357",
+    "bullets": [
+     "فرق 207 ك.و.س"
+    ]
+   },
+   {
+    "headline": "نطة شريحة",
+    "bullets": [
+     "أكتر من تمن 207"
+    ]
+   },
+   {
+    "headline": "طريقتين",
+    "bullets": [
+     "332",
+     "357"
+    ]
+   },
+   {
+    "headline": "172.50",
+    "bullets": [
+     "150 × 1.15"
+    ]
+   },
+   {
+    "headline": "504.48",
+    "bullets": [
+     "230 + 259.5 + 15"
+    ]
+   },
+   {
+    "headline": "332 جنيه",
+    "bullets": [
+     "996 في الموسم"
+    ]
+   },
+   {
+    "headline": "83 و230",
+    "bullets": [
+     "من الجدول"
+    ]
+   },
+   {
+    "headline": "156.50",
+    "bullets": [
+     "83 + 50×1.47"
+    ]
+   },
+   {
+    "headline": "513.58",
+    "bullets": [
+     "403 + 57×1.94"
+    ]
+   },
+   {
+    "headline": "357 جنيه",
+    "bullets": [
+     "1071 في الموسم"
+    ]
+   },
+   null,
+   {
+    "headline": "حوالي 350",
+    "bullets": [
+     "مش رقم دقيق"
+    ]
+   },
+   {
+    "headline": "النطة مش خلاف",
+    "bullets": [
+     "207 ك.و.س",
+     "شريحة أعلى"
+    ]
+   },
+   {
+    "headline": "حساب أقل من الحقيقة",
+    "bullets": [
+     "الشريحة القديمة"
+    ]
+   },
+   {
+    "headline": "الوات مش كل الحكاية",
+    "bullets": [
+     "الشريحة بتفرق"
+    ]
+   },
+   {
+    "headline": "الترموستات",
+    "bullets": [
+     "تشغيل وفصل"
+    ]
+   },
+   {
+    "headline": "العزل",
+    "bullets": [
+     "أوضة مقفولة"
+    ]
+   },
+   {
+    "headline": "6 ساعات = 414",
+    "bullets": [
+     "ضعف السحب"
+    ]
+   },
+   {
+    "headline": "أوضة واحدة",
+    "bullets": [
+     "مش بديل مركزي"
+    ]
+   },
+   {
+    "headline": "3049 مقابل التشغيل",
+    "bullets": [
+     "التمن مرة",
+     "التشغيل كل شهر"
+    ]
+   },
+   {
+    "headline": "1000 جنيه موسم",
+    "bullets": [
+     "حوالي تلت التمن"
+    ]
+   },
+   {
+    "headline": "أوضة واحدة",
+    "bullets": [
+     "3 ساعات"
+    ]
+   },
+   {
+    "headline": "البيت كله",
+    "bullets": [
+     "مش هتكفي"
+    ]
+   },
+   {
+    "headline": "الأمان الأول",
+    "bullets": [
+     "فصل عند الميل"
+    ]
+   },
+   {
+    "headline": "الحمام لأ",
+    "bullets": [
+     "حاجة تانية"
+    ]
+   },
+   {
+    "headline": "الشهري قبل السعر",
+    "bullets": [
+     "قبل الشراء"
+    ]
+   },
+   {
+    "headline": "اقرا العداد",
     "bullets": [
      "قبل الدفاية"
-    ],
-    "thumb": "img/main.jpg"
+    ]
    },
    {
-    "headline": "357",
+    "headline": "شريحتك انت",
     "bullets": [
-     "فالشريحة بقت أغلى"
-    ],
-    "thumb": "img/main.jpg"
+     "مش سيناريو حد"
+    ]
    },
    {
-    "headline": "996",
+    "headline": "خد الأعلى",
     "bullets": [
-     "جنيه في الموسم",
-     "سيناريو بيت مش فاتورة"
-    ],
-    "thumb": "img/main.jpg"
+     "357 في التخطيط"
+    ]
+   },
+   {
+    "headline": "بيتغير",
+    "bullets": [
+     "سعر وتعريفة"
+    ]
+   },
+   {
+    "headline": "حوالي 357",
+    "bullets": [
+     "في الشهر"
+    ]
+   },
+   {
+    "headline": "مش دقيق",
+    "bullets": [
+     "332 و357"
+    ]
+   },
+   {
+    "headline": "النطة هي التكلفة",
+    "bullets": [
+     "207 ك.و.س"
+    ]
+   },
+   {
+    "headline": "ابعت رقمك",
+    "bullets": [
+     "في التعليقات"
+    ]
    }
   ],
-  "badge": "دفاية واحدة",
-  "spec_label": "تكلفة استخدام - مش تجربة عملية",
-  "spec_footnote": "سيناريو بيت مش فاتورة | بيت 150 ك.و.س | 3 ساعات في اليوم | من غير مقابل خدمة العملاء"
+  "badge": "إزاي تختار",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "الأسعار والتعريفة لحظة قراءة 20 ديسمبر 2026، وبتتغير"
  }
 }

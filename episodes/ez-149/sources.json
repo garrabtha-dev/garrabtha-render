@@ -253,5 +253,15 @@
   "url": "https://egyptera.org/ar/Images/TN2026.pdf",
   "read_at": "2026-12-20T13:12:00+02:00",
   "quote": "1.5 HP"
+ },
+ "equiv_months": {
+  "url": "https://www.jumia.com.eg/kumtel-electric-heater-2300w-with-2-heating-elements-adjustable-thermostat-tip-over-safety-protection-turkey-1-year-warranty-mh-2300-135388877.html",
+  "read_at": "2026-12-20T13:12:00+02:00",
+  "quote": "محسوب: السعر 3,049 ÷ 332 جنيه في الشهر = 9.2 شهر"
+ },
+ "n1000": {
+  "url": "https://egyptera.org/ar/TarrifApril2026.aspx",
+  "read_at": "2026-12-20T13:12:00+02:00",
+  "quote": "المشتركون من 101 إلى 1000 كيلووات ساعة: أول 200 كيلووات ساعة تُحسب بسعر شريحة 0-200"
  }
 }

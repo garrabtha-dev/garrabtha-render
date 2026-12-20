@@ -112,5 +112,23 @@
   "50": "والخلاصة: {fact.monthly} جنيه تقدير لبيت زي ده، ورقمك انت بيطلع من عدادك."
  },
  "payoff_fact": "monthly",
- "payoff_clip": "00"
+ "payoff_clip": "00",
+ "derivations": {
+  "rate200": "t200/200",
+  "rate350": "(t300-t200)/100",
+  "rate650": "(t500-t400)/100",
+  "before_bill": "before*rate200",
+  "after_bill": "t200+(350-n200)*rate350+(after-350)*rate650",
+  "bill_before_a": "before*rate200",
+  "bill_after_a": "t200+(350-n200)*rate350+(after-350)*rate650",
+  "monthly_a": "after_bill-before_bill",
+  "monthly": "monthly_a",
+  "season_a": "monthly_a*months",
+  "season": "season_a",
+  "disc": "was-price",
+  "kwh": "watts*hours*n30/1000",
+  "after": "before+kwh",
+  "n414": "kwh*2",
+  "monthly_b": "season_b/months"
+ }
 }

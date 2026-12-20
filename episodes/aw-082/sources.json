@@ -1,32 +1,157 @@
 {
  "start": {
   "url": "https://en.wikipedia.org/wiki/Lake_El_Rayan",
-  "read_at": "2026-12-19",
-  "quote": "Wadi El Rayan project commenced in October 1968, following an increase in the water level of Lake Qarun"
+  "read_at": "2026-12-20",
+  "quote": "Wadi El Rayan project commenced in October 1968"
+ },
+ "end": {
+  "url": "https://en.wikipedia.org/wiki/Lake_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "The project was concluded in January 1973"
+ },
+ "canal_km": {
+  "url": "https://en.wikipedia.org/wiki/Lake_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "the construction of a 5.9-kilometer-long canal"
+ },
+ "covered_km": {
+  "url": "https://en.wikipedia.org/wiki/Lake_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "a covered canal measuring 5 kilometers in length"
+ },
+ "covered_w": {
+  "url": "https://en.wikipedia.org/wiki/Lake_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "3 meters in width at the Buqayrat Plateau"
  },
  "volume": {
   "url": "https://en.wikipedia.org/wiki/Lake_El_Rayan",
-  "read_at": "2026-12-19",
+  "read_at": "2026-12-20",
   "quote": "approximately 200 million cubic meters of agricultural drainage water enters the Rayan depressions on an annual basis"
  },
- "depth": {
+ "upper_km2": {
   "url": "https://en.wikipedia.org/wiki/Lake_El_Rayan",
-  "read_at": "2026-12-19",
-  "quote": "a maximum depth of 22 meters"
+  "read_at": "2026-12-20",
+  "quote": "an upper lake with an area of 50.90 square kilometers"
  },
- "lower": {
+ "lower_ha": {
   "url": "https://en.wikipedia.org/wiki/Lake_El_Rayan",
-  "read_at": "2026-12-19",
+  "read_at": "2026-12-20",
   "quote": "a lower lake with an area of 6,200 hectares"
+ },
+ "lower_km2": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "a 62.00 km2 (23.94 sq mi) lower lake"
+ },
+ "lake_km2": {
+  "url": "https://en.wikipedia.org/wiki/Lake_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "It covers an area of 52.9 square kilometers"
  },
  "drop": {
   "url": "https://en.wikipedia.org/wiki/Lake_El_Rayan",
-  "read_at": "2026-12-19",
+  "read_at": "2026-12-20",
   "quote": "where the water level reaches up to 20 meters"
  },
- "drainage": {
+ "area_km2": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "an area of 1,759 km2 (679 sq mi)"
+ },
+ "water_km2": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "113 km2 (44 sq mi) of which are the dominating water body"
+ },
+ "fayoum_km": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "about 65 km (40 mi) southwest of Faiyum city"
+ },
+ "nile_km": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "80 km (50 mi) west of the Nile River"
+ },
+ "depth": {
   "url": "https://en.wikipedia.org/wiki/Lake_El_Rayan",
-  "read_at": "2026-12-19",
-  "quote": "designed to serve as a reservoir for agricultural drainage water in Fayoum"
+  "read_at": "2026-12-20",
+  "quote": "a maximum depth of 22 meters"
+ },
+ "salinity": {
+  "url": "https://en.wikipedia.org/wiki/Lake_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "a salinity of approximately 5.1 grams per liter"
+ },
+ "centers": {
+  "url": "https://en.wikipedia.org/wiki/Lake_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "There are five fish collection centers in the Rayan wetlands"
+ },
+ "season_days": {
+  "url": "https://en.wikipedia.org/wiki/Lake_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "the fishing season in the Rayan wetlands reaches approximately 200 days"
+ },
+ "prod_high": {
+  "url": "https://en.wikipedia.org/wiki/Lake_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "seasonal production is estimated at about (1100 - 1200) tons of fish"
+ },
+ "springs": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "three sulphur springs at the southern side of the lower lake"
+ },
+ "plants": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "13 species of perennial plants"
+ },
+ "reptiles": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "11 species of reptile"
+ },
+ "mammals": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "9 species of mammal"
+ },
+ "birds_res": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "13 species of resident bird"
+ },
+ "birds_mig": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "26 species of migrant and vagrant bird"
+ },
+ "ramsar_year": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "Designated 4 June 2012"
+ },
+ "ramsar_ref": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "Reference no. 2041"
+ },
+ "hitan_year": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_Al-Hitan",
+  "read_at": "2026-12-20",
+  "quote": "Inscription 2005 (29th Session)"
+ },
+ "tutcetus_year": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "Tutcetus rayanensis, named after this area in 2023"
+ },
+ "read_year": {
+  "url": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+  "read_at": "2026-12-20",
+  "quote": "read 2026-12-20"
  }
 }

@@ -11,7 +11,34 @@
    "cards/04_{shape}.png",
    "cards/05_{shape}.png",
    "cards/06_{shape}.png",
-   "cards/07_{shape}.png"
+   "cards/07_{shape}.png",
+   "cards/08_{shape}.png",
+   "cards/09_{shape}.png",
+   "cards/10_{shape}.png",
+   "cards/11_{shape}.png",
+   "cards/12_{shape}.png",
+   "cards/13_{shape}.png",
+   "cards/14_{shape}.png",
+   "cards/15_{shape}.png",
+   "cards/16_{shape}.png",
+   "cards/17_{shape}.png",
+   "cards/18_{shape}.png",
+   "cards/19_{shape}.png",
+   "cards/20_{shape}.png",
+   "cards/21_{shape}.png",
+   "cards/22_{shape}.png",
+   "cards/23_{shape}.png",
+   "cards/24_{shape}.png",
+   "cards/25_{shape}.png",
+   "cards/26_{shape}.png",
+   "cards/27_{shape}.png",
+   "cards/28_{shape}.png",
+   "cards/29_{shape}.png",
+   "cards/30_{shape}.png",
+   "cards/31_{shape}.png",
+   "cards/32_{shape}.png",
+   "cards/33_{shape}.png",
+   "cards/34_{shape}.png"
   ],
   "voice": [
    "audio/00.m4a",
@@ -21,9 +48,63 @@
    "audio/04.m4a",
    "audio/05.m4a",
    "audio/06.m4a",
-   "audio/07.m4a"
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a"
   ],
   "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -35,51 +116,213 @@
   ],
   "card_text": [
    {
-    "headline": "منين؟",
+    "headline": "المية جاية منين؟",
     "bullets": [
-     "وادي الريان"
+     "شلالات الريان"
     ]
    },
    {
-    "headline": "صرف زراعي",
+    "headline": "200 مليون متر مكعب",
+    "bullets": [
+     "في السنة"
+    ]
+   },
+   {
+    "headline": "1968",
+    "bullets": [
+     "قارون اتعلا"
+    ]
+   },
+   {
+    "headline": "يناير 1973",
+    "bullets": [
+     "أول تحويل"
+    ]
+   },
+   {
+    "headline": "5.9 كيلومتر",
+    "bullets": [
+     "قناة مكشوفة"
+    ]
+   },
+   {
+    "headline": "5 كيلومتر × 3 متر",
+    "bullets": [
+     "قناة مغطاة"
+    ]
+   },
+   {
+    "headline": "50.90 كم²",
+    "bullets": [
+     "6200 هكتار للسفلى"
+    ]
+   },
+   {
+    "headline": "20 متر",
+    "bullets": [
+     "أكبر شلالات مصر"
+    ]
+   },
+   {
+    "headline": "52.9 كم²",
+    "bullets": [
+     "1759 كم² الوادي"
+    ]
+   },
+   {
+    "headline": "113 كم² مياه",
+    "bullets": [
+     "الباقي صحرا"
+    ]
+   },
+   {
+    "headline": "65 كيلومتر",
+    "bullets": [
+     "80 كيلومتر للنيل"
+    ]
+   },
+   {
+    "headline": "22 متر",
+    "bullets": [
+     "5.1 جرام في اللتر"
+    ]
+   },
+   {
+    "headline": "5.1 جرام في اللتر",
+    "bullets": [
+     "مش عذبة ومش مالحة"
+    ]
+   },
+   {
+    "headline": "5 مراكز تجميع",
+    "bullets": [
+     "سمك نيلي"
+    ]
+   },
+   {
+    "headline": "200 يوم",
+    "bullets": [
+     "موسم الصيد"
+    ]
+   },
+   {
+    "headline": "1200 طن",
+    "bullets": [
+     "ومصنع تلج شمسي"
+    ]
+   },
+   {
+    "headline": "2012",
+    "bullets": [
+     "رامسار 2041"
+    ]
+   },
+   {
+    "headline": "3 عيون كبريتية",
+    "bullets": [
+     "جنوب السفلى"
+    ]
+   },
+   {
+    "headline": "13 نوع نبات",
+    "bullets": [
+     "حوالين العيون"
+    ]
+   },
+   {
+    "headline": "11 زاحف",
+    "bullets": [
+     "9 ثدييات"
+    ]
+   },
+   {
+    "headline": "13 طير مقيم",
+    "bullets": [
+     "26 مهاجر"
+    ]
+   },
+   {
+    "headline": "2005",
+    "bullets": [
+     "وادي الحيتان"
+    ]
+   },
+   {
+    "headline": "2023",
+    "bullets": [
+     "توتسيتوس رايانينسيس"
+    ]
+   },
+   {
+    "headline": "20 متر فرق",
     "bullets": [
      "مش نهر"
     ]
    },
    {
-    "headline": "منسوب قارون",
+    "headline": "1968 لـ1973",
     "bullets": [
-     "اتعلا فحفروا قناة"
+     "المشروع"
     ]
    },
    {
-    "headline": "كمياه كبيرة",
+    "headline": "22 متر",
+    "bullets": [
+     "50.90 كم²"
+    ]
+   },
+   {
+    "headline": "62 كم²",
+    "bullets": [
+     "صفحة تانية عن العليا"
+    ]
+   },
+   {
+    "headline": "5.9 و5 كيلومتر",
+    "bullets": [
+     "وعرض 3 متر"
+    ]
+   },
+   {
+    "headline": "200 مليون",
     "bullets": [
      "كل سنة"
     ]
    },
    {
-    "headline": "بحيرتين",
+    "headline": "5.1 جرام",
     "bullets": [
-     "العليا أعمق"
+     "سمك شبه نهري"
     ]
    },
    {
-    "headline": "السفلى",
+    "headline": "65 و80 كيلومتر",
     "bullets": [
-     "أكبر مساحة"
+     "الفيوم والنيل"
     ]
    },
    {
-    "headline": "الشلالات",
+    "headline": "1759 كم²",
     "bullets": [
-     "فرق منسوب"
+     "52.9 كم² بحيرة"
     ]
    },
    {
-    "headline": "مش طبيعة",
+    "headline": "3 عيون",
     "bullets": [
-     "شبكة صرف زراعي"
+     "13 نبات و11 زاحف"
+    ]
+   },
+   {
+    "headline": "1968",
+    "bullets": [
+     "لحد 1973"
+    ]
+   },
+   {
+    "headline": "2026",
+    "bullets": [
+     "سنة القراءة"
     ]
    }
   ],

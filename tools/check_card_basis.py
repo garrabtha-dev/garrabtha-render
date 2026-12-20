@@ -7,8 +7,10 @@ second is uranium oxide, not the element. The narration was right because «في
 tied the number back to the monazite; the cards dropped the two words that made
 the claim true, and a card is what most viewers read.
 
-The rule this enforces: every "في المية" on a card must be followed by "من" and
-its base, in the same card. A card that cannot say what its share is of does not
+The rule this enforces: every "في المية" on a card must be followed by its base,
+in the same card, introduced by "من" (a share of), "في" (a difference in), or
+"لل" (per unit: للجرام، للكيلو). A difference percent ("أغلى 158% للجرام") names
+its base with "لل", not "من"; demanding "من" there would force worse Arabic. A card that cannot say what its share is of does not
 ship. The compound rule (oxide vs element) is written in
 docs/card-writing-rules.md, because it needs the source to judge.
 """
@@ -17,6 +19,10 @@ import json
 import os
 import re
 import sys
+
+
+# من X = a share of X; في X = a difference in X; للX = per X (للجرام، للسعر)
+BASE_RE = re.compile(r"^(?:\u0645\u0646|\u0641\u064a|\u0644\u0644)\s*\S")
 
 
 def card_strings(spec):
@@ -42,8 +48,8 @@ def main():
         text = card_strings(spec)
         for m in re.finditer(r"(في\s+المية|%)", text):
             checked += 1
-            tail = text[m.end():].lstrip()
-            if not tail.startswith("من"):
+            tail = text[m.end():].lstrip(" \u060c:\u061b-\u2013\u060d\t")
+            if not BASE_RE.match(tail):
                 bad.append((cid, text.strip()))
                 break
     if bad:

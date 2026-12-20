@@ -127,12 +127,12 @@
  "rate350": {
   "url": "https://egyptera.org/ar/Images/TN2026.pdf",
   "read_at": "2026-12-20T13:12:00+02:00",
-  "quote": "(230-83)/100 = 1.47"
+  "quote": "(403-230)/100 = 1.73"
  },
  "rate650": {
   "url": "https://egyptera.org/ar/Images/TN2026.pdf",
   "read_at": "2026-12-20T13:12:00+02:00",
-  "quote": "(597-403)/100 = 1.94"
+  "quote": "(811-597)/100 = 2.14"
  },
  "bill_before_a": {
   "url": "https://egyptera.org/ar/Images/TN2026.pdf",

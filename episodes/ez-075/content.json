@@ -1,0 +1,463 @@
+{
+ "template": "card_hold",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/16_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/45_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "12 جيجا",
+    "bullets": [
+     "4 حقيقية",
+     "8 موسّعة"
+    ]
+   },
+   {
+    "headline": "128 جيجا",
+    "bullets": [
+     "اللي بتتأثر بالرام الموسّعة"
+    ]
+   },
+   {
+    "headline": "4 جيجا حقيقية",
+    "bullets": [
+     "رام التاني"
+    ]
+   },
+   {
+    "headline": "1,191 جنيه فرق",
+    "bullets": [
+     "6,469 مقابل 7,660"
+    ]
+   },
+   null,
+   {
+    "headline": "خصم 20% من 9,580",
+    "bullets": [
+     "خصم 8% من 7,000"
+    ]
+   },
+   {
+    "headline": "خصم 20% من سعر قديم",
+    "bullets": [
+     "مش مقياس للسعر الحالي"
+    ]
+   },
+   {
+    "headline": "6,469 جنيه",
+    "bullets": [
+     "الأول"
+    ]
+   },
+   {
+    "headline": "10.1 بوصة",
+    "bullets": [
+     "128 جيجا تخزين"
+    ]
+   },
+   {
+    "headline": "أندرويد 15",
+    "bullets": [
+     "5,500 مللي أمبير"
+    ]
+   },
+   {
+    "headline": "بلوتوث 5.0",
+    "bullets": [
+     "واي فاي دوال باند"
+    ]
+   },
+   {
+    "headline": "6,469 من 7,000",
+    "bullets": [
+     "خصم 8% من 7,000"
+    ]
+   },
+   {
+    "headline": "0 تقييم",
+    "bullets": [
+     "متوفر"
+    ]
+   },
+   {
+    "headline": "12 في العنوان",
+    "bullets": [
+     "4 + 8 في الوصف"
+    ]
+   },
+   {
+    "headline": "12 مقابل 4",
+    "bullets": [
+     "أهم نقطة في الفيديو"
+    ]
+   },
+   {
+    "headline": "7,660 جنيه",
+    "bullets": [
+     "التاني"
+    ]
+   },
+   null,
+   {
+    "headline": "4 جيجا رام",
+    "bullets": [
+     "128 جيجا تخزين"
+    ]
+   },
+   {
+    "headline": "ثمانية أنوية",
+    "bullets": [
+     "معالج متوسط"
+    ]
+   },
+   {
+    "headline": "أندرويد 14",
+    "bullets": [
+     "يتحدّث لـ15"
+    ]
+   },
+   {
+    "headline": "5,100 مللي أمبير",
+    "bullets": [
+     "320 جرام"
+    ]
+   },
+   {
+    "headline": "8 ميجا خلفية",
+    "bullets": [
+     "2 ميجا أمامية"
+    ]
+   },
+   {
+    "headline": "الجيل 4",
+    "bullets": [
+     "شريحة واحدة"
+    ]
+   },
+   {
+    "headline": "3.9 من 5",
+    "bullets": [
+     "17 تقييم"
+    ]
+   },
+   {
+    "headline": "7,660 من 9,580",
+    "bullets": [
+     "خصم 20% من 9,580"
+    ]
+   },
+   {
+    "headline": "1,191 جنيه أغلى",
+    "bullets": [
+     "و1.4 بوصة أصغر"
+    ]
+   },
+   {
+    "headline": "60 هرتز",
+    "bullets": [
+     "1340 بكسل عرض"
+    ]
+   },
+   {
+    "headline": "400 مللي أكبر",
+    "bullets": [
+     "بطارية الأول"
+    ]
+   },
+   {
+    "headline": "1,191 مش بيشتري أحسن",
+    "bullets": [
+     "بيشتري مقايضة"
+    ]
+   },
+   {
+    "headline": "12 جيجا في العنوان",
+    "bullets": [
+     "الحكاية"
+    ]
+   },
+   {
+    "headline": "4 جيجا حقيقية",
+    "bullets": [
+     "بتشيل التطبيقات"
+    ]
+   },
+   {
+    "headline": "8 جيجا موسّعة",
+    "bullets": [
+     "من التخزين"
+    ]
+   },
+   {
+    "headline": "8 جيجا من التخزين",
+    "bullets": [
+     "أبطأ من الحقيقية"
+    ]
+   },
+   {
+    "headline": "12 و4",
+    "bullets": [
+     "رقمين لتعريفين"
+    ]
+   },
+   {
+    "headline": "4 في الوصف",
+    "bullets": [
+     "اسأل عن الرام الحقيقية"
+    ]
+   },
+   {
+    "headline": "10.1 بوصة",
+    "bullets": [
+     "فرق في القراية"
+    ]
+   },
+   {
+    "headline": "8.7 بوصة",
+    "bullets": [
+     "320 جرام"
+    ]
+   },
+   {
+    "headline": "8.7 للسفر",
+    "bullets": [
+     "أنسب في المواصلات"
+    ]
+   },
+   {
+    "headline": "10.1 للبيت",
+    "bullets": [
+     "أفلام ومحاضرات"
+    ]
+   },
+   {
+    "headline": "15 مقابل 14",
+    "bullets": [
+     "الأول أحدث"
+    ]
+   },
+   {
+    "headline": "أندرويد 14",
+    "bullets": [
+     "اسأل عن مدة الدعم"
+    ]
+   },
+   {
+    "headline": "17 تقييم",
+    "bullets": [
+     "3.9 من 5"
+    ]
+   },
+   {
+    "headline": "3.9 متوسط",
+    "bullets": [
+     "اقرا التقييمات"
+    ]
+   },
+   {
+    "headline": "خصم 20% من سعر قديم",
+    "bullets": [
+     "وخصم 8% من سعر قديم"
+    ]
+   },
+   {
+    "headline": "20% من سعر قديم",
+    "bullets": [
+     "مش مقياس للسعر الحالي"
+    ]
+   },
+   null,
+   {
+    "headline": "4 + 8",
+    "bullets": [
+     "والشاشة الأكبر معاه"
+    ]
+   },
+   {
+    "headline": "7,660 الأغلى",
+    "bullets": [
+     "بس مواصفاته مكتوبة"
+    ]
+   },
+   {
+    "headline": "12 و1,191",
+    "bullets": [
+     "بنفك الأرقام"
+    ]
+   },
+   {
+    "headline": "4 مقابل موسّعة",
+    "bullets": [
+     "اقرا الوصف"
+    ]
+   },
+   {
+    "headline": "6,469 و7,660",
+    "bullets": [
+     "لحظة قراءة"
+    ]
+   }
+  ],
+  "badge": "مقارنة كاملة",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "الأسعار لحظة قراءة، وبتتغير"
+ }
+}

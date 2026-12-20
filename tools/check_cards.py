@@ -185,7 +185,14 @@ def parse_numbers(text):
         if "." in run:
             i = run.index(".")
             whole = parse_int(run[:i])
-            frac = parse_int(run[i + 1:])
+            tail = run[i + 1:]
+            # a decimal said digit by digit ("أربعة تمانية" for .48) is one
+            # fraction, not two numbers: 504.48 was read as 504 and 40 before
+            # (ez-149, 2026-12-20).
+            if tail and all(w in DIGIT_WORD for w in tail):
+                frac = int("".join(DIGIT_WORD[w] for w in tail))
+            else:
+                frac = parse_int(tail)
             if whole is not None or frac is not None:
                 val = round(float("%d.%d" % (int(whole or 0), int(frac or 0))), 4)
         else:
@@ -198,6 +205,15 @@ def parse_numbers(text):
         del run[:]
 
     for w in words(text):
+        # Arabic glues a preposition or the article onto the number it governs:
+        # «لـ6», «الـ207», «بالـ1.15». The spoken number is the same number, so
+        # strip the prefix instead of dropping the number (ez-149, 2026-12-20).
+        if w not in NUMBER_WORDS and not re.fullmatch(r"\d+", w):
+            for pref in ("بال", "كال", "فال", "ال", "ل", "ب", "و"):
+                rest = w[len(pref):]
+                if rest and (rest in NUMBER_WORDS or re.fullmatch(r"\d+", rest)):
+                    w = rest
+                    break
         if w == "فاصلة":
             # A second decimal separator means a second number: "بين صفر فاصلة
             # اتنين وصفر فاصلة أربعة" was read as 0.6 (aw-091, 2026-12-17).

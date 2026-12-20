@@ -233,5 +233,15 @@
   "url": "https://egyptera.org/ar/Images/TN2026.pdf",
   "read_at": "2026-12-20T13:12:00+02:00",
   "quote": "30 days"
+ },
+ "n300": {
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
+  "read_at": "2026-12-20T13:12:00+02:00",
+  "quote": "300 kWh band"
+ },
+ "n500": {
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
+  "read_at": "2026-12-20T13:12:00+02:00",
+  "quote": "500 kWh band"
  }
 }

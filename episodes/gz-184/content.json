@@ -1,0 +1,441 @@
+{
+ "template": "card_hold",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png",
+   "cards/06_{shape}.png",
+   "cards/07_{shape}.png",
+   "cards/08_{shape}.png",
+   "cards/09_{shape}.png",
+   "cards/10_{shape}.png",
+   "cards/11_{shape}.png",
+   "cards/12_{shape}.png",
+   "cards/13_{shape}.png",
+   "cards/14_{shape}.png",
+   "cards/15_{shape}.png",
+   "cards/16_{shape}.png",
+   "cards/17_{shape}.png",
+   "cards/18_{shape}.png",
+   "cards/19_{shape}.png",
+   "cards/20_{shape}.png",
+   "cards/21_{shape}.png",
+   "cards/22_{shape}.png",
+   "cards/23_{shape}.png",
+   "cards/24_{shape}.png",
+   "cards/25_{shape}.png",
+   "cards/26_{shape}.png",
+   "cards/27_{shape}.png",
+   "cards/28_{shape}.png",
+   "cards/29_{shape}.png",
+   "cards/30_{shape}.png",
+   "cards/31_{shape}.png",
+   "cards/32_{shape}.png",
+   "cards/33_{shape}.png",
+   "cards/34_{shape}.png",
+   "cards/35_{shape}.png",
+   "cards/36_{shape}.png",
+   "cards/37_{shape}.png",
+   "cards/38_{shape}.png",
+   "cards/39_{shape}.png",
+   "cards/40_{shape}.png",
+   "cards/41_{shape}.png",
+   "cards/42_{shape}.png",
+   "cards/43_{shape}.png",
+   "cards/44_{shape}.png",
+   "cards/45_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "50 مل أغلى من 120 مل",
+    "bullets": [
+     "50 مل: 43 جنيه",
+     "120 مل: 40 جنيه"
+    ]
+   },
+   {
+    "headline": "الكبير أرخص 3 جنيه",
+    "bullets": [
+     "نفس البراند",
+     "فرق 3 جنيه"
+    ]
+   },
+   {
+    "headline": "0.86 مقابل 0.33",
+    "bullets": [
+     "الصغير: 0.86 جنيه/مل",
+     "الكبير: 0.33 جنيه/مل"
+    ]
+   },
+   {
+    "headline": "أغلى 158%",
+    "bullets": [
+     "فرق 158% في الجرام"
+    ]
+   },
+   {
+    "headline": "عرض على حجم واحد",
+    "bullets": [
+     "العرض مش على الاتنين"
+    ]
+   },
+   {
+    "headline": "كان 200 جنيه",
+    "bullets": [
+     "من 200 لـ43",
+     "خصم 79%"
+    ]
+   },
+   {
+    "headline": "الكبير: خصم 33%",
+    "bullets": [
+     "من 60 لـ40"
+    ]
+   },
+   {
+    "headline": "الخصم مش دليل",
+    "bullets": [
+     "خصم  ومع ذلك أغلى"
+    ]
+   },
+   {
+    "headline": "عرض بيخلص",
+    "bullets": [
+     "فاضل 23 ساعة"
+    ]
+   },
+   {
+    "headline": "السعر مش دايم",
+    "bullets": [
+     "فلاش سيل"
+    ]
+   },
+   {
+    "headline": "6 و10 في المخزون",
+    "bullets": [
+     "الصغير: 6",
+     "الكبير: 10"
+    ]
+   },
+   {
+    "headline": "4.4 من 5",
+    "bullets": [
+     "332 تقييم للكبير"
+    ]
+   },
+   {
+    "headline": "أكتر من الضعف",
+    "bullets": [
+     "50 مقابل 120 مل"
+    ]
+   },
+   {
+    "headline": "مؤشر مش ميزانية",
+    "bullets": [
+     "الفرق صغير",
+     "بس المؤشر واضح"
+    ]
+   },
+   {
+    "headline": "السعر مش الحجم",
+    "bullets": [
+     "الحجم مش السعر"
+    ]
+   },
+   {
+    "headline": "اسأل عن الجرام",
+    "bullets": [
+     "الجرام مش العلبة"
+    ]
+   },
+   {
+    "headline": "السعر ÷ الحجم",
+    "bullets": [
+     "43÷50",
+     "40÷120"
+    ]
+   },
+   {
+    "headline": "السعر القديم مش قيمة",
+    "bullets": [
+     "200 مش قيمة"
+    ]
+   },
+   {
+    "headline": "رقم على الشاشة",
+    "bullets": [
+     "سعر قديم"
+    ]
+   },
+   {
+    "headline": "شهرين مقابل شهر",
+    "bullets": [
+     "120 مل ≈ شهرين"
+    ]
+   },
+   {
+    "headline": "46 جنيه في شهرين",
+    "bullets": [
+     "40 لشهرين",
+     "43 لشهر"
+    ]
+   },
+   {
+    "headline": "نفس الحسبة كل حاجة",
+    "bullets": [
+     "شامبو ومنظف ومناديل"
+    ]
+   },
+   {
+    "headline": "مستوى العين مش أرخص",
+    "bullets": [
+     "الرف مش مقياس"
+    ]
+   },
+   {
+    "headline": "10 ثواني",
+    "bullets": [
+     "آلة حاسبة قبل الدفع"
+    ]
+   },
+   {
+    "headline": "السعر بيتحرك",
+    "bullets": [
+     "فلاش سيل بيخلص"
+    ]
+   },
+   {
+    "headline": "بكرة الحسبة تنقلب",
+    "bullets": [
+     "الكبير ممكن يرجع 60"
+    ]
+   },
+   {
+    "headline": "لحظة قراءة",
+    "bullets": [
+     "الرقم بتوقيت"
+    ]
+   },
+   {
+    "headline": "السعر مع الحجم",
+    "bullets": [
+     "مش السعر لوحده"
+    ]
+   },
+   {
+    "headline": "مين الكسبان؟",
+    "bullets": [
+     "158% فرق"
+    ]
+   },
+   {
+    "headline": "الكبير كسبان",
+    "bullets": [
+     "بشرط الاستخدام"
+    ]
+   },
+   {
+    "headline": "جرب مرة واحدة",
+    "bullets": [
+     "بعدها احسب"
+    ]
+   },
+   {
+    "headline": "مش كل عرض عرض",
+    "bullets": [
+     "الصغير أغلى"
+    ]
+   },
+   {
+    "headline": "احسبها بنفسك",
+    "bullets": [
+     "افتح الصفحتين"
+    ]
+   },
+   {
+    "headline": "ابعت العرض الغريب",
+    "bullets": [
+     "في التعليقات"
+    ]
+   },
+   {
+    "headline": "الكبير أغلى في الأول",
+    "bullets": [
+     "بس أرخص للجرام"
+    ]
+   },
+   {
+    "headline": "سبب عملي مش سعري",
+    "bullets": [
+     "السفر مش سعر"
+    ]
+   },
+   {
+    "headline": "بتدفع في إيه؟",
+    "bullets": [
+     "المعجون ولا العلبة"
+    ]
+   },
+   {
+    "headline": "نفس الاستخدام",
+    "bullets": [
+     "الفرق في العلبة"
+    ]
+   },
+   {
+    "headline": "اكتب الناتج",
+    "bullets": [
+     "السعر ÷ الحجم"
+    ]
+   },
+   {
+    "headline": "هتتعود عليها",
+    "bullets": [
+     "بعد كام مرة"
+    ]
+   },
+   {
+    "headline": "مش تجربة عملية",
+    "bullets": [
+     "إحنا مش بنجرب"
+    ]
+   },
+   {
+    "headline": "الرابطين في الوصف",
+    "bullets": [
+     "صفحتين جوميا"
+    ]
+   },
+   {
+    "headline": "السوق بيتحرك",
+    "bullets": [
+     "السعر بيتغير"
+    ]
+   },
+   {
+    "headline": "158% فرق",
+    "bullets": [
+     "50 مل بـ43",
+     "120 مل بـ40"
+    ]
+   },
+   {
+    "headline": "ابدأ بالمعجون والشامبو",
+    "bullets": [
+     "نفس الغلطة"
+    ]
+   },
+   {
+    "headline": "سيبك من كان بكذا",
+    "bullets": [
+     "السعر النهاردة"
+    ]
+   }
+  ],
+  "badge": "جنيه زيادة",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "الأسعار لحظة قراءة 20 ديسمبر 2026 الساعة 09:42 القاهرة، وبتتغير"
+ }
+}

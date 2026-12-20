@@ -67,6 +67,9 @@ def evaluate(expr, facts):
             return OPS[type(node.op)](ev(node.left), ev(node.right))
         if isinstance(node, ast.UnaryOp) and type(node.op) in OPS:
             return OPS[type(node.op)](ev(node.operand))
+        if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) \
+                and node.func.id in ("round", "abs") and len(node.args) == 1 and not node.keywords:
+            return float(round(ev(node.args[0]))) if node.func.id == "round" else abs(ev(node.args[0]))
         raise ValueError("only + - * / over fact names are allowed")
     return ev(ast.parse(expr, mode="eval"))
 
@@ -74,8 +77,8 @@ def evaluate(expr, facts):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--episode", required=True)
-    ap.add_argument("--tolerance", type=float, default=0.5,
-                    help="absolute tolerance when comparing a rounded value")
+    ap.add_argument("--tolerance", type=float, default=0.01,
+                    help="absolute tolerance; it has to be smaller than the smallest gap that matters")
     a = ap.parse_args()
 
     pkg = ROOT / "episodes" / a.episode

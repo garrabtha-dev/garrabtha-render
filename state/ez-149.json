@@ -1,0 +1,10 @@
+{
+ "episode": "ez-149",
+ "_note": "Ids this episode already owns. The two below are the private re-cuts rendered on 2026-12-20 (long n4ExNM5W8-s, short hJbiDxwYN1E, both read back from Studio as private). They are recorded here so tools/check_distinct.py stops comparing this episode with its own earlier uploads; the publish slot stages ids from the 'ids' key, which this file deliberately does not carry.",
+ "read_back": {
+  "videos": {
+   "16x9_private_20261220": "n4ExNM5W8-s",
+   "short_private_20261220": "hJbiDxwYN1E"
+  }
+ }
+}

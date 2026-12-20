@@ -164,6 +164,34 @@
    "seen_at": "2026-12-20T00:14:00+02:00",
    "where": "badge under the title in ytd-watch-metadata",
    "label_text": "بالذكاء الاصطناعي"
+  },
+  "iu9Pw19v-i0": {
+   "episode": "ez-149",
+   "shape": "16x9",
+   "seen_at": "2026-12-20T15:35:18+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "badge inside ytd-watch-metadata under the title on the watch page (read as page text in the cloud browser)"
+  },
+  "L38n1nlra1Y": {
+   "episode": "ez-149",
+   "shape": "short",
+   "seen_at": "2026-12-20T15:35:18+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "badge inside ytd-watch-metadata under the title on the watch page (read as page text in the cloud browser)"
+  },
+  "ryOI46jS0x4": {
+   "episode": "gz-184",
+   "shape": "16x9",
+   "seen_at": "2026-12-20T15:35:18+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "badge inside ytd-watch-metadata under the title on the watch page (read as page text in the cloud browser)"
+  },
+  "aMLSFNxvD28": {
+   "episode": "gz-184",
+   "shape": "short",
+   "seen_at": "2026-12-20T15:35:18+02:00",
+   "label_text": "بالذكاء الاصطناعي",
+   "where": "badge inside ytd-watch-metadata under the title on the watch page (read as page text in the cloud browser)"
   }
  }
 }

@@ -48,6 +48,12 @@
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
    "cards/product_{shape}.png"
   ],
   "voice": [
@@ -95,9 +101,21 @@
    "audio/41.m4a",
    "audio/42.m4a",
    "audio/43.m4a",
-   "audio/44.m4a"
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a"
   ],
   "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -389,6 +407,42 @@
     "headline": "ابعت رقمك",
     "bullets": [
      "في التعليقات"
+    ]
+   },
+   {
+    "headline": "2300 وات",
+    "bullets": [
+     "بتفصل بالترموستات"
+    ]
+   },
+   {
+    "headline": "207 ك.و.س",
+    "bullets": [
+     "ممكن يتضاعفوا"
+    ]
+   },
+   {
+    "headline": "2 حصان",
+    "bullets": [
+     "أكتر من 2300 وات"
+    ]
+   },
+   {
+    "headline": "الباب بيفرق",
+    "bullets": [
+     "نفس الوات"
+    ]
+   },
+   {
+    "headline": "3 أو 6 ساعات",
+    "bullets": [
+     "الفرق كبير"
+    ]
+   },
+   {
+    "headline": "332 جنيه",
+    "bullets": [
+     "تقدير لبيت زي ده"
     ]
    }
   ],

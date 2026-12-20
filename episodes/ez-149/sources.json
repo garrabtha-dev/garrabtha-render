@@ -188,5 +188,50 @@
   "url": "https://egyptera.org/ar/Images/TN2026.pdf",
   "read_at": "2026-12-20T13:12:00+02:00",
   "quote": "150 + 207 = 357 kWh"
+ },
+ "n3": {
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
+  "read_at": "2026-12-20T13:12:00+02:00",
+  "quote": "3 hours a day (scenario)"
+ },
+ "n6": {
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
+  "read_at": "2026-12-20T13:12:00+02:00",
+  "quote": "6 hours = double the draw"
+ },
+ "n7": {
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
+  "read_at": "2026-12-20T13:12:00+02:00",
+  "quote": "7 kWh in the top band"
+ },
+ "n50": {
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
+  "read_at": "2026-12-20T13:12:00+02:00",
+  "quote": "50 kWh band"
+ },
+ "n100": {
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
+  "read_at": "2026-12-20T13:12:00+02:00",
+  "quote": "100 kWh band"
+ },
+ "n200": {
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
+  "read_at": "2026-12-20T13:12:00+02:00",
+  "quote": "200 kWh band"
+ },
+ "n400": {
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
+  "read_at": "2026-12-20T13:12:00+02:00",
+  "quote": "400 kWh band"
+ },
+ "n414": {
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
+  "read_at": "2026-12-20T13:12:00+02:00",
+  "quote": "414 kWh = 2 x 207"
+ },
+ "n30": {
+  "url": "https://egyptera.org/ar/Images/TN2026.pdf",
+  "read_at": "2026-12-20T13:12:00+02:00",
+  "quote": "30 days"
  }
 }

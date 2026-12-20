@@ -1554,6 +1554,18 @@
    "shape": "short",
    "allowed": "private",
    "note": "declared by the upload step at private"
+  },
+  "7KXfMXo-PD4": {
+   "episode": "ez-149",
+   "shape": "16x9",
+   "allowed": "private",
+   "note": "declared by the upload step at private"
+  },
+  "DELwJ7YquDk": {
+   "episode": "ez-149",
+   "shape": "short",
+   "allowed": "private",
+   "note": "declared by the upload step at private"
   }
  }
 }

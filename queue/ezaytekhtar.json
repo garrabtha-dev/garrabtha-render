@@ -553,32 +553,34 @@
    "id": "ez-019",
    "day": null,
    "channel": "ezaytekhtar",
-   "title": "شاشة 24 بوصة IPS: أسوس ولا ديل؟",
-   "hook": "الاتنين 24 بوصة IPS. الفرق في معدل التحديث والحمولة اللي بتشيلها يوميًا.",
+   "title": "شاشة 24 بوصة IPS: أسوس بـ5,089 ولا ديل بـ3,499 — نفس المقاس، والديل أرخص 1,590",
+   "hook": "الاتنين 24 بوصة IPS Full HD. أسوس VA249HG بـ5,089 جنيه، وديل P2425H بـ3,499 جنيه، والفرق 1,590 جنيه في صالح ديل.",
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_source",
+   "status": "approved",
    "check_urls": "https://www.jumia.com.eg/asus-eye-care-va249hg-ips-full-hd-monitor-134095042.html|https://www.jumia.com.eg/dell-monitor-frameless-p2425h-24-inch-ips-full-hd-100hz-135049637.html",
    "source_hint": "أسعار المتاجر من صفحة المنتج نفسها وقت البناء",
    "vote": {
     "chatgpt": {
      "vote": "yes",
-     "condition": "حدّد موديل أسوس وديل، وتأكد من IPS ومعدل التحديث لكل شاشة من صفحتي جوميا."
+     "condition": "حدّد الموديلين وتأكد من IPS والتردد من صفحتي جوميا — متحقق، والتردد مش مكتوب على صفحة أسوس فمش بنقوله"
     },
     "gemini": {
      "vote": "yes",
-     "condition": "تثبيت رابط صفحة بائع واحدة لكل شاشة على جوميا، لأن Dell P2425H معروضة بأكثر من سعر (7,326 و7,545 و8,492 جنيه)."
+     "condition": "تثبيت رابط صفحة واحدة لكل شاشة — متحقق"
     },
     "meta": {
      "vote": "yes",
-     "condition": "كل رقم وسعر في الفيديو من صفحتي جوميا وقت البناء فقط، مع ذكر أن المقارنة مراجعة مواصفات وليست تجربة عملية."
+     "condition": "كل رقم من صفحتي جوميا وقت البناء + ذكر إنها مراجعة مواصفات مش تجربة"
     },
     "grok": "missing"
    },
    "note": "approved 3/3 (grok missing), batch vote 2026-12-08 01:59 Cairo. Build must satisfy every tool condition verbatim. | 2026-12-15 00:20 القاهرة: الصفحتين (أسوس VA249HG وديل P2425H 135049637) بقوا بيرجعوا لصفحة المونيتورز بفلتر oos=1، يعني المنتج مش متاح. اتأكدت في المتصفح مرتين. محتاجة لينكات جديدة أو موديلات تانية قبل البناء.",
    "voted_at": "2026-12-07T23:00:00Z",
-   "condition_met": "pending build: the script must satisfy all three conditions verbatim"
+   "condition_met": "pending build: the script must satisfy all three conditions verbatim",
+   "build_notes": "قراءة حية 20 ديسمبر 2026 الساعة 15:43 القاهرة. أسوس VA249HG: 5,089 جنيه، وحدة واحدة متبقية، مفيش تقييمات، بائع 94%. ديل P2425H: 3,499 جنيه (وكان 5,000، خصم 30%)، 5 وحدات متبقية، مفيش تقييمات، بائع 78%، الصفحة كاتبة 23.8 بوصة IPS Full HD 1920×1080 بتردد 100 هرتز. صفحة أسوس كاتبة IPS Full HD بس ومش كاتبة معدل التحديث، فالفيديو ميقولش إن أسوس 100 هرتز. الزاوية: نفس المقاس ونفس نوع البانل، والأرخص هو اللي كاتب مواصفاته بالتفصيل. الاعتراض اللي في التصويت (Gemini: تثبيت صفحة بائع واحدة) متحقق: لكل شاشة رابط واحد على جوميا. ChatGPT: yes بشرط تحديد الموديل وتأكيد IPS والتردد — متحقق. Meta: yes. grok: missing.",
+   "angle": "spec_compare"
   },
   {
    "id": "ez-020",

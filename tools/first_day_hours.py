@@ -1,22 +1,33 @@
 #!/usr/bin/env python3
-"""Record the hours watched in a long video's first 24 hours.
+"""Record the hours watched on a long video's first full day.
 
 Marwan, 2026-12-20: views do not say whether the new long format holds people.
-Hours watched per long video in its first day is the number that does, so every
-long is measured once its 24h window is inside the Analytics API's data.
+Hours watched is the number that does - but only if it is named correctly.
 
-The API lags: on 2026-12-20 00:15 Cairo it answered up to 2026-12-17 only, so a
-video published today is PENDING, not zero. A video is recorded only when
-publish date + 1 day is at or before the last data day.
+What YouTube Analytics actually gives (main's review, 2026-12-20):
+  * it aggregates by PACIFIC calendar day (America/Los_Angeles), not by a
+    rolling 24-hour window from publication;
+  * a video published at 00:14 Cairo time was published in the middle of the
+    previous Pacific day, so "publish day + 1" would have measured ~34 hours and
+    called it "first 24 hours".
 
-  python3 tools/first_day_hours.py                 # record what can be recorded
+So this tool measures, and names, the first FULL Pacific calendar day after
+publication: publish_at -> Pacific date -> +1 day, 00:00 to 23:59 PT. That window
+is written into every row. There is no rolling-24h number here and none is
+claimed: the API does not expose one.
+
+An empty answer is PENDING, never zero. A video is recorded only when the whole
+window is at or before the last day the API has data for.
+
+  python3 tools/first_day_hours.py
   python3 tools/first_day_hours.py --since 2026-12-18
 """
-import argparse, datetime as dt, json, os, urllib.parse, urllib.request
+import argparse, datetime as dt, json, os, re, urllib.parse, urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
+PT = ZoneInfo("America/Los_Angeles")
 CAIRO = ZoneInfo("Africa/Cairo")
 STATE = ROOT / "state" / "first_day.json"
 CH = {
@@ -27,6 +38,7 @@ CH = {
 }
 API = "https://www.googleapis.com/youtube/v3"
 AN = "https://youtubeanalytics.googleapis.com/v2/reports"
+BASIS = "first full Pacific calendar day after publication (00:00-23:59 America/Los_Angeles)"
 
 
 def token(refresh):
@@ -40,7 +52,6 @@ def get(url, tok):
 
 
 def iso_dur(s):
-    import re
     m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", s or "")
     if not m:
         return 0
@@ -61,48 +72,56 @@ def main():
         try:
             at = token(json.load(open(path))["refresh_token"])
         except Exception as e:
-            out.append((name, "token fail", str(e)))
+            out.append((name, "-", "token fail: %s" % e))
             continue
-        try:
-            up = get(API + "/channels?part=contentDetails&mine=true", at)["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
-            items = get(API + "/playlistItems?part=snippet,contentDetails&playlistId=%s&maxResults=50" % up, at).get("items", [])
-        except Exception as e:
-            out.append((name, "list fail", str(e)))
+        up = get(API + "/channels?part=contentDetails&mine=true", at)["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        items = get(API + "/playlistItems?part=snippet,contentDetails&playlistId=%s&maxResults=50" % up, at).get("items", [])
+        ids = [it["contentDetails"]["videoId"] for it in items]
+        if not ids:
             continue
-        cand = [it for it in items if (it["snippet"].get("publishedAt") or "") >= a.since]
-        ids = [it["contentDetails"]["videoId"] for it in cand]
-        durs = {}
-        if ids:
-            v = get(API + "/videos?part=contentDetails,status&id=%s" % ",".join(ids), at).get("items", [])
-            durs = {x["id"]: iso_dur(x["contentDetails"].get("duration")) for x in v}
-        # the last day the analytics API has data for
+        # publishedAt comes from the video resource, not the playlist item
+        vids = {v["id"]: v for v in get(API + "/videos?part=snippet,contentDetails&id=%s" % ",".join(ids), at).get("items", [])}
         probe = get(AN + "?" + urllib.parse.urlencode({"ids": "channel==" + cid, "startDate": "2026-12-01",
               "endDate": now.strftime("%Y-%m-%d"), "metrics": "estimatedMinutesWatched", "dimensions": "day",
               "sort": "day"}), at)
         rows = probe.get("rows") or []
         last_day = rows[-1][0] if rows else None
-        for it in cand:
-            vid = it["contentDetails"]["videoId"]
-            pub = (it["snippet"].get("publishedAt") or "")[:10]
-            dur = durs.get(vid, 0)
-            if dur < a.min_seconds:
+        for vid in ids:
+            v = vids.get(vid)
+            if not v:
                 continue
-            window_end = (dt.date.fromisoformat(pub) + dt.timedelta(days=1)).isoformat()
-            if not last_day or window_end > last_day:
-                out.append((name, vid, "PENDING (needs data through %s, API has %s)" % (window_end, last_day)))
+            pub_raw = v["snippet"].get("publishedAt") or ""
+            dur = iso_dur(v["contentDetails"].get("duration"))
+            if not pub_raw or dur < a.min_seconds:
                 continue
-            q = urllib.parse.urlencode({"ids": "channel==" + cid, "startDate": pub, "endDate": window_end,
+            if pub_raw[:10] < a.since:
+                continue
+            pub = dt.datetime.fromisoformat(pub_raw.replace("Z", "+00:00"))
+            win_start = (pub.astimezone(PT).date() + dt.timedelta(days=1)).isoformat()
+            win_end = win_start  # one Pacific calendar day
+            if not last_day or win_end > last_day:
+                out.append((name, vid, "PENDING: window %s needs API data through %s, API has %s" % (win_start, win_end, last_day)))
+                continue
+            q = urllib.parse.urlencode({"ids": "channel==" + cid, "startDate": win_start, "endDate": win_end,
                                         "metrics": "estimatedMinutesWatched", "filters": "video==" + vid})
             rep = get(AN + "?" + q, at)
-            mins = sum((r[0] for r in (rep.get("rows") or [])), 0.0)
-            hours[vid] = {"channel": name, "published_at": pub, "seconds": dur,
-                          "first_24h_hours": round(mins / 60.0, 2), "read_at": now.isoformat(timespec="minutes"),
-                          "data_through": last_day}
-            out.append((name, vid, "%s: %.2f h first 24h (data through %s)" % (pub, mins / 60.0, last_day)))
+            rws = rep.get("rows") or []
+            if not rws:
+                # an empty answer is not zero views: keep it pending and say why
+                out.append((name, vid, "PENDING: API answered with no row for %s (not zero)" % win_start))
+                continue
+            mins = sum(r[0] for r in rws)
+            hours[vid] = {
+                "channel": name, "published_at": pub_raw, "published_pacific": pub.astimezone(PT).isoformat(timespec="minutes"),
+                "seconds": dur, "window_start": win_start, "window_end": win_end, "window_basis": BASIS,
+                "minutes_watched": round(mins, 2), "hours_watched": round(mins / 60.0, 2),
+                "read_at": now.isoformat(timespec="minutes"), "data_through": last_day,
+            }
+            out.append((name, vid, "%s: %.2f h on %s (%s)" % (pub_raw[:10], mins / 60.0, win_start, BASIS)))
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     for row in out:
         print(" | ".join(str(x) for x in row))
-    print("read at %s Cairo" % now.isoformat(timespec="minutes"))
+    print("read at %s Cairo; window basis: %s" % (now.isoformat(timespec="minutes"), BASIS))
 
 
 if __name__ == "__main__":

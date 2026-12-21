@@ -62,8 +62,7 @@ def main():
     shape = shapes()
 
     print("تقرير %s (كل رقم من القناة أو من الـAPI)" % day)
-    print("ملاحظة: الكيو كان ناقصه فيديوهات في العيّنة اللي اتفحصت (آخر 52 فيديو في الـfeed)، "
-          "واتصلّح. الأرقام هنا من القناة نفسها، مش من الكيو.")
+    print("كل رقم هنا مقروء من القناة نفسها أو من الـAPI، مش من الكيو.")
     print()
     for ch, cid in cs.CHANNELS.items():
         try:
@@ -93,9 +92,10 @@ def main():
             w7 = rec.get("watch_minutes_7d")
             wl = rec.get("watch_minutes_latest")
             if isinstance(wm, (int, float)):
-                wm_s = "مشاهدة امبارح %.0f دقيقة" % wm
+                wm_s = "ساعات مشاهدة (%s) %.0f دقيقة" % (rec.get("watch_date", "؟"), wm)
             elif isinstance(wl, (int, float)):
-                wm_s = "أحدث يوم متاح (%s) %.0f دقيقة" % (rec.get("watch_date_latest", "؟"), wl)
+                wm_s = ("ساعات مشاهدة Analytics (آخر يوم متاح %s) %.0f دقيقة"
+                        % (rec.get("watch_date_latest", "؟"), wl))
             else:
                 wm_s = "ساعات المشاهدة مش مقروءة: %s" % rec.get("watch_minutes_error", "؟")
             if isinstance(w7, (int, float)):
@@ -104,15 +104,21 @@ def main():
                 ch, rec.get("subscribers", "؟"), rec.get("views_sum", "؟"),
                 len(rec.get("today") or []), wm_s))
             for v in rec.get("today") or []:
-                print("      %s https://youtu.be/%s مشاهدات=%d" % (v["id"], v["id"], v["views"]))
+                print("      %s https://youtu.be/%s %d مشاهدة من ساعة النشر"
+                      % (v["id"], v["id"], v["views"]))
         # Raw numbers side by side, each on its own, and nothing about why they
         # differ: no attribution, no shared window. main, 2026-12-21: a ratio of
         # totals is not a conversion rate, and the "88x" was rounding, not division.
         print("الأرقام الخام لكل قناة:")
         for ch, rec in (nums.get("channels") or {}).items():
             bits = []
-            if isinstance(rec.get("videos"), int):
-                bits.append("%d فيديو" % rec["videos"])
+            # public videoCount from the API, not the uploads playlist: the playlist
+            # also holds private and unlisted videos (main, 2026-12-21: 121 public on
+            # ezaytekhtar against 132 in the playlist).
+            if isinstance(rec.get("videos_total"), int):
+                bits.append("%d فيديو عام" % rec["videos_total"])
+            elif isinstance(rec.get("videos"), int):
+                bits.append("%d فيديو في البلاي ليست" % rec["videos"])
             if isinstance(rec.get("views_sum"), int):
                 bits.append("%d مشاهدة" % rec["views_sum"])
             if isinstance(rec.get("subscribers"), int):

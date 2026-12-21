@@ -48,5 +48,35 @@
   "url": "https://www.jumia.com.eg/signal-al-anti-caries-toothpaste-120-ml-22679994.html",
   "read_at": "2026-12-21",
   "quote": "120 ml"
+ },
+ "diff_price": {
+  "url": "https://www.jumia.com.eg/signal-al-anti-caries-toothpaste-120-ml-22679994.html",
+  "read_at": "2026-12-21",
+  "quote": "EGP 43.00 | EGP 58.00"
+ },
+ "two_month_gap": {
+  "url": "https://www.jumia.com.eg/signal-al-anti-caries-toothpaste-120-ml-22679994.html",
+  "read_at": "2026-12-21",
+  "quote": "EGP 43.00 | EGP 58.00"
+ },
+ "disc_big": {
+  "url": "https://www.jumia.com.eg/signal-al-anti-caries-toothpaste-120-ml-22679994.html",
+  "read_at": "2026-12-21",
+  "quote": "EGP 58.00  EGP 60.00"
+ },
+ "disc_small": {
+  "url": "https://www.jumia.com.eg/signal-whitening-toothpaste-50ml-134197364.html",
+  "read_at": "2026-12-21",
+  "quote": "EGP 43.00  EGP 200.00 79%"
+ },
+ "gap_pct": {
+  "url": "https://www.jumia.com.eg/signal-al-anti-caries-toothpaste-120-ml-22679994.html",
+  "read_at": "2026-12-21",
+  "quote": "EGP 43.00 for 50 ml | EGP 58.00 for 120 ml"
+ },
+ "rating_max": {
+  "url": "https://www.jumia.com.eg/signal-al-anti-caries-toothpaste-120-ml-22679994.html",
+  "read_at": "2026-12-21",
+  "quote": "4.4 out of 5"
  }
 }

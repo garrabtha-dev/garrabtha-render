@@ -1,1579 +1,1591 @@
 {
-  "_note": "What each uploaded video is allowed to be seen as. An id missing here is undeclared: if it reads public that is a finding, not a pass. Masters and scratch renders are private-only and must never carry a publishAt.",
-  "videos": {
-    "E7Lmlsi0lhg": {
-      "episode": "ez-025",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "the long video for the slot"
-    },
-    "7J03c1YceyE": {
-      "episode": "ez-025",
-      "shape": "short",
-      "allowed": "public",
-      "note": "the Short for the slot"
-    },
-    "g2g0FBnofOY": {
-      "episode": "ez-025",
-      "shape": "9x16",
-      "allowed": "private",
-      "note": "vertical master, same content as the long video"
-    },
-    "y63YOdDxg-w": {
-      "episode": "gz-020",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "the long video for the slot"
-    },
-    "TDe4y_AEaYY": {
-      "episode": "gz-020",
-      "shape": "short",
-      "allowed": "public",
-      "note": "the Short for the slot"
-    },
-    "pUmMtv9ipX0": {
-      "episode": "sk1",
-      "shape": "9x16",
-      "allowed": "public",
-      "note": "on سكينة the 9x16 is the episode video itself"
-    },
-    "xfSbEc91yMs": {
-      "episode": "scratch",
-      "shape": "test",
-      "allowed": "private",
-      "note": "test render found public 2026-12-08 19:19 Cairo (17:19Z), set back to private"
-    },
-    "6T2OiyHlfI8": {
-      "episode": "scratch",
-      "shape": "test",
-      "allowed": "private",
-      "note": "test render found public 2026-12-08 19:19 Cairo (17:19Z), set back to private"
-    },
-    "EseNXJ_PKhU": {
-      "episode": "awelmarra",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "KcWmqKH4ndQ": {
-      "episode": "awelmarra",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "xSVWoFPYLSw": {
-      "episode": "awelmarra",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "timW27tckr8": {
-      "episode": "awelmarra",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "4qKNJXFo5wQ": {
-      "episode": "awelmarra",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "FKvS85_MFe4": {
-      "episode": "awelmarra",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "TfuTI4nfxDo": {
-      "episode": "awelmarra",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "2gkRKT1p1XM": {
-      "episode": "awelmarra",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "4g9Lu3i2hBc": {
-      "episode": "awelmarra",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "A-zQO3l7MnQ": {
-      "episode": "awelmarra",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "hYz0wl8Orvo": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "qfHBINUC_-8": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "w7pcmkIQ26Y": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "JaQ6EAxlBNE": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "hs41Ry8e5Hs": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "QkCmbUIM8gc": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "8wUwSzAc52k": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "SWdNxr5W3Xs": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "yfygkXLZRBE": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "zKgf51WRNXE": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "rvyLUEK1Uhs": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "p4ztX9UslqA": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "JFclDeQ7hd4": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "ksvwZQbnUf0": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "1gJ4UsvJYZo": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "bMkvkLErKQs": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "nibaMMiCxdQ": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "o_G6B1aZ0so": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "lNeSJyW4j9w": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "ANH1Dl0ZagM": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "UhLiJTgobsk": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "ghma10qHmCU": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "X6QFKHpKzP0": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-06)"
-    },
-    "L9tfk_m8wS4": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-06)"
-    },
-    "pcSwW_uI10s": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-06)"
-    },
-    "GpooXzOETh4": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-06)"
-    },
-    "AJTiXDM3xAs": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-06)"
-    },
-    "DeeRECu4B_w": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-06)"
-    },
-    "IdL4eW9Llwg": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-06)"
-    },
-    "dCO29ZBVNVs": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-06)"
-    },
-    "WcEoTJwAAtk": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-06)"
-    },
-    "9tOqxtTE6aU": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-06)"
-    },
-    "n0KorGJ-Z4I": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-06)"
-    },
-    "6hKoh9DFxT4": {
-      "episode": "ep4",
-      "shape": "16x9",
-      "allowed": "private-only",
-      "note": "set private 2026-12-13 12:01 UTC on main's decision: the long was uploaded 02:50 on 6 Dec, before the 04:22 retakes that fixed the model name and the 899 figure, so its voice likely contradicts its own corrected description. The audio could not be verified (no captions, yt-dlp bot-blocked, captions API 403 on this grant, Dec 5-6 CI artifacts gone). Rebuild list: same package, corrected voice, same title and description when it goes back up. The two Shorts koTtbn5zNTY and n0KorGJ-Z4I stay public."
-    },
-    "koTtbn5zNTY": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-06)"
-    },
-    "VixXMgdU45A": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-05)"
-    },
-    "BRhMhcto73Y": {
-      "episode": "ezaytekhtar",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-05)"
-    },
-    "T7Xwo1vppic": {
-      "episode": "ganyahziyada",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "XyHAa4i8rcs": {
-      "episode": "ganyahziyada",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "QweniYLI8H0": {
-      "episode": "ganyahziyada",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-07)"
-    },
-    "FsA-gizeYWk": {
-      "episode": "ganyahziyada",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-06)"
-    },
-    "eWpY8oaHPrY": {
-      "episode": "ganyahziyada",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-06)"
-    },
-    "JvEc7Pq2MrM": {
-      "episode": "ganyahziyada",
-      "shape": "episode",
-      "allowed": "public",
-      "note": "published before this policy existed (2026-12-06)"
-    },
-    "w5EpbWXvPLY": {
-      "episode": "scratch",
-      "shape": "test",
-      "allowed": "private",
-      "note": "production-line test video titled \"مسودة خاصة\"; went public 2026-12-07 17:41 Cairo as collateral of the deliberate 23-video flip that day, set private 2026-12-08 21:23 Cairo"
-    },
-    "4nevQ19RTog": {
-      "episode": "aw-042",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-09T14:04 UTC: scheduled with publishAt 2026-12-09T16:00:00Z"
-    },
-    "E6nzpssxre0": {
-      "episode": "aw-042",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-09T14:04 UTC: scheduled with publishAt 2026-12-09T16:00:00Z"
-    },
-    "vgj-7TF-ftw": {
-      "episode": "gz-024",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-10T11:15 UTC: scheduled with publishAt 2026-12-10T18:00:00Z"
-    },
-    "x5GE8vJtCWU": {
-      "episode": "gz-024",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-10T11:15 UTC: scheduled with publishAt 2026-12-10T18:00:00Z"
-    },
-    "YLClbCz84R0": {
-      "episode": "ez-024",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-10T11:17 UTC: scheduled with publishAt 2026-12-10T14:00:00Z"
-    },
-    "cN0pB9YfREg": {
-      "episode": "ez-024",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-10T11:17 UTC: scheduled with publishAt 2026-12-10T14:00:00Z"
-    },
-    "UWSgc0ncSV0": {
-      "episode": "aw-011",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-10T14:09 UTC: scheduled with publishAt 2026-12-10T16:00:00Z"
-    },
-    "Uzt3TCjXHX4": {
-      "episode": "aw-011",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-10T14:09 UTC: scheduled with publishAt 2026-12-10T16:00:00Z"
-    },
-    "cisIWIEUfIc": {
-      "episode": "ez-018",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-10T21:16 UTC: scheduled with publishAt 2026-12-11T14:00:00Z"
-    },
-    "oU-8GolFsYY": {
-      "episode": "ez-018",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-10T21:16 UTC: scheduled with publishAt 2026-12-11T14:00:00Z"
-    },
-    "lV1kt_Lgme4": {
-      "episode": "gz-002",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-10T22:46 UTC: scheduled with publishAt 2026-12-11T18:00:00Z"
-    },
-    "fscLBaTDQFQ": {
-      "episode": "gz-002",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-10T22:46 UTC: scheduled with publishAt 2026-12-11T18:00:00Z"
-    },
-    "0lOF9ewiO3M": {
-      "episode": "aw-017",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-11T14:31 UTC: scheduled with publishAt 2026-12-11T16:00:00Z"
-    },
-    "w3rQQKM8yL0": {
-      "episode": "aw-017",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-11T14:31 UTC: scheduled with publishAt 2026-12-11T16:00:00Z"
-    },
-    "HYIhQ6bEL-s": {
-      "episode": "ez-026",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-11T17:07 UTC: scheduled with publishAt 2026-12-12T14:00:00Z"
-    },
-    "3NrhoyNP4Gk": {
-      "episode": "ez-026",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-11T17:07 UTC: scheduled with publishAt 2026-12-12T14:00:00Z"
-    },
-    "08u-HhdJmHA": {
-      "episode": "gz-009",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-12T09:56 UTC: scheduled with publishAt 2026-12-12T18:00:00Z"
-    },
-    "hMtLAtyYN_c": {
-      "episode": "gz-009",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-12T09:57 UTC: scheduled with publishAt 2026-12-12T18:00:00Z"
-    },
-    "GvuB7vaK0WI": {
-      "episode": "aw-032",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-12T14:38 UTC: scheduled with publishAt 2026-12-12T16:00:00Z"
-    },
-    "uMGohAveepc": {
-      "episode": "aw-032",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-12T14:38 UTC: scheduled with publishAt 2026-12-12T16:00:00Z"
-    },
-    "D8boD07Xh2I": {
-      "episode": "aw-045",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-12T21:52 UTC: scheduled with publishAt 2026-12-13T06:00:00Z"
-    },
-    "adQveV0JIAE": {
-      "episode": "aw-054",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-12T21:53 UTC: scheduled with publishAt 2026-12-13T08:00:00Z"
-    },
-    "TZbmfCs_-b4": {
-      "episode": "gz-014",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-12T22:00 UTC: scheduled with publishAt 2026-12-12T22:12:00Z"
-    },
-    "TdyfvvXck1U": {
-      "episode": "ez-020",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-12T22:05 UTC: scheduled with publishAt 2026-12-12T22:13:00Z"
-    },
-    "juPNZ4buP_8": {
-      "episode": "aw-053",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-12T22:06 UTC: scheduled with publishAt 2026-12-12T22:20:00Z"
-    },
-    "LCoQ6s7cBDU": {
-      "episode": "aw-029",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-12T22:46 UTC: scheduled with publishAt 2026-12-12T22:52:00Z"
-    },
-    "itgHMUex-OM": {
-      "episode": "ez-013",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-12T23:15 UTC: scheduled with publishAt 2026-12-12T23:25:00Z"
-    },
-    "PBGY_QVBV0E": {
-      "episode": "aw-054",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "the long video, publishAt 2026-12-12T23:17Z"
-    },
-    "2a3tQawg5iY": {
-      "episode": "aw-048",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "the long video, publishAt 2026-12-12T23:07Z"
-    },
-    "JlN4iIO7M2Y": {
-      "episode": "aw-046",
-      "shape": "short",
-      "allowed": "public",
-      "note": "the Short-only upload, publishAt 2026-12-12T22:30Z"
-    },
-    "zeqeJ7bfBXs": {
-      "episode": "aw-048",
-      "shape": "short",
-      "allowed": "public",
-      "note": "the Short-only upload, publishAt 2026-12-13T10:00Z"
-    },
-    "y6amFaOyEh4": {
-      "episode": "gz-011",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T00:56 UTC: scheduled with publishAt 2026-12-13T01:05:00Z"
-    },
-    "v28AezaLH9k": {
-      "episode": "ez-095",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T01:10 UTC: scheduled with publishAt 2026-12-13T01:30:00Z"
-    },
-    "BZN9oTtW16s": {
-      "episode": "ez-102",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "staged 2026-12-13 with publishAt 2026-12-13T14:00:00Z; read back public at 14:08Z"
-    },
-    "Eo36uGiJaok": {
-      "episode": "ez-102",
-      "shape": "short",
-      "allowed": "public",
-      "note": "staged 2026-12-13 with publishAt 2026-12-13T14:00:00Z; read back public at 14:08Z"
-    },
-    "Ka1i1J1IVEo": {
-      "episode": "gz-037",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T09:45 UTC: scheduled with publishAt 2026-12-13T18:00:00Z"
-    },
-    "ig6js486OJI": {
-      "episode": "gz-037",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T09:45 UTC: scheduled with publishAt 2026-12-13T18:00:00Z"
-    },
-    "hmtr9deXh5k": {
-      "episode": "ez-103",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T10:20Z: Short-only dispatch with privacy=public and no publishAt"
-    },
-    "XWwKA_Bn_jo": {
-      "episode": "gz-038",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T11:15Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "3VrTx0sLE_E": {
-      "episode": "gz-039",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T11:32Z: Short-only dispatch, privacy=public, no publishAt; first comment posted as @ganyahziyada 11:37Z (read back)"
-    },
-    "4HskMs7vkM4": {
-      "episode": "ez-106",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T13:02Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "EVvD_Tigmbs": {
-      "episode": "gz-040",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T13:07Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "EFxGdXOWmAE": {
-      "episode": "ez-107",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T14:32Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "6o98aJALeHY": {
-      "episode": "ez-104",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T14:36Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "TCz0ZvjgRxQ": {
-      "episode": "ez-105",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T14:39Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "5-CvqLMLq6U": {
-      "episode": "aw-056",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T14:41Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "rnEQPw4N_JU": {
-      "episode": "aw-047",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T14:43Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "gqCsjlwvBFU": {
-      "episode": "aw-052",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T14:49Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "16WoHBVa-xo": {
-      "episode": "gz-031",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T14:54Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "xXNPA6JP0-M": {
-      "episode": "gz-036",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T14:58Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "k2fp92q6P2c": {
-      "episode": "gz-033",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T15:04Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "qnt6hoJkYps": {
-      "episode": "gz-034",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T15:08Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "RRHrDo3DSkQ": {
-      "episode": "gz-153",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T15:14Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "-76lEt91YxU": {
-      "episode": "gz-154",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T15:18Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "O7lFx2ZWD3Y": {
-      "episode": "gz-155",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T16:03Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "KGU-DDepEeE": {
-      "episode": "ez-108",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T16:07Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "d8aiwLpBwAE": {
-      "episode": "ez-109",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T16:15Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "p8RJNob_ccw": {
-      "episode": "ez-110",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T16:18Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "18X0Fp7_MiY": {
-      "episode": "aw-055",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T16:20Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "n-ZxaFD1RSE": {
-      "episode": "aw-019",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T16:22Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "tLqmioajrqg": {
-      "episode": "aw-033",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T16:24Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "byMhRa_cbcs": {
-      "episode": "aw-043",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T16:28Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "VWu_h3oT7N8": {
-      "episode": "aw-041",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T16:34Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "kpUTCcPz4Qo": {
-      "episode": "ez-111",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T16:36Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "rzGF8nNNEDs": {
-      "episode": "ez-112",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T16:39Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "6UFn6XJDv1s": {
-      "episode": "aw-024",
-      "shape": "short",
-      "allowed": "private",
-      "note": "superseded: pre-fix card layout; private since 2026-12-13T17:43Z"
-    },
-    "UQfeqDmeZ0g": {
-      "episode": "aw-024",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T17:44Z: Short-only dispatch with the fixed card layout, privacy=public, no publishAt"
-    },
-    "3HghGe4tYrs": {
-      "episode": "ez-113",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-13T17:55Z: Short-only dispatch, privacy=public, no publishAt"
-    },
-    "23Q644gRJvg": {
-      "episode": "ez-114",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "the long video, uploaded public at dispatch"
-    },
-    "eD193MnRo5k": {
-      "episode": "ez-114",
-      "shape": "short",
-      "allowed": "public",
-      "note": "the Short, uploaded public at dispatch"
-    },
-    "WUTZJOnUDMU": {
-      "episode": "sk2",
-      "shape": "9x16",
-      "allowed": "public",
-      "note": "declared from state/sk2.json after the read-back"
-    },
-    "kEVJsd4eQ7g": {
-      "episode": "ez-115",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "sTZI4dztzvY": {
-      "episode": "ez-115",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "wm_3D03aCvE": {
-      "episode": "ez-116",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "3-uBKarJyqA": {
-      "episode": "ez-116",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "7RbLUXDpKtA": {
-      "episode": "ez-117",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "mhmr0VB9h5I": {
-      "episode": "ez-117",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "BYvtmaR0s_c": {
-      "episode": "ez-118",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "emajyyFsX0s": {
-      "episode": "ez-118",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "FR_OqYfs0DE": {
-      "episode": "ez-119",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "hC805wtnD14": {
-      "episode": "ez-119",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "pD2eNQP25Hg": {
-      "episode": "ez-120",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "3maURg4AUjs": {
-      "episode": "ez-120",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "KdArimxo8lA": {
-      "episode": "ez-056",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "JtXtXC2EDPY": {
-      "episode": "ez-056",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "AaBwZr5moDQ": {
-      "episode": "ez-057",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "bcL3TQ2yzFk": {
-      "episode": "ez-057",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "FICQ7ecE7uc": {
-      "episode": "gz-157",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "x5pSfDj6MSs": {
-      "episode": "gz-157",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "MZXtR2ro6N0": {
-      "episode": "gz-123",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "H3ixcr8gsKo": {
-      "episode": "gz-123",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "QyqRNMfQQdE": {
-      "episode": "gz-158",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "EjEbpMDYbOc": {
-      "episode": "gz-158",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "67DoxKBi3rg": {
-      "episode": "aw-033",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "GciDH7TiU80": {
-      "episode": "aw-052",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "-_Y-ee9EQCE": {
-      "episode": "aw-051",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by hand: the upload landed but the workflow read-back crashed on the leading dash in the id"
-    },
-    "kbkzQOMtUUU": {
-      "episode": "aw-042",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "mAOs8i5FmRA": {
-      "episode": "gz-160",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "upb9PXtS_Sk": {
-      "episode": "gz-160",
-      "shape": "short",
-      "allowed": "private",
-      "note": "superseded by 7IcYvrxRrvY on 2026-12-15: its 9x16 badge collided with the honesty chip. Kept private, never deleted."
-    },
-    "7IcYvrxRrvY": {
-      "episode": "gz-160",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared at upload 2026-12-14T22:37 UTC: scheduled with publishAt 2026-12-14T23:15:00Z"
-    },
-    "LC4V36IsyRU": {
-      "episode": "ez-121",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "O3XIt3DXLN4": {
-      "episode": "ez-121",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "bOFnEhN7320": {
-      "episode": "ez-122",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "hdX12MZ0vl4": {
-      "episode": "ez-122",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "dYA4NssPgIM": {
-      "episode": "ez-123",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "vn2GWwqeoPc": {
-      "episode": "ez-124",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "C5IcekMxqgs": {
-      "episode": "aw-060",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "mniv1dcla64": {
-      "episode": "aw-089",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "72hnHH6JfFk": {
-      "episode": "aw-090",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "FgBjXXWcQDY": {
-      "episode": "gz-161",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "HkaxKT1XxkE": {
-      "episode": "ez-133",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "UTVliZI6P_s": {
-      "episode": "ez-135",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "_VFmth3psHE": {
-      "episode": "ez-134",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "jT6Ra6FkcUk": {
-      "episode": "aw-092",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "9wdp9gD_VPg": {
-      "episode": "ez-136",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "hoVrBFCj2Ys": {
-      "episode": "aw-059",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "-9AdjZlp5wA": {
-      "episode": "ez-138",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "5AaLn1FsgsU": {
-      "episode": "aw-067",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "SdDm8Roew2Q": {
-      "episode": "ez-139",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "iMXn77gdurU": {
-      "episode": "gz-167",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "r0WZnQDrtzU": {
-      "episode": "gz-167",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "rIyvfBz4OEY": {
-      "episode": "aw-070",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "OZuhHDIRHM4": {
-      "episode": "ez-140",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "Zkw943noyco": {
-      "episode": "gz-165",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "bct32Gu6hSQ": {
-      "episode": "aw-096",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "Y0kpNAZ3jv4": {
-      "episode": "gz-170",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "pO7N178ZQNc": {
-      "episode": "ez-127",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "Q_rvKdaIy_w": {
-      "episode": "ez-127",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "qhabSPml5iU": {
-      "episode": "aw-076",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "hPmPnYi1AHM": {
-      "episode": "aw-076",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "9SB3DyMuGpk": {
-      "episode": "ez-125",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "oa8_cHF5OiI": {
-      "episode": "ez-125",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "l4rVGt7W1TI": {
-      "episode": "gz-171",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "ROPztpngVGM": {
-      "episode": "gz-171",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "5qxyqMSWY2Q": {
-      "episode": "gz-162",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "ILQxxtBrqVc": {
-      "episode": "gz-162",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "VrBSpWfR62U": {
-      "episode": "ez-130",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "n-MJ1LvX1H8": {
-      "episode": "ez-130",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "nV9ABm8LI50": {
-      "episode": "aw-084",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "mrwjYe5zBBc": {
-      "episode": "aw-084",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "cAJImvjiIvI": {
-      "episode": "aw-078",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "8BASm0WU7pY": {
-      "episode": "aw-078",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "zBxsAH6fZB4": {
-      "episode": "ez-055",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "gMrPpnqgcTM": {
-      "episode": "ez-055",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "7E-xddodKy0": {
-      "episode": "aw-091",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "zJo4gdp-4qs": {
-      "episode": "aw-091",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "wUiPLU2mHTY": {
-      "episode": "aw-094",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "6PJy5Pc5rJ4": {
-      "episode": "aw-094",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "1MPU01wFNL0": {
-      "episode": "ez-142",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "54Yrd4YgSiA": {
-      "episode": "ez-142",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "3TcfiPIqUv0": {
-      "episode": "ez-143",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "EQAzdAM7lYA": {
-      "episode": "ez-143",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "N4UNo1hEInw": {
-      "episode": "ez-145",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "ncIDFN8Fhv0": {
-      "episode": "ez-145",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "y90ADukzbvI": {
-      "episode": "ez-146",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "LxZhYQ4vvgs": {
-      "episode": "ez-146",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "RLsI6ZWH3mw": {
-      "episode": "ez-147",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "-6GKq_M550g": {
-      "episode": "ez-147",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "2nVElwoIsoQ": {
-      "episode": "ez-148",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "x63Zn6XkwaA": {
-      "episode": "ez-148",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "MpqaM1P1a2M": {
-      "episode": "aw-093",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "w-0Mm7xtYbA": {
-      "episode": "aw-093",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "5uEhkzjMV5w": {
-      "episode": "gz-173",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "4czPMjzBV7k": {
-      "episode": "gz-173",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "S8pV7iTYG04": {
-      "episode": "gz-174",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "uploaded private, flipped to public on purpose by publish.yml run 50222787964 and read back public"
-    },
-    "Wm4faFGw3L0": {
-      "episode": "gz-174",
-      "shape": "short",
-      "allowed": "public",
-      "note": "uploaded private, flipped to public on purpose by publish.yml run 50222787964 and read back public"
-    },
-    "t9g3XKepdO4": {
-      "episode": "gz-166",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "3WOU20ebjis": {
-      "episode": "gz-166",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "AgPKY4TcpkU": {
-      "episode": "gz-163",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "Uet8x0QuJ0A": {
-      "episode": "gz-163",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "j9tXyG-WTkY": {
-      "episode": "ez-073",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "35tj7p2uAdc": {
-      "episode": "ez-073",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "a_XljSDfNe0": {
-      "episode": "aw-098",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "qKRrXRaKMb4": {
-      "episode": "aw-098",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "HF82OkHjfos": {
-      "episode": "aw-062",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "PbMY_znhYH4": {
-      "episode": "aw-062",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "ef0iNqi6QaU": {
-      "episode": "sk3",
-      "shape": "9x16",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "pZgKl9s80XY": {
-      "episode": "gz-168",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "u-4om7zwjJ8": {
-      "episode": "gz-168",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "JXCDk845jlE": {
-      "episode": "aw-081",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "zsdTCSDG8CU": {
-      "episode": "aw-081",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "KPP0N4fB4fY": {
-      "episode": "aw-063",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "gt54QX-QGuk": {
-      "episode": "aw-063",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "gzZ8yQijruU": {
-      "episode": "aw-077",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "fBN5KH11nV0": {
-      "episode": "aw-077",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "4G1PoTUq7W4": {
-      "episode": "sk4",
-      "shape": "9x16",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "IthFkvLjUPg": {
-      "episode": "sk5",
-      "shape": "9x16",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "62mPABaKtOs": {
-      "episode": "gz-175",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "BOdq1oCbU7s": {
-      "episode": "gz-175",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "LMgotpOYBK8": {
-      "episode": "ez-152",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "I2pkoeK8-OM": {
-      "episode": "ez-152",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "iu9Pw19v-i0": {
-      "episode": "ez-149",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "L38n1nlra1Y": {
-      "episode": "ez-149",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "uyOWy8pIq38": {
-      "episode": "aw-082",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "5kcCTcQ0U0w": {
-      "episode": "aw-082",
-      "shape": "short",
-      "allowed": "public",
-      "note": "declared by the upload step at public"
-    },
-    "7KXfMXo-PD4": {
-      "allowed": "public",
-      "note": "published public on the owner's word, 2026-12-20 22:54 Cairo"
-    },
-    "DELwJ7YquDk": {
-      "allowed": "public",
-      "note": "published public on the owner's word, 2026-12-20 22:54 Cairo"
-    },
-    "HH7xeA1frmI": {
-      "episode": "sk6",
-      "shape": "16x9",
-      "allowed": "private",
-      "note": "declared by the upload step at private"
-    },
-    "B1lxjJrO_C0": {
-      "episode": "sk6",
-      "shape": "short",
-      "allowed": "private",
-      "note": "declared by the upload step at private"
-    },
-    "TD397H2o454": {
-      "episode": "ez-149",
-      "shape": "16x9",
-      "allowed": "public",
-      "note": "flipped to public in Studio by the machine agent, 2026-12-21 08:03 EET, and read back from the public page"
-    },
-    "_SWuOOig_ps": {
-      "episode": "ez-149",
-      "shape": "short",
-      "allowed": "public",
-      "note": "flipped to public in Studio by the machine agent, 2026-12-21 08:03 EET, and read back from the public page"
-    }
+ "_note": "What each uploaded video is allowed to be seen as. An id missing here is undeclared: if it reads public that is a finding, not a pass. Masters and scratch renders are private-only and must never carry a publishAt.",
+ "videos": {
+  "E7Lmlsi0lhg": {
+   "episode": "ez-025",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "the long video for the slot"
+  },
+  "7J03c1YceyE": {
+   "episode": "ez-025",
+   "shape": "short",
+   "allowed": "public",
+   "note": "the Short for the slot"
+  },
+  "g2g0FBnofOY": {
+   "episode": "ez-025",
+   "shape": "9x16",
+   "allowed": "private",
+   "note": "vertical master, same content as the long video"
+  },
+  "y63YOdDxg-w": {
+   "episode": "gz-020",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "the long video for the slot"
+  },
+  "TDe4y_AEaYY": {
+   "episode": "gz-020",
+   "shape": "short",
+   "allowed": "public",
+   "note": "the Short for the slot"
+  },
+  "pUmMtv9ipX0": {
+   "episode": "sk1",
+   "shape": "9x16",
+   "allowed": "public",
+   "note": "on سكينة the 9x16 is the episode video itself"
+  },
+  "xfSbEc91yMs": {
+   "episode": "scratch",
+   "shape": "test",
+   "allowed": "private",
+   "note": "test render found public 2026-12-08 19:19 Cairo (17:19Z), set back to private"
+  },
+  "6T2OiyHlfI8": {
+   "episode": "scratch",
+   "shape": "test",
+   "allowed": "private",
+   "note": "test render found public 2026-12-08 19:19 Cairo (17:19Z), set back to private"
+  },
+  "EseNXJ_PKhU": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "KcWmqKH4ndQ": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "xSVWoFPYLSw": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "timW27tckr8": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "4qKNJXFo5wQ": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "FKvS85_MFe4": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "TfuTI4nfxDo": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "2gkRKT1p1XM": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "4g9Lu3i2hBc": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "A-zQO3l7MnQ": {
+   "episode": "awelmarra",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "hYz0wl8Orvo": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "qfHBINUC_-8": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "w7pcmkIQ26Y": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "JaQ6EAxlBNE": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "hs41Ry8e5Hs": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "QkCmbUIM8gc": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "8wUwSzAc52k": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "SWdNxr5W3Xs": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "yfygkXLZRBE": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "zKgf51WRNXE": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "rvyLUEK1Uhs": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "p4ztX9UslqA": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "JFclDeQ7hd4": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "ksvwZQbnUf0": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "1gJ4UsvJYZo": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "bMkvkLErKQs": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "nibaMMiCxdQ": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "o_G6B1aZ0so": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "lNeSJyW4j9w": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "ANH1Dl0ZagM": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "UhLiJTgobsk": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "ghma10qHmCU": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "X6QFKHpKzP0": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "L9tfk_m8wS4": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "pcSwW_uI10s": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "GpooXzOETh4": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "AJTiXDM3xAs": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "DeeRECu4B_w": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "IdL4eW9Llwg": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "dCO29ZBVNVs": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "WcEoTJwAAtk": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "9tOqxtTE6aU": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "n0KorGJ-Z4I": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "6hKoh9DFxT4": {
+   "episode": "ep4",
+   "shape": "16x9",
+   "allowed": "private-only",
+   "note": "set private 2026-12-13 12:01 UTC on main's decision: the long was uploaded 02:50 on 6 Dec, before the 04:22 retakes that fixed the model name and the 899 figure, so its voice likely contradicts its own corrected description. The audio could not be verified (no captions, yt-dlp bot-blocked, captions API 403 on this grant, Dec 5-6 CI artifacts gone). Rebuild list: same package, corrected voice, same title and description when it goes back up. The two Shorts koTtbn5zNTY and n0KorGJ-Z4I stay public."
+  },
+  "koTtbn5zNTY": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "VixXMgdU45A": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-05)"
+  },
+  "BRhMhcto73Y": {
+   "episode": "ezaytekhtar",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-05)"
+  },
+  "T7Xwo1vppic": {
+   "episode": "ganyahziyada",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "XyHAa4i8rcs": {
+   "episode": "ganyahziyada",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "QweniYLI8H0": {
+   "episode": "ganyahziyada",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-07)"
+  },
+  "FsA-gizeYWk": {
+   "episode": "ganyahziyada",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "eWpY8oaHPrY": {
+   "episode": "ganyahziyada",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "JvEc7Pq2MrM": {
+   "episode": "ganyahziyada",
+   "shape": "episode",
+   "allowed": "public",
+   "note": "published before this policy existed (2026-12-06)"
+  },
+  "w5EpbWXvPLY": {
+   "episode": "scratch",
+   "shape": "test",
+   "allowed": "private",
+   "note": "production-line test video titled \"مسودة خاصة\"; went public 2026-12-07 17:41 Cairo as collateral of the deliberate 23-video flip that day, set private 2026-12-08 21:23 Cairo"
+  },
+  "4nevQ19RTog": {
+   "episode": "aw-042",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-09T14:04 UTC: scheduled with publishAt 2026-12-09T16:00:00Z"
+  },
+  "E6nzpssxre0": {
+   "episode": "aw-042",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-09T14:04 UTC: scheduled with publishAt 2026-12-09T16:00:00Z"
+  },
+  "vgj-7TF-ftw": {
+   "episode": "gz-024",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T11:15 UTC: scheduled with publishAt 2026-12-10T18:00:00Z"
+  },
+  "x5GE8vJtCWU": {
+   "episode": "gz-024",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T11:15 UTC: scheduled with publishAt 2026-12-10T18:00:00Z"
+  },
+  "YLClbCz84R0": {
+   "episode": "ez-024",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T11:17 UTC: scheduled with publishAt 2026-12-10T14:00:00Z"
+  },
+  "cN0pB9YfREg": {
+   "episode": "ez-024",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T11:17 UTC: scheduled with publishAt 2026-12-10T14:00:00Z"
+  },
+  "UWSgc0ncSV0": {
+   "episode": "aw-011",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T14:09 UTC: scheduled with publishAt 2026-12-10T16:00:00Z"
+  },
+  "Uzt3TCjXHX4": {
+   "episode": "aw-011",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T14:09 UTC: scheduled with publishAt 2026-12-10T16:00:00Z"
+  },
+  "cisIWIEUfIc": {
+   "episode": "ez-018",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T21:16 UTC: scheduled with publishAt 2026-12-11T14:00:00Z"
+  },
+  "oU-8GolFsYY": {
+   "episode": "ez-018",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T21:16 UTC: scheduled with publishAt 2026-12-11T14:00:00Z"
+  },
+  "lV1kt_Lgme4": {
+   "episode": "gz-002",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T22:46 UTC: scheduled with publishAt 2026-12-11T18:00:00Z"
+  },
+  "fscLBaTDQFQ": {
+   "episode": "gz-002",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-10T22:46 UTC: scheduled with publishAt 2026-12-11T18:00:00Z"
+  },
+  "0lOF9ewiO3M": {
+   "episode": "aw-017",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-11T14:31 UTC: scheduled with publishAt 2026-12-11T16:00:00Z"
+  },
+  "w3rQQKM8yL0": {
+   "episode": "aw-017",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-11T14:31 UTC: scheduled with publishAt 2026-12-11T16:00:00Z"
+  },
+  "HYIhQ6bEL-s": {
+   "episode": "ez-026",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-11T17:07 UTC: scheduled with publishAt 2026-12-12T14:00:00Z"
+  },
+  "3NrhoyNP4Gk": {
+   "episode": "ez-026",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-11T17:07 UTC: scheduled with publishAt 2026-12-12T14:00:00Z"
+  },
+  "08u-HhdJmHA": {
+   "episode": "gz-009",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T09:56 UTC: scheduled with publishAt 2026-12-12T18:00:00Z"
+  },
+  "hMtLAtyYN_c": {
+   "episode": "gz-009",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T09:57 UTC: scheduled with publishAt 2026-12-12T18:00:00Z"
+  },
+  "GvuB7vaK0WI": {
+   "episode": "aw-032",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T14:38 UTC: scheduled with publishAt 2026-12-12T16:00:00Z"
+  },
+  "uMGohAveepc": {
+   "episode": "aw-032",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T14:38 UTC: scheduled with publishAt 2026-12-12T16:00:00Z"
+  },
+  "D8boD07Xh2I": {
+   "episode": "aw-045",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T21:52 UTC: scheduled with publishAt 2026-12-13T06:00:00Z"
+  },
+  "adQveV0JIAE": {
+   "episode": "aw-054",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T21:53 UTC: scheduled with publishAt 2026-12-13T08:00:00Z"
+  },
+  "TZbmfCs_-b4": {
+   "episode": "gz-014",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T22:00 UTC: scheduled with publishAt 2026-12-12T22:12:00Z"
+  },
+  "TdyfvvXck1U": {
+   "episode": "ez-020",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T22:05 UTC: scheduled with publishAt 2026-12-12T22:13:00Z"
+  },
+  "juPNZ4buP_8": {
+   "episode": "aw-053",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T22:06 UTC: scheduled with publishAt 2026-12-12T22:20:00Z"
+  },
+  "LCoQ6s7cBDU": {
+   "episode": "aw-029",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T22:46 UTC: scheduled with publishAt 2026-12-12T22:52:00Z"
+  },
+  "itgHMUex-OM": {
+   "episode": "ez-013",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-12T23:15 UTC: scheduled with publishAt 2026-12-12T23:25:00Z"
+  },
+  "PBGY_QVBV0E": {
+   "episode": "aw-054",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "the long video, publishAt 2026-12-12T23:17Z"
+  },
+  "2a3tQawg5iY": {
+   "episode": "aw-048",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "the long video, publishAt 2026-12-12T23:07Z"
+  },
+  "JlN4iIO7M2Y": {
+   "episode": "aw-046",
+   "shape": "short",
+   "allowed": "public",
+   "note": "the Short-only upload, publishAt 2026-12-12T22:30Z"
+  },
+  "zeqeJ7bfBXs": {
+   "episode": "aw-048",
+   "shape": "short",
+   "allowed": "public",
+   "note": "the Short-only upload, publishAt 2026-12-13T10:00Z"
+  },
+  "y6amFaOyEh4": {
+   "episode": "gz-011",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T00:56 UTC: scheduled with publishAt 2026-12-13T01:05:00Z"
+  },
+  "v28AezaLH9k": {
+   "episode": "ez-095",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T01:10 UTC: scheduled with publishAt 2026-12-13T01:30:00Z"
+  },
+  "BZN9oTtW16s": {
+   "episode": "ez-102",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "staged 2026-12-13 with publishAt 2026-12-13T14:00:00Z; read back public at 14:08Z"
+  },
+  "Eo36uGiJaok": {
+   "episode": "ez-102",
+   "shape": "short",
+   "allowed": "public",
+   "note": "staged 2026-12-13 with publishAt 2026-12-13T14:00:00Z; read back public at 14:08Z"
+  },
+  "Ka1i1J1IVEo": {
+   "episode": "gz-037",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T09:45 UTC: scheduled with publishAt 2026-12-13T18:00:00Z"
+  },
+  "ig6js486OJI": {
+   "episode": "gz-037",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T09:45 UTC: scheduled with publishAt 2026-12-13T18:00:00Z"
+  },
+  "hmtr9deXh5k": {
+   "episode": "ez-103",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T10:20Z: Short-only dispatch with privacy=public and no publishAt"
+  },
+  "XWwKA_Bn_jo": {
+   "episode": "gz-038",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T11:15Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "3VrTx0sLE_E": {
+   "episode": "gz-039",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T11:32Z: Short-only dispatch, privacy=public, no publishAt; first comment posted as @ganyahziyada 11:37Z (read back)"
+  },
+  "4HskMs7vkM4": {
+   "episode": "ez-106",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T13:02Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "EVvD_Tigmbs": {
+   "episode": "gz-040",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T13:07Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "EFxGdXOWmAE": {
+   "episode": "ez-107",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T14:32Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "6o98aJALeHY": {
+   "episode": "ez-104",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T14:36Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "TCz0ZvjgRxQ": {
+   "episode": "ez-105",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T14:39Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "5-CvqLMLq6U": {
+   "episode": "aw-056",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T14:41Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "rnEQPw4N_JU": {
+   "episode": "aw-047",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T14:43Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "gqCsjlwvBFU": {
+   "episode": "aw-052",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T14:49Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "16WoHBVa-xo": {
+   "episode": "gz-031",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T14:54Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "xXNPA6JP0-M": {
+   "episode": "gz-036",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T14:58Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "k2fp92q6P2c": {
+   "episode": "gz-033",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T15:04Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "qnt6hoJkYps": {
+   "episode": "gz-034",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T15:08Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "RRHrDo3DSkQ": {
+   "episode": "gz-153",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T15:14Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "-76lEt91YxU": {
+   "episode": "gz-154",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T15:18Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "O7lFx2ZWD3Y": {
+   "episode": "gz-155",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T16:03Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "KGU-DDepEeE": {
+   "episode": "ez-108",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T16:07Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "d8aiwLpBwAE": {
+   "episode": "ez-109",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T16:15Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "p8RJNob_ccw": {
+   "episode": "ez-110",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T16:18Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "18X0Fp7_MiY": {
+   "episode": "aw-055",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T16:20Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "n-ZxaFD1RSE": {
+   "episode": "aw-019",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T16:22Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "tLqmioajrqg": {
+   "episode": "aw-033",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T16:24Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "byMhRa_cbcs": {
+   "episode": "aw-043",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T16:28Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "VWu_h3oT7N8": {
+   "episode": "aw-041",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T16:34Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "kpUTCcPz4Qo": {
+   "episode": "ez-111",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T16:36Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "rzGF8nNNEDs": {
+   "episode": "ez-112",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T16:39Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "6UFn6XJDv1s": {
+   "episode": "aw-024",
+   "shape": "short",
+   "allowed": "private",
+   "note": "superseded: pre-fix card layout; private since 2026-12-13T17:43Z"
+  },
+  "UQfeqDmeZ0g": {
+   "episode": "aw-024",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T17:44Z: Short-only dispatch with the fixed card layout, privacy=public, no publishAt"
+  },
+  "3HghGe4tYrs": {
+   "episode": "ez-113",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-13T17:55Z: Short-only dispatch, privacy=public, no publishAt"
+  },
+  "23Q644gRJvg": {
+   "episode": "ez-114",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "the long video, uploaded public at dispatch"
+  },
+  "eD193MnRo5k": {
+   "episode": "ez-114",
+   "shape": "short",
+   "allowed": "public",
+   "note": "the Short, uploaded public at dispatch"
+  },
+  "WUTZJOnUDMU": {
+   "episode": "sk2",
+   "shape": "9x16",
+   "allowed": "public",
+   "note": "declared from state/sk2.json after the read-back"
+  },
+  "kEVJsd4eQ7g": {
+   "episode": "ez-115",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "sTZI4dztzvY": {
+   "episode": "ez-115",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "wm_3D03aCvE": {
+   "episode": "ez-116",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "3-uBKarJyqA": {
+   "episode": "ez-116",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "7RbLUXDpKtA": {
+   "episode": "ez-117",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "mhmr0VB9h5I": {
+   "episode": "ez-117",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "BYvtmaR0s_c": {
+   "episode": "ez-118",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "emajyyFsX0s": {
+   "episode": "ez-118",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "FR_OqYfs0DE": {
+   "episode": "ez-119",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "hC805wtnD14": {
+   "episode": "ez-119",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "pD2eNQP25Hg": {
+   "episode": "ez-120",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "3maURg4AUjs": {
+   "episode": "ez-120",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "KdArimxo8lA": {
+   "episode": "ez-056",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "JtXtXC2EDPY": {
+   "episode": "ez-056",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "AaBwZr5moDQ": {
+   "episode": "ez-057",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "bcL3TQ2yzFk": {
+   "episode": "ez-057",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "FICQ7ecE7uc": {
+   "episode": "gz-157",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "x5pSfDj6MSs": {
+   "episode": "gz-157",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "MZXtR2ro6N0": {
+   "episode": "gz-123",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "H3ixcr8gsKo": {
+   "episode": "gz-123",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "QyqRNMfQQdE": {
+   "episode": "gz-158",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "EjEbpMDYbOc": {
+   "episode": "gz-158",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "67DoxKBi3rg": {
+   "episode": "aw-033",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "GciDH7TiU80": {
+   "episode": "aw-052",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "-_Y-ee9EQCE": {
+   "episode": "aw-051",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by hand: the upload landed but the workflow read-back crashed on the leading dash in the id"
+  },
+  "kbkzQOMtUUU": {
+   "episode": "aw-042",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "mAOs8i5FmRA": {
+   "episode": "gz-160",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "upb9PXtS_Sk": {
+   "episode": "gz-160",
+   "shape": "short",
+   "allowed": "private",
+   "note": "superseded by 7IcYvrxRrvY on 2026-12-15: its 9x16 badge collided with the honesty chip. Kept private, never deleted."
+  },
+  "7IcYvrxRrvY": {
+   "episode": "gz-160",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared at upload 2026-12-14T22:37 UTC: scheduled with publishAt 2026-12-14T23:15:00Z"
+  },
+  "LC4V36IsyRU": {
+   "episode": "ez-121",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "O3XIt3DXLN4": {
+   "episode": "ez-121",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "bOFnEhN7320": {
+   "episode": "ez-122",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "hdX12MZ0vl4": {
+   "episode": "ez-122",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "dYA4NssPgIM": {
+   "episode": "ez-123",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "vn2GWwqeoPc": {
+   "episode": "ez-124",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "C5IcekMxqgs": {
+   "episode": "aw-060",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "mniv1dcla64": {
+   "episode": "aw-089",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "72hnHH6JfFk": {
+   "episode": "aw-090",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "FgBjXXWcQDY": {
+   "episode": "gz-161",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "HkaxKT1XxkE": {
+   "episode": "ez-133",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "UTVliZI6P_s": {
+   "episode": "ez-135",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "_VFmth3psHE": {
+   "episode": "ez-134",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "jT6Ra6FkcUk": {
+   "episode": "aw-092",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "9wdp9gD_VPg": {
+   "episode": "ez-136",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "hoVrBFCj2Ys": {
+   "episode": "aw-059",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "-9AdjZlp5wA": {
+   "episode": "ez-138",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "5AaLn1FsgsU": {
+   "episode": "aw-067",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "SdDm8Roew2Q": {
+   "episode": "ez-139",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "iMXn77gdurU": {
+   "episode": "gz-167",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "r0WZnQDrtzU": {
+   "episode": "gz-167",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "rIyvfBz4OEY": {
+   "episode": "aw-070",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "OZuhHDIRHM4": {
+   "episode": "ez-140",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "Zkw943noyco": {
+   "episode": "gz-165",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "bct32Gu6hSQ": {
+   "episode": "aw-096",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "Y0kpNAZ3jv4": {
+   "episode": "gz-170",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "pO7N178ZQNc": {
+   "episode": "ez-127",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "Q_rvKdaIy_w": {
+   "episode": "ez-127",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "qhabSPml5iU": {
+   "episode": "aw-076",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "hPmPnYi1AHM": {
+   "episode": "aw-076",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "9SB3DyMuGpk": {
+   "episode": "ez-125",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "oa8_cHF5OiI": {
+   "episode": "ez-125",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "l4rVGt7W1TI": {
+   "episode": "gz-171",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "ROPztpngVGM": {
+   "episode": "gz-171",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "5qxyqMSWY2Q": {
+   "episode": "gz-162",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "ILQxxtBrqVc": {
+   "episode": "gz-162",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "VrBSpWfR62U": {
+   "episode": "ez-130",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "n-MJ1LvX1H8": {
+   "episode": "ez-130",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "nV9ABm8LI50": {
+   "episode": "aw-084",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "mrwjYe5zBBc": {
+   "episode": "aw-084",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "cAJImvjiIvI": {
+   "episode": "aw-078",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "8BASm0WU7pY": {
+   "episode": "aw-078",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "zBxsAH6fZB4": {
+   "episode": "ez-055",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "gMrPpnqgcTM": {
+   "episode": "ez-055",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "7E-xddodKy0": {
+   "episode": "aw-091",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "zJo4gdp-4qs": {
+   "episode": "aw-091",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "wUiPLU2mHTY": {
+   "episode": "aw-094",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "6PJy5Pc5rJ4": {
+   "episode": "aw-094",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "1MPU01wFNL0": {
+   "episode": "ez-142",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "54Yrd4YgSiA": {
+   "episode": "ez-142",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "3TcfiPIqUv0": {
+   "episode": "ez-143",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "EQAzdAM7lYA": {
+   "episode": "ez-143",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "N4UNo1hEInw": {
+   "episode": "ez-145",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "ncIDFN8Fhv0": {
+   "episode": "ez-145",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "y90ADukzbvI": {
+   "episode": "ez-146",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "LxZhYQ4vvgs": {
+   "episode": "ez-146",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "RLsI6ZWH3mw": {
+   "episode": "ez-147",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "-6GKq_M550g": {
+   "episode": "ez-147",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "2nVElwoIsoQ": {
+   "episode": "ez-148",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "x63Zn6XkwaA": {
+   "episode": "ez-148",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "MpqaM1P1a2M": {
+   "episode": "aw-093",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "w-0Mm7xtYbA": {
+   "episode": "aw-093",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "5uEhkzjMV5w": {
+   "episode": "gz-173",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "4czPMjzBV7k": {
+   "episode": "gz-173",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "S8pV7iTYG04": {
+   "episode": "gz-174",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "uploaded private, flipped to public on purpose by publish.yml run 50222787964 and read back public"
+  },
+  "Wm4faFGw3L0": {
+   "episode": "gz-174",
+   "shape": "short",
+   "allowed": "public",
+   "note": "uploaded private, flipped to public on purpose by publish.yml run 50222787964 and read back public"
+  },
+  "t9g3XKepdO4": {
+   "episode": "gz-166",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "3WOU20ebjis": {
+   "episode": "gz-166",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "AgPKY4TcpkU": {
+   "episode": "gz-163",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "Uet8x0QuJ0A": {
+   "episode": "gz-163",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "j9tXyG-WTkY": {
+   "episode": "ez-073",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "35tj7p2uAdc": {
+   "episode": "ez-073",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "a_XljSDfNe0": {
+   "episode": "aw-098",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "qKRrXRaKMb4": {
+   "episode": "aw-098",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "HF82OkHjfos": {
+   "episode": "aw-062",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "PbMY_znhYH4": {
+   "episode": "aw-062",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "ef0iNqi6QaU": {
+   "episode": "sk3",
+   "shape": "9x16",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "pZgKl9s80XY": {
+   "episode": "gz-168",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "u-4om7zwjJ8": {
+   "episode": "gz-168",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "JXCDk845jlE": {
+   "episode": "aw-081",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "zsdTCSDG8CU": {
+   "episode": "aw-081",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "KPP0N4fB4fY": {
+   "episode": "aw-063",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "gt54QX-QGuk": {
+   "episode": "aw-063",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "gzZ8yQijruU": {
+   "episode": "aw-077",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "fBN5KH11nV0": {
+   "episode": "aw-077",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "4G1PoTUq7W4": {
+   "episode": "sk4",
+   "shape": "9x16",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "IthFkvLjUPg": {
+   "episode": "sk5",
+   "shape": "9x16",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "62mPABaKtOs": {
+   "episode": "gz-175",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "BOdq1oCbU7s": {
+   "episode": "gz-175",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "LMgotpOYBK8": {
+   "episode": "ez-152",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "I2pkoeK8-OM": {
+   "episode": "ez-152",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "iu9Pw19v-i0": {
+   "episode": "ez-149",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "L38n1nlra1Y": {
+   "episode": "ez-149",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "uyOWy8pIq38": {
+   "episode": "aw-082",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "5kcCTcQ0U0w": {
+   "episode": "aw-082",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "7KXfMXo-PD4": {
+   "allowed": "public",
+   "note": "published public on the owner's word, 2026-12-20 22:54 Cairo"
+  },
+  "DELwJ7YquDk": {
+   "allowed": "public",
+   "note": "published public on the owner's word, 2026-12-20 22:54 Cairo"
+  },
+  "HH7xeA1frmI": {
+   "episode": "sk6",
+   "shape": "16x9",
+   "allowed": "private",
+   "note": "declared by the upload step at private"
+  },
+  "B1lxjJrO_C0": {
+   "episode": "sk6",
+   "shape": "short",
+   "allowed": "private",
+   "note": "declared by the upload step at private"
+  },
+  "TD397H2o454": {
+   "episode": "ez-149",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "flipped to public in Studio by the machine agent, 2026-12-21 08:03 EET, and read back from the public page"
+  },
+  "_SWuOOig_ps": {
+   "episode": "ez-149",
+   "shape": "short",
+   "allowed": "public",
+   "note": "flipped to public in Studio by the machine agent, 2026-12-21 08:03 EET, and read back from the public page"
+  },
+  "W2Wmg4HnoN4": {
+   "episode": "ez-075",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
+  },
+  "Q5O4gzzc9UI": {
+   "episode": "ez-075",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared by the upload step at public"
   }
+ }
 }

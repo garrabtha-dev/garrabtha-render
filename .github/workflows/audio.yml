@@ -41,6 +41,19 @@ jobs:
       - name: Install edge-tts
         run: python3 -m pip install --quiet edge-tts
 
+      - name: Install the local fallback voice
+        # Piper needs no network at synthesis time, so a burst of 1006 refusals from
+        # the free endpoint costs nothing but this download. The model is 63 MB.
+        run: |
+          set -euo pipefail
+          python3 -m pip install --quiet piper-tts
+          mkdir -p "$HOME/.cache/piper"
+          base="https://huggingface.co/rhasspy/piper-voices/resolve/main/ar/ar_JO/kareem/medium"
+          for f in ar_JO-kareem-medium.onnx ar_JO-kareem-medium.onnx.json; do
+            [ -s "$HOME/.cache/piper/$f" ] || curl -sSL -o "$HOME/.cache/piper/$f" "$base/$f"
+          done
+          ls -la "$HOME/.cache/piper"
+
       - name: Synthesize each episode, one at a time
         env:
           EPISODES: ${{ github.event.inputs.episodes }}

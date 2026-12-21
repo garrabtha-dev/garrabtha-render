@@ -56,9 +56,19 @@ def main():
     cmd += [str(wav)]
     subprocess.run(cmd, check=True)
 
+    # Decoded here, not by faster-whisper: its decode_audio calls PyAV with a
+    # metadata_errors keyword the runner's av does not have, and pinning av in
+    # the workflow did not move the version the runner actually loaded. ffmpeg
+    # already wrote a 16 kHz mono wav, so it is read straight into float32.
+    import wave
+    import numpy as np
+    with wave.open(str(wav), "rb") as w:
+        frames = w.readframes(w.getnframes())
+    audio = np.frombuffer(frames, dtype=np.int16).astype(np.float32) / 32768.0
+
     from faster_whisper import WhisperModel
     model = WhisperModel(a.model, device="cpu", compute_type="int8")
-    segments, info = model.transcribe(str(wav), language="ar", vad_filter=True)
+    segments, info = model.transcribe(audio, language="ar", vad_filter=True)
 
     def stamp(s):
         return "%d:%02d" % (int(s) // 60, int(s) % 60)

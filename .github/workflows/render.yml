@@ -420,7 +420,9 @@ jobs:
         run: |
           set -euo pipefail
           slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
-          python3 -m pip install -q faster-whisper
+          # av is preinstalled on the runner at a version faster-whisper's
+          # decode_audio cannot call (metadata_errors), so it is upgraded with it.
+          python3 -m pip install -q -U faster-whisper av
           python3 tools/transcribe_audio.py --package "episodes/$slug" --out out
 
       - name: Short length ceiling

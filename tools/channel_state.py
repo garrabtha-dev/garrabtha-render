@@ -45,8 +45,24 @@ def feed(channel_id):
 
 
 def owner_map():
-    """video id -> episode slug, from state/<slug>.json read_back.videos."""
+    """video id -> episode slug, from every place the repo records one.
+
+    state/visibility.json is the file the upload step declares into, so it knows
+    ids that never got a state/<slug>.json of their own; state/<slug>.json
+    read_back.videos is what a read-back wrote. Neither alone is complete: on
+    2026-12-21 the feed showed 18 videos the queue could not name, and most of
+    them were in visibility.json all along.
+    """
     out = {}
+    vis = ROOT / "state" / "visibility.json"
+    if vis.exists():
+        try:
+            for vid, rec in (json.loads(vis.read_text(encoding="utf-8")).get("videos") or {}).items():
+                ep = (rec or {}).get("episode")
+                if ep:
+                    out[vid] = ep
+        except Exception as e:
+            print("could not read state/visibility.json: %s" % e)
     for p in sorted((ROOT / "state").glob("*.json")):
         try:
             d = json.loads(p.read_text(encoding="utf-8"))

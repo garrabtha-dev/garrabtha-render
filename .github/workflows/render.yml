@@ -598,11 +598,12 @@ jobs:
           SLUG: ${{ steps.slug.outputs.name }}
           PRIVACY: ${{ github.event.inputs.privacy || 'private' }}
           STAGED: ${{ github.event.inputs.go_live == 'true' || github.event.inputs.publish_at != '' }}
+          RUN: ${{ github.run_id }}
         run: |
           set -euo pipefail
-          python3 - "$SLUG" "$PRIVACY" "${STAGED:-false}" <<'PY'
+          python3 - "$SLUG" "$PRIVACY" "${STAGED:-false}" "${RUN:-}" <<'PY'
           import json, pathlib, sys
-          ep, privacy, staged = sys.argv[1:4]
+          ep, privacy, staged, run = sys.argv[1:5]
           allowed = "public" if (privacy == "public" or staged == "true") else "private"
           ids = []
           p = pathlib.Path("/tmp/staged_ids.txt")
@@ -616,6 +617,7 @@ jobs:
           vids = data.setdefault("videos", {})
           for shape, vid in ids:
               vids[vid] = {"episode": ep, "shape": shape, "allowed": allowed,
+                           "run_id": run or None,
                            "note": "declared by the upload step at %s" % allowed}
           path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
           print("declared %d id(s) for %s as %s" % (len(ids), ep, allowed))
@@ -633,6 +635,70 @@ jobs:
             sleep 5
           done
           echo "::warning::could not push the visibility declaration for $SLUG; the nightly audit will report it as undeclared"
+
+      - name: Record the upload in the episode's own state file
+        # The queue's sync (tools/sync_queue_status.py) reads state/<episode>.json,
+        # and stage_state.py only writes it for a staged upload. A direct public
+        # upload therefore left nothing behind: on 2026-12-21 the channels carried
+        # 18 videos the queue could not name, and every report built from the queue
+        # was short by that much. This writes the ids and the run that produced
+        # them, for every upload, staged or not. continue-on-error: the videos are
+        # already live and a bookkeeping bug must not turn that run red.
+        continue-on-error: true
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.upload == 'true' }}
+        env:
+          SLUG: ${{ steps.slug.outputs.name }}
+          PRIVACY: ${{ github.event.inputs.privacy || 'private' }}
+          RUN: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          python3 - "$SLUG" "$PRIVACY" "$RUN" <<'PY'
+          import datetime, json, pathlib, sys
+          ep, privacy, run = sys.argv[1:4]
+          ids = []
+          p = pathlib.Path("/tmp/staged_ids.txt")
+          if p.exists():
+              for line in p.read_text().splitlines():
+                  parts = line.split()
+                  if len(parts) == 2:
+                      ids.append({"shape": parts[0], "id": parts[1]})
+          if not ids:
+              print("no ids staged for %s, nothing to record" % ep)
+              raise SystemExit(0)
+          path = pathlib.Path("state") / ("%s.json" % ep)
+          data = {}
+          if path.exists():
+              try:
+                  data = json.loads(path.read_text(encoding="utf-8"))
+              except Exception:
+                  data = {}
+          data.setdefault("episode", ep)
+          rb = data.setdefault("read_back", {})
+          have = list(rb.get("videos") or [])
+          for i in ids:
+              if i["id"] not in have:
+                  have.append(i["id"])
+          rb["videos"] = have
+          rb["shapes"] = {i["id"]: i["shape"] for i in ids}
+          rb["run_id"] = run or None
+          rb["privacy"] = privacy
+          rb["uploaded_at"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+          print("recorded %d id(s) and run %s in %s" % (len(ids), run, path))
+          PY
+          git add state
+          if git diff --cached --quiet -- state; then echo "state/ unchanged"; exit 0; fi
+          git config user.name "garrabtha-dev"
+          git config user.email "garrabtha@gmail.com"
+          git commit -m "state: record $SLUG's upload (run ${{ github.run_id }}) in its own state file"
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push; then
+              echo "state pushed on attempt $attempt"; exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          echo "::warning::could not push the state record for $SLUG"
 
       - name: Record the ids so the slot can flip them
         # Only when the run was told to stage. A plain private upload (a re-upload,

@@ -1550,6 +1550,18 @@
   "DELwJ7YquDk": {
    "allowed": "public",
    "note": "published public on the owner's word, 2026-12-20 22:54 Cairo"
+  },
+  "HH7xeA1frmI": {
+   "episode": "sk6",
+   "shape": "16x9",
+   "allowed": "private",
+   "note": "declared by the upload step at private"
+  },
+  "B1lxjJrO_C0": {
+   "episode": "sk6",
+   "shape": "short",
+   "allowed": "private",
+   "note": "declared by the upload step at private"
   }
  }
 }

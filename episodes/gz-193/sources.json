@@ -103,5 +103,35 @@
   "url": "https://www.jumia.com.eg/nescafe-nescafe-3-in-1-coffee-18g-capacity-pack-of-24-sachets-134807391.html",
   "read_at": "2026-12-21T14:38:00+02:00",
   "quote": "66% Seller Score (percent means per hundred)"
+ },
+ "delivery_jumia": {
+  "url": "https://www.jumia.com.eg/nescafe-nescafe-3-in-1-coffee-18g-capacity-pack-of-24-sachets-134807391.html",
+  "read_at": "2026-12-21T14:38:00+02:00",
+  "quote": "Delivery Fees EGP 30.00"
+ },
+ "per_gap_a": {
+  "url": "https://www.jumia.com.eg/nescafe-nescafe-3-in-1-coffee-18g-capacity-pack-of-24-sachets-134807391.html",
+  "read_at": "2026-12-21T14:38:00+02:00",
+  "quote": "EGP 9.38 - EGP 5.98 per sachet"
+ },
+ "per_gap_b": {
+  "url": "https://www.jumia.com.eg/nescafe-3in1-original-18g-24-sachet-135133689.html",
+  "read_at": "2026-12-21T14:38:00+02:00",
+  "quote": "EGP 10.42 - EGP 5.98 per sachet"
+ },
+ "diff_a": {
+  "url": "https://www.jumia.com.eg/nescafe-nescafe-3-in-1-coffee-18g-capacity-pack-of-24-sachets-134807391.html",
+  "read_at": "2026-12-21T14:38:00+02:00",
+  "quote": "EGP 225.00 - EGP 143.50"
+ },
+ "rating_az": {
+  "url": "https://www.amazon.eg/s?k=nescafe+3in1+original+18g+24+sachet&tag=1234560c6b-21",
+  "read_at": "2026-12-21T14:38:00+02:00",
+  "quote": "4.4 out of 5 stars (1.2K)"
+ },
+ "rating_max": {
+  "url": "https://www.amazon.eg/s?k=nescafe+3in1+original+18g+24+sachet&tag=1234560c6b-21",
+  "read_at": "2026-12-21T14:38:00+02:00",
+  "quote": "4.4 out of 5 stars"
  }
 }

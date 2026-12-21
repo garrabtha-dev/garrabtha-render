@@ -40,7 +40,17 @@ def main():
             continue
         ep = entry.get("episode")
         ids = entry.get("ids") or {}
-        if not ep or not ids or not isinstance(ids, dict):
+        if not isinstance(ids, dict):
+            ids = {}
+        # state files written by the upload step record read_back.videos, not ids.
+        # Reading only "ids" meant this tool skipped every episode uploaded that
+        # way, which is how aw-082 and ez-149 went public with the disclosure unset.
+        rb = entry.get("read_back") or {}
+        shapes = rb.get("shapes") or {}
+        for vid in (rb.get("videos") or []):
+            if isinstance(vid, str):
+                ids.setdefault(shapes.get(vid) or "unknown", vid)
+        if not ep or not ids:
             continue
         if a.episode and ep not in a.episode:
             continue

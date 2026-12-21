@@ -350,6 +350,24 @@ def retire_existing(token, vid, why=""):
             st = (json.load(r).get("status") or {})
         print("retired %s: privacy=%s publishAt=%r%s"
               % (vid, st.get("privacyStatus"), st.get("publishAt") or "", (" - " + why) if why else ""))
+        # visibility.json said this id was allowed to be public. It is private now,
+        # and leaving the old line made the nightly audit report a leak that was
+        # really a re-cut: seven such lines by 2026-12-21, and a review that cries
+        # wolf every night stops being read.
+        try:
+            if VIS_PATH.exists():
+                data = json.loads(VIS_PATH.read_text(encoding="utf-8"))
+                rec = (data.get("videos") or {}).get(vid)
+                if rec and rec.get("allowed") != "private":
+                    rec["allowed"] = "private"
+                    rec["note"] = "retired %s%s" % (
+                        datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"),
+                        (" - " + why) if why else "")
+                    VIS_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n",
+                                        encoding="utf-8")
+                    print("visibility.json: %s now allowed private" % vid)
+        except Exception as e:  # noqa: BLE001 - bookkeeping must not break a retire
+            print("::warning::could not update visibility.json for %s: %s" % (vid, e))
         return True
     except urllib.error.HTTPError as e:
         print("::warning title=old cut not retired::%s could not be set private: HTTP %s %s"

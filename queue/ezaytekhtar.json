@@ -1869,7 +1869,12 @@
    },
    "voted_at": "2026-12-13T03:04:00Z",
    "build_notes": "قراءة حية 20 ديسمبر 2026 الساعة 15:43 القاهرة. G-Tab T9 Pro: 6,469 جنيه، In stock، شاشة 10.1 بوصة IPS HD، الوصف بيقول 4GB RAM + 8GB extended RAM، 128 جيجا تخزين، Android 15، بطارية 5,500. Lenovo Tab One: 7,660 جنيه، In stock، شاشة 8.7 بوصة 1340x800 IPS 60Hz، رام 4 جيجا، 128 جيجا، Android 14 ويتحدّث لـ15، بطارية 5,100، Helio G85، 320 جرام. الفرق 1,191 جنيه والأصغر هو الأغلى. الزاوية: الرقم اللي على العلبة — 12 جيجا رام في G-Tab هي 4 حقيقية + 8 موسّعة، والاتنين في الحقيقة 4 جيجا. مش مقارنة مواصفات متطابقة: المقاس نفسه جزء من الحكاية (10.1 مقابل 8.7). الاعتراض اللي كان في التصويت (Gemini: G-Tab نفد من المخزون) مابقاش صحيح: الصفحة بتقول In stock الساعة 15:43. ChatGPT: yes بشرط توضيح فرق الرام — متحقّق. Meta: not asked this round. grok: missing.",
-   "angle": "spec_number"
+   "angle": "spec_number",
+   "published_ids": [
+    "W2Wmg4HnoN4",
+    "Q5O4gzzc9UI"
+   ],
+   "published": "2026-12-21"
   },
   {
    "id": "ez-076",
@@ -3518,5 +3523,24 @@
    "grok": "missing - not run",
    "settled": "no verdict named a fact that blocks a build. Gemini and Meta quote prices from their own search results (Philips 1,050, Axira 16,740/18,600, Arion 3,699, Toshiba 6,390/8,090) that differ from the product pages this agent opened live; per the standing rule the page wins and the build re-reads both prices before dispatch. ChatGPT declined to confirm any price without the page links, which is a limit on its side, not a finding."
   }
- ]
+ ],
+ "published": {
+  "ez-149": [
+   "_SWuOOig_ps",
+   "TD397H2o454",
+   "DELwJ7YquDk",
+   "7KXfMXo-PD4"
+  ],
+  "ez-148": [
+   "x63Zn6XkwaA",
+   "2nVElwoIsoQ"
+  ],
+  "ez-147": [
+   "-6GKq_M550g",
+   "RLsI6ZWH3mw"
+  ],
+  "ez-146": [
+   "y90ADukzbvI"
+  ]
+ }
 }

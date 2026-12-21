@@ -133,7 +133,17 @@
    "dates": [],
    "angle": "الطمأنينة في الذكر، مش في حاجة تانية.",
    "package": "episodes/sk6",
-   "note": "Pool row sp-010. First سكينة episode in both shapes: 16x9 long + Short from the same lines."
+   "note": "Pool row sp-010. First سكينة episode in both shapes: 16x9 long + Short from the same lines.",
+   "published_ids": [
+    "B1lxjJrO_C0",
+    "HH7xeA1frmI"
+   ],
+   "published": "2026-12-21"
   }
- ]
+ ],
+ "published": {
+  "sk1": [
+   "pUmMtv9ipX0"
+  ]
+ }
 }

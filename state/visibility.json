@@ -1586,6 +1586,20 @@
    "shape": "short",
    "allowed": "public",
    "note": "declared by the upload step at public"
+  },
+  "ryOI46jS0x4": {
+   "episode": "gz-184",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": null,
+   "note": "declared 2026-12-21 from the channel read-back: it is public and was corrected in Studio"
+  },
+  "aMLSFNxvD28": {
+   "episode": "gz-184",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": null,
+   "note": "declared 2026-12-21 from the channel read-back: it is public and was corrected in Studio"
   }
  }
 }

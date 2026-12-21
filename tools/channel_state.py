@@ -107,13 +107,34 @@ def main():
         for v in missing:
             ep = owners.get(v["id"])
             if ep is None:
+                # Nothing in the repo says which episode this is. Leave it written
+                # down as unmatched: a wrong guess would bury a real video under
+                # another episode's queue row, which is how gz-184 got cut twice.
                 unknown_total += 1
-                print("   %s %s  no state file names it | %s" % (v["published"][:10], v["id"], v["title"][:44]))
+                un = queue.setdefault("unmatched", [])
+                if not any(u.get("id") == v["id"] for u in un):
+                    un.append({"id": v["id"], "title": v["title"],
+                               "published": v["published"][:10],
+                               "note": "غير مطابق: the feed has it, nothing in the repo names its episode"})
+                    if a.write:
+                        pass
+                print("   %s %s  غير مطابق: nothing in the repo names it | %s"
+                      % (v["published"][:10], v["id"], v["title"][:44]))
                 continue
             topic = topic_for(queue, ep)
             if topic is None:
+                # The episode is real and the video is on the channel, but the
+                # queue never got a row for it. Record it under "published" so the
+                # id is not lost, rather than inventing a topic row.
                 unknown_total += 1
-                print("   %s %s  %s owns it, but the queue has no topic %s" % (v["published"][:10], v["id"], ep, ep))
+                pub = queue.setdefault("published", {})
+                ids = list(pub.get(ep) or [])
+                if v["id"] not in ids:
+                    ids.append(v["id"])
+                    if a.write:
+                        pub[ep] = ids
+                print("   %s %s  %s owns it, no queue topic: recorded under published[%s]%s"
+                      % (v["published"][:10], v["id"], ep, ep, "" if a.write else " (report only)"))
                 continue
             ids = list(topic.get("published_ids") or [])
             if v["id"] not in ids:

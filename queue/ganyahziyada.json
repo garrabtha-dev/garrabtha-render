@@ -4459,7 +4459,12 @@
    },
    "check_urls": "https://www.jumia.com.eg/signal-whitening-toothpaste-50ml-134197364.html | https://www.jumia.com.eg/signal-al-anti-caries-toothpaste-120-ml-22679994.html",
    "build_notes": "رقم حسبناه إحنا من صفحتين: SIGNAL Whitening Toothpaste 50ml بـ43 جنيه، وSIGNAL al Anti-Caries Toothpaste - 120 ml بـ58 جنيه. سعر الوحدة: 0.86 مقابل 0.48 جنيه للملي، فرق 77.9%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
-   "angle": "unit_price"
+   "angle": "unit_price",
+   "published_ids": [
+    "ryOI46jS0x4",
+    "aMLSFNxvD28"
+   ],
+   "published": "2026-12-20"
   },
   {
    "id": "gz-185",

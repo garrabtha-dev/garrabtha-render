@@ -1,5 +1,5 @@
 {
- "read_at": "2026-12-21T09:36:24Z",
+ "read_at": "2026-12-21T09:38:02Z",
  "date": "2026-12-21",
  "channels": {
   "ezaytekhtar": {
@@ -7,7 +7,13 @@
    "subscribers": 3,
    "channel_views_cached": 7223,
    "videos_total": 121,
-   "watch_minutes_today": 0.0,
+   "watch_minutes_yesterday": 0.0,
+   "watch_date": "2026-12-20",
+   "watch_minutes_7d": 157.0,
+   "watch_window_7d": [
+    "2026-12-14",
+    "2026-12-20"
+   ],
    "videos": 132,
    "views_sum": 7631,
    "today": [
@@ -50,7 +56,13 @@
    "subscribers": 2,
    "channel_views_cached": 9335,
    "videos_total": 66,
-   "watch_minutes_today": 0.0,
+   "watch_minutes_yesterday": 0.0,
+   "watch_date": "2026-12-20",
+   "watch_minutes_7d": 100.0,
+   "watch_window_7d": [
+    "2026-12-14",
+    "2026-12-20"
+   ],
    "videos": 72,
    "views_sum": 9931,
    "today": []
@@ -60,7 +72,13 @@
    "subscribers": 0,
    "channel_views_cached": 4461,
    "videos_total": 57,
-   "watch_minutes_today": 0.0,
+   "watch_minutes_yesterday": 0.0,
+   "watch_date": "2026-12-20",
+   "watch_minutes_7d": 51.0,
+   "watch_window_7d": [
+    "2026-12-14",
+    "2026-12-20"
+   ],
    "videos": 63,
    "views_sum": 4462,
    "today": []
@@ -70,9 +88,15 @@
    "subscribers": 15,
    "channel_views_cached": 3355,
    "videos_total": 7,
-   "watch_minutes_today": 0.0,
+   "watch_minutes_yesterday": 0.0,
+   "watch_date": "2026-12-20",
+   "watch_minutes_7d": 7.0,
+   "watch_window_7d": [
+    "2026-12-14",
+    "2026-12-20"
+   ],
    "videos": 7,
-   "views_sum": 3559,
+   "views_sum": 3560,
    "today": [
     {
      "id": "HH7xeA1frmI",
@@ -85,7 +109,7 @@
     {
      "id": "B1lxjJrO_C0",
      "privacy": "public",
-     "views": 197,
+     "views": 198,
      "likes": 12,
      "published": "2026-12-21T05:20:38Z",
      "title": "القلب بيسكن بإيه؟ الآية بتقول حاجة واحدة"

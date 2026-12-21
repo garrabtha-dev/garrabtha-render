@@ -4450,7 +4450,7 @@
    },
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "published",
    "vote": {
     "chatgpt": "not asked this round",
     "gemini": "not asked this round",
@@ -4464,7 +4464,8 @@
     "ryOI46jS0x4",
     "aMLSFNxvD28"
    ],
-   "published": "2026-12-20"
+   "published": "2026-12-20",
+   "published_at": "2026-12-20"
   },
   {
    "id": "gz-185",
@@ -4615,10 +4616,16 @@
    "script": null,
    "cards": null,
    "package": "episodes/gz-193",
-   "status": "approved",
+   "status": "published",
    "check_urls": "https://www.amazon.eg/s?k=nescafe+3in1+original+18g+24+sachet | https://www.jumia.com.eg/nescafe-nescafe-3-in-1-coffee-18g-capacity-pack-of-24-sachets-134807391.html | https://www.jumia.com.eg/nescafe-3in1-original-18g-24-sachet-135133689.html",
    "angle": "unit_price",
-   "build_notes": "قراءة حية 21 ديسمبر 2026 الساعة 14:38 القاهرة. أمازون مصر: 143.50 (List 168، تقييم 4.4 من 5). جوميا: 225 (كان 250، خصم 10%، كمية قليلة، مفيش تقييمات، سكور البايع 66%)، و250 (وحدة واحدة، 2 تقييم موثّق، سكور البايع 80%). سعر الكيس: 5.98 / 9.38 / 10.42. الأغلى أغلى 74% للكيس، والوسط 57%. بديل لـgz-190 اللي كان مبني على قراءة 20 ديسمبر (243 و220) وبقى قديم. العنوان من غير أي سعر."
+   "build_notes": "قراءة حية 21 ديسمبر 2026 الساعة 14:38 القاهرة. أمازون مصر: 143.50 (List 168، تقييم 4.4 من 5). جوميا: 225 (كان 250، خصم 10%، كمية قليلة، مفيش تقييمات، سكور البايع 66%)، و250 (وحدة واحدة، 2 تقييم موثّق، سكور البايع 80%). سعر الكيس: 5.98 / 9.38 / 10.42. الأغلى أغلى 74% للكيس، والوسط 57%. بديل لـgz-190 اللي كان مبني على قراءة 20 ديسمبر (243 و220) وبقى قديم. العنوان من غير أي سعر.",
+   "published_ids": [
+    "H9xG3plDsaQ",
+    "NsrNw0HjLSY"
+   ],
+   "published": "2026-12-21",
+   "published_at": "2026-12-21T14:28:10Z"
   }
  ]
 }

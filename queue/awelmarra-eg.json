@@ -2785,7 +2785,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/aw-046",
-   "status": "unverified",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -2804,7 +2804,8 @@
    "source_hint": "Wikipedia Suez Canal",
    "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Suez Canal: a sea-level waterway with no locks, about 193 km, opened 1869. Gates pass. Unpublished. | UNVERIFIED: مسجل published ومفيش فيديو مطابق في القناة، تاريخ المطابقة 19 ديسمبر.",
    "voted_at": "2026-12-07T21:36:00Z",
-   "video_id": "JlN4iIO7M2Y"
+   "video_id": "JlN4iIO7M2Y",
+   "published_at": "2026-12-13T15:00:14Z"
   },
   {
    "id": "aw-047",
@@ -3359,7 +3360,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/aw-053",
-   "status": "unverified",
+   "status": "published",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -3378,7 +3379,8 @@
    "source_hint": "Wikipedia Bahariya Oasis",
    "note": "approved 3/3 (grok missing). Build must satisfy every tool condition verbatim. Built 2026-12-12 21:00 Cairo from Wikipedia, Bahariya Oasis: iron ore mining is one of the main sectors, and dinosaur fossils in the Bahariya Formation date to about 100 to 95 million years ago. Gates pass. Unpublished. | UNVERIFIED: مسجل published ومفيش فيديو مطابق في القناة، تاريخ المطابقة 19 ديسمبر.",
    "voted_at": "2026-12-07T21:36:00Z",
-   "video_id": "juPNZ4buP_8"
+   "video_id": "juPNZ4buP_8",
+   "published_at": "2026-12-13T15:00:14Z"
   },
   {
    "id": "aw-054",

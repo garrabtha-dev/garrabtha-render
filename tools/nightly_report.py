@@ -89,11 +89,14 @@ def main():
         nums = json.loads(nums_path.read_text(encoding="utf-8"))
         print("الأرقام (قراءة %s UTC، من Data API وAnalytics API):" % nums.get("read_at", "؟"))
         for ch, rec in (nums.get("channels") or {}).items():
-            wm = rec.get("watch_minutes_today")
+            wm = rec.get("watch_minutes_yesterday")
+            w7 = rec.get("watch_minutes_7d")
             if isinstance(wm, (int, float)):
-                wm_s = "%.0f دقيقة مشاهدة" % wm
+                wm_s = "مشاهدة امبارح %.0f دقيقة" % wm
+                if isinstance(w7, (int, float)):
+                    wm_s += " / آخر 7 أيام %.0f دقيقة" % w7
             else:
-                wm_s = "مش مقروءة: %s" % rec.get("watch_minutes_error", "؟")
+                wm_s = "ساعات المشاهدة مش مقروءة: %s" % rec.get("watch_minutes_error", "؟")
             print("   %-14s مشتركين=%s  مشاهدات=%s  النهاردة=%d  %s" % (
                 ch, rec.get("subscribers", "؟"), rec.get("views_sum", "؟"),
                 len(rec.get("today") or []), wm_s))

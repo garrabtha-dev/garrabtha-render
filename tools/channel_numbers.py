@@ -124,10 +124,22 @@ def main():
             rec.update(stats(cid, tok))
         except Exception as e:
             rec["stats_error"] = str(e)
-        mins, why = watch_minutes(cid, tok, day, day)
-        rec["watch_minutes_today"] = mins
+        # YouTube Analytics lags: today's minutes are usually not there yet, and a
+        # zero from a lagging report is not the same as zero watch time. So read
+        # yesterday and the seven days before it, and label the window.
+        d = dt.date.fromisoformat(day)
+        y = (d - dt.timedelta(days=1)).isoformat()
+        w0 = (d - dt.timedelta(days=7)).isoformat()
+        mins, why = watch_minutes(cid, tok, y, y)
+        rec["watch_minutes_yesterday"] = mins
+        rec["watch_date"] = y
         if why:
             rec["watch_minutes_error"] = why
+        mins7, why7 = watch_minutes(cid, tok, w0, y)
+        rec["watch_minutes_7d"] = mins7
+        rec["watch_window_7d"] = [w0, y]
+        if why7 and not why:
+            rec["watch_minutes_error"] = why7
         try:
             ids = uploads(cid, tok)
             vids, todays = [], []
@@ -152,7 +164,7 @@ def main():
         out["channels"][name] = rec
         print("%s: subs=%s views=%s videos=%s today=%s watch_min=%s%s" % (
             name, rec.get("subscribers"), rec.get("views_sum"), rec.get("videos"),
-            len(rec.get("today") or []), rec.get("watch_minutes_today"),
+            len(rec.get("today") or []), rec.get("watch_minutes_yesterday"),
             "" if not rec.get("watch_minutes_error") else " (%s)" % rec["watch_minutes_error"]))
         for v in rec.get("today") or []:
             print("   %s %s views=%d %s" % (v["published"][11:16], v["id"], v["views"], v["title"][:48]))

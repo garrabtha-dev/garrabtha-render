@@ -213,6 +213,9 @@ jobs:
           fi
           mkdir -p "episodes/$slug/audio"
           cp "$src"/*.m4a "episodes/$slug/audio/"
+          # which engine made the clips travels with them: without this the state
+          # file cannot say an episode went out in the local voice (2026-12-21)
+          [ -f "$src/voice.json" ] && cp "$src/voice.json" "episodes/$slug/audio/" || true
           ls -l "episodes/$slug/audio" | head
 
       # The voice is generated, not recorded: narration.json is the script and

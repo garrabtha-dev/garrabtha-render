@@ -11,6 +11,10 @@
   },
   "run_id": "50820871713",
   "privacy": "public",
-  "uploaded_at": "2026-12-21T14:28:10Z"
- }
+  "uploaded_at": "2026-12-21T14:28:10Z",
+  "voice_engine": "piper",
+  "piper_clips": 51,
+  "voice_source": "audio run 50819123491 log: the probe passed on edge-tts, edge refused clip 36, the episode was redone on piper - 51 clip(s) in piper"
+ },
+ "published_at": "2026-12-21T14:28:10Z"
 }

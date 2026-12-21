@@ -683,6 +683,16 @@ jobs:
           rb["run_id"] = run or None
           rb["privacy"] = privacy
           rb["uploaded_at"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          # which voice made it: edge-tts is the default, piper is the local fallback
+          # (main, 2026-12-21). The nightly report names any episode that used it.
+          vj = pathlib.Path("episodes") / ep / "audio" / "voice.json"
+          if vj.exists():
+              try:
+                  voice = json.loads(vj.read_text(encoding="utf-8"))
+                  rb["voice_engine"] = voice.get("engine")
+                  rb["piper_clips"] = sum(1 for v in (voice.get("engine_by_clip") or {}).values() if v == "piper")
+              except Exception as e:
+                  print("could not read %s: %s" % (vj, e))
           path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
           print("recorded %d id(s) and run %s in %s" % (len(ids), run, path))
           PY

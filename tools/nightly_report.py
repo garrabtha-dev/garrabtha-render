@@ -126,6 +126,20 @@ def main():
         print("مفيش state/numbers.json لسه: المشاهدات والمشتركين ما اتقروش. شغّل workflow channel-numbers.")
         print()
 
+    # One line when an episode went out in the local voice instead of edge-tts:
+    # main asked to be told, not to have to hear it.
+    piper = []
+    for f in (ROOT / "state").glob("*.json"):
+        try:
+            st = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if (st.get("read_back") or {}).get("voice_engine") == "piper":
+            piper.append(st.get("episode") or f.stem)
+    if piper:
+        print("صوت محلي (Piper) بدل edge-tts: %s" % "، ".join(sorted(piper)))
+        print()
+
     runs, err = api("/repos/%s/actions/runs?per_page=100" % REPO)
     if runs is None:
         print("الرنات: تعذّرت القراءة (%s)" % err)

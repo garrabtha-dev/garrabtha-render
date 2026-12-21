@@ -4605,6 +4605,20 @@
    "check_urls": "https://www.jumia.com.eg/nescafe-nescafe-gold-3-in-1-12-sachets-134859201.html | https://www.jumia.com.eg/nescafe-gold-3in1-21g-12-sachet-130130976.html",
    "build_notes": "رقم حسبناه إحنا من صفحتين: Nescafe Nescafé Gold 3 in 1, 12 sachets بـ243 جنيه، وNescafe Gold 3in1 21g - 12 sachet بـ195 جنيه. سعر الوحدة: 20.25 مقابل 16.25 جنيه للكيس، فرق 24.6%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
    "angle": "unit_price"
+  },
+  {
+   "id": "gz-193",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "نفس كيس النسكافيه تلات أسعار: مين اللي بيدفع أكتر؟",
+   "hook": "نفس الكيس 24 كيس × 18 جرام: 143.50 على أمازون، و225 و250 على جوميا.",
+   "script": null,
+   "cards": null,
+   "package": "episodes/gz-193",
+   "status": "approved",
+   "check_urls": "https://www.amazon.eg/s?k=nescafe+3in1+original+18g+24+sachet | https://www.jumia.com.eg/nescafe-nescafe-3-in-1-coffee-18g-capacity-pack-of-24-sachets-134807391.html | https://www.jumia.com.eg/nescafe-3in1-original-18g-24-sachet-135133689.html",
+   "angle": "unit_price",
+   "build_notes": "قراءة حية 21 ديسمبر 2026 الساعة 14:38 القاهرة. أمازون مصر: 143.50 (List 168، تقييم 4.4 من 5). جوميا: 225 (كان 250، خصم 10%، كمية قليلة، مفيش تقييمات، سكور البايع 66%)، و250 (وحدة واحدة، 2 تقييم موثّق، سكور البايع 80%). سعر الكيس: 5.98 / 9.38 / 10.42. الأغلى أغلى 74% للكيس، والوسط 57%. بديل لـgz-190 اللي كان مبني على قراءة 20 ديسمبر (243 و220) وبقى قديم. العنوان من غير أي سعر."
   }
  ]
 }

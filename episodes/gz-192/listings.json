@@ -1,0 +1,43 @@
+{
+ "_note": "معجون سيجنال: 50 مل بـ43 و120 مل بـ58. الأرقام من صفحتي الإعلان، مقروءتين لايف في المتصفح 2026-12-21.",
+ "read_at": "2026-12-21T10:17:00+02:00",
+ "footer": "الأسعار يوم 21 ديسمبر 2026 — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "a",
+  "02": "b"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 43,
+   "was": 200,
+   "host": "jumia.com.eg",
+   "name": "SIGNAL Whitening Toothpaste 50ml",
+   "url": "https://www.jumia.com.eg/signal-whitening-toothpaste-50ml-134197364.html"
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 58,
+   "was": 60,
+   "host": "jumia.com.eg",
+   "name": "SIGNAL al Anti-Caries Toothpaste 120 ml",
+   "url": "https://www.jumia.com.eg/signal-al-anti-caries-toothpaste-120-ml-22679994.html"
+  }
+ ]
+}

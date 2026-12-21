@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""The numbers a report needs: subscribers, views, watch hours, per channel.
+
+Nothing here reads the queue. Subscribers and per-video views come from the Data
+API; watch hours come from the Analytics API (estimatedMinutesWatched), which
+needs the yt-analytics.readonly scope on the channel's grant. When a scope is
+missing this prints that it is missing and carries on, so one channel's gap does
+not empty the report.
+
+Writes state/numbers.json (the shape tools/nightly_report.py reads) and prints a
+summary. Each channel is read with its own secrets:
+
+  EZ_CLIENT_ID/EZ_CLIENT_SECRET/EZ_REFRESH_TOKEN
+  AW_...  GZ_...  SK_...
+
+  python3 tools/channel_numbers.py
+  python3 tools/channel_numbers.py --date 2026-12-21 --out state/numbers.json
+"""
+import argparse, datetime as dt, json, os, sys, urllib.error, urllib.parse, urllib.request
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+from youtube_upload import access_token  # noqa: E402
+
+API = "https://www.googleapis.com/youtube/v3"
+ANALYTICS = "https://youtubeanalytics.googleapis.com/v2/reports"
+CAIRO = ZoneInfo("Africa/Cairo")
+CHANNELS = [
+    ("ezaytekhtar", "UCdu9fVNfhWCRkqsBrBGvefg", "YT"),
+    ("awelmarra-eg", "UCXm8vdv9eljhySa9HjHPaOQ", "AW"),
+    ("ganyahziyada", "UCUyFKrHzfTXHlo7dj-HFqjw", "GZ"),
+    ("sakina-egypt", "UCxC-3g835bzMyIvTZ5Ba-Ag", "SK"),
+]
+
+
+def get(url, token):
+    req = urllib.request.Request(url, headers={"Authorization": "Bearer " + token})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)
+
+
+def channel_token(prefix):
+    """access_token() reads YT_*; point them at this channel's secrets for one call."""
+    cid = os.environ.get(prefix + "_CLIENT_ID", "").strip()
+    sec = os.environ.get(prefix + "_CLIENT_SECRET", "").strip()
+    ref = os.environ.get(prefix + "_REFRESH_TOKEN", "").strip()
+    if not (cid and sec and ref):
+        return None, "no %s_* secrets in this environment" % prefix
+    saved = {k: os.environ.get("YT_" + k) for k in ("CLIENT_ID", "CLIENT_SECRET", "REFRESH_TOKEN")}
+    os.environ.update({"YT_CLIENT_ID": cid, "YT_CLIENT_SECRET": sec, "YT_REFRESH_TOKEN": ref})
+    try:
+        tok = access_token()
+    finally:
+        for k, v in saved.items():
+            if v is None:
+                os.environ.pop("YT_" + k, None)
+            else:
+                os.environ["YT_" + k] = v
+    return tok, (None if tok else "the refresh did not return a token")
+
+
+def uploads(channel, token):
+    ids, page = [], None
+    while True:
+        p = {"part": "contentDetails", "playlistId": "UU" + channel[2:], "maxResults": 50}
+        if page:
+            p["pageToken"] = page
+        body = get(API + "/playlistItems?" + urllib.parse.urlencode(p), token)
+        ids += [i["contentDetails"]["videoId"] for i in body.get("items", [])]
+        page = body.get("nextPageToken")
+        if not page:
+            return ids
+
+
+def stats(channel, token):
+    body = get(API + "/channels?" + urllib.parse.urlencode(
+        {"part": "statistics", "id": channel}), token)
+    for it in body.get("items", []):
+        s = it.get("statistics", {})
+        return {"subscribers": int(s.get("subscriberCount", 0)),
+                "channel_views_cached": int(s.get("viewCount", 0)),
+                "videos_total": int(s.get("videoCount", 0))}
+    return {}
+
+
+def watch_minutes(channel, token, start, end):
+    """estimatedMinutesWatched for a date range, or None with the reason."""
+    q = {"ids": "channel==" + channel, "startDate": start, "endDate": end,
+         "metrics": "estimatedMinutesWatched,averageViewDuration"}
+    try:
+        body = get(ANALYTICS + "?" + urllib.parse.urlencode(q), token)
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode()[:300]
+        if e.code == 403:
+            return None, "analytics scope missing or not granted (403)"
+        return None, "analytics %d: %s" % (e.code, detail)
+    except Exception as e:
+        return None, str(e)
+    rows = body.get("rows") or []
+    if not rows:
+        return 0.0, None
+    return float(rows[0][0]), None
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--date", default=None, help="YYYY-MM-DD in Cairo (default today)")
+    ap.add_argument("--out", default="state/numbers.json")
+    a = ap.parse_args()
+    day = a.date or dt.datetime.now(CAIRO).strftime("%Y-%m-%d")
+    read_at = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    out = {"read_at": read_at, "date": day, "channels": {}, "source": "YouTube Data API + Analytics API"}
+    for name, cid, prefix in CHANNELS:
+        rec = {"channel_id": cid}
+        tok, err = channel_token(prefix)
+        if not tok:
+            rec["error"] = err
+            out["channels"][name] = rec
+            print("%s: %s" % (name, err))
+            continue
+        try:
+            rec.update(stats(cid, tok))
+        except Exception as e:
+            rec["stats_error"] = str(e)
+        mins, why = watch_minutes(cid, tok, day, day)
+        rec["watch_minutes_today"] = mins
+        if why:
+            rec["watch_minutes_error"] = why
+        try:
+            ids = uploads(cid, tok)
+            vids, todays = [], []
+            for i in range(0, len(ids), 50):
+                body = get(API + "/videos?" + urllib.parse.urlencode(
+                    {"part": "snippet,status,statistics", "id": ",".join(ids[i:i + 50])}), tok)
+                for v in body.get("items", []):
+                    st = v.get("statistics", {})
+                    row = {"id": v["id"], "privacy": v["status"]["privacyStatus"],
+                           "views": int(st.get("viewCount", 0)),
+                           "likes": int(st.get("likeCount", 0)),
+                           "published": v["snippet"]["publishedAt"],
+                           "title": v["snippet"]["title"]}
+                    vids.append(row)
+                    if dt.datetime.fromisoformat(row["published"].replace("Z", "+00:00")).astimezone(CAIRO).strftime("%Y-%m-%d") == day:
+                        todays.append(row)
+            rec["videos"] = len(vids)
+            rec["views_sum"] = sum(v["views"] for v in vids if v["privacy"] == "public")
+            rec["today"] = sorted(todays, key=lambda r: r["published"])
+        except Exception as e:
+            rec["videos_error"] = str(e)
+        out["channels"][name] = rec
+        print("%s: subs=%s views=%s videos=%s today=%s watch_min=%s%s" % (
+            name, rec.get("subscribers"), rec.get("views_sum"), rec.get("videos"),
+            len(rec.get("today") or []), rec.get("watch_minutes_today"),
+            "" if not rec.get("watch_minutes_error") else " (%s)" % rec["watch_minutes_error"]))
+        for v in rec.get("today") or []:
+            print("   %s %s views=%d %s" % (v["published"][11:16], v["id"], v["views"], v["title"][:48]))
+    p = Path(a.out)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print("wrote %s" % p)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

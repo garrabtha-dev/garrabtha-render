@@ -84,6 +84,26 @@ def main():
             print("   (شكل %d فيديو مش معروف)" % len(unknown))
         print()
 
+    nums_path = ROOT / "state" / "numbers.json"
+    if nums_path.exists():
+        nums = json.loads(nums_path.read_text(encoding="utf-8"))
+        print("الأرقام (قراءة %s UTC، من Data API وAnalytics API):" % nums.get("read_at", "؟"))
+        for ch, rec in (nums.get("channels") or {}).items():
+            wm = rec.get("watch_minutes_today")
+            if isinstance(wm, (int, float)):
+                wm_s = "%.0f دقيقة مشاهدة" % wm
+            else:
+                wm_s = "مش مقروءة: %s" % rec.get("watch_minutes_error", "؟")
+            print("   %-14s مشتركين=%s  مشاهدات=%s  النهاردة=%d  %s" % (
+                ch, rec.get("subscribers", "؟"), rec.get("views_sum", "؟"),
+                len(rec.get("today") or []), wm_s))
+            for v in rec.get("today") or []:
+                print("      %s https://youtu.be/%s مشاهدات=%d" % (v["id"], v["id"], v["views"]))
+        print()
+    else:
+        print("مفيش state/numbers.json لسه: المشاهدات والمشتركين ما اتقروش. شغّل workflow channel-numbers.")
+        print()
+
     runs, err = api("/repos/%s/actions/runs?per_page=100" % REPO)
     if runs is None:
         print("الرنات: تعذّرت القراءة (%s)" % err)

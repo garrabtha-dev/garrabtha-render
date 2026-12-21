@@ -1,0 +1,354 @@
+{
+ "template": "card_hold",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png",
+   "cards/06_{shape}.png",
+   "cards/07_{shape}.png",
+   "cards/08_{shape}.png",
+   "cards/09_{shape}.png",
+   "cards/10_{shape}.png",
+   "cards/11_{shape}.png",
+   "cards/12_{shape}.png",
+   "cards/13_{shape}.png",
+   "cards/14_{shape}.png",
+   "cards/15_{shape}.png",
+   "cards/16_{shape}.png",
+   "cards/17_{shape}.png",
+   "cards/18_{shape}.png",
+   "cards/19_{shape}.png",
+   "cards/20_{shape}.png",
+   "cards/21_{shape}.png",
+   "cards/22_{shape}.png",
+   "cards/23_{shape}.png",
+   "cards/24_{shape}.png",
+   "cards/25_{shape}.png",
+   "cards/26_{shape}.png",
+   "cards/27_{shape}.png",
+   "cards/28_{shape}.png",
+   "cards/29_{shape}.png",
+   "cards/30_{shape}.png",
+   "cards/31_{shape}.png",
+   "cards/32_{shape}.png",
+   "cards/33_{shape}.png",
+   "cards/34_{shape}.png",
+   "cards/35_{shape}.png",
+   "cards/36_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "143.50 / 225 / 250",
+    "bullets": [
+     "نفس الكيس",
+     "24 كيس"
+    ]
+   },
+   {
+    "headline": "الفرق 106.50 جنيه",
+    "bullets": [
+     "على نفس الكيس بالظبط"
+    ]
+   },
+   {
+    "headline": "24 كيس، كل كيس 18 جرام",
+    "bullets": [
+     "نفس البراند"
+    ]
+   },
+   {
+    "headline": "سعر الكيس مش سعر العلبة",
+    "bullets": [
+     "الحسبة اللي بتفرق"
+    ]
+   },
+   {
+    "headline": "الكيس بـ5.98 جنيه",
+    "bullets": [
+     "عند 143.50 جنيه"
+    ]
+   },
+   {
+    "headline": "الكيس بـ9.38 جنيه",
+    "bullets": [
+     "عند 225"
+    ]
+   },
+   {
+    "headline": "الكيس بـ10.42 جنيه",
+    "bullets": [
+     "عند 250"
+    ]
+   },
+   {
+    "headline": "أغلى 74% للكيس الواحد",
+    "bullets": [
+     "من الأرخص"
+    ]
+   },
+   {
+    "headline": "الوسط أغلى 57% للكيس",
+    "bullets": [
+     "الوسط"
+    ]
+   },
+   {
+    "headline": "مش مكتوبة على الرف",
+    "bullets": [
+     "لازم تحسبها بنفسك"
+    ]
+   },
+   {
+    "headline": "143.50، وقبل كده 168",
+    "bullets": [
+     "المكان الأول"
+    ]
+   },
+   {
+    "headline": "225، وكان 250",
+    "bullets": [
+     "الخصم 10% من 250"
+    ]
+   },
+   {
+    "headline": "التالت 250",
+    "bullets": [
+     "من غير خصم مكتوب"
+    ]
+   },
+   {
+    "headline": "تلات أسعار",
+    "bullets": [
+     "نفس المنتج",
+     "نفس عدد الأكياس"
+    ]
+   },
+   {
+    "headline": "غير السعر: الكمية المتاحة",
+    "bullets": [
+     "بص على حاجة تانية"
+    ]
+   },
+   {
+    "headline": "كمية قليلة",
+    "bullets": [
+     "المكان التاني"
+    ]
+   },
+   {
+    "headline": "1 وحدة بس",
+    "bullets": [
+     "المكان التالت"
+    ]
+   },
+   {
+    "headline": "مفيش تقييمات",
+    "bullets": [
+     "المكان التاني"
+    ]
+   },
+   {
+    "headline": "2 تقييم موثّق",
+    "bullets": [
+     "المكان التالت"
+    ]
+   },
+   {
+    "headline": "سكور البايع 66 من 100",
+    "bullets": [
+     "التقييم مقبول"
+    ]
+   },
+   {
+    "headline": "سكور البايع 80 من 100",
+    "bullets": [
+     "التقييم ممتاز"
+    ]
+   },
+   {
+    "headline": "السعر مش الحاجة الوحيدة",
+    "bullets": [
+     "اللي مختلفة"
+    ]
+   },
+   {
+    "headline": "مش حكم على الجودة",
+    "bullets": [
+     "ده اللي الصفحة بتقوله"
+    ]
+   },
+   {
+    "headline": "ثواني على الآلة الحاسبة",
+    "bullets": [
+     "الحسبة كلها"
+    ]
+   },
+   {
+    "headline": "اضرب في مية واقسم على الأكياس",
+    "bullets": [
+     "السعر في مية"
+    ]
+   },
+   {
+    "headline": "الناتج الأقل",
+    "bullets": [
+     "الكيس أرخص"
+    ]
+   },
+   {
+    "headline": "محتاج الرقمين",
+    "bullets": [
+     "مش محتاج الإعلان"
+    ]
+   },
+   {
+    "headline": "على 24 كيس",
+    "bullets": [
+     "الفرق بيتراكم"
+    ]
+   },
+   {
+    "headline": "بيتكرر كل شهر",
+    "bullets": [
+     "لو بتشتري كل شهر"
+    ]
+   },
+   {
+    "headline": "خد بالك",
+    "bullets": [
+     "الأرخص ليه شروط كمان"
+    ]
+   },
+   {
+    "headline": "الشحن والتوصيل",
+    "bullets": [
+     "بص عليهم قبل ما تقرر"
+    ]
+   },
+   {
+    "headline": "يمكن ماتلاقيهاش بكره",
+    "bullets": [
+     "الكمية قليلة"
+    ]
+   },
+   {
+    "headline": "سعر وكمية وشحن وبايع",
+    "bullets": [
+     "القرار مش سعر بس"
+    ]
+   },
+   {
+    "headline": "مراجعة أسعار",
+    "bullets": [
+     "مش تجربة عملية",
+     "مش تقييم للطعم"
+    ]
+   },
+   {
+    "headline": "الأسعار بتتغير",
+    "bullets": [
+     "لحظة قراءة الصفحة"
+    ]
+   },
+   {
+    "headline": "افتح الصفحات",
+    "bullets": [
+     "احسب سعر الكيس بنفسك"
+    ]
+   },
+   {
+    "headline": "الرقم على الصفحة مش اللي بتدفعه",
+    "bullets": [
+     "اقرا شروط الشحن"
+    ]
+   }
+  ],
+  "badge": "جنيه زيادة",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "الأسعار لحظة قراءة 21 ديسمبر 2026 الساعة 14:38 القاهرة، وبتتغير"
+ }
+}

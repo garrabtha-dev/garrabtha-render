@@ -1,0 +1,32 @@
+{
+ "read_at": "2026-12-21T14:38:00+02:00",
+ "note": "تلات عروض لنفس الكيس: 24 كيس × 18 جرام من نسكافيه 3 في 1 الأصلي. أمازون مصر اتقرا النهاردة والتسعيرة 143.50 (قبلها 168)، وجوميا صفحتين: 225 (كان 250) و250.",
+ "cards": [
+  {
+   "id": "listing_amazon",
+   "store": "Amazon.eg",
+   "price": 143.5,
+   "host": "amazon.eg",
+   "url": "https://www.amazon.eg/s?k=nescafe+3in1+original+18g+24+sachet&tag=1234560c6b-21",
+   "note": "Nescafe 3in1 Original 18g - 24 sachet، EGP 143.50، List: EGP 168.00، تقييم 4.4 من 5. الرابط صفحة نتايج البحث اللي اتقرا منها السعر"
+  },
+  {
+   "id": "listing_jumia_a",
+   "store": "Jumia",
+   "price": 225,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/nescafe-nescafe-3-in-1-coffee-18g-capacity-pack-of-24-sachets-134807391.html",
+   "note": "EGP 225.00، كان EGP 250.00 بخصم 10%، Few units left، مفيش تقييمات، سكور البايع 66%"
+  },
+  {
+   "id": "listing_jumia_b",
+   "store": "Jumia",
+   "price": 250,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/nescafe-3in1-original-18g-24-sachet-135133689.html",
+   "note": "EGP 250.00 من غير خصم، 1 units left، 2 verified ratings، سكور البايع 80%"
+  }
+ ],
+ "footer": "الأسعار لحظة قراءة 21 ديسمبر 2026 الساعة 14:38 القاهرة، وبتتغير",
+ "build_cards": false
+}

@@ -24,6 +24,10 @@ GATES = [
     ("opening card",        ["tools/check_opening_card.py", "--episode", "{ep}"]),
     ("cards vs narration",  ["tools/check_cards.py", "--episode", "{ep}"]),
     ("sources",             ["tools/check_sources.py", "--episode", "{ep}"]),
+    # A literal number typed into a line fails the build: prices must come from a
+    # field reference. This gate lives in expand_lines and the render runs it, so a
+    # preflight that skips it is a preflight that lets a dispatch fail.
+    ("no typed numbers",    ["tools/expand_lines.py", "--episode", "{ep}", "--check"]),
     ("spoken prices",       ["tools/check_prices.py", "--episode", "{ep}"]),
     ("facts",               ["tools/check_facts.py", "--episode", "{ep}"]),
     ("derived numbers",     ["tools/check_derived.py", "--episode", "{ep}"]),

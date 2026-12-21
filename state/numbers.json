@@ -1,5 +1,5 @@
 {
- "read_at": "2026-12-21T18:39:36Z",
+ "read_at": "2026-12-21T19:28:59Z",
  "date": "2026-12-21",
  "channels": {
   "ezaytekhtar": {
@@ -22,7 +22,7 @@
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
    "videos": 132,
-   "views_sum": 7657,
+   "views_sum": 7660,
    "today": [
     {
      "id": "TD397H2o454",
@@ -84,8 +84,8 @@
   "ganyahziyada": {
    "channel_id": "UCUyFKrHzfTXHlo7dj-HFqjw",
    "subscribers": 0,
-   "channel_views_cached": 4461,
-   "videos_total": 57,
+   "channel_views_cached": 4462,
+   "videos_total": 60,
    "watch_date": "2026-12-20",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
    "watch_minutes_latest": 3.0,
@@ -124,7 +124,7 @@
   "sakina-egypt": {
    "channel_id": "UCxC-3g835bzMyIvTZ5Ba-Ag",
    "subscribers": 15,
-   "channel_views_cached": 3578,
+   "channel_views_cached": 3355,
    "videos_total": 7,
    "watch_date": "2026-12-20",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
@@ -141,7 +141,7 @@
    "subs_gained_7d": 3,
    "subs_per_1000_views_7d": 30.3,
    "videos": 7,
-   "views_sum": 3604,
+   "views_sum": 3603,
    "today": [
     {
      "id": "HH7xeA1frmI",

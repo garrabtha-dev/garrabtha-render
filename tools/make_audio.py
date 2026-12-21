@@ -63,6 +63,19 @@ def main():
     outdir.mkdir(exist_ok=True)
 
     todo = keys if not args.only else [k for k in keys if k in set(args.only)]
+    if not args.only:
+        # Resume, don't restart. A burst of 1006 refusals costs up to seven minutes
+        # per clip at twelve tries with a doubling pause, and until now a second
+        # attempt began again at clip 00 and threw away every clip the first one
+        # made: on 2026-12-21 gz-193 spent thirty minutes on the voice step, was
+        # cancelled, and the retry had nothing to start from. A clip that is already
+        # there is not made again, so a re-dispatch continues from the first gap.
+        have = outdir
+        todo = [k for k in todo
+                if not ((have / ("%s.m4a" % k)).exists() and (have / ("%s.m4a" % k)).stat().st_size > 0)]
+        if not todo:
+            print("all %d clips already present for %s" % (len(keys), args.episode))
+            return 0
     for k in todo:
         text = expand(lines[k], narration, listings)
         with tempfile.TemporaryDirectory() as td:

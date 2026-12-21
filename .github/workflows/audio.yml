@@ -73,6 +73,9 @@ jobs:
           done
 
       - name: Keep the clips as an artifact
+        # always(): a failed batch still hands over the clips it did make, so the
+        # next dispatch resumes instead of starting from nothing.
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: audio-batch

@@ -93,65 +93,62 @@ def main():
     # Once edge-tts has refused a clip outright, the rest of the episode goes to the
     # local voice: waiting twelve attempts (about seven minutes) per clip on a service
     # that is already refusing is how a thirty-minute stall happened on 2026-12-21.
-    sticky_piper = os.environ.get("TTS_ENGINE", "").strip().lower() == "piper"
+    forced = os.environ.get("TTS_ENGINE", "").strip().lower()
     edge_attempts = int(os.environ.get("EDGE_ATTEMPTS", "4"))
     todo = keys if not args.only else [k for k in keys if k in set(args.only)]
     if not args.only:
-        # Resume, don't restart. A burst of 1006 refusals costs up to seven minutes
-        # per clip at twelve tries with a doubling pause, and until now a second
-        # attempt began again at clip 00 and threw away every clip the first one
-        # made: on 2026-12-21 gz-193 spent thirty minutes on the voice step, was
-        # cancelled, and the retry had nothing to start from. A clip that is already
-        # there is not made again, so a re-dispatch continues from the first gap.
-        have = outdir
+        # Resume, don't restart. A second attempt used to begin again at clip 00 and
+        # throw away every clip the first one made: on 2026-12-21 gz-193 spent thirty
+        # minutes on the voice step, was cancelled, and the retry had nothing.
         todo = [k for k in todo
-                if not ((have / ("%s.m4a" % k)).exists() and (have / ("%s.m4a" % k)).stat().st_size > 0)]
+                if not ((outdir / ("%s.m4a" % k)).exists()
+                        and (outdir / ("%s.m4a" % k)).stat().st_size > 0)]
         if not todo:
             print("all %d clips already present for %s" % (len(keys), args.episode))
             return 0
-    for k in todo:
+
+    def edge_clip(text, rate, mp3):
+        cmd = ["edge-tts", "--voice", tts["voice"], "--rate", rate,
+               "--text", text, "--write-media", str(mp3)]
+        for attempt in range(edge_attempts):
+            r = subprocess.run(cmd, capture_output=True, text=True)
+            if r.returncode == 0 and mp3.exists() and mp3.stat().st_size > 0:
+                return True
+            print("  edge retry %d (%s)"
+                  % (attempt + 1, (r.stderr or r.stdout).strip().splitlines()[-1][:90]))
+            time.sleep(min(45, 3 * (2 ** attempt)))
+        return False
+
+    def probe_edge():
+        """One short line decides the voice for the whole episode.
+
+        A switch mid-episode would put two different voices in one video, which is
+        worse than not shipping it (main, 2026-12-21). So the engine is chosen once,
+        before the first clip, and never changes inside an episode.
+        """
+        with tempfile.TemporaryDirectory() as td:
+            return edge_clip("اختبار الصوت", tts["rate"], Path(td) / "probe.mp3")
+
+    if forced == "piper":
+        engine = "piper"
+    elif forced in ("edge-tts", "edge"):
+        engine = "edge-tts"
+    else:
+        engine = "edge-tts" if probe_edge() else "piper"
+    print("voice: %s for the whole episode (%s)" % (engine, "forced" if forced else "probe"))
+
+    def synth(k, engine):
+        """Returns (ok, text). Writes audio/<k>.m4a."""
         text = expand(lines[k], narration, listings)
         with tempfile.TemporaryDirectory() as td:
             mp3 = Path(td) / "clip.mp3"
-            # a clip may override the rate: the second-beat test (docs/retention-
-            # baseline-2026-12-16.md) needs the opening number to land inside two
-            # seconds, and at the normal rate a two-word Arabic line measured 2.42s.
             rate = (narration.get("tts_rate_by_clip") or {}).get(k) or tts["rate"]
-            cmd = ["edge-tts", "--voice", tts["voice"], "--rate", rate,
-                   "--text", text, "--write-media", str(mp3)]
-            # the free endpoint drops bursts of connections (close code 1006) for
-            # a few seconds at a time, measured 2026-12-07: one batch gave 1 of 3
-            # and the next gave 4 of 4 within a minute. Six tries with a doubling
-            # pause rides a burst out; a five-minute render should not die on it.
-            # measured again 2026-12-07 19:32: six tries with a doubling pause all
-            # hit 1006 on clip 00 and cost 2m20s, so a burst can outlast six. Twelve
-            # tries capped at 45s rides out roughly seven minutes of refusal.
-            if sticky_piper:
+            if engine == "piper":
                 ok, why = piper_say(text, mp3, rate)
                 if not ok:
                     raise SystemExit("piper failed on clip %s: %s" % (k, why))
-                engine_by_clip[k] = "piper"
-            else:
-                for attempt in range(edge_attempts):
-                    r = subprocess.run(cmd, capture_output=True, text=True)
-                    if r.returncode == 0 and mp3.exists() and mp3.stat().st_size > 0:
-                        break
-                    if attempt == edge_attempts - 1:
-                        # edge-tts is down for this clip. Piper is local: no network,
-                        # no burst to ride out. main, 2026-12-21: a channel with a
-                        # Piper voice beats a channel with no episode, and the report
-                        # says so in one line.
-                        ok, why = piper_say(text, mp3, rate)
-                        if ok:
-                            print("  clip %s: edge-tts refused, made with piper; "
-                                  "the rest of this episode stays on piper" % k)
-                            engine_by_clip[k] = "piper"
-                            sticky_piper = True
-                            break
-                        raise SystemExit("edge-tts failed on clip %s: %s (and %s)"
-                                         % (k, (r.stderr or r.stdout)[-400:], why))
-                    print("  clip %s: retry %d (%s)" % (k, attempt + 1, (r.stderr or r.stdout).strip().splitlines()[-1][:90]))
-                    time.sleep(min(45, 3 * (2 ** attempt)))
+            elif not edge_clip(text, rate, mp3):
+                return False, text
             m4a = outdir / ("%s.m4a" % k)
             r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(mp3),
                                 "-ac", "1", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", str(m4a)],
@@ -162,6 +159,28 @@ def main():
                               "-of", "default=nw=1:nk=1", str(outdir / ("%s.m4a" % k))],
                              capture_output=True, text=True).stdout.strip()
         print("%s %.2fs %s" % (k, float(dur or 0), text[:70]))
+        return True, text
+
+    for k in todo:
+        ok, _text = synth(k, engine)
+        if ok:
+            engine_by_clip[k] = engine
+            continue
+        if engine == "edge-tts" and not args.only:
+            # edge-tts died after the probe passed. One voice per episode matters more
+            # than the clips already made, so the episode starts again on piper.
+            print("edge-tts refused clip %s: redoing the whole episode on piper" % k)
+            for f in outdir.glob("*.m4a"):
+                f.unlink()
+            engine = "piper"
+            engine_by_clip.clear()
+            for kk in keys:
+                ok2, _ = synth(kk, "piper")
+                if not ok2:
+                    raise SystemExit("piper failed on clip %s" % kk)
+                engine_by_clip[kk] = "piper"
+            break
+        raise SystemExit("edge-tts failed on clip %s" % k)
 
     # Which engine made which clip, so a report can say "this episode is in the
     # local voice" instead of leaving it to be noticed by ear.

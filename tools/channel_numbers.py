@@ -100,7 +100,8 @@ def watch_minutes(channel, token, start, end):
         return None, str(e)
     rows = body.get("rows") or []
     if not rows:
-        return 0.0, None
+        # No row is not zero watch time: Analytics has not filled that day in yet.
+        return None, "no row for that day (Analytics lags a day or more)"
     return float(rows[0][0]), None
 
 
@@ -135,6 +136,15 @@ def main():
         rec["watch_date"] = y
         if why:
             rec["watch_minutes_error"] = why
+        if mins is None:
+            # ask for the newest day Analytics will actually answer for
+            for back in (2, 3, 4):
+                probe = (d - dt.timedelta(days=back)).isoformat()
+                pm, pw = watch_minutes(cid, tok, probe, probe)
+                if pm is not None:
+                    rec["watch_minutes_latest"] = pm
+                    rec["watch_date_latest"] = probe
+                    break
         mins7, why7 = watch_minutes(cid, tok, w0, y)
         rec["watch_minutes_7d"] = mins7
         rec["watch_window_7d"] = [w0, y]

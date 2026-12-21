@@ -91,12 +91,15 @@ def main():
         for ch, rec in (nums.get("channels") or {}).items():
             wm = rec.get("watch_minutes_yesterday")
             w7 = rec.get("watch_minutes_7d")
+            wl = rec.get("watch_minutes_latest")
             if isinstance(wm, (int, float)):
                 wm_s = "مشاهدة امبارح %.0f دقيقة" % wm
-                if isinstance(w7, (int, float)):
-                    wm_s += " / آخر 7 أيام %.0f دقيقة" % w7
+            elif isinstance(wl, (int, float)):
+                wm_s = "أحدث يوم متاح (%s) %.0f دقيقة" % (rec.get("watch_date_latest", "؟"), wl)
             else:
                 wm_s = "ساعات المشاهدة مش مقروءة: %s" % rec.get("watch_minutes_error", "؟")
+            if isinstance(w7, (int, float)):
+                wm_s += " / آخر 7 أيام %.0f دقيقة" % w7
             print("   %-14s مشتركين=%s  مشاهدات=%s  النهاردة=%d  %s" % (
                 ch, rec.get("subscribers", "؟"), rec.get("views_sum", "؟"),
                 len(rec.get("today") or []), wm_s))

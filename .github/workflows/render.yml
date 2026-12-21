@@ -59,11 +59,11 @@ on:
         description: "Build a synthetic episode of N minutes from ep2 and render it (0 = off). Measures long-form time and size."
         required: false
         default: "0"
-  push:
-    paths:
-      - "episodes/**"
-      - "render/**"
-      - ".github/workflows/render.yml"
+  # No push trigger. Main, 2026-12-21: a commit to episodes/** started a render
+  # by itself, guessed the episode, and failed three times in one night on
+  # packages it had no business touching. A render now starts only when someone
+  # dispatches it with an explicit episode (workflow_dispatch above, or the
+  # machine lanes).
 
 permissions:
   contents: write
@@ -409,6 +409,19 @@ jobs:
           echo "render wall time: $(( $(date +%s) - t0 ))s"
           ls -lh out
           du -h out/*.mp4
+
+      - name: Transcribe the finished audio
+        # Main, 2026-12-21: the wrong number got through because nobody heard
+        # the file, only the text it was generated from. This reads the
+        # rendered master's own audio and prints what it actually says, so a
+        # person checks the numbers by eye before anything is called good.
+        # It is a signal, not a pass: whisper small on CPU mishears ordinary
+        # words. The step fails only when there is no audio to read.
+        run: |
+          set -euo pipefail
+          slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
+          python3 -m pip install -q faster-whisper
+          python3 tools/transcribe_audio.py --package "episodes/$slug" --out out
 
       - name: Short length ceiling
         # A 40-second Short and a 20-second Short both hold about 9.5 seconds of

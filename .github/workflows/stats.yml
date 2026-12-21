@@ -9,9 +9,10 @@ name: channel-numbers
 # a zero, because a zero and an unread number are not the same thing.
 on:
   schedule:
-    # 21:00Z is 23:00 Cairo: late enough that the day's uploads are in, before
-    # the nightly report goes out.
-    - cron: "0 21 * * *"
+    # 18:30Z is 20:30 Cairo: after the day's uploads, and before the nightly report
+    # is drafted at 21:20. It used to run at 21:00Z (23:00 Cairo), which was after
+    # the report it feeds - the draft went out on the previous morning's numbers.
+    - cron: "30 18 * * *"
   workflow_dispatch:
     inputs:
       date:

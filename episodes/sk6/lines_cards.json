@@ -5,10 +5,8 @@
  "footnote": "النص من مصحف Tanzil، زي ما هو",
  "cards": {
   "00": {
-   "headline": "بإيه؟",
-   "bullets": [
-    "القلب بيسكن"
-   ],
+   "headline": "إيه اللي بيسكّن القلب؟",
+   "bullets": [],
    "image": null,
    "font": "cairo"
   },
@@ -21,26 +19,424 @@
    "footnote": "سورة الرعد: ٢٨"
   },
   "02": {
-   "headline": "حاجة واحدة",
-   "bullets": [
-    "الآية بتربطها بالطمأنينة"
-   ],
+   "headline": "الآية في سورة الرعد",
+   "bullets": [],
    "image": null,
    "font": "cairo"
   },
   "03": {
-   "headline": "تطمئن القلوب",
-   "bullets": [
-    "آخر الآية"
-   ],
+   "headline": "وقبلها في السورة ناس بتطلب آية تنزل من السماء",
+   "bullets": [],
    "image": null,
    "font": "cairo"
   },
   "04": {
-   "headline": "في الذكر",
-   "bullets": [
-    "مش في حاجة تانية"
-   ],
+   "headline": "﴿ٱلَّذِينَ ءَامَنُوا﴾ جت الأول",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "05": {
+   "headline": "و﴿قُلُوبُهُم﴾ جمع",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "06": {
+   "headline": "والواو في ﴿وَتَطْمَئِنُّ﴾ عطفت الطمأنينة على",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "07": {
+   "headline": "والقلب هو اللي بيطمئن هنا",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "08": {
+   "headline": "والآية ما قالتش إن القلب ما بيتحركش",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "09": {
+   "headline": "",
+   "bullets": [],
+   "image": null,
+   "font": "noto",
+   "verse": "أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+   "footnote": "سورة الرعد: ٢٨"
+  },
+  "10": {
+   "headline": "كلمة «ألا» في أولها استفتاح للانتباه",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "11": {
+   "headline": "والجملة دي مش معنى جديد",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "12": {
+   "headline": "وفي التكرار التاني قالت ﴿ٱلْقُلُوبُ﴾ بالتعريف",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "13": {
+   "headline": "يعني الآية بتقول إن الذكر هو اللي بيسكّن",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "14": {
+   "headline": "وكلمة ﴿تَطْمَئِنُّ﴾ من السكون والاستقرار",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "15": {
+   "headline": "والباء في ﴿بِذِكْرِ ٱللَّهِ﴾ باء السبب",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "16": {
+   "headline": "وده اللي بيفرّق الآية عن كل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "17": {
+   "headline": "وفي حاجات كتير بتسكّن",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "18": {
+   "headline": "طيب",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "19": {
+   "headline": "الآية نفسها ما عددتش أشكال الذكر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "20": {
+   "headline": "اللي قالته إن الذكر مرتبط بالقلب",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "21": {
+   "headline": "وفي القرآن الذكر بييجي كمان بمعنى التذكر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "22": {
+   "headline": "والفرق بين الاتنين كبير",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "23": {
+   "headline": "يعني ممكن تلاقي حد بيذكر بلسانه وهو مش مرتاح",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "24": {
+   "headline": "والآية حطت الطمأنينة في القلب",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "25": {
+   "headline": "يعني مفيش رقم تقدر تحطه في",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "26": {
+   "headline": "الطمأنينة مش حالة بتتشرى بعدد",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "27": {
+   "headline": "وهنا سؤال تاني",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "28": {
+   "headline": "لأن القلب بيتحرك",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "29": {
+   "headline": "القلق مش دليل على ضعف الإيمان",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "30": {
+   "headline": "ومفيش مقياس تقيس بيه طمأنينة حد",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "31": {
+   "headline": "والقلب اللي ما بيتحركش أصلاً مش محتاج طمأنينة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "32": {
+   "headline": "الفرق إن في حاجة بترجّعه",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "33": {
+   "headline": "والآية ما قالتش إن المشكلة بتختفي",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "34": {
+   "headline": "وده فرق مهم",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "35": {
+   "headline": "والآية جت في سورة الرعد",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "36": {
+   "headline": "فالسياق بيربط الطمأنينة بالثبات",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "37": {
+   "headline": "يعني القلب المطمن مش القلب اللي مفيش عليه حاجة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "38": {
+   "headline": "وفي الآية اللي قبلها كلمة ﴿يُنِيبُ﴾",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "39": {
+   "headline": "والآية كررت ﴿بِذِكْرِ ٱللَّهِ﴾ مرتين في",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "40": {
+   "headline": "والتكرار هنا مش زيادة في الكلام",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "41": {
+   "headline": "ولو شيلت التكرار",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "42": {
+   "headline": "والحصر في «ألا» بيمنع البدائل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "43": {
+   "headline": "وده مش تقليل من أي حاجة تانية",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "44": {
+   "headline": "طيب",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "45": {
+   "headline": "ما قالتش إن أي حد قال",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "46": {
+   "headline": "وما قالتش إن الذكر بديل عن الأخذ بالأسباب.",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "47": {
+   "headline": "وما وعدتش بمدة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "48": {
+   "headline": "الآية وصفت حالة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "49": {
+   "headline": "وعشان كده الآية ما بتحتاجش تفسير طويل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "50": {
+   "headline": "وفي ناس بتقرا الآية وتحس إنها بعيدة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "51": {
+   "headline": "والآية ما بتقولش كده",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "52": {
+   "headline": "يعني الذكر مش حدث",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "53": {
+   "headline": "والذكر اللي بيتقال بفهم غير اللي بيتقال بسرعة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "54": {
+   "headline": "وفي يومك",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "55": {
+   "headline": "بين شغلتين",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "56": {
+   "headline": "اللي حددته إنه يكون ذكر الله",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "57": {
+   "headline": "ولو الذكر بقى كلام بتقوله وانت مش حاضر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "58": {
+   "headline": "ولو حسيت إن قلبك مش مطمن",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "59": {
+   "headline": "بتقولك ارجع للحاجة اللي بتسكّن.",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "60": {
+   "headline": "وده أخف من إنك تحاسب نفسك على إحساس مش بإيدك.",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "61": {
+   "headline": "القلب مش جهاز بزرار",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "62": {
+   "headline": "وفي الآخر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "63": {
+   "headline": "مش لأنها سهلة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "64": {
+   "headline": "ولو عايز تبدأ",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "65": {
+   "headline": "الآية مش وعد إن كل حاجة هتبقى تمام",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "66": {
+   "headline": "ومش معنى كده إن القلب ما بيتعبش تاني",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "67": {
+   "headline": "والجملة اللي بدأنا بيها هي نفسها اللي بتقفل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "68": {
+   "headline": "والآية قصيرة عشان تتحفظ",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "69": {
+   "headline": "ولو الآية اتقرت على إنها كلام يتقال وخلاص",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "70": {
+   "headline": "وفي الآخر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "71": {
+   "headline": "والفرق بين الاتنين هو الفرق بين",
+   "bullets": [],
    "image": null,
    "font": "cairo"
   }

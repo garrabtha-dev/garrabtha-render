@@ -1,9 +1,4 @@
 {
- "id": "sk6",
- "channel": "sakina-egypt",
- "shape": "16x9",
- "format": "long_plus_short",
- "title": "القلب بيسكن بإيه؟ الآية بتقول حاجة واحدة",
- "status": "draft",
- "note": "Quran text from references/quran.json (13:28); no hadith, no dates. First سكينة episode in both shapes: 16x9 long plus a Short cut from the same lines."
+ "episode": "sk6",
+ "channel": "sakina-egypt"
 }

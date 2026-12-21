@@ -1,0 +1,16 @@
+{
+ "episode": "gz-193",
+ "read_back": {
+  "videos": [
+   "NsrNw0HjLSY",
+   "H9xG3plDsaQ"
+  ],
+  "shapes": {
+   "NsrNw0HjLSY": "16x9",
+   "H9xG3plDsaQ": "short"
+  },
+  "run_id": "50820871713",
+  "privacy": "public",
+  "uploaded_at": "2026-12-21T14:28:10Z"
+ }
+}

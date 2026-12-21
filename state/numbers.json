@@ -1,0 +1,97 @@
+{
+ "read_at": "2026-12-21T09:36:24Z",
+ "date": "2026-12-21",
+ "channels": {
+  "ezaytekhtar": {
+   "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
+   "subscribers": 3,
+   "channel_views_cached": 7223,
+   "videos_total": 121,
+   "watch_minutes_today": 0.0,
+   "videos": 132,
+   "views_sum": 7631,
+   "today": [
+    {
+     "id": "TD397H2o454",
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-21T06:01:53Z",
+     "title": "دفاية 2300 وات لبيت بيستهلك 150 كيلو: حوالي 332 جنيه في الشهر"
+    },
+    {
+     "id": "_SWuOOig_ps",
+     "privacy": "public",
+     "views": 10,
+     "likes": 0,
+     "published": "2026-12-21T06:02:18Z",
+     "title": "دفاية 2300 وات لبيت بيستهلك 150 كيلو: حوالي 332 جنيه في الشهر"
+    },
+    {
+     "id": "Q5O4gzzc9UI",
+     "privacy": "public",
+     "views": 4,
+     "likes": 0,
+     "published": "2026-12-21T07:03:03Z",
+     "title": "12 جيجا رام: 4 حقيقية و8 موسّعة"
+    },
+    {
+     "id": "W2Wmg4HnoN4",
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-21T07:03:40Z",
+     "title": "تابلت 10.1 بوصة بـ6,469 ولا 8.7 بوصة بـ7,660: بتدفع أكتر لشاشة أصغر"
+    }
+   ]
+  },
+  "awelmarra-eg": {
+   "channel_id": "UCXm8vdv9eljhySa9HjHPaOQ",
+   "subscribers": 2,
+   "channel_views_cached": 9335,
+   "videos_total": 66,
+   "watch_minutes_today": 0.0,
+   "videos": 72,
+   "views_sum": 9931,
+   "today": []
+  },
+  "ganyahziyada": {
+   "channel_id": "UCUyFKrHzfTXHlo7dj-HFqjw",
+   "subscribers": 0,
+   "channel_views_cached": 4461,
+   "videos_total": 57,
+   "watch_minutes_today": 0.0,
+   "videos": 63,
+   "views_sum": 4462,
+   "today": []
+  },
+  "sakina-egypt": {
+   "channel_id": "UCxC-3g835bzMyIvTZ5Ba-Ag",
+   "subscribers": 15,
+   "channel_views_cached": 3355,
+   "videos_total": 7,
+   "watch_minutes_today": 0.0,
+   "videos": 7,
+   "views_sum": 3559,
+   "today": [
+    {
+     "id": "HH7xeA1frmI",
+     "privacy": "public",
+     "views": 1,
+     "likes": 0,
+     "published": "2026-12-21T05:20:08Z",
+     "title": "القلب بيسكن بإيه؟ الآية بتقول حاجة واحدة"
+    },
+    {
+     "id": "B1lxjJrO_C0",
+     "privacy": "public",
+     "views": 197,
+     "likes": 12,
+     "published": "2026-12-21T05:20:38Z",
+     "title": "القلب بيسكن بإيه؟ الآية بتقول حاجة واحدة"
+    }
+   ]
+  }
+ },
+ "source": "YouTube Data API + Analytics API"
+}

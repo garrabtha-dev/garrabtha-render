@@ -1562,6 +1562,18 @@
    "shape": "short",
    "allowed": "private",
    "note": "declared by the upload step at private"
+  },
+  "TD397H2o454": {
+   "episode": "ez-149",
+   "shape": "16x9",
+   "allowed": "private",
+   "note": "declared by the upload step at private"
+  },
+  "_SWuOOig_ps": {
+   "episode": "ez-149",
+   "shape": "short",
+   "allowed": "private",
+   "note": "declared by the upload step at private"
   }
  }
 }

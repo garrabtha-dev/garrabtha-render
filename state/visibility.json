@@ -1600,6 +1600,20 @@
    "allowed": "public",
    "run_id": null,
    "note": "declared 2026-12-21 from the channel read-back: it is public and was corrected in Studio"
+  },
+  "NsrNw0HjLSY": {
+   "episode": "gz-193",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "50820871713",
+   "note": "declared by the upload step at public"
+  },
+  "H9xG3plDsaQ": {
+   "episode": "gz-193",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "50820871713",
+   "note": "declared by the upload step at public"
   }
  }
 }

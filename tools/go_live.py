@@ -93,8 +93,17 @@ def read_video(token, vid):
     url = ("https://www.googleapis.com/youtube/v3/videos"
            "?part=snippet,status&id=" + urllib.parse.quote(vid))
     req = urllib.request.Request(url, headers={"Authorization": "Bearer " + token})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        payload = json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            payload = json.load(r)
+    except urllib.error.HTTPError as e:
+        # A token that can write but not read is a known grant (403
+        # insufficientPermissions). It used to raise here and kill the whole slot
+        # run: on 2026-12-21 publish-video #71 and #72 both went red on aw-093,
+        # which had been public since the day before. Say it and return nothing.
+        print("   read refused for %s: HTTP %s %s"
+              % (vid, e.code, e.read().decode("utf-8", "replace")[:160]))
+        return None
     items = payload.get("items") or []
     if not items:
         return None
@@ -264,6 +273,22 @@ def main():
         ctext = comment_text(ep)
         if entry.get("published_at"):
             print("== %s already live at %s" % (ep, entry["published_at"]))
+            continue
+        # A previous run flipped these and then died before writing published_at
+        # (the read-back used to raise). last_flip says they are public, so record it
+        # instead of flipping them again on every slot.
+        last = (entry.get("last_flip") or {}).get("results") or {}
+        ids_all = entry.get("ids") or {}
+        if last and ids_all and all((last.get(k) or {}).get("privacy") == "public" for k in ids_all):
+            if args.dry_run:
+                print("== %s was already public at %s (from last_flip): nothing to flip"
+                      % (ep, (entry.get("last_flip") or {}).get("at")))
+                continue
+            entry["published_at"] = (entry.get("last_flip") or {}).get("at")
+            path.write_text(json.dumps(entry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            print("== %s was already public at %s (from last_flip): marked published, nothing to flip"
+                  % (ep, entry["published_at"]))
+            did_any = True
             continue
         if not args.episode and not due(entry, now):
             print("== %s not due yet (slot %s)" % (ep, entry.get("slot")))

@@ -101,6 +101,13 @@ def main():
             for k in ("published_ids", "video_ids"):
                 for v in (t.get(k) or []):
                     known.add(v)
+        # episodes the queue has no topic row for still get their ids recorded
+        for ids in (queue.get("published") or {}).values():
+            for v in (ids or []):
+                known.add(v)
+        for u in (queue.get("unmatched") or []):
+            if u.get("id"):
+                known.add(u["id"])
         vids = feed(cid)
         missing = [v for v in vids if v["id"] not in known]
         print("== %s: %d in the feed, %d the queue does not know" % (ch, len(vids), len(missing)))

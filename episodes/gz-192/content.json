@@ -1,55 +1,55 @@
 {
- "template": "card_hold",
+ "template": "accessories_price_spread",
  "channel": "ganyahziyada",
  "shape": "16x9",
  "slots": {
   "card": [
-   "cards/00_{shape}.png",
-   "cards/01_{shape}.png",
-   "cards/02_{shape}.png",
-   "cards/03_{shape}.png",
-   "cards/04_{shape}.png",
-   "cards/05_{shape}.png",
-   "cards/06_{shape}.png",
-   "cards/07_{shape}.png",
-   "cards/08_{shape}.png",
-   "cards/09_{shape}.png",
-   "cards/10_{shape}.png",
-   "cards/11_{shape}.png",
-   "cards/12_{shape}.png",
-   "cards/13_{shape}.png",
-   "cards/14_{shape}.png",
-   "cards/15_{shape}.png",
-   "cards/16_{shape}.png",
-   "cards/17_{shape}.png",
-   "cards/18_{shape}.png",
-   "cards/19_{shape}.png",
-   "cards/20_{shape}.png",
-   "cards/21_{shape}.png",
-   "cards/22_{shape}.png",
-   "cards/23_{shape}.png",
-   "cards/24_{shape}.png",
-   "cards/25_{shape}.png",
-   "cards/26_{shape}.png",
-   "cards/27_{shape}.png",
-   "cards/28_{shape}.png",
-   "cards/29_{shape}.png",
-   "cards/30_{shape}.png",
-   "cards/31_{shape}.png",
-   "cards/32_{shape}.png",
-   "cards/33_{shape}.png",
-   "cards/34_{shape}.png",
-   "cards/35_{shape}.png",
-   "cards/36_{shape}.png",
-   "cards/37_{shape}.png",
-   "cards/38_{shape}.png",
-   "cards/39_{shape}.png",
-   "cards/40_{shape}.png",
-   "cards/41_{shape}.png",
-   "cards/42_{shape}.png",
-   "cards/43_{shape}.png",
-   "cards/44_{shape}.png",
-   "cards/45_{shape}.png"
+   "cards/product_{shape}.png",
+   "cards/a_{shape}.png",
+   "cards/b_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
   ],
   "voice": [
    "audio/00.m4a",
@@ -149,30 +149,17 @@
   ],
   "card_text": [
    {
-    "headline": "50 مل أغلى من 120 مل",
+    "headline": "غليت 15 جنيه",
     "bullets": [
-     "50 مل: 43 جنيه",
-     "120 مل: 40 جنيه"
+     "بقت 58 جنيه"
     ]
    },
+   null,
+   null,
    {
-    "headline": "الكبير أرخص 3 جنيه",
+    "headline": "أغلى 78% للجرام",
     "bullets": [
-     "نفس البراند",
-     "فرق 3 جنيه"
-    ]
-   },
-   {
-    "headline": "أغلى 158% للجرام",
-    "bullets": [
-     "نفس المعجون",
-     "نفس البراند"
-    ]
-   },
-   {
-    "headline": "أغلى 158%",
-    "bullets": [
-     "فرق 158% في الجرام"
+     "الصغيرة هي الأغلى"
     ]
    },
    {
@@ -185,45 +172,45 @@
     "headline": "كان 200 جنيه",
     "bullets": [
      "من 200 لـ43",
-     "خصم 79%"
+     "خصم 79% من 200"
     ]
    },
    {
-    "headline": "الكبير: خصم 33%",
+    "headline": "خصم 3% بس",
     "bullets": [
-     "خصم أقل بكتير",
-     "33 في المية"
+     "من 60 لـ58"
     ]
    },
    {
     "headline": "الخصم مش دليل",
     "bullets": [
-     "خصم  ومع ذلك أغلى"
+     "خصم ومع ذلك أغلى"
     ]
    },
    {
-    "headline": "عرض بيخلص",
+    "headline": "باقي 1 في المخزون",
     "bullets": [
-     "فاضل 23 ساعة"
+     "الكبيرة: 1",
+     "الصغيرة: 4"
     ]
    },
    {
-    "headline": "السعر مش دايم",
+    "headline": "السعر بيتحرك",
     "bullets": [
-     "فلاش سيل"
+     "مش رقم ثابت"
     ]
    },
    {
-    "headline": "6 و10 في المخزون",
+    "headline": "الكبيرة شبه خلصت",
     "bullets": [
-     "الصغير: 6",
-     "الكبير: 10"
+     "المخزون بيقول كده"
     ]
    },
    {
     "headline": "4.4 من 5",
     "bullets": [
-     "332 تقييم للكبير"
+     "343 تقييم للكبيرة",
+     "الصغيرة بدون تقييمات"
     ]
    },
    {
@@ -254,8 +241,8 @@
    {
     "headline": "السعر ÷ الحجم",
     "bullets": [
-     "43÷50",
-     "40÷120"
+     "43 على 50",
+     "58 على 120"
     ]
    },
    {
@@ -277,9 +264,9 @@
     ]
    },
    {
-    "headline": "46 جنيه في شهرين",
+    "headline": "الفرق 15 جنيه",
     "bullets": [
-     "40 لشهرين",
+     "58 لشهرين",
      "43 لشهر"
     ]
    },
@@ -296,21 +283,21 @@
     ]
    },
    {
-    "headline": "10 ثواني",
+    "headline": "ثانية واحدة",
     "bullets": [
-     "آلة حاسبة قبل الدفع"
+     "واحد في المخزون"
     ]
    },
    {
-    "headline": "السعر بيتحرك",
+    "headline": "المخزون بيحرك السعر",
     "bullets": [
-     "فلاش سيل بيخلص"
+     "1 في المخزون"
     ]
    },
    {
-    "headline": "بكرة الحسبة تنقلب",
+    "headline": "بكرة رقم تاني",
     "bullets": [
-     "الكبير ممكن يرجع 60"
+     "الأسعار بتتغير"
     ]
    },
    {
@@ -326,9 +313,9 @@
     ]
    },
    {
-    "headline": "مين الكسبان؟",
+    "headline": "فرق 78%",
     "bullets": [
-     "158% فرق"
+     "في الجرام"
     ]
    },
    {
@@ -416,10 +403,10 @@
     ]
    },
    {
-    "headline": "158% فرق",
+    "headline": "أغلى 78% للجرام",
     "bullets": [
      "50 مل بـ43",
-     "120 مل بـ40"
+     "120 مل بـ58"
     ]
    },
    {
@@ -437,6 +424,6 @@
   ],
   "badge": "جنيه زيادة",
   "spec_label": "مراجعة أسعار - مش تجربة عملية",
-  "spec_footnote": "الأسعار لحظة قراءة 20 ديسمبر 2026 الساعة 09:42 القاهرة، وبتتغير"
+  "spec_footnote": "الأسعار لحظة قراءة 21 ديسمبر 2026 القاهرة، وبتتغير"
  }
 }

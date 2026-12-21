@@ -62,8 +62,8 @@ def main():
     shape = shapes()
 
     print("تقرير %s (كل رقم من القناة أو من الـAPI)" % day)
-    print("ملاحظة: الأرقام اللي قبل 21 ديسمبر كانت من ملف الكيو، وكان ناقصه 18 فيديو من 52. "
-          "الأرقام هنا من القناة نفسها.")
+    print("ملاحظة: الكيو كان ناقصه فيديوهات في العيّنة اللي اتفحصت (آخر 52 فيديو في الـfeed)، "
+          "واتصلّح. الأرقام هنا من القناة نفسها، مش من الكيو.")
     print()
     for ch, cid in cs.CHANNELS.items():
         try:
@@ -105,22 +105,22 @@ def main():
                 len(rec.get("today") or []), wm_s))
             for v in rec.get("today") or []:
                 print("      %s https://youtu.be/%s مشاهدات=%d" % (v["id"], v["id"], v["views"]))
-        # The number that matters more than any total: how many videos each
-        # subscriber cost. On 2026-12-21 sakina read one subscriber per two videos
-        # and ezaytekhtar one per forty-four, and that gap says more about what to
-        # make next than the view counts do.
-        print("الكفاءة (فيديو لكل مشترك):")
-        eff = []
+        # Raw numbers side by side, each on its own, and nothing about why they
+        # differ: no attribution, no shared window. main, 2026-12-21: a ratio of
+        # totals is not a conversion rate, and the "88x" was rounding, not division.
+        print("الأرقام الخام لكل قناة:")
         for ch, rec in (nums.get("channels") or {}).items():
-            subs, vids = rec.get("subscribers"), rec.get("videos")
-            if isinstance(subs, int) and isinstance(vids, int) and subs > 0 and vids > 0:
-                eff.append((vids / float(subs), ch, vids, subs))
-        for ratio, ch, vids, subs in sorted(eff):
-            print("   %-14s فيديو لكل مشترك %.1f  (%d فيديو / %d مشترك)" % (ch, ratio, vids, subs))
-        if len(eff) >= 2:
-            lo, hi = eff[0], eff[-1]
-            print("   الفرق: %s بتجيب مشترك كل %.1f فيديو، و%s كل %.1f - يعني %.0f ضعف"
-                  % (hi[1], hi[0], lo[1], lo[0], hi[0] / lo[0]))
+            bits = []
+            if isinstance(rec.get("videos"), int):
+                bits.append("%d فيديو" % rec["videos"])
+            if isinstance(rec.get("views_sum"), int):
+                bits.append("%d مشاهدة" % rec["views_sum"])
+            if isinstance(rec.get("subscribers"), int):
+                bits.append("%d مشترك" % rec["subscribers"])
+            if isinstance(rec.get("subs_gained_7d"), int) and isinstance(rec.get("views_7d"), int):
+                bits.append("%d مشترك جديد و%d مشاهدة في آخر 7 أيام (إشارة، مش دليل)"
+                            % (rec["subs_gained_7d"], rec["views_7d"]))
+            print("   %-14s %s" % (ch, "، ".join(bits) if bits else "مش مقروء"))
         print()
     else:
         print("مفيش state/numbers.json لسه: المشاهدات والمشتركين ما اتقروش. شغّل workflow channel-numbers.")

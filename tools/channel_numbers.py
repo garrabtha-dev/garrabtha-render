@@ -85,10 +85,16 @@ def stats(channel, token):
     return {}
 
 
-def watch_minutes(channel, token, start, end):
-    """estimatedMinutesWatched for a date range, or None with the reason."""
+def analytics_window(channel, token, start, end):
+    """Analytics for one date range: watch minutes, views, subscribers gained.
+
+    All three come from the same call so they describe the same window. A raw
+    subscriber count divided by a raw video count is not a conversion rate - it has
+    no attribution and no shared period - so the only ratio taken here is over one
+    window, and it is reported as a signal, never as proof.
+    """
     q = {"ids": "channel==" + channel, "startDate": start, "endDate": end,
-         "metrics": "estimatedMinutesWatched,averageViewDuration"}
+         "metrics": "estimatedMinutesWatched,views,subscribersGained"}
     try:
         body = get(ANALYTICS + "?" + urllib.parse.urlencode(q), token)
     except urllib.error.HTTPError as e:
@@ -100,9 +106,10 @@ def watch_minutes(channel, token, start, end):
         return None, str(e)
     rows = body.get("rows") or []
     if not rows:
-        # No row is not zero watch time: Analytics has not filled that day in yet.
-        return None, "no row for that day (Analytics lags a day or more)"
-    return float(rows[0][0]), None
+        # No row is not zero: Analytics has not filled that day in yet.
+        return None, "no row for that window (Analytics lags a day or more)"
+    row = rows[0]
+    return {"minutes": float(row[0]), "views": int(row[1]), "subs": int(row[2])}, None
 
 
 def main():
@@ -131,24 +138,32 @@ def main():
         d = dt.date.fromisoformat(day)
         y = (d - dt.timedelta(days=1)).isoformat()
         w0 = (d - dt.timedelta(days=7)).isoformat()
-        mins, why = watch_minutes(cid, tok, y, y)
-        rec["watch_minutes_yesterday"] = mins
+        win, why = analytics_window(cid, tok, y, y)
         rec["watch_date"] = y
-        if why:
+        if win:
+            rec["watch_minutes_yesterday"] = win["minutes"]
+            rec["views_yesterday"] = win["views"]
+            rec["subs_gained_yesterday"] = win["subs"]
+        else:
             rec["watch_minutes_error"] = why
-        if mins is None:
-            # ask for the newest day Analytics will actually answer for
             for back in (2, 3, 4):
                 probe = (d - dt.timedelta(days=back)).isoformat()
-                pm, pw = watch_minutes(cid, tok, probe, probe)
-                if pm is not None:
-                    rec["watch_minutes_latest"] = pm
+                pw, _ = analytics_window(cid, tok, probe, probe)
+                if pw is not None:
+                    rec["watch_minutes_latest"] = pw["minutes"]
+                    rec["views_latest"] = pw["views"]
+                    rec["subs_gained_latest"] = pw["subs"]
                     rec["watch_date_latest"] = probe
                     break
-        mins7, why7 = watch_minutes(cid, tok, w0, y)
-        rec["watch_minutes_7d"] = mins7
+        win7, why7 = analytics_window(cid, tok, w0, y)
         rec["watch_window_7d"] = [w0, y]
-        if why7 and not why:
+        if win7:
+            rec["watch_minutes_7d"] = win7["minutes"]
+            rec["views_7d"] = win7["views"]
+            rec["subs_gained_7d"] = win7["subs"]
+            if win7["views"] > 0:
+                rec["subs_per_1000_views_7d"] = round(win7["subs"] * 1000.0 / win7["views"], 2)
+        elif why7 and not why:
             rec["watch_minutes_error"] = why7
         try:
             ids = uploads(cid, tok)

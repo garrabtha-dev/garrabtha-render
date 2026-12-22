@@ -92,7 +92,11 @@ def main():
             print("%s: read failed (%s), kept %d old row(s)" % (ch, e, len(data["channels"][ch])))
             continue
         data["channels"][ch] = rows
-        print("%s: %d video(s)" % (ch, len(rows)))
+        # Say public and total separately: the playlist also holds private and
+        # unlisted videos, and quoting its length as "public" is how the report grew
+        # bigger than the channel twice (owner correction 2026-12-22: 121/66/60/7).
+        pub = sum(1 for r in rows if r.get("privacy") == "public")
+        print("%s: %d public of %d in the playlist" % (ch, pub, len(rows)))
 
     if failed:
         data["failed"] = failed

@@ -251,11 +251,43 @@ def save_state(state):
 def api_get(token, path, params):
     url = API + path + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"Authorization": "Bearer " + token})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        # The reason, never the token: a bare "HTTP Error 403" cost two render runs
+        # on 2026-12-22 (aw-083 and aw-069) because the body says quotaExceeded or
+        # insufficientPermissions and the traceback did not.
+        try:
+            detail = e.read().decode("utf-8", "replace")[:500]
+        except Exception:
+            detail = ""
+        sys.stderr.write("API %s %s -> HTTP %d: %s\n" % (path, params, e.code, detail))
+        raise
 
 
-def uploads_playlist_id(token):
+def _known_channel_id(episode):
+    """The channel's own id from its package, so the uploads playlist does not
+    need /channels?mine=true (403 on the awelmarra-eg grant, 2026-12-22)."""
+    try:
+        d = json.loads((ROOT / "episodes" / episode / "content.json").read_text(encoding="utf-8"))
+        ch = str(d.get("channel") or "")
+    except Exception:
+        return ""
+    try:
+        sys.path.insert(0, str(ROOT / "tools"))
+        from channel_state import CHANNELS
+        return CHANNELS.get(ch, "")
+    except Exception:
+        return ""
+
+
+def uploads_playlist_id(token, episode=""):
+    cid = _known_channel_id(episode) if episode else ""
+    if len(cid) > 2:
+        # A channel's uploads playlist is its id with UC replaced by UU. Computing
+        # it costs nothing and skips a call the channel grant refuses.
+        return "UU" + cid[2:]
     data = api_get(token, "/channels", {"part": "contentDetails", "mine": "true"})
     items = data.get("items") or []
     if not items:
@@ -263,10 +295,10 @@ def uploads_playlist_id(token):
     return items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
 
 
-def channel_videos(token):
+def channel_videos(token, episode=""):
     """Every video on the channel as (id, title, privacyStatus). Costs one unit
     per fifty items for the playlist and one per fifty for the video details."""
-    playlist = uploads_playlist_id(token)
+    playlist = uploads_playlist_id(token, episode)
     ids, page = [], None
     while True:
         params = {"part": "contentDetails", "maxResults": "50", "playlistId": playlist}
@@ -301,7 +333,7 @@ def find_existing(token, episode, variant, title):
         return None, ""
     taken = {v.get("video_id") for k, v in state.items()
              if k.startswith(episode + ":") and k != key and isinstance(v, dict)}
-    for vid, t, privacy in channel_videos(token):
+    for vid, t, privacy in channel_videos(token, episode):
         if norm_title(t) == want and vid not in taken:
             return vid, "title match on %s (%s)" % (vid, privacy or "unknown")
     return None, ""

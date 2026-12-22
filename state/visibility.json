@@ -1628,6 +1628,20 @@
    "allowed": "public",
    "run_id": "51008517195",
    "note": "declared by the upload step at public"
+  },
+  "wvMCp5SF8TY": {
+   "episode": "gz-181",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "51053313702",
+   "note": "declared by the upload step at public"
+  },
+  "zVwzIyHNHIc": {
+   "episode": "gz-181",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "51053313702",
+   "note": "declared by the upload step at public"
   }
  }
 }

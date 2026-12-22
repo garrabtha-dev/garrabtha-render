@@ -1,0 +1,408 @@
+{
+ "template": "card_hold",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a",
+   "audio/51.m4a",
+   "audio/52.m4a",
+   "audio/53.m4a",
+   "audio/54.m4a",
+   "audio/55.m4a",
+   "audio/56.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "كام مروحة تحتاج؟"
+   },
+   {
+    "headline": "521.4 مقابل 914",
+    "bullets": [
+     "مروحتين",
+     "أربع مراوح"
+    ]
+   },
+   {
+    "headline": "الفرق 392.6 جنيه"
+   },
+   {
+    "bullets": [
+     "لحد 1200 لفة/دقيقة"
+    ],
+    "image": "img/a.jpg",
+    "headline": "مراوح 125 مم"
+   },
+   {
+    "headline": "5 مستويات",
+    "bullets": [
+     "منفذين USB",
+     "حامل موبايل"
+    ],
+    "image": "img/a.jpg"
+   },
+   {
+    "headline": "لحد 15.6 بوصة",
+    "image": "img/a.jpg"
+   },
+   {
+    "headline": "لحد 15.6 بوصة",
+    "image": "img/a.jpg"
+   },
+   {
+    "headline": "أربع مراوح",
+    "image": "img/b.jpg"
+   },
+   {
+    "headline": "1200 لفة/دقيقة",
+    "bullets": [
+     "±120"
+    ]
+   },
+   {
+    "headline": "1.39 كجم",
+    "bullets": [
+     "منفذين USB"
+    ],
+    "image": "img/b.jpg"
+   },
+   {
+    "headline": "خصم 91 جنيه",
+    "bullets": [
+     "9% من 1,005"
+    ]
+   },
+   {
+    "headline": "فاضل 5 وحدات"
+   },
+   {
+    "headline": "5 من 5",
+    "bullets": [
+     "تقييمين موثقين"
+    ]
+   },
+   {
+    "headline": "سعر المروحة"
+   },
+   {
+    "headline": "260.7 للمروحة",
+    "image": "img/a.jpg"
+   },
+   {
+    "headline": "228.5 للمروحة",
+    "image": "img/b.jpg"
+   },
+   {
+    "headline": "أرخص 32.2 جنيه",
+    "bullets": [
+     "12.4% للمروحة"
+    ]
+   },
+   {
+    "headline": "بس استنى"
+   },
+   {
+    "headline": "ما قالوش CFM"
+   },
+   {
+    "headline": "عدد، سرعة، مقاس"
+   },
+   {
+    "headline": "1200 في الاتنين"
+   },
+   {
+    "headline": "العدد مش دليل"
+   },
+   {
+    "headline": "الهوا اللي بيتحرك"
+   },
+   {
+    "headline": "المقاس"
+   },
+   {
+    "headline": "17 مقابل 15.6"
+   },
+   {
+    "headline": "17؟"
+   },
+   {
+    "headline": "15.6 أو أقل"
+   },
+   {
+    "headline": "5 مستويات",
+    "bullets": [
+     "التانية ما ذكرتش"
+    ],
+    "image": "img/a.jpg"
+   },
+   {
+    "headline": "1.39 كجم",
+    "bullets": [
+     "الأولى ما ذكرتش"
+    ],
+    "image": "img/b.jpg"
+   },
+   {
+    "headline": "10,000 ساعة",
+    "bullets": [
+     "عمر تشغيلي، مش ضمان"
+    ]
+   },
+   {
+    "headline": "تقييمين لكل واحدة"
+   },
+   {
+    "headline": "التانية أكبر وأغلى"
+   },
+   {
+    "headline": "الأولى أرخص"
+   },
+   {
+    "headline": "17 بوصة؟ التانية"
+   },
+   {
+    "headline": "بتوفر 392.6"
+   },
+   {
+    "headline": "هامش أوسع"
+   },
+   {
+    "headline": "السعر بيتغير"
+   },
+   {
+    "headline": "01:18 القاهرة"
+   },
+   {
+    "headline": "483.6 لو الخصم راح"
+   },
+   {
+    "headline": "القرار مع السعر"
+   },
+   {
+    "headline": "المقارنة ناقصة"
+   },
+   {
+    "headline": "الروابط في الوصف"
+   },
+   {
+    "headline": "المنفذين",
+    "bullets": [
+     "شحن أو فلاشة"
+    ]
+   },
+   {
+    "headline": "البائع"
+   },
+   {
+    "headline": "شحن مجاني"
+   },
+   {
+    "headline": "الشحن مش في السعر"
+   },
+   {
+    "headline": "احسب الشحن"
+   },
+   {
+    "headline": "5 وحدات بس"
+   },
+   {
+    "headline": "متوفر"
+   },
+   {
+    "headline": "ليه مروحة خارجية؟"
+   },
+   {
+    "headline": "الهوا تحت الجهاز"
+   },
+   {
+    "headline": "مش هتصلح الداخلية"
+   },
+   {
+    "headline": "نضّف الأول"
+   },
+   {
+    "headline": "بيقف لوحده؟"
+   },
+   {
+    "headline": "أكبر شوية"
+   },
+   {
+    "headline": "15.6 شائعة"
+   },
+   {
+    "headline": "خد رقم الصفحة"
+   }
+  ],
+  "badge": "مقارنة كاملة",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "الأسعار لحظة القراءة، وبتتغير"
+ }
+}

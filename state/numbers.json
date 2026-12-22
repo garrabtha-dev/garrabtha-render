@@ -1,11 +1,11 @@
 {
- "read_at": "2026-12-22T18:50:50Z",
+ "read_at": "2026-12-22T19:27:36Z",
  "date": "2026-12-22",
  "channels": {
   "ezaytekhtar": {
    "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
    "subscribers": 3,
-   "channel_views_cached": 7396,
+   "channel_views_cached": 7365,
    "videos_total": 121,
    "watch_date": "2026-12-21",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
@@ -23,7 +23,7 @@
    "subs_gained_7d": 1,
    "subs_per_1000_views_7d": 0.5,
    "videos": 132,
-   "views_sum": 7742,
+   "views_sum": 7745,
    "today": []
   },
   "awelmarra-eg": {
@@ -47,7 +47,7 @@
    "subs_gained_7d": 1,
    "subs_per_1000_views_7d": 0.13,
    "videos": 74,
-   "views_sum": 9980,
+   "views_sum": 9984,
    "today": [
     {
      "id": "cAqNa4YkY_I",
@@ -60,7 +60,7 @@
     {
      "id": "zDNyGKKvkC4",
      "privacy": "public",
-     "views": 35,
+     "views": 38,
      "likes": 0,
      "published": "2026-12-22T08:23:52Z",
      "title": "ليه النيل بيلف غرب عند قنا؟"
@@ -88,7 +88,7 @@
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
    "videos": 67,
-   "views_sum": 4764,
+   "views_sum": 4765,
    "today": [
     {
      "id": "wvMCp5SF8TY",

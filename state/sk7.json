@@ -1,0 +1,18 @@
+{
+ "episode": "sk7",
+ "read_back": {
+  "videos": [
+   "fVo5trb9ocI",
+   "wuaLyJK6KNs"
+  ],
+  "shapes": {
+   "fVo5trb9ocI": "16x9",
+   "wuaLyJK6KNs": "short"
+  },
+  "run_id": "51079076950",
+  "privacy": "public",
+  "uploaded_at": "2026-12-22T14:18:46Z",
+  "voice_engine": "piper",
+  "piper_clips": 65
+ }
+}

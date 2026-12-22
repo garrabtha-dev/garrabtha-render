@@ -1,0 +1,46 @@
+name: topic check
+
+# Ask the distinct gate about a title BEFORE the package is built (owner ruling
+# 2026-12-22: «قارن الموضوع بتناوين القناة قبل ما تبني، البناء الأول وبعدين الرفض
+# بياكل وقتك»). The gate needs the channel credential, which only lives here, so a
+# one-minute run answers "is this subject already on the channel?" without a render.
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "Channel slug (ezaytekhtar, awelmarra-eg, ganyahziyada, sakina-egypt)"
+        required: true
+        default: "awelmarra-eg"
+      title:
+        description: "The candidate title, exactly as it would be published"
+        required: true
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compare the title with the channel's published subjects
+        env:
+          CH: ${{ inputs.channel }}
+          TITLE: ${{ inputs.title }}
+          AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
+          AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
+          AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GZ_CLIENT_ID: ${{ secrets.GZ_CLIENT_ID }}
+          GZ_CLIENT_SECRET: ${{ secrets.GZ_CLIENT_SECRET }}
+          GZ_REFRESH_TOKEN: ${{ secrets.GZ_REFRESH_TOKEN }}
+          SK_CLIENT_ID: ${{ secrets.SK_CLIENT_ID }}
+          SK_CLIENT_SECRET: ${{ secrets.SK_CLIENT_SECRET }}
+          SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
+        run: python3 tools/check_distinct.py --channel "$CH" --title "$TITLE"

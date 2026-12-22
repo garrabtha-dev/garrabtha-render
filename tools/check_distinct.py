@@ -262,6 +262,19 @@ AR_BRAND = set("""فيليبس براون بلاك ديكر كينوود سون�
 كولمان هيتاشي باناسونيك وستنجهاوس كاريير اوليمبيك تورنيدو فريش اليكترولوكس""".split())
 
 
+# A general word is not a subject (owner ruling 2026-12-22): «صحرا» و«واحده» و«جبال»
+# are words, not topics. aw-083 (ليه الصحرا الشرقية جبلية والغربية منبسطة؟) was
+# refused because it shares جبال / صخور / شالت with a published Sinai episode - all
+# of them general geography on a channel about deserts. Sharing only general words
+# is not a repeat, so they are set aside before the count, and a title that reduces
+# to general words alone can never be "the same title".
+AR_GENERIC = set("""صحرا صحراء صحراوى جبل جبال جبليه جبلي صخر صخور صخرى رمل رملي رمليه رمال
+ارض ارضين ميه مياه بحر بحور بحيره بحيرات وادي وديان نهر انهار حجر حجري حجاره طين طيني ملح مالح
+هوا ريح رياح شمس مطر امطار حراره بروده عمق ارتفاع انخفاض منخفض منخفضات هضبه هضاب سهل سهول ساحليه
+شرقيه غربيه شماليه جنوبيه شرق غرب شمال جنوب منبسط مستوي مستويه كبيره صغيره اكبر اصغر اعلي اقل
+مواطنه بلد قاره عالم ارضيه طبقه طبقات رسوبي رسوبيه جيولوجيا تاريخ سنين سنه مليون مليونين
+درجه درجات كيلو كيلومتر كيلومترات متر امتار نسبه""".split())
+
 AFFILIATE_CUT = ("لينك امازون", "لينك أمازون", "تسويق بالعموله", "تسويق بالعمولة")
 
 # Boilerplate is not a subject (owner ruling 2026-12-17). Every price episode carries
@@ -408,7 +421,7 @@ def own_video_ids(episode):
     return out
 
 
-def check_subject(channel, episode, days=SUBJECT_DAYS, count=None):
+def check_subject(channel, episode, days=SUBJECT_DAYS, count=None, title_only=None):
     """Compare the subject of this episode with the channel's newest uploads.
 
     Fails on strong evidence: the titles are mostly the same words, or two
@@ -425,6 +438,10 @@ def check_subject(channel, episode, days=SUBJECT_DAYS, count=None):
     mine_ids = own_video_ids(episode)
     pkg = ROOT / "episodes" / episode
     titles, body = [], []
+    if title_only:
+        # A topic checked before it is built (owner ruling 2026-12-22: compare the
+        # subject with the channel first, not after the package exists).
+        titles.append(str(title_only))
     yt = pkg / "youtube.json"
     if yt.exists():
         d = json.loads(yt.read_text(encoding="utf-8"))
@@ -474,12 +491,15 @@ def check_subject(channel, episode, days=SUBJECT_DAYS, count=None):
         # many words are shared, so the real match sits at the top.
         shared = sorted(mine & their)
         in_both_titles = [w for w in shared if w in my_title and w in their_title and w not in AR_BRAND]
+        # General geography is set aside before anything is counted (2026-12-22).
+        specific = [w for w in shared if w not in AR_GENERIC]
+        specific_in_both = [w for w in in_both_titles if w not in AR_GENERIC]
         t_ov = 0.0
         # A brand is not a subject here either: gz-163 (a pressure cooker) read as
         # "titles 75% the same" as a Kenwood blender because both titles carry two
         # brand names (measured 2026-12-17).
-        my_title_nb = my_title - AR_BRAND
-        their_title_nb = their_title - AR_BRAND
+        my_title_nb = my_title - AR_BRAND - AR_GENERIC
+        their_title_nb = their_title - AR_BRAND - AR_GENERIC
         if my_title_nb and their_title_nb:
             # Divide by the LARGER title. Dividing by the smaller one made a single
             # shared word read as "100% the same" whenever the other title reduced
@@ -489,15 +509,15 @@ def check_subject(channel, episode, days=SUBJECT_DAYS, count=None):
             t_ov = len(my_title_nb & their_title_nb) / max(len(my_title_nb), len(their_title_nb))
         if t_ov >= TITLE_OVERLAP and len(my_title_nb & their_title_nb) >= 2:
             fails.append((vid, title, sorted(my_title_nb & their_title_nb), "titles %.0f%% the same" % (t_ov * 100)))
-        elif (len(shared) + len(in_both_titles)) >= FAIL_SHARED and in_both_titles:
+        elif (len(specific) + len(specific_in_both)) >= FAIL_SHARED and specific_in_both:
             # A word in both titles names the subject, so it counts twice: two kettle
             # comparisons share only "غلايه" once the brands are set aside, and a
             # single product word is enough evidence that the channel has done this
             # subject (owner ruling 2026-12-17: a gate that passes everything is
             # worse than one that refuses too much).
             fails.append((vid, title, shared, "shares %s" % " / ".join(shared)))
-        elif shared:
-            reviews.append((vid, title, shared))
+        elif specific:
+            reviews.append((vid, title, specific))
 
     if fails:
         # A topic may carry subject_waiver with the reason a person decided the
@@ -561,6 +581,8 @@ def main():
     ap.add_argument("--channel", default=None)
     ap.add_argument("--date", default=None)
     ap.add_argument("--episode", default=None)
+    ap.add_argument("--title", default=None,
+                    help="check a topic title against the channel before the package exists")
     ap.add_argument("--hours", type=int, default=24)
     ap.add_argument("--queue", default=None)
     # How many of the channel's newest uploads the subject half reads. 30 is the
@@ -568,6 +590,12 @@ def main():
     # that has scrolled out of the window (owner asked for that evidence 2026-12-17).
     ap.add_argument("--subject-days", type=int, default=SUBJECT_DAYS)
     args = ap.parse_args()
+
+    if args.title:
+        if not args.channel:
+            fail("--title needs --channel")
+        check_subject(args.channel, args.title, days=args.subject_days, title_only=args.title)
+        return
 
     if args.episode:
         ch = args.channel

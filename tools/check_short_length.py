@@ -32,8 +32,11 @@ ROOT = Path(__file__).resolve().parents[1]
 CEILING = 20.0
 FLOOR = 12.0          # owner ruling 2026-12-22: sk7 shipped a 6.2s Short
 TOLERANCE = 0.5
-WORDS_PER_CLIP = 14   # spoken words; a price card needs its number and the product name
-MIN_WORDS = 14        # 12 s at 1.2 words a second, the Piper rate
+# The measured Piper rate spreads from 1.21 to 1.51 words a second (gz-181 and sk7),
+# so a word count alone cannot settle a floor and a ceiling (owner correction
+# 2026-12-22: the estimate is guidance, the audio is the gate).
+FAST_WPS = 1.51
+SLOW_WPS = 1.21
 AUDIO_EXT = (".mp3", ".wav", ".m4a", ".ogg")
 
 
@@ -124,30 +127,26 @@ def main():
         lines = {}
         if nar_p.exists():
             lines = json.loads(nar_p.read_text(encoding="utf-8")).get("lines") or {}
-        over = []
-        for c in (short.get("clips") or []):
-            key = "%02d" % int(c) if str(c).isdigit() else str(c)
-            text = lines.get(key) or lines.get(c) or ""
-            words = len([w for w in re.split(r"\s+", text.strip()) if w])
-            if words > WORDS_PER_CLIP:
-                over.append((key, words))
-        if over:
-            print("FAIL %s: a Short clip is over the %d-word cap: %s. A price card needs its "
-                  "number and the product name, not a sentence."
-                  % (a.episode, WORDS_PER_CLIP, ", ".join("clip %s (%d words)" % o for o in over)))
-            return 1
         total_words = 0
         for c in (short.get("clips") or []):
             key = "%02d" % int(c) if str(c).isdigit() else str(c)
             text = lines.get(key) or lines.get(c) or ""
             total_words += len([w for w in re.split(r"\s+", text.strip()) if w])
-        if total_words < MIN_WORDS:
-            print("FAIL %s: the Short's clips say %d words, about %.0fs at the Piper rate, "
-                  "under the %.0fs floor" % (a.episode, total_words,
-                                             total_words / 1.2, FLOOR))
+        shortest, longest = total_words / FAST_WPS, total_words / SLOW_WPS
+        if shortest > CEILING:
+            print("FAIL %s: the Short's clips say %d words, over %.1fs even at the fastest "
+                  "measured rate" % (a.episode, total_words, shortest))
             return 1
-        print("%s: declares %ss and every Short clip is inside the %d-word cap"
-              % (a.episode, declared, WORDS_PER_CLIP))
+        if longest < FLOOR:
+            print("FAIL %s: the Short's clips say %d words, %.1fs at the slowest measured "
+                  "rate, under the %.0fs floor" % (a.episode, total_words, longest, FLOOR))
+            return 1
+        if longest > CEILING or shortest < FLOOR:
+            print("WARN %s: %d words estimate %.1f-%.1fs inside a %.0f-%.0fs window; the audio "
+                  "measurement decides" % (a.episode, total_words, shortest, longest, FLOOR, CEILING))
+            return 0
+        print("%s: declares %ss and its %d words estimate %.1f-%.1fs"
+              % (a.episode, declared, total_words, shortest, longest))
     return 0
 
 

@@ -1,0 +1,312 @@
+{
+ "note": "كارت لكل سطر. الآيات في كروت noto وبنصها الحرفي، والباقي Cairo.",
+ "badge": "سكينة",
+ "label": "آية ووقفة",
+ "footnote": "النص القرآني من مصحف Tanzil العثماني، والمصدر في الوصف",
+ "cards": {
+  "00": {
+   "headline": "الآية ما قالت سامحه.. قالت إيه؟",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "01": {
+   "headline": "",
+   "bullets": [],
+   "image": null,
+   "font": "noto",
+   "verse": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌ",
+   "footnote": "سورة فصّلت: ٣٤"
+  },
+  "02": {
+   "headline": "سورة فصّلت",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "03": {
+   "headline": "الحسنة مش زي السيئة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "04": {
+   "headline": "ادفع",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "05": {
+   "headline": "انت اللي بتعمل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "06": {
+   "headline": "باللي هي أحسن",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "07": {
+   "headline": "الشكل مفتوح",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "08": {
+   "headline": "وبعد كده النتيجة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "09": {
+   "headline": "كأنه ولي حميم",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "10": {
+   "headline": "اللي بيتغيّر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "11": {
+   "headline": "العداوة تخف",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "12": {
+   "headline": "الآية اللي بعدها",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "13": {
+   "headline": "",
+   "bullets": [],
+   "image": null,
+   "font": "noto",
+   "verse": "وَمَا يُلَقَّىٰهَآ إِلَّا ٱلَّذِينَ صَبَرُوا۟ وَمَا يُلَقَّىٰهَآ إِلَّا ذُو حَظٍّ عَظِيمٍ",
+   "footnote": "سورة فصّلت: ٣٥"
+  },
+  "14": {
+   "headline": "مش سهل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "15": {
+   "headline": "الصبر شرط",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "16": {
+   "headline": "ده شغل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "17": {
+   "headline": "طب في حياتك؟",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "18": {
+   "headline": "مش سكوت",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "19": {
+   "headline": "على أحسن",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "20": {
+   "headline": "بيزوّد الوجع؟",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "21": {
+   "headline": "يقلل الخصام",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "22": {
+   "headline": "الحدود مكانها",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "23": {
+   "headline": "بأحسن حاجة تقدر عليها",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "24": {
+   "headline": "أحسن مش أصعب",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "25": {
+   "headline": "مش رد بطولي",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "26": {
+   "headline": "حظ عظيم",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "27": {
+   "headline": "مسؤول عن إيه؟",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "28": {
+   "headline": "الخصام فين؟",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "29": {
+   "headline": "نفس الأمر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "30": {
+   "headline": "كلمة واحدة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "31": {
+   "headline": "تخلّص اللي عليك",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "32": {
+   "headline": "حددت الاتجاه",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "33": {
+   "headline": "عداوة وولي حميم",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "34": {
+   "headline": "في نفس الجملة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "35": {
+   "headline": "سابت مسافة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "36": {
+   "headline": "مش مطالب تضمن",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "37": {
+   "headline": "لو ما اتغيّرش",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "38": {
+   "headline": "مش كل خصام بيتحل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "39": {
+   "headline": "وعد ولا تكليف؟",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "40": {
+   "headline": "مش واضح؟",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "41": {
+   "headline": "مش تقصير",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "42": {
+   "headline": "سمّي الموقف",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "43": {
+   "headline": "اكتب الاتنين",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "44": {
+   "headline": "مرة واحدة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "45": {
+   "headline": "ما تقيسش بكرة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "46": {
+   "headline": "لو رجع تاني",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "47": {
+   "headline": "ولا تكرر للأبد",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "48": {
+   "headline": "الخلاصة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "49": {
+   "headline": "النص في الوصف",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  }
+ }
+}

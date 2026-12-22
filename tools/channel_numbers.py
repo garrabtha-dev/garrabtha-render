@@ -36,6 +36,16 @@ CHANNELS = [
 
 
 def get(url, token):
+    # Count the read before it happens: the report's quota line is only honest if
+    # the nightly number reads are in the meter too (they were not, 2026-12-22).
+    try:
+        import api_meter
+        path = urllib.parse.urlparse(url).path
+        if path.startswith("/youtube/v3/"):
+            api_meter.record(path[len("/youtube/v3/"):].split("/")[0], "list",
+                             source="channel_numbers")
+    except Exception:
+        pass
     req = urllib.request.Request(url, headers={"Authorization": "Bearer " + token})
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)

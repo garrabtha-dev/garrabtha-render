@@ -4183,7 +4183,7 @@
    "script": null,
    "cards": null,
    "package": "episodes/aw-069",
-   "status": "building",
+   "status": "published",
    "source_hint": "https://en.wikipedia.org/wiki/Qena",
    "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
    "vote": {
@@ -4191,7 +4191,12 @@
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "videos": [
+    "cAqNa4YkY_I",
+    "zDNyGKKvkC4"
+   ],
+   "published_at": "2026-12-22T08:23:34Z"
   },
   {
    "id": "aw-070",

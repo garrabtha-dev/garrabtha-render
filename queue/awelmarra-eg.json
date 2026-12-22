@@ -4182,8 +4182,8 @@
    "hook": "النهر بيمشي على خطوط صدوع قديمة في الصخر.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "candidate",
+   "package": "episodes/aw-069",
+   "status": "building",
    "source_hint": "https://en.wikipedia.org/wiki/Qena",
    "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build",
    "vote": {

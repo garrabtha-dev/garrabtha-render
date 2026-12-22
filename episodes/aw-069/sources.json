@@ -1,0 +1,57 @@
+{
+ "length_km": {
+  "url": "https://en.wikipedia.org/wiki/Nile",
+  "read_at": "2026-12-22T05:41:00+02:00",
+  "quote": "| Length | 7,088 km (4,404 mi)"
+ },
+ "qena_load": {
+  "url": "https://en.wikipedia.org/wiki/Nile",
+  "read_at": "2026-12-22T05:41:00+02:00",
+  "quote": "- Qena, Egypt: 0.27 million tonnes of suspended, and an additional 27% of bedload"
+ },
+ "qena_bedload": {
+  "url": "https://en.wikipedia.org/wiki/Nile",
+  "read_at": "2026-12-22T05:41:00+02:00",
+  "quote": "- Qena, Egypt: 0.27 million tonnes of suspended, and an additional 27% of bedload"
+ },
+ "aswan_load": {
+  "url": "https://en.wikipedia.org/wiki/Nile",
+  "read_at": "2026-12-22T05:41:00+02:00",
+  "quote": "- Aswan, Egypt: 0.14 million tonnes of suspended, and an additional 28% of bedload"
+ },
+ "beni_load": {
+  "url": "https://en.wikipedia.org/wiki/Nile",
+  "read_at": "2026-12-22T05:41:00+02:00",
+  "quote": "- Beni Sweif, Egypt: 0.5 million tonnes of suspended, and an additional 20% of bedload"
+ },
+ "ans_growth": {
+  "url": "https://en.wikipedia.org/wiki/Arabian-Nubian_Shield",
+  "read_at": "2026-12-22T05:41:00+02:00",
+  "quote": "growth of the shield at 870 million years ago (Ma)"
+ },
+ "ans_assembly": {
+  "url": "https://en.wikipedia.org/wiki/Arabian-Nubian_Shield",
+  "read_at": "2026-12-22T05:41:00+02:00",
+  "quote": "with final assembly by 550 Ma"
+ },
+ "najd_min": {
+  "url": "https://en.wikipedia.org/wiki/Arabian-Nubian_Shield",
+  "read_at": "2026-12-22T05:41:00+02:00",
+  "quote": "the Ar-Rika-Qazaz Shear Zone (640-610 Ma) within the Najd Fault System"
+ },
+ "najd_max": {
+  "url": "https://en.wikipedia.org/wiki/Arabian-Nubian_Shield",
+  "read_at": "2026-12-22T05:41:00+02:00",
+  "quote": "the Ar-Rika-Qazaz Shear Zone (640-610 Ma) within the Najd Fault System"
+ },
+ "ed_min": {
+  "url": "https://en.wikipedia.org/wiki/Arabian-Nubian_Shield",
+  "read_at": "2026-12-22T05:41:00+02:00",
+  "quote": "Eastern Desert (810-720 Ma) with Midyan (780-710 Ma)"
+ },
+ "ed_max": {
+  "url": "https://en.wikipedia.org/wiki/Arabian-Nubian_Shield",
+  "read_at": "2026-12-22T05:41:00+02:00",
+  "quote": "Eastern Desert (810-720 Ma) with Midyan (780-710 Ma)"
+ }
+}

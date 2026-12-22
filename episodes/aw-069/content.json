@@ -1,0 +1,470 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png",
+   "cards/06_{shape}.png",
+   "cards/07_{shape}.png",
+   "cards/08_{shape}.png",
+   "cards/09_{shape}.png",
+   "cards/10_{shape}.png",
+   "cards/11_{shape}.png",
+   "cards/12_{shape}.png",
+   "cards/13_{shape}.png",
+   "cards/14_{shape}.png",
+   "cards/15_{shape}.png",
+   "cards/16_{shape}.png",
+   "cards/17_{shape}.png",
+   "cards/18_{shape}.png",
+   "cards/19_{shape}.png",
+   "cards/20_{shape}.png",
+   "cards/21_{shape}.png",
+   "cards/22_{shape}.png",
+   "cards/23_{shape}.png",
+   "cards/24_{shape}.png",
+   "cards/25_{shape}.png",
+   "cards/26_{shape}.png",
+   "cards/27_{shape}.png",
+   "cards/28_{shape}.png",
+   "cards/29_{shape}.png",
+   "cards/30_{shape}.png",
+   "cards/31_{shape}.png",
+   "cards/32_{shape}.png",
+   "cards/33_{shape}.png",
+   "cards/34_{shape}.png",
+   "cards/35_{shape}.png",
+   "cards/36_{shape}.png",
+   "cards/37_{shape}.png",
+   "cards/38_{shape}.png",
+   "cards/39_{shape}.png",
+   "cards/40_{shape}.png",
+   "cards/41_{shape}.png",
+   "cards/42_{shape}.png",
+   "cards/43_{shape}.png",
+   "cards/44_{shape}.png",
+   "cards/45_{shape}.png",
+   "cards/46_{shape}.png",
+   "cards/47_{shape}.png",
+   "cards/48_{shape}.png",
+   "cards/49_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "بيلف غرب عند قنا.. ليه؟",
+    "bullets": [
+     "النيل والبحر المتوسط"
+    ]
+   },
+   {
+    "headline": "ليه النهر يسيب طريقه؟",
+    "bullets": [
+     "لفة غريبة"
+    ]
+   },
+   {
+    "headline": "النيل مش هو اللي اختار",
+    "bullets": [
+     "الصخر خطّط الطريق"
+    ]
+   },
+   {
+    "headline": "طول النيل",
+    "bullets": [
+     "من المنبع للبحر"
+    ]
+   },
+   {
+    "headline": "شقوق قديمة في القشرة",
+    "bullets": [
+     "مش خط مستقيم"
+    ]
+   },
+   {
+    "headline": "عند قنا الصخر مختلف",
+    "bullets": [
+     "خطوط ضعف بتتقاطع"
+    ]
+   },
+   {
+    "headline": "وادي قنا بدأ على صدع",
+    "bullets": [
+     "صدع واحد"
+    ]
+   },
+   {
+    "headline": "اتجاه خليج السويس",
+    "bullets": [
+     "نفس الاتجاه"
+    ]
+   },
+   {
+    "headline": "البحر الأحمر اتفتح",
+    "bullets": [
+     "نفس الاتجاه"
+    ]
+   },
+   {
+    "headline": "اتجاهات الخطوط",
+    "bullets": [
+     "شمال غرب وجنوب شرق",
+     "وشمال شرق وجنوب غرب",
+     "وشمال وجنوب"
+    ]
+   },
+   {
+    "headline": "الخطوط من الأقمار",
+    "bullets": [
+     "مش مرسومة على الورق"
+    ]
+   },
+   {
+    "headline": "قفت وقنا",
+    "bullets": [
+     "الشقوق حكمت المسار"
+    ]
+   },
+   {
+    "headline": "النهر في شق الصخر",
+    "bullets": [
+     "الصخر سابله طريق"
+    ]
+   },
+   {
+    "headline": "الصخر القديم",
+    "bullets": [
+     "الدرع العربي النوبي"
+    ]
+   },
+   {
+    "headline": "التجمّع",
+    "bullets": [
+     "قبل ملايين السنين"
+    ]
+   },
+   {
+    "headline": "بداية النمو",
+    "bullets": [
+     "مئات الملايين"
+    ]
+   },
+   {
+    "headline": "حزام في الشرقية",
+    "bullets": [
+     "عمره من المصدر"
+    ]
+   },
+   {
+    "headline": "بعد التجمّع",
+    "bullets": [
+     "صدوع كبيرة"
+    ]
+   },
+   {
+    "headline": "نظام صدوع نجد",
+    "bullets": [
+     "حركة أفقية"
+    ]
+   },
+   {
+    "headline": "اتجاه نجد",
+    "bullets": [
+     "نفس اتجاه الخليج"
+    ]
+   },
+   {
+    "headline": "خطوط قديمة",
+    "bullets": [
+     "الأرض مش ساكنة"
+    ]
+   },
+   {
+    "headline": "البحر الأحمر بيتفتح",
+    "bullets": [
+     "الصدوع القديمة اتحركت"
+    ]
+   },
+   {
+    "headline": "الميوسين المبكر",
+    "bullets": [
+     "وقت الحركة"
+    ]
+   },
+   {
+    "headline": "صدوع صحيت",
+    "bullets": [
+     "بعد ما كانت نايمة"
+    ]
+   },
+   {
+    "headline": "شمال قنا اترفع",
+    "bullets": [
+     "رفعة"
+    ]
+   },
+   {
+    "headline": "الغطا الرسوبي اتشال",
+    "bullets": [
+     "الصخر القديم بان"
+    ]
+   },
+   {
+    "headline": "الصخر على السطح",
+    "bullets": [
+     "جبال الشرقية"
+    ]
+   },
+   {
+    "headline": "وادي ضيق",
+    "bullets": [
+     "صخره ظاهر"
+    ]
+   },
+   {
+    "headline": "النيل على الحد",
+    "bullets": [
+     "اللي الصدوع رسمته"
+    ]
+   },
+   {
+    "headline": "اللفة مش عشوائية",
+    "bullets": [
+     "شكل على الخريطة"
+    ]
+   },
+   {
+    "headline": "قنا على الضفة الشرقية",
+    "bullets": [
+     "على النيل"
+    ]
+   },
+   {
+    "headline": "الدندرة",
+    "bullets": [
+     "معابد على نفس النهر"
+    ]
+   },
+   {
+    "headline": "الناس بنت على النهر",
+    "bullets": [
+     "النهر كان الطريق"
+    ]
+   },
+   {
+    "headline": "قرار في الصخر",
+    "bullets": [
+     "قبل ملايين السنين"
+    ]
+   },
+   {
+    "headline": "المية شايلة طمي",
+    "bullets": [
+     "بتتغير على طول النهر"
+    ]
+   },
+   {
+    "headline": "أسوان وبني سويف",
+    "bullets": [
+     "حمل الطمي العالق"
+    ]
+   },
+   {
+    "headline": "عند قنا",
+    "bullets": [
+     "حمل الطمي العالق"
+    ]
+   },
+   {
+    "headline": "حمل القاع",
+    "bullets": [
+     "رمل وحصى بيتدحرج"
+    ]
+   },
+   {
+    "headline": "قياسات قبل السد",
+    "bullets": [
+     "الحمل ممكن يتغير"
+    ]
+   },
+   {
+    "headline": "الصخر بطيء",
+    "bullets": [
+     "شكل الوادي"
+    ]
+   },
+   {
+    "headline": "مش أول مرة",
+    "bullets": [
+     "النيل غيّر طريقه"
+    ]
+   },
+   {
+    "headline": "تاريخ طويل",
+    "bullets": [
+     "خطوط ضعف مختلفة"
+    ]
+   },
+   {
+    "headline": "المية بتمشي في أضعفها",
+    "bullets": [
+     "شقوق في القشرة"
+    ]
+   },
+   {
+    "headline": "أي نهر في العالم",
+    "bullets": [
+     "الطريق الأسهل"
+    ]
+   },
+   {
+    "headline": "الطريق الأسهل عند قنا",
+    "bullets": [
+     "خط صدع قديم"
+    ]
+   },
+   {
+    "headline": "الخلاصة: الصدع بيلفّه",
+    "bullets": [
+     "النيل مش بيلف لوحده"
+    ]
+   },
+   {
+    "headline": "اللي تحت يحكم اللي فوق",
+    "bullets": [
+     "شكل الأرض"
+    ]
+   },
+   {
+    "headline": "خرايط فوق خرايط",
+    "bullets": [
+     "النيل والصدوع"
+    ]
+   },
+   {
+    "headline": "الأرقام من الدراسة",
+    "bullets": [
+     "المصادر في الوصف"
+    ]
+   },
+   {
+    "headline": "اعرف الصخر اللي تحتك",
+    "bullets": [
+     "والنيل لسه على نفس الخط"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "جيولوجيا - مش رأي",
+  "spec_footnote": "المصادر في الوصف، والأرقام من صفحات اتقرأت 22 ديسمبر 2026"
+ }
+}

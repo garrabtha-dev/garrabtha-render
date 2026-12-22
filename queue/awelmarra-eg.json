@@ -4841,10 +4841,10 @@
    "hook": "جبال البحر الأحمر قايمة لأن البحر الأحمر نفسه اتفتح.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/aw-083",
+   "status": "refused_distinct",
    "source_hint": "مقروء لايف 2026-12-19: https://en.wikipedia.org/wiki/Eastern_Desert",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build | SOURCED 2026-12-19: quote='Concurrently, the basement complex to the east was uplifted, forming the mountain range of the Desert.'",
+   "note": "2026-12-22: check_distinct رفض الحلقة. الكلمات المشتركة مع KPP0N4fB4fY «ليه سينا فيها جبال عالية والباقي منبسط؟»: جبال/جيري/سينا/شالت/صخور/متوسط. الحزمة في الريبو (episodes/aw-083) ومش هتتنشر.",
    "vote": {
     "chatgpt": null,
     "gemini": null,

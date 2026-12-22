@@ -1,0 +1,28 @@
+{
+ "read_at": "2026-12-22T13:16:00+02:00",
+ "note": "نفس المنظف بحجمين على جوميا. السعرين مقروءين النهاردة 22 ديسمبر 2026 الساعة 13:16 القاهرة. أمازون مصر مش متاح للقراءة دلوقتي، فمفيش عرض أمازون في الحلقة.",
+ "amazon": {
+  "state": "amazon_not_checked",
+  "reason": "Amazon.eg not readable from this environment on 2026-12-22"
+ },
+ "cards": [
+  {
+   "id": "listing_a",
+   "store": "Jumia",
+   "price": 220,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/persil-automatic-deep-clean-plus-liquid-laundry-detergent-2.6l-44735608.html",
+   "note": "Persil Automatic Deep Clean Plus Liquid Laundry Detergent - 2.6L، EGP 220.00، كان EGP 262.50 بخصم 16%، 3 units left، 5 من 5 من تقييم واحد متحقق"
+  },
+  {
+   "id": "listing_b",
+   "store": "Jumia",
+   "price": 270,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/persil-automatic-deep-clean-plus-liquid-laundry-detergent-3-l-lavender-scent-44735611.html",
+   "note": "Persil Automatic Deep Clean Plus Liquid Laundry Detergent - 3 L - Lavender Scent، EGP 270.00، كان EGP 328.00 بخصم 18%، Few units left، 4.5 من 5 من 8 تقييمات، البايع Jumia بسكور 100%"
+  }
+ ],
+ "footer": "الأسعار لحظة قراءة 22 ديسمبر 2026 الساعة 13:16 القاهرة، وبتتغير",
+ "build_cards": false
+}

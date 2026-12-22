@@ -301,24 +301,136 @@
    "font": "cairo"
   },
   "47": {
+   "headline": "الترتيب في السورة",
+   "bullets": [
+    "النعمة الأول"
+   ],
+   "image": null,
+   "font": "cairo"
+  },
+  "48": {
+   "headline": "أربع خطوات",
+   "bullets": [
+    "وبعدهم العمل"
+   ],
+   "image": null,
+   "font": "cairo"
+  },
+  "49": {
+   "headline": "العمل نتيجة",
+   "bullets": [
+    "مش شرط"
+   ],
+   "image": null,
+   "font": "cairo"
+  },
+  "50": {
+   "headline": "من راحة",
+   "bullets": [
+    "مش من خوف"
+   ],
+   "image": null,
+   "font": "cairo"
+  },
+  "51": {
+   "headline": "اليسر منكّر",
+   "bullets": [
+    "الباب مفتوح"
+   ],
+   "image": null,
+   "font": "cairo"
+  },
+  "52": {
+   "headline": "مش محدد",
+   "bullets": [
+    "يسر مش معروف"
+   ],
+   "image": null,
+   "font": "cairo"
+  },
+  "53": {
+   "headline": "العسر معرّف",
+   "bullets": [
+    "اللي انت فيه"
+   ],
+   "image": null,
+   "font": "cairo"
+  },
+  "54": {
+   "headline": "معادلة الآية",
+   "bullets": [
+    "عسر معروف ويسر مفتوح"
+   ],
+   "image": null,
+   "font": "cairo"
+  },
+  "55": {
+   "headline": "الضيق مش شر",
+   "bullets": [
+    "قراءة تانية"
+   ],
+   "image": null,
+   "font": "cairo"
+  },
+  "56": {
+   "headline": "الضيق موجود",
+   "bullets": [
+    "مش آخر الحكاية"
+   ],
+   "image": null,
+   "font": "cairo"
+  },
+  "57": {
+   "headline": "كلام للنبي",
+   "bullets": [
+    "مش تقليل"
+   ],
+   "image": null,
+   "font": "cairo"
+  },
+  "58": {
+   "headline": "وقت ضيق",
+   "bullets": [
+    "حقيقي"
+   ],
+   "image": null,
+   "font": "cairo"
+  },
+  "59": {
+   "headline": "سورة قصيرة",
+   "bullets": [
+    "قاعدة كاملة"
+   ],
+   "image": null,
+   "font": "cairo"
+  },
+  "60": {
+   "headline": "احفظ الترتيب",
+   "bullets": [
+    "مش محتاج تفسير"
+   ],
+   "image": null,
+   "font": "cairo"
+  },
+  "61": {
    "headline": "مع العسر مش بداله",
    "bullets": [],
    "image": null,
    "font": "cairo"
   },
-  "48": {
+  "62": {
    "headline": "فين تدوّر",
    "bullets": [],
    "image": null,
    "font": "cairo"
   },
-  "49": {
+  "63": {
    "headline": "النص في الوصف",
    "bullets": [],
    "image": null,
    "font": "cairo"
   },
-  "50": {
+  "64": {
    "headline": "والآية اللي بعدهم",
    "bullets": [],
    "image": null,

@@ -133,6 +133,23 @@ def main():
         print("مفيش state/numbers.json لسه: المشاهدات والمشتركين ما اتقروش. شغّل workflow channel-numbers.")
         print()
 
+    # The quota is a ceiling the owner has to plan around (2026-12-22: 10,000 units a
+    # day for the whole project, 1,600 an insert, so about six uploads across every
+    # channel). The report states it in numbers every night instead of leaving it to
+    # be discovered at 06:00 by a failed upload.
+    try:
+        import quota as _q
+        per, start, _now = _q.counts()
+        if per is not None:
+            n = sum(per.values())
+            left = _q.DAILY_UNITS - n * _q.COST_PER_INSERT - _q.RESERVE
+            print("كوتا اليوم (بدأت %s UTC): %d رفعة، الفاضي %d وحدة = %d رفعة كمان"
+                  % (start.strftime("%H:%M"), n, left, left // _q.COST_PER_INSERT))
+            print("   %s" % " / ".join("%s %d" % (ch, k) for ch, k in sorted(per.items())))
+            print()
+    except Exception:
+        pass
+
     # One line when an episode went out in the local voice instead of edge-tts:
     # main asked to be told, not to have to hear it.
     piper = []

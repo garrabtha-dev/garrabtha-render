@@ -20,7 +20,13 @@ FLOOR = 300.0        # seconds: below this it is not a long video
 TARGET = 360.0       # what the packages are written for
 # Measured on the ez-152 render, 2026-12-19: 890 words of Salma's voice ran
 # 556.2s, so 1.6 words a second, not the 2.5 the short-form lines suggested.
-WORDS_PER_SECOND = 1.6
+# Piper reads slower than edge-tts on the same lines, and since edge-tts fell over on
+# 2026-12-21 every episode is Piper. Measured on the three renders of 2026-12-22:
+# sk7 494 words in 328.1s (1.51/s), gz-181 423 in 348.6s (1.21/s), aw-069 490 in
+# 362.6s (1.35/s). The estimate uses the slowest of them, so a package that passes
+# the estimate still passes the measured gate instead of failing at render time.
+WORDS_PER_SECOND = 1.2
+WORDS_PER_SECOND_EDGE = 1.6
 AUDIO_EXT = (".m4a", ".mp3", ".wav", ".ogg")
 
 
@@ -64,7 +70,9 @@ def main():
                     break
         if secs is None:
             words = len([w for w in str(text).split() if w])
-            secs = words / WORDS_PER_SECOND
+            engine = ((nar.get("tts") or {}).get("engine") or "").lower()
+            rate = WORDS_PER_SECOND if "piper" in engine or not engine else WORDS_PER_SECOND_EDGE
+            secs = words / rate
         total += secs
     how = "measured" if measured and a.from_audio else "estimated"
     if total < FLOOR:

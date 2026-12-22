@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""A Short is capped at twenty seconds.
+"""A Short is capped at twenty seconds and must clear twelve.
 
 Seconds watched is about 9.5s whatever the length (docs/short-card-split-2026-12-16.md),
 so a 40-second Short scores about 24 percent where a 20-second one scores about 47, and
 averageViewPercentage is what the platform reads. The ceiling is 20 s.
+
+The floor is 12 s (owner ruling 2026-12-22, after sk7 shipped at 6.2 s): a six-second
+Short does not get watched or distributed, so it is not a Short either.
 
 Three checks, cheapest first:
 
@@ -27,8 +30,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CEILING = 20.0
+FLOOR = 12.0          # owner ruling 2026-12-22: sk7 shipped a 6.2s Short
 TOLERANCE = 0.5
 WORDS_PER_CLIP = 14   # spoken words; a price card needs its number and the product name
+MIN_WORDS = 14        # 12 s at 1.2 words a second, the Piper rate
 AUDIO_EXT = (".mp3", ".wav", ".m4a", ".ogg")
 
 
@@ -81,8 +86,12 @@ def main():
             print("FAIL %s: the Short's clips run %.2fs, over the %.0fs ceiling"
                   % (a.episode, total, CEILING))
             return 1
-        print("%s: the Short's clips run %.2fs, inside the %.0fs ceiling"
-              % (a.episode, total, CEILING))
+        if total < FLOOR:
+            print("FAIL %s: the Short's clips run %.2fs, under the %.0fs floor: a Short "
+                  "that short is not watched or distributed" % (a.episode, total, FLOOR))
+            return 1
+        print("%s: the Short's clips run %.2fs, inside %.0f-%.0fs"
+              % (a.episode, total, FLOOR, CEILING))
         return 0
 
     for v in a.video:
@@ -104,6 +113,10 @@ def main():
             print("FAIL %s: the rendered Short runs %.2fs, over the %.0fs ceiling"
                   % (a.episode, secs, CEILING))
             return 1
+        if secs < FLOOR:
+            print("FAIL %s: the rendered Short runs %.2fs, under the %.0fs floor"
+                  % (a.episode, secs, FLOOR))
+            return 1
         print("%s: rendered Short %.2fs, inside the %.0fs ceiling" % (a.episode, secs, CEILING))
     if not a.video:
         # No audio, no master: count the words each Short clip would say.
@@ -122,6 +135,16 @@ def main():
             print("FAIL %s: a Short clip is over the %d-word cap: %s. A price card needs its "
                   "number and the product name, not a sentence."
                   % (a.episode, WORDS_PER_CLIP, ", ".join("clip %s (%d words)" % o for o in over)))
+            return 1
+        total_words = 0
+        for c in (short.get("clips") or []):
+            key = "%02d" % int(c) if str(c).isdigit() else str(c)
+            text = lines.get(key) or lines.get(c) or ""
+            total_words += len([w for w in re.split(r"\s+", text.strip()) if w])
+        if total_words < MIN_WORDS:
+            print("FAIL %s: the Short's clips say %d words, about %.0fs at the Piper rate, "
+                  "under the %.0fs floor" % (a.episode, total_words,
+                                             total_words / 1.2, FLOOR))
             return 1
         print("%s: declares %ss and every Short clip is inside the %d-word cap"
               % (a.episode, declared, WORDS_PER_CLIP))

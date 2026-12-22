@@ -4024,8 +4024,8 @@
    "hook": "منظف برسيل السائل: 3 لتر بـ270 جنيه، و2.6 لتر بـ249 جنيه. الحسبة للوحدة هي اللي تفرق.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/gz-181",
+   "status": "published",
    "vote": {
     "chatgpt": "not asked this round",
     "gemini": "not asked this round",
@@ -4034,7 +4034,12 @@
    },
    "check_urls": "https://www.jumia.com.eg/persil-automatic-deep-clean-plus-liquid-laundry-detergent-2.6l-44735608.html | https://www.jumia.com.eg/persil-automatic-deep-clean-plus-liquid-laundry-detergent-3-l-lavender-scent-44735611.html",
    "build_notes": "رقم حسبناه إحنا من صفحتين: Persil Automatic Deep Clean Plus Liquid Laundry Detergent - 2.6L بـ249 جنيه، وPersil Automatic Deep Clean Plus Liquid Laundry Detergent - 3 L - Lave بـ270 جنيه. سعر الوحدة: 95.77 مقابل 90.00 جنيه لللتر، فرق 6.4%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
-   "angle": "unit_price"
+   "angle": "unit_price",
+   "published": "2026-12-22",
+   "published_ids": [
+    "wvMCp5SF8TY",
+    "zVwzIyHNHIc"
+   ]
   },
   {
    "id": "gz-182",

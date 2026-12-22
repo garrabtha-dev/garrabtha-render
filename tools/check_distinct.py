@@ -538,8 +538,12 @@ def check_subject(channel, episode, days=SUBJECT_DAYS, count=None, title_only=No
     # Cut the affiliate block per field, never on the joined text: cutting the
     # blob dropped every line that came after the first description and hid a real
     # repeat (aw-024 / aw-095, measured 2026-12-15).
-    mine = set(w for f in (titles + body) for w in ar_tokens(f))
-    my_title = set(w for f in titles for w in ar_tokens(f))
+    # The subject is what the title names (owner ruling 2026-12-22): comparing the
+    # long descriptions made two different subjects on one channel look identical
+    # because both carry the same source words. The body is kept for the report, not
+    # for the match.
+    mine = set(w for f in titles for w in ar_tokens(f))
+    my_title = set(mine)
     if not mine:
         print("subject check: %s carries no Arabic words to compare" % episode)
         return
@@ -553,8 +557,8 @@ def check_subject(channel, episode, days=SUBJECT_DAYS, count=None, title_only=No
     for vid, title, desc in hist:
         if vid in mine_ids:
             continue
-        their = set(ar_tokens(title)) | set(ar_tokens(strip_boiler(desc)))
-        their_title = set(ar_tokens(title))
+        their = set(ar_tokens(title))
+        their_title = set(their)
         # No rarity filter: the words that name a repeated subject (إسكندرية, طريق)
         # are common on this channel precisely because the subject was done before,
         # so "rare word" quietly hid the repeats this gate exists to catch. The
@@ -580,7 +584,7 @@ def check_subject(channel, episode, days=SUBJECT_DAYS, count=None, title_only=No
             t_ov = len(my_title_nb & their_title_nb) / max(len(my_title_nb), len(their_title_nb))
         if t_ov >= TITLE_OVERLAP and len(my_title_nb & their_title_nb) >= 2:
             fails.append((vid, title, sorted(my_title_nb & their_title_nb), "titles %.0f%% the same" % (t_ov * 100)))
-        elif (len(specific) + len(specific_in_both)) >= FAIL_SHARED and specific_in_both:
+        elif len(specific_in_both) >= FAIL_SHARED:
             # A word in both titles names the subject, so it counts twice: two kettle
             # comparisons share only "غلايه" once the brands are set aside, and a
             # single product word is enough evidence that the channel has done this

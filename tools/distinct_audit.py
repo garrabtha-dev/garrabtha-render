@@ -33,10 +33,10 @@ def rows_for(channel):
 
 def verdict(mine_title, mine_body, their_title, their_desc):
     """The same two rules check_subject() applies, without the printing."""
-    mine = set(w for f in (mine_title, mine_body) for w in cd.ar_tokens(f))
-    my_title = set(cd.ar_tokens(mine_title))
-    their = set(cd.ar_tokens(their_title)) | set(cd.ar_tokens(cd.strip_boiler(their_desc)))
-    their_title = set(cd.ar_tokens(their_title))
+    mine = set(cd.ar_tokens(mine_title))
+    my_title = set(mine)
+    their = set(cd.ar_tokens(their_title))
+    their_title = set(their)
     shared = sorted(mine & their)
     in_both = [w for w in shared if w in my_title and w in their_title and w not in cd.AR_BRAND]
     specific = [w for w in shared if w not in cd.AR_GENERIC]
@@ -48,8 +48,8 @@ def verdict(mine_title, mine_body, their_title, their_desc):
         t_ov = len(my_nb & their_nb) / max(len(my_nb), len(their_nb))
     if t_ov >= cd.TITLE_OVERLAP and len(my_nb & their_nb) >= 2:
         return True, sorted(my_nb & their_nb)
-    if (len(specific) + len(specific_in_both)) >= cd.FAIL_SHARED and specific_in_both:
-        return True, specific
+    if len(specific_in_both) >= cd.FAIL_SHARED:
+        return True, specific_in_both
     return False, specific
 
 
@@ -93,8 +93,11 @@ def main():
             bad, words = verdict(r.get("title") or "", r.get("description") or "",
                                  o.get("title") or "", o.get("description") or "")
             if bad:
-                refused.append((r.get("title") or "", o.get("title") or "", words))
-                break
+                # Count the pair once, against the LATER video: the earlier one was
+                # published before the repeat existed, so it cannot be the refusal.
+                if tr and to and tr >= to:
+                    refused.append((r.get("title") or "", o.get("title") or "", words))
+                    break
     print("%s: %d public video(s), %d would be refused as a repeat (%.0f%%)"
           % (a.channel, len(rows), len(refused), 100.0 * len(refused) / max(1, len(rows))))
     if a.show:

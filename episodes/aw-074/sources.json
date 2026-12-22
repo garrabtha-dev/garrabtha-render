@@ -1,0 +1,57 @@
+{
+ "tide_min": {
+  "url": "https://en.wikipedia.org/wiki/Sabkha",
+  "read_at": "2026-12-22T17:47:00+02:00",
+  "quote": "small tidal range (1-2 m)"
+ },
+ "tide_max": {
+  "url": "https://en.wikipedia.org/wiki/Sabkha",
+  "read_at": "2026-12-22T17:47:00+02:00",
+  "quote": "small tidal range (1-2 m)"
+ },
+ "area_km2": {
+  "url": "https://en.wikipedia.org/wiki/Sabkha",
+  "read_at": "2026-12-22T17:47:00+02:00",
+  "quote": "an expansive salt flat, covering approximately 36,000 km2"
+ },
+ "conc_times": {
+  "url": "https://en.wikipedia.org/wiki/Sabkha",
+  "read_at": "2026-12-22T17:47:00+02:00",
+  "quote": "a concentration of these dissolved substances, which is estimated to be about ten times that found in seawater"
+ },
+ "sal_open_min": {
+  "url": "https://en.wikipedia.org/wiki/Sabkha",
+  "read_at": "2026-12-22T17:47:00+02:00",
+  "quote": "salinities of 45-46 g l-1 along the open-marine coast of Abu Dhabi"
+ },
+ "sal_open_max": {
+  "url": "https://en.wikipedia.org/wiki/Sabkha",
+  "read_at": "2026-12-22T17:47:00+02:00",
+  "quote": "salinities of 45-46 g l-1 along the open-marine coast of Abu Dhabi"
+ },
+ "sal_lagoon": {
+  "url": "https://en.wikipedia.org/wiki/Sabkha",
+  "read_at": "2026-12-22T17:47:00+02:00",
+  "quote": "up to 89 g l-1 in more-restricted lagoons"
+ },
+ "relief_min": {
+  "url": "https://en.wikipedia.org/wiki/Sabkha",
+  "read_at": "2026-12-22T17:47:00+02:00",
+  "quote": "reliefs between 10-50 cm"
+ },
+ "relief_max": {
+  "url": "https://en.wikipedia.org/wiki/Sabkha",
+  "read_at": "2026-12-22T17:47:00+02:00",
+  "quote": "reliefs between 10-50 cm"
+ },
+ "slope_den": {
+  "url": "https://en.wikipedia.org/wiki/Sabkha",
+  "read_at": "2026-12-22T17:47:00+02:00",
+  "quote": "their seaward slope can be as little as 1:1,000"
+ },
+ "width_km": {
+  "url": "https://en.wikipedia.org/wiki/Sabkha",
+  "read_at": "2026-12-22T17:47:00+02:00",
+  "quote": "The sabkhas can be as wide as 15 km (9.3 mi) when seaward of dune fields"
+ }
+}

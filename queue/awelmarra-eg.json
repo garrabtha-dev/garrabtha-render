@@ -4473,8 +4473,8 @@
    "hook": "الملح اللي على الأرض مش جاي من البحر. المية اللي بتبخر هي اللي بتحطه.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/aw-074",
+   "status": "building",
    "source_hint": "مقروء لايف 2026-12-19: https://en.wikipedia.org/wiki/Sabkha",
    "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build | SOURCED 2026-12-19: quote='the water evaporates upon reaching the surface, leading to the formation of salt deposits'",
    "vote": {

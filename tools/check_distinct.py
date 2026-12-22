@@ -342,6 +342,49 @@ def ar_tokens(text):
     return out
 
 
+def snapshot_history(channel, days=SUBJECT_DAYS):
+    """[(video_id, title, description)] from state/public_videos.json, or None.
+
+    Owner ruling 2026-12-22: the general quota is a real ceiling, so the gate reads
+    the day's snapshot instead of listing the channel. The snapshot is written by
+    tools/channel_snapshot.py once a day; a stale or missing file falls back to the
+    API exactly as before, so the gate never goes blind.
+    """
+    p = ROOT / "state" / "public_videos.json"
+    if not p.exists():
+        return None
+    try:
+        d = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+    rows = (d.get("channels") or {}).get(channel)
+    if not rows:
+        return None
+    try:
+        read = datetime.datetime.fromisoformat(
+            str(d.get("read_at") or "").replace("Z", "+00:00"))
+    except Exception:
+        return None
+    if read.tzinfo is None:
+        read = read.replace(tzinfo=datetime.timezone.utc)
+    now = datetime.datetime.now(datetime.timezone.utc)
+    if now - read > datetime.timedelta(days=3):
+        return None
+    cut = now - datetime.timedelta(days=days)
+    out = []
+    for r in rows:
+        try:
+            ts = datetime.datetime.fromisoformat(str(r.get("published") or "").replace("Z", "+00:00"))
+        except Exception:
+            continue
+        if ts.tzinfo is None:
+            ts = ts.replace(tzinfo=datetime.timezone.utc)
+        if ts < cut:
+            continue
+        out.append((r.get("id") or "?", r.get("title") or "", r.get("description") or ""))
+    return out
+
+
 def subject_history(channel, days=SUBJECT_DAYS, count=50):
     """[(video_id, title, text)] for uploads published in the last `days` days, or None.
 
@@ -359,6 +402,9 @@ def subject_history(channel, days=SUBJECT_DAYS, count=50):
     if not token:
         return None
     cut = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=days)
+    snap = snapshot_history(channel, days)
+    if snap is not None:
+        return snap
     try:
         # Page until the uploads run past the window: ten uploads a day makes seven days
         # seventy videos, and one page of fifty would silently miss the oldest of them.

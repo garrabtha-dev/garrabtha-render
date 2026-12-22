@@ -295,7 +295,48 @@ def uploads_playlist_id(token, episode=""):
     return items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
 
 
+def _episode_channel(episode):
+    try:
+        d = json.loads((ROOT / "episodes" / episode / "content.json").read_text(encoding="utf-8"))
+        return str(d.get("channel") or "")
+    except Exception:
+        return ""
+
+
+def snapshot_rows(episode):
+    """(id, title, privacy) from the day's snapshot, or None.
+
+    The general quota is a hard ceiling (owner ruling 2026-12-22): when listing the
+    channel fails on quota, the upload still goes out using the file the morning
+    snapshot wrote, instead of dying before the insert.
+    """
+    ch = _episode_channel(episode)
+    p = ROOT / "state" / "public_videos.json"
+    if not ch or not p.exists():
+        return None
+    try:
+        d = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+    rows = (d.get("channels") or {}).get(ch)
+    if not rows:
+        return None
+    return [(r.get("id") or "", r.get("title") or "", r.get("privacy") or "") for r in rows]
+
+
 def channel_videos(token, episode=""):
+    try:
+        return _channel_videos_api(token, episode)
+    except urllib.error.HTTPError as e:
+        rows = snapshot_rows(episode)
+        if rows is not None:
+            sys.stderr.write("channel list failed (%s); using state/public_videos.json "
+                             "(%d row(s))\n" % (e, len(rows)))
+            return rows
+        raise
+
+
+def _channel_videos_api(token, episode=""):
     """Every video on the channel as (id, title, privacyStatus). Costs one unit
     per fifty items for the playlist and one per fifty for the video details."""
     playlist = uploads_playlist_id(token, episode)

@@ -1,163 +1,151 @@
 {
- "read_at": "2026-12-21T19:28:59Z",
- "date": "2026-12-21",
+ "read_at": "2026-12-22T18:48:17Z",
+ "date": "2026-12-22",
  "channels": {
   "ezaytekhtar": {
    "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
    "subscribers": 3,
-   "channel_views_cached": 7315,
+   "channel_views_cached": 7396,
    "videos_total": 121,
-   "watch_date": "2026-12-20",
+   "watch_date": "2026-12-21",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 35.0,
-   "views_latest": 136,
-   "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-18",
+   "watch_minutes_latest": 28.0,
+   "views_latest": 151,
+   "subs_gained_latest": 1,
+   "watch_date_latest": "2026-12-19",
    "watch_window_7d": [
-    "2026-12-14",
-    "2026-12-20"
+    "2026-12-13",
+    "2026-12-19"
    ],
-   "watch_minutes_7d": 157.0,
-   "views_7d": 1386,
-   "subs_gained_7d": 0,
-   "subs_per_1000_views_7d": 0.0,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-19",
+   "watch_minutes_7d": 215.0,
+   "views_7d": 1997,
+   "subs_gained_7d": 1,
+   "subs_per_1000_views_7d": 0.5,
    "videos": 132,
-   "views_sum": 7660,
-   "today": [
-    {
-     "id": "TD397H2o454",
-     "privacy": "public",
-     "views": 0,
-     "likes": 0,
-     "published": "2026-12-21T06:01:53Z",
-     "title": "دفاية 2300 وات لبيت بيستهلك 150 كيلو: حوالي 332 جنيه في الشهر"
-    },
-    {
-     "id": "_SWuOOig_ps",
-     "privacy": "public",
-     "views": 9,
-     "likes": 0,
-     "published": "2026-12-21T06:02:18Z",
-     "title": "دفاية 2300 وات لبيت بيستهلك 150 كيلو: حوالي 332 جنيه في الشهر"
-    },
-    {
-     "id": "Q5O4gzzc9UI",
-     "privacy": "public",
-     "views": 7,
-     "likes": 0,
-     "published": "2026-12-21T07:03:03Z",
-     "title": "12 جيجا رام: 4 حقيقية و8 موسّعة"
-    },
-    {
-     "id": "W2Wmg4HnoN4",
-     "privacy": "public",
-     "views": 2,
-     "likes": 0,
-     "published": "2026-12-21T07:03:40Z",
-     "title": "تابلت 10.1 بوصة بـ6,469 ولا 8.7 بوصة بـ7,660: بتدفع أكتر لشاشة أصغر"
-    }
-   ]
+   "views_sum": 7742,
+   "today": []
   },
   "awelmarra-eg": {
    "channel_id": "UCXm8vdv9eljhySa9HjHPaOQ",
    "subscribers": 2,
-   "channel_views_cached": 9340,
-   "videos_total": 66,
-   "watch_date": "2026-12-20",
+   "channel_views_cached": 9363,
+   "videos_total": 68,
+   "watch_date": "2026-12-21",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 1.0,
-   "views_latest": 16,
+   "watch_minutes_latest": 68.0,
+   "views_latest": 1943,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-18",
+   "watch_date_latest": "2026-12-19",
    "watch_window_7d": [
-    "2026-12-14",
-    "2026-12-20"
+    "2026-12-13",
+    "2026-12-19"
    ],
-   "watch_minutes_7d": 100.0,
-   "views_7d": 2704,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-19",
+   "watch_minutes_7d": 283.0,
+   "views_7d": 7799,
    "subs_gained_7d": 1,
-   "subs_per_1000_views_7d": 0.37,
-   "videos": 72,
-   "views_sum": 9937,
-   "today": []
+   "subs_per_1000_views_7d": 0.13,
+   "videos": 74,
+   "views_sum": 9980,
+   "today": [
+    {
+     "id": "cAqNa4YkY_I",
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-22T08:23:51Z",
+     "title": "ليه النيل بيلف غرب عند قنا؟"
+    },
+    {
+     "id": "zDNyGKKvkC4",
+     "privacy": "public",
+     "views": 35,
+     "likes": 0,
+     "published": "2026-12-22T08:23:52Z",
+     "title": "ليه النيل بيلف غرب عند قنا؟"
+    }
+   ]
   },
   "ganyahziyada": {
    "channel_id": "UCUyFKrHzfTXHlo7dj-HFqjw",
    "subscribers": 0,
-   "channel_views_cached": 4462,
-   "videos_total": 60,
-   "watch_date": "2026-12-20",
+   "channel_views_cached": 4647,
+   "videos_total": 61,
+   "watch_date": "2026-12-21",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 3.0,
-   "views_latest": 84,
+   "watch_minutes_latest": 13.0,
+   "views_latest": 442,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-18",
+   "watch_date_latest": "2026-12-19",
    "watch_window_7d": [
-    "2026-12-14",
-    "2026-12-20"
+    "2026-12-13",
+    "2026-12-19"
    ],
-   "watch_minutes_7d": 51.0,
-   "views_7d": 1305,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-19",
+   "watch_minutes_7d": 97.0,
+   "views_7d": 2273,
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
-   "videos": 65,
-   "views_sum": 4634,
+   "videos": 67,
+   "views_sum": 4764,
    "today": [
     {
-     "id": "H9xG3plDsaQ",
+     "id": "wvMCp5SF8TY",
      "privacy": "public",
-     "views": 174,
-     "likes": 1,
-     "published": "2026-12-21T14:28:31Z",
-     "title": "نفس الكيس تلات أسعار: مين الأرخص؟"
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-22T12:15:15Z",
+     "title": "سعر اللتر بيقول الحقيقة، مش حجم العبوة"
     },
     {
-     "id": "NsrNw0HjLSY",
+     "id": "zVwzIyHNHIc",
      "privacy": "public",
-     "views": 1,
+     "views": 127,
      "likes": 0,
-     "published": "2026-12-21T14:28:31Z",
-     "title": "نفس كيس النسكافيه تلات أسعار: مين اللي بيدفع أكتر؟"
+     "published": "2026-12-22T12:15:15Z",
+     "title": "سعر اللتر بيقول الحقيقة، مش حجم العبوة"
     }
    ]
   },
   "sakina-egypt": {
    "channel_id": "UCxC-3g835bzMyIvTZ5Ba-Ag",
-   "subscribers": 15,
-   "channel_views_cached": 3355,
-   "videos_total": 7,
-   "watch_date": "2026-12-20",
+   "subscribers": 16,
+   "channel_views_cached": 3611,
+   "videos_total": 9,
+   "watch_date": "2026-12-21",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 0.0,
-   "views_latest": 0,
-   "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-18",
+   "watch_minutes_latest": 134.0,
+   "views_latest": 1400,
+   "subs_gained_latest": 6,
+   "watch_date_latest": "2026-12-19",
    "watch_window_7d": [
-    "2026-12-14",
-    "2026-12-20"
+    "2026-12-13",
+    "2026-12-19"
    ],
-   "watch_minutes_7d": 7.0,
-   "views_7d": 99,
-   "subs_gained_7d": 3,
-   "subs_per_1000_views_7d": 30.3,
-   "videos": 7,
-   "views_sum": 3603,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-19",
+   "watch_minutes_7d": 188.0,
+   "views_7d": 2457,
+   "subs_gained_7d": 16,
+   "subs_per_1000_views_7d": 6.51,
+   "videos": 9,
+   "views_sum": 4473,
    "today": [
     {
-     "id": "HH7xeA1frmI",
+     "id": "fVo5trb9ocI",
      "privacy": "public",
-     "views": 3,
+     "views": 0,
      "likes": 0,
-     "published": "2026-12-21T05:20:08Z",
-     "title": "القلب بيسكن بإيه؟ الآية بتقول حاجة واحدة"
+     "published": "2026-12-22T14:19:01Z",
+     "title": "العسر مرة واليسر مرتين"
     },
     {
-     "id": "B1lxjJrO_C0",
+     "id": "wuaLyJK6KNs",
      "privacy": "public",
-     "views": 230,
-     "likes": 11,
-     "published": "2026-12-21T05:20:38Z",
-     "title": "القلب بيسكن بإيه؟ الآية بتقول حاجة واحدة"
+     "views": 860,
+     "likes": 25,
+     "published": "2026-12-22T14:19:03Z",
+     "title": "العسر مرة واليسر مرتين"
     }
    ]
   }

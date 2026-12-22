@@ -80,6 +80,10 @@ def _token(prefix):
     csec = (os.environ.get(prefix + "CLIENT_SECRET") or "").strip()
     rtok = (os.environ.get(prefix + "REFRESH_TOKEN") or "").strip()
     if not (cid and csec and rtok):
+        # Say WHICH one is missing: a silent None read as "this channel has no
+        # credential" on 2026-12-22 when the real fault was the token request.
+        print("subject check: %sCLIENT_ID/%sCLIENT_SECRET/%sREFRESH_TOKEN present=%s"
+              % (prefix, prefix, prefix, [bool(cid), bool(csec), bool(rtok)]), file=sys.stderr)
         return None
     body = urllib.parse.urlencode({"client_id": cid, "client_secret": csec,
                                    "refresh_token": rtok, "grant_type": "refresh_token"}).encode()
@@ -88,7 +92,17 @@ def _token(prefix):
     try:
         with urllib.request.urlopen(req, timeout=45) as r:
             return json.load(r).get("access_token")
-    except Exception:
+    except Exception as e:
+        # The reason, never the values: a swallowed exception here looked exactly
+        # like "no credential" and cost a diagnosis round on 2026-12-22.
+        detail = ""
+        if hasattr(e, "read"):
+            try:
+                detail = e.read().decode("utf-8", "replace")[:400]
+            except Exception:
+                detail = ""
+        print("subject check: token request for %s failed: %s %s" % (prefix, e, detail),
+              file=sys.stderr)
         return None
 
 

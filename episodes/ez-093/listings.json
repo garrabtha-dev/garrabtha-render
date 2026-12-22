@@ -1,0 +1,68 @@
+{
+ "_note": "مروحتي تبريد لابتوب. كل رقم من صفحة الإعلان نفسه، مقروءة لايف في المتصفح 23 ديسمبر 2026 01:18 القاهرة.",
+ "read_at": "2026-12-23T01:18:00+02:00",
+ "footer": "الأسعار يوم 23 ديسمبر 2026 الساعة 01:18 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ezaytekhtar",
+ "template": "card_hold",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {},
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للمروحتين دول."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 521.4,
+   "host": "jumia.com.eg",
+   "name": "Standard ICE-02",
+   "url": "https://www.jumia.com.eg/standard-ice-02-laptop-cooling-pad-with-dual-125mm-blue-led-fans-5-level-adjustable-stand-dual-usb-ports-mobile-holder-134969806.html",
+   "note": "الصفحة 01:18 القاهرة: EGP 521.4، متوفر، تقييم 5 من 5 (تقييمان)، SKU ST836EA2NSKVJNAFAMZ، مروحتان 125 مم."
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 914.0,
+   "was": 1005.0,
+   "host": "jumia.com.eg",
+   "name": "Havit HV-F2069",
+   "url": "https://www.jumia.com.eg/havit-hv-f2069-laptop-cooling-pad-for-up-to-17-inch-laptops-with-4-fans-led-light-black-blue-29632964.html",
+   "note": "الصفحة 01:18 القاهرة: EGP 914.00، وكان EGP 1,005.00 (خصم 9%)، فاضل 5 وحدات، تقييم 5 من 5 (تقييمان موثقان)، 4 مراوح."
+  }
+ ],
+ "facts": {
+  "price_a": 521.4,
+  "price_b": 914.0,
+  "gap": 392.6,
+  "was_b": 1005.0,
+  "disc_b": 91.0,
+  "fans_a": 2,
+  "fans_b": 4,
+  "rpm_a": 1200,
+  "rpm_b": 1200,
+  "rpm_tol_a": 10,
+  "rpm_tol_b": 120,
+  "usb": 2,
+  "size_a": 15.6,
+  "size_b": 17,
+  "size_b_min": 12,
+  "weight_b": 1.39,
+  "units_b": 5,
+  "rating_a": 2,
+  "rating_b": 2,
+  "mtbf": 10000,
+  "per_fan_a": 260.7,
+  "per_fan_b": 228.5,
+  "per_fan_gap": 32.2,
+  "per_fan_pct": 12.4,
+  "levels_a": 5
+ }
+}

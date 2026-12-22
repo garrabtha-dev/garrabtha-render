@@ -155,8 +155,20 @@ def main():
                     rec["subs_gained_latest"] = pw["subs"]
                     rec["watch_date_latest"] = probe
                     break
-        win7, why7 = analytics_window(cid, tok, w0, y)
-        rec["watch_window_7d"] = [w0, y]
+        # Anchor the seven-day window on the last day Analytics actually has, not on
+        # yesterday: asking for 14-20 while the report stops at 18 returns four days
+        # and the label "last 7 days" was wrong (owner correction 2026-12-22). Seven
+        # complete days ending at the last available day, and the label says which.
+        anchor = rec.get("watch_date_latest") or rec.get("watch_date")
+        if anchor:
+            a1 = dt.date.fromisoformat(anchor)
+            w0 = (a1 - dt.timedelta(days=6)).isoformat()
+            win7, why7 = analytics_window(cid, tok, w0, anchor)
+            rec["watch_window_7d"] = [w0, anchor]
+            rec["watch_window_7d_label"] = "7 أيام كاملة تنتهي %s" % anchor
+        else:
+            win7, why7 = None, "no available Analytics day to anchor the seven-day window"
+            rec["watch_window_7d_label"] = "7 أيام: مفيش يوم متاح نثبت عليه" 
         if win7:
             rec["watch_minutes_7d"] = win7["minutes"]
             rec["views_7d"] = win7["views"]

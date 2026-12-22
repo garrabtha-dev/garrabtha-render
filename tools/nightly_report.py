@@ -99,7 +99,7 @@ def main():
             else:
                 wm_s = "ساعات المشاهدة مش مقروءة: %s" % rec.get("watch_minutes_error", "؟")
             if isinstance(w7, (int, float)):
-                wm_s += " / آخر 7 أيام %.0f دقيقة" % w7
+                wm_s += " / %s %.0f دقيقة" % (rec.get("watch_window_7d_label") or "7 أيام", w7)
             print("   %-14s مشتركين=%s  مشاهدات=%s  النهاردة=%d  %s" % (
                 ch, rec.get("subscribers", "؟"), rec.get("views_sum", "؟"),
                 len(rec.get("today") or []), wm_s))
@@ -124,8 +124,9 @@ def main():
             if isinstance(rec.get("subscribers"), int):
                 bits.append("%d مشترك" % rec["subscribers"])
             if isinstance(rec.get("subs_gained_7d"), int) and isinstance(rec.get("views_7d"), int):
-                bits.append("%d مشترك جديد و%d مشاهدة في آخر 7 أيام (إشارة، مش دليل)"
-                            % (rec["subs_gained_7d"], rec["views_7d"]))
+                bits.append("%d مشترك جديد و%d مشاهدة في %s (إشارة، مش دليل)"
+                            % (rec["subs_gained_7d"], rec["views_7d"],
+                               rec.get("watch_window_7d_label") or "7 أيام"))
             print("   %-14s %s" % (ch, "، ".join(bits) if bits else "مش مقروء"))
         print()
     else:

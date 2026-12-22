@@ -153,16 +153,28 @@ def main():
 
     # One line when an episode went out in the local voice instead of edge-tts:
     # main asked to be told, not to have to hear it.
+    # Only the episodes published today: an older Piper episode still sitting in
+    # state/ is history, not tonight's news (gz-193 went out 2026-12-21 and kept
+    # showing up in this line). The match is on today's video ids from numbers.json.
+    today_ids = set()
+    try:
+        _nums = json.loads((ROOT / "state" / "numbers.json").read_text(encoding="utf-8"))
+        for _rec in (_nums.get("channels") or {}).values():
+            for _v in _rec.get("today") or []:
+                today_ids.add(_v["id"])
+    except Exception:
+        pass
     piper = []
     for f in (ROOT / "state").glob("*.json"):
         try:
             st = json.loads(f.read_text(encoding="utf-8"))
         except Exception:
             continue
-        if (st.get("read_back") or {}).get("voice_engine") == "piper":
+        rb = st.get("read_back") or {}
+        if rb.get("voice_engine") == "piper" and today_ids & set(rb.get("videos") or []):
             piper.append(st.get("episode") or f.stem)
     if piper:
-        print("صوت محلي (Piper) بدل edge-tts: %s" % "، ".join(sorted(piper)))
+        print("صوت محلي (Piper) بدل edge-tts، وده صوت مختلف عن المعتاد: %s" % "، ".join(sorted(piper)))
         print()
 
     runs, err = api("/repos/%s/actions/runs?per_page=100" % REPO)

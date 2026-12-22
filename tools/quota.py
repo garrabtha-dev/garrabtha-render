@@ -1,20 +1,22 @@
 #!/usr/bin/env python3
-"""How much of today's YouTube Data API quota is left, from the local snapshot.
+"""Today's YouTube Data API budget: the general bucket and the upload bucket.
 
-Owner ruling 2026-12-22: the general bucket is 10,000 units a day for the whole
-project, and six inserts came close enough to it that the bucket answered
-`quotaExceeded` at 06:00 Cairo. So the machine counts before it uploads instead of
-finding out at the insert.
+Corrected 2026-12-22 against the official table
+(https://developers.google.com/youtube/v3/determine_quota_cost, read 2026-12-22):
 
-The count is free: state/public_videos.json already holds every channel's videos
-with their published date, so no API call is needed to see how many went out today.
+  * `videos.insert` has its OWN bucket: 100 calls a day, 1 unit each. It does not
+    touch the 10,000. The 1,600-units-per-insert figure this repo used to carry was
+    wrong, and the six-uploads-a-day ceiling built on it was wrong with it.
+  * `search.list` also has its own bucket: 100 calls a day.
+  * Everything else shares 10,000 units a day: playlistItems.list 1, videos.list 1,
+    channels.list 1, videos.update 50, thumbnails.set 50, captions.list 50.
 
-  python3 tools/quota.py             # what is used and what is left
-  python3 tools/quota.py --check     # exit 1 when there is no room for one more insert
+What ran out at 06:00 on 2026-12-22 was the general bucket, and it is spent by
+READS. `tools/api_meter.py` records every call so the next report can name the
+consumer instead of guessing.
 
-Cost per insert is 1,600 units (measured 2026-12-22, docs/upload-limits.md). The
-figure is a constant here so one number changes in one place if the console says
-something else.
+  python3 tools/quota.py             # reads used, uploads used, what is left
+  python3 tools/quota.py --check     # exit 1 when a run cannot afford its reads
 """
 import argparse
 import datetime as dt
@@ -23,30 +25,26 @@ import pathlib
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+
+import api_meter  # noqa: E402
+
 SNAPSHOT = ROOT / "state" / "public_videos.json"
-DAILY_UNITS = 10000
-COST_PER_INSERT = 1600
-RESERVE = 300          # listing, snapshot and read-back calls in a normal day
+GENERAL_UNITS = 10000
+UPLOAD_CALLS = 100
+READ_RESERVE = 500      # a render's gates and read-backs
 
 
-def quota_day_start(now=None):
-    """The current quota day starts at 00:00 Pacific, which is 08:00 UTC."""
+def uploads_today(now=None):
+    """Inserts today, from the snapshot's publish dates (free: no API call)."""
     now = now or dt.datetime.now(dt.timezone.utc)
-    start = now.replace(hour=8, minute=0, second=0, microsecond=0)
-    if now < start:
-        start -= dt.timedelta(days=1)
-    return start
-
-
-def counts(now=None):
-    now = now or dt.datetime.now(dt.timezone.utc)
-    start = quota_day_start(now)
+    start = api_meter.quota_day_start(now)
     if not SNAPSHOT.exists():
-        return None, start, now
+        return None
     try:
         d = json.loads(SNAPSHOT.read_text(encoding="utf-8"))
     except Exception:
-        return None, start, now
+        return None
     per = {}
     for ch, rows in (d.get("channels") or {}).items():
         n = 0
@@ -60,7 +58,18 @@ def counts(now=None):
             if start <= ts <= now:
                 n += 1
         per[ch] = n
-    return per, start, now
+    return per
+
+
+def report(now=None):
+    now = now or dt.datetime.now(dt.timezone.utc)
+    start = api_meter.quota_day_start(now)
+    reads = api_meter.summary(start.strftime("%Y-%m-%dT%H:%M:%SZ"))
+    ups = uploads_today(now)
+    return {"quota_day_start_utc": start.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "reads": reads, "uploads": ups,
+            "general_left": GENERAL_UNITS - reads["general_units"],
+            "upload_calls_left": UPLOAD_CALLS - (sum((ups or {}).values()))}
 
 
 def main():
@@ -68,30 +77,25 @@ def main():
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
-
-    per, start, now = counts()
-    if per is None:
-        print("quota: no snapshot to count from (state/public_videos.json)")
-        if a.check:
-            return 1
-        return 0
-    inserts = sum(per.values())
-    used = inserts * COST_PER_INSERT + RESERVE
-    left = DAILY_UNITS - used
-    room = left // COST_PER_INSERT
-    out = {"quota_day_start_utc": start.strftime("%Y-%m-%dT%H:%M:%SZ"),
-           "inserts": inserts, "per_channel": per, "units_used": used,
-           "units_left": left, "inserts_left": int(room),
-           "cost_per_insert": COST_PER_INSERT, "daily_units": DAILY_UNITS}
+    r = report()
     if a.json:
-        print(json.dumps(out, ensure_ascii=False, indent=1))
+        print(json.dumps(r, ensure_ascii=False, indent=1))
     else:
-        print("يوم الكوتا بدأ %s UTC" % out["quota_day_start_utc"])
-        for ch, n in sorted(per.items()):
-            print("  %-14s %d رفعة" % (ch, n))
-        print("المستخدم %d وحدة، الفاضي %d، يعني %d رفعة كمان" % (used, left, room))
-    if a.check and room < 1:
-        print("quota: مفيش مكان لرفعة كمان النهاردة (سقف %d وحدة)" % DAILY_UNITS)
+        print("يوم الكوتا بدأ %s UTC" % r["quota_day_start_utc"])
+        print("القراءات: %d نداء، %d وحدة من %d، فاضل %d"
+              % (r["reads"]["calls"], r["reads"]["general_units"], GENERAL_UNITS, r["general_left"]))
+        for k, v in sorted(r["reads"]["by_endpoint"].items(), key=lambda kv: -kv[1])[:6]:
+            print("   %-24s %d" % (k, v))
+        if r["uploads"] is None:
+            print("الرفعات: مفيش لقطة نقرا منها")
+        else:
+            print("الرفعات النهاردة: %d (%s) من بَكِت الـ%d"
+                  % (sum(r["uploads"].values()),
+                     " / ".join("%s %d" % (c, n) for c, n in sorted(r["uploads"].items())),
+                     UPLOAD_CALLS))
+        print("ملاحظة: videos.insert له بَكِت لوحده، مش من الـ10,000.")
+    if a.check and r["general_left"] < READ_RESERVE:
+        print("quota: الفاضي من الـ10,000 أقل من %d وحدة، والقراءات هي اللي هتقع" % READ_RESERVE)
         return 1
     return 0
 

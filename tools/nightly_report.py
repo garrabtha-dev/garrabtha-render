@@ -137,16 +137,17 @@ def main():
     # day for the whole project, 1,600 an insert, so about six uploads across every
     # channel). The report states it in numbers every night instead of leaving it to
     # be discovered at 06:00 by a failed upload.
+    # The budget in the correct shape (2026-12-22): uploads have their own bucket of
+    # 100 a day, so what the report has to watch is the general bucket, spent by reads.
     try:
         import quota as _q
-        per, start, _now = _q.counts()
-        if per is not None:
-            n = sum(per.values())
-            left = _q.DAILY_UNITS - n * _q.COST_PER_INSERT - _q.RESERVE
-            print("كوتا اليوم (بدأت %s UTC): %d رفعة، الفاضي %d وحدة = %d رفعة كمان"
-                  % (start.strftime("%H:%M"), n, left, left // _q.COST_PER_INSERT))
-            print("   %s" % " / ".join("%s %d" % (ch, k) for ch, k in sorted(per.items())))
-            print()
+        r = _q.report()
+        print("كوتا اليوم (بدأت %s UTC): قراءات %d وحدة من 10000 (فاضل %d)، ورفعات %s من 100"
+              % (r["quota_day_start_utc"], r["reads"]["general_units"], r["general_left"],
+                 sum((r["uploads"] or {}).values()) if r["uploads"] is not None else "؟"))
+        for k, v in sorted(r["reads"]["by_endpoint"].items(), key=lambda kv: -kv[1])[:4]:
+            print("   %s %d" % (k, v))
+        print()
     except Exception:
         pass
 

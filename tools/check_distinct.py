@@ -107,6 +107,12 @@ def _token(prefix):
 
 
 def _get(url, token):
+    try:
+        import api_meter
+        ep = url.split("/youtube/v3/")[-1].split("?")[0].strip("/")
+        api_meter.record(ep, "list", source="check_distinct")
+    except Exception:
+        pass
     req = urllib.request.Request(url, headers={"Authorization": "Bearer " + token})
     with urllib.request.urlopen(req, timeout=45) as r:
         return json.load(r)

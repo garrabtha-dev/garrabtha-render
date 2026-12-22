@@ -219,3 +219,26 @@ publishing plan has to be told about it rather than discovering it at 06:00.
 
 Read the console (project 140677909276, YouTube Data API v3, Quotas) before
 changing this note again.
+
+## Corrected again 2026-12-22 (official table)
+
+Read from https://developers.google.com/youtube/v3/determine_quota_cost on 2026-12-22:
+
+- `videos.insert` has its **own bucket: 100 calls a day, 1 unit each**. It does not
+  draw on the 10,000. The 1,600-units-per-insert figure in the section above is
+  wrong, and the six-uploads-a-day ceiling that was built on it today was wrong too.
+- `search.list` also has its own bucket: 100 calls a day.
+- Everything else shares **10,000 units a day**: playlistItems.list 1, videos.list 1,
+  channels.list 1, playlists.list 1, videos.update 50, thumbnails.set 50,
+  captions.list 50, captions.insert 400, captions.update 450.
+
+So the 06:00 `quotaExceeded` on a `playlistItems.list` was the general bucket running
+out, and it was spent by **reads**, not uploads. `tools/api_meter.py` now records
+every call with its cost to `state/api_calls.jsonl`, and `tools/quota.py` reports the
+general bucket and the upload bucket separately, so the next report names the
+consumer instead of guessing.
+
+Multi-project sharding to raise the quota is explicitly against the developer
+policies (owner ruling 2026-12-22): one project, and a formal quota increase request
+is the only route if the general bucket turns out to be too small after the reads are
+cut.

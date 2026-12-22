@@ -248,7 +248,18 @@ def save_state(state):
     tmp.replace(STATE_PATH)
 
 
+def _meter(path, method="list"):
+    """Record the call so the general bucket can be attributed (tools/api_meter.py)."""
+    try:
+        sys.path.insert(0, str(ROOT / "tools"))
+        import api_meter
+        api_meter.record(path.strip("/").split("/")[0], method, source="youtube_upload")
+    except Exception:
+        pass
+
+
 def api_get(token, path, params):
+    _meter(path)
     url = API + path + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"Authorization": "Bearer " + token})
     try:
@@ -399,6 +410,7 @@ def update_existing(token, vid, body, publish_at):
                  "Content-Type": "application/json; charset=UTF-8"},
         method="PUT",
     )
+    _meter("videos", "update")
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
             return json.load(r)

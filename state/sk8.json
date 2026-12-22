@@ -1,0 +1,18 @@
+{
+ "episode": "sk8",
+ "read_back": {
+  "videos": [
+   "xaGhNYvgPAs",
+   "5TYGd3iSClo"
+  ],
+  "shapes": {
+   "xaGhNYvgPAs": "16x9",
+   "5TYGd3iSClo": "short"
+  },
+  "run_id": "51160312088",
+  "privacy": "public",
+  "uploaded_at": "2026-12-22T20:32:45Z",
+  "voice_engine": "piper",
+  "piper_clips": 50
+ }
+}

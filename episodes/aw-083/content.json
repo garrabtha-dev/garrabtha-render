@@ -1,0 +1,468 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png",
+   "cards/06_{shape}.png",
+   "cards/07_{shape}.png",
+   "cards/08_{shape}.png",
+   "cards/09_{shape}.png",
+   "cards/10_{shape}.png",
+   "cards/11_{shape}.png",
+   "cards/12_{shape}.png",
+   "cards/13_{shape}.png",
+   "cards/14_{shape}.png",
+   "cards/15_{shape}.png",
+   "cards/16_{shape}.png",
+   "cards/17_{shape}.png",
+   "cards/18_{shape}.png",
+   "cards/19_{shape}.png",
+   "cards/20_{shape}.png",
+   "cards/21_{shape}.png",
+   "cards/22_{shape}.png",
+   "cards/23_{shape}.png",
+   "cards/24_{shape}.png",
+   "cards/25_{shape}.png",
+   "cards/26_{shape}.png",
+   "cards/27_{shape}.png",
+   "cards/28_{shape}.png",
+   "cards/29_{shape}.png",
+   "cards/30_{shape}.png",
+   "cards/31_{shape}.png",
+   "cards/32_{shape}.png",
+   "cards/33_{shape}.png",
+   "cards/34_{shape}.png",
+   "cards/35_{shape}.png",
+   "cards/36_{shape}.png",
+   "cards/37_{shape}.png",
+   "cards/38_{shape}.png",
+   "cards/39_{shape}.png",
+   "cards/40_{shape}.png",
+   "cards/41_{shape}.png",
+   "cards/42_{shape}.png",
+   "cards/43_{shape}.png",
+   "cards/44_{shape}.png",
+   "cards/45_{shape}.png",
+   "cards/46_{shape}.png",
+   "cards/47_{shape}.png",
+   "cards/48_{shape}.png",
+   "cards/49_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "واحدة جبلية وواحدة منبسطة.. ليه؟",
+    "bullets": [
+     "شرق النيل وغربه"
+    ]
+   },
+   {
+    "headline": "الشرقية بين النيل والبحر",
+    "bullets": [
+     "مساحتها في المصدر"
+    ]
+   },
+   {
+    "headline": "الغربية أكبر من الشرقية",
+    "bullets": [
+     "من النيل لغاية ليبيا"
+    ]
+   },
+   {
+    "headline": "جبال موازية للساحل",
+    "bullets": [
+     "من الشمال للجنوب"
+    ]
+   },
+   {
+    "headline": "جبال البحر الأحمر",
+    "bullets": [
+     "بتوصل لعلو كبير"
+    ]
+   },
+   {
+    "headline": "الغربية هضبة",
+    "bullets": [
+     "متوسط الارتفاع في المصدر"
+    ]
+   },
+   {
+    "headline": "الجلف الكبير",
+    "bullets": [
+     "أعلى نقطة في الغربية"
+    ]
+   },
+   {
+    "headline": "منخفض القطارة",
+    "bullets": [
+     "تحت سطح البحر"
+    ]
+   },
+   {
+    "headline": "قمة وحفرة في بلد واحد",
+    "bullets": [
+     "نفس البلد"
+    ]
+   },
+   {
+    "headline": "الفرق في الصخر",
+    "bullets": [
+     "مش في الرمل"
+    ]
+   },
+   {
+    "headline": "الدرع العربي النوبي",
+    "bullets": [
+     "الصخر القديم ظاهر"
+    ]
+   },
+   {
+    "headline": "صخر بلوري قديم",
+    "bullets": [
+     "عمره في المصدر"
+    ]
+   },
+   {
+    "headline": "تحت الغربية نفس الصخر",
+    "bullets": [
+     "مغطي بحجر جيري ورمل"
+    ]
+   },
+   {
+    "headline": "الغطا هو السبب",
+    "bullets": [
+     "مش لأن الأرض مسطحة"
+    ]
+   },
+   {
+    "headline": "ليه الغطا اتشال؟",
+    "bullets": [
+     "من الشرقية بس"
+    ]
+   },
+   {
+    "headline": "البحر الأحمر اتفتح",
+    "bullets": [
+     "والأرض اترفعت"
+    ]
+   },
+   {
+    "headline": "الرفعة في الأوليجوسين",
+    "bullets": [
+     "من المصدر"
+    ]
+   },
+   {
+    "headline": "الأودية رجعت تشتغل",
+    "bullets": [
+     "المية بتحت الصخر"
+    ]
+   },
+   {
+    "headline": "المية شالت الغطا",
+    "bullets": [
+     "الصخر القديم بان"
+    ]
+   },
+   {
+    "headline": "حافة البحر الأحمر",
+    "bullets": [
+     "بعد الرفعة"
+    ]
+   },
+   {
+    "headline": "نفس الحركة في سينا والسعودية",
+    "bullets": [
+     "نفس الصخر"
+    ]
+   },
+   {
+    "headline": "الغربية من غير رفعة",
+    "bullets": [
+     "مفيش سبب يشيل الغطا"
+    ]
+   },
+   {
+    "headline": "هضبة وجبال",
+    "bullets": [
+     "هضبة واسعة وأودية"
+    ]
+   },
+   {
+    "headline": "وفي الغربية منخفضات",
+    "bullets": [
+     "حاجة تانية"
+    ]
+   },
+   {
+    "headline": "أعمق نقطة في مصر",
+    "bullets": [
+     "تحت سطح البحر"
+    ]
+   },
+   {
+    "headline": "الملح والرياح",
+    "bullets": [
+     "مش برفعة أرض"
+    ]
+   },
+   {
+    "headline": "الملح بيفتت والرياح بتشيل",
+    "bullets": [
+     "الحفرة بتكبر"
+    ]
+   },
+   {
+    "headline": "وديان بتتقطع بسرعة",
+    "bullets": [
+     "الأرض مرفوعة"
+    ]
+   },
+   {
+    "headline": "ميل أكبر ومية أسرع",
+    "bullets": [
+     "بتشيل صخر أكتر"
+    ]
+   },
+   {
+    "headline": "شكل الأرض بيقول تاريخها",
+    "bullets": [
+     "الاتنين صحرا"
+    ]
+   },
+   {
+    "headline": "مطر قليل جدًا",
+    "bullets": [
+     "بيجي مرة وبيتحرك"
+    ]
+   },
+   {
+    "headline": "سيول بتقطع الوديان",
+    "bullets": [
+     "مش كفاية للزرع"
+    ]
+   },
+   {
+    "headline": "في الغربية الرياح أشغل",
+    "bullets": [
+     "المطر أقل"
+    ]
+   },
+   {
+    "headline": "بحر رمل وحصى",
+    "bullets": [
+     "رمل في الغربية وصخر في الشرقية"
+    ]
+   },
+   {
+    "headline": "صعود وهبوط",
+    "bullets": [
+     "أو مستوى واحد"
+    ]
+   },
+   {
+    "headline": "بيحدد الطرق والواحات",
+    "bullets": [
+     "مش تفصيلة صغيرة"
+    ]
+   },
+   {
+    "headline": "الواحات في المنخفضات",
+    "bullets": [
+     "المية تحت الأرض"
+    ]
+   },
+   {
+    "headline": "المية في الوديان",
+    "bullets": [
+     "بتختفي في الصخر"
+    ]
+   },
+   {
+    "headline": "طرق مستوية وطرق بتلف",
+    "bullets": [
+     "حوالين الجبال"
+    ]
+   },
+   {
+    "headline": "تعدين قديم",
+    "bullets": [
+     "الصخر القديم فيه معادن"
+    ]
+   },
+   {
+    "headline": "الذهب من الشرقية",
+    "bullets": [
+     "المصريين القدماء"
+    ]
+   },
+   {
+    "headline": "حجر ورمل وملح",
+    "bullets": [
+     "الصخر رسوبي"
+    ]
+   },
+   {
+    "headline": "الاختلاف في اللي تحت",
+    "bullets": [
+     "مش في المساحة"
+    ]
+   },
+   {
+    "headline": "الرفعة شالت الغطا",
+    "bullets": [
+     "والغربية سابته"
+    ]
+   },
+   {
+    "headline": "الغطا بيمنعنا نشوف",
+    "bullets": [
+     "الصخر القديم"
+    ]
+   },
+   {
+    "headline": "لو الرفعة في الغربية",
+    "bullets": [
+     "كانت هتبقى جبال"
+    ]
+   },
+   {
+    "headline": "مراجعة جغرافيا",
+    "bullets": [
+     "مش رحلة"
+    ]
+   },
+   {
+    "headline": "الأرقام من المصدر",
+    "bullets": [
+     "والوصف بيقول المصدر"
+    ]
+   },
+   {
+    "headline": "اعرف الأرض",
+    "bullets": [
+     "قبل ما تروح مكان"
+    ]
+   },
+   {
+    "headline": "شكل الأرض",
+    "bullets": [
+     "الطريق والواحة والمية"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "مراجعة جغرافيا - مش رحلة",
+  "spec_footnote": "المصادر مكتوبة في الوصف، والأرقام من صفحات اتقرأت 22 ديسمبر 2026"
+ }
+}

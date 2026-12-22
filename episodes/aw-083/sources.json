@@ -1,0 +1,57 @@
+{
+ "area_e": {
+  "url": "https://en.wikipedia.org/wiki/Eastern_Desert",
+  "read_at": "2026-12-22T04:38:00+02:00",
+  "quote": "It spans 223,000 square kilometres (86,000 sq mi)"
+ },
+ "area_w": {
+  "url": "https://en.wikipedia.org/wiki/Western_Desert_(Egypt)",
+  "read_at": "2026-12-22T04:38:00+02:00",
+  "quote": "The desert covers an area of 680,650 km2 (262,800 sq mi) which is two-thirds of the land area of the country"
+ },
+ "plateau_m": {
+  "url": "https://en.wikipedia.org/wiki/Western_Desert_(Egypt)",
+  "read_at": "2026-12-22T04:38:00+02:00",
+  "quote": "a plateau standing on average some 500 feet [150 m] above sea level"
+ },
+ "gilf_m": {
+  "url": "https://en.wikipedia.org/wiki/Western_Desert_(Egypt)",
+  "read_at": "2026-12-22T04:38:00+02:00",
+  "quote": "Its highest elevation is 1,000 m (3,300 ft) in the Gilf Kebir plateau"
+ },
+ "qattara_m": {
+  "url": "https://en.wikipedia.org/wiki/Qattara_Depression",
+  "read_at": "2026-12-22T04:38:00+02:00",
+  "quote": "Max. depth -133 m (-436 ft)"
+ },
+ "hills_m": {
+  "url": "https://en.wikipedia.org/wiki/Red_Sea_Hills",
+  "read_at": "2026-12-22T04:38:00+02:00",
+  "quote": "The Red Sea Hills rise almost to 3,000 metres (9,800 ft) today"
+ },
+ "rock_min": {
+  "url": "https://en.wikipedia.org/wiki/Red_Sea_Hills",
+  "read_at": "2026-12-22T04:38:00+02:00",
+  "quote": "the rock itself is 550-900 million years old"
+ },
+ "rock_max": {
+  "url": "https://en.wikipedia.org/wiki/Red_Sea_Hills",
+  "read_at": "2026-12-22T04:38:00+02:00",
+  "quote": "the rock itself is 550-900 million years old"
+ },
+ "uplift_min": {
+  "url": "https://en.wikipedia.org/wiki/Red_Sea_Hills",
+  "read_at": "2026-12-22T04:38:00+02:00",
+  "quote": "created by uplift when the Red Sea itself was formed in the Oligocene, only some 23-34 million years ago"
+ },
+ "uplift_max": {
+  "url": "https://en.wikipedia.org/wiki/Red_Sea_Hills",
+  "read_at": "2026-12-22T04:38:00+02:00",
+  "quote": "created by uplift when the Red Sea itself was formed in the Oligocene, only some 23-34 million years ago"
+ },
+ "rain_mm": {
+  "url": "https://en.wikipedia.org/wiki/Red_Sea_Hills",
+  "read_at": "2026-12-22T04:38:00+02:00",
+  "quote": "receiving less than 200 millimetres (7.9 in) of rainfall each year"
+ }
+}

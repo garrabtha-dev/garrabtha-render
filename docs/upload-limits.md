@@ -198,3 +198,24 @@ Marwan's correction, after a day where ez and aw each shipped four Shorts and no
 
 **اللي اتأكد النهاردة (2026-12-19 05:10 Cairo):** صفحة gz-174 Short (Wm4faFGw3L0) بتعرض العلامة للمشاهد — الـalt بتاع الصورة بيقول «الذكاء الاصطناعي: تم إنشاء المحتوى باستخدام الذكاء الاصطناعي». الفيديو ده اترفع بالطريق القديم، فده بيضعّف فرضية إن الـflip بيمسح العلامة.
 **اللي لسه مش متأكد:** هل الرفع public من الإنشاء بيحفظ العلامة من غير flip — ده اللي gz-163 هيقوله.
+
+## Measured 2026-12-22: the general bucket ran out
+
+The 2026-12-08 reading above (inserts on their own bucket, 1 unit each) does not
+match what happened on 2026-12-22. At 02:55Z the general bucket answered
+`quotaExceeded` on a plain `playlistItems.list`, which blocked two uploads
+(aw-083, aw-069) before they could insert.
+
+The arithmetic that fits: six inserts went out on 2026-12-21 (ez-149 rebuild,
+ez-075, sk-006, aw-082, gz-193 long and Short). Six times 1,600 is 9,600 units,
+and a day of listing, snapshots and reports is a few hundred more. That lands on
+the 10,000 ceiling exactly. Reads alone cannot: every render run in the repo lists
+a channel two or three times, tens of units, not thousands.
+
+So treat 1,600 units per insert as the working cost until the project console says
+otherwise, and treat 10,000 units a day as **about six uploads across all four
+channels**. That is below a full day of long-plus-Short on every channel, so the
+publishing plan has to be told about it rather than discovering it at 06:00.
+
+Read the console (project 140677909276, YouTube Data API v3, Quotas) before
+changing this note again.

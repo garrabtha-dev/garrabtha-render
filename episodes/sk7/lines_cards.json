@@ -1,0 +1,328 @@
+{
+ "note": "كارت لكل سطر. الآيات في كروت noto وبنصها الحرفي، والباقي Cairo.",
+ "badge": "سكينة",
+ "label": "آية ووقفة",
+ "footnote": "النص القرآني من مصحف Tanzil العثماني، والمصدر في الوصف",
+ "cards": {
+  "00": {
+   "headline": "العسر مرة واليسر مرتين.. ليه؟",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "01": {
+   "headline": "",
+   "bullets": [],
+   "image": null,
+   "font": "noto",
+   "verse": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+   "footnote": "سورة الشرح: ٥"
+  },
+  "02": {
+   "headline": "",
+   "bullets": [],
+   "image": null,
+   "font": "noto",
+   "verse": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+   "footnote": "سورة الشرح: ٦"
+  },
+  "03": {
+   "headline": "سورة الشرح",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "04": {
+   "headline": "",
+   "bullets": [],
+   "image": null,
+   "font": "noto",
+   "verse": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+   "footnote": "سورة الشرح: ١"
+  },
+  "05": {
+   "headline": "بدأت بشرح الصدر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "06": {
+   "headline": "«مع» مش «بعد»",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "07": {
+   "headline": "الفرج معاك دلوقتي",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "08": {
+   "headline": "العسر واحد",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "09": {
+   "headline": "اليسر مرتين",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "10": {
+   "headline": "عسر ويسرين",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "11": {
+   "headline": "ترتيب الآية",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "12": {
+   "headline": "نزلت في وقت ضيق",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "13": {
+   "headline": "شرح صدر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "14": {
+   "headline": "",
+   "bullets": [],
+   "image": null,
+   "font": "noto",
+   "verse": "وَوَضَعْنَا عَنكَ وِزْرَكَ",
+   "footnote": "سورة الشرح: ٢"
+  },
+  "15": {
+   "headline": "الوزر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "16": {
+   "headline": "ضيق حقيقي",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "17": {
+   "headline": "",
+   "bullets": [],
+   "image": null,
+   "font": "noto",
+   "verse": "وَرَفَعْنَا لَكَ ذِكْرَكَ",
+   "footnote": "سورة الشرح: ٤"
+  },
+  "18": {
+   "headline": "بعد ما الحمل اتشال",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "19": {
+   "headline": "",
+   "bullets": [],
+   "image": null,
+   "font": "noto",
+   "verse": "فَإِذَا فَرَغْتَ فَٱنصَبْ",
+   "footnote": "سورة الشرح: ٧"
+  },
+  "20": {
+   "headline": "لما تخلص، اجتهد",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "21": {
+   "headline": "",
+   "bullets": [],
+   "image": null,
+   "font": "noto",
+   "verse": "وَإِلَىٰ رَبِّكَ فَٱرْغَب",
+   "footnote": "سورة الشرح: ٨"
+  },
+  "22": {
+   "headline": "الاتجاه لله",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "23": {
+   "headline": "الضيق مش علامة غلط",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "24": {
+   "headline": "اليسر مش بعد الإصلاح",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "25": {
+   "headline": "الاتنين مع بعض",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "26": {
+   "headline": "تشتغل وانت مضغوط",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "27": {
+   "headline": "الضيق ضيق",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "28": {
+   "headline": "مش آخر الكلام",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "29": {
+   "headline": "أعمل إيه؟",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "30": {
+   "headline": "سمّي الضيق",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "31": {
+   "headline": "دوّر على اليسر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "32": {
+   "headline": "كمّل شغل السورة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "33": {
+   "headline": "علّقها على ربك",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "34": {
+   "headline": "مش بكرة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "35": {
+   "headline": "مش على طول",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "36": {
+   "headline": "مع العسر يسر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "37": {
+   "headline": "أمر بالعمل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "38": {
+   "headline": "طمأنينة وسعي",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "39": {
+   "headline": "مش استنى الفرج",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "40": {
+   "headline": "في أضيق وقت",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "41": {
+   "headline": "التكرار",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "42": {
+   "headline": "عسر ويسرين مع بعض",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "43": {
+   "headline": "هتفضل مستني",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "44": {
+   "headline": "هو معاك دلوقتي",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "45": {
+   "headline": "فرق في التوقيت",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "46": {
+   "headline": "مش وعد بسهولة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "47": {
+   "headline": "مع العسر مش بداله",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "48": {
+   "headline": "فين تدوّر",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "49": {
+   "headline": "النص في الوصف",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "50": {
+   "headline": "والآية اللي بعدهم",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  }
+ }
+}

@@ -1,151 +1,312 @@
 {
- "read_at": "2026-12-22T19:27:36Z",
- "date": "2026-12-22",
+ "read_at": "2026-12-23T18:52:27Z",
+ "date": "2026-12-23",
  "channels": {
   "ezaytekhtar": {
    "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
    "subscribers": 3,
-   "channel_views_cached": 7365,
-   "videos_total": 121,
-   "watch_date": "2026-12-21",
+   "channel_views_cached": 7481,
+   "videos_total": 123,
+   "watch_date": "2026-12-22",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 28.0,
-   "views_latest": 151,
-   "subs_gained_latest": 1,
-   "watch_date_latest": "2026-12-19",
+   "watch_minutes_latest": 17.0,
+   "views_latest": 162,
+   "subs_gained_latest": 0,
+   "watch_date_latest": "2026-12-20",
    "watch_window_7d": [
-    "2026-12-13",
-    "2026-12-19"
+    "2026-12-14",
+    "2026-12-20"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-19",
-   "watch_minutes_7d": 215.0,
-   "views_7d": 1997,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-20",
+   "watch_minutes_7d": 202.0,
+   "views_7d": 1690,
    "subs_gained_7d": 1,
-   "subs_per_1000_views_7d": 0.5,
-   "videos": 132,
-   "views_sum": 7745,
-   "today": []
+   "subs_per_1000_views_7d": 0.59,
+   "videos": 140,
+   "views_sum": 7490,
+   "today": [
+    {
+     "id": "odNUmLg-XAA",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T00:57:25Z",
+     "title": "تبريد اللابتوب: كام مروحة تحتاج فعلاً؟"
+    },
+    {
+     "id": "Nvd679mXPI4",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T00:57:28Z",
+     "title": "الفرق بين مروحتين وأربع مراوح"
+    },
+    {
+     "id": "hxT1N9FI5VI",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T08:39:23Z",
+     "title": "إيربودز 5.3 وإيربودز 5.4: الفرق في إيه؟"
+    },
+    {
+     "id": "9tN8hItw7JY",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T08:39:28Z",
+     "title": "الفرق بين بلوتوث 5.3 و5.4"
+    },
+    {
+     "id": "5lVfg-rlrKU",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T12:03:08Z",
+     "title": "إيربودز 5.3 وإيربودز 5.4: الفرق في إيه؟"
+    },
+    {
+     "id": "WHLUc2PtrWI",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T12:03:11Z",
+     "title": "الفرق بين بلوتوث 5.3 و5.4"
+    },
+    {
+     "id": "PJnQJiiE8tk",
+     "privacy": "public",
+     "views": 4,
+     "likes": 0,
+     "published": "2026-12-23T14:00:10Z",
+     "title": "الفرق بين مروحتين وأربع مراوح"
+    },
+    {
+     "id": "kp602rcGI5o",
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T14:00:46Z",
+     "title": "تبريد اللابتوب: كام مروحة تحتاج فعلاً؟"
+    }
+   ]
   },
   "awelmarra-eg": {
    "channel_id": "UCXm8vdv9eljhySa9HjHPaOQ",
    "subscribers": 2,
-   "channel_views_cached": 9363,
-   "videos_total": 68,
-   "watch_date": "2026-12-21",
+   "channel_views_cached": 9517,
+   "videos_total": 71,
+   "watch_date": "2026-12-22",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 68.0,
-   "views_latest": 1943,
+   "watch_minutes_latest": 4.0,
+   "views_latest": 128,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-19",
+   "watch_date_latest": "2026-12-20",
    "watch_window_7d": [
-    "2026-12-13",
-    "2026-12-19"
+    "2026-12-14",
+    "2026-12-20"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-19",
-   "watch_minutes_7d": 283.0,
-   "views_7d": 7799,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-20",
+   "watch_minutes_7d": 173.0,
+   "views_7d": 4747,
    "subs_gained_7d": 1,
-   "subs_per_1000_views_7d": 0.13,
-   "videos": 74,
-   "views_sum": 9984,
+   "subs_per_1000_views_7d": 0.21,
+   "videos": 78,
+   "views_sum": 9549,
    "today": [
     {
-     "id": "cAqNa4YkY_I",
+     "id": "KE6HCm62_io",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-22T08:23:51Z",
-     "title": "ليه النيل بيلف غرب عند قنا؟"
+     "published": "2026-12-23T05:18:17Z",
+     "title": "السبخة مالحة ليه من غير بحر؟"
     },
     {
-     "id": "zDNyGKKvkC4",
+     "id": "nUqI3QWgkMM",
      "privacy": "public",
-     "views": 38,
+     "views": 124,
+     "likes": 1,
+     "published": "2026-12-23T05:18:18Z",
+     "title": "السبخة مالحة ليه من غير بحر؟"
+    },
+    {
+     "id": "v8vzoYfvrFs",
+     "privacy": "private",
+     "views": 0,
      "likes": 0,
-     "published": "2026-12-22T08:23:52Z",
-     "title": "ليه النيل بيلف غرب عند قنا؟"
+     "published": "2026-12-23T10:02:09Z",
+     "title": "ليه عيون سيوة سخنة؟"
+    },
+    {
+     "id": "mqVouTAC8no",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T10:02:13Z",
+     "title": "ليه عيون سيوة سخنة؟"
     }
    ]
   },
   "ganyahziyada": {
    "channel_id": "UCUyFKrHzfTXHlo7dj-HFqjw",
    "subscribers": 0,
-   "channel_views_cached": 4647,
-   "videos_total": 61,
-   "watch_date": "2026-12-21",
+   "channel_views_cached": 4777,
+   "videos_total": 64,
+   "watch_date": "2026-12-22",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 13.0,
-   "views_latest": 442,
+   "watch_minutes_latest": 2.0,
+   "views_latest": 85,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-19",
+   "watch_date_latest": "2026-12-20",
    "watch_window_7d": [
-    "2026-12-13",
-    "2026-12-19"
+    "2026-12-14",
+    "2026-12-20"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-19",
-   "watch_minutes_7d": 97.0,
-   "views_7d": 2273,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-20",
+   "watch_minutes_7d": 67.0,
+   "views_7d": 1821,
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
-   "videos": 67,
-   "views_sum": 4765,
+   "videos": 77,
+   "views_sum": 4755,
    "today": [
     {
-     "id": "wvMCp5SF8TY",
+     "id": "ZGvLuUE6je4",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T02:29:34Z",
+     "title": "نفس المقاس ونفس العدد: الفرق في إيه؟"
+    },
+    {
+     "id": "l22f4i0LKCY",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T02:29:38Z",
+     "title": "الفرق في الخط، مش في المقاس أو العدد"
+    },
+    {
+     "id": "zc1hdBdJC2U",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T10:06:20Z",
+     "title": "الكبيرة أرخص للتر؟ الفرق بين عبوتين شامبو"
+    },
+    {
+     "id": "gPzqbMAf2fY",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T10:06:23Z",
+     "title": "الكبيرة أرخص للتر"
+    },
+    {
+     "id": "ZTfXZV1xu68",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T12:00:53Z",
+     "title": "نفس المقاس ونفس العدد: الفرق في إيه؟"
+    },
+    {
+     "id": "xeNiu9CBOlc",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T12:00:57Z",
+     "title": "الفرق في الخط، مش في المقاس أو العدد"
+    },
+    {
+     "id": "tWqrUXznUbg",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T12:01:13Z",
+     "title": "الكبيرة أرخص للتر؟ الفرق بين عبوتين شامبو"
+    },
+    {
+     "id": "nkwC3rXkMFY",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T12:01:17Z",
+     "title": "الكبيرة أرخص للتر"
+    },
+    {
+     "id": "tAm0JFV3tEM",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-22T12:15:15Z",
-     "title": "سعر اللتر بيقول الحقيقة، مش حجم العبوة"
+     "published": "2026-12-23T18:00:16Z",
+     "title": "نفس المقاس ونفس العدد: الفرق في إيه؟"
     },
     {
-     "id": "zVwzIyHNHIc",
+     "id": "2kfifABiZFE",
      "privacy": "public",
-     "views": 127,
+     "views": 3,
      "likes": 0,
-     "published": "2026-12-22T12:15:15Z",
-     "title": "سعر اللتر بيقول الحقيقة، مش حجم العبوة"
+     "published": "2026-12-23T18:00:27Z",
+     "title": "الفرق في الخط، مش في المقاس أو العدد"
     }
    ]
   },
   "sakina-egypt": {
    "channel_id": "UCxC-3g835bzMyIvTZ5Ba-Ag",
-   "subscribers": 16,
-   "channel_views_cached": 3611,
-   "videos_total": 9,
-   "watch_date": "2026-12-21",
+   "subscribers": 17,
+   "channel_views_cached": 5022,
+   "videos_total": 10,
+   "watch_date": "2026-12-22",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 134.0,
-   "views_latest": 1400,
-   "subs_gained_latest": 6,
-   "watch_date_latest": "2026-12-19",
+   "watch_minutes_latest": 12.0,
+   "views_latest": 159,
+   "subs_gained_latest": 1,
+   "watch_date_latest": "2026-12-20",
    "watch_window_7d": [
-    "2026-12-13",
-    "2026-12-19"
+    "2026-12-14",
+    "2026-12-20"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-19",
-   "watch_minutes_7d": 188.0,
-   "views_7d": 2457,
-   "subs_gained_7d": 16,
-   "subs_per_1000_views_7d": 6.51,
-   "videos": 9,
-   "views_sum": 4509,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-20",
+   "watch_minutes_7d": 154.0,
+   "views_7d": 1649,
+   "subs_gained_7d": 10,
+   "subs_per_1000_views_7d": 6.06,
+   "videos": 15,
+   "views_sum": 5021,
    "today": [
     {
-     "id": "fVo5trb9ocI",
-     "privacy": "public",
+     "id": "582kQ3YRJxQ",
+     "privacy": "private",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-22T14:19:01Z",
-     "title": "العسر مرة واليسر مرتين"
+     "published": "2026-12-23T05:25:56Z",
+     "title": "يومك الوحش مش مخصوص ليك"
     },
     {
-     "id": "wuaLyJK6KNs",
-     "privacy": "public",
-     "views": 896,
-     "likes": 25,
-     "published": "2026-12-22T14:19:03Z",
-     "title": "العسر مرة واليسر مرتين"
+     "id": "quk-infQyRY",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T05:25:59Z",
+     "title": "الآية نهت عن إيه؟"
+    },
+    {
+     "id": "RDaCLHJJaGg",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T08:25:23Z",
+     "title": "اختلافنا الغرض منه إيه؟"
+    },
+    {
+     "id": "skMJvDf40jU",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-23T08:25:26Z",
+     "title": "الغرض إيه؟"
     }
    ]
   }

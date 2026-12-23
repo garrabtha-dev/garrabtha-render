@@ -1,0 +1,18 @@
+{
+ "episode": "aw-074",
+ "read_back": {
+  "videos": [
+   "KE6HCm62_io",
+   "nUqI3QWgkMM"
+  ],
+  "shapes": {
+   "KE6HCm62_io": "16x9",
+   "nUqI3QWgkMM": "short"
+  },
+  "run_id": "51253719707",
+  "privacy": "public",
+  "uploaded_at": "2026-12-23T05:18:09Z",
+  "voice_engine": "piper",
+  "piper_clips": 65
+ }
+}

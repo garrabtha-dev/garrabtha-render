@@ -66,3 +66,11 @@
 {"ts": "2026-12-23T05:17:57Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
 {"ts": "2026-12-23T05:17:58Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
 {"ts": "2026-12-23T05:17:59Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T05:20:42Z", "endpoint": "playlistItems", "method": "list", "units": 1, "own_bucket": 0, "source": "check_distinct", "note": ""}
+{"ts": "2026-12-23T05:20:42Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "check_distinct", "note": ""}
+{"ts": "2026-12-23T05:25:56Z", "endpoint": "playlistItems", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T05:25:56Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T05:25:58Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T05:25:58Z", "endpoint": "playlistItems", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T05:25:59Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T05:26:01Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}

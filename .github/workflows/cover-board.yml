@@ -6,6 +6,15 @@ name: cover-board
 # themselves are public thumbnail URLs, so no token is needed to fetch them.
 on:
   workflow_dispatch:
+    inputs:
+      top:
+        description: "How many rows from the top (a big number dumps every public video)"
+        required: false
+        default: "4"
+      bottom:
+        description: "How many rows from the bottom"
+        required: false
+        default: "4"
 
 permissions:
   contents: write
@@ -20,6 +29,8 @@ jobs:
           python-version: "3.12"
       - name: Read the board
         env:
+          TOP: ${{ github.event.inputs.top || '4' }}
+          BOTTOM: ${{ github.event.inputs.bottom || '4' }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -34,7 +45,7 @@ jobs:
           SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
         run: |
           set -euo pipefail
-          python3 tools/cover_board.py --out state/cover_board.json
+          python3 tools/cover_board.py --top "$TOP" --bottom "$BOTTOM" --out state/cover_board.json
       - name: Keep the board
         run: |
           set -euo pipefail

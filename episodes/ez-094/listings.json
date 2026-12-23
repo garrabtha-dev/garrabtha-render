@@ -1,0 +1,63 @@
+{
+ "_note": "إيربودز بلوتوث، صفحتين. كل رقم من صفحة الإعلان نفسه، مقروءة لايف 23 ديسمبر 2026 10:20 القاهرة.",
+ "read_at": "2026-12-23T10:20:00+02:00",
+ "footer": "الأسعار يوم 23 ديسمبر 2026 الساعة 10:20 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ezaytekhtar",
+ "template": "card_hold",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {},
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للإيربودز دي."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 219.78,
+   "was": 279.78,
+   "host": "jumia.com.eg",
+   "name": "EAGEAT Air 5.3",
+   "url": "https://www.jumia.com.eg/eageat-air-wireless-bluetooth-5.3-in-ear-transparent-earphones-134489673.html",
+   "note": "الصفحة 10:20 القاهرة: EGP 219.78، وكان EGP 279.78 (21%)، Few units left، تقييم 3.7 من 5 (3 تقييمات)."
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 310.0,
+   "was": 600.0,
+   "host": "jumia.com.eg",
+   "name": "GtyGo 5.4 LED",
+   "url": "https://www.jumia.com.eg/gtygo-bluetooth-5.4-wireless-headphones-earphones-sport-earbuds-headset-led-display-beige-colour-134019538.html",
+   "note": "الصفحة 10:20 القاهرة: EGP 310.00، وكان EGP 600.00 (48%)، 1 unit left، تقييم 3.4 من 5 (18 تقييم)."
+  }
+ ],
+ "facts": {
+  "price_a": 219.78,
+  "price_b": 310.0,
+  "gap": 90.22,
+  "was_a": 279.78,
+  "disc_a": 60.0,
+  "disc_pct_a": 21,
+  "was_b": 600.0,
+  "disc_b": 290.0,
+  "disc_pct_b": 48,
+  "rating_a": 3.7,
+  "rating_b": 3.4,
+  "ratings_a": 3,
+  "ratings_b": 18,
+  "units_b": 1,
+  "bt_a": 5.3,
+  "bt_b": 5.4,
+  "case_b": 200,
+  "bud_b": 25,
+  "sens_b": 109
+ }
+}

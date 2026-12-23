@@ -1,162 +1,142 @@
 {
-  "price_a": {
-    "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
-    "read_at": "2026-12-20",
-    "quote": "EGP 6,469.00"
-  },
-  "was_a": {
-    "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
-    "read_at": "2026-12-20",
-    "quote": "EGP 7,000.00"
-  },
-  "disc_a": {
-    "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
-    "read_at": "2026-12-20",
-    "quote": "EGP 7,000.00\n8%"
-  },
-  "ram_title": {
-    "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
-    "read_at": "2026-12-20",
-    "quote": "G-Tab T9 Pro 10.1 Inch 12GB RAM 128GB Android 15 Tablet"
-  },
-  "ram_real": {
-    "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
-    "read_at": "2026-12-20",
-    "quote": "4GB RAM + 8GB extended RAM"
-  },
-  "ram_ext": {
-    "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
-    "read_at": "2026-12-20",
-    "quote": "4GB RAM + 8GB extended RAM"
-  },
-  "size_a": {
-    "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
-    "read_at": "2026-12-20",
-    "quote": "10.1-inch IPS HD display"
-  },
-  "storage": {
-    "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
-    "read_at": "2026-12-20",
-    "quote": "128GB internal storage"
-  },
-  "os_a": {
-    "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
-    "read_at": "2026-12-20",
-    "quote": "Android 15 operating system"
-  },
-  "batt_a": {
-    "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
-    "read_at": "2026-12-20",
-    "quote": "5500mAh battery"
-  },
-  "bt_a": {
-    "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
-    "read_at": "2026-12-20",
-    "quote": "Dual-band Wi-Fi and Bluetooth 5.0"
-  },
-  "price_b": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "EGP 7,660.00"
-  },
-  "was_b": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "EGP 9,580.00"
-  },
-  "disc_b": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "EGP 9,580.00\n20%"
-  },
-  "gap": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "EGP 7,660.00 مقابل EGP 6,469.00 = 1,191 جنيه (حساب من السعرين المقروءين)"
-  },
-  "ram_b": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "RAM Capacity: 4GB"
-  },
-  "size_b": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "Display Size: 8.7 Inch"
-  },
-  "size_gap": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "Display Size: 8.7 Inch (مقابل 10.1 في الأول = 1.4)"
-  },
-  "hz_b": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "Display Type: IPS, 60Hz"
-  },
-  "res_b": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "Display Resolution In Pixels: 1340x800"
-  },
-  "res_b2": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "Display Resolution In Pixels: 1340x800"
-  },
-  "os_b": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "Operating System Version: Android 14 Upgradable to 15"
-  },
-  "batt_b": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "Battery Capacity: 5100 mAh"
-  },
-  "batt_gap": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "Battery Capacity: 5100 mAh (مقابل 5500 في الأول = 400)"
-  },
-  "weight_b": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "Weight: 320 gram"
-  },
-  "cam_main_b": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "Main Camera: 8 MP"
-  },
-  "cam_front_b": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "Front Camera: 2 MP"
-  },
-  "rating_b": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "3.9 out of 5"
-  },
-  "ratings_b": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "17 verified ratings"
-  },
-  "rating_max": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "3.9 out of 5"
-  },
-  "net_gen": {
-    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-    "read_at": "2026-12-20",
-    "quote": "Network Type: 4G LTE"
-  },
-  "ratings_a": {
-    "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
-    "read_at": "2026-12-21",
-    "quote": "This product has no ratings yet."
-  }
+ "price_a": {
+  "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
+  "read_at": "2026-12-23T13:19:00+02:00",
+  "quote": "Price: 6469 EGP. Availability: In stock."
+ },
+ "ram_title": {
+  "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
+  "read_at": "2026-12-20",
+  "quote": "G-Tab T9 Pro 10.1 Inch 12GB RAM 128GB Android 15 Tablet"
+ },
+ "ram_real": {
+  "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
+  "read_at": "2026-12-20",
+  "quote": "4GB RAM + 8GB extended RAM"
+ },
+ "ram_ext": {
+  "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
+  "read_at": "2026-12-20",
+  "quote": "4GB RAM + 8GB extended RAM"
+ },
+ "size_a": {
+  "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
+  "read_at": "2026-12-20",
+  "quote": "10.1-inch IPS HD display"
+ },
+ "storage": {
+  "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
+  "read_at": "2026-12-20",
+  "quote": "128GB internal storage"
+ },
+ "os_a": {
+  "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
+  "read_at": "2026-12-20",
+  "quote": "Android 15 operating system"
+ },
+ "batt_a": {
+  "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
+  "read_at": "2026-12-20",
+  "quote": "5500mAh battery"
+ },
+ "bt_a": {
+  "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
+  "read_at": "2026-12-20",
+  "quote": "Dual-band Wi-Fi and Bluetooth 5.0"
+ },
+ "price_b": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-23T13:19:00+02:00",
+  "quote": "Price: 7660 EGP. Availability: In stock. Rated 3.9 from 17 reviews."
+ },
+ "gap": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "EGP 7,660.00 مقابل EGP 6,469.00 = 1,191 جنيه (حساب من السعرين المقروءين)"
+ },
+ "ram_b": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "RAM Capacity: 4GB"
+ },
+ "size_b": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "Display Size: 8.7 Inch"
+ },
+ "size_gap": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "Display Size: 8.7 Inch (مقابل 10.1 في الأول = 1.4)"
+ },
+ "hz_b": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "Display Type: IPS, 60Hz"
+ },
+ "res_b": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "Display Resolution In Pixels: 1340x800"
+ },
+ "res_b2": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "Display Resolution In Pixels: 1340x800"
+ },
+ "os_b": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "Operating System Version: Android 14 Upgradable to 15"
+ },
+ "batt_b": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "Battery Capacity: 5100 mAh"
+ },
+ "batt_gap": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "Battery Capacity: 5100 mAh (مقابل 5500 في الأول = 400)"
+ },
+ "weight_b": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "Weight: 320 gram"
+ },
+ "cam_main_b": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "Main Camera: 8 MP"
+ },
+ "cam_front_b": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "Front Camera: 2 MP"
+ },
+ "rating_b": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "3.9 out of 5"
+ },
+ "ratings_b": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "17 verified ratings"
+ },
+ "rating_max": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "3.9 out of 5"
+ },
+ "net_gen": {
+  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
+  "read_at": "2026-12-20",
+  "quote": "Network Type: 4G LTE"
+ },
+ "ratings_a": {
+  "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
+  "read_at": "2026-12-21",
+  "quote": "This product has no ratings yet."
+ }
 }

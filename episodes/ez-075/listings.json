@@ -1,7 +1,7 @@
 {
  "_note": "تابلوتين من مقاسين مختلفين على جوميا. كل رقم من صفحة الإعلان نفسه، مقروءة لايف 2026-12-20 15:43 القاهرة.",
- "read_at": "2026-12-20T15:43:00+02:00",
- "footer": "الأسعار يوم 20 ديسمبر 2026 الساعة 15:43 القاهرة — لحظة قراءة، وبتتغير",
+ "read_at": "2026-12-23T13:19:00+02:00",
+ "footer": "الأسعار يوم 23 ديسمبر 2026 الساعة 13:19 القاهرة — لحظة قراءة، وبتتغير",
  "hero": "img/g_tab.jpg",
  "channel": "ezaytekhtar",
  "template": "card_hold",
@@ -21,31 +21,27 @@
    "img": "img/g_tab.jpg",
    "store": "Jumia",
    "price": 6469,
-   "was": 7000,
+   "was": null,
    "host": "jumia.com.eg",
    "name": "G-Tab T9 Pro — 10.1 بوصة",
    "url": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html",
-   "note": "الصفحة 15:43 القاهرة: EGP 6,469.00، وكان EGP 7,000.00، خصم 8%، متوفر، ومفيش تقييمات. العنوان كاتب 12GB RAM والوصف كاتب 4GB RAM + 8GB extended RAM."
+   "note": "الصفحة 13:19 القاهرة: 6469 جنيه، متوفر، من غير سعر قديم ومن غير تقييمات."
   },
   {
    "id": "b",
    "img": "img/lenovo.jpg",
    "store": "Jumia",
    "price": 7660,
-   "was": 9580,
+   "was": null,
    "host": "jumia.com.eg",
    "name": "لينوفو Tab One — 8.7 بوصة",
    "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
-   "note": "الصفحة 15:43 القاهرة: EGP 7,660.00، وكان EGP 9,580.00، خصم 20%، متوفر، تقييم 3.9 من 5 (17 تقييم)."
+   "note": "الصفحة 13:19 القاهرة: 7660 جنيه، متوفر، من غير سعر قديم، تقييم 3.9 من 17 تقييم."
   }
  ],
  "facts": {
   "price_a": 6469,
-  "was_a": 7000,
-  "disc_a": 8,
   "price_b": 7660,
-  "was_b": 9580,
-  "disc_b": 20,
   "gap": 1191,
   "ram_title": 12,
   "ram_real": 4,

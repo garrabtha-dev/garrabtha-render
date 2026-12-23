@@ -1277,3 +1277,28 @@ def edge_violation(path, margin=60, bg=(15, 23, 42), tol=28):
         for y in range(H - margin, H):
             if ink(x, y): return "bottom"
     return None
+
+
+def rtl_order_ok(font_path=None, size=80):
+    """Draw a reference line and prove the first word lands on the right."""
+    from PIL import Image, ImageDraw, ImageFont
+    f = ImageFont.truetype(str(font_path or FONT_DEFAULT), size)
+    words = ["واحد", "اتنين", "تلاتة"]
+    line = " ".join(words)
+    img = Image.new("RGB", (size * 12, size * 3), (0, 0, 0))
+    d = ImageDraw.Draw(img)
+    kw = {"direction": "rtl"} if HAVE_RAQM else {}
+    d.text((img.width - 10, 10), shape(line), font=f, fill=(255, 255, 255), anchor="ra", **kw)
+    px = img.load()
+    cols = [x for x in range(img.width) for y in range(0, img.height, 2) if px[x, y] != (0, 0, 0)]
+    if not cols:
+        return False, "nothing drawn"
+    span = (min(cols), max(cols))
+    img2 = Image.new("RGB", (size * 12, size * 3), (0, 0, 0))
+    d2 = ImageDraw.Draw(img2)
+    d2.text((img.width - 10, 10), shape(words[0]), font=f, fill=(255, 255, 255), anchor="ra", **kw)
+    px2 = img2.load()
+    first = [x for x in range(img2.width) for y in range(0, img2.height, 2) if px2[x, y] != (0, 0, 0)]
+    if not first:
+        return False, "first word drew nothing"
+    return (max(first) >= span[1] - 4), "first word right edge %d, line right edge %d" % (max(first), span[1])

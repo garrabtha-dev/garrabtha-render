@@ -20,7 +20,7 @@ import re
 import shutil
 from pathlib import Path
 
-from textcard import compose_cover, compose_cover_vertical, edge_violation
+from textcard import compose_cover, compose_cover_vertical, edge_violation, rtl_order_ok
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -69,6 +69,9 @@ def main():
         return
     out = pkg / "cover_16x9.png"
     compose_cover(pkg / spec.get("image", ""), out, size=(1280, 720), **kw)
+    ok, why = rtl_order_ok()
+    if not ok:
+        raise SystemExit("cover refuses: the Arabic line does not read right to left (%s)" % why)
     bad = edge_violation(out, margin=60)
     if bad:
         raise SystemExit("cover %s: ink inside the 60 px %s margin - shrink the type or "

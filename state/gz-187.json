@@ -1,9 +1,24 @@
 {
-  "episode": "gz-187",
-  "slot": "2026-12-23T18:00:00Z",
-  "ids": {
-    "16x9": "ZTfXZV1xu68",
-    "short": "xeNiu9CBOlc"
+ "episode": "gz-187",
+ "slot": "2026-12-23T18:00:00Z",
+ "ids": {
+  "16x9": "ZTfXZV1xu68",
+  "short": "xeNiu9CBOlc"
+ },
+ "published_at": null,
+ "read_back": {
+  "videos": [
+   "tAm0JFV3tEM",
+   "2kfifABiZFE"
+  ],
+  "shapes": {
+   "tAm0JFV3tEM": "16x9",
+   "2kfifABiZFE": "short"
   },
-  "published_at": null
+  "run_id": "51338888157",
+  "privacy": "private",
+  "uploaded_at": "2026-12-23T13:08:24Z",
+  "voice_engine": "edge-tts",
+  "piper_clips": 0
+ }
 }

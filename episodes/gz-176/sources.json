@@ -9,12 +9,32 @@
   "read_at": "2026-12-23T10:29:00+02:00",
   "quote": "Rated 5 from 1 review."
  },
+ "ratings_a": {
+  "url": "https://www.jumia.com.eg/head-shoulders-head-shoulders-menthol-fresh-anti-dandruff-shampoo-400ml-135293073.html",
+  "read_at": "2026-12-23T10:29:00+02:00",
+  "quote": "Rated 5 from 1 review."
+ },
+ "rating_scale": {
+  "url": "https://www.jumia.com.eg/head-shoulders-head-shoulders-menthol-fresh-anti-dandruff-shampoo-400ml-135293073.html",
+  "read_at": "2026-12-23T10:29:00+02:00",
+  "quote": "Rated 5 from 1 review."
+ },
  "price_b": {
   "url": "https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
   "read_at": "2026-12-23T10:29:00+02:00",
   "quote": "EGP 276.00  EGP 299.00 8%"
  },
  "was_b": {
+  "url": "https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
+  "read_at": "2026-12-23T10:29:00+02:00",
+  "quote": "EGP 276.00  EGP 299.00 8%"
+ },
+ "disc_b": {
+  "url": "https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
+  "read_at": "2026-12-23T10:29:00+02:00",
+  "quote": "EGP 276.00  EGP 299.00 8%"
+ },
+ "disc_pct_b": {
   "url": "https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
   "read_at": "2026-12-23T10:29:00+02:00",
   "quote": "EGP 276.00  EGP 299.00 8%"
@@ -33,5 +53,50 @@
   "url": "https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
   "read_at": "2026-12-23T10:29:00+02:00",
   "quote": "Menthol Fresh Anti-Dandruff Shampoo 600ml"
+ },
+ "per100_a": {
+  "url": "https://www.jumia.com.eg/head-shoulders-head-shoulders-menthol-fresh-anti-dandruff-shampoo-400ml-135293073.html",
+  "read_at": "2026-12-23T10:29:00+02:00",
+  "quote": "Price: 247.5 EGP ... Convenient 400ml bottle."
+ },
+ "per100_b": {
+  "url": "https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
+  "read_at": "2026-12-23T10:29:00+02:00",
+  "quote": "EGP 276.00 ... Menthol Fresh Anti-Dandruff Shampoo 600ml"
+ },
+ "per100_gap": {
+  "url": "https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
+  "read_at": "2026-12-23T10:29:00+02:00",
+  "quote": "EGP 276.00  EGP 299.00 8%"
+ },
+ "pct_gap": {
+  "url": "https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
+  "read_at": "2026-12-23T10:29:00+02:00",
+  "quote": "EGP 276.00  EGP 299.00 8%  6 units left"
+ },
+ "gap": {
+  "url": "https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
+  "read_at": "2026-12-23T10:29:00+02:00",
+  "quote": "EGP 276.00  EGP 299.00 8%  6 units left"
+ },
+ "per_liter_a": {
+  "url": "https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
+  "read_at": "2026-12-23T10:29:00+02:00",
+  "quote": "EGP 276.00  EGP 299.00 8%  6 units left"
+ },
+ "per_liter_b": {
+  "url": "https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
+  "read_at": "2026-12-23T10:29:00+02:00",
+  "quote": "EGP 276.00  EGP 299.00 8%  6 units left"
+ },
+ "per_liter_gap": {
+  "url": "https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
+  "read_at": "2026-12-23T10:29:00+02:00",
+  "quote": "EGP 276.00  EGP 299.00 8%  6 units left"
+ },
+ "size_diff": {
+  "url": "https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
+  "read_at": "2026-12-23T10:29:00+02:00",
+  "quote": "EGP 276.00  EGP 299.00 8%  6 units left"
  }
 }

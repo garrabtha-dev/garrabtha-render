@@ -1,0 +1,60 @@
+{
+ "_note": "شامبو هيد آند شولدرز منتول فريش، عبوة 400 مل مقابل 600 مل. كل رقم من صفحة الإعلان نفسه، مقروءة لايف 23 ديسمبر 2026 10:29 القاهرة.",
+ "read_at": "2026-12-23T10:29:00+02:00",
+ "footer": "الأسعار يوم 23 ديسمبر 2026 الساعة 10:29 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ganyahziyada",
+ "template": "card_hold",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {},
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للشامبو ده."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 247.5,
+   "was": null,
+   "host": "jumia.com.eg",
+   "name": "H&S Menthol 400 مل",
+   "url": "https://www.jumia.com.eg/head-shoulders-head-shoulders-menthol-fresh-anti-dandruff-shampoo-400ml-135293073.html",
+   "note": "الصفحة 10:29 القاهرة: 247.5 جنيه، متوفر، تقييم 5 من 5 من تقييم واحد، من غير سعر قديم."
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 276.0,
+   "was": 299.0,
+   "host": "jumia.com.eg",
+   "name": "H&S Menthol 600 مل",
+   "url": "https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
+   "note": "الصفحة 10:29 القاهرة: 276.00 جنيه، وكان 299.00 (8%)، فاضل 6 وحدات، بدون تقييمات."
+  }
+ ],
+ "facts": {
+  "price_a": 247.5,
+  "price_b": 276.0,
+  "was_b": 299.0,
+  "disc_b": 23.0,
+  "disc_pct_b": 8,
+  "size_a": 400,
+  "size_b": 600,
+  "per100_a": 61.88,
+  "per100_b": 46.0,
+  "per100_gap": 15.88,
+  "pct_gap": 25.7,
+  "gap": 28.5,
+  "rating_a": 5,
+  "ratings_a": 1,
+  "units_b": 6,
+  "rating_scale": 5
+ }
+}

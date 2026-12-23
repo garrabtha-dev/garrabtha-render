@@ -1,0 +1,384 @@
+{
+ "template": "card_hold",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a",
+   "audio/51.m4a",
+   "audio/52.m4a",
+   "audio/53.m4a",
+   "audio/54.m4a",
+   "audio/55.m4a",
+   "audio/56.m4a",
+   "audio/57.m4a",
+   "audio/58.m4a",
+   "audio/59.m4a",
+   "audio/60.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "أنهي أرخص؟"
+   },
+   {
+    "headline": "الأولى 400 مل بـ247.5"
+   },
+   {
+    "headline": "والتانية 600 مل بـ276.0"
+   },
+   {
+    "headline": "الفرق في السعر 28.5"
+   },
+   {
+    "headline": "والسؤال مش أنهي أرخص"
+   },
+   {
+    "headline": "الأولى بتطلع 618.75 جنيه"
+   },
+   {
+    "headline": "والتانية 460.0 جنيه للتر"
+   },
+   {
+    "headline": "يعني الكبيرة أرخص بـ158.75"
+   },
+   {
+    "headline": "والاتنين نفس البراند، ونفس"
+   },
+   {
+    "headline": "الفرق إن واحدة عبوة"
+   },
+   {
+    "headline": "الصغيرة مكتوب عليها متوفرة،"
+   },
+   {
+    "headline": "والكبيرة فاضل منها 6"
+   },
+   {
+    "headline": "والكبيرة كان سعرها 299.0،"
+   },
+   {
+    "headline": "يعني الخصم اللي على"
+   },
+   {
+    "headline": "ولو الخصم راح، الكبيرة"
+   },
+   {
+    "headline": "عشان كده السعر لوحده"
+   },
+   {
+    "headline": "والحاجة اللي بتفرق فعلاً"
+   },
+   {
+    "headline": "اللي بيفرق: نسبة المادة"
+   },
+   {
+    "headline": "والصفحتين ما قالوش نسبة"
+   },
+   {
+    "headline": "ولا مكتوب لو مناسب"
+   },
+   {
+    "headline": "ولا مكتوب تاريخ إنتاج"
+   },
+   {
+    "headline": "فالاتنين متساويين في اللي"
+   },
+   {
+    "headline": "وفيه حاجة تانية: التقييم"
+   },
+   {
+    "headline": "الصغيرة عندها تقييم واحد،"
+   },
+   {
+    "headline": "يعني مفيش دليل من"
+   },
+   {
+    "headline": "واللي بيفرق كمان: الشحن"
+   },
+   {
+    "headline": "الصفحة بتقول شحن مجاني"
+   },
+   {
+    "headline": "ولو عنوانك بعيد، الشحن"
+   },
+   {
+    "headline": "فالمقارنة العادلة بتحسب الشحن"
+   },
+   {
+    "headline": "وفيه حاجة بسيطة ناس"
+   },
+   {
+    "headline": "ولو بتجرب شامبو جديد،"
+   },
+   {
+    "headline": "ولو مقتنع بالمنتج، الكبيرة"
+   },
+   {
+    "headline": "وده الفرق بين سعر"
+   },
+   {
+    "headline": "سعر الشراء هو اللي"
+   },
+   {
+    "headline": "وهنا سعر الاستخدام بيفرق"
+   },
+   {
+    "headline": "بس بشرط واحد: إن"
+   },
+   {
+    "headline": "ولو المنتج مش مناسب،"
+   },
+   {
+    "headline": "فالترتيب الصح: جرب الأول،"
+   },
+   {
+    "headline": "ولو مستعجل، خد الصغيرة،"
+   },
+   {
+    "headline": "ولو عارف المنتج من"
+   },
+   {
+    "headline": "وفيه ناس بتقول إن"
+   },
+   {
+    "headline": "فمفيش دليل على الكلام"
+   },
+   {
+    "headline": "اللي بنقوله: الأرقام اللي"
+   },
+   {
+    "headline": "والحسبة دي مش رأي،"
+   },
+   {
+    "headline": "سعر العبوة على حجمها،"
+   },
+   {
+    "headline": "والنتيجة إن الكبيرة أرخص"
+   },
+   {
+    "headline": "يعني لو معاك 276.0"
+   },
+   {
+    "headline": "ولو معاك 247.5 بس،"
+   },
+   {
+    "headline": "والقرار هنا مش أذكى"
+   },
+   {
+    "headline": "والأسعار دي لحظة قراءة،"
+   },
+   {
+    "headline": "ولو رجعت للصفحة بعد"
+   },
+   {
+    "headline": "عشان كده الرابطين في"
+   },
+   {
+    "headline": "والصور من صفحات الإعلان"
+   },
+   {
+    "headline": "وآخر حاجة: مفيش عرض"
+   },
+   {
+    "headline": "واللي بيفضل: إنك تحسب"
+   },
+   {
+    "headline": "لأن الفرق 25.7 في"
+   },
+   {
+    "headline": "والعبوة الصغيرة أسهل في"
+   },
+   {
+    "headline": "والكبيرة بتاخد مكان أكتر"
+   },
+   {
+    "headline": "وفيه حاجة تانية: الكبيرة"
+   },
+   {
+    "headline": "وده بيخلي التوفير اللي"
+   },
+   {
+    "headline": "فالحسبة الصح بتحسب اللي"
+   }
+  ],
+  "badge": "مقارنة كاملة",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "الأسعار لحظة القراءة، وبتتغير"
+ }
+}

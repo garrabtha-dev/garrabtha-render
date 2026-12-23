@@ -1,0 +1,284 @@
+{
+ "note": "كارت لكل سطر. الآيات في كروت noto وبنصها الحرفي، والباقي Cairo.",
+ "badge": "سكينة",
+ "label": "آية ووقفة",
+ "footnote": "النص القرآني من مصحف Tanzil العثماني، والمصدر في الوصف",
+ "cards": {
+  "00": {
+   "headline": "الآية نهت عن إيه؟",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "01": {
+   "headline": "",
+   "bullets": [],
+   "image": null,
+   "font": "noto",
+   "verse": "وَلَا تَهِنُوا۟ وَلَا تَحْزَنُوا۟ وَأَنتُمُ ٱلْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ",
+   "footnote": "سورة آل عمران: ١٣٩"
+  },
+  "02": {
+   "headline": "ولا تهنوا",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "03": {
+   "headline": "ولا تحزنوا",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "04": {
+   "headline": "وأنتم الأعلون",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "05": {
+   "headline": "إن كنتم مؤمنين",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "06": {
+   "headline": "الترتيب",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "07": {
+   "headline": "",
+   "bullets": [],
+   "image": null,
+   "font": "noto",
+   "verse": "إِن يَمْسَسْكُمْ قَرْحٌ فَقَدْ مَسَّ ٱلْقَوْمَ قَرْحٌ مِّثْلُهُۥ وَتِلْكَ ٱلْأَيَّامُ نُدَاوِلُهَا بَيْنَ ٱلنَّاسِ وَلِيَعْلَمَ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ وَيَتَّخِذَ مِنكُمْ شُهَدَآءَ وَٱللَّهُ لَا يُحِبُّ ٱلظَّٰلِمِينَ",
+   "footnote": "سورة آل عمران: ١٤٠"
+  },
+  "08": {
+   "headline": "القرح مسّ غيرك",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "09": {
+   "headline": "قرح مثله",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "10": {
+   "headline": "الأيام نداولها",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "11": {
+   "headline": "نداولها",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "12": {
+   "headline": "مش رسالة ليك",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "13": {
+   "headline": "وصلت لغيرك",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "14": {
+   "headline": "وليعلم",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "15": {
+   "headline": "عشان يبان",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "16": {
+   "headline": "",
+   "bullets": [],
+   "image": null,
+   "font": "noto",
+   "verse": "وَلِيُمَحِّصَ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ وَيَمْحَقَ ٱلْكَٰفِرِينَ",
+   "footnote": "سورة آل عمران: ١٤١"
+  },
+  "17": {
+   "headline": "وليمحص",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "18": {
+   "headline": "تنقية",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "19": {
+   "headline": "مش عقوبة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "20": {
+   "headline": "الفرق",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "21": {
+   "headline": "لو عقوبة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "22": {
+   "headline": "لو تنقية",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "23": {
+   "headline": "حصلت فعلاً",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "24": {
+   "headline": "مكانه",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "25": {
+   "headline": "الزاوية العملية",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "26": {
+   "headline": "افصل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "27": {
+   "headline": "اللي حصل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "28": {
+   "headline": "معناه عنك",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "29": {
+   "headline": "اللي لسه معاك",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "30": {
+   "headline": "مش حكم",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "31": {
+   "headline": "اللي بيتشال",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "32": {
+   "headline": "بعد الدوران",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "33": {
+   "headline": "النهي قبل السبب",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "34": {
+   "headline": "أمر الأول",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "35": {
+   "headline": "يمسك نفسه",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "36": {
+   "headline": "آل عمران",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "37": {
+   "headline": "جوه الأحداث",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "38": {
+   "headline": "وسط الوجع",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "39": {
+   "headline": "الحزن",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "40": {
+   "headline": "الخلاصة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "41": {
+   "headline": "الفرق",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "42": {
+   "headline": "الوهن بيوقف",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "43": {
+   "headline": "حاجتين",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "44": {
+   "headline": "النص في الوصف",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  }
+ }
+}

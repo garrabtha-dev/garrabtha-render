@@ -42,3 +42,15 @@
 {"ts": "2026-12-23T00:57:28Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
 {"ts": "2026-12-23T00:57:28Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
 {"ts": "2026-12-23T00:57:30Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T02:25:23Z", "endpoint": "playlistItems", "method": "list", "units": 1, "own_bucket": 0, "source": "check_distinct", "note": ""}
+{"ts": "2026-12-23T02:25:23Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "check_distinct", "note": ""}
+{"ts": "2026-12-23T02:29:33Z", "endpoint": "playlistItems", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T02:29:34Z", "endpoint": "playlistItems", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T02:29:34Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T02:29:34Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T02:29:36Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T02:29:37Z", "endpoint": "playlistItems", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T02:29:37Z", "endpoint": "playlistItems", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T02:29:37Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T02:29:37Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}
+{"ts": "2026-12-23T02:29:39Z", "endpoint": "videos", "method": "list", "units": 1, "own_bucket": 0, "source": "youtube_upload", "note": ""}

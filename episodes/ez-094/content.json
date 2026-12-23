@@ -1,0 +1,379 @@
+{
+ "template": "card_hold",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a",
+   "audio/51.m4a",
+   "audio/52.m4a",
+   "audio/53.m4a",
+   "audio/54.m4a",
+   "audio/55.m4a",
+   "audio/56.m4a",
+   "audio/57.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "الفرق مش في البلوتوث؟"
+   },
+   {
+    "headline": "219.78 مقابل 310"
+   },
+   {
+    "headline": "الفرق 90.22 جنيه"
+   },
+   {
+    "headline": "EAGEAT Air 5.3",
+    "image": "img/a.jpg"
+   },
+   {
+    "headline": "خصم 60 جنيه",
+    "image": "img/a.jpg"
+   },
+   {
+    "headline": "3.7 من 5",
+    "image": "img/a.jpg"
+   },
+   {
+    "headline": "GtyGo 5.4 LED",
+    "image": "img/b.jpg"
+   },
+   {
+    "headline": "شنطة 200 مللي أمبير",
+    "image": "img/b.jpg"
+   },
+   {
+    "headline": "109 ديسيبل",
+    "image": "img/b.jpg"
+   },
+   {
+    "headline": "خصم 290 جنيه"
+   },
+   {
+    "headline": "فاضل وحدة"
+   },
+   {
+    "headline": "3.4 من 5",
+    "image": "img/b.jpg"
+   },
+   {
+    "headline": "مش البلوتوث"
+   },
+   {
+    "headline": "18 مقابل 3"
+   },
+   {
+    "headline": "وحدة مقابل كمية"
+   },
+   {
+    "headline": "90.22 جنيه"
+   },
+   {
+    "headline": "ما قالوش ساعات"
+   },
+   {
+    "headline": "سعة مش مدة"
+   },
+   {
+    "headline": "مفيش عزل ضوضاء"
+   },
+   {
+    "headline": "أرقام قليلة"
+   },
+   {
+    "headline": "التقييمات مش عالية"
+   },
+   {
+    "headline": "3.7 من 3",
+    "image": "img/a.jpg"
+   },
+   {
+    "headline": "3.4 من 18",
+    "image": "img/b.jpg"
+   },
+   {
+    "headline": "الصورة والاسم"
+   },
+   {
+    "headline": "من الصفحة نفسها"
+   },
+   {
+    "headline": "اتأكد قبل الشراء"
+   },
+   {
+    "headline": "مفيش كودك"
+   },
+   {
+    "headline": "الكودك بيفرق"
+   },
+   {
+    "headline": "الألعاب"
+   },
+   {
+    "headline": "بودكاست ومكالمات"
+   },
+   {
+    "headline": "الشكل"
+   },
+   {
+    "headline": "شفافة ورياضية"
+   },
+   {
+    "headline": "الثبات"
+   },
+   {
+    "headline": "الجري"
+   },
+   {
+    "headline": "المكتب"
+   },
+   {
+    "headline": "شاشة النسبة"
+   },
+   {
+    "headline": "الشاشة واستهلاكها"
+   },
+   {
+    "headline": "مدة الضمان"
+   },
+   {
+    "headline": "مدة الشحن"
+   },
+   {
+    "headline": "سعر وتقييم وسعة"
+   },
+   {
+    "headline": "مراجعة أسعار"
+   },
+   {
+    "headline": "القرار"
+   },
+   {
+    "headline": "219.78",
+    "image": "img/a.jpg"
+   },
+   {
+    "headline": "18 تقييم"
+   },
+   {
+    "headline": "شاشة",
+    "image": "img/b.jpg"
+   },
+   {
+    "headline": "ثبات"
+   },
+   {
+    "headline": "قربوا يخلصوا"
+   },
+   {
+    "headline": "السعر بيتغير"
+   },
+   {
+    "headline": "وقت القراءة في الوصف"
+   },
+   {
+    "headline": "لو الخصم خلص"
+   },
+   {
+    "headline": "في الوصف"
+   },
+   {
+    "headline": "صور من الصفحات"
+   },
+   {
+    "headline": "18 تقييم",
+    "image": "img/b.jpg"
+   },
+   {
+    "headline": "3 تقييمات بس",
+    "image": "img/a.jpg"
+   },
+   {
+    "headline": "تجارب أكتر"
+   },
+   {
+    "headline": "توفر 90.22"
+   },
+   {
+    "headline": "التفاصيل اللي مش مكتوبة"
+   },
+   {
+    "headline": "ابدأ بالأرخص"
+   }
+  ],
+  "badge": "مقارنة كاملة",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "الأسعار لحظة القراءة، وبتتغير"
+ }
+}

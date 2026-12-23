@@ -1,18 +1,9 @@
 {
- "episode": "ez-093",
- "read_back": {
-  "videos": [
-   "odNUmLg-XAA",
-   "Nvd679mXPI4"
-  ],
-  "shapes": {
-   "odNUmLg-XAA": "16x9",
-   "Nvd679mXPI4": "short"
+  "episode": "ez-093",
+  "slot": "2026-12-23T14:00:00Z",
+  "ids": {
+    "16x9": "odNUmLg-XAA",
+    "short": "Nvd679mXPI4"
   },
-  "run_id": "51211995387",
-  "privacy": "private",
-  "uploaded_at": "2026-12-23T00:57:33Z",
-  "voice_engine": "edge-tts",
-  "piper_clips": 0
- }
+  "published_at": null
 }

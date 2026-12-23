@@ -1,7 +1,7 @@
 {
  "_note": "شامبو هيد آند شولدرز منتول فريش، عبوة 400 مل مقابل 600 مل. كل رقم من صفحة الإعلان نفسه، مقروءة لايف 23 ديسمبر 2026 10:29 القاهرة.",
- "read_at": "2026-12-23T10:29:00+02:00",
- "footer": "الأسعار يوم 23 ديسمبر 2026 الساعة 10:29 القاهرة — لحظة قراءة، وبتتغير",
+ "read_at": "2026-12-23T15:04:00+02:00",
+ "footer": "الأسعار يوم 23 ديسمبر 2026 الساعة 15:04 القاهرة — لحظة قراءة، وبتتغير",
  "hero": "img/a.jpg",
  "channel": "ganyahziyada",
  "template": "card_hold",
@@ -20,12 +20,12 @@
    "id": "a",
    "img": "img/a.jpg",
    "store": "Jumia",
-   "price": 247.5,
-   "was": null,
+   "price": 228.0,
+   "was": 295.0,
    "host": "jumia.com.eg",
    "name": "H&S Menthol 400 مل",
    "url": "https://www.jumia.com.eg/head-shoulders-head-shoulders-menthol-fresh-anti-dandruff-shampoo-400ml-135293073.html",
-   "note": "الصفحة 10:29 القاهرة: 247.5 جنيه، متوفر، تقييم 5 من 5 من تقييم واحد، من غير سعر قديم."
+   "note": "الصفحة (متصفح) 15:04 القاهرة: 228.00 جنيه، وكان 295 (خصم 23%)، فاضل 5 وحدات، تقييم 5 من 5 من تقييم واحد."
   },
   {
    "id": "b",
@@ -36,13 +36,13 @@
    "host": "jumia.com.eg",
    "name": "H&S Menthol 600 مل",
    "url": "https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
-   "note": "الصفحة 10:29 القاهرة: 276.00 جنيه، وكان 299.00 (8%)، فاضل 6 وحدات، بدون تقييمات."
+   "note": "الصفحة (متصفح) 15:04 القاهرة: 276.00 جنيه، وكان 299 (خصم 8%)، فاضل 6 وحدات، بدون تقييمات."
   }
  ],
  "facts": {
-  "price_a": 247.5,
+  "price_a": 228.0,
   "price_b": 276.0,
-  "was_b": 299,
+  "was_b": 299.0,
   "disc_b": 23.0,
   "disc_pct_b": 8,
   "size_a": 400,
@@ -50,11 +50,19 @@
   "per100_a": 61.88,
   "per100_b": 46.0,
   "per100_gap": 15.88,
-  "pct_gap": 25.7,
-  "gap": 28.5,
+  "pct_gap": 19.3,
+  "gap": 48.0,
   "rating_a": 5,
   "ratings_a": 1,
   "units_b": 6,
-  "rating_scale": 5
+  "rating_scale": 5,
+  "size_diff": 200,
+  "per_liter_a": 570.0,
+  "per_liter_b": 460.0,
+  "per_liter_gap": 110.0,
+  "was_a": 295.0,
+  "disc_a": 67.0,
+  "disc_pct_a": 23,
+  "units_a": 5
  }
 }

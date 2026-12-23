@@ -1,7 +1,7 @@
 {
  "_note": "حفاضات بامبرز مقاس 4، 58 حفاضة، صفحتين. كل رقم من صفحة الإعلان نفسه، مقروءة لايف 23 ديسمبر 2026 02:56 القاهرة.",
- "read_at": "2026-12-23T02:56:00+02:00",
- "footer": "الأسعار يوم 23 ديسمبر 2026 الساعة 02:56 القاهرة — لحظة قراءة، وبتتغير",
+ "read_at": "2026-12-23T14:54:00+02:00",
+ "footer": "الأسعار يوم 23 ديسمبر 2026 الساعة 14:54 القاهرة — لحظة قراءة، وبتتغير",
  "hero": "img/a.jpg",
  "channel": "ganyahziyada",
  "template": "card_hold",
@@ -20,12 +20,12 @@
    "id": "a",
    "img": "img/a.jpg",
    "store": "Jumia",
-   "price": 629.6,
+   "price": 630.6,
    "was": 800.0,
    "host": "jumia.com.eg",
    "name": "Pampers Baby Dry 58",
    "url": "https://www.jumia.com.eg/pampers-baby-dry-diapers-size-4-9-18-kg-58-diapers-134657240.html",
-   "note": "الصفحة 02:56 القاهرة: EGP 629.60، وكان EGP 800.00 (21%)، 3 units left، من غير تقييمات."
+   "note": "الصفحة (متصفح) 14:54 القاهرة: 630.60 جنيه، وكان 800 (خصم 21%)، فاضل وحدة واحدة، بدون تقييمات."
   },
   {
    "id": "b",
@@ -35,25 +35,25 @@
    "host": "jumia.com.eg",
    "name": "Pampers Care 58",
    "url": "https://www.jumia.com.eg/pampers-care-baby-diapers-size-4-9-18-kg-58-diapers-135509469.html",
-   "note": "الصفحة 02:56 القاهرة: Price 580 EGP، متوفر. العلبة في الصورة مكتوب عليها premium extra care."
+   "note": "الصفحة (متصفح) 14:54 القاهرة: 580.00 جنيه، متوفر، ومن غير سعر قديم مكتوب."
   }
  ],
  "facts": {
-  "price_a": 629.6,
+  "price_a": 630.6,
   "price_b": 580.0,
-  "gap": 49.6,
+  "gap": 50.6,
   "was_a": 800.0,
-  "disc_a": 170.4,
+  "disc_a": 169.4,
   "disc_pct_a": 21,
-  "units_a": 3,
+  "units_a": 1,
   "count": 58,
   "size": 4,
   "size_min": 9,
   "size_max": 18,
-  "per_a": 10.86,
+  "per_a": 10.87,
   "per_b": 10.0,
-  "per_gap": 0.86,
-  "per_pct": 8.6,
-  "gap_nodisc": 220.0
+  "per_gap": 0.87,
+  "per_pct": 8.7,
+  "gap_nodisc": 219.4
  }
 }

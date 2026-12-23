@@ -1,17 +1,17 @@
 {
  "price_a": {
   "url": "https://www.jumia.com.eg/pampers-baby-dry-diapers-size-4-9-18-kg-58-diapers-134657240.html",
-  "read_at": "2026-12-23T02:56:00+02:00",
-  "quote": "EGP 629.60"
+  "read_at": "2026-12-23T14:54:00+02:00",
+  "quote": "EGP 630.60 EGP 800.00 21% 1 units left"
  },
  "was_a": {
   "url": "https://www.jumia.com.eg/pampers-baby-dry-diapers-size-4-9-18-kg-58-diapers-134657240.html",
-  "read_at": "2026-12-23T02:56:00+02:00",
+  "read_at": "2026-12-23T14:54:00+02:00",
   "quote": "EGP 800.00 21%"
  },
  "disc_a": {
   "url": "https://www.jumia.com.eg/pampers-baby-dry-diapers-size-4-9-18-kg-58-diapers-134657240.html",
-  "read_at": "2026-12-23T02:56:00+02:00",
+  "read_at": "2026-12-23T14:54:00+02:00",
   "quote": "EGP 629.60 ... EGP 800.00"
  },
  "disc_pct_a": {
@@ -21,8 +21,8 @@
  },
  "units_a": {
   "url": "https://www.jumia.com.eg/pampers-baby-dry-diapers-size-4-9-18-kg-58-diapers-134657240.html",
-  "read_at": "2026-12-23T02:56:00+02:00",
-  "quote": "3 units left"
+  "read_at": "2026-12-23T14:54:00+02:00",
+  "quote": "EGP 630.60 EGP 800.00 21% 1 units left"
  },
  "price_b": {
   "url": "https://www.jumia.com.eg/pampers-care-baby-diapers-size-4-9-18-kg-58-diapers-135509469.html",
@@ -31,7 +31,7 @@
  },
  "gap": {
   "url": "https://www.jumia.com.eg/pampers-baby-dry-diapers-size-4-9-18-kg-58-diapers-134657240.html",
-  "read_at": "2026-12-23T02:56:00+02:00",
+  "read_at": "2026-12-23T14:54:00+02:00",
   "quote": "EGP 629.60 ... Price: 580 EGP."
  },
  "count": {
@@ -56,7 +56,7 @@
  },
  "per_a": {
   "url": "https://www.jumia.com.eg/pampers-baby-dry-diapers-size-4-9-18-kg-58-diapers-134657240.html",
-  "read_at": "2026-12-23T02:56:00+02:00",
+  "read_at": "2026-12-23T14:54:00+02:00",
   "quote": "EGP 629.60 ... 58 Diapers"
  },
  "per_b": {
@@ -66,12 +66,12 @@
  },
  "per_gap": {
   "url": "https://www.jumia.com.eg/pampers-baby-dry-diapers-size-4-9-18-kg-58-diapers-134657240.html",
-  "read_at": "2026-12-23T02:56:00+02:00",
+  "read_at": "2026-12-23T14:54:00+02:00",
   "quote": "EGP 629.60 ... Price: 580 EGP. ... 58 Diapers"
  },
  "per_pct": {
   "url": "https://www.jumia.com.eg/pampers-baby-dry-diapers-size-4-9-18-kg-58-diapers-134657240.html",
-  "read_at": "2026-12-23T02:56:00+02:00",
+  "read_at": "2026-12-23T14:54:00+02:00",
   "quote": "EGP 629.60 ... Price: 580 EGP. ... 58 Diapers"
  },
  "listings": {
@@ -81,7 +81,7 @@
  },
  "gap_nodisc": {
   "url": "https://www.jumia.com.eg/pampers-baby-dry-diapers-size-4-9-18-kg-58-diapers-134657240.html",
-  "read_at": "2026-12-23T02:56:00+02:00",
+  "read_at": "2026-12-23T14:54:00+02:00",
   "quote": "EGP 800.00 ... Price: 580 EGP."
  }
 }

@@ -1,18 +1,9 @@
 {
- "episode": "aw-079",
- "read_back": {
-  "videos": [
-   "v8vzoYfvrFs",
-   "mqVouTAC8no"
-  ],
-  "shapes": {
-   "v8vzoYfvrFs": "16x9",
-   "mqVouTAC8no": "short"
+  "episode": "aw-079",
+  "slot": "2026-12-24T16:00:00Z",
+  "ids": {
+    "16x9": "v8vzoYfvrFs",
+    "short": "mqVouTAC8no"
   },
-  "run_id": "51303007226",
-  "privacy": "private",
-  "uploaded_at": "2026-12-23T10:02:19Z",
-  "voice_engine": "edge-tts",
-  "piper_clips": 0
- }
+  "published_at": null
 }

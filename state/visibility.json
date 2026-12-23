@@ -1684,6 +1684,20 @@
    "allowed": "public",
    "run_id": "51211995387",
    "note": "declared by the upload step at public"
+  },
+  "ZGvLuUE6je4": {
+   "episode": "gz-187",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "51227714417",
+   "note": "declared by the upload step at public"
+  },
+  "l22f4i0LKCY": {
+   "episode": "gz-187",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "51227714417",
+   "note": "declared by the upload step at public"
   }
  }
 }

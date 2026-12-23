@@ -54,6 +54,17 @@ def shapes():
     return m
 
 
+def _video_count(channel):
+    """statistics.videoCount for a channel, or None when it cannot be read."""
+    try:
+        nums = json.loads((ROOT / "state" / "numbers.json").read_text(encoding="utf-8"))
+        ch = (nums.get("channels") or {}).get(channel) or {}
+        v = ch.get("videos_total")
+        return int(v) if v is not None else None
+    except Exception:
+        return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=None, help="YYYY-MM-DD in Cairo, default today")
@@ -73,7 +84,13 @@ def main():
         today = [v for v in vids if v["published"][:10] == day]
         longs = [v for v in today if shape.get(v["id"]) == "16x9"]
         unknown = [v for v in today if shape.get(v["id"]) not in ("16x9", "short")]
-        print("%s: %d في القناة، %d النهاردة" % (ch, len(vids), len(today)))
+        # The number this line used to print was the size of the feed page it had
+        # just read, and main read it as the channel total on 2026-12-23 ("15 في
+        # القناة" for a channel with 123 public videos). The total comes from
+        # channels.list; the feed page is only the recent list.
+        total = _video_count(ch)
+        print("%s: %s في القناة (videoCount من الـAPI)، %d النهاردة"
+              % (ch, total if total is not None else "؟", len(today)))
         for v in today:
             print("   %s %s  %s  %s" % (v["published"][11:16], v["id"],
                                         shape.get(v["id"]) or "؟", v["title"][:52]))

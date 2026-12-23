@@ -1,18 +1,9 @@
 {
- "episode": "gz-187",
- "read_back": {
-  "videos": [
-   "ZGvLuUE6je4",
-   "l22f4i0LKCY"
-  ],
-  "shapes": {
-   "ZGvLuUE6je4": "16x9",
-   "l22f4i0LKCY": "short"
+  "episode": "gz-187",
+  "slot": "2026-12-23T18:00:00Z",
+  "ids": {
+    "16x9": "ZGvLuUE6je4",
+    "short": "l22f4i0LKCY"
   },
-  "run_id": "51227714417",
-  "privacy": "private",
-  "uploaded_at": "2026-12-23T02:29:43Z",
-  "voice_engine": "edge-tts",
-  "piper_clips": 0
- }
+  "published_at": null
 }

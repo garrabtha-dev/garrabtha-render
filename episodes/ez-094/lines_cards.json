@@ -1,5 +1,5 @@
 {
- "_note": "كارت لكل سطر منطوق.",
+ "_note": "كارت لكل سطر: رقم على الكارت لازم يكون منطوق في السطر نفسه.",
  "badge": "مقارنة كاملة",
  "label": "مراجعة أسعار - مش تجربة عملية",
  "footnote": "الأسعار لحظة القراءة، وبتتغير",
@@ -9,191 +9,195 @@
  },
  "cards": {
   "00": {
-   "headline": "الفرق مش في البلوتوث؟"
+   "headline": "ليه الغالي أغلى؟"
   },
   "01": {
-   "headline": "219.78 مقابل 310"
+   "headline": "الفرق 588.57 جنيه"
   },
   "02": {
-   "headline": "الفرق 90.22 جنيه"
+   "headline": "855 مقابل 266.43"
   },
   "03": {
-   "headline": "EAGEAT Air 5.3",
-   "image": "img/a.jpg"
+   "headline": "مش نفس الحاجة"
   },
   "04": {
-   "headline": "خصم 60 جنيه",
+   "headline": "بلوتوث 5.3",
    "image": "img/a.jpg"
   },
   "05": {
-   "headline": "3.7 من 5",
+   "headline": "30 ساعة مع الشنطة",
    "image": "img/a.jpg"
   },
   "06": {
-   "headline": "GtyGo 5.4 LED",
-   "image": "img/b.jpg"
+   "headline": "درايفر 10 مللي",
+   "image": "img/a.jpg"
   },
   "07": {
-   "headline": "شنطة 200 مللي أمبير",
-   "image": "img/b.jpg"
+   "headline": "مقاومة للمية والعرق",
+   "image": "img/a.jpg"
   },
   "08": {
-   "headline": "109 ديسيبل",
-   "image": "img/b.jpg"
+   "headline": "خصم 390 جنيه",
+   "image": "img/a.jpg"
   },
   "09": {
-   "headline": "خصم 290 جنيه"
+   "headline": "31% من سعر 1,245",
+   "image": "img/a.jpg"
   },
   "10": {
-   "headline": "فاضل وحدة"
+   "headline": "4.1 من 5 — 104 تقييم",
+   "image": "img/a.jpg"
   },
   "11": {
-   "headline": "3.4 من 5",
-   "image": "img/b.jpg"
+   "headline": "تقييم البايع 82% من مية",
+   "image": "img/a.jpg"
   },
   "12": {
-   "headline": "مش البلوتوث"
+   "headline": "كمية قليلة",
+   "image": "img/a.jpg"
   },
   "13": {
-   "headline": "18 مقابل 3"
+   "headline": "نك باند",
+   "image": "img/b.jpg"
   },
   "14": {
-   "headline": "وحدة مقابل كمية"
+   "headline": "بلوتوث 5.0 — 10 ساعات",
+   "image": "img/b.jpg"
   },
   "15": {
-   "headline": "90.22 جنيه"
+   "headline": "بطارية 90 مللي أمبير",
+   "image": "img/b.jpg"
   },
   "16": {
-   "headline": "ما قالوش ساعات"
+   "headline": "خصم 383.57 جنيه",
+   "image": "img/b.jpg"
   },
   "17": {
-   "headline": "سعة مش مدة"
+   "headline": "59% من سعر 650",
+   "image": "img/b.jpg"
   },
   "18": {
-   "headline": "مفيش عزل ضوضاء"
+   "headline": "3.8 من 5 — 87 تقييم",
+   "image": "img/b.jpg"
   },
   "19": {
-   "headline": "أرقام قليلة"
+   "headline": "تقييم البايع 90% من مية",
+   "image": "img/b.jpg"
   },
   "20": {
-   "headline": "التقييمات مش عالية"
+   "headline": "كمية قليلة",
+   "image": "img/b.jpg"
   },
   "21": {
-   "headline": "3.7 من 3",
-   "image": "img/a.jpg"
+   "headline": "الفرق مش في البلوتوث"
   },
   "22": {
-   "headline": "3.4 من 18",
-   "image": "img/b.jpg"
+   "headline": "true wireless مقابل نك باند"
   },
   "23": {
-   "headline": "الصورة والاسم"
+   "headline": "من غير سلك"
   },
   "24": {
-   "headline": "من الصفحة نفسها"
+   "headline": "النك باند مش بتقع"
   },
   "25": {
-   "headline": "اتأكد قبل الشراء"
+   "headline": "الشنطة أسهل في الجيب"
   },
   "26": {
-   "headline": "مفيش كودك"
+   "headline": "30 ساعة مقابل 10"
   },
   "27": {
-   "headline": "الكودك بيفرق"
+   "headline": "الـ30 مع الشنطة"
   },
   "28": {
-   "headline": "الألعاب"
+   "headline": "الرقمين مش نفس الحاجة"
   },
   "29": {
-   "headline": "بودكاست ومكالمات"
+   "headline": "ميكرو يو إس بي"
   },
   "30": {
-   "headline": "الشكل"
+   "headline": "الكابل القديم"
   },
   "31": {
-   "headline": "شفافة ورياضية"
+   "headline": "نوع الشحن مش مكتوب"
   },
   "32": {
-   "headline": "الثبات"
+   "headline": "مقاومة للمية والعرق"
   },
   "33": {
-   "headline": "الجري"
+   "headline": "مقاومة للعرق بس"
   },
   "34": {
-   "headline": "المكتب"
+   "headline": "في الجيم الاتنين شغالين"
   },
   "35": {
-   "headline": "شاشة النسبة"
+   "headline": "في المطر الأولى أأمن"
   },
   "36": {
-   "headline": "الشاشة واستهلاكها"
+   "headline": "4.1 مقابل 3.8"
   },
   "37": {
-   "headline": "مدة الضمان"
+   "headline": "عدد التقييمات قريب"
   },
   "38": {
-   "headline": "مدة الشحن"
+   "headline": "الأعلى تقييمًا هو الأغلى"
   },
   "39": {
-   "headline": "سعر وتقييم وسعة"
+   "headline": "الفرق في البايع"
   },
   "40": {
-   "headline": "مراجعة أسعار"
+   "headline": "82% من مية مقابل 90% من مية"
   },
   "41": {
-   "headline": "القرار"
+   "headline": "الطلب بيوصل في وقته"
   },
   "42": {
-   "headline": "219.78",
-   "image": "img/a.jpg"
+   "headline": "الترجيع بيلغي العمولة"
   },
   "43": {
-   "headline": "18 تقييم"
+   "headline": "القرار؟"
   },
   "44": {
-   "headline": "شاشة",
-   "image": "img/b.jpg"
+   "headline": "266.43 والفرق 588.57"
   },
   "45": {
-   "headline": "ثبات"
+   "headline": "855 للـtrue wireless"
   },
   "46": {
-   "headline": "قربوا يخلصوا"
+   "headline": "اللي هتستلمه"
   },
   "47": {
-   "headline": "السعر بيتغير"
+   "headline": "نك باند وميكرو يو إس بي"
   },
   "48": {
-   "headline": "وقت القراءة في الوصف"
+   "headline": "شنطة وشحن أحدث"
   },
   "49": {
-   "headline": "احتمال مش وعد"
+   "headline": "لو الفلوس بتحكم"
   },
   "50": {
-   "headline": "في الوصف"
+   "headline": "ولو الجيم والشارع"
   },
   "51": {
-   "headline": "صور من الصفحات"
+   "headline": "مش الأرخص ولا الأغلى"
   },
   "52": {
-   "headline": "18 تقييم",
-   "image": "img/b.jpg"
+   "headline": "الودن بتقرر"
   },
   "53": {
-   "headline": "3 تقييمات بس",
-   "image": "img/a.jpg"
+   "headline": "السعر بيتغير"
   },
   "54": {
-   "headline": "تجارب أكتر"
+   "headline": "لحظة القراءة"
   },
   "55": {
-   "headline": "توفر 90.22"
+   "headline": "كمية قليلة"
   },
   "56": {
-   "headline": "التفاصيل اللي مش مكتوبة"
+   "headline": "الفرق هيكبر — احتمال"
   },
   "57": {
-   "headline": "ابدأ بالأرخص"
+   "headline": "الرابطين في الوصف"
   }
  }
 }

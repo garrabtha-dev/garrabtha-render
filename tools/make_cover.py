@@ -20,7 +20,7 @@ import re
 import shutil
 from pathlib import Path
 
-from textcard import compose_cover, compose_cover_vertical
+from textcard import compose_cover, compose_cover_vertical, edge_violation
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -69,6 +69,10 @@ def main():
         return
     out = pkg / "cover_16x9.png"
     compose_cover(pkg / spec.get("image", ""), out, size=(1280, 720), **kw)
+    bad = edge_violation(out, margin=60)
+    if bad:
+        raise SystemExit("cover %s: ink inside the 60 px %s margin - shrink the type or "
+                         "split the line before this cover ships" % (out.name, bad))
     print("wrote", out, out.stat().st_size, "bytes")
 
 

@@ -1023,9 +1023,12 @@ def compose_cover(image_path, out_path, size=(1280, 720), font_path=FONT_DEFAULT
     img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img, "RGBA")
 
-    pad = int(W * 0.045)
-    tile = int(H * 0.70)
-    tx0 = W - pad - tile
+    # Marawan 2026-12-23: a safe margin of at least 60 px on every side, and no
+    # glyph may touch the edge. The text block is right-aligned against the
+    # product tile, so it grows leftward into the space it actually has.
+    pad = max(60, int(W * 0.045))
+    tile = int(H * 0.66)
+    tx0 = W - pad - tile - 2
     ty0 = int(H * 0.15)
     col_w = tx0 - pad - int(W * 0.03)
 
@@ -1071,17 +1074,18 @@ def compose_cover(image_path, out_path, size=(1280, 720), font_path=FONT_DEFAULT
     block = f_name.size + gap1 + f_l1.size + gap2 + f_l2.size
     y = ty0 + max(0, (tile - block) // 2)
 
-    d.text((pad, y), shape(product), font=f_name, fill=(226, 232, 240), anchor="la", **DIR)
+    xr = tx0 - int(W * 0.02)
+    d.text((xr, y), shape(product), font=f_name, fill=(226, 232, 240), anchor="ra", **DIR)
     y += f_name.size + gap1
-    d.text((pad, y), shape(line1), font=f_l1, fill=WHITE, anchor="la", **DIR)
+    d.text((xr, y), shape(line1), font=f_l1, fill=WHITE, anchor="ra", **DIR)
     y += f_l1.size + gap2
-    d.text((pad, y), shape(line2), font=f_l2, fill=GREEN, anchor="la", **DIR)
+    d.text((xr, y), shape(line2), font=f_l2, fill=GREEN, anchor="ra", **DIR)
 
     # Marawan 2026-12-23: no sources line on a cover. Sources live in the description.
     if str(footnote or "").strip():
         d.text((W - pad, H - int(H * 0.045)), shape(str(footnote)), font=f_foot,
                fill=(140, 150, 168), anchor="ra", **DIR)
-    d.text((W - pad, int(H * 0.030)), shape(str(badge)), font=f_mark, fill=GREEN,
+    d.text((W - pad, pad), shape(str(badge)), font=f_mark, fill=GREEN,
            anchor="rt", **DIR)
 
     out_path = Path(out_path)
@@ -1251,3 +1255,25 @@ def compose_pairs(out_path, size=(1080, 1920), font_path=FONT_DEFAULT, headline=
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path)
     return out_path
+
+
+def edge_violation(path, margin=60, bg=(15, 23, 42), tol=28):
+    """Return the first border band that carries ink, or None when the edges are clear."""
+    from PIL import Image
+    img = Image.open(path).convert("RGB")
+    W, H = img.size
+    px = img.load()
+    def ink(x, y):
+        r, g, b = px[x, y]
+        return abs(r - bg[0]) > tol or abs(g - bg[1]) > tol or abs(b - bg[2]) > tol
+    for y in range(H):
+        for x in range(margin):
+            if ink(x, y): return "left"
+        for x in range(W - margin, W):
+            if ink(x, y): return "right"
+    for x in range(W):
+        for y in range(margin):
+            if ink(x, y): return "top"
+        for y in range(H - margin, H):
+            if ink(x, y): return "bottom"
+    return None

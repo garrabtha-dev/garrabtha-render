@@ -9,7 +9,57 @@
    "cards/02_{shape}.png",
    "cards/03_{shape}.png",
    "cards/04_{shape}.png",
-   "cards/05_{shape}.png"
+   "cards/05_{shape}.png",
+   "cards/06_{shape}.png",
+   "cards/07_{shape}.png",
+   "cards/08_{shape}.png",
+   "cards/09_{shape}.png",
+   "cards/10_{shape}.png",
+   "cards/11_{shape}.png",
+   "cards/12_{shape}.png",
+   "cards/13_{shape}.png",
+   "cards/14_{shape}.png",
+   "cards/15_{shape}.png",
+   "cards/16_{shape}.png",
+   "cards/17_{shape}.png",
+   "cards/18_{shape}.png",
+   "cards/19_{shape}.png",
+   "cards/20_{shape}.png",
+   "cards/21_{shape}.png",
+   "cards/22_{shape}.png",
+   "cards/23_{shape}.png",
+   "cards/24_{shape}.png",
+   "cards/25_{shape}.png",
+   "cards/26_{shape}.png",
+   "cards/27_{shape}.png",
+   "cards/28_{shape}.png",
+   "cards/29_{shape}.png",
+   "cards/30_{shape}.png",
+   "cards/31_{shape}.png",
+   "cards/32_{shape}.png",
+   "cards/33_{shape}.png",
+   "cards/34_{shape}.png",
+   "cards/35_{shape}.png",
+   "cards/36_{shape}.png",
+   "cards/37_{shape}.png",
+   "cards/38_{shape}.png",
+   "cards/39_{shape}.png",
+   "cards/40_{shape}.png",
+   "cards/41_{shape}.png",
+   "cards/42_{shape}.png",
+   "cards/43_{shape}.png",
+   "cards/44_{shape}.png",
+   "cards/45_{shape}.png",
+   "cards/46_{shape}.png",
+   "cards/47_{shape}.png",
+   "cards/48_{shape}.png",
+   "cards/49_{shape}.png",
+   "cards/50_{shape}.png",
+   "cards/51_{shape}.png",
+   "cards/52_{shape}.png",
+   "cards/53_{shape}.png",
+   "cards/54_{shape}.png",
+   "cards/55_{shape}.png"
   ],
   "voice": [
    "audio/00.m4a",
@@ -17,9 +67,109 @@
    "audio/02.m4a",
    "audio/03.m4a",
    "audio/04.m4a",
-   "audio/05.m4a"
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a",
+   "audio/51.m4a",
+   "audio/52.m4a",
+   "audio/53.m4a",
+   "audio/54.m4a",
+   "audio/55.m4a"
   ],
   "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -29,27 +179,227 @@
   ],
   "card_text": [
    {
-    "headline": "عيون سيوة سخنة من غير تسخين؟",
+    "headline": "ليه سخنة؟",
     "bullets": []
    },
    {
-    "headline": "200 عين",
+    "headline": "في سيوة حوالي 200",
     "bullets": []
    },
    {
-    "headline": "19 متر",
+    "headline": "والمياه بتطلع لوحدها من",
     "bullets": []
    },
    {
-    "headline": "29 درجة ثابتة",
+    "headline": "المنخفض ده هو اللي",
     "bullets": []
    },
    {
-    "headline": "30 درجة",
+    "headline": "وعين كليوباترا، المشهورة، حرارتها",
     "bullets": []
    },
    {
-    "headline": "خزان النوبة",
+    "headline": "وفي عين تانية في",
+    "bullets": []
+   },
+   {
+    "headline": "والحرارة مش من الشمس،",
+    "bullets": []
+   },
+   {
+    "headline": "المياه بتيجي من خزان",
+    "bullets": []
+   },
+   {
+    "headline": "الخزان ده تحت الصحرا",
+    "bullets": []
+   },
+   {
+    "headline": "وكل ما المياه تنزل",
+    "bullets": []
+   },
+   {
+    "headline": "فلما تطلع، بتطلع دافية،",
+    "bullets": []
+   },
+   {
+    "headline": "وعشان كده عين كليوباترا",
+    "bullets": []
+   },
+   {
+    "headline": "الحرارة الثابتة دي مش",
+    "bullets": []
+   },
+   {
+    "headline": "وسيوة نفسها حوالي 80",
+    "bullets": []
+   },
+   {
+    "headline": "حوالي 25000 ساكن",
+    "bullets": []
+   },
+   {
+    "headline": "وهي أبعد واحة مصرية",
+    "bullets": []
+   },
+   {
+    "headline": "وقريبة من الحدود الليبية،",
+    "bullets": []
+   },
+   {
+    "headline": "والموقع ده هو اللي",
+    "bullets": []
+   },
+   {
+    "headline": "وقبل ما يتعمل طريق",
+    "bullets": []
+   },
+   {
+    "headline": "والعزلة دي هي اللي",
+    "bullets": []
+   },
+   {
+    "headline": "بس العزلة مش هي",
+    "bullets": []
+   },
+   {
+    "headline": "السبب في الصخور: طبقات",
+    "bullets": []
+   },
+   {
+    "headline": "المياه بتتخزن في الجيري،",
+    "bullets": []
+   },
+   {
+    "headline": "فلما تلاقي فتحة في",
+    "bullets": []
+   },
+   {
+    "headline": "والضغط اللي بيعمل كده",
+    "bullets": []
+   },
+   {
+    "headline": "وعشان كده العيون مش",
+    "bullets": []
+   },
+   {
+    "headline": "بس فيه مشكلة: المياه",
+    "bullets": []
+   },
+   {
+    "headline": "الخزان الأحفوري معناه مياه",
+    "bullets": []
+   },
+   {
+    "headline": "وكل ما تسحب أكتر،",
+    "bullets": []
+   },
+   {
+    "headline": "وده حصل في واحات",
+    "bullets": []
+   },
+   {
+    "headline": "وفيه مشكلة تانية: الملح",
+    "bullets": []
+   },
+   {
+    "headline": "المياه بتيجي وفيها أملاح،",
+    "bullets": []
+   },
+   {
+    "headline": "وفي سيوة بحيرتين مالحتين،",
+    "bullets": []
+   },
+   {
+    "headline": "يعني المياه اللي بتتسحب",
+    "bullets": []
+   },
+   {
+    "headline": "والزراعة في سيوة قايمة",
+    "bullets": []
+   },
+   {
+    "headline": "والبلح والزيتون عايشين على",
+    "bullets": []
+   },
+   {
+    "headline": "فأي حاجة تأثر على",
+    "bullets": []
+   },
+   {
+    "headline": "وفيه حاجة تاريخية غريبة:",
+    "bullets": []
+   },
+   {
+    "headline": "وده عكس اللي بيحصل",
+    "bullets": []
+   },
+   {
+    "headline": "والتفسير المحتمل إن اللي",
+    "bullets": []
+   },
+   {
+    "headline": "والعين دي بقت واحدة",
+    "bullets": []
+   },
+   {
+    "headline": "وفيه كمان معبد الوحي،",
+    "bullets": []
+   },
+   {
+    "headline": "والحكاية بتقول إنه مشي",
+    "bullets": []
+   },
+   {
+    "headline": "والوحي قاله إنه ابن",
+    "bullets": []
+   },
+   {
+    "headline": "فالمكان ده مش عيون",
+    "bullets": []
+   },
+   {
+    "headline": "بس السؤال اللي بدأنا",
+    "bullets": []
+   },
+   {
+    "headline": "الجواب: مياه قديمة من",
+    "bullets": []
+   },
+   {
+    "headline": "والحرارة الثابتة دليل على",
+    "bullets": []
+   },
+   {
+    "headline": "ولو رحت في يناير،",
+    "bullets": []
+   },
+   {
+    "headline": "والفرق بين العين والبحيرة",
+    "bullets": []
+   },
+   {
+    "headline": "واحدة بتطلع دافية، والتانية",
+    "bullets": []
+   },
+   {
+    "headline": "واللي عايز يشوفها: العيون",
+    "bullets": []
+   },
+   {
+    "headline": "والمصادر في الوصف، والتواريخ",
+    "bullets": []
+   },
+   {
+    "headline": "وسيوة مش مكان بعيد",
+    "bullets": []
+   },
+   {
+    "headline": "والنهاردة الطريق مفتوح، بس",
+    "bullets": []
+   },
+   {
+    "headline": "فلو رحت، خد بالك",
     "bullets": []
    }
   ]

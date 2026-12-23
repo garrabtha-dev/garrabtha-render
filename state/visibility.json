@@ -1670,6 +1670,20 @@
    "allowed": "public",
    "run_id": "51160312088",
    "note": "declared by the upload step at public"
+  },
+  "odNUmLg-XAA": {
+   "episode": "ez-093",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "51211995387",
+   "note": "declared by the upload step at public"
+  },
+  "Nvd679mXPI4": {
+   "episode": "ez-093",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "51211995387",
+   "note": "declared by the upload step at public"
   }
  }
 }

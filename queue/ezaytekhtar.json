@@ -1852,7 +1852,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "refused_distinct",
    "check_urls": "https://www.jumia.com.eg/g-tab-t9-pro-10.1-inch-12gb-ram-128gb-android-15-tablet-135293489.html|https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-128gb-4gb-ram-4g-lte-luna-grey-133616723.html",
    "note": "harvested e2_tablets 2026-12-13 from a live category page: G-Tab T9 Pro 10.1 Inch 12GB RAM 128GB An 6469 EGP, Lenovo Tab One Tablet Single SIM, 128GB, 7660 EGP. Stock and price must be re-read at build.",
    "vote": {
@@ -1868,7 +1868,7 @@
     "grok": "missing"
    },
    "voted_at": "2026-12-13T03:04:00Z",
-   "build_notes": "قراءة حية 20 ديسمبر 2026 الساعة 15:43 القاهرة. G-Tab T9 Pro: 6,469 جنيه، In stock، شاشة 10.1 بوصة IPS HD، الوصف بيقول 4GB RAM + 8GB extended RAM، 128 جيجا تخزين، Android 15، بطارية 5,500. Lenovo Tab One: 7,660 جنيه، In stock، شاشة 8.7 بوصة 1340x800 IPS 60Hz، رام 4 جيجا، 128 جيجا، Android 14 ويتحدّث لـ15، بطارية 5,100، Helio G85، 320 جرام. الفرق 1,191 جنيه والأصغر هو الأغلى. الزاوية: الرقم اللي على العلبة — 12 جيجا رام في G-Tab هي 4 حقيقية + 8 موسّعة، والاتنين في الحقيقة 4 جيجا. مش مقارنة مواصفات متطابقة: المقاس نفسه جزء من الحكاية (10.1 مقابل 8.7). الاعتراض اللي كان في التصويت (Gemini: G-Tab نفد من المخزون) مابقاش صحيح: الصفحة بتقول In stock الساعة 15:43. ChatGPT: yes بشرط توضيح فرق الرام — متحقّق. Meta: not asked this round. grok: missing.",
+   "build_notes": "قراءة حية 20 ديسمبر 2026 الساعة 15:43 القاهرة. G-Tab T9 Pro: 6,469 جنيه، In stock، شاشة 10.1 بوصة IPS HD، الوصف بيقول 4GB RAM + 8GB extended RAM، 128 جيجا تخزين، Android 15، بطارية 5,500. Lenovo Tab One: 7,660 جنيه، In stock، شاشة 8.7 بوصة 1340x800 IPS 60Hz، رام 4 جيجا، 128 جيجا، Android 14 ويتحدّث لـ15، بطارية 5,100، Helio G85، 320 جرام. الفرق 1,191 جنيه والأصغر هو الأغلى. الزاوية: الرقم اللي على العلبة — 12 جيجا رام في G-Tab هي 4 حقيقية + 8 موسّعة، والاتنين في الحقيقة 4 جيجا. مش مقارنة مواصفات متطابقة: المقاس نفسه جزء من الحكاية (10.1 مقابل 8.7). الاعتراض اللي كان في التصويت (Gemini: G-Tab نفد من المخزون) مابقاش صحيح: الصفحة بتقول In stock الساعة 15:43. ChatGPT: yes بشرط توضيح فرق الرام — متحقّق. Meta: not asked this round. grok: missing. | 23 ديسمبر 2026: بوابة التكرار رفضتها — الموضوع اتنشر قبل كده على القناة (W2Wmg4HnoN4 / شورت Q5O4gzzc9UI «12 جيجا رام: 4 حقيقية و8 موسّعة»). الحزمة episodes/ez-075 موجودة ومش هتترندر.",
    "angle": "spec_number",
    "published_ids": [
     "W2Wmg4HnoN4",

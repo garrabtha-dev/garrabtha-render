@@ -56,6 +56,7 @@ def main():
         badge=spec.get("badge", "إزاي تختار"),
         label=spec.get("label", "مراجعة مواصفات - مش تجربة عملية"),
         footnote=spec.get("footnote", ""),
+        fill=bool(spec.get("fill", False)),
     )
     if args.vertical or spec.get("shape") == "9x16":
         out = pkg / "cover_9x16.png"

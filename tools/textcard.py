@@ -1007,6 +1007,7 @@ def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
 
 def compose_cover(image_path, out_path, size=(1280, 720), font_path=FONT_DEFAULT,
                   badge="إزاي تختار", label="مراجعة مواصفات - مش تجربة عملية",
+                  fill=False,
                   product="", line1="", line2="",
                   footnote="دي أرقام الشركة وصفحات المتاجر، مش قياسي"):
     """The episode cover, composed for a thumbnail and not for a card.
@@ -1027,9 +1028,9 @@ def compose_cover(image_path, out_path, size=(1280, 720), font_path=FONT_DEFAULT
     # glyph may touch the edge. The text block is right-aligned against the
     # product tile, so it grows leftward into the space it actually has.
     pad = max(60, int(W * 0.045))
-    tile = int(H * 0.70)
+    tile = int(H * 0.74)
     tx0 = W - pad - tile - 2
-    ty0 = int(H * 0.15)
+    ty0 = int(H * 0.13)
     col_w = tx0 - pad - int(W * 0.03)
 
     def fit(text, start, floor, max_w):
@@ -1048,24 +1049,39 @@ def compose_cover(image_path, out_path, size=(1280, 720), font_path=FONT_DEFAULT
     f_mark = ImageFont.truetype(str(font_path), max(14, int(H * 0.036)))
     f_foot = ImageFont.truetype(str(font_path), max(11, int(H * 0.022)))
 
-    # honesty chip, top left - brand work, so it stays small
+    # honesty chip, top left - brand work, so it stays small. A fact episode has
+    # nothing to be honest about buying, so an empty label draws no chip at all
+    # (Marawan 2026-12-23: the cover gets filled, not decorated with empty boxes).
     lab = shape(str(label))
-    lb = d.textbbox((0, 0), lab, font=f_chip)
-    lw, lh = lb[2] - lb[0], lb[3] - lb[1]
-    cpx, cpy = int(f_chip.size * 0.55), int(f_chip.size * 0.40)
-    d.rounded_rectangle([pad, pad, pad + lw + 2 * cpx, pad + lh + 2 * cpy],
-                        radius=int((lh + 2 * cpy) * 0.30), fill=GREEN)
-    d.text((pad + cpx - lb[0], pad + cpy - lb[1]), lab, font=f_chip, fill=(4, 33, 15), **DIR)
+    if lab.strip():
+        lb = d.textbbox((0, 0), lab, font=f_chip)
+        lw, lh = lb[2] - lb[0], lb[3] - lb[1]
+        cpx, cpy = int(f_chip.size * 0.55), int(f_chip.size * 0.40)
+        d.rounded_rectangle([pad, pad, pad + lw + 2 * cpx, pad + lh + 2 * cpy],
+                            radius=int((lh + 2 * cpy) * 0.30), fill=GREEN)
+        d.text((pad + cpx - lb[0], pad + cpy - lb[1]), lab, font=f_chip, fill=(4, 33, 15), **DIR)
 
     # product shot: the only thing that says "an object you can buy"
     d.rounded_rectangle([tx0, ty0, tx0 + tile, ty0 + tile],
                         radius=int(tile * 0.05), fill=(255, 255, 255))
     try:
         art = Image.open(image_path).convert("RGB")
-        inner = int(tile * 0.97)
-        sc = min(inner / art.width, inner / art.height)
-        art = art.resize((max(1, int(art.width * sc)), max(1, int(art.height * sc))), Image.LANCZOS)
-        img.paste(art, (tx0 + (tile - art.width) // 2, ty0 + (tile - art.height) // 2))
+        if fill:
+            # a photograph, not a product on white: crop it to the tile so the
+            # frame is filled edge to edge and no white band shows
+            side = min(art.width, art.height)
+            art = art.crop(((art.width - side) // 2, (art.height - side) // 2,
+                            (art.width - side) // 2 + side, (art.height - side) // 2 + side))
+            art = art.resize((tile, tile), Image.LANCZOS)
+            mask = Image.new("L", (tile, tile), 0)
+            ImageDraw.Draw(mask).rounded_rectangle([0, 0, tile - 1, tile - 1],
+                                                   radius=int(tile * 0.05), fill=255)
+            img.paste(art, (tx0, ty0), mask)
+        else:
+            inner = int(tile * 0.97)
+            sc = min(inner / art.width, inner / art.height)
+            art = art.resize((max(1, int(art.width * sc)), max(1, int(art.height * sc))), Image.LANCZOS)
+            img.paste(art, (tx0 + (tile - art.width) // 2, ty0 + (tile - art.height) // 2))
     except Exception:
         pass
 
@@ -1096,6 +1112,7 @@ def compose_cover(image_path, out_path, size=(1280, 720), font_path=FONT_DEFAULT
 
 def compose_cover_vertical(image_path, out_path, size=(1080, 1920), font_path=FONT_DEFAULT,
                            badge="إزاي تختار", label="مراجعة مواصفات - مش تجربة عملية",
+                           fill=False,
                            product="", line1="", line2="",
                            footnote="دي أرقام الشركة وصفحات المتاجر، مش قياسي"):
     """The cover, re-stacked for a 9:16 frame.
@@ -1129,12 +1146,13 @@ def compose_cover_vertical(image_path, out_path, size=(1080, 1920), font_path=FO
 
     # honesty chip top left, badge top right - the same corners as the 16:9 cover
     lab = shape(str(label))
-    lb = d.textbbox((0, 0), lab, font=f_chip)
-    lw, lh = lb[2] - lb[0], lb[3] - lb[1]
-    cpx, cpy = int(f_chip.size * 0.55), int(f_chip.size * 0.40)
-    d.rounded_rectangle([pad, pad, pad + lw + 2 * cpx, pad + lh + 2 * cpy],
-                        radius=int((lh + 2 * cpy) * 0.30), fill=GREEN)
-    d.text((pad + cpx - lb[0], pad + cpy - lb[1]), lab, font=f_chip, fill=(4, 33, 15), **DIR)
+    if lab.strip():
+        lb = d.textbbox((0, 0), lab, font=f_chip)
+        lw, lh = lb[2] - lb[0], lb[3] - lb[1]
+        cpx, cpy = int(f_chip.size * 0.55), int(f_chip.size * 0.40)
+        d.rounded_rectangle([pad, pad, pad + lw + 2 * cpx, pad + lh + 2 * cpy],
+                            radius=int((lh + 2 * cpy) * 0.30), fill=GREEN)
+        d.text((pad + cpx - lb[0], pad + cpy - lb[1]), lab, font=f_chip, fill=(4, 33, 15), **DIR)
     d.text((W - pad, pad), shape(str(badge)), font=f_mark, fill=GREEN, anchor="ra", **DIR)
 
     # the product shot: the only thing that says "an object you can buy"
@@ -1145,10 +1163,22 @@ def compose_cover_vertical(image_path, out_path, size=(1080, 1920), font_path=FO
                         fill=(255, 255, 255))
     try:
         art = Image.open(image_path).convert("RGB")
-        inner = int(tile * 0.97)
-        sc = min(inner / art.width, inner / art.height)
-        art = art.resize((max(1, int(art.width * sc)), max(1, int(art.height * sc))), Image.LANCZOS)
-        img.paste(art, (tx0 + (tile - art.width) // 2, ty0 + (tile - art.height) // 2))
+        if fill:
+            # a photograph, not a product on white: crop it to the tile so the
+            # frame is filled edge to edge and no white band shows
+            side = min(art.width, art.height)
+            art = art.crop(((art.width - side) // 2, (art.height - side) // 2,
+                            (art.width - side) // 2 + side, (art.height - side) // 2 + side))
+            art = art.resize((tile, tile), Image.LANCZOS)
+            mask = Image.new("L", (tile, tile), 0)
+            ImageDraw.Draw(mask).rounded_rectangle([0, 0, tile - 1, tile - 1],
+                                                   radius=int(tile * 0.05), fill=255)
+            img.paste(art, (tx0, ty0), mask)
+        else:
+            inner = int(tile * 0.97)
+            sc = min(inner / art.width, inner / art.height)
+            art = art.resize((max(1, int(art.width * sc)), max(1, int(art.height * sc))), Image.LANCZOS)
+            img.paste(art, (tx0 + (tile - art.width) // 2, ty0 + (tile - art.height) // 2))
     except Exception:
         pass
 

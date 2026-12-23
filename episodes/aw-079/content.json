@@ -1,0 +1,60 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "عيون سيوة سخنة من غير تسخين؟",
+    "bullets": []
+   },
+   {
+    "headline": "200 عين",
+    "bullets": []
+   },
+   {
+    "headline": "19 متر",
+    "bullets": []
+   },
+   {
+    "headline": "29 درجة ثابتة",
+    "bullets": []
+   },
+   {
+    "headline": "30 درجة",
+    "bullets": []
+   },
+   {
+    "headline": "خزان النوبة",
+    "bullets": []
+   }
+  ]
+ },
+ "badge": "أول مرة أعرف",
+ "spec_label": "حقائق — مش رأي",
+ "spec_footnote": "المصدر: Wikipedia, Siwa Oasis + Discover Siwa — read 2026-12-23"
+}

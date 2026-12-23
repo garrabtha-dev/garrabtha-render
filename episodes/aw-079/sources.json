@@ -1,0 +1,32 @@
+{
+ "springs": {
+  "url": "https://en.wikipedia.org/wiki/Siwa_Oasis",
+  "read_at": "2026-12-23",
+  "quote": "It is the site of about 200 natural springs."
+ },
+ "depth": {
+  "url": "https://en.wikipedia.org/wiki/Siwa_Oasis",
+  "read_at": "2026-12-23",
+  "quote": "The oasis is in a deep depression that reaches −19 metres (−62 ft) below sea level."
+ },
+ "temp": {
+  "url": "https://discoversiwa.com/siwa-springs",
+  "read_at": "2026-12-23",
+  "quote": "Cleopatra Spring ... steady at about 29°C"
+ },
+ "temp_bw": {
+  "url": "https://discoversiwa.com/siwa-springs",
+  "read_at": "2026-12-23",
+  "quote": "Bir Wahed | About 12 km south-west in a straight line, sand at the end | About 30°C pool; cold lake beside it"
+ },
+ "artesian": {
+  "url": "https://en.wikipedia.org/wiki/Siwa_Oasis",
+  "read_at": "2026-12-23",
+  "quote": "The depression is fertile due to both natural flowing artesian wells and irrigation."
+ },
+ "aquifer": {
+  "url": "https://en.wikipedia.org/wiki/Nubian_Sandstone_Aquifer_System",
+  "read_at": "2026-12-23",
+  "quote": "The Nubian Sandstone Aquifer System (NSAS) is the world's largest known fossil water aquifer system."
+ }
+}

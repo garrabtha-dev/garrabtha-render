@@ -1782,6 +1782,20 @@
    "allowed": "public",
    "run_id": "51325950487",
    "note": "declared by the upload step at public"
+  },
+  "kp602rcGI5o": {
+   "episode": "ez-093",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "51337643774",
+   "note": "declared by the upload step at public"
+  },
+  "PJnQJiiE8tk": {
+   "episode": "ez-093",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "51337643774",
+   "note": "declared by the upload step at public"
   }
  }
 }

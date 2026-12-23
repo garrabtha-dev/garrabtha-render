@@ -4059,7 +4059,8 @@
    },
    "check_urls": "https://www.jumia.com.eg/fine-fine-fluffy-facial-tissues-480-sheets-2-ply-pack-of-6-131559869.html | https://www.jumia.com.eg/fine-prestige-tissues-480-tissues-3-ply-6-packs-134343522.html",
    "build_notes": "رقم حسبناه إحنا من صفحتين: Fine Fine Fluffy Facial Tissues - 480 Sheets, 2 Ply, Pack of 6 بـ380 جنيه، وFine Prestige Tissues, 480 Tissues - 3 Ply - 6 Packs بـ249 جنيه. سعر الوحدة: 0.13 مقابل 0.09 جنيه للمنشفة، فرق 52.6%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
-   "angle": "unit_price"
+   "angle": "unit_price",
+   "note": " | 2026-12-23: not buildable - the Fine Fine Fluffy 480x6 page now redirects to the Facial Tissues category, so one side of the comparison is gone."
   },
   {
    "id": "gz-183",
@@ -4490,7 +4491,8 @@
    },
    "check_urls": "https://www.jumia.com.eg/signal-al-complete-8-original-toothpaste-with-zinc-mineral-75ml-24727048.html | https://www.jumia.com.eg/signal-al-anti-caries-toothpaste-120-ml-22679994.html",
    "build_notes": "رقم حسبناه إحنا من صفحتين: SIGNAL al Complete 8 Original Toothpaste with Zinc Mineral - 75ml بـ59 جنيه، وSIGNAL al Anti-Caries Toothpaste - 120 ml بـ58 جنيه. سعر الوحدة: 0.79 مقابل 0.48 جنيه للملي، فرق 62.8%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
-   "angle": "unit_price"
+   "angle": "unit_price",
+   "note": " | 2026-12-23: the 120ml page is a flash sale and two reads minutes apart gave 40 and 53 EGP, so it is not a stable price to build on."
   },
   {
    "id": "gz-186",
@@ -4516,12 +4518,12 @@
    "id": "gz-187",
    "day": null,
    "channel": "ganyahziyada",
-   "title": "حفاضات بامبرز مقاس 4، 58 حفاضة: 580 جنيه في عبوة و630.60 في التانية، فرق 9% للحفاضة",
+   "title": "نفس الحفاضة ونفس العدد: الفرق في إيه؟",
    "hook": "حفاضات بامبرز مقاس 4، 58 حفاضة: 580 جنيه بـ580 جنيه، و630.60 جنيه بـ630.60 جنيه. الحسبة للوحدة هي اللي تفرق.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/gz-187",
+   "status": "building",
    "vote": {
     "chatgpt": "not asked this round",
     "gemini": "not asked this round",
@@ -4530,7 +4532,8 @@
    },
    "check_urls": "https://www.jumia.com.eg/pampers-baby-dry-diapers-size-4-9-18-kg-58-diapers-134657240.html | https://www.jumia.com.eg/pampers-care-baby-diapers-size-4-9-18-kg-58-diapers-135509469.html",
    "build_notes": "رقم حسبناه إحنا من صفحتين: Pampers Baby Dry Diapers Size 4 9-18 kg 58 Diapers بـ630.6 جنيه، وPampers Care Baby Diapers, Size 4 (9-18 Kg) - 58 Diapers بـ580 جنيه. سعر الوحدة: 10.87 مقابل 10.00 جنيه للحفاضة، فرق 8.7%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
-   "angle": "unit_price"
+   "angle": "unit_price",
+   "note": "built 2026-12-23 02:56 Cairo: Pampers Baby Dry 58 = 629.60 (was 800, 21%, 3 units left), Pampers Care 58 = 580 in stock. Gap 49.60, per diaper 10.86 vs 10.00 (8.6%). Different lines (Baby Dry vs Premium Extra Care). No price in the title."
   },
   {
    "id": "gz-188",

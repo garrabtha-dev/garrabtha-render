@@ -1712,6 +1712,20 @@
    "allowed": "public",
    "run_id": "51253719707",
    "note": "declared by the upload step at public"
+  },
+  "582kQ3YRJxQ": {
+   "episode": "sk9",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "51255136051",
+   "note": "declared by the upload step at public"
+  },
+  "quk-infQyRY": {
+   "episode": "sk9",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "51255136051",
+   "note": "declared by the upload step at public"
   }
  }
 }

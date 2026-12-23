@@ -52,7 +52,14 @@
    "cards/41_{shape}.png",
    "cards/42_{shape}.png",
    "cards/43_{shape}.png",
-   "cards/44_{shape}.png"
+   "cards/44_{shape}.png",
+   "cards/45_{shape}.png",
+   "cards/46_{shape}.png",
+   "cards/47_{shape}.png",
+   "cards/48_{shape}.png",
+   "cards/49_{shape}.png",
+   "cards/50_{shape}.png",
+   "cards/51_{shape}.png"
   ],
   "voice": [
    "audio/00.m4a",
@@ -99,9 +106,23 @@
    "audio/41.m4a",
    "audio/42.m4a",
    "audio/43.m4a",
-   "audio/44.m4a"
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a",
+   "audio/51.m4a"
   ],
   "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -149,6 +170,13 @@
    null
   ],
   "card_text": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,

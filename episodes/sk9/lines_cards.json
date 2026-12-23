@@ -269,12 +269,40 @@
    "font": "cairo"
   },
   "43": {
+   "headline": "نداولها",
+   "font": "cairo"
+  },
+  "44": {
+   "headline": "الغرض",
+   "font": "cairo"
+  },
+  "45": {
+   "headline": "وسط الكلام",
+   "font": "cairo"
+  },
+  "46": {
+   "headline": "ناس خسروا",
+   "font": "cairo"
+  },
+  "47": {
+   "headline": "جوه الوجع",
+   "font": "cairo"
+  },
+  "48": {
+   "headline": "التمحيص والمحق",
+   "font": "cairo"
+  },
+  "49": {
+   "headline": "مش حاجة واحدة",
+   "font": "cairo"
+  },
+  "50": {
    "headline": "حاجتين",
    "bullets": [],
    "image": null,
    "font": "cairo"
   },
-  "44": {
+  "51": {
    "headline": "النص في الوصف",
    "bullets": [],
    "image": null,

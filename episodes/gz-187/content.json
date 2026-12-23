@@ -1,0 +1,308 @@
+{
+ "template": "card_hold",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "الفرق 49.6 جنيه"
+   },
+   {
+    "headline": "مقاس 4، 58 حفاضة"
+   },
+   {
+    "headline": "الفرق 49.6 جنيه"
+   },
+   {
+    "headline": "629.6 وكان 800",
+    "image": "img/a.jpg"
+   },
+   {
+    "headline": "خصم 170.4 جنيه"
+   },
+   {
+    "headline": "فاضل 3 وحدات"
+   },
+   {
+    "headline": "580 من غير خصم",
+    "image": "img/b.jpg"
+   },
+   {
+    "headline": "10.86 مقابل 10.00"
+   },
+   {
+    "headline": "0.86 للحفاضة"
+   },
+   {
+    "headline": "الخصم مش كل حاجة"
+   },
+   {
+    "headline": "قارن اللي بتدفعه"
+   },
+   {
+    "headline": "الخط"
+   },
+   {
+    "headline": "مش نفس المنتج"
+   },
+   {
+    "headline": "المقارنة على السعر"
+   },
+   {
+    "headline": "لو متمسك بخط"
+   },
+   {
+    "headline": "الأرخص"
+   },
+   {
+    "headline": "التقييمات"
+   },
+   {
+    "headline": "مفيش تجارب"
+   },
+   {
+    "headline": "العدد والمقاس الأول"
+   },
+   {
+    "headline": "اقسم على العدد"
+   },
+   {
+    "headline": "شوف الخط"
+   },
+   {
+    "headline": "شوف المخزون"
+   },
+   {
+    "headline": "لحظة قراءة"
+   },
+   {
+    "headline": "لو الخصم راح"
+   },
+   {
+    "headline": "لسه أغلى"
+   },
+   {
+    "headline": "احسبها على استهلاكك"
+   },
+   {
+    "headline": "الوقت"
+   },
+   {
+    "headline": "السعر بيتحرك"
+   },
+   {
+    "headline": "الخلاصة"
+   },
+   {
+    "headline": "الخط قرارك"
+   },
+   {
+    "headline": "الروابط في الوصف"
+   },
+   {
+    "headline": "المشترك"
+   },
+   {
+    "headline": "نفس الحاجة"
+   },
+   {
+    "headline": "الخط"
+   },
+   {
+    "headline": "اللوشن"
+   },
+   {
+    "headline": "امتصاص زيادة"
+   },
+   {
+    "headline": "Baby Dry"
+   },
+   {
+    "headline": "لو جرّبت"
+   },
+   {
+    "headline": "جرّب عبوة"
+   },
+   {
+    "headline": "مش من الخصم"
+   },
+   {
+    "headline": "الخصم بيبان أكبر"
+   },
+   {
+    "headline": "فرق صغير للحفاضة"
+   },
+   {
+    "headline": "بيكبر مع الوقت"
+   },
+   {
+    "headline": "الحسبة الصح"
+   },
+   {
+    "headline": "الشحن"
+   },
+   {
+    "headline": "شحن مجاني"
+   },
+   {
+    "headline": "لو مكان تاني"
+   },
+   {
+    "headline": "لحظة قراءة"
+   }
+  ],
+  "badge": "مقارنة كاملة",
+  "spec_label": "مراجعة أسعار - مش تجربة عملية",
+  "spec_footnote": "الأسعار لحظة القراءة، وبتتغير"
+ }
+}

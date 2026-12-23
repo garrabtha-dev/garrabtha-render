@@ -53,6 +53,7 @@
   "per_a": 10.86,
   "per_b": 10.0,
   "per_gap": 0.86,
-  "per_pct": 8.6
+  "per_pct": 8.6,
+  "gap_nodisc": 220.0
  }
 }

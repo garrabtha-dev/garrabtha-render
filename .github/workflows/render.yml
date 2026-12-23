@@ -332,6 +332,15 @@ jobs:
           python3 tools/check_prices.py --episode "$slug"
           python3 tools/gen_script.py --episode "$slug" --check
 
+      - name: Listing gate (brand, review base, fresh stock)
+        # Marawan 2026-12-23: no episode on a no-name product or one with fewer
+        # than 50 verified ratings, and the stock word plus the price must come
+        # from a browser read minutes before this render - not hours before it.
+        run: |
+          set -euo pipefail
+          slug="${SLUG_OVERRIDE:-${{ steps.slug.outputs.name }}}"
+          python3 tools/check_listings.py --episode "$slug"
+
       - name: Fact-check gate
         # Nothing renders that does not carry its own source: every card needs a
         # url, a host and a price, listings.json needs the moment the prices were

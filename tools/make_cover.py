@@ -16,6 +16,7 @@ Usage: python3 tools/make_cover.py --episode ep11
 """
 import argparse
 import json
+import re
 import shutil
 from pathlib import Path
 
@@ -33,13 +34,28 @@ def main():
     pkg = ROOT / "episodes" / args.episode
 
     spec = json.loads((pkg / "cover.json").read_text(encoding="utf-8"))
+
+    # Marawan 2026-12-23, the cover rules: a real image on every cover, no price,
+    # no sources line, and the cover filled. A cover with no image is a blank
+    # screen with words on it, and it does not get a click.
+    img = str(spec.get("image") or "").strip()
+    if not img:
+        raise SystemExit("cover.json has no image: every cover carries a real picture "
+                         "(the product shot, or a Wikimedia Commons photo for a fact episode)")
+    if not (pkg / img).exists():
+        raise SystemExit("cover image %s is not in the package" % img)
+    for field in ("product", "line1", "line2"):
+        v = str(spec.get(field) or "")
+        if re.search(r"[0-9\u0660-\u0669]", v):
+            raise SystemExit("cover %s carries a number (%s): no price and no number on a cover"
+                             % (field, v))
     kw = dict(
         product=spec.get("product", ""),
         line1=spec["line1"],
         line2=spec["line2"],
         badge=spec.get("badge", "إزاي تختار"),
         label=spec.get("label", "مراجعة مواصفات - مش تجربة عملية"),
-        footnote=spec.get("footnote", "دي أرقام الشركة وصفحات المتاجر، مش قياسي"),
+        footnote=spec.get("footnote", ""),
     )
     if args.vertical or spec.get("shape") == "9x16":
         out = pkg / "cover_9x16.png"

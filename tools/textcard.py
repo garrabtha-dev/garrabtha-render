@@ -1077,8 +1077,10 @@ def compose_cover(image_path, out_path, size=(1280, 720), font_path=FONT_DEFAULT
     y += f_l1.size + gap2
     d.text((pad, y), shape(line2), font=f_l2, fill=GREEN, anchor="la", **DIR)
 
-    d.text((W - pad, H - int(H * 0.045)), shape(str(footnote)), font=f_foot,
-           fill=(140, 150, 168), anchor="ra", **DIR)
+    # Marawan 2026-12-23: no sources line on a cover. Sources live in the description.
+    if str(footnote or "").strip():
+        d.text((W - pad, H - int(H * 0.045)), shape(str(footnote)), font=f_foot,
+               fill=(140, 150, 168), anchor="ra", **DIR)
     d.text((W - pad, int(H * 0.030)), shape(str(badge)), font=f_mark, fill=GREEN,
            anchor="rt", **DIR)
 

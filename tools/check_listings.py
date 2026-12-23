@@ -26,6 +26,23 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MIN_RATINGS = 50
+MIN_SELLER = 75
+# A brand people already know carries its own trust, so it does not need a
+# review base (main, 2026-12-23: "براند معروف أو 50 تقييم — مش الاتنين"). The
+# list is here so the claim is auditable instead of a builder's opinion.
+KNOWN_BRANDS = {
+    "soundcore", "anker", "oraimo", "philips", "jbl", "jabra", "sony", "samsung",
+    "xiaomi", "redmi", "huawei", "honor", "baseus", "ugreen", "logitech", "razer",
+    "apple", "beats", "realme", "oppo", "lenovo", "hp", "dell", "asus", "acer",
+    "toshiba", "canon", "nikon", "sandisk", "kingston", "crucial", "western digital",
+    "wd", "seagate", "tp-link", "d-link", "microsoft", "google", "amazon", "kindle",
+    "tefal", "philips", "braun", "ariel", "persil", "dettol", "l'oreal", "nivea",
+    "dove", "head & shoulders", "head and shoulders", "pantene", "sunsilk", "colgate",
+    "sensodyne", "gillette", "nivea men", "vaseline", "pond's", "cetaphil", "cerave",
+    "loreal", "maybelline", "essence", "earldom", "celebrat", "awei", "hoco", "ldnio",
+    "joyroom", "wiwu", "mcdodo", "remax", "porodo", "energizer", "moto", "nokia",
+    "infinix", "tecno", "itel", "vivo", "oneplus", "nothing", "amazfit", "garmin",
+}
 # When the rule landed (Marawan, 2026-12-23, through main). An episode whose
 # pages were read before this was built and checked under the older rules, so
 # its brand/review numbers are reported, not used to cancel a scheduled slot:

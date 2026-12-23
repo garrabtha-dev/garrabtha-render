@@ -1,0 +1,18 @@
+{
+ "episode": "sk10",
+ "read_back": {
+  "videos": [
+   "RDaCLHJJaGg",
+   "skMJvDf40jU"
+  ],
+  "shapes": {
+   "RDaCLHJJaGg": "16x9",
+   "skMJvDf40jU": "short"
+  },
+  "run_id": "51285109955",
+  "privacy": "private",
+  "uploaded_at": "2026-12-23T08:25:30Z",
+  "voice_engine": "edge-tts",
+  "piper_clips": 0
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "read_at": "2026-12-23T17:51:00+02:00",
+ "method": "cloud browser, live product page, same URLs the episodes recorded",
+ "question": "did web_fetch-built episodes carry wrong prices, or did the listings move?",
+ "sample": [
+  {
+   "ep": "gz-192",
+   "recorded": 43.0,
+   "live": 43.0,
+   "status": "same",
+   "built_with": "web_fetch",
+   "read_on": "2026-12-21"
+  },
+  {
+   "ep": "gz-193",
+   "recorded": 225.0,
+   "live": null,
+   "status": "listing gone - the same URL now opens a different product (Scarf Home Everyday Set, 2,800.00)",
+   "built_with": "web_fetch",
+   "read_on": "2026-12-21"
+  },
+  {
+   "ep": "gz-181",
+   "recorded": 220.0,
+   "live": null,
+   "status": "listing gone - URL redirects to the womens-fashion-accessories category",
+   "built_with": "web_fetch",
+   "read_on": "2026-12-22"
+  },
+  {
+   "ep": "gz-175",
+   "recorded": 1349.0,
+   "live": null,
+   "status": "listing gone - URL redirects to the mens-analogue-watches category",
+   "built_with": "web_fetch",
+   "read_on": "2026-12-19"
+  },
+  {
+   "ep": "gz-173",
+   "recorded": 5549.0,
+   "live": 5549.0,
+   "status": "same",
+   "built_with": "web_fetch",
+   "read_on": "2026-12-18"
+  },
+  {
+   "ep": "gz-166",
+   "recorded": 2465.0,
+   "live": 2465.0,
+   "status": "same",
+   "built_with": "web_fetch",
+   "read_on": "2026-12-18"
+  },
+  {
+   "ep": "ez-093",
+   "recorded": 521.4,
+   "live": null,
+   "status": "listing gone within two hours of the read - it was already OUT OF STOCK at 14:52",
+   "built_with": "browser",
+   "read_on": "2026-12-23"
+  },
+  {
+   "ep": "gz-187",
+   "recorded": 630.6,
+   "live": 630.6,
+   "status": "same",
+   "built_with": "browser",
+   "read_on": "2026-12-23"
+  }
+ ],
+ "reading": {
+  "web_fetch_episodes_sampled": 6,
+  "prices_still_identical": 3,
+  "listings_no_longer_exist": 3,
+  "browser_episodes_sampled": 2,
+  "browser_listings_no_longer_exist": 1,
+  "conclusion": "where the listing still exists, the price web_fetch recorded is exactly the price live today (43, 5,549, 2,465). The defect is not the reading method: it is that cheap marketplace listings churn - three of six sampled listings are gone, and one of the two browser reads from today died within two hours. A dead listing costs the click and the commission whether the price was read by a browser or a fetch."
+ }
+}

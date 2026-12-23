@@ -1,9 +1,24 @@
 {
-  "episode": "ez-093",
-  "slot": "2026-12-23T14:00:00Z",
-  "ids": {
-    "16x9": "odNUmLg-XAA",
-    "short": "Nvd679mXPI4"
+ "episode": "ez-093",
+ "slot": "2026-12-23T14:00:00Z",
+ "ids": {
+  "16x9": "odNUmLg-XAA",
+  "short": "Nvd679mXPI4"
+ },
+ "published_at": null,
+ "read_back": {
+  "videos": [
+   "kp602rcGI5o",
+   "PJnQJiiE8tk"
+  ],
+  "shapes": {
+   "kp602rcGI5o": "16x9",
+   "PJnQJiiE8tk": "short"
   },
-  "published_at": null
+  "run_id": "51337643774",
+  "privacy": "private",
+  "uploaded_at": "2026-12-23T13:01:59Z",
+  "voice_engine": "edge-tts",
+  "piper_clips": 0
+ }
 }

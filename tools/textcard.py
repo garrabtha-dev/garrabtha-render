@@ -637,7 +637,7 @@ def compose_listing(img_path, out_path, size=(1920, 1080), font_path=FONT_DEFAUL
     d.rectangle([0, 0, W, int(H * 0.012)], fill=(31, 157, 85))
 
     pad_edge = int(W * 0.05)
-    tile = int(H * 0.72) if landscape else int(W * 0.78)
+    tile = int(H * 0.70) if landscape else int(W * 0.78)
     tx0 = pad_edge if landscape else (W - tile) // 2
     ty0 = (H - tile) // 2 if landscape else int(H * 0.06)
     d.rounded_rectangle([tx0, ty0, tx0 + tile, ty0 + tile], radius=int(tile * 0.04),
@@ -1027,7 +1027,7 @@ def compose_cover(image_path, out_path, size=(1280, 720), font_path=FONT_DEFAULT
     # glyph may touch the edge. The text block is right-aligned against the
     # product tile, so it grows leftward into the space it actually has.
     pad = max(60, int(W * 0.045))
-    tile = int(H * 0.66)
+    tile = int(H * 0.70)
     tx0 = W - pad - tile - 2
     ty0 = int(H * 0.15)
     col_w = tx0 - pad - int(W * 0.03)
@@ -1062,7 +1062,7 @@ def compose_cover(image_path, out_path, size=(1280, 720), font_path=FONT_DEFAULT
                         radius=int(tile * 0.05), fill=(255, 255, 255))
     try:
         art = Image.open(image_path).convert("RGB")
-        inner = int(tile * 0.94)
+        inner = int(tile * 0.97)
         sc = min(inner / art.width, inner / art.height)
         art = art.resize((max(1, int(art.width * sc)), max(1, int(art.height * sc))), Image.LANCZOS)
         img.paste(art, (tx0 + (tile - art.width) // 2, ty0 + (tile - art.height) // 2))
@@ -1145,7 +1145,7 @@ def compose_cover_vertical(image_path, out_path, size=(1080, 1920), font_path=FO
                         fill=(255, 255, 255))
     try:
         art = Image.open(image_path).convert("RGB")
-        inner = int(tile * 0.94)
+        inner = int(tile * 0.97)
         sc = min(inner / art.width, inner / art.height)
         art = art.resize((max(1, int(art.width * sc)), max(1, int(art.height * sc))), Image.LANCZOS)
         img.paste(art, (tx0 + (tile - art.width) // 2, ty0 + (tile - art.height) // 2))

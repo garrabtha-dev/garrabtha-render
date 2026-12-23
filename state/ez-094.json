@@ -1,0 +1,18 @@
+{
+ "episode": "ez-094",
+ "read_back": {
+  "videos": [
+   "hxT1N9FI5VI",
+   "9tN8hItw7JY"
+  ],
+  "shapes": {
+   "hxT1N9FI5VI": "16x9",
+   "9tN8hItw7JY": "short"
+  },
+  "run_id": "51287183131",
+  "privacy": "private",
+  "uploaded_at": "2026-12-23T08:39:34Z",
+  "voice_engine": "edge-tts",
+  "piper_clips": 0
+ }
+}

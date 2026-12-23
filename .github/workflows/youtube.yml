@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "state or delete"
+        description: "state, delete, or meta (rewrite title/description from the package)"
         required: true
         default: "state"
       video_id:
@@ -22,6 +22,14 @@ on:
         description: "For delete: skip the pre-read (a token that can write but not read). Only for a known test upload."
         type: boolean
         default: false
+      episode:
+        description: "For meta: the package whose youtube.json carries the right words"
+        required: false
+        default: ""
+      variant:
+        description: "For meta: 16x9, 9x16 or short"
+        required: false
+        default: ""
 
 jobs:
   video:
@@ -40,6 +48,8 @@ jobs:
           VIDEO_ID: ${{ github.event.inputs.video_id }}
           CONFIRM: ${{ github.event.inputs.confirm }}
           FORCE: ${{ github.event.inputs.force }}
+          EPISODE: ${{ github.event.inputs.episode }}
+          VARIANT: ${{ github.event.inputs.variant }}
         run: |
           set -euo pipefail
           case "$ACTION" in
@@ -47,5 +57,7 @@ jobs:
             delete) extra=""
                     [ "$FORCE" = "true" ] && extra="--force"
                     python3 tools/youtube_video.py --delete "$VIDEO_ID" --confirm "$CONFIRM" $extra ;;
+            meta)   [ -n "$EPISODE" ] && [ -n "$VARIANT" ] || { echo "::error::meta needs episode and variant"; exit 1; }
+                    python3 tools/update_meta.py --episode "$EPISODE" --video "$VIDEO_ID" --variant "$VARIANT" ;;
             *) echo "::error::unknown action $ACTION"; exit 1 ;;
           esac

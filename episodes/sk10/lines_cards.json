@@ -1,0 +1,358 @@
+{
+ "note": "كارت لكل سطر. الآية في كارت noto وبنصها الحرفي، والباقي Cairo.",
+ "badge": "سكينة",
+ "label": "آية ووقفة",
+ "footnote": "النص القرآني من مصحف Tanzil العثماني، والمصدر في الوصف",
+ "cards": {
+  "00": {
+   "headline": "الغرض إيه؟",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "01": {
+   "headline": "",
+   "bullets": [],
+   "image": null,
+   "font": "noto",
+   "verse": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌ",
+   "footnote": "سورة الحجرات: ١٣"
+  },
+  "02": {
+   "headline": "سورة الحجرات",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "03": {
+   "headline": "نداء عام",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "04": {
+   "headline": "من ذكر وأنثى",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "05": {
+   "headline": "الأصل واحد",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "06": {
+   "headline": "شعوب وقبائل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "07": {
+   "headline": "لتعارفوا",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "08": {
+   "headline": "مفتاح الآية",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "09": {
+   "headline": "مش الترتيب",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "10": {
+   "headline": "المعيار",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "11": {
+   "headline": "أتقاكم",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "12": {
+   "headline": "مش بتتشاف",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "13": {
+   "headline": "عليم خبير",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "14": {
+   "headline": "مش انت",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "15": {
+   "headline": "سدّت الباب",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "16": {
+   "headline": "تعرف مش تحكم",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "17": {
+   "headline": "بيخص إيه؟",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "18": {
+   "headline": "أول حكم",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "19": {
+   "headline": "اللقب",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "20": {
+   "headline": "ابن مين",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "21": {
+   "headline": "نفت المقياس",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "22": {
+   "headline": "تلاحظ وترتب",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "23": {
+   "headline": "الأول والتاني",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "24": {
+   "headline": "شغل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "25": {
+   "headline": "هيفضل مكانه",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "26": {
+   "headline": "تعرفهم",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "27": {
+   "headline": "حاجة نقدر عليها",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "28": {
+   "headline": "جمع",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "29": {
+   "headline": "الوضع الطبيعي",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "30": {
+   "headline": "القبيلة مش المعيار",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "31": {
+   "headline": "الفرق",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "32": {
+   "headline": "ما طلبتوش",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "33": {
+   "headline": "نعمل إيه؟",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "34": {
+   "headline": "اسأل الأول",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "35": {
+   "headline": "عدّ الحكام",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "36": {
+   "headline": "الألقاب",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "37": {
+   "headline": "المعيار فيك",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "38": {
+   "headline": "مش سهل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "39": {
+   "headline": "ثلاثة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "40": {
+   "headline": "الغرض",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "41": {
+   "headline": "تصحيح",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "42": {
+   "headline": "لسه محتاج",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "43": {
+   "headline": "الشكل اتغير",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "44": {
+   "headline": "مش انت",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "45": {
+   "headline": "نفس الكلام",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "46": {
+   "headline": "سابت الحكم",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "47": {
+   "headline": "اللي بيفضل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "48": {
+   "headline": "قبلها وبعدها",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "49": {
+   "headline": "الترتيب مقصود",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "50": {
+   "headline": "بعد نهيين",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "51": {
+   "headline": "التنابز",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "52": {
+   "headline": "سمّى الحاجة",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "53": {
+   "headline": "متبادل",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "54": {
+   "headline": "نص الحكاية",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "55": {
+   "headline": "توافق مش مطلوب",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "56": {
+   "headline": "التعارف والاتفاق",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  },
+  "57": {
+   "headline": "النص في الوصف",
+   "bullets": [],
+   "image": null,
+   "font": "cairo"
+  }
+ }
+}

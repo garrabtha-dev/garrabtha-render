@@ -58,6 +58,7 @@
   "bt_b": 5.4,
   "case_b": 200,
   "bud_b": 25,
-  "sens_b": 109
+  "sens_b": 109,
+  "rating_scale": 5
  }
 }

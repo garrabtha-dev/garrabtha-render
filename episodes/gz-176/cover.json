@@ -6,5 +6,10 @@
  "image": "img/a.jpg",
  "badge": "مقارنة أسعار",
  "label": "",
- "footnote": ""
+ "footnote": "",
+ "claim": {
+  "kind": "per_liter_cheaper",
+  "card": "b",
+  "than": "a"
+ }
 }

@@ -40,6 +40,7 @@ GATES = [
     ("payoff",              ["tools/check_payoff.py", "--episode", "{ep}"]),
     ("short title",         ["tools/check_short_title.py", "--episode", "{ep}"]),
     ("card basis",          ["tools/check_card_basis.py", "--episode", "{ep}"]),
+    ("cover claim",         ["tools/check_cover_claim.py", "--episode", "{ep}"]),
     ("already released",    ["tools/check_released.py", "--episode", "{ep}"]),
 ]
 ADVISORY = [("card words", ["tools/check_card_words.py", "--episode", "{ep}"])]

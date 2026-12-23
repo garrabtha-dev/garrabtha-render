@@ -291,6 +291,15 @@ jobs:
             echo "no cover.json for $slug, the upload will go without a thumbnail"
           fi
 
+      - name: The cover's claim still holds on the prices read now
+        # Marawan 2026-12-23 (through main): a cover that says «الكبيرة أرخص» is a
+        # comparison, and a comparison that flipped is a lie on the thumbnail.
+        # Refuse the render rather than publish a cover the prices contradict.
+        run: |
+          set -euo pipefail
+          slug="${{ steps.slug.outputs.name }}"
+          python3 tools/check_cover_claim.py --episode "$slug"
+
       - name: Make the per-platform posting kit
         run: |
           set -euo pipefail

@@ -17,7 +17,7 @@ the synthesiser is checked.
 
 Usage: python3 tools/check_prices.py --episode ep11
 """
-import argparse
+import argparse, re
 import json
 import sys
 from pathlib import Path
@@ -78,6 +78,19 @@ def check_titles(pkg, listings):
         t = json.loads(sh.read_text(encoding="utf-8")).get("title")
         if t:
             titles.append(("short (short.json)", t))
+    # Owner rule (2026-12-22, restated 2026-12-23 after gz-187 shipped a Short
+    # titled with a price): no price in any title, at all. A price in a title goes
+    # stale the moment the page changes, and it is the first thing a viewer reads.
+    # This is a refusal, not a consistency check: a title that names an amount in
+    # pounds is wrong even when the amount is the price on the card.
+    CURRENCY = re.compile(r"\d[\d,\.]*\s*(جنيه|جنيهًا|ج\.م|EGP|LE|ريال|درهم|دولار)", re.IGNORECASE)
+    priced = [(where, title) for where, title in titles if CURRENCY.search(title or "")]
+    if priced:
+        for where, title in priced:
+            print("FAIL %s: the title carries a price: %r" % (where, title))
+        print("")
+        print("a price belongs on the card and in the description, never in the title")
+        return 1
     bad = []
     for where, title in titles:
         for n in sorted(price_like_numbers(title)):

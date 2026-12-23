@@ -3925,7 +3925,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "scheduled",
    "vote": {
     "chatgpt": "not asked this round",
     "gemini": "not asked this round",
@@ -3933,7 +3933,7 @@
     "grok": "missing"
    },
    "check_urls": "https://www.jumia.com.eg/head-shoulders-head-shoulders-menthol-fresh-anti-dandruff-shampoo-400ml-135293073.html | https://www.jumia.com.eg/head-shoulders-menthol-fresh-anti-dandruff-shampoo-600ml-135429491.html",
-   "build_notes": "رقم حسبناه إحنا من صفحتين: Head & Shoulders Head & Shoulders- Menthol Fresh Anti-Dandruff Shampoo بـ247.5 جنيه، وHead & Shoulders Menthol Fresh Anti-Dandruff Shampoo 600ml بـ299 جنيه. سعر الوحدة: 0.62 مقابل 0.50 جنيه للملي، فرق 24.2%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار.",
+   "build_notes": "رقم حسبناه إحنا من صفحتين: Head & Shoulders Head & Shoulders- Menthol Fresh Anti-Dandruff Shampoo بـ247.5 جنيه، وHead & Shoulders Menthol Fresh Anti-Dandruff Shampoo 600ml بـ299 جنيه. سعر الوحدة: 0.62 مقابل 0.50 جنيه للملي، فرق 24.2%. قراءة الصفحات 20 ديسمبر 2026 00:44 القاهرة. الزاوية: سعر الوحدة، مش قايمة أسعار. | بُني 23 ديسمبر 2026، واترفع مجدول.",
    "angle": "unit_price"
   },
   {

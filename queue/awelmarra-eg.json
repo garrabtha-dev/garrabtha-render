@@ -4761,7 +4761,7 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "approved",
+   "status": "scheduled",
    "source_hint": "مقروء لايف 2026-12-19: https://en.wikipedia.org/wiki/Siwa_Oasis",
    "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build | SOURCED 2026-12-19: quote='It is the site of about 200 natural springs.'",
    "vote": {
@@ -4769,7 +4769,8 @@
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "build_notes": " | بُني 23 ديسمبر 2026، واترفع مجدول."
   },
   {
    "id": "aw-080",

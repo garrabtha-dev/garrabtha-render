@@ -4,6 +4,9 @@ name: comment-audit
 # not and why (main, 2026-12-24). Writes state/comment_audit.json, which the
 # nightly report reads, and fails loudly when a video is left without a comment.
 on:
+  schedule:
+    # 17:00Z is 19:00 Cairo: after the day's slots, before the nightly report is drafted.
+    - cron: "0 17 * * *"
   workflow_dispatch:
     inputs:
       channel:

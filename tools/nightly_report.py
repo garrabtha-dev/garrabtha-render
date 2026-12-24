@@ -172,6 +172,28 @@ def main():
     # main asked to be told, not to have to hear it.
     # Only the episodes published today: an older Piper episode still sitting in
     # state/ is history, not tonight's news (gz-193 went out 2026-12-21 and kept
+    # Every public video carries the affiliate comment, or this says which one does
+    # not and why (main, 2026-12-24: the comment was an optional step and it failed
+    # silently, which loses the commission without anybody noticing).
+    audit_path = ROOT / "state" / "comment_audit.json"
+    if audit_path.exists():
+        try:
+            audit = json.loads(audit_path.read_text(encoding="utf-8"))
+        except Exception:
+            audit = {}
+        if audit:
+            print("\nكومنت الأفلييت (فحص %s):" % (audit.get(next(iter(audit)), {}).get("read_at", "?")[:16]))
+            for ch, a in audit.items():
+                miss = a.get("missing") or []
+                unread = a.get("unreadable") or []
+                line = "   %-14s متأكد %d من %d، من غير كومنت %d" % (
+                    ch, a.get("with_comment", 0), a.get("checked", 0), len(miss))
+                if unread:
+                    line += "، مش مقروء %d (صلاحية ناقصة)" % len(unread)
+                print(line)
+                for m in miss:
+                    print("      بدون كومنت: %s https://youtu.be/%s %s" % (m["id"], m["id"], m["title"][:40]))
+
     # showing up in this line). The match is on today's video ids from numbers.json.
     today_ids = set()
     try:

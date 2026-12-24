@@ -1,18 +1,41 @@
-# The 58 horizontal Shorts: re-upload plan (2026-12-24)
+# The horizontal Shorts: what is real, and what can actually be redone (2026-12-24)
 
-Measured, not assumed: `/shorts/<id>` redirects to `/watch` for all 58, so YouTube
-never served them as Shorts. Videos it does serve average 154 views; these 58 total
-247 views with a maximum of 16, so re-uploading loses nothing.
+Measured, not assumed. `/shorts/<id>` was asked for all 257 public videos in the
+30-day window, every id re-asked on any answer that was not 200 or 303: no 429 and
+no 5xx, nothing needed a retry. 167 answer 200 (YouTube serves them as Shorts), 90
+answer 303 (it does not).
 
-Rule (main, 2026-12-24, revised the same day): 2 re-uploads a day per channel for the
-first two days (25 and 26 December), then 3 if neither day hit the channel's upload
-cap - gz hit it on 23 December and its real ceiling is unknown, and new publishing is
-never traded for a re-upload. A channel that refuses (uploadLimitExceeded) waits for
-tomorrow. The old copy goes private in the same run, never deleted, and never while
-both copies are public: the new one is uploaded private, the old one is flipped
-private and read back, and only then does the new one go public. A package that cannot
-be rendered is recorded, not guessed at. The nightly report stays at 22:00; work done
-after it appears in the next night's report.
+The 90 split in two:
+
+| | count | what it is |
+|---|---|---|
+| Shorts, 60s or less | 58 | uploaded as Shorts, never served as one |
+| Long videos, over 60s | 32 | 16:9 on purpose; not in this plan at all |
+
+Of the 58, 14 have no episode package on disk and cannot be redone at all:
+JXCDk845jlE, HF82OkHjfos, a_XljSDfNe0, gzZ8yQijruU, j9tXyG-WTkY, AgPKY4TcpkU,
+MZXtR2ro6N0, 62mPABaKtOs, pZgKl9s80XY, FICQ7ecE7uc, KdArimxo8lA, KPP0N4fB4fY,
+QyqRNMfQQdE, AaBwZr5moDQ (all published 14 or 19 December). They are recorded, not
+guessed at.
+
+The other 44 have a package, but a re-render does not pass today's gates. The dry
+run of ez-119 (upload=false, allow_rebuild=true) stopped at:
+
+    FAIL ez-119: the opening card is a topic title, not a hook: 'سعرين تليفزيونين نفس المقاس'
+
+Sweeping the opening-card gate over all 44 packages: 9 pass, 35 fail for that same
+reason (ez 17, aw 11, gz 7). The 9 are aw-084, ez-055, ez-121, ez-122, ez-125,
+ez-127, ez-130, gz-162, gz-171. No old master is kept anywhere to re-wrap instead
+(the release repo holds one test asset), so the only routes are a re-render or
+rewriting the opening card of an old video - and rewriting content needs main's word.
+
+Order of work, once it starts (main, 2026-12-24): the highest views first; the new
+one is uploaded private, the old one is flipped private and read back, and only then
+does the new one go public, so two public copies never exist. Before any batch flip,
+the first new id must answer 200 on /shorts/<id>; if it does not, nothing else is
+flipped. 2 a day per channel for the first two days, then 3 if no channel hit its
+upload cap. The nightly report stays at 22:00; work done after it appears in the next
+night's report.
 
 | # | channel | package | video | published | secs | views | title |
 |---|---|---|---|---|---|---|---|

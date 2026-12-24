@@ -167,3 +167,28 @@ A comment typed after that switch posts **as the old channel** - it happened tod
 tAm0JFV3tEM, was noticed because the page read back "@ezaytekhtar", and was deleted
 through the comment's own action menu (قائمة الإجراءات → حذف → حذف). Verify the
 author name on the page after every post; never trust that the switch took.
+
+## 2026-12-24: the description is the commission path that works everywhere
+
+Audited every public video in the last 30 days on all four channels through
+`videos.list part=snippet` (no comment scope involved):
+
+| channel | public videos checked | description carries tag=1234560c6b-21 |
+| --- | --- | --- |
+| ezaytekhtar | 38 | 38 |
+| awelmarra-eg | 45 | 45 |
+| ganyahziyada | 40 | 40 |
+| sakina-egypt | 13 | 13 |
+
+Nothing was missing, so nothing was rewritten. `tools/description_audit.py` runs on
+the same daily pass as the comment audit (`comment-audit.yml`, 17:00Z) and appends
+the block where a tag is missing.
+
+**ganyahziyada's comments do not appear at all.** The API accepts the insert and
+returns a comment id, the page shows no comment, and the channel's own grant cannot
+read comments back (403 insufficientPermissions). Three videos were checked by eye
+on 2026-12-24: no comment on any of them. So on that channel the description is the
+only commission path that works. Fixing it needs either the channel owner's consent
+with `youtube.force-ssl` or a real (non-scripted) identity switch in the UI; neither
+is worth the owner's attention right now, and the description carries the link on
+all 40 videos.

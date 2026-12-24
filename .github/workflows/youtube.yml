@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "state, delete, meta (rewrite title/description) or thumb (attach the cover, no upload)"
+        description: "state, delete, meta (rewrite title/description), thumb (attach the cover) or comments (read the first comments)"
         required: true
         default: "state"
       video_id:
@@ -73,5 +73,7 @@ jobs:
                     shape="${SHAPE:-16x9}"
                     case "$shape" in short|9x16) shape=9x16 ;; *) shape=16x9 ;; esac
                     python3 tools/set_thumb.py --episode "$EPISODE" --video "$VIDEO_ID" --shape "$shape" ;;
+            comments) [ -n "$EPISODE" ] || { echo "::error::comments needs the episode (for the channel's grant)"; exit 1; }
+                    python3 tools/list_comments.py --episode "$EPISODE" --video "$VIDEO_ID" --limit 3 ;;
             *) echo "::error::unknown action $ACTION"; exit 1 ;;
           esac

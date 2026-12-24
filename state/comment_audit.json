@@ -1,27 +1,272 @@
 {
  "ezaytekhtar": {
   "channel": "ezaytekhtar",
-  "read_at": "2026-12-24T09:56:45+00:00",
-  "checked": 13,
-  "with_comment": 13,
-  "missing": [],
+  "read_at": "2026-12-24T11:50:56+00:00",
+  "videos_in_window": 121,
+  "checked": 121,
+  "with_own_comment": 87,
+  "missing": [
+   {
+    "id": "3NrhoyNP4Gk",
+    "title": "R50i ولا R50i NC: تدفع 444 زيادة ليه؟",
+    "published": "2026-12-12T14:00:19Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "HYIhQ6bEL-s",
+    "title": "أنكر R50i ولا R50i NC: نفس الاسم، موديلين وسعرين",
+    "published": "2026-12-12T14:00:01Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "cisIWIEUfIc",
+    "title": "ميكروويف 25 لتر: أريون بـ5,499 ولا فريش بـ5,270؟",
+    "published": "2026-12-11T14:00:36Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "oU-8GolFsYY",
+    "title": "ميكروويف 25 لتر: الفرق 229 جنيه",
+    "published": "2026-12-11T14:00:35Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "cN0pB9YfREg",
+    "title": "مضرّبة 300 واط: كينوود ولا مينتا؟",
+    "published": "2026-12-10T14:00:34Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "YLClbCz84R0",
+    "title": "مضرّبة كينوود HMP20 ولا مينتا HM13429A: 1,639 ولا 1,499؟",
+    "published": "2026-12-10T14:00:07Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "hYz0wl8Orvo",
+    "title": "فرق 1,469 جنيه على نفس الغلاية، في نفس اليوم",
+    "published": "2026-12-07T15:41:50Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "qfHBINUC_-8",
+    "title": "نفس الغلاية بـ1,530 وبـ2,999 في نفس اليوم",
+    "published": "2026-12-07T15:41:40Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "w7pcmkIQ26Y",
+    "title": "غلاية فيليبس HD9314/91: نفس الموديل من 1,530 لـ2,999 جنيه",
+    "published": "2026-12-07T15:41:18Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "8wUwSzAc52k",
+    "title": "adidas Galaxy 7 #Shorts",
+    "published": "2026-12-07T03:10:30Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "SWdNxr5W3Xs",
+    "title": "adidas Galaxy 7 | مراجعة مواصفات - مش تجربة عملية",
+    "published": "2026-12-07T03:10:29Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "yfygkXLZRBE",
+    "title": "Soundcore R50i NC ضد Soundcore R60i NC #Shorts",
+    "published": "2026-12-07T03:10:28Z",
+    "threads_seen": 1
+   },
+   {
+    "id": "zKgf51WRNXE",
+    "title": "Soundcore R50i NC ضد Soundcore R60i NC | مراجعة مواصفات - مش تجربة عملية",
+    "published": "2026-12-07T03:10:27Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "rvyLUEK1Uhs",
+    "title": "oraimo Watch 5 Lite ضد Watch 6 Lite #Shorts",
+    "published": "2026-12-07T03:10:25Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "p4ztX9UslqA",
+    "title": "oraimo Watch 5 Lite ضد Watch 6 Lite | مراجعة مواصفات - مش تجربة عملية",
+    "published": "2026-12-07T03:10:24Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "JFclDeQ7hd4",
+    "title": "Redmi Buds 8 Active ضد Redmi Buds 6 Play #Shorts",
+    "published": "2026-12-07T03:10:22Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "ksvwZQbnUf0",
+    "title": "Redmi Buds 8 Active ضد Redmi Buds 6 Play | مراجعة مواصفات - مش تجربة عملية",
+    "published": "2026-12-07T03:10:20Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "1gJ4UsvJYZo",
+    "title": "Anker Zolo 70W ضد Anker Zolo 1C #Shorts",
+    "published": "2026-12-07T03:10:19Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "bMkvkLErKQs",
+    "title": "Anker Zolo 70W ضد Anker Zolo 1C | مراجعة مواصفات - مش تجربة عملية",
+    "published": "2026-12-07T03:10:18Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "nibaMMiCxdQ",
+    "title": "JBL GO 4 ضد Soundcore Select 4 Go #Shorts",
+    "published": "2026-12-07T03:10:18Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "o_G6B1aZ0so",
+    "title": "JBL GO 4 ضد Soundcore Select 4 Go | مراجعة مواصفات - مش تجربة عملية",
+    "published": "2026-12-07T03:10:15Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "lNeSJyW4j9w",
+    "title": "Xiaomi Smart Scale S200 ضد Body Composition Scale S400 #Shorts",
+    "published": "2026-12-07T03:10:14Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "ANH1Dl0ZagM",
+    "title": "Xiaomi Smart Scale S200 ضد Body Composition Scale S400 | مراجعة مواصفات - مش تجربة عملية",
+    "published": "2026-12-07T03:10:13Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "UhLiJTgobsk",
+    "title": "Anker Zolo 20K 45W ضد UGREEN Nexode 20K 100W #Shorts",
+    "published": "2026-12-07T03:10:11Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "ghma10qHmCU",
+    "title": "Anker Zolo 20K 45W ضد UGREEN Nexode 20K 100W | مراجعة مواصفات - مش تجربة عملية",
+    "published": "2026-12-07T03:10:10Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "X6QFKHpKzP0",
+    "title": "قلاية بلاك أند ديكر: من 5,403 لـ8,599 جنيه، والضمان كلامين",
+    "published": "2026-12-06T20:14:07Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "L9tfk_m8wS4",
+    "title": "فرق 3,196 جنيه على نفس القلاية، في نفس اليوم",
+    "published": "2026-12-06T20:14:00Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "pcSwW_uI10s",
+    "title": "قلاية بلاك أند ديكر 8 لتر: نفس الموديل من 5,403 لـ8,599 جنيه",
+    "published": "2026-12-06T20:13:58Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "GpooXzOETh4",
+    "title": "أرخص عرض مش كاتب رقم الموديل",
+    "published": "2026-12-06T20:12:09Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "AJTiXDM3xAs",
+    "title": "فرق 478 جنيه على نفس السماعة، في نفس اليوم",
+    "published": "2026-12-06T20:12:07Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "DeeRECu4B_w",
+    "title": "أنكر ساوندكور R50i: نفس الموديل من 777 لـ1,255 جنيه",
+    "published": "2026-12-06T20:12:05Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "IdL4eW9Llwg",
+    "title": "قلاية بلاك أند ديكر: من 5,403 لـ8,599 جنيه، والضمان كلامين",
+    "published": "2026-12-06T14:49:20Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "dCO29ZBVNVs",
+    "title": "قلاية بلاك أند ديكر 8 لتر: نفس الموديل من 5,403 لـ8,599 جنيه",
+    "published": "2026-12-06T14:43:40Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "WcEoTJwAAtk",
+    "title": "فرق 1,075 جنيه على نفس الباور بانك، في نفس اليوم",
+    "published": "2026-12-06T05:44:51Z",
+    "threads_seen": 0
+   }
+  ],
   "unreadable": [],
-  "fixed": true
+  "note": "read-only: a missing or unreadable result is never posted against"
  },
  "awelmarra-eg": {
   "channel": "awelmarra-eg",
-  "read_at": "2026-12-24T09:56:50+00:00",
-  "checked": 23,
-  "with_comment": 23,
-  "missing": [],
+  "read_at": "2026-12-24T11:51:06+00:00",
+  "videos_in_window": 71,
+  "checked": 71,
+  "with_own_comment": 65,
+  "missing": [
+   {
+    "id": "GvuB7vaK0WI",
+    "title": "فيه مدن مصرية أسماؤها اتغيرت عبر الزمن",
+    "published": "2026-12-12T16:00:19Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "uMGohAveepc",
+    "title": "أسوان كان اسمها سييني",
+    "published": "2026-12-12T16:00:04Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "0lOF9ewiO3M",
+    "title": "ليه بيقولوا إن الإسكندرية بتبني على مدينة تانية؟",
+    "published": "2026-12-11T16:00:36Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "w3rQQKM8yL0",
+    "title": "راكوتيس: المدينة اللي الإسكندرية اتبنت فوقها",
+    "published": "2026-12-11T16:00:33Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "Uzt3TCjXHX4",
+    "title": "ليه النيل بيفيض في سبتمبر؟ الحكاية بتبدأ في إثيوبيا",
+    "published": "2026-12-10T16:00:12Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "UWSgc0ncSV0",
+    "title": "ليه النيل بيفيض في سبتمبر مش في يوليو؟",
+    "published": "2026-12-10T16:00:00Z",
+    "threads_seen": 0
+   }
+  ],
   "unreadable": [],
-  "fixed": true
+  "note": "read-only: a missing or unreadable result is never posted against"
  },
  "ganyahziyada": {
   "channel": "ganyahziyada",
-  "read_at": "2026-12-24T09:56:53+00:00",
+  "read_at": "2026-12-24T11:51:11+00:00",
+  "videos_in_window": 64,
   "checked": 0,
-  "with_comment": 0,
+  "with_own_comment": 0,
   "missing": [],
   "unreadable": [
    {
@@ -108,17 +353,253 @@
     "id": "Wm4faFGw3L0",
     "title": "نفس المحضرة بـ1,999 ولا 2,639",
     "why": "insufficientPermissions"
+   },
+   {
+    "id": "S8pV7iTYG04",
+    "title": "نفس محضرة الطعام: أريون بـ1,999 ولا 2,639؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "5uEhkzjMV5w",
+    "title": "نفس جهاز البخار: 5,549 ولا 6,999؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "4czPMjzBV7k",
+    "title": "نفس الجهاز بـ5,549 ولا 6,999",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "5qxyqMSWY2Q",
+    "title": "فرن كهربائي: فريش 36 لتر بـ2,915 ولا أريون 50 لتر بـ5,499؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "ILQxxtBrqVc",
+    "title": "2,584 جنيه فرق بين فرنين",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "ROPztpngVGM",
+    "title": "200 جنيه بس بين خلاطين",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "l4rVGt7W1TI",
+    "title": "خلاط: كينوود 1000 واط بـ3,099 ولا بلاك أند ديكر 600 واط بـ2,899؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "Y0kpNAZ3jv4",
+    "title": "الفرق 525 جنيه وحنفية زيادة",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "Zkw943noyco",
+    "title": "نفس الواط: فرق 1,000 جنيه",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "r0WZnQDrtzU",
+    "title": "نفس المفرمة: 1,200 جنيه فرق بين إعلانين",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "FgBjXXWcQDY",
+    "title": "نفس اللتر: الفرق 1,800 جنيه",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "7IcYvrxRrvY",
+    "title": "نفس الـ30 لتر: الفرق 5,091 جنيه",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "mAOs8i5FmRA",
+    "title": "ميكروويف 30 لتر: أريون بـ5,899 ولا إل جي بـ10,990؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "EjEbpMDYbOc",
+    "title": "بلندرين من كينوود: 2,099 ولا 3,479؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "QyqRNMfQQdE",
+    "title": "كينوود 2,099 ولا 3,479؟ الفرق مش في الضمان",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "MZXtR2ro6N0",
+    "title": "مروحة 18 بوصة: 899 ولا 1,069؟ الفرق في الضمان",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "H3ixcr8gsKo",
+    "title": "نفس المقاس: 899 ولا 1,069؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "x5pSfDj6MSs",
+    "title": "هاند بلندر: الفرق 2,000 جنيه",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "FICQ7ecE7uc",
+    "title": "هاند بلندر: براون 3,799 ولا فيليبس 5,799؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "Ka1i1J1IVEo",
+    "title": "قلاية 9 لتر بـ5,649 ولا 9.5 لتر بـ13,999؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "ig6js486OJI",
+    "title": "نص لتر بـ8,350 جنيه فرق؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "O7lFx2ZWD3Y",
+    "title": "بلندرين: الفرق بينهم 499 جنيه",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "-76lEt91YxU",
+    "title": "بلندر محمول ولا كبير: الفرق 2,800 جنيه",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "Ka1i1J1IVEo",
+    "title": "قلاية 9 لتر بـ5,649 ولا 9.5 لتر بـ13,999؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "ig6js486OJI",
+    "title": "نص لتر بـ8,350 جنيه فرق؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "k2fp92q6P2c",
+    "title": "نفس القلاية على جوميا: 196 جنيه فرق",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "xXNPA6JP0-M",
+    "title": "غلايتين ماية: الفرق 991 جنيه",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "16WoHBVa-xo",
+    "title": "قلايتين هوائية: الفرق 3,860 جنيه",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "EVvD_Tigmbs",
+    "title": "سخان 50 لتر: 710 جنيه بين الشركتين",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "3VrTx0sLE_E",
+    "title": "المروحة نفسها: الريموت بـ200 جنيه",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "XWwKA_Bn_jo",
+    "title": "نفس المكواة: 1,371 ولا 1,499؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "y6amFaOyEh4",
+    "title": "غسالتين 7 كيلو: الفرق 5,745 جنيه في السعر",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "TZbmfCs_-b4",
+    "title": "مكنسة برميل: بوش ولا باناسونيك؟ الفرق مش في الواط",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "hMtLAtyYN_c",
+    "title": "R50i: فرق 131 جنيه بين متجرين",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "08u-HhdJmHA",
+    "title": "نفس سماعة أنكر R50i: 1,255 على جوميا و1,124 على نون",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "lV1kt_Lgme4",
+    "title": "نفس باور بانك أنكر 20,000 مللي أمبير 30 واط: 2,379 في 2B و2,389 على جوميا",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "fscLBaTDQFQ",
+    "title": "نفس الباور بانك: 2,379 ولا 2,389؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "vgj-7TF-ftw",
+    "title": "نفس غلاية فيليبس HD9318/20: 2,459 على جوميا و1,899 على نون",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "x5GE8vJtCWU",
+    "title": "نفس الغلاية: 2,459 ولا 1,899؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "TDe4y_AEaYY",
+    "title": "نفس مكواة تيفال: 1,699 ولا 1,759؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "y63YOdDxg-w",
+    "title": "نفس مكواة تيفال FV2831E2: 1,699 في 2B و1,759 على جوميا",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "T7Xwo1vppic",
+    "title": "فيري 620 مل: سعر الـ100 مل من 15 لـ28 جنيه",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "XyHAa4i8rcs",
+    "title": "نفس العبوة بـ92.96 وبـ175 جنيه",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "QweniYLI8H0",
+    "title": "نفس العبوة: 15 جنيه لكل 100 مل و28 في متجر تاني",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "FsA-gizeYWk",
+    "title": "الكيلو بـ57 ولا 88؟ نفس المسحوق",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "eWpY8oaHPrY",
+    "title": "نفس المسحوق، وسعر الكيلو من 57 لـ88 جنيه",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "JvEc7Pq2MrM",
+    "title": "أوكسي أوتوماتيك: سعر الكيلو من 57 لـ88 جنيه في نفس اليوم",
+    "why": "insufficientPermissions"
    }
   ],
-  "fixed": true
+  "note": "read-only: a missing or unreadable result is never posted against"
  },
  "sakina-egypt": {
   "channel": "sakina-egypt",
-  "read_at": "2026-12-24T09:56:56+00:00",
+  "read_at": "2026-12-24T11:51:14+00:00",
+  "videos_in_window": 13,
   "checked": 13,
-  "with_comment": 13,
+  "with_own_comment": 13,
   "missing": [],
   "unreadable": [],
-  "fixed": true
+  "note": "read-only: a missing or unreadable result is never posted against"
  }
 }

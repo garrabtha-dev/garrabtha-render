@@ -1,0 +1,14 @@
+{
+ "video_long": {
+  "id": "v8vzoYfvrFs",
+  "comment_id": "UgxbkkQpeO-wZk3i1AV4AaABAg"
+ },
+ "video_short": {
+  "id": "mqVouTAC8no",
+  "comment_id": "Ugzz9BcUTIZ-aSqGzh94AaABAg"
+ },
+ "posted_at": "2026-12-24T18:26Z",
+ "last_check": "2026-12-24T21:56:29+00:00",
+ "last_result": "0 threads on both, 5.5 hours after posting - posted ids exist, nothing visible",
+ "rule": "never repost; a second post would duplicate if the first clears review"
+}

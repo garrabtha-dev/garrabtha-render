@@ -1,0 +1,55 @@
+name: nightly-report
+
+# The one nightly report. It reads state/comment_audit.json, state/description_audit.json,
+# state/comment_backfill.json and the channel numbers, and prints the text the agent
+# sends. 20:00Z = 22:00 Cairo, the time main fixed; the audit runs twenty minutes
+# before it so the numbers are tonight's.
+on:
+  schedule:
+    - cron: "0 20 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the report
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
+          AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
+          AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
+          GZ_CLIENT_ID: ${{ secrets.GZ_CLIENT_ID }}
+          GZ_CLIENT_SECRET: ${{ secrets.GZ_CLIENT_SECRET }}
+          GZ_REFRESH_TOKEN: ${{ secrets.GZ_REFRESH_TOKEN }}
+          SK_CLIENT_ID: ${{ secrets.SK_CLIENT_ID }}
+          SK_CLIENT_SECRET: ${{ secrets.SK_CLIENT_SECRET }}
+          SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
+        run: |
+          set -uo pipefail
+          python3 tools/nightly_report.py | tee report.txt
+      - name: Keep it
+        if: always()
+        run: |
+          set -euo pipefail
+          {
+            echo '## nightly report'
+            echo '```'
+            cat report.txt 2>/dev/null || echo '(no output)'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nightly-report
+          path: report.txt
+          retention-days: 7

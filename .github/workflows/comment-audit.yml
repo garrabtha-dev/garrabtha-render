@@ -4,12 +4,14 @@ name: comment-audit
 # with tag=1234560c6b-21, and every description should carry the tag; this says
 # which do not, and why a check could not be made (main, 2026-12-24).
 #
-# It runs after the last slot of the day (20:10Z = 22:10 Cairo, after the 16:00,
-# 18:00 and 20:00Z publishes) so today's episodes are in the same night's report,
-# and it always covers all four channels unless one is named by hand.
+# It runs at 19:40Z = 21:40 Cairo, twenty minutes before the 22:00 nightly report,
+# so the report carries tonight's numbers instead of last night's. The 20:00Z sakina
+# slot publishes ten minutes after the audit starts; that one video's comment is read
+# live in the same evening, and the next run covers it properly. It always covers all
+# four channels unless one is named by hand.
 on:
   schedule:
-    - cron: "10 20 * * *"
+    - cron: "40 19 * * *"
   workflow_dispatch:
     inputs:
       channel:

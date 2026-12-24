@@ -20,6 +20,10 @@ on:
         description: "How far back to check public uploads"
         required: false
         default: "30"
+      fix:
+        description: "yes = append the affiliate block where the tag is missing (a deliberate rerun)"
+        required: false
+        default: "no"
 
 permissions:
   contents: write
@@ -48,6 +52,7 @@ jobs:
           SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
           CHANNEL: ${{ github.event.inputs.channel }}
           DAYS: ${{ github.event.inputs.days }}
+          FIX: ${{ github.event.inputs.fix }}
         run: |
           set -uo pipefail
           chans="${CHANNEL:-all}"
@@ -64,9 +69,11 @@ jobs:
             echo "===== $ch"
             python3 tools/comment_audit.py --channel "$ch" --days "$days" || rc=1
             # The description is the commission path that works on every channel.
-            # It is only ever read here; a missing tag is reported, and the fix is a
-            # deliberate rerun with --fix, never an automatic rewrite.
-            python3 tools/description_audit.py --channel "$ch" --days "$days" || rc=1
+            # A scheduled run only ever reads: a missing tag is reported. The fix is
+            # a deliberate rerun with fix=yes, never an automatic rewrite.
+            fixarg=""
+            [ "${FIX:-no}" = "yes" ] && fixarg="--fix"
+            python3 tools/description_audit.py --channel "$ch" --days "$days" $fixarg || rc=1
           done
           exit $rc
       - name: Keep the audit

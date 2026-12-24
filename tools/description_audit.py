@@ -136,11 +136,16 @@ def main():
                    "has_tag": has}
             if not has and a.fix and not link_without_tag:
                 new_desc = (desc.rstrip() + BLOCK).strip()
-                body = {"id": v["id"], "snippet": {
-                    "title": sn.get("title", ""),
-                    "description": new_desc,
-                    "categoryId": sn.get("categoryId", "27"),
-                }}
+                # Send back every snippet field we were given, with only the
+                # description changed: a partial snippet clears tags, language and
+                # localisation on a published video.
+                keep = ("title", "tags", "categoryId", "defaultLanguage",
+                        "defaultAudioLanguage", "localized")
+                snip = {k: sn[k] for k in keep if k in sn}
+                snip.setdefault("title", sn.get("title", ""))
+                snip.setdefault("categoryId", "27")
+                snip["description"] = new_desc
+                body = {"id": v["id"], "snippet": snip}
                 try:
                     call("/videos", tok, method="PUT", body=body, part="snippet")
                     chk = call("/videos", tok, part="snippet", id=v["id"])

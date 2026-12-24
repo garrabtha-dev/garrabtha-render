@@ -1,0 +1,56 @@
+name: video-perf
+
+# Reads every public video's views, length and publish date for the last N days and
+# writes state/video_perf.json. Read-only: nothing here touches a video.
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "How far back"
+        required: false
+        default: "30"
+      min_age_hours:
+        description: "Only videos at least this old (a new video is at zero because of its age)"
+        required: false
+        default: "48"
+
+permissions:
+  contents: write
+
+jobs:
+  perf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read the numbers
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
+          AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
+          AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
+          GZ_CLIENT_ID: ${{ secrets.GZ_CLIENT_ID }}
+          GZ_CLIENT_SECRET: ${{ secrets.GZ_CLIENT_SECRET }}
+          GZ_REFRESH_TOKEN: ${{ secrets.GZ_REFRESH_TOKEN }}
+          SK_CLIENT_ID: ${{ secrets.SK_CLIENT_ID }}
+          SK_CLIENT_SECRET: ${{ secrets.SK_CLIENT_SECRET }}
+          SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
+          DAYS: ${{ github.event.inputs.days }}
+          AGE: ${{ github.event.inputs.min_age_hours }}
+        run: |
+          set -uo pipefail
+          python3 tools/video_perf.py --days "${DAYS:-30}" --min-age-hours "${AGE:-48}"
+      - name: Keep the numbers
+        if: always()
+        run: |
+          set -euo pipefail
+          git add state/video_perf.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "unchanged"; exit 0; fi
+          git config user.name "garrabtha-dev"
+          git config user.email "garrabtha-dev@users.noreply.github.com"
+          git commit -m "video numbers $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

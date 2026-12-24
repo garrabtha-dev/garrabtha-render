@@ -1,0 +1,71 @@
+name: comment-backfill
+
+# Deliberate, capped backfill of the tagged affiliate comment on videos published
+# before the comment became a gate (main, 2026-12-24).
+#
+# Never scheduled: it is run by hand, oldest first, at most 15 a day, and it stops
+# the moment a comment does not show up on the API read or an error comes back.
+# state/comment_backfill.json is the record of what was posted and whether it is
+# visible; the nightly report reads it.
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "One channel id, or all"
+        required: true
+        default: "ezaytekhtar"
+      limit:
+        description: "How many to post in this run (the day cap of 15 still applies)"
+        required: false
+        default: "15"
+      dry_run:
+        description: "yes = print the queue and post nothing"
+        required: false
+        default: "no"
+
+permissions:
+  contents: write
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Post, one at a time, and confirm each
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
+          AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
+          AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
+          GZ_CLIENT_ID: ${{ secrets.GZ_CLIENT_ID }}
+          GZ_CLIENT_SECRET: ${{ secrets.GZ_CLIENT_SECRET }}
+          GZ_REFRESH_TOKEN: ${{ secrets.GZ_REFRESH_TOKEN }}
+          SK_CLIENT_ID: ${{ secrets.SK_CLIENT_ID }}
+          SK_CLIENT_SECRET: ${{ secrets.SK_CLIENT_SECRET }}
+          SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
+          CHANNEL: ${{ github.event.inputs.channel }}
+          LIMIT: ${{ github.event.inputs.limit }}
+          DRY: ${{ github.event.inputs.dry_run }}
+        run: |
+          set -uo pipefail
+          extra=""
+          [ "${DRY:-no}" = "yes" ] && extra="--dry-run"
+          python3 tools/comment_backfill.py --channel "${CHANNEL:-ezaytekhtar}" \
+            --limit "${LIMIT:-15}" $extra
+          rc=$?
+          exit $rc
+      - name: Keep the record
+        if: always()
+        run: |
+          set -euo pipefail
+          git add state/comment_backfill.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "record unchanged"; exit 0; fi
+          git config user.name "garrabtha-dev"
+          git config user.email "garrabtha-dev@users.noreply.github.com"
+          git commit -m "comment backfill $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

@@ -1,7 +1,7 @@
 {
  "_note": "مقارنة سماعتين على جوميا. كل رقم من صفحة الإعلان نفسها، مقروءة من المتصفح 23 ديسمبر 2026 16:28 القاهرة.",
- "read_at": "2026-12-23T16:28:00+02:00",
- "footer": "الأسعار يوم 23 ديسمبر 2026 الساعة 16:28 القاهرة — لحظة قراءة، وبتتغير",
+ "read_at": "2026-12-24T09:56:00+02:00",
+ "footer": "الأسعار يوم 24 ديسمبر 2026 الساعة 09:56 القاهرة — لحظة قراءة، وبتتغير",
  "hero": "img/a.jpg",
  "channel": "ezaytekhtar",
  "template": "card_hold",
@@ -25,13 +25,13 @@
    "host": "jumia.com.eg",
    "brand": "Soundcore",
    "brand_known": true,
-   "ratings_count": 104,
+   "ratings_count": 105,
    "rating": 4.1,
    "seller_score": 82,
    "stock": "Few units left",
    "name": "Soundcore R50i",
    "url": "https://www.jumia.com.eg/soundcore-r50i-black-true-wireless-earbuds-with-10mm-drivers-big-bass-bluetooth-5.3-30h-playtime-ipx5-water-resistant-ai-clear-calls-2-mics-black-134548637.html",
-   "note": "الصفحة (متصفح) 16:28 القاهرة: EGP 855.00، وكان EGP 1,245.00 (31%)، Few units left، 4.1 من 5 (104 تقييم موثق)، Seller Score 82%، بلوتوث 5.3، 30H مع الشنطة، IPX5، درايفر 10 مللي."
+   "note": "الصفحة (متصفح) 24 ديسمبر 09:56 القاهرة: EGP 855.00، وكان EGP 1,245.00 (31%)، Few units left، 4.1 من 5 (105 تقييم موثق)، Seller Score 82%، بلوتوث 5.3، 30H مع الشنطة، IPX5، درايفر 10 مللي."
   },
   {
    "id": "b",
@@ -48,7 +48,7 @@
    "stock": "Few units left",
    "name": "Earldom ET-BH75",
    "url": "https://www.jumia.com.eg/et-bh75-wireless-earphones-premium-sound-long-battery-life-and-bt-5.0-earldom-mpg3843435.html",
-   "note": "الصفحة (متصفح) 16:28 القاهرة: EGP 266.43، وكان EGP 650.00 (59%)، Few units left، 3.8 من 5 (87 تقييم موثق)، Seller Score 90%، بلوتوث 5.0، 10 ساعات استخدام، بطارية 90 مللي أمبير، شحن ميكرو يو إس بي، نك باند."
+   "note": "الصفحة (متصفح) 24 ديسمبر 09:56 القاهرة: EGP 266.43، وكان EGP 650.00 (59%)، Few units left، 3.8 من 5 (87 تقييم موثق)، Seller Score 90%، بلوتوث 5.0، 10 ساعات استخدام، بطارية 90 مللي أمبير، شحن ميكرو يو إس بي، نك باند."
   }
  ],
  "facts": {
@@ -57,7 +57,7 @@
   "disc_a": 390.0,
   "disc_pct_a": 31,
   "rating_a": 4.1,
-  "ratings_a": 104,
+  "ratings_a": 105,
   "seller_a": 82,
   "bt_a": 5.3,
   "play_a": 30,

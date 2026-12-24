@@ -1,24 +1,9 @@
 {
- "episode": "ez-094",
- "slot": "2026-12-24T14:00:00Z",
- "ids": {
-  "16x9": "5lVfg-rlrKU",
-  "short": "WHLUc2PtrWI"
- },
- "published_at": null,
- "read_back": {
-  "videos": [
-   "fKaOO1GiNnI",
-   "DI6_cxdNGYM"
-  ],
-  "shapes": {
-   "fKaOO1GiNnI": "16x9",
-   "DI6_cxdNGYM": "short"
+  "episode": "ez-094",
+  "slot": "2026-12-24T14:00:00Z",
+  "ids": {
+    "16x9": "fKaOO1GiNnI",
+    "short": "DI6_cxdNGYM"
   },
-  "run_id": "51545222065",
-  "privacy": "private",
-  "uploaded_at": "2026-12-24T08:33:17Z",
-  "voice_engine": "piper",
-  "piper_clips": 58
- }
+  "published_at": null
 }

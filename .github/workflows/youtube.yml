@@ -73,6 +73,10 @@ jobs:
                     shape="${SHAPE:-16x9}"
                     case "$shape" in short|9x16) shape=9x16 ;; *) shape=16x9 ;; esac
                     python3 tools/set_thumb.py --episode "$EPISODE" --video "$VIDEO_ID" --shape "$shape" ;;
+            comment) [ -n "$EPISODE" ] || { echo "::error::comment needs the episode"; exit 1; }
+                    text="$(python3 tools/first_comment.py --episode "$EPISODE")"
+                    [ -n "$text" ] || { echo "::error::no comment text for $EPISODE"; exit 1; }
+                    python3 tools/yt_comment.py --video "$VIDEO_ID" --text "$text" ;;
             comments) [ -n "$EPISODE" ] || { echo "::error::comments needs the episode (for the channel's grant)"; exit 1; }
                     python3 tools/list_comments.py --episode "$EPISODE" --video "$VIDEO_ID" --limit 3 ;;
             *) echo "::error::unknown action $ACTION"; exit 1 ;;

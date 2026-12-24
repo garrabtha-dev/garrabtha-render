@@ -60,12 +60,15 @@ jobs:
           for ch in $chans; do
             echo "===== $ch"
             python3 tools/comment_audit.py --channel "$ch" --days "${DAYS:-30}" $extra || rc=1
+            # The description is the commission path that works on every channel,
+            # so it is audited on the same pass (main, 2026-12-24).
+            python3 tools/description_audit.py --channel "$ch" --days "${DAYS:-30}" $extra || rc=1
           done
           exit $rc
       - name: Keep the audit
         run: |
           set -euo pipefail
-          git add state/comment_audit.json
+          git add state/comment_audit.json state/description_audit.json 2>/dev/null || git add state/comment_audit.json
           if git diff --cached --quiet -- state/comment_audit.json; then echo "audit unchanged"; exit 0; fi
           git config user.name "garrabtha-dev"
           git config user.email "garrabtha-dev@users.noreply.github.com"

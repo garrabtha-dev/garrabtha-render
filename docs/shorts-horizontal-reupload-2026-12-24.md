@@ -4,11 +4,15 @@ Measured, not assumed: `/shorts/<id>` redirects to `/watch` for all 58, so YouTu
 never served them as Shorts. Videos it does serve average 154 views; these 58 total
 247 views with a maximum of 16, so re-uploading loses nothing.
 
-Rule (main, 2026-12-24): 3 re-uploads a day per channel, after the day's new content,
-6 a day across the three channels; a channel that refuses (uploadLimitExceeded) waits
-for tomorrow and new publishing is never touched; the old copy goes private, never
-deleted; a package that cannot be rendered is recorded in the nightly report, not
-guessed at.
+Rule (main, 2026-12-24, revised the same day): 2 re-uploads a day per channel for the
+first two days (25 and 26 December), then 3 if neither day hit the channel's upload
+cap - gz hit it on 23 December and its real ceiling is unknown, and new publishing is
+never traded for a re-upload. A channel that refuses (uploadLimitExceeded) waits for
+tomorrow. The old copy goes private in the same run, never deleted, and never while
+both copies are public: the new one is uploaded private, the old one is flipped
+private and read back, and only then does the new one go public. A package that cannot
+be rendered is recorded, not guessed at. The nightly report stays at 22:00; work done
+after it appears in the next night's report.
 
 | # | channel | package | video | published | secs | views | title |
 |---|---|---|---|---|---|---|---|

@@ -152,7 +152,12 @@ def main():
                     got = ((chk.get("items") or [{}])[0].get("snippet") or {}).get("description", "")
                     has = TAG in got.replace(" ", "")
                     fixed.append({"id": v["id"], "title": rec["title"], "now_has_tag": has})
-                    print("  FIXED %s %s -> %s" % (v["id"], rec["title"][:40], has))
+                    # The read right after a write can still return the old
+                    # description. Say what the write was, and what the read showed,
+                    # rather than claiming a fix that was not seen.
+                    print("  WROTE %s %s - read back: %s"
+                          % (v["id"], rec["title"][:40],
+                             "tag present" if has else "tag not visible yet"))
                     rec["has_tag"] = has
                 except urllib.error.HTTPError as e:
                     print("  FIX FAILED %s HTTP %s %s" % (v["id"], e.code,

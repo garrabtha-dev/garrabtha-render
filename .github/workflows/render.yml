@@ -431,6 +431,17 @@ jobs:
           ls -lh out
           du -h out/*.mp4
 
+      - name: The shape of the file that will go up
+        # Main, 2026-12-24: 90 public videos in the window are not Shorts to YouTube
+        # at all - /shorts/<id> redirects to /watch - and the ones looked at are
+        # 854x480 horizontal. YouTube serves Shorts at 154 views on average and these
+        # at 6, with none past 100. A vertical Short must leave here 1080x1920, and a
+        # long video 1920x1080; this measures the file itself with ffprobe and stops
+        # the run before anything is uploaded.
+        run: |
+          set -euo pipefail
+          python3 tools/check_dimensions.py --dir out
+
       - name: Transcribe the finished audio
         # Main, 2026-12-21: the wrong number got through because nobody heard
         # the file, only the text it was generated from. This reads the
@@ -522,6 +533,8 @@ jobs:
             if [ -z "$ONLY" ] && compgen -G "out/*short*.mp4" >/dev/null; then
               case "$(basename "$f")" in *9x16*) echo "skip $f (a Short exists: the 9x16 master is not uploaded)"; continue ;; esac
             fi
+            # the same shape gate, per file, so an upload_only rerun cannot skip it
+            python3 tools/check_dimensions.py --file "$f"
             thumb=""
             case "$f" in
               *16x9*) if [ -f "$pkg/cover_16x9.png" ]; then thumb="--thumbnail $pkg/cover_16x9.png"; fi ;;

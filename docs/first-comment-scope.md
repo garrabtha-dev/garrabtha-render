@@ -140,3 +140,30 @@ Working notes for the next UI pass, so it is not rediscovered:
 ## Update, 2026-12-13 14:33Z
 
 The workflow's own "Post the first comment" step succeeded on ez-107 (EFxGdXOWmAE, comment id Ugw6aXK82m6GMHyQKDd4AaABAg) with the YT_REFRESH_TOKEN stored in the repo secrets, after the same step failed with ACCESS_TOKEN_SCOPE_INSUFFICIENT on ez-106 at 13:02Z. So the channel authorisation behind that secret now carries the comment scope for ezaytekhtar. Treat the API route as the first try for ez and keep the browser UI route as the fallback; check the run log each time, and when the step fails, post in the browser before calling the upload finished.
+
+## 2026-12-24: what actually happens per channel
+
+Measured today, with the page open in the cloud browser and the API called for the
+same videos:
+
+| channel | commentThreads.insert | visible on the page | commentThreads.list |
+| --- | --- | --- | --- |
+| awelmarra-eg | works | yes, 23 of 23 recent videos | works |
+| ezaytekhtar | returns a comment id | **yes** (verified on two videos, tag present) | returns 0 - the read is the broken half, not the write |
+| sakina-egypt | returns a comment id | **yes** (verified on four videos) | returns 0 for the new ones |
+| ganyahziyada | returns a comment id | **no** - three videos checked by eye, no comment appears | 403 insufficientPermissions |
+
+So a 403 on the read is not proof that the comment is missing. Read the video page
+in the browser before posting a second one, or the channel ends up with duplicates.
+
+A token that has `youtube.force-ssl` on one channel can read **any public video's**
+comments: `tools/list_comments.py --channel awelmarra-eg --video <any id>` works and
+is how a channel whose own grant cannot read was checked today.
+
+The UI identity switch is not scriptable from the page: on `/channel_switcher` and
+in the account menu the channel rows are plain StaticText with no ref and no anchor,
+so a JS click on them does nothing and the identity stays on the previous channel.
+A comment typed after that switch posts **as the old channel** - it happened today on
+tAm0JFV3tEM, was noticed because the page read back "@ezaytekhtar", and was deleted
+through the comment's own action menu (قائمة الإجراءات → حذف → حذف). Verify the
+author name on the page after every post; never trust that the switch took.

@@ -171,18 +171,28 @@ author name on the page after every post; never trust that the switch took.
 ## 2026-12-24: the description is the commission path that works everywhere
 
 Audited every public video in the last 30 days on all four channels through
-`videos.list part=snippet` (no comment scope involved):
+`videos.list part=snippet` (no comment scope involved).
 
-| channel | public videos checked | description carries tag=1234560c6b-21 |
-| --- | --- | --- |
-| ezaytekhtar | 38 | 38 |
-| awelmarra-eg | 45 | 45 |
-| ganyahziyada | 40 | 40 |
-| sakina-egypt | 13 | 13 |
+The first pass read only the newest 50 uploads per channel and reported 136 videos,
+all carrying the tag. That was wrong: it was a page, not the window. The corrected
+tool pages through the whole uploads playlist.
 
-Nothing was missing, so nothing was rewritten. `tools/description_audit.py` runs on
-the same daily pass as the comment audit (`comment-audit.yml`, 17:00Z) and appends
-the block where a tag is missing.
+| channel | public videos in 30 days | description carried tag=1234560c6b-21 | now |
+| --- | --- | --- | --- |
+| ezaytekhtar | 121 | 115 | 121 |
+| awelmarra-eg | 71 | 49 | 71 |
+| ganyahziyada | 64 | 56 | 64 |
+| sakina-egypt | 13 | 13 | 13 |
+
+36 descriptions were missing the tag, all on videos published 2026-12-06..13. On the
+standing instruction they were repaired through the API (a deliberate rerun with
+`fix=yes`; the scheduled pass only reads), and the re-audit returned 269 of 269.
+Two pages were checked by eye afterwards: the block appears once, the original
+description is intact, and there is no second Amazon block.
+
+A read straight after a write can still return the old description, so the tool now
+prints what it wrote and what the read showed instead of claiming a fix it did not
+see.
 
 **ganyahziyada's comments do not appear at all.** The API accepts the insert and
 returns a comment id, the page shows no comment, and the channel's own grant cannot
@@ -191,4 +201,21 @@ on 2026-12-24: no comment on any of them. So on that channel the description is 
 only commission path that works. Fixing it needs either the channel owner's consent
 with `youtube.force-ssl` or a real (non-scripted) identity switch in the UI; neither
 is worth the owner's attention right now, and the description carries the link on
-all 40 videos.
+all 64 videos.
+
+## 2026-12-24: the videos that were published before the comment gate
+
+The full-window comment audit (`comment-audit.yml`, 20:10Z) found 40 public videos
+without their own channel's tagged comment:
+
+| channel | public in window | own tagged comment | without | unreadable |
+| --- | --- | --- | --- | --- |
+| ezaytekhtar | 121 | 87 | 34 | 0 |
+| awelmarra-eg | 71 | 65 | 6 | 0 |
+| ganyahziyada | 64 | 0 | 0 | 64 |
+| sakina-egypt | 13 | 13 | 0 | 0 |
+
+All 40 were published 2026-12-06..12, the first week, before the comment became a
+gate. On ez and aw the comment reads work, so the zero is a real zero (`threads seen:
+0`), not an API false zero. They are recorded, not posted against: posting is a
+separate deliberate step.

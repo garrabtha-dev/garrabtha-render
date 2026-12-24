@@ -1,26 +1,25 @@
 name: comment-audit
 
-# Every public video carries the affiliate comment, or the run says which one does
-# not and why (main, 2026-12-24). Writes state/comment_audit.json, which the
-# nightly report reads, and fails loudly when a video is left without a comment.
+# Reads, never posts. Every public video should carry its own channel's comment
+# with tag=1234560c6b-21, and every description should carry the tag; this says
+# which do not, and why a check could not be made (main, 2026-12-24).
+#
+# It runs after the last slot of the day (20:10Z = 22:10 Cairo, after the 16:00,
+# 18:00 and 20:00Z publishes) so today's episodes are in the same night's report,
+# and it always covers all four channels unless one is named by hand.
 on:
   schedule:
-    # 17:00Z is 19:00 Cairo: after the day's slots, before the nightly report is drafted.
-    - cron: "0 17 * * *"
+    - cron: "10 20 * * *"
   workflow_dispatch:
     inputs:
       channel:
-        description: "Channel id (ezaytekhtar, awelmarra-eg, ganyahziyada, sakina-egypt) or all"
-        required: true
+        description: "One channel id, or empty/all for all four"
+        required: false
         default: "all"
       days:
         description: "How far back to check public uploads"
         required: false
         default: "30"
-      fix:
-        description: "Post the comment where it is missing (once, then re-read)"
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -33,7 +32,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check the comments
+      - name: Read the comments and the descriptions
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -49,28 +48,34 @@ jobs:
           SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
           CHANNEL: ${{ github.event.inputs.channel }}
           DAYS: ${{ github.event.inputs.days }}
-          FIX: ${{ github.event.inputs.fix }}
         run: |
           set -uo pipefail
-          chans="$CHANNEL"
-          [ "$chans" = "all" ] && chans="ezaytekhtar awelmarra-eg ganyahziyada sakina-egypt"
-          extra=""
-          [ "$FIX" = "true" ] && extra="--fix"
+          chans="${CHANNEL:-all}"
+          [ -z "$chans" ] && chans="all"
+          echo "requested: $chans (event: ${{ github.event_name }})"
+          days="${DAYS:-30}"
           rc=0
-          for ch in $chans; do
+          if [ "$chans" = "all" ]; then
+            list="ezaytekhtar awelmarra-eg ganyahziyada sakina-egypt"
+          else
+            list="$chans"
+          fi
+          for ch in $list; do
             echo "===== $ch"
-            python3 tools/comment_audit.py --channel "$ch" --days "${DAYS:-30}" $extra || rc=1
-            # The description is the commission path that works on every channel,
-            # so it is audited on the same pass (main, 2026-12-24).
-            python3 tools/description_audit.py --channel "$ch" --days "${DAYS:-30}" $extra || rc=1
+            python3 tools/comment_audit.py --channel "$ch" --days "$days" || rc=1
+            # The description is the commission path that works on every channel.
+            # It is only ever read here; a missing tag is reported, and the fix is a
+            # deliberate rerun with --fix, never an automatic rewrite.
+            python3 tools/description_audit.py --channel "$ch" --days "$days" || rc=1
           done
           exit $rc
       - name: Keep the audit
+        if: always()
         run: |
           set -euo pipefail
-          git add state/comment_audit.json state/description_audit.json 2>/dev/null || git add state/comment_audit.json
-          if git diff --cached --quiet -- state/comment_audit.json; then echo "audit unchanged"; exit 0; fi
+          git add state/comment_audit.json state/description_audit.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "audit unchanged"; exit 0; fi
           git config user.name "garrabtha-dev"
           git config user.email "garrabtha-dev@users.noreply.github.com"
-          git commit -m "comment audit $(date -u +%Y-%m-%dT%H:%MZ)"
+          git commit -m "comment and description audit $(date -u +%Y-%m-%dT%H:%MZ)"
           git push

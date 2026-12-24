@@ -119,9 +119,12 @@ def main():
                 continue
             desc = sn.get("description") or ""
             has = TAG in desc.replace(" ", "")
+            # A link without the tag is not something to append to: the video would
+            # end up with two Amazon blocks. It is reported for a human instead.
+            link_without_tag = (not has) and ("amazon.eg" in desc)
             rec = {"id": v["id"], "title": sn.get("title", ""), "published": pub,
                    "has_tag": has}
-            if not has and a.fix:
+            if not has and a.fix and not link_without_tag:
                 new_desc = (desc.rstrip() + BLOCK).strip()
                 body = {"id": v["id"], "snippet": {
                     "title": sn.get("title", ""),
@@ -139,6 +142,9 @@ def main():
                 except urllib.error.HTTPError as e:
                     print("  FIX FAILED %s HTTP %s %s" % (v["id"], e.code,
                                                           e.read().decode("utf-8", "replace")[:160]))
+            if link_without_tag:
+                rec["link_without_tag"] = True
+                print("  LINK WITHOUT TAG %s %s - not rewritten, needs a human" % (v["id"], rec["title"][:40]))
             rows.append(rec)
             if not rec["has_tag"]:
                 missing.append({"id": v["id"], "title": rec["title"], "published": pub})

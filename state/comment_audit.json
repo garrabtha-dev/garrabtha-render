@@ -1,10 +1,10 @@
 {
  "ezaytekhtar": {
   "channel": "ezaytekhtar",
-  "read_at": "2026-12-24T12:00:55+00:00",
-  "videos_in_window": 121,
-  "checked": 121,
-  "with_own_comment": 87,
+  "read_at": "2026-12-24T20:14:51+00:00",
+  "videos_in_window": 125,
+  "checked": 124,
+  "with_own_comment": 106,
   "missing": [
    {
     "id": "3NrhoyNP4Gk",
@@ -28,12 +28,6 @@
     "id": "oU-8GolFsYY",
     "title": "ميكروويف 25 لتر: الفرق 229 جنيه",
     "published": "2026-12-11T14:00:35Z",
-    "threads_seen": 0
-   },
-   {
-    "id": "cN0pB9YfREg",
-    "title": "مضرّبة 300 واط: كينوود ولا مينتا؟",
-    "published": "2026-12-10T14:00:34Z",
     "threads_seen": 0
    },
    {
@@ -115,112 +109,40 @@
     "threads_seen": 0
    },
    {
-    "id": "bMkvkLErKQs",
-    "title": "Anker Zolo 70W ضد Anker Zolo 1C | مراجعة مواصفات - مش تجربة عملية",
-    "published": "2026-12-07T03:10:18Z",
-    "threads_seen": 0
-   },
-   {
     "id": "nibaMMiCxdQ",
     "title": "JBL GO 4 ضد Soundcore Select 4 Go #Shorts",
     "published": "2026-12-07T03:10:18Z",
     "threads_seen": 0
-   },
-   {
-    "id": "o_G6B1aZ0so",
-    "title": "JBL GO 4 ضد Soundcore Select 4 Go | مراجعة مواصفات - مش تجربة عملية",
-    "published": "2026-12-07T03:10:15Z",
-    "threads_seen": 0
-   },
-   {
-    "id": "lNeSJyW4j9w",
-    "title": "Xiaomi Smart Scale S200 ضد Body Composition Scale S400 #Shorts",
-    "published": "2026-12-07T03:10:14Z",
-    "threads_seen": 0
-   },
-   {
-    "id": "ANH1Dl0ZagM",
-    "title": "Xiaomi Smart Scale S200 ضد Body Composition Scale S400 | مراجعة مواصفات - مش تجربة عملية",
-    "published": "2026-12-07T03:10:13Z",
-    "threads_seen": 0
-   },
-   {
-    "id": "UhLiJTgobsk",
-    "title": "Anker Zolo 20K 45W ضد UGREEN Nexode 20K 100W #Shorts",
-    "published": "2026-12-07T03:10:11Z",
-    "threads_seen": 0
-   },
-   {
-    "id": "ghma10qHmCU",
-    "title": "Anker Zolo 20K 45W ضد UGREEN Nexode 20K 100W | مراجعة مواصفات - مش تجربة عملية",
-    "published": "2026-12-07T03:10:10Z",
-    "threads_seen": 0
-   },
-   {
-    "id": "X6QFKHpKzP0",
-    "title": "قلاية بلاك أند ديكر: من 5,403 لـ8,599 جنيه، والضمان كلامين",
-    "published": "2026-12-06T20:14:07Z",
-    "threads_seen": 0
-   },
-   {
-    "id": "L9tfk_m8wS4",
-    "title": "فرق 3,196 جنيه على نفس القلاية، في نفس اليوم",
-    "published": "2026-12-06T20:14:00Z",
-    "threads_seen": 0
-   },
-   {
-    "id": "pcSwW_uI10s",
-    "title": "قلاية بلاك أند ديكر 8 لتر: نفس الموديل من 5,403 لـ8,599 جنيه",
-    "published": "2026-12-06T20:13:58Z",
-    "threads_seen": 0
-   },
-   {
-    "id": "GpooXzOETh4",
-    "title": "أرخص عرض مش كاتب رقم الموديل",
-    "published": "2026-12-06T20:12:09Z",
-    "threads_seen": 0
-   },
-   {
-    "id": "AJTiXDM3xAs",
-    "title": "فرق 478 جنيه على نفس السماعة، في نفس اليوم",
-    "published": "2026-12-06T20:12:07Z",
-    "threads_seen": 0
-   },
-   {
-    "id": "DeeRECu4B_w",
-    "title": "أنكر ساوندكور R50i: نفس الموديل من 777 لـ1,255 جنيه",
-    "published": "2026-12-06T20:12:05Z",
-    "threads_seen": 0
-   },
-   {
-    "id": "IdL4eW9Llwg",
-    "title": "قلاية بلاك أند ديكر: من 5,403 لـ8,599 جنيه، والضمان كلامين",
-    "published": "2026-12-06T14:49:20Z",
-    "threads_seen": 0
-   },
-   {
-    "id": "dCO29ZBVNVs",
-    "title": "قلاية بلاك أند ديكر 8 لتر: نفس الموديل من 5,403 لـ8,599 جنيه",
-    "published": "2026-12-06T14:43:40Z",
-    "threads_seen": 0
-   },
-   {
-    "id": "WcEoTJwAAtk",
-    "title": "فرق 1,075 جنيه على نفس الباور بانك، في نفس اليوم",
-    "published": "2026-12-06T05:44:51Z",
-    "threads_seen": 0
    }
   ],
-  "unreadable": [],
+  "unreadable": [
+   {
+    "id": "cN0pB9YfREg",
+    "title": "مضرّبة 300 واط: كينوود ولا مينتا؟",
+    "why": "HTTP 400"
+   }
+  ],
   "note": "read-only: a missing or unreadable result is never posted against"
  },
  "awelmarra-eg": {
   "channel": "awelmarra-eg",
-  "read_at": "2026-12-24T12:01:07+00:00",
-  "videos_in_window": 71,
-  "checked": 71,
+  "read_at": "2026-12-24T20:15:02+00:00",
+  "videos_in_window": 73,
+  "checked": 73,
   "with_own_comment": 65,
   "missing": [
+   {
+    "id": "v8vzoYfvrFs",
+    "title": "ليه عيون سيوة سخنة؟",
+    "published": "2026-12-24T16:00:36Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "mqVouTAC8no",
+    "title": "ليه عيون سيوة سخنة؟",
+    "published": "2026-12-24T16:00:21Z",
+    "threads_seen": 0
+   },
    {
     "id": "GvuB7vaK0WI",
     "title": "فيه مدن مصرية أسماؤها اتغيرت عبر الزمن",
@@ -263,12 +185,22 @@
  },
  "ganyahziyada": {
   "channel": "ganyahziyada",
-  "read_at": "2026-12-24T12:01:14+00:00",
-  "videos_in_window": 64,
+  "read_at": "2026-12-24T20:15:08+00:00",
+  "videos_in_window": 66,
   "checked": 0,
   "with_own_comment": 0,
   "missing": [],
   "unreadable": [
+   {
+    "id": "tWqrUXznUbg",
+    "title": "الكبيرة أرخص للتر؟ الفرق بين عبوتين شامبو",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "nkwC3rXkMFY",
+    "title": "الكبيرة أرخص للتر",
+    "why": "insufficientPermissions"
+   },
    {
     "id": "2kfifABiZFE",
     "title": "الفرق في الخط، مش في المقاس أو العدد",
@@ -594,11 +526,24 @@
  },
  "sakina-egypt": {
   "channel": "sakina-egypt",
-  "read_at": "2026-12-24T12:01:17+00:00",
-  "videos_in_window": 13,
-  "checked": 13,
+  "read_at": "2026-12-24T20:15:11+00:00",
+  "videos_in_window": 15,
+  "checked": 15,
   "with_own_comment": 13,
-  "missing": [],
+  "missing": [
+   {
+    "id": "RDaCLHJJaGg",
+    "title": "اختلافنا الغرض منه إيه؟",
+    "published": "2026-12-24T20:00:22Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "skMJvDf40jU",
+    "title": "الغرض إيه؟",
+    "published": "2026-12-24T20:00:09Z",
+    "threads_seen": 0
+   }
+  ],
   "unreadable": [],
   "note": "read-only: a missing or unreadable result is never posted against"
  }

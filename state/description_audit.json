@@ -1,9 +1,9 @@
 {
  "ezaytekhtar": {
   "channel": "ezaytekhtar",
-  "read_at": "2026-12-24T11:56:12+00:00",
+  "read_at": "2026-12-24T11:58:57+00:00",
   "checked": 121,
-  "with_tag": 115,
+  "with_tag": 116,
   "missing": [
    {
     "id": "3NrhoyNP4Gk",
@@ -21,11 +21,6 @@
     "published": "2026-12-11T14:00:36Z"
    },
    {
-    "id": "oU-8GolFsYY",
-    "title": "ميكروويف 25 لتر: الفرق 229 جنيه",
-    "published": "2026-12-11T14:00:35Z"
-   },
-   {
     "id": "cN0pB9YfREg",
     "title": "مضرّبة 300 واط: كينوود ولا مينتا؟",
     "published": "2026-12-10T14:00:34Z"
@@ -36,13 +31,44 @@
     "published": "2026-12-10T14:00:07Z"
    }
   ],
-  "fixed": []
+  "fixed": [
+   {
+    "id": "3NrhoyNP4Gk",
+    "title": "R50i ولا R50i NC: تدفع 444 زيادة ليه؟",
+    "now_has_tag": false
+   },
+   {
+    "id": "HYIhQ6bEL-s",
+    "title": "أنكر R50i ولا R50i NC: نفس الاسم، موديلين وسعرين",
+    "now_has_tag": false
+   },
+   {
+    "id": "cisIWIEUfIc",
+    "title": "ميكروويف 25 لتر: أريون بـ5,499 ولا فريش بـ5,270؟",
+    "now_has_tag": false
+   },
+   {
+    "id": "oU-8GolFsYY",
+    "title": "ميكروويف 25 لتر: الفرق 229 جنيه",
+    "now_has_tag": true
+   },
+   {
+    "id": "cN0pB9YfREg",
+    "title": "مضرّبة 300 واط: كينوود ولا مينتا؟",
+    "now_has_tag": false
+   },
+   {
+    "id": "YLClbCz84R0",
+    "title": "مضرّبة كينوود HMP20 ولا مينتا HM13429A: 1,639 ولا 1,499؟",
+    "now_has_tag": false
+   }
+  ]
  },
  "awelmarra-eg": {
   "channel": "awelmarra-eg",
-  "read_at": "2026-12-24T11:56:24+00:00",
+  "read_at": "2026-12-24T11:59:27+00:00",
   "checked": 71,
-  "with_tag": 49,
+  "with_tag": 57,
   "missing": [
    {
     "id": "D8boD07Xh2I",
@@ -75,24 +101,9 @@
     "published": "2026-12-12T22:20:29Z"
    },
    {
-    "id": "GvuB7vaK0WI",
-    "title": "فيه مدن مصرية أسماؤها اتغيرت عبر الزمن",
-    "published": "2026-12-12T16:00:19Z"
-   },
-   {
-    "id": "uMGohAveepc",
-    "title": "أسوان كان اسمها سييني",
-    "published": "2026-12-12T16:00:04Z"
-   },
-   {
     "id": "0lOF9ewiO3M",
     "title": "ليه بيقولوا إن الإسكندرية بتبني على مدينة تانية؟",
     "published": "2026-12-11T16:00:36Z"
-   },
-   {
-    "id": "w3rQQKM8yL0",
-    "title": "راكوتيس: المدينة اللي الإسكندرية اتبنت فوقها",
-    "published": "2026-12-11T16:00:33Z"
    },
    {
     "id": "Uzt3TCjXHX4",
@@ -105,16 +116,6 @@
     "published": "2026-12-10T16:00:00Z"
    },
    {
-    "id": "EseNXJ_PKhU",
-    "title": "فيه عيون مية حلوة في وسط الصحرا الغربية",
-    "published": "2026-12-07T18:21:13Z"
-   },
-   {
-    "id": "KcWmqKH4ndQ",
-    "title": "ليه القمح بيتزرع في الشتاء في مصر؟",
-    "published": "2026-12-07T18:21:09Z"
-   },
-   {
     "id": "xSVWoFPYLSw",
     "title": "ليه لون رمل الصحرا الغربية بيختلف عن الشرقية؟",
     "published": "2026-12-07T17:46:19Z"
@@ -125,24 +126,9 @@
     "published": "2026-12-07T17:46:17Z"
    },
    {
-    "id": "4qKNJXFo5wQ",
-    "title": "إيه الفرق بين البحر الأحمر والبحر المتوسط في الملوحة؟",
-    "published": "2026-12-07T17:26:54Z"
-   },
-   {
     "id": "FKvS85_MFe4",
     "title": "القطن المصري اسمه في السوق العالمية إيه؟",
     "published": "2026-12-07T17:19:48Z"
-   },
-   {
-    "id": "TfuTI4nfxDo",
-    "title": "فيه غابات تحت البحر المتوسط",
-    "published": "2026-12-07T17:17:42Z"
-   },
-   {
-    "id": "2gkRKT1p1XM",
-    "title": "الأهرامات في مصر مش تلاتة بس",
-    "published": "2026-12-07T17:06:54Z"
    },
    {
     "id": "4g9Lu3i2hBc",
@@ -155,13 +141,124 @@
     "published": "2026-12-07T16:48:40Z"
    }
   ],
-  "fixed": []
+  "fixed": [
+   {
+    "id": "D8boD07Xh2I",
+    "title": "الكسوف مش كل شهر: السبب في ميل المدار",
+    "now_has_tag": false
+   },
+   {
+    "id": "PBGY_QVBV0E",
+    "title": "النيل بيصب في البحر المتوسط من فرعين",
+    "now_has_tag": false
+   },
+   {
+    "id": "2a3tQawg5iY",
+    "title": "فيه جبل في مصر بيغطيه تلج؟",
+    "now_has_tag": false
+   },
+   {
+    "id": "LCoQ6s7cBDU",
+    "title": "ليه الرمل بيصفر في الصحرا وبيبيض في الشط؟",
+    "now_has_tag": false
+   },
+   {
+    "id": "JlN4iIO7M2Y",
+    "title": "قناة السويس: صفر هويس",
+    "now_has_tag": false
+   },
+   {
+    "id": "juPNZ4buP_8",
+    "title": "الواحة اللي فيها حديد",
+    "now_has_tag": false
+   },
+   {
+    "id": "GvuB7vaK0WI",
+    "title": "فيه مدن مصرية أسماؤها اتغيرت عبر الزمن",
+    "now_has_tag": true
+   },
+   {
+    "id": "uMGohAveepc",
+    "title": "أسوان كان اسمها سييني",
+    "now_has_tag": true
+   },
+   {
+    "id": "0lOF9ewiO3M",
+    "title": "ليه بيقولوا إن الإسكندرية بتبني على مدينة تانية؟",
+    "now_has_tag": false
+   },
+   {
+    "id": "w3rQQKM8yL0",
+    "title": "راكوتيس: المدينة اللي الإسكندرية اتبنت فوقها",
+    "now_has_tag": true
+   },
+   {
+    "id": "Uzt3TCjXHX4",
+    "title": "ليه النيل بيفيض في سبتمبر؟ الحكاية بتبدأ في إثيوبيا",
+    "now_has_tag": false
+   },
+   {
+    "id": "UWSgc0ncSV0",
+    "title": "ليه النيل بيفيض في سبتمبر مش في يوليو؟",
+    "now_has_tag": false
+   },
+   {
+    "id": "EseNXJ_PKhU",
+    "title": "فيه عيون مية حلوة في وسط الصحرا الغربية",
+    "now_has_tag": true
+   },
+   {
+    "id": "KcWmqKH4ndQ",
+    "title": "ليه القمح بيتزرع في الشتاء في مصر؟",
+    "now_has_tag": true
+   },
+   {
+    "id": "xSVWoFPYLSw",
+    "title": "ليه لون رمل الصحرا الغربية بيختلف عن الشرقية؟",
+    "now_has_tag": false
+   },
+   {
+    "id": "timW27tckr8",
+    "title": "أعمق نقطة في البحر الأحمر كام متر؟",
+    "now_has_tag": false
+   },
+   {
+    "id": "4qKNJXFo5wQ",
+    "title": "إيه الفرق بين البحر الأحمر والبحر المتوسط في الملوحة؟",
+    "now_has_tag": true
+   },
+   {
+    "id": "FKvS85_MFe4",
+    "title": "القطن المصري اسمه في السوق العالمية إيه؟",
+    "now_has_tag": false
+   },
+   {
+    "id": "TfuTI4nfxDo",
+    "title": "فيه غابات تحت البحر المتوسط",
+    "now_has_tag": true
+   },
+   {
+    "id": "2gkRKT1p1XM",
+    "title": "الأهرامات في مصر مش تلاتة بس",
+    "now_has_tag": true
+   },
+   {
+    "id": "4g9Lu3i2hBc",
+    "title": "الأهرامات كانت مغطية بالحجر الأبيض",
+    "now_has_tag": false
+   },
+   {
+    "id": "A-zQO3l7MnQ",
+    "title": "الكورال في البحر الأحمر كائن حي مش حجر",
+    "now_has_tag": false
+   }
+  ]
  },
  "ganyahziyada": {
   "channel": "ganyahziyada",
-  "read_at": "2026-12-24T11:56:31+00:00",
+  "read_at": "2026-12-24T11:59:41+00:00",
   "checked": 64,
-  "with_tag": 56,
+  "with_tag": 57,
   "missing": [
    {
     "id": "hMtLAtyYN_c",
@@ -194,21 +291,57 @@
     "published": "2026-12-10T18:00:02Z"
    },
    {
-    "id": "TDe4y_AEaYY",
-    "title": "نفس مكواة تيفال: 1,699 ولا 1,759؟",
-    "published": "2026-12-08T18:00:16Z"
-   },
-   {
     "id": "y63YOdDxg-w",
     "title": "نفس مكواة تيفال FV2831E2: 1,699 في 2B و1,759 على جوميا",
     "published": "2026-12-08T18:00:01Z"
    }
   ],
-  "fixed": []
+  "fixed": [
+   {
+    "id": "hMtLAtyYN_c",
+    "title": "R50i: فرق 131 جنيه بين متجرين",
+    "now_has_tag": false
+   },
+   {
+    "id": "08u-HhdJmHA",
+    "title": "نفس سماعة أنكر R50i: 1,255 على جوميا و1,124 على نون",
+    "now_has_tag": false
+   },
+   {
+    "id": "lV1kt_Lgme4",
+    "title": "نفس باور بانك أنكر 20,000 مللي أمبير 30 واط: 2,379 في 2B و2,389 على جوميا",
+    "now_has_tag": false
+   },
+   {
+    "id": "fscLBaTDQFQ",
+    "title": "نفس الباور بانك: 2,379 ولا 2,389؟",
+    "now_has_tag": false
+   },
+   {
+    "id": "vgj-7TF-ftw",
+    "title": "نفس غلاية فيليبس HD9318/20: 2,459 على جوميا و1,899 على نون",
+    "now_has_tag": false
+   },
+   {
+    "id": "x5GE8vJtCWU",
+    "title": "نفس الغلاية: 2,459 ولا 1,899؟",
+    "now_has_tag": false
+   },
+   {
+    "id": "TDe4y_AEaYY",
+    "title": "نفس مكواة تيفال: 1,699 ولا 1,759؟",
+    "now_has_tag": true
+   },
+   {
+    "id": "y63YOdDxg-w",
+    "title": "نفس مكواة تيفال FV2831E2: 1,699 في 2B و1,759 على جوميا",
+    "now_has_tag": false
+   }
+  ]
  },
  "sakina-egypt": {
   "channel": "sakina-egypt",
-  "read_at": "2026-12-24T11:56:34+00:00",
+  "read_at": "2026-12-24T11:59:44+00:00",
   "checked": 13,
   "with_tag": 13,
   "missing": [],

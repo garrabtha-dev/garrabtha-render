@@ -77,7 +77,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--channel", required=True)
     ap.add_argument("--days", type=int, default=30)
-    ap.add_argument("--limit", type=int, default=60)
+    ap.add_argument("--limit", type=int, default=500)
     ap.add_argument("--fix", action="store_true")
     a = ap.parse_args()
 
@@ -92,12 +92,22 @@ def main():
     playlist = items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
     print("channel %s (prefix %s)" % (a.channel, prefix))
 
-    pl = call("/playlistItems", tok, part="snippet", playlistId=playlist, maxResults=50)
-    vids = []
-    for it in pl.get("items") or []:
-        s = it.get("snippet") or {}
-        vids.append({"id": (s.get("resourceId") or {}).get("videoId"),
-                     "published": s.get("publishedAt", "")})
+    # Page through the whole uploads playlist. The first version read only the
+    # newest 50 uploads, so on the bigger channels most of the window was never
+    # looked at (main, 2026-12-24: cover every video in the window).
+    vids, page = [], None
+    while True:
+        params = dict(part="snippet", playlistId=playlist, maxResults=50)
+        if page:
+            params["pageToken"] = page
+        pl = call("/playlistItems", tok, **params)
+        for it in pl.get("items") or []:
+            s = it.get("snippet") or {}
+            vids.append({"id": (s.get("resourceId") or {}).get("videoId"),
+                         "published": s.get("publishedAt", "")})
+        page = pl.get("nextPageToken")
+        if not page or len(vids) >= a.limit:
+            break
     vids = [v for v in vids if v["id"]][: a.limit]
 
     cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=a.days)

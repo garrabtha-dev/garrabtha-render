@@ -1,0 +1,70 @@
+name: comment-audit
+
+# Every public video carries the affiliate comment, or the run says which one does
+# not and why (main, 2026-12-24). Writes state/comment_audit.json, which the
+# nightly report reads, and fails loudly when a video is left without a comment.
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "Channel id (ezaytekhtar, awelmarra-eg, ganyahziyada, sakina-egypt) or all"
+        required: true
+        default: "all"
+      days:
+        description: "How far back to check public uploads"
+        required: false
+        default: "30"
+      fix:
+        description: "Post the comment where it is missing (once, then re-read)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the comments
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
+          AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
+          AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
+          GZ_CLIENT_ID: ${{ secrets.GZ_CLIENT_ID }}
+          GZ_CLIENT_SECRET: ${{ secrets.GZ_CLIENT_SECRET }}
+          GZ_REFRESH_TOKEN: ${{ secrets.GZ_REFRESH_TOKEN }}
+          SK_CLIENT_ID: ${{ secrets.SK_CLIENT_ID }}
+          SK_CLIENT_SECRET: ${{ secrets.SK_CLIENT_SECRET }}
+          SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
+          CHANNEL: ${{ github.event.inputs.channel }}
+          DAYS: ${{ github.event.inputs.days }}
+          FIX: ${{ github.event.inputs.fix }}
+        run: |
+          set -uo pipefail
+          chans="$CHANNEL"
+          [ "$chans" = "all" ] && chans="ezaytekhtar awelmarra-eg ganyahziyada sakina-egypt"
+          extra=""
+          [ "$FIX" = "true" ] && extra="--fix"
+          rc=0
+          for ch in $chans; do
+            echo "===== $ch"
+            python3 tools/comment_audit.py --channel "$ch" --days "${DAYS:-30}" $extra || rc=1
+          done
+          exit $rc
+      - name: Keep the audit
+        run: |
+          set -euo pipefail
+          git add state/comment_audit.json
+          if git diff --cached --quiet -- state/comment_audit.json; then echo "audit unchanged"; exit 0; fi
+          git config user.name "garrabtha-dev"
+          git config user.email "garrabtha-dev@users.noreply.github.com"
+          git commit -m "comment audit $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

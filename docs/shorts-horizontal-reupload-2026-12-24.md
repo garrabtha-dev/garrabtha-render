@@ -101,3 +101,25 @@ night's report.
 Packages on disk: **44** of the 58 videos; every one of them has `content.json` and
 `short.json`, so `tools/compile.py` can rebuild `episode.json` and the 9:16 cut can be
 rendered again. `tools/check_dimensions.py` must pass before the upload.
+
+## Closed: 2026-12-24, deferred as "needs remaking"
+
+The re-upload plan is closed. A re-cut is not a mechanical operation on an old
+episode; each one needs to be made again, and none of them is worth that at 0-16
+views. Measured, gate by gate:
+
+- ez-119, after the opening card was rewritten and passed gates 18, 19 and 20,
+  stopped at the listing gate: `FAIL ez-119: the prices were read 253.3 hours before
+  this point (limit 3)`. Reading today's prices would put today's numbers on cards
+  whose narration was recorded on 14 December, so the video would state two different
+  prices. The only fix is re-recording, which is a remake.
+- The other eight that passed the opening-card gate have the same problem: prices
+  read 179-237 hours ago (ez-055 179, ez-121 237, ez-122 237, ez-125 188, ez-127 191,
+  ez-130 184, gz-162 185, gz-171 188).
+- aw-084 has no listings.json, so the price gate does not apply, but its render stops
+  at: `FAIL aw-084: the long runs 30s (measured), under the 300s floor`.
+- 14 of the 58 have no package at all.
+
+So all 58 are recorded as needing a remake, deferred. This is not a failure: the gates
+stopped work that was not worth doing. What protects against a repeat is the shape
+gate (`tools/check_dimensions.py`) on every new render, and that stays.

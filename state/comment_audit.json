@@ -1,0 +1,156 @@
+{
+ "ezaytekhtar": {
+  "channel": "ezaytekhtar",
+  "read_at": "2026-12-24T09:40:13+00:00",
+  "checked": 13,
+  "with_comment": 11,
+  "missing": [
+   {
+    "id": "kp602rcGI5o",
+    "title": "تبريد اللابتوب: كام مروحة تحتاج فعلاً؟",
+    "published": "2026-12-23T14:00:46Z"
+   },
+   {
+    "id": "PJnQJiiE8tk",
+    "title": "الفرق بين مروحتين وأربع مراوح",
+    "published": "2026-12-23T14:00:10Z"
+   }
+  ],
+  "unreadable": [],
+  "fixed": true
+ },
+ "awelmarra-eg": {
+  "channel": "awelmarra-eg",
+  "read_at": "2026-12-24T09:40:17+00:00",
+  "checked": 23,
+  "with_comment": 23,
+  "missing": [],
+  "unreadable": [],
+  "fixed": true
+ },
+ "ganyahziyada": {
+  "channel": "ganyahziyada",
+  "read_at": "2026-12-24T09:40:19+00:00",
+  "checked": 0,
+  "with_comment": 0,
+  "missing": [],
+  "unreadable": [
+   {
+    "id": "2kfifABiZFE",
+    "title": "الفرق في الخط، مش في المقاس أو العدد",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "tAm0JFV3tEM",
+    "title": "نفس المقاس ونفس العدد: الفرق في إيه؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "wvMCp5SF8TY",
+    "title": "سعر اللتر بيقول الحقيقة، مش حجم العبوة",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "zVwzIyHNHIc",
+    "title": "سعر اللتر بيقول الحقيقة، مش حجم العبوة",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "H9xG3plDsaQ",
+    "title": "نفس الكيس تلات أسعار: مين الأرخص؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "NsrNw0HjLSY",
+    "title": "نفس كيس النسكافيه تلات أسعار: مين اللي بيدفع أكتر؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "ryOI46jS0x4",
+    "title": "معجون سيجنال: العبوة الكبيرة ليه أرخص للجرام؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "aMLSFNxvD28",
+    "title": "ليه الصغيرة أغلى للجرام؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "BOdq1oCbU7s",
+    "title": "مكوتين باناسونيك: 1,349 ولا 1,499؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "62mPABaKtOs",
+    "title": "مكوتين باناسونيك: 1,349 ولا 1,499؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "pZgKl9s80XY",
+    "title": "تليفزيون 55 بوصة 4K: ATA بـ15,299 ولا إل جي بـ21,899؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "u-4om7zwjJ8",
+    "title": "تليفزيون 55 بوصة: 15,299 ولا 21,899",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "AgPKY4TcpkU",
+    "title": "حلتين ضغط 6 لتر: بلاك أند ديكر بـ5,399 ولا كينوود بـ5,499؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "Uet8x0QuJ0A",
+    "title": "حلة ضغط: 5,399 ولا 5,499",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "t9g3XKepdO4",
+    "title": "سطح طبخ كهربائي: إنفراريد 2,465 ولا إندكشن 2,249؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "3WOU20ebjis",
+    "title": "سطح طبخ: إنفراريد 2,465 ولا إندكشن 2,249",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "Wm4faFGw3L0",
+    "title": "نفس المحضرة بـ1,999 ولا 2,639",
+    "why": "insufficientPermissions"
+   }
+  ],
+  "fixed": true
+ },
+ "sakina-egypt": {
+  "channel": "sakina-egypt",
+  "read_at": "2026-12-24T09:40:24+00:00",
+  "checked": 13,
+  "with_comment": 9,
+  "missing": [
+   {
+    "id": "quk-infQyRY",
+    "title": "الآية نهت عن إيه؟",
+    "published": "2026-12-23T20:00:36Z"
+   },
+   {
+    "id": "582kQ3YRJxQ",
+    "title": "يومك الوحش مش مخصوص ليك",
+    "published": "2026-12-23T20:00:30Z"
+   },
+   {
+    "id": "B1lxjJrO_C0",
+    "title": "القلب بيسكن بإيه؟ الآية بتقول حاجة واحدة",
+    "published": "2026-12-21T05:20:38Z"
+   },
+   {
+    "id": "HH7xeA1frmI",
+    "title": "القلب بيسكن بإيه؟ الآية بتقول حاجة واحدة",
+    "published": "2026-12-21T05:20:08Z"
+   }
+  ],
+  "unreadable": [],
+  "fixed": true
+ }
+}

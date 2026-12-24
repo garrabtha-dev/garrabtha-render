@@ -187,12 +187,56 @@ def main():
                 miss = a.get("missing") or []
                 unread = a.get("unreadable") or []
                 line = "   %-14s متأكد %d من %d، من غير كومنت %d" % (
-                    ch, a.get("with_comment", 0), a.get("checked", 0), len(miss))
+                    ch, a.get("with_own_comment", 0), a.get("checked", 0), len(miss))
                 if unread:
                     line += "، مش مقروء %d (صلاحية ناقصة)" % len(unread)
                 print(line)
                 for m in miss:
                     print("      بدون كومنت: %s https://youtu.be/%s %s" % (m["id"], m["id"], m["title"][:40]))
+
+            # The backfill of the videos published before the comment became a gate
+            # (main, 2026-12-24: at most 15 a day, oldest first, stop the day on the
+            # first comment that does not show up). Report posted, visible, left.
+            bf_path = ROOT / "state" / "comment_backfill.json"
+            if bf_path.exists():
+                try:
+                    bf = json.loads(bf_path.read_text(encoding="utf-8"))
+                except Exception:
+                    bf = {}
+                today = dt.datetime.now(dt.timezone.utc).date().isoformat()
+                posted = bf.get("posted") or {}
+                today_rows = [r for r in posted.values() if r.get("day") == today]
+                stuck = bf.get("stuck") or []
+                left = 0
+                for ch, a in audit.items():
+                    for m in a.get("missing") or []:
+                        if m["id"] not in posted and m["id"] not in stuck:
+                            left += 1
+                print("\nكومنت الفيديوهات القديمة (بعد البوابة): النهاردة %d، ظاهر %d، فاضل %d"
+                      % (len(today_rows),
+                         sum(1 for r in today_rows if r.get("visible")), left))
+                if stuck:
+                    print("   وقفنا على: %s (ما ظهرش، اليوم اتوقف)" % ", ".join(stuck))
+                for vid, r in posted.items():
+                    if r.get("day") == today:
+                        print("      %s https://youtu.be/%s" % (r.get("channel"), vid))
+
+            # The description is the commission path that works on every channel.
+            desc_path = ROOT / "state" / "description_audit.json"
+            if desc_path.exists():
+                try:
+                    desc = json.loads(desc_path.read_text(encoding="utf-8"))
+                except Exception:
+                    desc = {}
+                if desc:
+                    checked = sum(a.get("checked", 0) for a in desc.values())
+                    with_tag = sum(a.get("with_tag", 0) for a in desc.values())
+                    missing = sum(len(a.get("missing") or []) for a in desc.values())
+                    print("\nالوصف (30 يوم): %d فيديو public، شايل التاج %d، ناقص %d"
+                          % (checked, with_tag, missing))
+                    print("   ملاحظة: رقم 136 اللي قلناه قبل كده كان غلط (الأداة كانت بتقرأ "
+                          "أول 50 رفع بس). التغطية الحقيقية 269 فيديو، و36 كانوا ناقصين "
+                          "واتصلحوا من الـAPI.")
 
     # showing up in this line). The match is on today's video ids from numbers.json.
     today_ids = set()

@@ -63,9 +63,7 @@
    "cards/56_{shape}.png",
    "cards/57_{shape}.png",
    "cards/58_{shape}.png",
-   "cards/59_{shape}.png",
-   "cards/60_{shape}.png",
-   "cards/61_{shape}.png"
+   "cards/59_{shape}.png"
   ],
   "voice": [
    "audio/00.m4a",
@@ -127,13 +125,9 @@
    "audio/56.m4a",
    "audio/57.m4a",
    "audio/58.m4a",
-   "audio/59.m4a",
-   "audio/60.m4a",
-   "audio/61.m4a"
+   "audio/59.m4a"
   ],
   "chart_data": [
-   null,
-   null,
    null,
    null,
    null,
@@ -446,18 +440,6 @@
    {
     "headline": "ثواب الذكر",
     "bullets": []
-   },
-   {
-    "headline": "الذكر خير",
-    "bullets": [
-     "حديث أبو الدرداء"
-    ]
-   },
-   {
-    "headline": "لسانك رطب",
-    "bullets": [
-     "ذكر الله"
-    ]
    },
    {
     "headline": "الصباح والمساء",

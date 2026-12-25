@@ -1,0 +1,22 @@
+{
+ "_note": "sk11 uploaded 2026-12-25, scheduled for 20:00Z. The first comment failed the same way aw-068's did: HTTP 403 forbidden on commentThreads.insert. Main's rule (2026-12-25 09:00) applies here too: record it once, the channel counts as description-only, no retry, no asking the owner.",
+ "episode": "sk11",
+ "channel": "sakina-egypt",
+ "channel_id": "UCxC-3g835bzMyIvTZ5Ba-Ag",
+ "slot": "2026-12-25T20:00:00Z",
+ "render_run": "51749698592",
+ "ids": {
+  "16x9": "2nz_hVaBe7k",
+  "short": "d-ISRwSy7Ck"
+ },
+ "comment": {
+  "attempted_at": "2026-12-25T07:50:08Z",
+  "result": "HTTP 403 forbidden",
+  "message": "The comment thread could not be created due to insufficient permissions. The request might not be properly authorized.",
+  "domain": "youtube.commentThread",
+  "reason": "forbidden",
+  "ids_tried": ["2nz_hVaBe7k", "d-ISRwSy7Ck"]
+ },
+ "change_in_pattern": "سكينة posted comments on 2026-12-24 (sk10's ids were accepted and visible); today the same call is refused with 403, so this is the second channel to turn description-only inside 24 hours (aw was the first).",
+ "status": "description-only; recorded once in the 2026-12-25 nightly report"
+}

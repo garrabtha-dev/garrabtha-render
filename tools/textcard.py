@@ -404,10 +404,12 @@ def compose_question(image_path, out_path, question, size=(1080, 1920),
     img = Image.composite(dark, img, scrim.resize((W, H)))
     d = ImageDraw.Draw(img, "RGBA")
 
-    f = fit_font(d, shape(question), font_path, max(28, int(W * 0.088)),
-                 W - 2 * int(W * 0.09), min_px=max(22, int(W * 0.045)),
+    # main, 2026-12-25: the question can take more of the frame width - one line,
+    # as large as it fits
+    f = fit_font(d, shape(question), font_path, max(28, int(W * 0.108)),
+                 W - 2 * int(W * 0.06), min_px=max(22, int(W * 0.045)),
                  direction=DIR.get("direction"))
-    lines = wrap(d, shape(question), f, W - 2 * int(W * 0.09))
+    lines = wrap(d, shape(question), f, W - 2 * int(W * 0.06))
     line_h = int(f.size * 1.28)
     total = line_h * len(lines)
     y = int(H * 0.16)

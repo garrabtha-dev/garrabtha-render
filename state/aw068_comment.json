@@ -1,28 +1,46 @@
 {
- "_note": "aw-068 (first episode of the one-question week test) uploaded 2026-12-25, scheduled 16:00Z. The first comment could not be posted: the aw channel's authorisation answers HTTP 403 forbidden on commentThreads.insert for both ids. Main, 2026-12-25 09:00: record it once, treat the channel as description-only, no retries, no nudging the owner.",
- "episode": "aw-068",
- "channel": "awelmarra-eg",
- "channel_id": "UCXm8svdv9eljhySa9HjHPaOQ",
- "slot": "2026-12-25T16:00:00Z",
- "render_run": "51735114435",
- "ids": {
-  "16x9": "9QlSXpvlnQE",
-  "short": "2HU4NUJqLW8"
- },
- "comment": {
-  "attempted_at": "2026-12-25T06:01:31Z",
-  "result": "HTTP 403 forbidden",
-  "message": "The comment thread could not be created due to insufficient permissions. The request might not be properly authorized.",
-  "domain": "youtube.commentThread",
-  "reason": "forbidden",
-  "ids_tried": ["9QlSXpvlnQE", "2HU4NUJqLW8"]
- },
- "decision": {
-  "by": "main",
-  "at": "2026-12-25T09:00:40+02:00",
-  "rule": "a channel whose comment comes back 403 is recorded in the report once and counts as description-only: no second attempt, no asking the owner again",
-  "why_it_is_not_a_loss": "the description carries the tagged link on every video (269 of 269), so the affiliate link is not lost; the comment was an extra place for it",
-  "when_it_comes_back": "if the comment becomes the only path one day"
- },
- "status": "closed as description-only; recorded in the 2026-12-25 nightly report"
+  "_note": "aw-068 (first episode of the one-question week test) uploaded 2026-12-25, scheduled 16:00Z. The first comment could not be posted: the aw channel's authorisation answers HTTP 403 forbidden on commentThreads.insert for both ids. Main, 2026-12-25 09:00: record it once, treat the channel as description-only, no retries, no nudging the owner.",
+  "episode": "aw-068",
+  "channel": "awelmarra-eg",
+  "channel_id": "UCXm8svdv9eljhySa9HjHPaOQ",
+  "slot": "2026-12-25T16:00:00Z",
+  "render_run": "51735114435",
+  "ids": {
+    "16x9": "9QlSXpvlnQE",
+    "short": "2HU4NUJqLW8"
+  },
+  "comment": {
+    "attempted_at": "2026-12-25T06:01:31Z",
+    "result": "HTTP 403 forbidden",
+    "message": "The comment thread could not be created due to insufficient permissions. The request might not be properly authorized.",
+    "domain": "youtube.commentThread",
+    "reason": "forbidden",
+    "ids_tried": [
+      "9QlSXpvlnQE",
+      "2HU4NUJqLW8"
+    ]
+  },
+  "decision": {
+    "by": "main",
+    "at": "2026-12-25T09:00:40+02:00",
+    "rule": "a channel whose comment comes back 403 is recorded in the report once and counts as description-only: no second attempt, no asking the owner again",
+    "why_it_is_not_a_loss": "the description carries the tagged link on every video (269 of 269), so the affiliate link is not lost; the comment was an extra place for it",
+    "when_it_comes_back": "if the comment becomes the only path one day"
+  },
+  "status": "closed as description-only; recorded in the 2026-12-25 nightly report",
+  "last_flip": {
+    "at": "2026-12-25T18:30:12Z",
+    "results": {
+      "16x9": {
+        "id": "9QlSXpvlnQE",
+        "privacy": "public",
+        "synthetic": null
+      },
+      "short": {
+        "id": "2HU4NUJqLW8",
+        "privacy": "public",
+        "synthetic": null
+      }
+    }
+  }
 }

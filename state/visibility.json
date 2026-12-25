@@ -1824,6 +1824,20 @@
    "allowed": "public",
    "run_id": "51545222065",
    "note": "declared by the upload step at public"
+  },
+  "9QlSXpvlnQE": {
+   "episode": "aw-068",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "51735114435",
+   "note": "declared by the upload step at public"
+  },
+  "2HU4NUJqLW8": {
+   "episode": "aw-068",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "51735114435",
+   "note": "declared by the upload step at public"
   }
  }
 }

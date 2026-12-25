@@ -1,0 +1,16 @@
+{
+ "episode": "ez-152",
+ "read_back": {
+  "videos": [
+   "ce2_gt-EH0w"
+  ],
+  "shapes": {
+   "ce2_gt-EH0w": "short"
+  },
+  "run_id": "51781455251",
+  "privacy": "private",
+  "uploaded_at": "2026-12-25T12:00:29Z",
+  "voice_engine": "edge-tts",
+  "piper_clips": 0
+ }
+}

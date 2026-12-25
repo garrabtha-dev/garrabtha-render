@@ -1,11 +1,17 @@
 {
  "ezaytekhtar": {
   "channel": "ezaytekhtar",
-  "read_at": "2026-12-24T20:14:51+00:00",
-  "videos_in_window": 125,
-  "checked": 124,
-  "with_own_comment": 106,
+  "read_at": "2026-12-25T20:13:02+00:00",
+  "videos_in_window": 127,
+  "checked": 127,
+  "with_own_comment": 107,
   "missing": [
+   {
+    "id": "ce2_gt-EH0w",
+    "title": "غلاية استانلس ولا غلاية زجاج؟",
+    "published": "2026-12-25T14:00:11Z",
+    "threads_seen": 0
+   },
    {
     "id": "3NrhoyNP4Gk",
     "title": "R50i ولا R50i NC: تدفع 444 زيادة ليه؟",
@@ -28,6 +34,12 @@
     "id": "oU-8GolFsYY",
     "title": "ميكروويف 25 لتر: الفرق 229 جنيه",
     "published": "2026-12-11T14:00:35Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "cN0pB9YfREg",
+    "title": "مضرّبة 300 واط: كينوود ولا مينتا؟",
+    "published": "2026-12-10T14:00:34Z",
     "threads_seen": 0
    },
    {
@@ -115,22 +127,28 @@
     "threads_seen": 0
    }
   ],
-  "unreadable": [
-   {
-    "id": "cN0pB9YfREg",
-    "title": "مضرّبة 300 واط: كينوود ولا مينتا؟",
-    "why": "HTTP 400"
-   }
-  ],
+  "unreadable": [],
   "note": "read-only: a missing or unreadable result is never posted against"
  },
  "awelmarra-eg": {
   "channel": "awelmarra-eg",
-  "read_at": "2026-12-24T20:15:02+00:00",
-  "videos_in_window": 73,
-  "checked": 73,
+  "read_at": "2026-12-25T20:13:14+00:00",
+  "videos_in_window": 75,
+  "checked": 75,
   "with_own_comment": 65,
   "missing": [
+   {
+    "id": "2HU4NUJqLW8",
+    "title": "الندى على الرمل: المية جاية من الهوا",
+    "published": "2026-12-25T16:00:11Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "9QlSXpvlnQE",
+    "title": "إيه اللي بيعمل الندى على الرمل قبل الشمس؟",
+    "published": "2026-12-25T16:00:08Z",
+    "threads_seen": 0
+   },
    {
     "id": "v8vzoYfvrFs",
     "title": "ليه عيون سيوة سخنة؟",
@@ -185,7 +203,7 @@
  },
  "ganyahziyada": {
   "channel": "ganyahziyada",
-  "read_at": "2026-12-24T20:15:08+00:00",
+  "read_at": "2026-12-25T20:13:20+00:00",
   "videos_in_window": 66,
   "checked": 0,
   "with_own_comment": 0,
@@ -526,11 +544,23 @@
  },
  "sakina-egypt": {
   "channel": "sakina-egypt",
-  "read_at": "2026-12-24T20:15:11+00:00",
-  "videos_in_window": 15,
-  "checked": 15,
+  "read_at": "2026-12-25T20:13:24+00:00",
+  "videos_in_window": 17,
+  "checked": 17,
   "with_own_comment": 13,
   "missing": [
+   {
+    "id": "2nz_hVaBe7k",
+    "title": "الذكر الكثير: إمتى بالظبط؟",
+    "published": "2026-12-25T20:00:32Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "d-ISRwSy7Ck",
+    "title": "الذكر الكثير إمتى؟",
+    "published": "2026-12-25T20:00:32Z",
+    "threads_seen": 0
+   },
    {
     "id": "RDaCLHJJaGg",
     "title": "اختلافنا الغرض منه إيه؟",

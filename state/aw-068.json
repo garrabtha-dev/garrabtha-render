@@ -1,0 +1,18 @@
+{
+ "episode": "aw-068",
+ "read_back": {
+  "videos": [
+   "9QlSXpvlnQE",
+   "2HU4NUJqLW8"
+  ],
+  "shapes": {
+   "9QlSXpvlnQE": "16x9",
+   "2HU4NUJqLW8": "short"
+  },
+  "run_id": "51735114435",
+  "privacy": "private",
+  "uploaded_at": "2026-12-25T06:01:28Z",
+  "voice_engine": "edge-tts",
+  "piper_clips": 0
+ }
+}

@@ -1,169 +1,145 @@
 {
- "read_at": "2026-12-24T19:41:09Z",
- "date": "2026-12-24",
+ "read_at": "2026-12-25T19:17:05Z",
+ "date": "2026-12-25",
  "channels": {
   "ezaytekhtar": {
    "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
    "subscribers": 3,
-   "channel_views_cached": 7563,
-   "videos_total": 127,
-   "watch_date": "2026-12-23",
+   "channel_views_cached": 7701,
+   "videos_total": 128,
+   "watch_date": "2026-12-24",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
    "watch_minutes_latest": 14.0,
-   "views_latest": 92,
+   "views_latest": 85,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-21",
+   "watch_date_latest": "2026-12-22",
    "watch_window_7d": [
-    "2026-12-15",
-    "2026-12-21"
+    "2026-12-16",
+    "2026-12-22"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-21",
-   "watch_minutes_7d": 197.0,
-   "views_7d": 1507,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-22",
+   "watch_minutes_7d": 183.0,
+   "views_7d": 1324,
    "subs_gained_7d": 1,
-   "subs_per_1000_views_7d": 0.66,
-   "videos": 142,
-   "views_sum": 7632,
+   "subs_per_1000_views_7d": 0.76,
+   "videos": 143,
+   "views_sum": 7835,
    "today": [
     {
-     "id": "WHLUc2PtrWI",
+     "id": "ce2_gt-EH0w",
      "privacy": "public",
-     "views": 32,
-     "likes": 0,
-     "published": "2026-12-24T14:00:06Z",
-     "title": "الفرق بين بلوتوث 5.3 و5.4"
-    },
-    {
-     "id": "fKaOO1GiNnI",
-     "privacy": "public",
-     "views": 1,
-     "likes": 0,
-     "published": "2026-12-24T14:00:11Z",
-     "title": "الغالي بياخد إيه زيادة؟ سماعتين والفرق كبير"
-    },
-    {
-     "id": "DI6_cxdNGYM",
-     "privacy": "public",
-     "views": 46,
-     "likes": 0,
-     "published": "2026-12-24T14:00:12Z",
-     "title": "الفرق بينهم... تدفع زيادة ليه؟"
-    },
-    {
-     "id": "5lVfg-rlrKU",
-     "privacy": "public",
-     "views": 0,
-     "likes": 0,
-     "published": "2026-12-24T14:00:32Z",
-     "title": "إيربودز 5.3 وإيربودز 5.4: الفرق في إيه؟"
+     "views": 145,
+     "likes": 1,
+     "published": "2026-12-25T14:00:11Z",
+     "title": "غلاية استانلس ولا غلاية زجاج؟"
     }
    ]
   },
   "awelmarra-eg": {
    "channel_id": "UCXm8vdv9eljhySa9HjHPaOQ",
    "subscribers": 2,
-   "channel_views_cached": 9966,
-   "videos_total": 73,
-   "watch_date": "2026-12-23",
+   "channel_views_cached": 10103,
+   "videos_total": 75,
+   "watch_date": "2026-12-24",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 4.0,
-   "views_latest": 127,
+   "watch_minutes_latest": 5.0,
+   "views_latest": 120,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-20",
+   "watch_date_latest": "2026-12-22",
    "watch_window_7d": [
-    "2026-12-14",
-    "2026-12-20"
+    "2026-12-16",
+    "2026-12-22"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-20",
-   "watch_minutes_7d": 173.0,
-   "views_7d": 4746,
-   "subs_gained_7d": 1,
-   "subs_per_1000_views_7d": 0.21,
-   "videos": 78,
-   "views_sum": 10087,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-22",
+   "watch_minutes_7d": 100.0,
+   "views_7d": 2870,
+   "subs_gained_7d": 0,
+   "subs_per_1000_views_7d": 0.0,
+   "videos": 80,
+   "views_sum": 10129,
    "today": [
     {
-     "id": "mqVouTAC8no",
-     "privacy": "public",
-     "views": 120,
-     "likes": 2,
-     "published": "2026-12-24T16:00:21Z",
-     "title": "ليه عيون سيوة سخنة؟"
-    },
-    {
-     "id": "v8vzoYfvrFs",
+     "id": "9QlSXpvlnQE",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-24T16:00:36Z",
-     "title": "ليه عيون سيوة سخنة؟"
+     "published": "2026-12-25T16:00:08Z",
+     "title": "إيه اللي بيعمل الندى على الرمل قبل الشمس؟"
+    },
+    {
+     "id": "2HU4NUJqLW8",
+     "privacy": "public",
+     "views": 36,
+     "likes": 0,
+     "published": "2026-12-25T16:00:11Z",
+     "title": "الندى على الرمل: المية جاية من الهوا"
     }
    ]
   },
   "ganyahziyada": {
    "channel_id": "UCUyFKrHzfTXHlo7dj-HFqjw",
    "subscribers": 0,
-   "channel_views_cached": 4897,
+   "channel_views_cached": 5059,
    "videos_total": 66,
-   "watch_date": "2026-12-23",
+   "watch_date": "2026-12-24",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 9.0,
-   "views_latest": 177,
+   "watch_minutes_latest": 6.0,
+   "views_latest": 124,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-21",
+   "watch_date_latest": "2026-12-22",
    "watch_window_7d": [
-    "2026-12-15",
-    "2026-12-21"
+    "2026-12-16",
+    "2026-12-22"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-21",
-   "watch_minutes_7d": 48.0,
-   "views_7d": 1174,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-22",
+   "watch_minutes_7d": 50.0,
+   "views_7d": 1261,
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
    "videos": 77,
-   "views_sum": 5043,
-   "today": [
-    {
-     "id": "nkwC3rXkMFY",
-     "privacy": "public",
-     "views": 165,
-     "likes": 1,
-     "published": "2026-12-24T18:00:07Z",
-     "title": "الكبيرة أرخص للتر"
-    },
-    {
-     "id": "tWqrUXznUbg",
-     "privacy": "public",
-     "views": 0,
-     "likes": 0,
-     "published": "2026-12-24T18:00:13Z",
-     "title": "الكبيرة أرخص للتر؟ الفرق بين عبوتين شامبو"
-    }
-   ]
+   "views_sum": 5044,
+   "today": []
   },
   "sakina-egypt": {
    "channel_id": "UCxC-3g835bzMyIvTZ5Ba-Ag",
-   "subscribers": 18,
-   "channel_views_cached": 5532,
-   "videos_total": 13,
-   "watch_date": "2026-12-23",
+   "subscribers": 20,
+   "channel_views_cached": 6051,
+   "videos_total": 15,
+   "watch_date": "2026-12-24",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 7.0,
-   "views_latest": 135,
-   "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-21",
+   "watch_minutes_latest": 71.0,
+   "views_latest": 1422,
+   "subs_gained_latest": 2,
+   "watch_date_latest": "2026-12-22",
    "watch_window_7d": [
-    "2026-12-15",
-    "2026-12-21"
+    "2026-12-16",
+    "2026-12-22"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-21",
-   "watch_minutes_7d": 161.0,
-   "views_7d": 1782,
-   "subs_gained_7d": 10,
-   "subs_per_1000_views_7d": 5.61,
-   "videos": 15,
-   "views_sum": 5530,
-   "today": []
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-22",
+   "watch_minutes_7d": 225.0,
+   "views_7d": 3106,
+   "subs_gained_7d": 9,
+   "subs_per_1000_views_7d": 2.9,
+   "videos": 17,
+   "views_sum": 6048,
+   "today": [
+    {
+     "id": "2nz_hVaBe7k",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-25T07:49:57Z",
+     "title": "الذكر الكثير: إمتى بالظبط؟"
+    },
+    {
+     "id": "d-ISRwSy7Ck",
+     "privacy": "private",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-25T07:50:00Z",
+     "title": "الذكر الكثير إمتى؟"
+    }
+   ]
   }
  },
  "source": "YouTube Data API + Analytics API"

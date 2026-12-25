@@ -1,0 +1,39 @@
+{
+ "_note": "Main asked on 2026-12-25 09:52 for a per-channel permission check before treating three channels as description-only: is the upload itself still working? This is the read-only evidence. No comment was written.",
+ "checked_at": "2026-12-25T07:52-07:53Z",
+ "method": "whoami.yml (exchanges each channel's stored refresh token, prints its scopes, then one light read: channels.list mine=true). Runs: 51750649769 (YT_/ezaytekhtar), 51750659044 (AW_/awelmarra-eg), 51750667878 (GZ_/ganyahziyada), 51750677146 (SK_/sakina-egypt).",
+ "channels": {
+  "ezaytekhtar": {
+   "prefix": "YT_",
+   "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
+   "scopes": ["youtube", "youtube.force-ssl", "youtube.upload", "yt-analytics.readonly"],
+   "light_read": "ok",
+   "upload": "scope present; last upload 2026-12-24"
+  },
+  "awelmarra-eg": {
+   "prefix": "AW_",
+   "channel_id": "UCXm8svdv9eljhySa9HjHPaOQ",
+   "scopes": "the whoami run printed no scope line (the step finished green with empty output)",
+   "light_read": "not printed by that run",
+   "upload": "PROVEN TODAY: render 51735114435 uploaded 9QlSXpvlnQE and 2HU4NUJqLW8 at 06:01Z on this channel's token"
+  },
+  "ganyahziyada": {
+   "prefix": "GZ_",
+   "channel_id": "UCUyFKrHzfTXHlo7dj-HFqjw",
+   "scopes": ["youtube"],
+   "light_read": "ok",
+   "upload": "the youtube scope is the full manage scope and includes videos.insert; last upload 2026-12-24",
+   "comment": "no youtube.force-ssl, so commentThreads.insert is refused by design on this token"
+  },
+  "sakina-egypt": {
+   "prefix": "SK_",
+   "channel_id": "UCxC-3g835bzMyIvTZ5Ba-Ag",
+   "scopes": ["youtube", "youtube.force-ssl", "youtube.upload", "yt-analytics.readonly"],
+   "light_read": "ok",
+   "upload": "scope present; uploaded 2nz_hVaBe7k and d-ISRwSy7Ck at 07:50Z today",
+   "comment": "force-ssl IS present and the comment still came back 403 forbidden, so the refusal is not a missing scope on our side"
+  }
+ },
+ "conclusion": "Uploading is healthy on every channel: aw and sk uploaded today, ez and gz uploaded on 2026-12-24 with the same tokens, and the scopes that upload needs are present. Only commentThreads.insert is refused. On gz the refusal is explained by the missing force-ssl scope; on sk the scope is present and the call is still refused, which points at YouTube's own restriction on API comment creation rather than at our grant.",
+ "action_taken": "nothing written to YouTube; the three channels are recorded as description-only in the 2026-12-25 nightly report"
+}

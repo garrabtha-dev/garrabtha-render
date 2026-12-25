@@ -1,0 +1,49 @@
+name: views-48h
+
+# The measuring instrument for the awelmarra-eg one-question test (main, 2026-12-25):
+# a Short's first 48 hours, sampled once per video. Runs twice a day so a video
+# published at either slot lands inside the 44-56h window.
+on:
+  schedule:
+    - cron: "30 5 * * *"    # 07:30 Cairo
+    - cron: "30 17 * * *"   # 19:30 Cairo
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sample every video that is about 48 hours old
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
+          AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
+          AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
+          GZ_CLIENT_ID: ${{ secrets.GZ_CLIENT_ID }}
+          GZ_CLIENT_SECRET: ${{ secrets.GZ_CLIENT_SECRET }}
+          GZ_REFRESH_TOKEN: ${{ secrets.GZ_REFRESH_TOKEN }}
+          SK_CLIENT_ID: ${{ secrets.SK_CLIENT_ID }}
+          SK_CLIENT_SECRET: ${{ secrets.SK_CLIENT_SECRET }}
+          SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
+        run: |
+          set -uo pipefail
+          python3 tools/views_at_48h.py --window 44:56
+      - name: Keep the samples
+        if: always()
+        run: |
+          set -euo pipefail
+          git add state/views_48h.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "no new samples"; exit 0; fi
+          git config user.name "garrabtha-dev"
+          git config user.email "garrabtha-dev@users.noreply.github.com"
+          git commit -m "views at 48h $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

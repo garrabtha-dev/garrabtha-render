@@ -1852,6 +1852,13 @@
    "allowed": "public",
    "run_id": "51749698592",
    "note": "declared by the upload step at public"
+  },
+  "ce2_gt-EH0w": {
+   "episode": "ez-152",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "51781455251",
+   "note": "declared by the upload step at public"
   }
  }
 }

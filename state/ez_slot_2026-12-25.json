@@ -1,0 +1,27 @@
+{
+ "_note": "Why ezaytekhtar did not publish at its 14:00Z slot on 2026-12-25. Two separate refusals, both recorded with the gate's own words. Nothing was published and nothing was deleted.",
+ "slot": "2026-12-25T14:00:00Z",
+ "channel": "ezaytekhtar",
+ "refusal_1": {
+  "what": "the first pair I built (ez-083: Point PT-350 soundbar 270 vs RGB desktop speakers 339, both read live 09:55 and again 13:28 Cairo)",
+  "gate": "Listing gate (brand, review base, fresh stock), render run 51779468421",
+  "lines": [
+   "FAIL ez-083: card point (Point PT-350 — ساوند بار للكمبيوتر 6 واط) has no brand: a no-name listing is what disappears in hours",
+   "FAIL ez-083: card point has no ratings_count: the review base is the one number that says people actually bought it",
+   "FAIL ez-083: card rgb (RGB Desktop Speakers — سبيكرين للكمبيوتر، موديل X2) has no brand: a no-name listing is what disappears in hours",
+   "FAIL ez-083: card rgb has no ratings_count: the review base is the one number that says people actually bought it"
+  ],
+  "context": "I read all 40 cards in Jumia's PC-speaker category: every one is a no-name listing with 1-7 ratings. The class is not buildable under this gate, so the topic is marked rejected in the queue."
+ },
+ "refusal_2": {
+  "what": "the replacement pair (ez-152: Hoho stainless 1.5L 1500W 249, was 350, In stock, 4.1 from 5111 ratings, Official Store; Fresh EGK-17000 glass 1.7L 2200W 739, was 801, Few units left, 4.2 from 98 ratings). Both read live 13:45 Cairo. All 17 package gates pass.",
+  "gate": "Fact-check gate, render run 51780956713",
+  "line": "FAIL ez-152: the long runs 50s (measured), under the 300s floor. A long is minutes: write the sections, not six sentences.",
+  "context": "render.yml runs check_long_length.py unconditionally, so every ez episode now has to carry a 300s long. The seven-line ez packages that published up to 2026-12-24 predate that floor (it landed 2026-12-19), which is why ez-136 could go out as a 20s short-only run and this one cannot."
+ },
+ "state_of_the_work": {
+  "ez-152": "package complete, audio rendered (run 51780736607), Short measured under 20s, 17/17 package gates pass; it only needs the long floor settled",
+  "ez-083": "package kept in the repo with its live price reads; topic marked rejected in queue/ezaytekhtar.json with the listing gate's words"
+ },
+ "decision_needed": "Either the 300s long floor is relaxed for ezaytekhtar (it has been a short-only channel since 2026-12-15), or every ez episode is written as a ~600-word long from now on - which is a different amount of work per day and changes what the channel publishes."
+}

@@ -401,6 +401,13 @@ jobs:
           # Owner rule 2026-12-19: the long is minutes, not seconds. Every long
           # was running 26-51s, which is not a long video and cannot carry a
           # mid-roll. The floor is 300s measured on the audio.
+          # A short-only package has no long to measure, but only if this run really
+          # uploads the Short alone. Declaring short_only cannot smuggle a 50s long past.
+          SHORT_ONLY="$(python3 -c "import json,sys;from pathlib import Path;ep=Path('episodes')/sys.argv[1];d={};[d.update(json.loads((ep/f).read_text())) for f in ('narration.json','package.json') if (ep/f).exists()];print('1' if d.get('short_only') else '')" "$slug")"
+          if [ -n "$SHORT_ONLY" ] && [ "${{ github.event.inputs.upload_only }}" != "short" ]; then
+            echo "::error::episodes/$slug declares short_only but this run would upload a long (upload_only='${{ github.event.inputs.upload_only }}')"
+            exit 1
+          fi
           python3 tools/check_long_length.py --episode "$slug" --from-audio
           # The title is the only part of a Short most viewers read, so it has to
           # name what the Short opens on or its payoff: aw-084 published as

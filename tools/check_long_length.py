@@ -34,6 +34,26 @@ EDGE_WPS = 1.6
 AUDIO_EXT = (".m4a", ".mp3", ".wav", ".ogg")
 
 
+def short_only(ep):
+    """True when the package says it ships as a Short only.
+
+    Main, 2026-12-25: the 300s floor is about a long that ships. A package that
+    decides to publish a Short and no long has no long to measure, and a gate that
+    refuses it is refusing the wrong thing. The declaration is read from the
+    package itself, and render.yml refuses a short-only package that is dispatched
+    without upload_only=short, so the declaration cannot hide a 50s long.
+    """
+    for name in ("package.json", "narration.json"):
+        f = ep / name
+        if f.exists():
+            try:
+                if json.loads(f.read_text(encoding="utf-8")).get("short_only"):
+                    return True
+            except Exception:
+                pass
+    return False
+
+
 def clip_seconds(path):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                           "-of", "default=nw=1:nk=1", str(path)], capture_output=True, text=True)
@@ -49,6 +69,12 @@ def main():
     ap.add_argument("--from-audio", action="store_true")
     a = ap.parse_args()
     ep = ROOT / "episodes" / a.episode
+
+    if short_only(ep):
+
+        print("ok %s: short-only package, there is no long to measure" % a.episode)
+
+        return 0
     nar_p = ep / "narration.json"
     if not nar_p.exists():
         print("%s: no narration.json, nothing to measure" % a.episode)

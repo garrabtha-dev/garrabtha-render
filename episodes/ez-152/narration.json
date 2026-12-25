@@ -25,5 +25,7 @@
   "05": "والزجاج {listing.fresh.watt} واط وسعتها {fact.cap_fresh} لتر.",
   "06": "يعني الزجاج أكبر شوية وأقوى، والاستانلس أرخص بفرق كبير.",
   "07": "والتقييمات: الاستانلس عليها {listing.hoho.ratings_count} تقييم، والزجاج {listing.fresh.ratings_count}."
- }
+ },
+ "short_only": true,
+ "short_only_note": "main, 2026-12-25: today ships as a Short. From 2026-12-26 every ez episode carries a real long (600+ words) plus the Short, and this key comes off."
 }

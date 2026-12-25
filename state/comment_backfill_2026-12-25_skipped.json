@@ -1,0 +1,11 @@
+{
+ "_note": "The comment-backfill batch 2 (scheduled for 2026-12-25 12:00 Cairo, limit 15, channel=all) was NOT run. Recorded once so the nightly report can say it and so nobody reads the silence as an oversight.",
+ "decided_at": "2026-12-25T13:57:00+02:00",
+ "why": [
+  "main, 2026-12-25 09:52: «متجربش تكتب كومنت تاني على أي قناة النهاردة. سجّل بس.»",
+  "aw, gz and sk all answer HTTP 403 forbidden on commentThreads.insert (state/aw068_comment.json, state/sk11_comment.json, state/comment_permissions_2026-12-25.json); a channel=all run would stop on the first aw video it reached",
+  "the 25 Dec batch is 15 posts out of 25 left; skipping one day costs nothing a queue of old videos cares about"
+ ],
+ "next": "wakeschedule-01MAKZN4B6Y6RSFR7WBA7G2QQF (2026-12-26 12:00 Cairo) was rewritten to run ezaytekhtar only, since ez is the one channel whose comment call has not been refused",
+ "left_after_batch_1": {"ezaytekhtar": 19, "awelmarra-eg": 6, "ganyahziyada": "excluded by main's rule"}
+}

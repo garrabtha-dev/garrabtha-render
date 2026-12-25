@@ -1,0 +1,44 @@
+{
+ "read_at": "2026-12-25T09:55:00+02:00",
+ "footer": "الأسعار يوم 25 ديسمبر 2026 الساعة 09:55 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/point.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "point",
+  "02": "rgb"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للمنتجين."
+ },
+ "cards": [
+  {
+   "id": "point",
+   "img": "img/point.jpg",
+   "store": "Jumia",
+   "price": 270,
+   "was": 599,
+   "host": "jumia.com.eg",
+   "watt": 6,
+   "name": "Point PT-350 — ساوند بار للكمبيوتر 6 واط",
+   "url": "https://www.jumia.com.eg/point-pt-350-multimedia-usb-soundbar-speaker-6w-stereo-sound-for-pc-laptop-134634514.html",
+   "note": "قراءة 25 ديسمبر 2026 09:55 القاهرة: EGP 270.00 وكان EGP 599.00 (خصم 55%)، مكتوب 2 units left، Add to cart ظاهر. المواصفات على الصفحة: Model PT-350، Output Power 6W (3W × 2)، Audio Channels 2.0، Input 3.5mm AUX وUSB للطاقة، Product Dimensions 26*6*6 cm، ضمان شهر، البائع Almajd.EG بتقييم 52%."
+  },
+  {
+   "id": "rgb",
+   "img": "img/rgb.jpg",
+   "store": "Jumia",
+   "price": 339,
+   "host": "jumia.com.eg",
+   "name": "RGB Desktop Speakers — سبيكرين للكمبيوتر، موديل X2",
+   "url": "https://www.jumia.com.eg/generic-rgb-wired-desktop-speakers-with-usb-power-colorful-breathing-light-3.5mm-jack-online-volume-control-portable-pc-laptop-speakers-133940684.html",
+   "note": "قراءة 25 ديسمبر 2026 09:55 القاهرة: EGP 339.00، Add to cart ظاهر، مفيش sold out. Model X2، SKU GE810EA2GH4ATNAFAMZ، والصفحة مش كاتبة Output Power ولا القدرة في أي خانة، ومكتوب في الضمان إن الشروط بتختلف حسب المنتج."
+  }
+ ]
+}

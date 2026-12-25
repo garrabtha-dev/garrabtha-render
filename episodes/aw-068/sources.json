@@ -13,5 +13,15 @@
   "url": "https://en.wikipedia.org/wiki/Dew",
   "read_at": "2026-12-25",
   "quote": "measured values, however, rarely exceed 0.5 mm"
+ },
+ "harvest_liters": {
+  "url": "https://en.wikipedia.org/wiki/Dew",
+  "read_at": "2026-12-25",
+  "quote": "These condensers can harvest more than 200 liters (on average) of dew water per night"
+ },
+ "harvest_nights": {
+  "url": "https://en.wikipedia.org/wiki/Dew",
+  "read_at": "2026-12-25",
+  "quote": "for about 90 nights in the October-to-May dew season"
  }
 }

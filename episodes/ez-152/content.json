@@ -1,57 +1,12 @@
 {
- "template": "card_hold",
+ "template": "accessories_price_spread",
  "channel": "ezaytekhtar",
  "shape": "16x9",
  "slots": {
   "card": [
    "cards/product_{shape}.png",
-   "cards/01_{shape}.png",
-   "cards/02_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/04_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/06_{shape}.png",
-   "cards/07_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/14_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/18_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/23_{shape}.png",
-   "cards/24_{shape}.png",
-   "cards/25_{shape}.png",
-   "cards/26_{shape}.png",
-   "cards/27_{shape}.png",
-   "cards/28_{shape}.png",
-   "cards/29_{shape}.png",
-   "cards/30_{shape}.png",
-   "cards/31_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
-   "cards/product_{shape}.png",
+   "cards/hoho_{shape}.png",
+   "cards/fresh_{shape}.png",
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
@@ -66,99 +21,9 @@
    "audio/04.m4a",
    "audio/05.m4a",
    "audio/06.m4a",
-   "audio/07.m4a",
-   "audio/08.m4a",
-   "audio/09.m4a",
-   "audio/10.m4a",
-   "audio/11.m4a",
-   "audio/12.m4a",
-   "audio/13.m4a",
-   "audio/14.m4a",
-   "audio/15.m4a",
-   "audio/16.m4a",
-   "audio/17.m4a",
-   "audio/18.m4a",
-   "audio/19.m4a",
-   "audio/20.m4a",
-   "audio/21.m4a",
-   "audio/22.m4a",
-   "audio/23.m4a",
-   "audio/24.m4a",
-   "audio/25.m4a",
-   "audio/26.m4a",
-   "audio/27.m4a",
-   "audio/28.m4a",
-   "audio/29.m4a",
-   "audio/30.m4a",
-   "audio/31.m4a",
-   "audio/32.m4a",
-   "audio/33.m4a",
-   "audio/34.m4a",
-   "audio/35.m4a",
-   "audio/36.m4a",
-   "audio/37.m4a",
-   "audio/38.m4a",
-   "audio/39.m4a",
-   "audio/40.m4a",
-   "audio/41.m4a",
-   "audio/42.m4a",
-   "audio/43.m4a",
-   "audio/44.m4a",
-   "audio/45.m4a",
-   "audio/46.m4a",
-   "audio/47.m4a",
-   "audio/48.m4a",
-   "audio/49.m4a",
-   "audio/50.m4a",
-   "audio/51.m4a",
-   "audio/52.m4a"
+   "audio/07.m4a"
   ],
   "chart_data": [
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
    null,
    null,
    null,
@@ -170,267 +35,49 @@
   ],
   "card_text": [
    {
-    "headline": "1000 جنيه فرق",
+    "headline": "الفرق كام؟",
     "bullets": [
-     "لينوفو مقابل هونر"
-    ]
+     "استانلس",
+     "ولا زجاج"
+    ],
+    "image": null
    },
    null,
    null,
    {
-    "headline": "6763 قبل الخصم",
+    "headline": "الفرق",
     "bullets": [
-     "خصم 264 جنيه",
-     "فاضل 1 في المخزون"
+     "490 جنيه",
+     "حسابي أنا من السعرين"
     ],
-    "image": "img/a.jpg"
+    "image": null
+   },
+   {
+    "headline": "1500 واط",
+    "bullets": [
+     "وسعتها 1.5 لتر"
+    ],
+    "image": null
+   },
+   {
+    "headline": "2200 واط",
+    "bullets": [
+     "وسعتها 1.7 لتر"
+    ],
+    "image": null
    },
    null,
    {
-    "headline": "8 أنوية",
+    "headline": "التقييمات",
     "bullets": [
-     "ميديا تيك",
-     "معالج متوسط"
+     "5111 على الاستانلس",
+     "و98 على الزجاج"
     ],
-    "image": "img/a.jpg"
-   },
-   null,
-   null,
-   {
-    "headline": "4G LTE",
-    "bullets": [
-     "شريحة واحدة"
-    ],
-    "image": "img/a.jpg"
-   },
-   {
-    "headline": "8 ميجا",
-    "bullets": [
-     "2 ميجا أمامية"
-    ],
-    "image": "img/a.jpg"
-   },
-   {
-    "headline": "أندرويد 14",
-    "bullets": [
-     "ضمان 1 سنة"
-    ],
-    "image": "img/a.jpg"
-   },
-   {
-    "headline": "17 تقييم",
-    "bullets": [
-     "تقييم الصفحة"
-    ],
-    "image": "img/a.jpg"
-   },
-   {
-    "headline": "9450 قبل الخصم",
-    "bullets": [
-     "خصم 1951 جنيه",
-     "فاضل 2 في المخزون"
-    ],
-    "image": "img/b.jpg"
-   },
-   {
-    "headline": "90 هرتز",
-    "bullets": [
-     "8.7 بوصة IPS"
-    ],
-    "image": "img/b.jpg"
-   },
-   null,
-   {
-    "headline": "8 أنوية",
-    "bullets": [
-     "سنابدراجون"
-    ],
-    "image": "img/b.jpg"
-   },
-   {
-    "headline": "128 جيجا",
-    "bullets": [
-     "ضعف الأول",
-     "الرام 4 جيجا"
-    ],
-    "image": "img/b.jpg"
-   },
-   {
-    "headline": "7020 مللي أمبير",
-    "bullets": [
-     "365 جرام"
-    ],
-    "image": "img/b.jpg"
-   },
-   null,
-   {
-    "headline": "5 ميجا أمامية",
-    "bullets": [
-     "8 ميجا خلفية"
-    ],
-    "image": "img/b.jpg"
-   },
-   {
-    "headline": "أندرويد 15",
-    "bullets": [
-     "نسخة أحدث"
-    ]
-   },
-   {
-    "headline": "6 تقييم",
-    "bullets": [
-     "عدد صغير"
-    ]
-   },
-   {
-    "headline": "1000 جنيه",
-    "bullets": [
-     "رايحة فين؟"
-    ]
-   },
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   {
-    "headline": "1000 جنيه",
-    "bullets": [
-     "للبيت كفاية"
-    ]
-   },
-   {
-    "headline": "320 جرام",
-    "bullets": [
-     "الأخف في الإيد"
-    ],
-    "image": "img/a.jpg"
-   },
-   {
-    "headline": "128 جيجا",
-    "bullets": [
-     "من غير فلاشة"
-    ],
-    "image": "img/b.jpg"
-   },
-   {
-    "headline": "7020 مللي أمبير",
-    "bullets": [
-     "استخدام أطول"
-    ],
-    "image": "img/b.jpg"
-   },
-   {
-    "headline": "4G LTE",
-    "bullets": [
-     "في أي مكان"
-    ]
-   },
-   {
-    "headline": "1000 جنيه",
-    "bullets": [
-     "فرق يستاهل"
-    ]
-   },
-   {
-    "headline": "8 أنوية",
-    "bullets": [
-     "مش للألعاب التقيلة"
-    ]
-   },
-   {
-    "headline": "8.7 بوصة",
-    "bullets": [
-     "ينفع في الإيد"
-    ]
-   },
-   {
-    "headline": "4 جيجا",
-    "bullets": [
-     "في الاتنين"
-    ]
-   },
-   {
-    "headline": "1000 جنيه",
-    "bullets": [
-     "شريحة أو مساحة"
-    ]
-   },
-   {
-    "headline": "6499 و 7499",
-    "bullets": [
-     "النهاردة"
-    ]
-   },
-   {
-    "headline": "1 و 2",
-    "bullets": [
-     "فاضل في المخزون"
-    ]
-   },
-   {
-    "headline": "17 و 6",
-    "bullets": [
-     "عدد التقييمات"
-    ]
-   },
-   {
-    "headline": "1 سنة ضمان",
-    "bullets": [
-     "مدة الشحن مش مكتوبة"
-    ]
-   },
-   {
-    "headline": "1000 جنيه",
-    "bullets": [
-     "الفرق مش كبير"
-    ]
-   },
-   {
-    "headline": "4G LTE",
-    "bullets": [
-     "مش هتتعوض"
-    ]
-   },
-   {
-    "headline": "1000 جنيه",
-    "bullets": [
-     "الاستخدام يقرر"
-    ]
-   },
-   {
-    "headline": "1000 جنيه",
-    "bullets": [
-     "نفس المقاس",
-     "نفس الرام"
-    ]
-   },
-   {
-    "headline": "128 جيجا",
-    "bullets": [
-     "7020 مللي أمبير"
-    ],
-    "image": "img/b.jpg"
-   },
-   {
-    "headline": "1000 جنيه",
-    "bullets": [
-     "الأنسب لحالتك"
-    ]
-   },
-   {
-    "headline": "6499 و 7499",
-    "bullets": [
-     "قارن بالنهاردة"
-    ]
+    "image": null
    }
   ],
-  "badge": "مقارنة كاملة",
+  "badge": "استانلس ولا زجاج",
   "spec_label": "مراجعة أسعار - مش تجربة عملية",
-  "spec_footnote": "الأسعار لحظة القراءة، وبتتغير"
+  "spec_footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير"
  }
 }

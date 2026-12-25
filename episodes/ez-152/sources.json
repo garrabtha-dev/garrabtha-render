@@ -1,167 +1,47 @@
 {
- "price_a": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "EGP 6,499.00"
+ "hoho_price": {
+  "url": "https://www.jumia.com.eg/hoho-stainless-steel-electric-kettle-1.5l-silver-14155091.html",
+  "read_at": "2026-12-25T13:45:00+02:00",
+  "quote": "EGP 249.00 / EGP 350.00 / In stock"
  },
- "was_a": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "EGP 6,763.00"
+ "fresh_price": {
+  "url": "https://www.jumia.com.eg/fresh-egk-17000-electric-glass-kettle-1.7-liter-transparent-and-black-2200watt-130320744.html",
+  "read_at": "2026-12-25T13:45:00+02:00",
+  "quote": "EGP 739.00 / EGP 801.00 / Few units left"
  },
- "units_a": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "1 units left"
+ "hoho_watt": {
+  "url": "https://www.jumia.com.eg/hoho-stainless-steel-electric-kettle-1.5l-silver-14155091.html",
+  "read_at": "2026-12-25T13:45:00+02:00",
+  "quote": "1500W power ensures rapid boiling"
  },
- "price_b": {
-  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-  "read_at": "2026-12-19",
-  "quote": "EGP 7,499.00"
+ "fresh_watt": {
+  "url": "https://www.jumia.com.eg/fresh-egk-17000-electric-glass-kettle-1.7-liter-transparent-and-black-2200watt-130320744.html",
+  "read_at": "2026-12-25T13:45:00+02:00",
+  "quote": "1.7 Liter - Transparent And Black 2200WATT"
  },
- "was_b": {
-  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-  "read_at": "2026-12-19",
-  "quote": "EGP 9,450.00"
+ "cap_hoho": {
+  "url": "https://www.jumia.com.eg/hoho-stainless-steel-electric-kettle-1.5l-silver-14155091.html",
+  "read_at": "2026-12-25T13:45:00+02:00",
+  "quote": "Hoho Stainless Steel Electric Kettle - 1.5L - Silver"
  },
- "units_b": {
-  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-  "read_at": "2026-12-19",
-  "quote": "2 units left"
+ "cap_fresh": {
+  "url": "https://www.jumia.com.eg/fresh-egk-17000-electric-glass-kettle-1.7-liter-transparent-and-black-2200watt-130320744.html",
+  "read_at": "2026-12-25T13:45:00+02:00",
+  "quote": "Fresh EGK-17000 Electric Glass Kettle - 1.7 Liter"
+ },
+ "hoho_ratings": {
+  "url": "https://www.jumia.com.eg/hoho-stainless-steel-electric-kettle-1.5l-silver-14155091.html",
+  "read_at": "2026-12-25T13:45:00+02:00",
+  "quote": "4.1 out of 5 (5111 verified ratings)"
+ },
+ "fresh_ratings": {
+  "url": "https://www.jumia.com.eg/fresh-egk-17000-electric-glass-kettle-1.7-liter-transparent-and-black-2200watt-130320744.html",
+  "read_at": "2026-12-25T13:45:00+02:00",
+  "quote": "4.2 out of 5 (98 verified ratings)"
  },
  "gap": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "EGP 6,499.00 | EGP 7,499.00"
- },
- "screen": {
-  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-  "read_at": "2026-12-19",
-  "quote": "Display Size: 8.7 Inch"
- },
- "res": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "Display Resolution In Pixels: 1340x800"
- },
- "res_short": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "Display Resolution In Pixels: 1340x800"
- },
- "ram": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "RAM Capacity: 4GB"
- },
- "storage_a": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "Capacity: 64GB"
- },
- "storage_b": {
-  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-  "read_at": "2026-12-19",
-  "quote": "Capacity: 128GB"
- },
- "battery_a": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "Battery Capacity: 5100 mAh"
- },
- "battery_b": {
-  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-  "read_at": "2026-12-19",
-  "quote": "Battery Capacity: 7020 mAh"
- },
- "weight_a": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "Weight: 320 gram"
- },
- "weight_b": {
-  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-  "read_at": "2026-12-19",
-  "quote": "Weight: 365 gram"
- },
- "weight_gap": {
-  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-  "read_at": "2026-12-19",
-  "quote": "Weight: 365 gram | Weight: 320 gram"
- },
- "hz_a": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "Display Type: IPS, 60Hz"
- },
- "hz_b": {
-  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-  "read_at": "2026-12-19",
-  "quote": "Display Type: IPS LCD, 90Hz"
- },
- "cam_main": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "Main Camera: 8 MP"
- },
- "cam_front_a": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "Front Camera: 2 MP"
- },
- "cam_front_b": {
-  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-  "read_at": "2026-12-19",
-  "quote": "Front Camera: 5 MP"
- },
- "rating_a": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "VERIFIED RATINGS (17)"
- },
- "rating_b": {
-  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-  "read_at": "2026-12-19",
-  "quote": "VERIFIED RATINGS (6)"
- },
- "warranty_a": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "Warranty : 1 years"
- },
- "listings": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19",
-  "quote": "EGP 6,499.00"
- },
- "disc_a": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19T23:22:00+02:00",
-  "quote": "EGP 6,499.00  EGP 6,763.00 4%"
- },
- "disc_b": {
-  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-  "read_at": "2026-12-19T23:22:00+02:00",
-  "quote": "EGP 7,499.00  EGP 9,450.00 21%"
- },
- "battery_gap": {
-  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-  "read_at": "2026-12-19T23:22:00+02:00",
-  "quote": "Battery Capacity: 5100 mAh ... Battery Capacity: 7020 mAh"
- },
- "cam_front_gap": {
-  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-  "read_at": "2026-12-19T23:22:00+02:00",
-  "quote": "Front Camera: 2 MP ... Front Camera: 5 MP"
- },
- "os_a": {
-  "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-  "read_at": "2026-12-19T23:22:00+02:00",
-  "quote": "Operating System Version: Android 14 Upgradable to 15"
- },
- "os_b": {
-  "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-  "read_at": "2026-12-19T23:22:00+02:00",
-  "quote": "Operating System Version: Android 15, MagicOS 9"
+  "url": "https://www.jumia.com.eg/fresh-egk-17000-electric-glass-kettle-1.7-liter-transparent-and-black-2200watt-130320744.html",
+  "read_at": "2026-12-25T13:45:00+02:00",
+  "quote": "computed: fresh 739 - hoho 249 = 490, both read on their own pages at 13:45 Cairo"
  }
 }

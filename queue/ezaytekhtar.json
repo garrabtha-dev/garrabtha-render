@@ -2021,9 +2021,9 @@
    "script": null,
    "cards": null,
    "package": null,
-   "status": "pending_vote",
+   "status": "rejected",
    "check_urls": "https://www.jumia.com.eg/point-pt-350-multimedia-usb-soundbar-speaker-6w-stereo-sound-for-pc-laptop-134634514.html|https://www.jumia.com.eg/generic-rgb-wired-desktop-speakers-with-usb-power-colorful-breathing-light-3.5mm-jack-online-volume-control-portable-pc-laptop-speakers-133940684.html",
-   "note": "harvested e2_speakers 2026-12-13 from a live category page: Point PT-350 Multimedia USB Soundbar Spe 270 EGP, RGB Wired Desktop Speakers with USB Powe 469 EGP. Stock and price must be re-read at build.",
+   "note": "harvested e2_speakers 2026-12-13 from a live category page: Point PT-350 Multimedia USB Soundbar Spe 270 EGP, RGB Wired Desktop Speakers with USB Powe 469 EGP. Stock and price must be re-read at build. | REFUSED 2026-12-25 by the listing gate, verbatim: \"card point has no ratings_count: the review base is the one number that says people actually bought it\" and the same for rgb (the speakers pair: Point PT-350 with 1 verified rating, the RGB speakers with no brand at all). The whole PC-speaker category on Jumia is no-name listings with 1-7 ratings, so this class is not buildable under the gate. The slot went to ez-152 instead (two branded kettles with 5111 and 98 ratings).",
    "vote": {
     "chatgpt": {
      "vote": "yes",
@@ -3510,6 +3510,25 @@
     "I2pkoeK8-OM",
     "LMgotpOYBK8"
    ]
+  },
+  {
+   "id": "ez-152",
+   "day": null,
+   "channel": "ezaytekhtar",
+   "title": "غلاية استانلس ولا غلاية زجاج؟",
+   "hook": "الاستانلس بـ249 والزجاج بـ739، والفرق مش في السعة بس.",
+   "script": null,
+   "cards": null,
+   "package": "episodes/ez-152",
+   "status": "building",
+   "check_urls": "https://www.jumia.com.eg/hoho-stainless-steel-electric-kettle-1.5l-silver-14155091.html|https://www.jumia.com.eg/fresh-egk-17000-electric-glass-kettle-1.7-liter-transparent-and-black-2200watt-130320744.html",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   },
+   "note": "built 2026-12-25 from two live reads at 13:45 Cairo: Hoho 1.5L 1500W 249 (was 350, In stock, 4.1/5 from 5111 ratings, Official Store) and Fresh EGK-17000 glass 1.7L 2200W 739 (was 801, Few units left, 4.2/5 from 98). Gap 490. The Fresh page's flash sale starts 30 Dec, so the price read is a normal price. The vote is recorded as missing: the gate is facts, not the vote (docs/topic-approval.md)."
   }
  ],
  "vote_batches": [

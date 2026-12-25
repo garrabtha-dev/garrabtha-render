@@ -1,70 +1,52 @@
 {
- "_note": "تابلوتين 8.7 بوصة. كل رقم من صفحة الإعلان نفسه، مقروءة لايف في المتصفح 2026-12-19 22:16 القاهرة.",
- "read_at": "2026-12-19T22:16:00+02:00",
- "footer": "الأسعار يوم 19 ديسمبر 2026 الساعة 22:16 القاهرة — لحظة قراءة، وبتتغير",
- "hero": "img/a.jpg",
+ "read_at": "2026-12-25T13:45:00+02:00",
+ "footer": "الأسعار يوم 25 ديسمبر 2026 الساعة 13:45 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/hoho.jpg",
  "channel": "ezaytekhtar",
- "template": "card_hold",
+ "template": "accessories_price_spread",
  "default_card": "product",
  "skip_clips": [],
  "groups": [],
- "clip_cards": {},
+ "clip_cards": {
+  "01": "hoho",
+  "02": "fresh"
+ },
  "line_cards": {},
  "charts": {},
  "amazon": {
   "state": "amazon_not_checked",
-  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للتابلوتين دول."
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للمنتجين."
  },
  "cards": [
   {
-   "id": "a",
-   "img": "img/a.jpg",
+   "id": "hoho",
+   "img": "img/hoho.jpg",
    "store": "Jumia",
-   "price": 6499,
-   "was": 6763,
+   "price": 249,
+   "was": 350,
    "host": "jumia.com.eg",
-   "name": "لينوفو Tab One 64GB",
-   "url": "https://www.jumia.com.eg/lenovo-tab-one-tablet-single-sim-64gb-4gb-ram-4g-lte-luna-grey-with-clear-case-133958073.html",
-   "note": "الصفحة 22:16 القاهرة: EGP 6,499.00، وكان EGP 6,763.00، 1 unit left، تقييم 4.5 من 5 (17 تقييم)."
+   "brand": "Hoho",
+   "ratings_count": 5111,
+   "watt": 1500,
+   "stock": "In stock",
+   "name": "Hoho — غلاية استانلس 1.5 لتر",
+   "url": "https://www.jumia.com.eg/hoho-stainless-steel-electric-kettle-1.5l-silver-14155091.html",
+   "note": "قراءة 25 ديسمبر 2026 13:45 القاهرة: EGP 249.00 وكان EGP 350.00 (خصم 29%)، مكتوب In stock، 4.1 من 5 من 5111 تقييم موثّق، Official Store. Model ELECKETTLE1.5، 1500 واط، 220 فولت، استانلس ستيل، صناعة مصر، والمقاس 190×190×220 مم."
   },
   {
-   "id": "b",
-   "img": "img/b.jpg",
+   "id": "fresh",
+   "img": "img/fresh.jpg",
    "store": "Jumia",
-   "price": 7499,
-   "was": 9450,
+   "price": 739,
+   "was": 801,
    "host": "jumia.com.eg",
-   "name": "هونر Pad X7 128GB",
-   "url": "https://www.jumia.com.eg/honor-pad-x7-tablet-128gb-4gb-ram-wi-fi-only-grey-133654314.html",
-   "note": "الصفحة 22:16 القاهرة: EGP 7,499.00، وكان EGP 9,450.00، 2 units left، تقييم 4.8 من 5 (6 تقييم)."
+   "brand": "Fresh",
+   "ratings_count": 98,
+   "watt": 2200,
+   "stock": "Few units left",
+   "name": "Fresh EGK-17000 — غلاية زجاج 1.7 لتر",
+   "url": "https://www.jumia.com.eg/fresh-egk-17000-electric-glass-kettle-1.7-liter-transparent-and-black-2200watt-130320744.html",
+   "note": "قراءة 25 ديسمبر 2026 13:45 القاهرة: EGP 739.00 وكان EGP 801.00 (خصم 8%)، مكتوب Few units left، 4.2 من 5 من 98 تقييم. زجاج 1.7 لتر و2200 واط. الصفحة فيها فلاش سيل بيبدأ 30 ديسمبر، فالسعر الحالي مش سعر فلاش."
   }
- ],
- "facts": {
-  "price_a": 6499,
-  "price_b": 7499,
-  "gap": 1000,
-  "was_a": 6763,
-  "was_b": 9450,
-  "storage_a": 64,
-  "storage_b": 128,
-  "ram": 4,
-  "battery_a": 5100,
-  "battery_b": 7020,
-  "weight_a": 320,
-  "weight_b": 365,
-  "hz_a": 60,
-  "hz_b": 90,
-  "warranty_a": 1,
-  "rating_a": 17,
-  "rating_b": 6,
-  "screen": "8.7",
-  "res": "1340",
-  "units_a": 1,
-  "units_b": 2,
-  "res_short": 800,
-  "cam_main": 8,
-  "cam_front_a": 2,
-  "cam_front_b": 5,
-  "weight_gap": 45
- }
+ ]
 }

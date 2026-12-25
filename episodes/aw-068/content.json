@@ -1,0 +1,233 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png",
+   "cards/06_{shape}.png",
+   "cards/07_{shape}.png",
+   "cards/08_{shape}.png",
+   "cards/09_{shape}.png",
+   "cards/10_{shape}.png",
+   "cards/11_{shape}.png",
+   "cards/12_{shape}.png",
+   "cards/13_{shape}.png",
+   "cards/14_{shape}.png",
+   "cards/15_{shape}.png",
+   "cards/16_{shape}.png",
+   "cards/17_{shape}.png",
+   "cards/18_{shape}.png",
+   "cards/19_{shape}.png",
+   "cards/20_{shape}.png",
+   "cards/21_{shape}.png",
+   "cards/22_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "إيه اللي بيعمل الندى على الرمل قبل الشمس؟",
+    "bullets": []
+   },
+   {
+    "headline": "الندى نقط مية",
+    "bullets": [
+     "على سطح مكشوف",
+     "من التكاثف"
+    ]
+   },
+   {
+    "headline": "السطح هو اللي بيبرد",
+    "bullets": [
+     "مش الهوا",
+     "بيسيب حرارته بالإشعاع"
+    ]
+   },
+   {
+    "headline": "نقطة الندى",
+    "bullets": [
+     "الدرجة اللي بيتكثف عندها البخار"
+    ]
+   },
+   {
+    "headline": "خسارة أكتر من المكسب",
+    "bullets": [
+     "إشعاع خارج",
+     "شمس داخلة",
+     "الليل الصافي بيزوّدها"
+    ]
+   },
+   {
+    "headline": "سما صافية",
+    "bullets": [
+     "مفيش سحاب يحبس الحرارة"
+    ]
+   },
+   {
+    "headline": "الليل الهادي أحسن",
+    "bullets": [
+     "الهوا بينقل دافي للأسطح الباردة"
+    ]
+   },
+   {
+    "headline": "توصيل ضعيف",
+    "bullets": [
+     "مفيش حرارة من تحت"
+    ]
+   },
+   {
+    "headline": "فين بيظهر؟",
+    "bullets": [
+     "الحشيش والورق",
+     "والحديد والسطوح"
+    ]
+   },
+   {
+    "headline": "الرمل زي الحشيش",
+    "bullets": [
+     "اللي بيبرد هو السطح"
+    ]
+   },
+   {
+    "headline": "ليل الصحرا",
+    "bullets": [
+     "الحرارة تروح بسرعة",
+     "تحت سما صافية"
+    ]
+   },
+   {
+    "headline": "أبرد ساعة",
+    "bullets": [
+     "حوالين الفجر",
+     "مش بعد نص الليل"
+    ]
+   },
+   {
+    "headline": "الشمس بتبخّره",
+    "bullets": [
+     "الندى خد الليل كله"
+    ]
+   },
+   {
+    "headline": "مش سحاب ولا شبورة",
+    "bullets": [
+     "دول في الهوا",
+     "الندى على سطح"
+    ]
+   },
+   {
+    "headline": "لو برد أكتر",
+    "bullets": [
+     "بيبقى صقيع"
+    ]
+   },
+   {
+    "headline": "نص ملليمتر في الليلة",
+    "bullets": [
+     "والأقصى النظري صفر فاصلة تمانية ملليمتر"
+    ]
+   },
+   {
+    "headline": "ملليمتر = لتر في المتر",
+    "bullets": [
+     "نص لتر على المتر المربع"
+    ]
+   },
+   {
+    "headline": "صحرا النقب",
+    "bullets": [
+     "الندى نص مياه أنواع النبات السائدة"
+    ]
+   },
+   {
+    "headline": "نباتات بتستفيد",
+    "bullets": [
+     "الأشنة وشجر الصنوبر الصغير"
+    ]
+   },
+   {
+    "headline": "ندى الهوا وندى الأرض",
+    "bullets": [
+     "التقطير من التربة"
+    ]
+   },
+   {
+    "headline": "الدروسوميتر",
+    "bullets": [
+     "بيقيس الجاهزية مش النازل"
+    ]
+   },
+   {
+    "headline": "مش بديل للمطر",
+    "bullets": [
+     "المعدل السنوي صغير"
+    ]
+   },
+   {
+    "headline": "الخلاصة",
+    "bullets": [
+     "سطح بارد",
+     "سما صافية",
+     "وليلة هادية"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "",
+  "spec_footnote": "المصدر: ويكيبيديا (Dew، Diurnal temperature variation، Desert climate)، مقروءة 25 ديسمبر 2026"
+ }
+}

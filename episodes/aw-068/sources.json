@@ -1,0 +1,17 @@
+{
+ "card_source": {
+  "url": "https://en.wikipedia.org/wiki/Dew",
+  "read_at": "2026-12-25",
+  "quote": "As the exposed surface cools by radiating its heat, atmospheric moisture condenses at a rate greater than that at which it can evaporate"
+ },
+ "dew_max_mm": {
+  "url": "https://en.wikipedia.org/wiki/Dew",
+  "read_at": "2026-12-25",
+  "quote": "dew amounts can reach a theoretical maximum of about 0.8 mm per night"
+ },
+ "dew_usual_mm": {
+  "url": "https://en.wikipedia.org/wiki/Dew",
+  "read_at": "2026-12-25",
+  "quote": "measured values, however, rarely exceed 0.5 mm"
+ }
+}

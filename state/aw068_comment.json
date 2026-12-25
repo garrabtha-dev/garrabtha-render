@@ -1,0 +1,27 @@
+{
+ "_note": "aw-068 (the first episode of the one-question week test) uploaded 2026-12-25, scheduled for 16:00Z. The first comment could not be posted: the aw channel's authorisation answers HTTP 403 forbidden on commentThreads.insert for both ids. Recorded here because the comment is a gate (main, 2026-12-24): a video may go live without one only if the failure is known and named in the nightly report.",
+ "episode": "aw-068",
+ "channel": "awelmarra-eg",
+ "channel_id": "UCXm8svdv9eljhySa9HjHPaOQ",
+ "slot": "2026-12-25T16:00:00Z",
+ "render_run": "51735114435",
+ "ids": {
+  "16x9": "9QlSXpvlnQE",
+  "short": "2HU4NUJqLW8"
+ },
+ "comment": {
+  "attempted_at": "2026-12-25T06:01:31Z",
+  "result": "HTTP 403 forbidden",
+  "message": "The comment thread could not be created due to insufficient permissions. The request might not be properly authorized.",
+  "domain": "youtube.commentThread",
+  "reason": "forbidden",
+  "ids_tried": ["9QlSXpvlnQE", "2HU4NUJqLW8"],
+  "read": "the render workflow's Post the first comment step, continue-on-error, so the upload stayed green"
+ },
+ "retry": {
+  "plan": "one retry through comment-backfill.yml on awelmarra-eg after the 16:00Z publish; it posts the same affiliate comment and stops on the first error",
+  "expected": "the same 403 unless the aw channel grant is re-authorised with a comment scope (youtube.force-ssl); this is a credential problem, not a content problem",
+  "rule": "never post a second comment once one lands"
+ },
+ "why_it_matters": "every aw video since 2026-12-24 has had the same failure (aw-079's comment ids were accepted but never became visible), so the comment gate cannot pass on this channel until the grant changes"
+}

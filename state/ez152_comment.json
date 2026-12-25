@@ -1,16 +1,28 @@
 {
- "_note": "ez-152 (short-only run, the first ez slot after main's 2026-12-25 gate ruling) uploaded its Short and the first comment was refused with the same 403 the other three channels give. Recorded once, description-only, no retry, per main's rule.",
- "episode": "ez-152",
- "channel": "ezaytekhtar",
- "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
- "slot": "2026-12-25T14:00:00Z",
- "render_run": "51781455251",
- "ids": {"short": "ce2_gt-EH0w"},
- "comment": {
-  "attempted_at": "2026-12-25T12:00:32Z",
-  "result": "HTTP 403 forbidden on commentThreads.insert",
-  "note": "ez holds youtube.force-ssl (state/comment_permissions_2026-12-25.json), and posted comments on 2026-12-24, so this is YouTube refusing the call, not a scope we are missing"
- },
- "pattern": "all four channels now refuse commentThreads.insert: aw and sk today, gz since before, ez today. The description carries the tagged amazon.eg link on every video, so the affiliate link is not lost.",
- "status": "description-only; recorded in the 2026-12-25 nightly report"
+  "_note": "ez-152 (short-only run, the first ez slot after main's 2026-12-25 gate ruling) uploaded its Short and the first comment was refused with the same 403 the other three channels give. Recorded once, description-only, no retry, per main's rule.",
+  "episode": "ez-152",
+  "channel": "ezaytekhtar",
+  "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
+  "slot": "2026-12-25T14:00:00Z",
+  "render_run": "51781455251",
+  "ids": {
+    "short": "ce2_gt-EH0w"
+  },
+  "comment": {
+    "attempted_at": "2026-12-25T12:00:32Z",
+    "result": "HTTP 403 forbidden on commentThreads.insert",
+    "note": "ez holds youtube.force-ssl (state/comment_permissions_2026-12-25.json), and posted comments on 2026-12-24, so this is YouTube refusing the call, not a scope we are missing"
+  },
+  "pattern": "all four channels now refuse commentThreads.insert: aw and sk today, gz since before, ez today. The description carries the tagged amazon.eg link on every video, so the affiliate link is not lost.",
+  "status": "description-only; recorded in the 2026-12-25 nightly report",
+  "last_flip": {
+    "at": "2026-12-25T14:41:50Z",
+    "results": {
+      "short": {
+        "id": "ce2_gt-EH0w",
+        "privacy": "public",
+        "synthetic": null
+      }
+    }
+  }
 }

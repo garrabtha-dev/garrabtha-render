@@ -8,16 +8,16 @@
 >
 > للتحديث: `python3 tools/gen_script.py --episode ez-083`
 
-وقت القراءة: 2026-12-25T09:55:00+02:00
+وقت القراءة: 2026-12-25T13:28:00+02:00
 
-الطابع على الشرائح: الأسعار يوم 25 ديسمبر 2026 الساعة 09:55 القاهرة — لحظة قراءة، وبتتغير
+الطابع على الشرائح: الأسعار يوم 25 ديسمبر 2026 الساعة 13:28 القاهرة — لحظة قراءة، وبتتغير
 
 ## الأسعار
 
 | المتجر | السعر | اللي على الصفحة | ملاحظة | الرابط |
 |---|---|---|---|---|
-| Jumia | 270 | كان 599 | قراءة 25 ديسمبر 2026 09:55 القاهرة: EGP 270.00 وكان EGP 599.00 (خصم 55%)، مكتوب 2 units left، Add to cart ظاهر. المواصفات على الصفحة: Model PT-350، Output Power 6W (3W × 2)، Audio Channels 2.0، Input 3.5mm AUX وUSB للطاقة، Product Dimensions 26*6*6 cm، ضمان شهر، البائع Almajd.EG بتقييم 52%. | https://www.jumia.com.eg/point-pt-350-multimedia-usb-soundbar-speaker-6w-stereo-sound-for-pc-laptop-134634514.html |
-| Jumia | 339 |  | قراءة 25 ديسمبر 2026 09:55 القاهرة: EGP 339.00، Add to cart ظاهر، مفيش sold out. Model X2، SKU GE810EA2GH4ATNAFAMZ، والصفحة مش كاتبة Output Power ولا القدرة في أي خانة، ومكتوب في الضمان إن الشروط بتختلف حسب المنتج. | https://www.jumia.com.eg/generic-rgb-wired-desktop-speakers-with-usb-power-colorful-breathing-light-3.5mm-jack-online-volume-control-portable-pc-laptop-speakers-133940684.html |
+| Jumia | 270 | كان 599 | قراءة 25 ديسمبر 2026 13:28 القاهرة: EGP 270.00 وكان EGP 599.00 (خصم 55%)، مكتوب 2 units left، Add to cart ظاهر. Model PT-350، Output Power 6W (3W × 2)، Audio Channels 2.0، Input 3.5mm AUX وUSB للطاقة، Product Dimensions 26*6*6 cm، ضمان شهر، البائع Almajd.EG بتقييم 52%. | https://www.jumia.com.eg/point-pt-350-multimedia-usb-soundbar-speaker-6w-stereo-sound-for-pc-laptop-134634514.html |
+| Jumia | 339 |  | قراءة 25 ديسمبر 2026 13:28 القاهرة: EGP 339.00، Add to cart ظاهر، مفيش sold out. Model X2، SKU GE810EA2GH4ATNAFAMZ، والصفحة مش كاتبة Output Power ولا القدرة في أي خانة. | https://www.jumia.com.eg/generic-rgb-wired-desktop-speakers-with-usb-power-colorful-breathing-light-3.5mm-jack-online-volume-control-portable-pc-laptop-speakers-133940684.html |
 
 ## السكريبت
 

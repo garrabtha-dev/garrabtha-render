@@ -1,0 +1,15 @@
+{
+ "_note": "main, 2026-12-25 21:14: stop the remaining comment batches. All four channels refused commentThreads.insert inside 24 hours of 15 comments landing on 2026-12-24, and sk holds youtube.force-ssl and had a comment accepted at 22:16 on 24 Dec, so this is YouTube's own limit, not a scope we are missing. No retries, no batches, nothing asked of Marwan. One single comment is to be tried after 48-72 hours.",
+ "decided_at": "2026-12-25T21:14:00+02:00",
+ "stopped": {
+  "wakeschedule-01MAKZN4B6Y6RSFR7WBA7G2QQF": "deleted - it would have run the 26 Dec batch on ez",
+  "wakeschedule-01MAKZN0DX3JZC5JQSX6GN4ZQH": "already fired on 25 Dec and was not run (state/comment_backfill_2026-12-25_skipped.json)"
+ },
+ "left_in_the_backlog": {"ezaytekhtar": 19, "awelmarra-eg": 6, "ganyahziyada": "excluded by main's rule", "total": 25},
+ "one_probe": {
+  "when": "48-72 hours after 2026-12-25, i.e. 2026-12-27 22:00 Cairo at the earliest",
+  "what": "one comment on one old ez video, read back on the watch page",
+  "if_refused": "record it and stop for good; the description carries the tagged link on every video"
+ },
+ "the_15_that_landed": "2026-12-24 batch 1: 15 posted on ezaytekhtar, all visible on the page at the time"
+}

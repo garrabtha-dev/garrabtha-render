@@ -1,5 +1,5 @@
 {
- "_note": "aw-068 (the first episode of the one-question week test) uploaded 2026-12-25, scheduled for 16:00Z. The first comment could not be posted: the aw channel's authorisation answers HTTP 403 forbidden on commentThreads.insert for both ids. Recorded here because the comment is a gate (main, 2026-12-24): a video may go live without one only if the failure is known and named in the nightly report.",
+ "_note": "aw-068 (first episode of the one-question week test) uploaded 2026-12-25, scheduled 16:00Z. The first comment could not be posted: the aw channel's authorisation answers HTTP 403 forbidden on commentThreads.insert for both ids. Main, 2026-12-25 09:00: record it once, treat the channel as description-only, no retries, no nudging the owner.",
  "episode": "aw-068",
  "channel": "awelmarra-eg",
  "channel_id": "UCXm8svdv9eljhySa9HjHPaOQ",
@@ -15,13 +15,14 @@
   "message": "The comment thread could not be created due to insufficient permissions. The request might not be properly authorized.",
   "domain": "youtube.commentThread",
   "reason": "forbidden",
-  "ids_tried": ["9QlSXpvlnQE", "2HU4NUJqLW8"],
-  "read": "the render workflow's Post the first comment step, continue-on-error, so the upload stayed green"
+  "ids_tried": ["9QlSXpvlnQE", "2HU4NUJqLW8"]
  },
- "retry": {
-  "plan": "one retry through comment-backfill.yml on awelmarra-eg after the 16:00Z publish; it posts the same affiliate comment and stops on the first error",
-  "expected": "the same 403 unless the aw channel grant is re-authorised with a comment scope (youtube.force-ssl); this is a credential problem, not a content problem",
-  "rule": "never post a second comment once one lands"
+ "decision": {
+  "by": "main",
+  "at": "2026-12-25T09:00:40+02:00",
+  "rule": "a channel whose comment comes back 403 is recorded in the report once and counts as description-only: no second attempt, no asking the owner again",
+  "why_it_is_not_a_loss": "the description carries the tagged link on every video (269 of 269), so the affiliate link is not lost; the comment was an extra place for it",
+  "when_it_comes_back": "if the comment becomes the only path one day"
  },
- "why_it_matters": "every aw video since 2026-12-24 has had the same failure (aw-079's comment ids were accepted but never became visible), so the comment gate cannot pass on this channel until the grant changes"
+ "status": "closed as description-only; recorded in the 2026-12-25 nightly report"
 }

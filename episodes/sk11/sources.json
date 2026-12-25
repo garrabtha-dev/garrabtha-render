@@ -1,0 +1,12 @@
+{
+ "quran": {
+  "url": "https://tanzil.net",
+  "read_at": "2026-12-25T09:00:00+02:00",
+  "quote": "Tanzil Quran Text (Uthmani v1.1), references/quran.json — سورة الأحزاب ٣٣: ٤١-٤٢"
+ },
+ "tafsir": {
+  "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya41.html",
+  "read_at": "2026-12-25T09:00:00+02:00",
+  "quote": "تفسير ابن كثير لسورة الأحزاب، الآيتين ٤١ و٤٢"
+ }
+}

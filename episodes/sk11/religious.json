@@ -1,0 +1,87 @@
+{
+ "episode": "sk11",
+ "quran": [
+  {
+   "line": "01",
+   "surah": 33,
+   "ayah": 41,
+   "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ ٱللَّهَ ذِكْرًا كَثِيرًا",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  },
+  {
+   "line": "02",
+   "surah": 33,
+   "ayah": 42,
+   "text": "وَسَبِّحُوهُ بُكْرَةً وَأَصِيلًا",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  }
+ ],
+ "tafsir": [
+  {
+   "line": "05",
+   "work": "تفسير ابن كثير",
+   "surah": 33,
+   "ayah": 41,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya41.html",
+   "quote": "يقول تعالى آمرا عباده المؤمنين بكثرة ذكرهم لربهم تعالى"
+  },
+  {
+   "line": "08",
+   "work": "تفسير ابن كثير",
+   "surah": 33,
+   "ayah": 42,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya42.html",
+   "quote": "أي : عند الصباح والمساء"
+  },
+  {
+   "line": "13",
+   "work": "تفسير ابن كثير",
+   "surah": 33,
+   "ayah": 42,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya42.html",
+   "quote": "وفي هذه الآية الكريمة الحث على الإكثار من ذلك"
+  },
+  {
+   "line": "14",
+   "work": "تفسير ابن كثير",
+   "surah": 33,
+   "ayah": 42,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya42.html",
+   "quote": "والأحاديث والآيات والآثار في الحث على ذكر الله كثيرة جدا"
+  },
+  {
+   "line": "15",
+   "work": "تفسير ابن كثير",
+   "surah": 33,
+   "ayah": 42,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya42.html",
+   "quote": "وقد صنف الناس في الأذكار المتعلقة بآناء الليل والنهار كالنسائي والمعمري وغيرهما"
+  },
+  {
+   "line": "16",
+   "work": "تفسير ابن كثير",
+   "surah": 33,
+   "ayah": 42,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya42.html",
+   "quote": "ومن أحسن الكتب المؤلفة في ذلك كتاب الأذكار للشيخ محيي الدين النووي"
+  },
+  {
+   "line": "18",
+   "work": "تفسير ابن كثير",
+   "surah": 33,
+   "ayah": 41,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya41.html",
+   "quote": "المنعم عليهم بأنواع النعم وأصناف المنن"
+  },
+  {
+   "line": "20",
+   "work": "تفسير ابن كثير",
+   "surah": 33,
+   "ayah": 42,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya42.html",
+   "quote": "فإذا فعلتم ذلك صلى عليكم هو وملائكته"
+  }
+ ],
+ "hadith": [],
+ "dates": []
+}

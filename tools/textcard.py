@@ -895,14 +895,19 @@ def compose_spec(image_path, out_path, size=(1920, 1080), font_path=FONT_DEFAULT
         if not has_img:
             top = max(top, int((H * 0.86 - block_h) / 2))
 
-    # honesty label, top left
+    # honesty label, top left. An empty label means no chip at all (the
+    # one-question Short main asked for on 2026-12-25): draw nothing, not an empty
+    # green pill.
     lab = shape(str(label))
     lb = d.textbbox((0, 0), lab, font=f_label)
     lw, lh = lb[2] - lb[0], lb[3] - lb[1]
     cpx, cpy = int(f_label.size * 0.55), int(f_label.size * 0.40)
-    d.rounded_rectangle([pad, pad, pad + lw + 2 * cpx, pad + lh + 2 * cpy],
-                        radius=int((lh + 2 * cpy) * 0.30), fill=GREEN)
-    d.text((pad + cpx - lb[0], pad + cpy - lb[1]), lab, font=f_label, fill=(4, 33, 15), **DIR)
+    if lab.strip():
+        d.rounded_rectangle([pad, pad, pad + lw + 2 * cpx, pad + lh + 2 * cpy],
+                            radius=int((lh + 2 * cpy) * 0.30), fill=GREEN)
+        d.text((pad + cpx - lb[0], pad + cpy - lb[1]), lab, font=f_label, fill=(4, 33, 15), **DIR)
+    else:
+        lw = 0
 
     # the badge is right-aligned at the same edge as the headline, and it must
     # never run into the honesty chip on the left: a long badge drawn green over

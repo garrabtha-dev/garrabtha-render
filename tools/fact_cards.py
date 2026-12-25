@@ -36,7 +36,9 @@ def main():
                 headline=spec.get("headline", ""),
                 bullets=spec.get("bullets") or [],
                 badge=lc.get("badge") or "أول مرة أعرف",
-                label=lc.get("label") or "حقائق — مش رأي",
+                # an explicit "" means no chip (the one-question Short); a missing
+                # key keeps the usual label
+                label=lc.get("label", "حقائق — مش رأي"),
                 footnote=lc.get("footnote") or "")
             made += 1
     print("drew %d cards for %s" % (made, a.episode))

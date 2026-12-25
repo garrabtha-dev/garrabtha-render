@@ -1,32 +1,34 @@
 {
-  "id": "awelmarra-eg",
-  "version": 1,
-  "name": "أول مرة أعرف",
-  "handle": "@awelmarra-eg",
-  "look": {
-    "font": "Cairo-ExtraBold.ttf",
-    "cover_16x9": "episodes/ep2/covers/EP2_COVER_16x9.png",
-    "cover_9x16": "episodes/ep2/covers/EP2_COVER_9x16.png",
-    "default_template": "card_hold",
-    "default_character": "garrabtha_narrator"
-  },
-  "upload": {
-    "provider": "youtube",
-    "secret_prefix": "AW_",
-    "privacy": "private",
-    "category_id": "27",
-    "default_language": "ar",
-    "publish_slot_utc": "16:00",
-    "publish_days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-    ],
-    "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00)."
-  },
-  "_note": "Fourth channel: short facts about Egypt and the world, no prices, so no price read blocks it. Its own look and its own grant (AW_ prefix); shares the render and publish code with the others. Slot 16:00Z = 18:00 Cairo, chosen so it never shares a minute with ezaytekhtar (14:00Z) or ganyahziyada (18:00Z)."
+ "id": "awelmarra-eg",
+ "version": 1,
+ "name": "أول مرة أعرف",
+ "handle": "@awelmarra-eg",
+ "look": {
+  "font": "Cairo-ExtraBold.ttf",
+  "cover_16x9": "episodes/ep2/covers/EP2_COVER_16x9.png",
+  "cover_9x16": "episodes/ep2/covers/EP2_COVER_9x16.png",
+  "default_template": "card_hold",
+  "default_character": "garrabtha_narrator",
+  "short_style": "one_question",
+  "short_style_note": "One-question Short: main, 2026-12-25, a one-week test. One card, the topic question, no bullets, no chip, the Short is that clip. Ends 2027-01-01; remove this key to go back."
+ },
+ "upload": {
+  "provider": "youtube",
+  "secret_prefix": "AW_",
+  "privacy": "private",
+  "category_id": "27",
+  "default_language": "ar",
+  "publish_slot_utc": "16:00",
+  "publish_days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00)."
+ },
+ "_note": "Fourth channel: short facts about Egypt and the world, no prices, so no price read blocks it. Its own look and its own grant (AW_ prefix); shares the render and publish code with the others. Slot 16:00Z = 18:00 Cairo, chosen so it never shares a minute with ezaytekhtar (14:00Z) or ganyahziyada (18:00Z)."
 }

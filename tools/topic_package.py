@@ -253,6 +253,17 @@ def main():
         raise SystemExit("topic %s: it names no payoff. Set script.payoff_fact or payoff_clip, "
                          "or give the topic a fact, so check_payoff.py can judge it" % topic["id"])
     (ep / "narration.json").write_text(json.dumps(narration, ensure_ascii=False, indent=1), encoding="utf-8")
+    # The one-question Short (main, 2026-12-25): a week's test on awelmarra-eg, whose
+    # Shorts take sakina's shape - one question on one card, no bullets, no chip, and
+    # the Short is that single clip. Only when the topic's own title is already a
+    # question: the hook is the topic's words, never a sentence invented here.
+    _style = ((cfg.get("look") or {}).get("short_style") or "").strip()
+    _q = (topic.get("title") or "").strip()
+    _first = None
+    if _style == "one_question" and _q.endswith(("؟", "?")) and cards:
+        _first = sorted(cards, key=lambda k: int("".join(c for c in k if c.isdigit()) or 0))[0]
+        cards[_first] = dict(cards[_first], headline=_q, bullets=[])
+        label = ""
     (ep / "lines_cards.json").write_text(json.dumps(
         {"note": "كارت لكل سطر منطوق. كل كلمة هنا مأخوذة من السطر في narration.json.",
          "badge": badge, "label": label, "footnote": footnote, "cards": cards},
@@ -275,6 +286,8 @@ def main():
         ensure_ascii=False, indent=1), encoding="utf-8")
 
     short_ids = script.get("short_clips") or [("%02d" % i) for i in range(len(clips))]
+    if _first is not None:
+        short_ids = [_first]
     (ep / "short.json").write_text(json.dumps(
         {"note": "الشورت قطعة لوحدها: السطور دي بالترتيب من نفس الحلقة.",
          "max_seconds": 20, "clips": short_ids, "title": topic["title"]},

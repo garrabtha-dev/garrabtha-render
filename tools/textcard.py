@@ -367,16 +367,16 @@ def compose_quote(card_path, text, out_path, size=(1920, 1080), font_path=FONT_D
 
 
 def compose_question(image_path, out_path, question, size=(1080, 1920),
-                     font_path=FONT_DEFAULT, badge="", footnote="", dim=0.55):
-    """The one-question Short card: the frame behind the question, dimmed, and the
-    question over it.
+                     font_path=FONT_DEFAULT, badge="", footnote="", dim=0.22):
+    """The one-question Short card: the photo behind the question, and the question
+    over it with no box.
 
-    Main, 2026-12-25: a flat navy card with one line on it is the weakest frame a
-    Short can open on, and the first second is what decides. So the scene goes
-    behind the words - the same shape that works on sakina, where the verse sits on
-    a background rather than on an empty card.
-
-    No chip, no bullets: one question, one visual.
+    Main, 2026-12-25, after the first attempt: a rectangle behind the words reads as
+    a template pasted on a picture; the photo was dimmed twice; and anything in the
+    middle or lower part of the frame sits under YouTube's own Shorts UI. So: a
+    gradient scrim from the top, the question in the top third, a shadow on the
+    letters, the photo left bright enough to see, and the credit line lifted clear
+    of the interface.
     """
     from PIL import ImageEnhance
 
@@ -392,30 +392,44 @@ def compose_question(image_path, out_path, question, size=(1080, 1920),
     d = ImageDraw.Draw(img, "RGBA")
     DIR = {"direction": "rtl"} if HAVE_RAQM else {}
 
-    # a scrim behind the words so the scene never competes with the question
-    f = fit_font(d, shape(question), font_path, max(28, int(W * 0.085)),
-                 W - 2 * int(W * 0.10), min_px=max(22, int(W * 0.045)),
+    # gradient scrim: dark at the top where the words sit, gone by 62% of the height
+    scrim = Image.new("L", (1, H), 0)
+    stop = int(H * 0.62)
+    for y in range(H):
+        if y < stop:
+            scrim.putpixel((0, y), int(205 * (1 - y / stop) ** 1.25))
+        else:
+            scrim.putpixel((0, y), 0)
+    dark = Image.new("RGB", (W, H), (6, 9, 14))
+    img = Image.composite(dark, img, scrim.resize((W, H)))
+    d = ImageDraw.Draw(img, "RGBA")
+
+    f = fit_font(d, shape(question), font_path, max(28, int(W * 0.088)),
+                 W - 2 * int(W * 0.09), min_px=max(22, int(W * 0.045)),
                  direction=DIR.get("direction"))
-    lines = wrap(d, shape(question), f, W - 2 * int(W * 0.10))
-    line_h = int(f.size * 1.30)
+    lines = wrap(d, shape(question), f, W - 2 * int(W * 0.09))
+    line_h = int(f.size * 1.28)
     total = line_h * len(lines)
-    y = (H - total) // 2
-    d.rounded_rectangle([int(W * 0.05), y - int(line_h * 0.55),
-                         W - int(W * 0.05), y + total + int(line_h * 0.35)],
-                        radius=int(W * 0.03), fill=(8, 10, 14, 190))
+    y = int(H * 0.16)
     for ln in lines:
-        d.text((W - int(W * 0.08) - d.textlength(ln, font=f), y), ln, font=f,
-               fill=(255, 255, 255), **DIR)
+        x = W - int(W * 0.07) - d.textlength(ln, font=f)
+        # shadow, then the words: readable on a bright photo without a box
+        d.text((x + max(1, int(f.size * 0.025)), y + max(1, int(f.size * 0.025))), ln,
+               font=f, fill=(0, 0, 0, 150), **DIR)
+        d.text((x, y), ln, font=f, fill=(255, 255, 255), **DIR)
         y += line_h
 
     if badge:
-        bf = ImageFont.truetype(str(font_path), max(18, int(W * 0.032)))
-        d.text((W - int(W * 0.08) - d.textlength(shape(badge), font=bf), int(H * 0.055)),
-               shape(badge), font=bf, fill=(34, 197, 94), **DIR)
+        bf = ImageFont.truetype(str(font_path), max(18, int(W * 0.030)))
+        b = shape(badge)
+        d.text((W - int(W * 0.07) - d.textlength(b, font=bf), int(H * 0.055)), b,
+               font=bf, fill=(34, 197, 94), **DIR)
     if footnote:
-        ff = ImageFont.truetype(str(font_path), max(14, int(W * 0.020)))
-        d.text((int(W * 0.06), int(H * 0.945)), shape(footnote), font=ff,
-               fill=(203, 213, 225), **DIR)
+        ff = ImageFont.truetype(str(font_path), max(14, int(W * 0.019)))
+        ft = shape(footnote)
+        fy = int(H * 0.865)
+        d.text((int(W * 0.06) + 2, fy + 2), ft, font=ff, fill=(0, 0, 0, 160), **DIR)
+        d.text((int(W * 0.06), fy), ft, font=ff, fill=(226, 232, 240), **DIR)
 
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)

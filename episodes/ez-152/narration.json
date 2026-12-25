@@ -17,9 +17,9 @@
  },
  "payoff_fact": "gap",
  "lines": {
-  "00": "غلايتين، واحدة استانلس والتانية زجاج، والفرق بينهم {fact.gap} جنيه.",
-  "01": "الاستانلس سعرها {listing.hoho.price} جنيه، وكانت {listing.hoho.was}.",
-  "02": "والزجاج سعرها {listing.fresh.price} جنيه، وكانت {listing.fresh.was}.",
+  "00": "الفرق بينهم {fact.gap} جنيه.",
+  "01": "الاستانلس {listing.hoho.price} جنيه، وكانت {listing.hoho.was}.",
+  "02": "والزجاج {listing.fresh.price} جنيه، وكانت {listing.fresh.was}.",
   "03": "والفرق {fact.gap} جنيه، وده حسابي أنا من السعرين.",
   "04": "الاستانلس {listing.hoho.watt} واط وسعتها {fact.cap_hoho} لتر.",
   "05": "والزجاج {listing.fresh.watt} واط وسعتها {fact.cap_fresh} لتر.",

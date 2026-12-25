@@ -65,6 +65,7 @@ def main():
 
     first["headline"] = q
     first["bullets"] = []
+    first["one_question"] = True
     holder[first_key] = first
     if lines is not None and (lines.get("cards") or {}):
         lines["cards"] = holder

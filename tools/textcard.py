@@ -366,6 +366,63 @@ def compose_quote(card_path, text, out_path, size=(1920, 1080), font_path=FONT_D
     return out_path
 
 
+def compose_question(image_path, out_path, question, size=(1080, 1920),
+                     font_path=FONT_DEFAULT, badge="", footnote="", dim=0.55):
+    """The one-question Short card: the frame behind the question, dimmed, and the
+    question over it.
+
+    Main, 2026-12-25: a flat navy card with one line on it is the weakest frame a
+    Short can open on, and the first second is what decides. So the scene goes
+    behind the words - the same shape that works on sakina, where the verse sits on
+    a background rather than on an empty card.
+
+    No chip, no bullets: one question, one visual.
+    """
+    from PIL import ImageEnhance
+
+    W, H = size
+    BG = (15, 23, 42)
+    src = Path(image_path) if image_path else None
+    if src is not None and src.exists():
+        base = cover_fit(Image.open(src).convert("RGB"), (W, H))
+        base = ImageEnhance.Brightness(base).enhance(1.0 - dim)
+        img = base.convert("RGB")
+    else:
+        img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img, "RGBA")
+    DIR = {"direction": "rtl"} if HAVE_RAQM else {}
+
+    # a scrim behind the words so the scene never competes with the question
+    f = fit_font(d, shape(question), font_path, max(28, int(W * 0.085)),
+                 W - 2 * int(W * 0.10), min_px=max(22, int(W * 0.045)),
+                 direction=DIR.get("direction"))
+    lines = wrap(d, shape(question), f, W - 2 * int(W * 0.10))
+    line_h = int(f.size * 1.30)
+    total = line_h * len(lines)
+    y = (H - total) // 2
+    d.rounded_rectangle([int(W * 0.05), y - int(line_h * 0.55),
+                         W - int(W * 0.05), y + total + int(line_h * 0.35)],
+                        radius=int(W * 0.03), fill=(8, 10, 14, 190))
+    for ln in lines:
+        d.text((W - int(W * 0.08) - d.textlength(ln, font=f), y), ln, font=f,
+               fill=(255, 255, 255), **DIR)
+        y += line_h
+
+    if badge:
+        bf = ImageFont.truetype(str(font_path), max(18, int(W * 0.032)))
+        d.text((W - int(W * 0.08) - d.textlength(shape(badge), font=bf), int(H * 0.055)),
+               shape(badge), font=bf, fill=(34, 197, 94), **DIR)
+    if footnote:
+        ff = ImageFont.truetype(str(font_path), max(14, int(W * 0.020)))
+        d.text((int(W * 0.06), int(H * 0.945)), shape(footnote), font=ff,
+               fill=(203, 213, 225), **DIR)
+
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path)
+    return out_path
+
+
 def compose_chart(series, out_path, size=(1920, 1080), font_path=FONT_DEFAULT,
                   title=None, unit=None, accent=(31, 157, 85), accent_max=(214, 86, 74),
                   card_path=None, footer=None, floor=None):

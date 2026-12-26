@@ -1,0 +1,320 @@
+{
+ "note": "كارت لكل سطر منطوق، والعنوان مأخوذ من كلمات السطر نفسه.",
+ "badge": "آل عمران 159",
+ "label": "تدبر - مش فتوى",
+ "footnote": "",
+ "cards": {
+  "00": {
+   "headline": "عفو، استغفار، مشورة؟",
+   "bullets": [
+    "الترتيب هو الحلقة"
+   ],
+   "image": null
+  },
+  "01": {
+   "headline": "الآية",
+   "bullets": [],
+   "image": null
+  },
+  "02": {
+   "headline": "الآية في سورة آل عمران،",
+   "bullets": [],
+   "image": null
+  },
+  "03": {
+   "headline": "وابتداها ربنا بالرحمة: فبما رحمة",
+   "bullets": [],
+   "image": null
+  },
+  "04": {
+   "headline": "ابن كثير قال: أي شيء",
+   "bullets": [],
+   "image": null
+  },
+  "05": {
+   "headline": "وقال قتادة: فبرحمة من الله",
+   "bullets": [],
+   "image": null
+  },
+  "06": {
+   "headline": "وقال الحسن البصري: هذا خُلق",
+   "bullets": [],
+   "image": null
+  },
+  "07": {
+   "headline": "وابن كثير شبّهها بآية التوبة:",
+   "bullets": [],
+   "image": null
+  },
+  "08": {
+   "headline": "وفي المسند حديث أبي أمامة:",
+   "bullets": [],
+   "image": null
+  },
+  "09": {
+   "headline": "وبعدها الشرط اللي بيوضح قيمة",
+   "bullets": [],
+   "image": null
+  },
+  "10": {
+   "headline": "ابن كثير قال: الفظ هو",
+   "bullets": [],
+   "image": null
+  },
+  "11": {
+   "headline": "يعني لو كنت سيئ الكلام",
+   "bullets": [],
+   "image": null
+  },
+  "12": {
+   "headline": "وعبد الله بن عمرو وصف",
+   "bullets": [],
+   "image": null
+  },
+  "13": {
+   "headline": "وقال: ولا يجزي بالسيئة السيئة،",
+   "bullets": [],
+   "image": null
+  },
+  "14": {
+   "headline": "وفي حديث رواه الترمذي بسند",
+   "bullets": [],
+   "image": null
+  },
+  "15": {
+   "headline": "وابن كثير قال عليه: حديث",
+   "bullets": [],
+   "image": null
+  },
+  "16": {
+   "headline": "وهنا يبدأ الترتيب اللي الحلقة",
+   "bullets": [],
+   "image": null
+  },
+  "17": {
+   "headline": "العفو أول أمر، وقبل أي",
+   "bullets": [],
+   "image": null
+  },
+  "18": {
+   "headline": "وبعده: واستغفر لهم.",
+   "bullets": [],
+   "image": null
+  },
+  "19": {
+   "headline": "يعني النبي ﷺ مأمور إنه",
+   "bullets": [],
+   "image": null
+  },
+  "20": {
+   "headline": "وبعده: وشاورهم في الأمر.",
+   "bullets": [],
+   "image": null
+  },
+  "21": {
+   "headline": "والآية مش قالت شاور غيرهم،",
+   "bullets": [],
+   "image": null
+  },
+  "22": {
+   "headline": "ابن كثير قال: ولذلك كان",
+   "bullets": [],
+   "image": null
+  },
+  "23": {
+   "headline": "والعجيب إن الأمر بالمشورة جاي",
+   "bullets": [],
+   "image": null
+  },
+  "24": {
+   "headline": "وكلمة «في الأمر» عامة، تشمل",
+   "bullets": [],
+   "image": null
+  },
+  "25": {
+   "headline": "وقال: ليكونوا فيما يفعلونه أنشط",
+   "bullets": [],
+   "image": null
+  },
+  "26": {
+   "headline": "يعني المشورة مش مجاملة، دي",
+   "bullets": [],
+   "image": null
+  },
+  "27": {
+   "headline": "وابن كثير ذكر أمثلة: شاورهم",
+   "bullets": [],
+   "image": null
+  },
+  "28": {
+   "headline": "فقالوا: لو استعرضت بنا عرض",
+   "bullets": [],
+   "image": null
+  },
+  "29": {
+   "headline": "وشاورهم أين يكون المنزل، فأشار",
+   "bullets": [],
+   "image": null
+  },
+  "30": {
+   "headline": "وشاورهم يوم أُحد: يقعد في",
+   "bullets": [],
+   "image": null
+  },
+  "31": {
+   "headline": "فأشار جمهورهم بالخروج، فخرج إليهم.",
+   "bullets": [],
+   "image": null
+  },
+  "32": {
+   "headline": "وشاورهم يوم الخندق في مصالحة",
+   "bullets": [],
+   "image": null
+  },
+  "33": {
+   "headline": "فرفض سعد بن معاذ وسعد",
+   "bullets": [],
+   "image": null
+  },
+  "34": {
+   "headline": "وشاورهم يوم الحديبية، فقال له",
+   "bullets": [],
+   "image": null
+  },
+  "35": {
+   "headline": "وفي قصة الإفك قال ﷺ:",
+   "bullets": [],
+   "image": null
+  },
+  "36": {
+   "headline": "فكان ﷺ يشاورهم في الحروب",
+   "bullets": [],
+   "image": null
+  },
+  "37": {
+   "headline": "وابن عباس قال في «وشاورهم",
+   "bullets": [],
+   "image": null
+  },
+  "38": {
+   "headline": "والفقهاء اختلفوا: هل كانت المشورة",
+   "bullets": [],
+   "image": null
+  },
+  "39": {
+   "headline": "وابن كثير ذكر القولين من",
+   "bullets": [],
+   "image": null
+  },
+  "40": {
+   "headline": "وبعد المشورة: فإذا عزمت فتوكل",
+   "bullets": [],
+   "image": null
+  },
+  "41": {
+   "headline": "يعني القرار بعد المشورة، والتوكل",
+   "bullets": [],
+   "image": null
+  },
+  "42": {
+   "headline": "والآية ختمت: إن الله يحب",
+   "bullets": [],
+   "image": null
+  },
+  "43": {
+   "headline": "فالترتيب كامل: رحمة ولين، فعفو،",
+   "bullets": [],
+   "image": null
+  },
+  "44": {
+   "headline": "والغريب إن العفو جاي قبل",
+   "bullets": [],
+   "image": null
+  },
+  "45": {
+   "headline": "يعني مش بتسامح عشان تشاور،",
+   "bullets": [],
+   "image": null
+  },
+  "46": {
+   "headline": "وده اللي بيخلي المشورة حقيقية،",
+   "bullets": [],
+   "image": null
+  },
+  "47": {
+   "headline": "وفيه فرق بين إنك تسمع",
+   "bullets": [],
+   "image": null
+  },
+  "48": {
+   "headline": "ولو المشورة بقت شكل، الناس",
+   "bullets": [],
+   "image": null
+  },
+  "49": {
+   "headline": "وفي البيت: اللي زعل حد",
+   "bullets": [],
+   "image": null
+  },
+  "50": {
+   "headline": "وفي الشغل: الفريق اللي اختلف",
+   "bullets": [],
+   "image": null
+  },
+  "51": {
+   "headline": "والآية مش بتقول سامح وانسى،",
+   "bullets": [],
+   "image": null
+  },
+  "52": {
+   "headline": "والناس اللي اتشاورت بتحس إنها",
+   "bullets": [],
+   "image": null
+  },
+  "53": {
+   "headline": "واللي اتسامح واتشاور بعد الغلط",
+   "bullets": [],
+   "image": null
+  },
+  "54": {
+   "headline": "والاستغفار ليهم حاجة غريبة: إنت",
+   "bullets": [],
+   "image": null
+  },
+  "55": {
+   "headline": "وابن كثير بيقول إن ده",
+   "bullets": [],
+   "image": null
+  },
+  "56": {
+   "headline": "واللي نقدر نستفيده من غير",
+   "bullets": [],
+   "image": null
+  },
+  "57": {
+   "headline": "العفو مش نهاية الخلاف، العفو",
+   "bullets": [],
+   "image": null
+  },
+  "58": {
+   "headline": "والمشورة بعد العفو معناها إن",
+   "bullets": [],
+   "image": null
+  },
+  "59": {
+   "headline": "فالآية مش نصيحة في الأخلاق",
+   "bullets": [],
+   "image": null
+  },
+  "60": {
+   "headline": "ولو خدت الترتيب ده على",
+   "bullets": [],
+   "image": null
+  },
+  "61": {
+   "headline": "والخلاصة: عفو، واستغفار للي غلط،",
+   "bullets": [],
+   "image": null
+  }
+ }
+}

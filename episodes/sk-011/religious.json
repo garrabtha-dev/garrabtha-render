@@ -1,0 +1,86 @@
+{
+ "episode": "sk-011",
+ "quran": [
+  {
+   "line": "01",
+   "surah": 3,
+   "ayah": 159,
+   "text": "فَبِمَا رَحْمَةٍ مِّنَ ٱللَّهِ لِنتَ لَهُمْ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  }
+ ],
+ "tafsir": [
+  {
+   "line": "04",
+   "work": "تفسير ابن كثير",
+   "surah": 3,
+   "ayah": 159,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya159.html",
+   "quote": "يقول تعالى مخاطبا رسوله صلى الله عليه وسلم ، ممتنا عليه وعلى المؤمنين فيما ألان به قلبه على أمته"
+  },
+  {
+   "line": "05",
+   "work": "تفسير ابن كثير",
+   "surah": 3,
+   "ayah": 159,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya159.html",
+   "quote": "أي : أي شيء جعلك لهم لينا لولا رحمة الله بك وبهم"
+  },
+  {
+   "line": "11",
+   "work": "تفسير ابن كثير",
+   "surah": 3,
+   "ayah": 159,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya159.html",
+   "quote": "الفظ : الغليظ ، والمراد به هاهنا غليظ الكلام"
+  },
+  {
+   "line": "13",
+   "work": "تفسير ابن كثير",
+   "surah": 3,
+   "ayah": 159,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya159.html",
+   "quote": "أنه ليس بفظ ، ولا غليظ ، ولا سخاب في الأسواق ، ولا يجزي بالسيئة السيئة ، ولكن يعفو ويصفح"
+  },
+  {
+   "line": "22",
+   "work": "تفسير ابن كثير",
+   "surah": 3,
+   "ayah": 159,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya159.html",
+   "quote": "ولذلك كان رسول الله صلى الله عليه وسلم يشاور أصحابه في الأمر إذا حدث ، تطييبا لقلوبهم ، ليكونوا فيما يفعلونه أنشط لهم"
+  },
+  {
+   "line": "28",
+   "work": "تفسير ابن كثير",
+   "surah": 3,
+   "ayah": 159,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya159.html",
+   "quote": "كما شاورهم يوم بدر في الذهاب إلى العير"
+  },
+  {
+   "line": "32",
+   "work": "تفسير ابن كثير",
+   "surah": 3,
+   "ayah": 159,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya159.html",
+   "quote": "وشاورهم يوم الخندق في مصالحة الأحزاب بثلث ثمار المدينة عامئذ"
+  },
+  {
+   "line": "37",
+   "work": "تفسير ابن كثير",
+   "surah": 3,
+   "ayah": 159,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya159.html",
+   "quote": "عن ابن عباس في قوله : ( وشاورهم في الأمر ) قال : أبو بكر وعمر"
+  },
+  {
+   "line": "39",
+   "work": "تفسير ابن كثير",
+   "surah": 3,
+   "ayah": 159,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya159.html",
+   "quote": "وقد اختلف الفقهاء : هل كان ذلك واجبا عليه أو من باب الندب تطييبا لقلوبهم ؟ على قولين"
+  }
+ ]
+}

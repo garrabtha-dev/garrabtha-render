@@ -1,7 +1,7 @@
 {
  "ezaytekhtar": {
   "channel": "ezaytekhtar",
-  "read_at": "2026-12-26T20:04:53+00:00",
+  "read_at": "2026-12-26T20:16:33+00:00",
   "checked": 130,
   "with_tag": 128,
   "missing": [
@@ -16,7 +16,18 @@
     "published": "2026-12-08T14:00:01Z"
    }
   ],
-  "fixed": []
+  "fixed": [
+   {
+    "id": "E7Lmlsi0lhg",
+    "title": "توستر 900 واط: براون بـ3,150 ولا RAF بـ1,210؟",
+    "now_has_tag": false
+   },
+   {
+    "id": "7J03c1YceyE",
+    "title": "توستر 900 واط: براون ولا RAF؟",
+    "now_has_tag": false
+   }
+  ]
  },
  "awelmarra-eg": {
   "channel": "awelmarra-eg",

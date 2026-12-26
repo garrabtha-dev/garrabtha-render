@@ -1,0 +1,56 @@
+{
+ "read_at": "2026-12-26T07:38:00+02:00",
+ "footer": "الأسعار يوم 26 ديسمبر 2026 الساعة 07:38 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/philips.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "philips",
+  "02": "tefal"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "philips",
+   "img": "img/philips.jpg",
+   "store": "Jumia",
+   "price": 3299,
+   "was": 3999,
+   "host": "jumia.com.eg",
+   "brand": "Philips",
+   "ratings_count": 2,
+   "watt": 2200,
+   "stock": "1 units left",
+   "seller_rating": 84,
+   "warranty": "1 Year",
+   "name": "Philips DST3020 — مكواة بخار 2200 واط",
+   "url": "https://www.jumia.com.eg/ar/philips-dst3020-steam-iron-3000-series-2200-watt-35-gmin-continuous-steam-160-g-steam-boost-ceramic-built-in-calc-clean-slider-blue-103914038.html",
+   "note": "قراءة 26 ديسمبر 2026 07:38 القاهرة: EGP 3,299.00 وكان EGP 3,999.00 (خصم 18%)، مكتوب 1 units left، 4.5 من 5 من تقييمين موثّقين، البايع تقييمه 84%، الضمان 1 Year. 2200 واط، بخار مستمر 35 جم/دقيقة، دفعة 160 جم، قاعدة سيراميك، ونظام تنظيف كلس مدمج (سلايدر)."
+  },
+  {
+   "id": "tefal",
+   "img": "img/tefal.jpg",
+   "store": "Jumia",
+   "price": 2999,
+   "was": 3999,
+   "host": "jumia.com.eg",
+   "brand": "Tefal",
+   "ratings_count": 6,
+   "watt": 2600,
+   "stock": "2 units left",
+   "seller_rating": 84,
+   "warranty": "1 Year",
+   "name": "Tefal FV2869E2 — مكواة بخار 2600 واط",
+   "url": "https://www.jumia.com.eg/ar/steam-iron-express-steam-plus-2600-w-45gmin-auto-off-fv2869e2-tefal-mpg1153876.html",
+   "note": "قراءة 26 ديسمبر 2026 07:38 القاهرة: EGP 2,999.00 وكان EGP 3,999.00 (خصم 25%)، مكتوب 2 units left، 3.3 من 5 من ست تقييمات موثّقة، البايع Miracle Trading تقييمه 84%، الضمان 1 Year. 2600 واط، بخار مستمر 45 جم/دقيقة، دفع�� 210 جم، قاعدة سيراميك X-Glide، بخار عمودي، وإيقاف تلقائي."
+  }
+ ]
+}

@@ -1866,6 +1866,20 @@
    "allowed": "public",
    "run_id": "51923024281",
    "note": "declared by the upload step at public"
+  },
+  "JEhkLceQ-rw": {
+   "episode": "sk-011",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "51932123286",
+   "note": "declared by the upload step at public"
+  },
+  "lIlcgN0HmTI": {
+   "episode": "sk-011",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "51932123286",
+   "note": "declared by the upload step at public"
   }
  }
 }

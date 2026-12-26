@@ -1,0 +1,16 @@
+{
+ "episode": "aw-099",
+ "read_back": {
+  "videos": [
+   "DoNhyC58am0"
+  ],
+  "shapes": {
+   "DoNhyC58am0": "short"
+  },
+  "run_id": "51923024281",
+  "privacy": "private",
+  "uploaded_at": "2026-12-26T08:41:13Z",
+  "voice_engine": "edge-tts",
+  "piper_clips": 0
+ }
+}

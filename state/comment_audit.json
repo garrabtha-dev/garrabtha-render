@@ -1,11 +1,23 @@
 {
  "ezaytekhtar": {
   "channel": "ezaytekhtar",
-  "read_at": "2026-12-25T20:13:02+00:00",
-  "videos_in_window": 127,
-  "checked": 127,
-  "with_own_comment": 107,
+  "read_at": "2026-12-26T20:04:51+00:00",
+  "videos_in_window": 130,
+  "checked": 130,
+  "with_own_comment": 108,
   "missing": [
+   {
+    "id": "nN07Gf5lPtg",
+    "title": "مكواة فيليبس أغلى من تيفال وواطها أقل: بتدفع في إيه؟",
+    "published": "2026-12-26T14:00:23Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "NTB5RlXZpBU",
+    "title": "الأغلى واط أقل: الفرق في إيه؟",
+    "published": "2026-12-26T14:00:09Z",
+    "threads_seen": 0
+   },
    {
     "id": "ce2_gt-EH0w",
     "title": "غلاية استانلس ولا غلاية زجاج؟",
@@ -132,11 +144,17 @@
  },
  "awelmarra-eg": {
   "channel": "awelmarra-eg",
-  "read_at": "2026-12-25T20:13:14+00:00",
-  "videos_in_window": 75,
-  "checked": 75,
+  "read_at": "2026-12-26T20:05:07+00:00",
+  "videos_in_window": 76,
+  "checked": 76,
   "with_own_comment": 65,
   "missing": [
+   {
+    "id": "DoNhyC58am0",
+    "title": "إزاي النوبارية بقت زراعة وهي صحرا؟",
+    "published": "2026-12-26T16:00:33Z",
+    "threads_seen": 0
+   },
    {
     "id": "2HU4NUJqLW8",
     "title": "الندى على الرمل: المية جاية من الهوا",
@@ -203,12 +221,22 @@
  },
  "ganyahziyada": {
   "channel": "ganyahziyada",
-  "read_at": "2026-12-25T20:13:20+00:00",
-  "videos_in_window": 66,
+  "read_at": "2026-12-26T20:05:15+00:00",
+  "videos_in_window": 68,
   "checked": 0,
   "with_own_comment": 0,
   "missing": [],
   "unreadable": [
+   {
+    "id": "19V_cJZalMU",
+    "title": "نفس البراند ونفس السعة: الفرق في إيه؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "SPywM_jYotQ",
+    "title": "نفس السعة والفرق؟",
+    "why": "insufficientPermissions"
+   },
    {
     "id": "tWqrUXznUbg",
     "title": "الكبيرة أرخص للتر؟ الفرق بين عبوتين شامبو",
@@ -410,16 +438,6 @@
     "why": "insufficientPermissions"
    },
    {
-    "id": "O7lFx2ZWD3Y",
-    "title": "بلندرين: الفرق بينهم 499 جنيه",
-    "why": "insufficientPermissions"
-   },
-   {
-    "id": "-76lEt91YxU",
-    "title": "بلندر محمول ولا كبير: الفرق 2,800 جنيه",
-    "why": "insufficientPermissions"
-   },
-   {
     "id": "Ka1i1J1IVEo",
     "title": "قلاية 9 لتر بـ5,649 ولا 9.5 لتر بـ13,999؟",
     "why": "insufficientPermissions"
@@ -427,6 +445,16 @@
    {
     "id": "ig6js486OJI",
     "title": "نص لتر بـ8,350 جنيه فرق؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "RRHrDo3DSkQ",
+    "title": "بلندر ولا هاند بلندر: الفرق 975 جنيه",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "qnt6hoJkYps",
+    "title": "نفس قلاية فريش: 263 جنيه بين عرضين",
     "why": "insufficientPermissions"
    },
    {
@@ -544,11 +572,23 @@
  },
  "sakina-egypt": {
   "channel": "sakina-egypt",
-  "read_at": "2026-12-25T20:13:24+00:00",
-  "videos_in_window": 17,
-  "checked": 17,
+  "read_at": "2026-12-26T20:05:20+00:00",
+  "videos_in_window": 19,
+  "checked": 19,
   "with_own_comment": 13,
   "missing": [
+   {
+    "id": "JEhkLceQ-rw",
+    "title": "آل عمران 159: العفو الأول ولا المشورة الأول؟",
+    "published": "2026-12-26T20:00:35Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "lIlcgN0HmTI",
+    "title": "العفو الأول ولا المشورة الأول؟",
+    "published": "2026-12-26T20:00:08Z",
+    "threads_seen": 0
+   },
    {
     "id": "2nz_hVaBe7k",
     "title": "الذكر الكثير: إمتى بالظبط؟",

@@ -1,39 +1,44 @@
 {
  "ezaytekhtar": {
   "channel": "ezaytekhtar",
-  "read_at": "2026-12-25T20:13:03+00:00",
-  "checked": 127,
-  "with_tag": 126,
+  "read_at": "2026-12-26T20:04:53+00:00",
+  "checked": 130,
+  "with_tag": 128,
   "missing": [
    {
     "id": "E7Lmlsi0lhg",
     "title": "توستر 900 واط: براون بـ3,150 ولا RAF بـ1,210؟",
     "published": "2026-12-08T14:00:12Z"
+   },
+   {
+    "id": "7J03c1YceyE",
+    "title": "توستر 900 واط: براون ولا RAF؟",
+    "published": "2026-12-08T14:00:01Z"
    }
   ],
   "fixed": []
  },
  "awelmarra-eg": {
   "channel": "awelmarra-eg",
-  "read_at": "2026-12-25T20:13:15+00:00",
-  "checked": 75,
-  "with_tag": 75,
+  "read_at": "2026-12-26T20:05:08+00:00",
+  "checked": 76,
+  "with_tag": 76,
   "missing": [],
   "fixed": []
  },
  "ganyahziyada": {
   "channel": "ganyahziyada",
-  "read_at": "2026-12-25T20:13:21+00:00",
-  "checked": 66,
-  "with_tag": 66,
+  "read_at": "2026-12-26T20:05:16+00:00",
+  "checked": 68,
+  "with_tag": 68,
   "missing": [],
   "fixed": []
  },
  "sakina-egypt": {
   "channel": "sakina-egypt",
-  "read_at": "2026-12-25T20:13:24+00:00",
-  "checked": 17,
-  "with_tag": 17,
+  "read_at": "2026-12-26T20:05:21+00:00",
+  "checked": 19,
+  "with_tag": 19,
   "missing": [],
   "fixed": []
  }

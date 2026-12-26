@@ -72,7 +72,7 @@ def get_json(url, tok):
             return json.load(r)
     except urllib.error.HTTPError as e:
         detail = e.read().decode("utf-8", "replace")[:400]
-        raise SystemExit("HTTP %s on %s\n%s" % (e.code, url.split("?")[0], detail))
+        raise RuntimeError("HTTP %s on %s\n%s" % (e.code, url, detail))
 
 
 def uploads_playlist(tok):
@@ -86,15 +86,30 @@ def uploads_playlist(tok):
 
 
 def upload_ids(tok):
+    """The uploads playlist, and a search.list fallback if that call is refused."""
     playlist = uploads_playlist(tok)
     print("uploads playlist: %s" % playlist)
     ids, page = [], None
+    try:
+        while True:
+            p = {"part": "contentDetails", "playlistId": playlist, "maxResults": 50}
+            if page:
+                p["pageToken"] = page
+            body = get_json(API + "/playlistItems?" + urllib.parse.urlencode(p), tok)
+            ids += [i["contentDetails"]["videoId"] for i in body.get("items", [])]
+            page = body.get("nextPageToken")
+            if not page:
+                return ids
+    except RuntimeError as e:
+        print("playlistItems refused, falling back to search.list:\n%s" % e)
+    ids, page = [], None
     while True:
-        p = {"part": "contentDetails", "playlistId": playlist, "maxResults": 50}
+        p = {"part": "snippet", "channelId": CHANNEL, "type": "video",
+             "order": "date", "maxResults": 50}
         if page:
             p["pageToken"] = page
-        body = get_json(API + "/playlistItems?" + urllib.parse.urlencode(p), tok)
-        ids += [i["contentDetails"]["videoId"] for i in body.get("items", [])]
+        body = get_json(API + "/search?" + urllib.parse.urlencode(p), tok)
+        ids += [i["id"]["videoId"] for i in body.get("items", [])]
         page = body.get("nextPageToken")
         if not page:
             return ids
@@ -324,4 +339,8 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except RuntimeError as e:
+        print(str(e))
+        sys.exit(1)

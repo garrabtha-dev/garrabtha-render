@@ -1,18 +1,9 @@
 {
- "episode": "sk-011",
- "read_back": {
-  "videos": [
-   "JEhkLceQ-rw",
-   "lIlcgN0HmTI"
-  ],
-  "shapes": {
-   "JEhkLceQ-rw": "16x9",
-   "lIlcgN0HmTI": "short"
+  "episode": "sk-011",
+  "slot": "2026-12-26T20:00:00Z",
+  "ids": {
+    "16x9": "JEhkLceQ-rw",
+    "short": "lIlcgN0HmTI"
   },
-  "run_id": "51932123286",
-  "privacy": "private",
-  "uploaded_at": "2026-12-26T10:12:48Z",
-  "voice_engine": "edge-tts",
-  "piper_clips": 0
- }
+  "published_at": null
 }

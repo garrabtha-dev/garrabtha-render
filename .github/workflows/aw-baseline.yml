@@ -1,0 +1,58 @@
+name: aw-question-baseline
+
+# Freezes the baseline for the awelmarra-eg one-question test before the sample
+# grows (main, 2026-12-26). It writes the file once; a later run sees it on main
+# and does nothing, because a baseline that can be rewritten is not a baseline.
+# It needs the channel's own grant (Analytics + Data API), which only the runner has.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  freeze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Is it already frozen?
+        id: gate
+        run: |
+          if [ -f state/aw_question_baseline.json ]; then
+            echo "state/aw_question_baseline.json already exists - not rewriting it"
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+      - name: Measure the vertical Shorts published before 2026-12-25
+        if: steps.gate.outputs.run == 'true'
+        env:
+          AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
+          AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
+          AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
+        run: |
+          set -euo pipefail
+          python3 tools/aw_question_baseline.py --write | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Keep the baseline
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          set -euo pipefail
+          git add state/aw_question_baseline.json
+          if git diff --cached --quiet -- state/aw_question_baseline.json; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git config user.name "garrabtha-dev"
+          git config user.email "garrabtha-dev@users.noreply.github.com"
+          git commit -m "state: freeze the aw one-question baseline (vertical Shorts before 2026-12-25, first two Pacific days)"
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push; then echo "pushed on attempt $attempt"; exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          echo "::error::could not push state/aw_question_baseline.json"
+          exit 1

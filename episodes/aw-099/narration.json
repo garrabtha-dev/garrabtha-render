@@ -1,0 +1,23 @@
+{
+ "note": "المرجع النهائي هو الصوت. الملف ده النص اللي الصوت بيتولد منه.",
+ "voice": "Achird",
+ "tts": {
+  "engine": "edge-tts",
+  "voice": "ar-EG-ShakirNeural",
+  "rate": "+0%"
+ },
+ "sample_rate": 48000,
+ "unused": [],
+ "facts": {
+  "canal_km": "100"
+ },
+ "payoff_fact": "canal_km",
+ "payoff_clip": "01",
+ "short_only": true,
+ "short_only_note": "main, 2026-12-25: aw ships a Short in the one-question experiment today; the episode has no long and says so.",
+ "lines": {
+  "00": "النوبارية صحرا، وفيها زراعة. ليه؟",
+  "01": "ترعة النوبارية بتاخد مياه النيل من الرياح البحيري، وتمشي {fact.canal_km} كيلومتر ناحية الشمال الغربي.",
+  "02": "والترعة دي هي اللي حوّلت صحرا ومستنقعات في غرب الدلتا لأرض بتتزرع."
+ }
+}

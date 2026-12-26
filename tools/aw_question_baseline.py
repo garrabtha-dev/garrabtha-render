@@ -46,7 +46,7 @@ from youtube_upload import access_token  # noqa: E402
 
 API = "https://www.googleapis.com/youtube/v3"
 ANALYTICS = "https://youtubeanalytics.googleapis.com/v2/reports"
-CHANNEL = "UCXm8svdv9eljhySa9HjHPaOQ"
+CHANNEL = "UCXm8vdv9eljhySa9HjHPaOQ"
 CHANNEL_NAME = "awelmarra-eg"
 CAIRO = ZoneInfo("Africa/Cairo")
 PT = ZoneInfo("America/Los_Angeles")

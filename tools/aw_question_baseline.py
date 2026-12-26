@@ -92,11 +92,16 @@ def upload_ids(tok):
     ids, page = [], None
     try:
         while True:
-            p = {"part": "contentDetails", "playlistId": playlist, "maxResults": 50}
+            # part=snippet, the same call tools/views_at_48h.py makes; part=contentDetails
+            # on this endpoint answers 400 Invalid Value for this channel (2026-12-26).
+            p = {"part": "snippet", "playlistId": playlist, "maxResults": 50}
             if page:
                 p["pageToken"] = page
             body = get_json(API + "/playlistItems?" + urllib.parse.urlencode(p), tok)
-            ids += [i["contentDetails"]["videoId"] for i in body.get("items", [])]
+            for it in body.get("items", []):
+                vid = ((it.get("snippet") or {}).get("resourceId") or {}).get("videoId")
+                if vid:
+                    ids.append(vid)
             page = body.get("nextPageToken")
             if not page:
                 return ids

@@ -10,10 +10,16 @@ one afternoon:
   - السعر يفضل من المتصفح على الصفحة نفسها في التلات فحوصات.
 
 So every card in listings.json must carry: a brand name, a verified-ratings
-count of at least 50, the stock word the page showed, and the moment the page
-was read. A card that is out of stock, unknown-brand, thin on reviews, or read
-too long before the render refuses the build. The fix is to re-read the page
-(or swap the product), never to relax the gate.
+count, the stock word the page showed, and the moment the page was read. A card
+that is out of stock, unknown-brand, thin on reviews, or read too long before the
+render refuses the build. The fix is to re-read the page (or swap the product),
+never to relax the gate.
+
+Main, 2026-12-26, on what "thin on reviews" means: «براند معروف أو 50 تقييم —
+مش الاتنين». A brand on data/known_brands.json needs real ratings on its own
+product page (any number above zero) and no 50; a brand that is not on that list
+needs the 50. The reason is that an unknown listing disappears in hours while a
+Philips with six reviews does not.
 
   python3 tools/check_listings.py --episode ez-094
   python3 tools/check_listings.py --episode ez-094 --max-age-hours 3
@@ -27,6 +33,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MIN_RATINGS = 50
 MIN_SELLER = 75
+BRANDS_FILE = ROOT / "data" / "known_brands.json"
 # A brand people already know carries its own trust, so it does not need a
 # review base (main, 2026-12-23: "براند معروف أو 50 تقييم — مش الاتنين"). The
 # list is here so the claim is auditable instead of a builder's opinion.
@@ -49,7 +56,22 @@ KNOWN_BRANDS = {
 # cancelling one is the parent's call, not a silent gate refusal.
 RULE_FROM = "2026-12-23T16:30:00+02:00"
 OUT_WORDS = ("out of stock", "sold out", "currently out of stock", "غير متوفر")
-OK_STOCK = ("in stock", "few units left", "low stock", "available", "متوفر")
+# Jumia's own wording on 2026-12-26 was "3 units left", "2 units left", "1 units left",
+# "Few units left", and "كمية محدودة" on the Arabic pages. The old list only knew
+# "few units left", so every card whose page counted its units was refused for a stock
+# word the page had actually printed - a gate refusing real work (main, 2026-12-22).
+# The patterns below are what the pages say; the exact words stay on the card.
+OK_STOCK = ("in stock", "few units left", "units left", "unit left", "low stock",
+            "available", "متوفر", "متاح", "كمية محدودة")
+
+
+def known_brands():
+    """The brands main's 2026-12-26 ruling lets through on their name alone."""
+    try:
+        data = json.loads(BRANDS_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        return set()
+    return {str(b).strip().lower() for b in (data.get("brands") or []) if str(b).strip()}
 
 
 def parse_when(value):
@@ -108,6 +130,8 @@ def main():
     # the review-base and brand checks are the ones that do not travel backwards
     out = warnings if grandfathered else fails
 
+    known = known_brands()
+    seller_notes = []
     for c in cards:
         cid = c.get("id") or "?"
         brand = str(c.get("brand") or "").strip()
@@ -115,12 +139,22 @@ def main():
             out.append("card %s (%s) has no brand: a no-name listing is what disappears in hours"
                          % (cid, c.get("name") or "?"))
         ratings = c.get("ratings_count")
+        is_known = brand.lower() in known
         if not isinstance(ratings, int):
             out.append("card %s has no ratings_count: the review base is the one number that "
                          "says people actually bought it" % cid)
-        elif ratings < MIN_RATINGS:
-            out.append("card %s has %d verified ratings (minimum %d): too few to stand on"
-                         % (cid, ratings, MIN_RATINGS))
+        elif is_known and ratings < 1:
+            out.append("card %s is a known brand (%s) but its page shows no ratings at all: "
+                         "record the page's own count, and swap the listing if the page has none"
+                         % (cid, brand))
+        elif not is_known and ratings < MIN_RATINGS:
+            out.append("card %s has %d verified ratings (minimum %d): too few to stand on, and "
+                         "%r is not on data/known_brands.json" % (cid, ratings, MIN_RATINGS, brand))
+        seller = c.get("seller_rating")
+        if isinstance(seller, (int, float)) and seller < MIN_SELLER:
+            seller_notes.append("card %s (%s) is sold by a seller rated %s%% (under %d%%): swap it "
+                                "if the same product has a better seller"
+                                % (cid, brand, seller, MIN_SELLER))
         stock = str(c.get("stock") or "").strip().lower()
         if not stock:
             out.append("card %s has no stock word from its page: read the page and record it" % cid)
@@ -135,11 +169,13 @@ def main():
 
     for w in warnings:
         print("WARN %s (built before the rule): %s" % (a.episode, w))
+    for w in seller_notes:
+        print("WARN %s: %s" % (a.episode, w))
     if fails:
         for f in fails:
             print("FAIL %s: %s" % (a.episode, f))
         return 1
-    print("ok %s: %d listing(s), brand + %d+ ratings + stock, read %s%s"
+    print("ok %s: %d listing(s), known brand or %d+ ratings, stock, read %s%s"
           % (a.episode, len(cards), MIN_RATINGS, data.get("read_at"),
              " (grandfathered)" if grandfathered else ""))
     return 0

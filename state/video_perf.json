@@ -1,8 +1,48 @@
 {
- "read_at": "2026-12-25T19:19:49+00:00",
- "days": 1,
+ "read_at": "2026-12-26T16:59:07+00:00",
+ "days": 11,
  "min_age_hours": 0,
  "videos": [
+  {
+   "channel": "ezaytekhtar",
+   "id": "nN07Gf5lPtg",
+   "title": "مكواة فيليبس أغلى من تيفال وواطها أقل: بتدفع في إيه؟",
+   "published": "2026-12-26T14:00:23Z",
+   "seconds": 424,
+   "views": 0,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/nN07Gf5lPtg/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "5lVfg-rlrKU",
+   "title": "إيربودز 5.3 وإيربودز 5.4: الفرق في إيه؟",
+   "published": "2026-12-24T14:00:32Z",
+   "seconds": 385,
+   "views": 0,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/5lVfg-rlrKU/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "fKaOO1GiNnI",
+   "title": "الغالي بياخد إيه زيادة؟ سماعتين والفرق كبير",
+   "published": "2026-12-24T14:00:11Z",
+   "seconds": 437,
+   "views": 0,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/fKaOO1GiNnI/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "DoNhyC58am0",
+   "title": "إزاي النوبارية بقت زراعة وهي صحرا؟",
+   "published": "2026-12-26T16:00:33Z",
+   "seconds": 19,
+   "views": 0,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/DoNhyC58am0/maxresdefault.jpg"
+  },
   {
    "channel": "awelmarra-eg",
    "id": "9QlSXpvlnQE",
@@ -12,6 +52,136 @@
    "views": 0,
    "type": "long",
    "thumb": "https://i.ytimg.com/vi/9QlSXpvlnQE/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "v8vzoYfvrFs",
+   "title": "ليه عيون سيوة سخنة؟",
+   "published": "2026-12-24T16:00:36Z",
+   "seconds": 349,
+   "views": 0,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/v8vzoYfvrFs/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "cAqNa4YkY_I",
+   "title": "ليه النيل بيلف غرب عند قنا؟",
+   "published": "2026-12-22T08:23:51Z",
+   "seconds": 363,
+   "views": 0,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/cAqNa4YkY_I/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "uyOWy8pIq38",
+   "title": "شلالات الريان: مياهها جاية منين؟",
+   "published": "2026-12-20T16:27:48Z",
+   "seconds": 326,
+   "views": 0,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/uyOWy8pIq38/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "HF82OkHjfos",
+   "title": "فيه براكين في مصر؟",
+   "published": "2026-12-19T12:17:43Z",
+   "seconds": 30,
+   "views": 0,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/HF82OkHjfos/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "a_XljSDfNe0",
+   "title": "تحت مستوى البحر",
+   "published": "2026-12-19T09:42:09Z",
+   "seconds": 36,
+   "views": 0,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/a_XljSDfNe0/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "MpqaM1P1a2M",
+   "title": "حوض تحت الأرض",
+   "published": "2026-12-18T02:16:26Z",
+   "seconds": 36,
+   "views": 0,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/MpqaM1P1a2M/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "wUiPLU2mHTY",
+   "title": "الضباب على الدلتا في الشتا بيحصل ليه؟",
+   "published": "2026-12-17T12:15:18Z",
+   "seconds": 29,
+   "views": 0,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/wUiPLU2mHTY/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "cAJImvjiIvI",
+   "title": "وادي الحيتان: حيتان في قلب الصحرا",
+   "published": "2026-12-17T07:45:26Z",
+   "seconds": 34,
+   "views": 0,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/cAJImvjiIvI/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "nV9ABm8LI50",
+   "title": "فيه زلازل في مصر؟",
+   "published": "2026-12-17T06:04:14Z",
+   "seconds": 30,
+   "views": 0,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/nV9ABm8LI50/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "qhabSPml5iU",
+   "title": "المانجروف: الشجر اللي بينمو على السواحل",
+   "published": "2026-12-16T22:40:22Z",
+   "seconds": 35,
+   "views": 0,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/qhabSPml5iU/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "wvMCp5SF8TY",
+   "title": "سعر اللتر بيقول الحقيقة، مش حجم العبوة",
+   "published": "2026-12-22T12:15:15Z",
+   "seconds": 349,
+   "views": 0,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/wvMCp5SF8TY/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "ryOI46jS0x4",
+   "title": "معجون سيجنال: العبوة الكبيرة ليه أرخص للجرام؟",
+   "published": "2026-12-20T13:27:31Z",
+   "seconds": 364,
+   "views": 0,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/ryOI46jS0x4/maxresdefault.jpg"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "2nz_hVaBe7k",
+   "title": "الذكر الكثير: إمتى بالظبط؟",
+   "published": "2026-12-25T20:00:32Z",
+   "seconds": 337,
+   "views": 0,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/2nz_hVaBe7k/maxresdefault.jpg"
   },
   {
    "channel": "sakina-egypt",
@@ -24,14 +194,864 @@
    "thumb": "https://i.ytimg.com/vi/RDaCLHJJaGg/maxresdefault.jpg"
   },
   {
+   "channel": "sakina-egypt",
+   "id": "582kQ3YRJxQ",
+   "title": "يومك الوحش مش مخصوص ليك",
+   "published": "2026-12-23T20:00:30Z",
+   "seconds": 353,
+   "views": 0,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/582kQ3YRJxQ/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "kp602rcGI5o",
+   "title": "تبريد اللابتوب: كام مروحة تحتاج فعلاً؟",
+   "published": "2026-12-23T14:00:46Z",
+   "seconds": 406,
+   "views": 1,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/kp602rcGI5o/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "2nVElwoIsoQ",
+   "title": "نفس الغسالة: 29,499 ولا 35,999؟",
+   "published": "2026-12-18T01:05:05Z",
+   "seconds": 30,
+   "views": 1,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/2nVElwoIsoQ/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "KE6HCm62_io",
+   "title": "السبخة مالحة ليه من غير بحر؟",
+   "published": "2026-12-23T05:18:17Z",
+   "seconds": 356,
+   "views": 1,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/KE6HCm62_io/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "gzZ8yQijruU",
+   "title": "شعاب البحر الأحمر مش حاجزية",
+   "published": "2026-12-19T18:28:40Z",
+   "seconds": 51,
+   "views": 1,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/gzZ8yQijruU/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "JXCDk845jlE",
+   "title": "المقطم كان قاع بحر",
+   "published": "2026-12-19T15:18:45Z",
+   "seconds": 28,
+   "views": 1,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/JXCDk845jlE/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "NsrNw0HjLSY",
+   "title": "نفس كيس النسكافيه تلات أسعار: مين اللي بيدفع أكتر؟",
+   "published": "2026-12-21T14:28:31Z",
+   "seconds": 331,
+   "views": 1,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/NsrNw0HjLSY/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "Y0kpNAZ3jv4",
+   "title": "الفرق 525 جنيه وحنفية زيادة",
+   "published": "2026-12-16T16:45:21Z",
+   "seconds": 18,
+   "views": 1,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/Y0kpNAZ3jv4/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "Zkw943noyco",
+   "title": "نفس الواط: فرق 1,000 جنيه",
+   "published": "2026-12-16T13:44:04Z",
+   "seconds": 19,
+   "views": 1,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/Zkw943noyco/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "j9tXyG-WTkY",
+   "title": "أورج 61 مفتاح: YongMei بـ3,699 ولا Angelet بـ4,649؟",
+   "published": "2026-12-19T09:20:39Z",
+   "seconds": 36,
+   "views": 2,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/j9tXyG-WTkY/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "y90ADukzbvI",
+   "title": "نفس حلة الضغط: 6,399 ولا 11,999؟",
+   "published": "2026-12-18T00:20:25Z",
+   "seconds": 33,
+   "views": 2,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/y90ADukzbvI/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "1MPU01wFNL0",
+   "title": "نفس المروحة على جوميا: إعلان بـ1,450 وإعلان بـ1,399",
+   "published": "2026-12-17T15:17:36Z",
+   "seconds": 32,
+   "views": 2,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/1MPU01wFNL0/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "7E-xddodKy0",
+   "title": "الرمل الأسود: فيه مونازايت وثوريوم",
+   "published": "2026-12-17T10:50:00Z",
+   "seconds": 32,
+   "views": 2,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/7E-xddodKy0/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "tWqrUXznUbg",
+   "title": "الكبيرة أرخص للتر؟ الفرق بين عبوتين شامبو",
+   "published": "2026-12-24T18:00:13Z",
+   "seconds": 380,
+   "views": 2,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/tWqrUXznUbg/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "AgPKY4TcpkU",
+   "title": "حلتين ضغط 6 لتر: بلاك أند ديكر بـ5,399 ولا كينوود بـ5,499؟",
+   "published": "2026-12-19T08:43:45Z",
+   "seconds": 35,
+   "views": 2,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/AgPKY4TcpkU/maxresdefault.jpg"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "xaGhNYvgPAs",
+   "title": "الآية ما قالت سامحه.. قالت: ادفع",
+   "published": "2026-12-22T20:33:04Z",
+   "seconds": 382,
+   "views": 2,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/xaGhNYvgPAs/maxresdefault.jpg"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "fVo5trb9ocI",
+   "title": "العسر مرة واليسر مرتين",
+   "published": "2026-12-22T14:19:01Z",
+   "seconds": 329,
+   "views": 2,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/fVo5trb9ocI/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "LMgotpOYBK8",
+   "title": "السعر: لينوفو 6499 ولا هونر 7499؟",
+   "published": "2026-12-19T22:05:41Z",
+   "seconds": 472,
+   "views": 3,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/LMgotpOYBK8/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "w-0Mm7xtYbA",
+   "title": "حوض تحت الأرض في حلوان",
+   "published": "2026-12-18T02:16:31Z",
+   "seconds": 12,
+   "views": 3,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/w-0Mm7xtYbA/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "tAm0JFV3tEM",
+   "title": "نفس المقاس ونفس العدد: الفرق في إيه؟",
+   "published": "2026-12-23T18:00:16Z",
+   "seconds": 333,
+   "views": 3,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/tAm0JFV3tEM/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "S8pV7iTYG04",
+   "title": "نفس محضرة الطعام: أريون بـ1,999 ولا 2,639؟",
+   "published": "2026-12-18T04:11:47Z",
+   "seconds": 36,
+   "views": 3,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/S8pV7iTYG04/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "5uEhkzjMV5w",
+   "title": "نفس جهاز البخار: 5,549 ولا 6,999؟",
+   "published": "2026-12-18T02:34:22Z",
+   "seconds": 35,
+   "views": 3,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/5uEhkzjMV5w/maxresdefault.jpg"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "HH7xeA1frmI",
+   "title": "القلب بيسكن بإيه؟ الآية بتقول حاجة واحدة",
+   "published": "2026-12-21T05:20:08Z",
+   "seconds": 443,
+   "views": 3,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/HH7xeA1frmI/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "W2Wmg4HnoN4",
+   "title": "تابلت 10.1 بوصة بـ6,469 ولا 8.7 بوصة بـ7,660: بتدفع أكتر لشاشة أصغر",
+   "published": "2026-12-21T07:03:40Z",
+   "seconds": 384,
+   "views": 4,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/W2Wmg4HnoN4/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "7KXfMXo-PD4",
+   "title": "دفاية 2300 وات لبيت بيستهلك 150 كيلو: حوالي 332 جنيه في الشهر",
+   "published": "2026-12-20T20:53:58Z",
+   "seconds": 320,
+   "views": 4,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/7KXfMXo-PD4/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "RLsI6ZWH3mw",
+   "title": "نفس الممسحة: 5,389 ولا 10,999؟",
+   "published": "2026-12-18T00:35:06Z",
+   "seconds": 34,
+   "views": 4,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/RLsI6ZWH3mw/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "N4UNo1hEInw",
+   "title": "نفس الساندوتش ميكر: 1,979 ولا 2,699؟",
+   "published": "2026-12-17T22:50:36Z",
+   "seconds": 32,
+   "views": 4,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/N4UNo1hEInw/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "zBxsAH6fZB4",
+   "title": "ساعة ذكية: أبل واتش SE بـ15,900 ولا هواوي GT 7 Pro بـ22,222؟",
+   "published": "2026-12-17T09:25:00Z",
+   "seconds": 38,
+   "views": 4,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/zBxsAH6fZB4/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "TD397H2o454",
+   "title": "دفاية 2300 وات لبيت بيستهلك 150 كيلو: حوالي 332 جنيه في الشهر",
+   "published": "2026-12-21T06:01:53Z",
+   "seconds": 319,
+   "views": 5,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/TD397H2o454/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "3TcfiPIqUv0",
+   "title": "نفس المكنسة على جوميا: إعلان بـ8,999 وإعلان بـ9,699",
+   "published": "2026-12-17T19:55:31Z",
+   "seconds": 33,
+   "views": 5,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/3TcfiPIqUv0/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "KPP0N4fB4fY",
+   "title": "ليه سينا فيها جبال عالية والباقي منبسط؟",
+   "published": "2026-12-19T16:50:30Z",
+   "seconds": 31,
+   "views": 5,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/KPP0N4fB4fY/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "62mPABaKtOs",
+   "title": "مكوتين باناسونيك: 1,349 ولا 1,499؟",
+   "published": "2026-12-19T19:52:11Z",
+   "seconds": 32,
+   "views": 5,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/62mPABaKtOs/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "NTB5RlXZpBU",
+   "title": "الأغلى واط أقل: الفرق في إيه؟",
+   "published": "2026-12-26T14:00:09Z",
+   "seconds": 18,
+   "views": 6,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/NTB5RlXZpBU/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "9SB3DyMuGpk",
+   "title": "محضرة طعام: أريون 1000 واط بـ1,999 ولا كينوود 650 واط بـ4,499؟",
+   "published": "2026-12-17T00:25:05Z",
+   "seconds": 38,
+   "views": 6,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/9SB3DyMuGpk/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "pZgKl9s80XY",
+   "title": "تليفزيون 55 بوصة 4K: ATA بـ15,299 ولا إل جي بـ21,899؟",
+   "published": "2026-12-19T13:48:39Z",
+   "seconds": 32,
+   "views": 6,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/pZgKl9s80XY/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "t9g3XKepdO4",
+   "title": "سطح طبخ كهربائي: إنفراريد 2,465 ولا إندكشن 2,249؟",
+   "published": "2026-12-18T04:46:21Z",
+   "seconds": 34,
+   "views": 6,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/t9g3XKepdO4/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "VrBSpWfR62U",
+   "title": "عصارة: براون موالح بـ1,999 ولا كينوود فواكه بـ3,999؟",
+   "published": "2026-12-17T04:45:12Z",
+   "seconds": 38,
+   "views": 8,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/VrBSpWfR62U/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "PJnQJiiE8tk",
+   "title": "الفرق بين مروحتين وأربع مراوح",
+   "published": "2026-12-23T14:00:10Z",
+   "seconds": 19,
+   "views": 11,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/PJnQJiiE8tk/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "5qxyqMSWY2Q",
+   "title": "فرن كهربائي: فريش 36 لتر بـ2,915 ولا أريون 50 لتر بـ5,499؟",
+   "published": "2026-12-17T03:15:02Z",
+   "seconds": 36,
+   "views": 13,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/5qxyqMSWY2Q/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "l4rVGt7W1TI",
+   "title": "خلاط: كينوود 1000 واط بـ3,099 ولا بلاك أند ديكر 600 واط بـ2,899؟",
+   "published": "2026-12-17T00:50:00Z",
+   "seconds": 37,
+   "views": 13,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/l4rVGt7W1TI/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "pO7N178ZQNc",
+   "title": "ماكينة قهوة 900 واط: كينوود 2,389 ولا بلاك أند ديكر 3,099؟",
+   "published": "2026-12-16T21:14:00Z",
+   "seconds": 35,
+   "views": 15,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/pO7N178ZQNc/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "Q5O4gzzc9UI",
+   "title": "12 جيجا رام: 4 حقيقية و8 موسّعة",
+   "published": "2026-12-21T07:03:03Z",
+   "seconds": 16,
+   "views": 18,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/Q5O4gzzc9UI/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "35tj7p2uAdc",
+   "title": "نفس المقاس وسعرين مختلفين: الفرق 950 جنيه",
+   "published": "2026-12-19T09:20:35Z",
+   "seconds": 20,
+   "views": 24,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/35tj7p2uAdc/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "ILQxxtBrqVc",
+   "title": "2,584 جنيه فرق بين فرنين",
+   "published": "2026-12-17T03:15:02Z",
+   "seconds": 19,
+   "views": 27,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/ILQxxtBrqVc/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "-6GKq_M550g",
+   "title": "نفس الممسحة بـ5,389 ولا 10,999",
+   "published": "2026-12-18T00:35:08Z",
+   "seconds": 19,
+   "views": 29,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/-6GKq_M550g/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "9wdp9gD_VPg",
+   "title": "نفس القدرة: الفرق 1,100 جنيه",
+   "published": "2026-12-15T22:33:21Z",
+   "seconds": 21,
+   "views": 29,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/9wdp9gD_VPg/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "Wm4faFGw3L0",
+   "title": "نفس المحضرة بـ1,999 ولا 2,639",
+   "published": "2026-12-18T04:11:49Z",
+   "seconds": 20,
+   "views": 31,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/Wm4faFGw3L0/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "x63Zn6XkwaA",
+   "title": "الغسالة نفسها: 29,499 ولا 35,999",
+   "published": "2026-12-18T01:05:16Z",
+   "seconds": 18,
+   "views": 32,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/x63Zn6XkwaA/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "ncIDFN8Fhv0",
+   "title": "نفس الساندوتش ميكر بـ1,979 ولا 2,699",
+   "published": "2026-12-17T22:50:25Z",
+   "seconds": 17,
+   "views": 32,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/ncIDFN8Fhv0/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "WHLUc2PtrWI",
+   "title": "الفرق بين بلوتوث 5.3 و5.4",
+   "published": "2026-12-24T14:00:06Z",
+   "seconds": 18,
+   "views": 37,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/WHLUc2PtrWI/maxresdefault.jpg"
+  },
+  {
    "channel": "awelmarra-eg",
    "id": "2HU4NUJqLW8",
    "title": "الندى على الرمل: المية جاية من الهوا",
    "published": "2026-12-25T16:00:11Z",
    "seconds": 14,
-   "views": 36,
+   "views": 37,
    "type": "short",
    "thumb": "https://i.ytimg.com/vi/2HU4NUJqLW8/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "hoVrBFCj2Ys",
+   "title": "الطين اللي في مية النيل جاي من إثيوبيا",
+   "published": "2026-12-16T00:02:12Z",
+   "seconds": 18,
+   "views": 37,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/hoVrBFCj2Ys/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "_SWuOOig_ps",
+   "title": "دفاية 2300 وات لبيت بيستهلك 150 كيلو: حوالي 332 جنيه في الشهر",
+   "published": "2026-12-21T06:02:18Z",
+   "seconds": 14,
+   "views": 38,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/_SWuOOig_ps/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "LxZhYQ4vvgs",
+   "title": "نفس حلة الضغط بـ6,399 ولا 11,999",
+   "published": "2026-12-18T00:20:13Z",
+   "seconds": 19,
+   "views": 40,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/LxZhYQ4vvgs/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "54Yrd4YgSiA",
+   "title": "الفرق بين إعلانين لنفس المروحة",
+   "published": "2026-12-17T15:17:35Z",
+   "seconds": 20,
+   "views": 41,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/54Yrd4YgSiA/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "3WOU20ebjis",
+   "title": "سطح طبخ: إنفراريد 2,465 ولا إندكشن 2,249",
+   "published": "2026-12-18T04:46:00Z",
+   "seconds": 18,
+   "views": 42,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/3WOU20ebjis/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "ROPztpngVGM",
+   "title": "200 جنيه بس بين خلاطين",
+   "published": "2026-12-17T00:50:07Z",
+   "seconds": 19,
+   "views": 42,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/ROPztpngVGM/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "bct32Gu6hSQ",
+   "title": "الحفر في الرمل: آثار مش حيوانات",
+   "published": "2026-12-16T15:12:28Z",
+   "seconds": 14,
+   "views": 45,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/bct32Gu6hSQ/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "DI6_cxdNGYM",
+   "title": "الفرق بينهم... تدفع زيادة ليه؟",
+   "published": "2026-12-24T14:00:12Z",
+   "seconds": 20,
+   "views": 49,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/DI6_cxdNGYM/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "oa8_cHF5OiI",
+   "title": "فرق 2,500 جنيه في محضرة طعام",
+   "published": "2026-12-17T00:25:35Z",
+   "seconds": 19,
+   "views": 49,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/oa8_cHF5OiI/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "-9AdjZlp5wA",
+   "title": "700 جنيه فرق على نفس السعة",
+   "published": "2026-12-16T03:14:21Z",
+   "seconds": 13,
+   "views": 49,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/-9AdjZlp5wA/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "Q_rvKdaIy_w",
+   "title": "قهوة لـ12 كوب: فرق 710 جنيه",
+   "published": "2026-12-16T21:14:30Z",
+   "seconds": 17,
+   "views": 50,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/Q_rvKdaIy_w/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "mrwjYe5zBBc",
+   "title": "زلزال دهشور",
+   "published": "2026-12-17T06:04:09Z",
+   "seconds": 16,
+   "views": 50,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/mrwjYe5zBBc/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "hPmPnYi1AHM",
+   "title": "شجر بينمو على السواحل",
+   "published": "2026-12-16T22:40:09Z",
+   "seconds": 18,
+   "views": 52,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/hPmPnYi1AHM/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "gMrPpnqgcTM",
+   "title": "6,322 جنيه بين ساعتين",
+   "published": "2026-12-17T09:25:27Z",
+   "seconds": 19,
+   "views": 54,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/gMrPpnqgcTM/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "zDNyGKKvkC4",
+   "title": "ليه النيل بيلف غرب عند قنا؟",
+   "published": "2026-12-22T08:23:52Z",
+   "seconds": 14,
+   "views": 54,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/zDNyGKKvkC4/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "I2pkoeK8-OM",
+   "title": "السعر: لينوفو 6499 ولا هونر 7499؟",
+   "published": "2026-12-19T22:05:34Z",
+   "seconds": 20,
+   "views": 55,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/I2pkoeK8-OM/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "DELwJ7YquDk",
+   "title": "دفاية 2300 وات لبيت بيستهلك 150 كيلو: حوالي 332 جنيه في الشهر",
+   "published": "2026-12-20T20:54:26Z",
+   "seconds": 14,
+   "views": 56,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/DELwJ7YquDk/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "4czPMjzBV7k",
+   "title": "نفس الجهاز بـ5,549 ولا 6,999",
+   "published": "2026-12-18T02:34:19Z",
+   "seconds": 20,
+   "views": 60,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/4czPMjzBV7k/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "gt54QX-QGuk",
+   "title": "سينا: 2,629 متر في الجنوب وسهول في الشمال",
+   "published": "2026-12-19T16:50:30Z",
+   "seconds": 16,
+   "views": 62,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/gt54QX-QGuk/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "SdDm8Roew2Q",
+   "title": "نفس المضرب: 200 جنيه فرق",
+   "published": "2026-12-16T07:38:03Z",
+   "seconds": 17,
+   "views": 64,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/SdDm8Roew2Q/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "5AaLn1FsgsU",
+   "title": "الخماسين: 140 كيلومتر في الساعة",
+   "published": "2026-12-16T04:42:20Z",
+   "seconds": 14,
+   "views": 65,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/5AaLn1FsgsU/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "aMLSFNxvD28",
+   "title": "ليه الصغيرة أغلى للجرام؟",
+   "published": "2026-12-20T13:27:23Z",
+   "seconds": 19,
+   "views": 67,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/aMLSFNxvD28/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "EQAzdAM7lYA",
+   "title": "الفرق بين إعلانين لنفس المكنسة",
+   "published": "2026-12-17T19:55:10Z",
+   "seconds": 20,
+   "views": 71,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/EQAzdAM7lYA/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "OZuhHDIRHM4",
+   "title": "نفس المكواة: 200 جنيه فرق",
+   "published": "2026-12-16T12:14:38Z",
+   "seconds": 19,
+   "views": 76,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/OZuhHDIRHM4/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "Uet8x0QuJ0A",
+   "title": "حلة ضغط: 5,399 ولا 5,499",
+   "published": "2026-12-19T08:43:43Z",
+   "seconds": 18,
+   "views": 83,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/Uet8x0QuJ0A/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "8BASm0WU7pY",
+   "title": "حيتان في قلب الصحرا",
+   "published": "2026-12-17T07:45:17Z",
+   "seconds": 17,
+   "views": 85,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/8BASm0WU7pY/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "PbMY_znhYH4",
+   "title": "فيه براكين في مصر؟ أثر بركان مش بركان",
+   "published": "2026-12-19T12:17:32Z",
+   "seconds": 13,
+   "views": 88,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/PbMY_znhYH4/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "6PJy5Pc5rJ4",
+   "title": "الأرض بتبرد بالليل",
+   "published": "2026-12-17T12:15:24Z",
+   "seconds": 16,
+   "views": 91,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/6PJy5Pc5rJ4/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "zVwzIyHNHIc",
+   "title": "سعر اللتر بيقول الحقيقة، مش حجم العبوة",
+   "published": "2026-12-22T12:15:15Z",
+   "seconds": 20,
+   "views": 107,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/zVwzIyHNHIc/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "mqVouTAC8no",
+   "title": "ليه عيون سيوة سخنة؟",
+   "published": "2026-12-24T16:00:21Z",
+   "seconds": 17,
+   "views": 110,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/mqVouTAC8no/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "2kfifABiZFE",
+   "title": "الفرق في الخط، مش في المقاس أو العدد",
+   "published": "2026-12-23T18:00:27Z",
+   "seconds": 18,
+   "views": 112,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/2kfifABiZFE/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "5kcCTcQ0U0w",
+   "title": "شلالات الريان: مياهها جاية منين؟",
+   "published": "2026-12-20T16:27:48Z",
+   "seconds": 15,
+   "views": 113,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/5kcCTcQ0U0w/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "n-MJ1LvX1H8",
+   "title": "2,000 جنيه بين عصارتين",
+   "published": "2026-12-17T04:45:30Z",
+   "seconds": 19,
+   "views": 114,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/n-MJ1LvX1H8/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "rIyvfBz4OEY",
+   "title": "أطول كهف في مصر طوله 700 متر",
+   "published": "2026-12-16T10:52:28Z",
+   "seconds": 15,
+   "views": 114,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/rIyvfBz4OEY/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "zJo4gdp-4qs",
+   "title": "مونازايت في الرمل الأسود",
+   "published": "2026-12-17T10:50:25Z",
+   "seconds": 15,
+   "views": 142,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/zJo4gdp-4qs/maxresdefault.jpg"
   },
   {
    "channel": "ezaytekhtar",
@@ -44,14 +1064,184 @@
    "thumb": "https://i.ytimg.com/vi/ce2_gt-EH0w/maxresdefault.jpg"
   },
   {
+   "channel": "ganyahziyada",
+   "id": "nkwC3rXkMFY",
+   "title": "الكبيرة أرخص للتر",
+   "published": "2026-12-24T18:00:07Z",
+   "seconds": 16,
+   "views": 147,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/nkwC3rXkMFY/maxresdefault.jpg"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "4G1PoTUq7W4",
+   "title": "آية واحدة جمعت الأمانة والحكم بالعدل",
+   "published": "2026-12-19T18:58:56Z",
+   "seconds": 35,
+   "views": 148,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/4G1PoTUq7W4/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "H9xG3plDsaQ",
+   "title": "نفس الكيس تلات أسعار: مين الأرخص؟",
+   "published": "2026-12-21T14:28:31Z",
+   "seconds": 15,
+   "views": 158,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/H9xG3plDsaQ/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "u-4om7zwjJ8",
+   "title": "تليفزيون 55 بوصة: 15,299 ولا 21,899",
+   "published": "2026-12-19T13:48:36Z",
+   "seconds": 18,
+   "views": 161,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/u-4om7zwjJ8/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "r0WZnQDrtzU",
+   "title": "نفس المفرمة: 1,200 جنيه فرق بين إعلانين",
+   "published": "2026-12-16T09:34:38Z",
+   "seconds": 20,
+   "views": 186,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/r0WZnQDrtzU/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "BOdq1oCbU7s",
+   "title": "مكوتين باناسونيك: 1,349 ولا 1,499؟",
+   "published": "2026-12-19T19:52:21Z",
+   "seconds": 19,
+   "views": 195,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/BOdq1oCbU7s/maxresdefault.jpg"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "B1lxjJrO_C0",
+   "title": "القلب بيسكن بإيه؟ الآية بتقول حاجة واحدة",
+   "published": "2026-12-21T05:20:38Z",
+   "seconds": 12,
+   "views": 235,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/B1lxjJrO_C0/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "qKRrXRaKMb4",
+   "title": "بحيرة قارون تحت مستوى البحر",
+   "published": "2026-12-19T09:42:05Z",
+   "seconds": 13,
+   "views": 240,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/qKRrXRaKMb4/maxresdefault.jpg"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "5TYGd3iSClo",
+   "title": "الآية ما قالت سامحه.. قالت: ادفع",
+   "published": "2026-12-22T20:32:59Z",
+   "seconds": 18,
+   "views": 406,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/5TYGd3iSClo/maxresdefault.jpg"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "quk-infQyRY",
+   "title": "الآية نهت عن إيه؟",
+   "published": "2026-12-23T20:00:36Z",
+   "seconds": 19,
+   "views": 513,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/quk-infQyRY/maxresdefault.jpg"
+  },
+  {
    "channel": "sakina-egypt",
    "id": "skMJvDf40jU",
    "title": "الغرض إيه؟",
    "published": "2026-12-24T20:00:09Z",
    "seconds": 15,
-   "views": 514,
+   "views": 522,
    "type": "short",
    "thumb": "https://i.ytimg.com/vi/skMJvDf40jU/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "nUqI3QWgkMM",
+   "title": "السبخة مالحة ليه من غير بحر؟",
+   "published": "2026-12-23T05:18:18Z",
+   "seconds": 16,
+   "views": 539,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/nUqI3QWgkMM/maxresdefault.jpg"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "ef0iNqi6QaU",
+   "title": "كلمة «أف»: أصغر كلمة في القرآن عن الوالدين",
+   "published": "2026-12-19T13:44:52Z",
+   "seconds": 38,
+   "views": 563,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/ef0iNqi6QaU/maxresdefault.jpg"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "d-ISRwSy7Ck",
+   "title": "الذكر الكثير إمتى؟",
+   "published": "2026-12-25T20:00:32Z",
+   "seconds": 18,
+   "views": 584,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/d-ISRwSy7Ck/maxresdefault.jpg"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "IthFkvLjUPg",
+   "title": "مثل الكلمة الطيبة: شجرة مش كلمة",
+   "published": "2026-12-19T19:06:16Z",
+   "seconds": 32,
+   "views": 740,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/IthFkvLjUPg/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "fBN5KH11nV0",
+   "title": "البحر الأحمر فيه أكتر من ألف نوع سمك",
+   "published": "2026-12-19T18:28:42Z",
+   "seconds": 10,
+   "views": 763,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/fBN5KH11nV0/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "zsdTCSDG8CU",
+   "title": "المقطم كان قاع بحر",
+   "published": "2026-12-19T15:18:50Z",
+   "seconds": 18,
+   "views": 777,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/zsdTCSDG8CU/maxresdefault.jpg"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "wuaLyJK6KNs",
+   "title": "العسر مرة واليسر مرتين",
+   "published": "2026-12-22T14:19:03Z",
+   "seconds": 7,
+   "views": 993,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/wuaLyJK6KNs/maxresdefault.jpg"
   }
  ],
  "too_new": []

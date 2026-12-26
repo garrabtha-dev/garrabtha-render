@@ -54,3 +54,18 @@ comparison uses the share over 100 views and the median, both.
 - **The sample** is aw vertical Shorts published 2026-12-25 through 2026-12-31,
   measured the same way (Analytics lags a day or two, so the last days land after
   the 1 January review).
+
+## The experiment changes the Short, not the channel's output (2026-12-27)
+
+Main, 2026-12-27 00:36 Cairo: «تجربة السؤال الواحد بتغيّر شكل الشورت بس، مش إنتاج
+القناة… من بكرة: aw لونج + شورت، والشورت هو اللي بشكل السؤال الواحد… مش مسموح
+تخسّرنا فيديو في اليوم مقابلها.»
+
+So from 2026-12-27 every aw day is a long and a Short, the way every other channel
+is. The Short carries the one-question card; the long is a normal aw long and is
+measured by the same 300-second floor as the rest. A day that ships a Short without
+its long is a production shortfall, not part of the test.
+
+2026-12-26 shipped `DoNhyC58am0` (Short only). That was a missed long, and the
+nightly report of that day called it "the shape the test asks for". It is not; the
+correction is recorded here and in the plan for 27 Dec.

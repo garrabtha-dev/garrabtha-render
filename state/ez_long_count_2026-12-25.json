@@ -28,5 +28,31 @@
    "views": 4,
    "id": "W2Wmg4HnoN4"
   }
- ]
+ ],
+ "correction": {
+  "at": "2026-12-26T17:35Z",
+  "why": "العدّ ده فات عليه 3 لونج حقيقيين نزلوا 23 و24 ديسمبر، لأن الرقم اتقرأ من لقطة state/public_videos.json (22 ديسمبر) مش من API القناة.",
+  "missed": [
+   {
+    "published": "2026-12-23",
+    "id": "kp602rcGI5o",
+    "seconds": 406,
+    "privacy": "public"
+   },
+   {
+    "published": "2026-12-24",
+    "id": "5lVfg-rlrKU",
+    "seconds": 385,
+    "privacy": "public"
+   },
+   {
+    "published": "2026-12-24",
+    "id": "fKaOO1GiNnI",
+    "seconds": 437,
+    "privacy": "public"
+   }
+  ],
+  "corrected_longs_in_that_window": 7,
+  "verified_by": "youtube.yml action=state رن 51983296876 و51983299235 و51983301574: التلاتة privacy=public"
+ }
 }

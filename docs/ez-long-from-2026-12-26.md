@@ -5,6 +5,15 @@ The drift main measured: ez published 4 longs in the ten days to 25 Dec (19, 20,
 472s, 320s, 319s, 384s) against 32 Shorts, and no long since 21 Dec.
 (`state/ez_long_count_2026-12-25.json`)
 
+**Corrected 2026-12-26.** That count was read from the 22 Dec snapshot
+(`state/public_videos.json`), not from the channel API, so it missed three real longs:
+23 Dec `kp602rcGI5o` (406s) and 24 Dec `5lVfg-rlrKU` (385s) and `fKaOO1GiNnI` (437s),
+all `public` when checked with `youtube.yml action=state` on 26 Dec. The window really
+held 7 longs. The drift is not "no long since 21 Dec": ez published 8 longs in the ten
+days to 26 Dec (`state/ez_long_10d_2026-12-26.json`) against 31 Shorts, and those longs
+took 0-5 views each (median 2) while the Shorts' median was 29. A count of published
+videos comes from the API, never from a snapshot file.
+
 ## What a build has to look like now
 
 1. **The long is the episode.** 600+ words of narration, which measures 300s+ at the 2.08 words

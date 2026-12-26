@@ -1,0 +1,349 @@
+{
+ "note": "كارت لكل سطر منطوق. كل كلمة هنا مأخوذة من السطر في narration.json.",
+ "badge": "فيليبس ولا تيفال",
+ "label": "مراجعة أسعار - مش تجربة عملية",
+ "footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير",
+ "cards": {
+  "00": {
+   "headline": "الأغلى واطه أقل",
+   "bullets": [
+    "ليه؟"
+   ],
+   "image": null
+  },
+  "01": {
+   "headline": "فيليبس",
+   "bullets": [
+    "2200 واط"
+   ],
+   "image": null
+  },
+  "02": {
+   "headline": "تيفال",
+   "bullets": [
+    "2600 واط"
+   ],
+   "image": null
+  },
+  "03": {
+   "headline": "نفس الشغل",
+   "bullets": [
+    "بخار للبيت",
+    "سيراميك",
+    "ضمان سنة"
+   ],
+   "image": null
+  },
+  "04": {
+   "headline": "الفرق في السعر",
+   "bullets": [
+    "300 جنيه",
+    "حسابي من السعرين"
+   ],
+   "image": null
+  },
+  "05": {
+   "headline": "فيليبس",
+   "bullets": [
+    "3,299 جنيه"
+   ],
+   "image": null
+  },
+  "06": {
+   "headline": "تيفال",
+   "bullets": [
+    "2,999 جنيه"
+   ],
+   "image": null
+  },
+  "07": {
+   "headline": "أكتر فلوس",
+   "bullets": [
+    "واط أقل"
+   ],
+   "image": null
+  },
+  "08": {
+   "headline": "اللي كل صفحة بتقوله",
+   "bullets": [],
+   "image": null
+  },
+  "09": {
+   "headline": "فيليبس",
+   "bullets": [
+    "2200 واط",
+    "بخار 35 جم/دقيقة",
+    "دفعة 160 جم"
+   ],
+   "image": null
+  },
+  "10": {
+   "headline": "تيفال",
+   "bullets": [
+    "2600 واط",
+    "بخار 45 جم/دقيقة",
+    "دفعة 210 جم"
+   ],
+   "image": null
+  },
+  "11": {
+   "headline": "فرق البخار",
+   "bullets": [
+    "10 جم في الدقيقة"
+   ],
+   "image": null
+  },
+  "12": {
+   "headline": "فرق الدفعة",
+   "bullets": [
+    "50 جم للتيفال"
+   ],
+   "image": null
+  },
+  "13": {
+   "headline": "إيقاف تلقائي",
+   "bullets": [
+    "في تيفال بس"
+   ],
+   "image": null
+  },
+  "14": {
+   "headline": "قاعدة سيراميك",
+   "bullets": [
+    "X-Glide في تيفال"
+   ],
+   "image": null
+  },
+  "15": {
+   "headline": "نفس نوع القاعدة",
+   "bullets": [
+    "الفرق في الاسم"
+   ],
+   "image": null
+  },
+  "16": {
+   "headline": "تنظيف الكلس",
+   "bullets": [
+    "سلايدر في فيليبس"
+   ],
+   "image": null
+  },
+  "17": {
+   "headline": "الكلس في مصر",
+   "bullets": [
+    "مياه الحنفية"
+   ],
+   "image": null
+  },
+  "18": {
+   "headline": "مياه مقطرة",
+   "bullets": [
+    "حل تاني للكلس"
+   ],
+   "image": null
+  },
+  "19": {
+   "headline": "الضمان",
+   "bullets": [
+    "سنة للاتنين"
+   ],
+   "image": null
+  },
+  "20": {
+   "headline": "تقييمات فيليبس",
+   "bullets": [
+    "4.5 من 5",
+    "من تقييمين"
+   ],
+   "image": null
+  },
+  "21": {
+   "headline": "تقييمات تيفال",
+   "bullets": [
+    "3.3 من 5",
+    "من ست تقييمات"
+   ],
+   "image": null
+  },
+  "22": {
+   "headline": "العينة صغيرة",
+   "bullets": [],
+   "image": null
+  },
+  "23": {
+   "headline": "مش حكم",
+   "bullets": [],
+   "image": null
+  },
+  "24": {
+   "headline": "مش هنخمّن",
+   "bullets": [],
+   "image": null
+  },
+  "25": {
+   "headline": "البايع",
+   "bullets": [
+    "84% للاتنين"
+   ],
+   "image": null
+  },
+  "26": {
+   "headline": "المخزون",
+   "bullets": [
+    "رفيع",
+    "بنقرا تاني قبل النشر"
+   ],
+   "image": null
+  },
+  "27": {
+   "headline": "الفلوس",
+   "bullets": [],
+   "image": null
+  },
+  "28": {
+   "headline": "الزيادة بتجيب إيه؟",
+   "bullets": [],
+   "image": null
+  },
+  "29": {
+   "headline": "الاسم",
+   "bullets": [
+    "وتنظيف الكلس"
+   ],
+   "image": null
+  },
+  "30": {
+   "headline": "الاسم بيفرق",
+   "bullets": [
+    "خدمة وقطع غيار"
+   ],
+   "image": null
+  },
+  "31": {
+   "headline": "مراكز الخدمة",
+   "bullets": [
+    "الاتنين ليهم"
+   ],
+   "image": null
+  },
+  "32": {
+   "headline": "الثقة مش مواصفة",
+   "bullets": [],
+   "image": null
+  },
+  "33": {
+   "headline": "تيفال أقوى",
+   "bullets": [
+    "2600 واط",
+    "45 جم بخار"
+   ],
+   "image": null
+  },
+  "34": {
+   "headline": "نفس الفئة",
+   "bullets": [
+    "السؤال في السعر"
+   ],
+   "image": null
+  },
+  "35": {
+   "headline": "كي كل يوم",
+   "bullets": [
+    "البخار بيوفر وقت"
+   ],
+   "image": null
+  },
+  "36": {
+   "headline": "كي أسبوعي",
+   "bullets": [
+    "الفرق مش هيبان"
+   ],
+   "image": null
+  },
+  "37": {
+   "headline": "قماش سميك",
+   "bullets": [
+    "الدفعة تفرق"
+   ],
+   "image": null
+  },
+  "38": {
+   "headline": "كلس عالي",
+   "bullets": [
+    "التنظيف المدمج يفرق"
+   ],
+   "image": null
+  },
+  "39": {
+   "headline": "كي على ناشف",
+   "bullets": [
+    "البخار المستمر"
+   ],
+   "image": null
+  },
+  "40": {
+   "headline": "الخدمة بعد الشراء",
+   "bullets": [],
+   "image": null
+  },
+  "41": {
+   "headline": "لو لقيتها أرخص",
+   "bullets": [
+    "خد فيليبس"
+   ],
+   "image": null
+  },
+  "42": {
+   "headline": "مش قادرين نتأكد",
+   "bullets": [
+    "الوزن"
+   ],
+   "image": null
+  },
+  "43": {
+   "headline": "مش قادرين نتأكد",
+   "bullets": [
+    "عمر سلايدر التنظيف"
+   ],
+   "image": null
+  },
+  "44": {
+   "headline": "الأسعار بتتحرك",
+   "bullets": [
+    "قراءة قبل النشر"
+   ],
+   "image": null
+  },
+  "45": {
+   "headline": "الخلاصة",
+   "bullets": [
+    "الأغلى مش الأقوى"
+   ],
+   "image": null
+  },
+  "46": {
+   "headline": "فيليبس",
+   "bullets": [
+    "أغلى",
+    "أقل واط",
+    "تنظيف كلس"
+   ],
+   "image": null
+  },
+  "47": {
+   "headline": "تيفال",
+   "bullets": [
+    "أرخص",
+    "أقوى على الورق"
+   ],
+   "image": null
+  },
+  "48": {
+   "headline": "القرار",
+   "bullets": [
+    "كلس مياهك"
+   ],
+   "image": null
+  }
+ }
+}

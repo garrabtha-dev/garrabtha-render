@@ -203,7 +203,7 @@
   {
    "id": "sk-009",
    "channel": "sakina-egypt",
-   "status": "scheduled",
+   "status": "published",
    "day": null,
    "title": "يومك الوحش مش مخصوص ليك",
    "hook": "الآية بتقول إن الأيام بتدور بين الناس، وإن القرح مسّ غيرك قبل كده، وإن الغرض مش العقاب.",
@@ -228,9 +228,13 @@
    "dates": [],
    "angle": "الأيام بتدور: اليوم الوحش مش رسالة مخصوصة ليك، والآية بتقول الغرض منه تمحيص، مش سقوط.",
    "package": "episodes/sk9",
-   "note": "اختارها الوكيل بقرار من مروان 2026-12-23 (آية مشهورة، زاوية عملية، مفيش خلاف مذهبي). النص من references/quran.json حرفيًا. | uploaded private 2026-12-23, publishAt 2026-12-23T20:00:00Z (22:00 Cairo).",
+   "note": "اختارها الوكيل بقرار من مروان 2026-12-23 (آية مشهورة، زاوية عملية، مفيش خلاف مذهبي). النص من references/quran.json حرفيًا. | uploaded private 2026-12-23, publishAt 2026-12-23T20:00:00Z (22:00 Cairo). 2026-12-26: status set to published from the channel API (video-perf run 52002061527).",
    "published": "2026-12-23",
    "published_ids": [
+    "582kQ3YRJxQ",
+    "quk-infQyRY"
+   ],
+   "video_ids": [
     "582kQ3YRJxQ",
     "quk-infQyRY"
    ]
@@ -238,7 +242,7 @@
   {
    "id": "sk-010",
    "channel": "sakina-egypt",
-   "status": "building",
+   "status": "published",
    "day": null,
    "title": "اختلافنا الغرض منه إيه؟",
    "hook": "الآية بتقول الغرض من اختلاف الشعوب والقبائل هو التعارف، وإن المعيار عند الله مش عندنا.",
@@ -253,7 +257,812 @@
    "dates": [],
    "angle": "الغرض تعارف مش ترتيب، والمعيار أتقاكم، ومين يعرف الحقيقة مش انت.",
    "package": "episodes/sk10",
-   "note": "اختارها الوكيل بقرار من مروان 2026-12-23 (آية مشهورة، زاوية عملية، مفيش خلاف مذهبي). النص من references/quran.json حرفيًا."
+   "note": "اختارها الوكيل بقرار من مروان 2026-12-23 (آية مشهورة، زاوية عملية، مفيش خلاف مذهبي). النص من references/quran.json حرفيًا. 2026-12-26: status set to published from the channel API (video-perf run 52002061527).",
+   "video_ids": [
+    "RDaCLHJJaGg",
+    "skMJvDf40jU"
+   ]
+  },
+  {
+   "id": "sk-012",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "الدعاء محتاج واسطة؟",
+   "hook": "الآية بتبدأ بـ«وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ» — القرب مذكور قبل أي وسيلة.",
+   "quran": [
+    {
+     "surah": 2,
+     "ayah": 186,
+     "text": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "القرب مش مشروط بحاجة قبله. سطر واحد للآية، ومفيش تفسير مش منقول.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-013",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "كلمة طيبة ولا صدقة بجرح؟",
+   "hook": "الآية بتقدّم القول المعروف على صدقة بيتبعها أذى.",
+   "quran": [
+    {
+     "surah": 2,
+     "ayah": 263,
+     "text": "قَوْلٌ مَّعْرُوفٌ وَمَغْفِرَةٌ خَيْرٌ مِّن صَدَقَةٍ يَتْبَعُهَآ أَذًى وَٱللَّهُ غَنِىٌّ حَلِيمٌ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الترتيب في الآية هو الحلقة: الكلمة الأول، والصدقة اللي بعدها جرح مش صدقة.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-014",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "المحبة بتتقاس بإيه؟",
+   "hook": "«قُلْ إِن كُنتُمْ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِى» — المحبة ليها اختبار، مش إحساس بس.",
+   "quran": [
+    {
+     "surah": 3,
+     "ayah": 31,
+     "text": "قُلْ إِن كُنتُمْ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِى يُحْبِبْكُمُ ٱللَّهُ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ وَٱللَّهُ غَفُورٌ رَّحِيمٌ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتربط المحبة بالاتباع في نفس السطر.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-015",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "كتم الغيظ ضعف ولا مهارة؟",
+   "hook": "الآية بتحط «ٱلْكَٰظِمِينَ ٱلْغَيْظَ» في نفس سطر المنفقين.",
+   "quran": [
+    {
+     "surah": 3,
+     "ayah": 134,
+     "text": "ٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الغيظ مذكور قبل العفو، يعني الأول مسكه بعدين العفو.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-016",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "رد التحية: بنفس القدر ولا أحسن؟",
+   "hook": "الآية بتقول «فَحَيُّوا۟ بِأَحْسَنَ مِنْهَآ أَوْ رُدُّوهَا».",
+   "quran": [
+    {
+     "surah": 4,
+     "ayah": 86,
+     "text": "وَإِذَا حُيِّيتُم بِتَحِيَّةٍ فَحَيُّوا۟ بِأَحْسَنَ مِنْهَآ أَوْ رُدُّوهَآ إِنَّ ٱللَّهَ كَانَ عَلَىٰ كُلِّ شَىْءٍ حَسِيبًا",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية فيها اختيارين واضحين، والترتيب بيبدأ بالأحسن.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-017",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "العدل على نفسك: إزاي؟",
+   "hook": "«كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ».",
+   "quran": [
+    {
+     "surah": 4,
+     "ayah": 135,
+     "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ إِن يَكُنْ غَنِيًّا أَوْ فَقِيرًا فَٱللَّهُ أَوْلَىٰ بِهِمَا فَلَا تَتَّبِعُوا۟ ٱلْهَوَىٰٓ أَن تَعْدِلُوا۟ وَإِن تَلْوُۥٓا۟ أَوْ تُعْرِضُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتحط نفسك أول من تشهد عليه.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-018",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "الإسراف في الحلال: برضه إسراف؟",
+   "hook": "الآية بتحط الأكل والشرب في سطر واحد مع «وَلَا تُسْرِفُوٓا۟».",
+   "quran": [
+    {
+     "surah": 7,
+     "ayah": 31,
+     "text": "يَٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الحلال مذكور، والنهي عن الإسراف جاي بعده على طول.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-019",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "العفو يعني إيه بالظبط؟",
+   "hook": "«خُذِ ٱلْعَفْوَ» — الآية بتقول خد اللي سهل، مش اللي انت عايزه.",
+   "quran": [
+    {
+     "surah": 7,
+     "ayah": 199,
+     "text": "خُذِ ٱلْعَفْوَ وَأْمُرْ بِٱلْعُرْفِ وَأَعْرِضْ عَنِ ٱلْجَٰهِلِينَ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتخلي العفو فعل بتعمله، مش حالة بتحصلك.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-020",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "شغلك بيتشاف ولا لأ؟",
+   "hook": "«وَقُلِ ٱعْمَلُوا۟ فَسَيَرَى ٱللَّهُ عَمَلَكُمْ».",
+   "quran": [
+    {
+     "surah": 9,
+     "ayah": 105,
+     "text": "وَقُلِ ٱعْمَلُوا۟ فَسَيَرَى ٱللَّهُ عَمَلَكُمْ وَرَسُولُهُۥ وَٱلْمُؤْمِنُونَ وَسَتُرَدُّونَ إِلَىٰ عَٰلِمِ ٱلْغَيْبِ وَٱلشَّهَٰدَةِ فَيُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتربط العمل بالسعي الظاهر، مش بالنية بس.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-021",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "الفرج بعيد ليه؟",
+   "hook": "«وَلَا تَا۟يْـَٔسُوا۟ مِن رَّوْحِ ٱللَّهِ» جات في نفس الآية مع الأمر بالبحث.",
+   "quran": [
+    {
+     "surah": 12,
+     "ayah": 87,
+     "text": "يَٰبَنِىَّ ٱذْهَبُوا۟ فَتَحَسَّسُوا۟ مِن يُوسُفَ وَأَخِيهِ وَلَا تَا۟يْـَٔسُوا۟ مِن رَّوْحِ ٱللَّهِ إِنَّهُۥ لَا يَا۟يْـَٔسُ مِن رَّوْحِ ٱللَّهِ إِلَّا ٱلْقَوْمُ ٱلْكَٰفِرُونَ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتربط النهي عن اليأس بالسعي، مش بالانتظار.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-022",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "التغيير بيبدأ منين؟",
+   "hook": "«إِنَّ ٱللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا۟ مَا بِأَنفُسِهِمْ».",
+   "quran": [
+    {
+     "surah": 13,
+     "ayah": 11,
+     "text": "لَهُۥ مُعَقِّبَٰتٌ مِّنۢ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِۦ يَحْفَظُونَهُۥ مِنْ أَمْرِ ٱللَّهِ إِنَّ ٱللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا۟ مَا بِأَنفُسِهِمْ وَإِذَآ أَرَادَ ٱللَّهُ بِقَوْمٍ سُوٓءًا فَلَا مَرَدَّ لَهُۥ وَمَا لَهُم مِّن دُونِهِۦ مِن وَالٍ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتحط الشرط على الأنفس، مش على الظروف.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-023",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "العمل الصالح مربوط بالفلوس؟",
+   "hook": "الآية بتحط «حَيَوٰةً طَيِّبَةً» جزاء العمل الصالح، مش جزاء الغنى.",
+   "quran": [
+    {
+     "surah": 16,
+     "ayah": 97,
+     "text": "مَنْ عَمِلَ صَٰلِحًا مِّن ذَكَرٍ أَوْ أُنثَىٰ وَهُوَ مُؤْمِنٌ فَلَنُحْيِيَنَّهُۥ حَيَوٰةً طَيِّبَةً وَلَنَجْزِيَنَّهُمْ أَجْرَهُم بِأَحْسَنِ مَا كَانُوا۟ يَعْمَلُونَ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الطيبة في الآية جاية بعد العمل، مش بعد الرزق.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-024",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "الكرامة لمين؟",
+   "hook": "«وَلَقَدْ كَرَّمْنَا بَنِىٓ ءَادَمَ» — الجمع شامل، مش لفئة.",
+   "quran": [
+    {
+     "surah": 17,
+     "ayah": 70,
+     "text": "وَلَقَدْ كَرَّمْنَا بَنِىٓ ءَادَمَ وَحَمَلْنَٰهُمْ فِى ٱلْبَرِّ وَٱلْبَحْرِ وَرَزَقْنَٰهُم مِّنَ ٱلطَّيِّبَٰتِ وَفَضَّلْنَٰهُمْ عَلَىٰ كَثِيرٍ مِّمَّنْ خَلَقْنَا تَفْضِيلًا",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتبدأ بالجمع قبل ما تذكر الرزق.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-025",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "«إن شاء الله» كلمة زينة؟",
+   "hook": "الآيتين بتحطوها شرط في الكلام عن بكرة، مش مجاملة في آخره.",
+   "quran": [
+    {
+     "surah": 18,
+     "ayah": 23,
+     "text": "وَلَا تَقُولَنَّ لِشَا۟ىْءٍ إِنِّى فَاعِلٌ ذَٰلِكَ غَدًا",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    },
+    {
+     "surah": 18,
+     "ayah": 24,
+     "text": "إِلَّآ أَن يَشَآءَ ٱللَّهُ وَٱذْكُر رَّبَّكَ إِذَا نَسِيتَ وَقُلْ عَسَىٰٓ أَن يَهْدِيَنِ رَبِّى لِأَقْرَبَ مِنْ هَٰذَا رَشَدًا",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية نهي عن قول «فاعل ذلك غدا» من غير الاستثناء.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-026",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "الهدوء في التعامل: ميزة ولا ضعف؟",
+   "hook": "«يَمْشُونَ عَلَىٰ ٱلْأَرْضِ هَوْنًا» — الهون صفة عباد الرحمن في الآية.",
+   "quran": [
+    {
+     "surah": 25,
+     "ayah": 63,
+     "text": "وَعِبَادُ ٱلرَّحْمَٰنِ ٱلَّذِينَ يَمْشُونَ عَلَى ٱلْأَرْضِ هَوْنًا وَإِذَا خَاطَبَهُمُ ٱلْجَٰهِلُونَ قَالُوا۟ سَلَٰمًا",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتبدأ بالمشي قبل الكلام، يعني التعامل قبل الرد.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-027",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "الإنفاق: مش إسراف ومش تقتير",
+   "hook": "الآية بتحط الحدين مع بعض، وبينهم «قَوَامًا».",
+   "quran": [
+    {
+     "surah": 25,
+     "ayah": 67,
+     "text": "وَٱلَّذِينَ إِذَآ أَنفَقُوا۟ لَمْ يُسْرِفُوا۟ وَلَمْ يَقْتُرُوا۟ وَكَانَ بَيْنَ ذَٰلِكَ قَوَامًا",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الوسط في الآية مذكور كحد بين طرفين، مش رقم.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-028",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "معيار التوظيف في القرآن؟",
+   "hook": "«إِنَّ خَيْرَ مَنِ ٱسْتَـْٔجَرْتَ ٱلْقَوِىُّ ٱلْأَمِينُ» — صفتين بس.",
+   "quran": [
+    {
+     "surah": 28,
+     "ayah": 26,
+     "text": "قَالَتْ إِحْدَىٰهُمَا يَٰٓأَبَتِ ٱسْتَـْٔجِرْهُ إِنَّ خَيْرَ مَنِ ٱسْتَـْٔجَرْتَ ٱلْقَوِىُّ ٱلْأَمِينُ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتحط القوة والأمانة معيارين، مش الشهادة ولا القرابة.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-029",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "الطريق بيبان لمين؟",
+   "hook": "«وَٱلَّذِينَ جَٰهَدُوا۟ فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا» — الهداية جاية بعد السعي.",
+   "quran": [
+    {
+     "surah": 29,
+     "ayah": 69,
+     "text": "وَٱلَّذِينَ جَٰهَدُوا۟ فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا وَإِنَّ ٱللَّهَ لَمَعَ ٱلْمُحْسِنِينَ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتربط الهداية بالسعي، والجمع «سبلنا» مش طريق واحد.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-030",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "أمر بالمعروف: قبله إيه؟",
+   "hook": "الآية بتبدأ بـ«أَقِمِ ٱلصَّلَوٰةَ» قبل الأمر بالمعروف.",
+   "quran": [
+    {
+     "surah": 31,
+     "ayah": 17,
+     "text": "يَٰبُنَىَّ أَقِمِ ٱلصَّلَوٰةَ وَأْمُرْ بِٱلْمَعْرُوفِ وَٱنْهَ عَنِ ٱلْمُنكَرِ وَٱصْبِرْ عَلَىٰ مَآ أَصَابَكَ إِنَّ ذَٰلِكَ مِنْ عَزْمِ ٱلْأُمُورِ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الترتيب في الآية: نفسك الأول، وبعدين الأمر.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-031",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "الكلام السديد: يعني إيه؟",
+   "hook": "«وَقُولُوا۟ قَوْلًا سَدِيدًا» جات بعد الأمر بالتقوى في نفس الآية.",
+   "quran": [
+    {
+     "surah": 33,
+     "ayah": 70,
+     "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَقُولُوا۟ قَوْلًا سَدِيدًا",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "السداد في الآية صفة للكلام، مش للنية.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-032",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "باب الرحمة بيتقفل إمتى؟",
+   "hook": "«لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ» جات للأشد إسرافًا.",
+   "quran": [
+    {
+     "surah": 39,
+     "ayah": 53,
+     "text": "قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتبدأ بـ«يَٰعِبَادِىَ»، مش بشرط.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-033",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "قبل ما تنقل خبر: بتتأكد؟",
+   "hook": "«إِن جَآءَكُمْ فَاسِقٌۢ بِنَبَإٍ فَتَبَيَّنُوٓا۟» — الأمر بالتبين جاي قبل الحكم.",
+   "quran": [
+    {
+     "surah": 49,
+     "ayah": 6,
+     "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن جَآءَكُمْ فَاسِقٌۢ بِنَبَإٍ فَتَبَيَّنُوٓا۟ أَن تُصِيبُوا۟ قَوْمًۢا بِجَهَٰلَةٍ فَتُصْبِحُوا۟ عَلَىٰ مَا فَعَلْتُمْ نَٰدِمِينَ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتحط التبين شرط، مش النية الحسنة.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-034",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "السخرية في آية واحدة",
+   "hook": "«لَا يَسْخَرْ قَوْمٌ مِّن قَوْمٍ عَسَىٰٓ أَن يَكُونُوا۟ خَيْرًا مِّنْهُمْ».",
+   "quran": [
+    {
+     "surah": 49,
+     "ayah": 11,
+     "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا يَسْخَرْ قَوْمٌ مِّن قَوْمٍ عَسَىٰٓ أَن يَكُونُوا۟ خَيْرًا مِّنْهُمْ وَلَا نِسَآءٌ مِّن نِّسَآءٍ عَسَىٰٓ أَن يَكُنَّ خَيْرًا مِّنْهُنَّ وَلَا تَلْمِزُوٓا۟ أَنفُسَكُمْ وَلَا تَنَابَزُوا۟ بِٱلْأَلْقَٰبِ بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ بَعْدَ ٱلْإِيمَٰنِ وَمَن لَّمْ يَتُبْ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتحط السبب في نفس السطر: يمكن اللي بتسخر منه خير منك.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-035",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "الظن والغيبة: آية واحدة للاتنين",
+   "hook": "الآية بتبدأ بالظن، وتنهى عن التجسس، وتقفل بالغيبة.",
+   "quran": [
+    {
+     "surah": 49,
+     "ayah": 12,
+     "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱجْتَنِبُوا۟ كَثِيرًا مِّنَ ٱلظَّنِّ إِنَّ بَعْضَ ٱلظَّنِّ إِثْمٌ وَلَا تَجَسَّسُوا۟ وَلَا يَغْتَب بَّعْضُكُم بَعْضًا أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا فَكَرِهْتُمُوهُ وَٱتَّقُوا۟ ٱللَّهَ إِنَّ ٱللَّهَ تَوَّابٌ رَّحِيمٌ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الترتيب في الآية تصعيد: ظن، فتجسس، فغيبة.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-036",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "نجاح بالوكالة: موجود؟",
+   "hook": "«وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ».",
+   "quran": [
+    {
+     "surah": 53,
+     "ayah": 39,
+     "text": "وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتحط السعي ملك للإنسان وحده.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-037",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "الإحسان بيرد إزاي؟",
+   "hook": "«هَلْ جَزَآءُ ٱلْإِحْسَٰنِ إِلَّا ٱلْإِحْسَٰنُ» — سؤال، والجواب متوقع.",
+   "quran": [
+    {
+     "surah": 55,
+     "ayah": 60,
+     "text": "هَلْ جَزَآءُ ٱلْإِحْسَٰنِ إِلَّا ٱلْإِحْسَٰنُ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية سؤال مش تقرير، والجواب فيها.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-038",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "الدين عذر للبطالة؟",
+   "hook": "«فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ».",
+   "quran": [
+    {
+     "surah": 62,
+     "ayah": 10,
+     "text": "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ وَٱبْتَغُوا۟ مِن فَضْلِ ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًا لَّعَلَّكُمْ تُفْلِحُونَ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتحط الانتشار بعد الصلاة، مش بدلها.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-039",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "التوكل: يعني تسيب الأسباب؟",
+   "hook": "«وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُ» جات بعد ذكر الرزق.",
+   "quran": [
+    {
+     "surah": 65,
+     "ayah": 3,
+     "text": "وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُۥٓ إِنَّ ٱللَّهَ بَٰلِغُ أَمْرِهِۦ قَدْ جَعَلَ ٱللَّهُ لِكُلِّ شَىْءٍ قَدْرًا",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتربط التوكل بالرزق، مش بترك السعي.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-040",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "الشكر بيزوّد إيه؟",
+   "hook": "«لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ» — الزيادة مربوطة بالشكر في نفس الآية.",
+   "quran": [
+    {
+     "surah": 14,
+     "ayah": 7,
+     "text": "وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِى لَشَدِيدٌ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتحط الشكر شرط للزيادة، مش رد فعل عليها.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-041",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "اليتيم والسائل في آيتين",
+   "hook": "«فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ» و«وَأَمَّا ٱلسَّآئِلَ فَلَا تَنْهَرْ».",
+   "quran": [
+    {
+     "surah": 93,
+     "ayah": 9,
+     "text": "فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    },
+    {
+     "surah": 93,
+     "ayah": 10,
+     "text": "وَأَمَّا ٱلسَّآئِلَ فَلَا تَنْهَرْ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتحط النهي عن القهر والنهر، مش الأمر بالعطاء بس.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-042",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "الإنفاق: من اللي بتحبه ولا من الفايض؟",
+   "hook": "«لَن تَنَالُوا۟ ٱلْبِرَّ حَتَّىٰ تُنفِقُوا۟ مِمَّا تُحِبُّونَ».",
+   "quran": [
+    {
+     "surah": 3,
+     "ayah": 92,
+     "text": "لَن تَنَالُوا۟ ٱلْبِرَّ حَتَّىٰ تُنفِقُوا۟ مِمَّا تُحِبُّونَ وَمَا تُنفِقُوا۟ مِن شَىْءٍ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتحط الشرط في نوع اللي بتدفعه، مش في مقداره.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-043",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "الخلق: مقياس لوحده؟",
+   "hook": "«وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ» — الآية بتحط الخلق في موضع المدح، مش السلوك.",
+   "quran": [
+    {
+     "surah": 68,
+     "ayah": 4,
+     "text": "وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية تصف الخلق بالعظيم من غير ما تفصله عن باقي الوحي.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-044",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "بتأمر الناس وتنسى نفسك؟",
+   "hook": "«أَتَأْمُرُونَ ٱلنَّاسَ بِٱلْبِرِّ وَتَنسَوْنَ أَنفُسَكُمْ».",
+   "quran": [
+    {
+     "surah": 2,
+     "ayah": 44,
+     "text": "أَتَأْمُرُونَ ٱلنَّاسَ بِٱلْبِرِّ وَتَنسَوْنَ أَنفُسَكُمْ وَأَنتُمْ تَتْلُونَ ٱلْكِتَٰبَ أَفَلَا تَعْقِلُونَ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية سؤال، والجواب مش مذكور عشان يبقى على السامع.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-045",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "بتقول حاجة ومتعملهاش؟",
+   "hook": "«لِمَ تَقُولُونَ مَا لَا تَفْعَلُونَ» — سؤال، وبعده وصف الفعل.",
+   "quran": [
+    {
+     "surah": 61,
+     "ayah": 2,
+     "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لِمَ تَقُولُونَ مَا لَا تَفْعَلُونَ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    },
+    {
+     "surah": 61,
+     "ayah": 3,
+     "text": "كَبُرَ مَقْتًا عِندَ ٱللَّهِ أَن تَقُولُوا۟ مَا لَا تَفْعَلُونَ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتحط القول والفعل في نفس الميزان.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-046",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "التبذير: حدوده فين؟",
+   "hook": "«وَلَا تُبَذِّرْ تَبْذِيرًا» جات بعد حق القريب والمسكين وابن السبيل.",
+   "quran": [
+    {
+     "surah": 17,
+     "ayah": 26,
+     "text": "وَءَاتِ ذَا ٱلْقُرْبَىٰ حَقَّهُۥ وَٱلْمِسْكِينَ وَٱبْنَ ٱلسَّبِيلِ وَلَا تُبَذِّرْ تَبْذِيرًا",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    },
+    {
+     "surah": 17,
+     "ayah": 27,
+     "text": "إِنَّ ٱلْمُبَذِّرِينَ كَانُوٓا۟ إِخْوَٰنَ ٱلشَّيَٰطِينِ وَكَانَ ٱلشَّيْطَٰنُ لِرَبِّهِۦ كَفُورًا",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتحط التبذير في سياق الحقوق، مش في سياق البخل.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-047",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "إلقاء النفس في التهلكة: إيه معناه؟",
+   "hook": "«وَلَا تُلْقُوا۟ بِأَيْدِيكُمْ إِلَى ٱلتَّهْلُكَةِ» جات مع الأمر بالإنفاق.",
+   "quran": [
+    {
+     "surah": 2,
+     "ayah": 195,
+     "text": "وَأَنفِقُوا۟ فِى سَبِيلِ ٱللَّهِ وَلَا تُلْقُوا۟ بِأَيْدِيكُمْ إِلَى ٱلتَّهْلُكَةِ وَأَحْسِنُوٓا۟ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُحْسِنِينَ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتربط النهي بالإنفاق، يعني الحساب قبل ما تدفع.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
+  },
+  {
+   "id": "sk-048",
+   "channel": "sakina-egypt",
+   "status": "queued",
+   "day": null,
+   "title": "التعاون: على إيه بالظبط؟",
+   "hook": "«وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ» — الآية بتحدد الموضوع.",
+   "quran": [
+    {
+     "surah": 5,
+     "ayah": 2,
+     "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُحِلُّوا۟ شَعَٰٓئِرَ ٱللَّهِ وَلَا ٱلشَّهْرَ ٱلْحَرَامَ وَلَا ٱلْهَدْىَ وَلَا ٱلْقَلَٰٓئِدَ وَلَآ ءَآمِّينَ ٱلْبَيْتَ ٱلْحَرَامَ يَبْتَغُونَ فَضْلًا مِّن رَّبِّهِمْ وَرِضْوَٰنًا وَإِذَا حَلَلْتُمْ فَٱصْطَادُوا۟ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ أَن صَدُّوكُمْ عَنِ ٱلْمَسْجِدِ ٱلْحَرَامِ أَن تَعْتَدُوا۟ وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ وَٱتَّقُوا۟ ٱللَّهَ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+     "source": "references/quran.json — Tanzil Quran Text (Uthmani, v1.1), fetched 2026-12-07"
+    }
+   ],
+   "hadith": [],
+   "dates": [],
+   "angle": "الآية بتحدد نوع التعاون قبل ما تذكر النهي عن عكسه.",
+   "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
+   "package": null
   }
  ],
  "published": {

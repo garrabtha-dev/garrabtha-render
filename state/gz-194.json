@@ -1,0 +1,18 @@
+{
+ "episode": "gz-194",
+ "read_back": {
+  "videos": [
+   "19V_cJZalMU",
+   "SPywM_jYotQ"
+  ],
+  "shapes": {
+   "19V_cJZalMU": "16x9",
+   "SPywM_jYotQ": "short"
+  },
+  "run_id": "51977749526",
+  "privacy": "private",
+  "uploaded_at": "2026-12-26T16:54:47Z",
+  "voice_engine": "edge-tts",
+  "piper_clips": 0
+ }
+}

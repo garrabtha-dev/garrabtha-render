@@ -1,0 +1,1104 @@
+{
+ "id": "aw-question-baseline-2026-12-26",
+ "frozen_at": "2026-12-26T02:19:30Z",
+ "frozen_by": "main, 2026-12-26: define the baseline now, before the sample grows; do not change it after",
+ "channel": "awelmarra-eg",
+ "channel_id": "UCXm8vdv9eljhySa9HjHPaOQ",
+ "rule": "This definition is fixed. Changing it after the experiment Shorts land would let the comparison pick its own answer.",
+ "metric": "views_d1d2 = YouTube Analytics views on the publication Pacific date plus the next Pacific date",
+ "window_note": "Analytics aggregates by Pacific calendar day, so a rolling 48h window does not exist. For the 16:00Z slot this window is about 40 hours; it is named, not called '48 hours'.",
+ "secondary_instrument": {
+  "what": "Data API viewCount sampled once inside the 44-56h age window (state/views_48h.json)",
+  "why_not_the_baseline": "it can only be taken forward; no such sample exists for Shorts published before 2026-12-25",
+  "use": "cross-check on the experiment Shorts only"
+ },
+ "inclusion": {
+  "served_as_short": "HTTP 200 on https://www.youtube.com/shorts/<id> (303 = not served as a Short)",
+  "max_seconds": 60,
+  "published_before_cairo": "2026-12-25T00:00:00+02:00",
+  "privacy": "not private (hidden videos are counted, not measured)"
+ },
+ "sample_size_rule": "A week is small: if the experiment ends with about 14 Shorts, the 2027-01-01 reading is directional, not conclusive. Either extend to 30 Shorts or say 'directional' - never present it as one settled number.",
+ "comparison": "share over 100 views AND median, both. The mean is not the measure here: aw Shorts run from 0 to 600+.",
+ "analytics_last_day": "2026-12-23",
+ "counts": {
+  "uploads_seen": 80,
+  "hidden_private_excluded": 5,
+  "candidates_before_cutoff_60s_or_less": 69,
+  "vertical_shorts": 52,
+  "horizontal_or_not_served_as_short": 17,
+  "measured": 51,
+  "pending": 1
+ },
+ "summary": {
+  "n": 51,
+  "median": 111,
+  "over_100": 27,
+  "pct_over_100": 52.9,
+  "min": 0,
+  "max": 816,
+  "mean": 190.7
+ },
+ "cross_check_48h_samples": {
+  "nUqI3QWgkMM": {
+   "views": 536,
+   "age_h": 49.0,
+   "at": "2026-12-25T06:18:42+00:00"
+  }
+ },
+ "videos": [
+  {
+   "id": "A-zQO3l7MnQ",
+   "title": "الكورال في البحر الأحمر كائن حي مش حجر",
+   "published": "2026-12-07T16:48:40Z",
+   "publish_pacific_date": "2026-12-07",
+   "seconds": 20,
+   "privacy": "public",
+   "window": [
+    "2026-12-07",
+    "2026-12-08"
+   ],
+   "views_d1d2": 247,
+   "day_views": {
+    "2026-12-07": 247,
+    "2026-12-08": 0
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "4g9Lu3i2hBc",
+   "title": "الأهرامات كانت مغطية بالحجر الأبيض",
+   "published": "2026-12-07T17:02:02Z",
+   "publish_pacific_date": "2026-12-07",
+   "seconds": 23,
+   "privacy": "public",
+   "window": [
+    "2026-12-07",
+    "2026-12-08"
+   ],
+   "views_d1d2": 182,
+   "day_views": {
+    "2026-12-07": 182,
+    "2026-12-08": 0
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "2gkRKT1p1XM",
+   "title": "الأهرامات في مصر مش تلاتة بس",
+   "published": "2026-12-07T17:06:54Z",
+   "publish_pacific_date": "2026-12-07",
+   "seconds": 20,
+   "privacy": "public",
+   "window": [
+    "2026-12-07",
+    "2026-12-08"
+   ],
+   "views_d1d2": 643,
+   "day_views": {
+    "2026-12-07": 641,
+    "2026-12-08": 2
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "TfuTI4nfxDo",
+   "title": "فيه غابات تحت البحر المتوسط",
+   "published": "2026-12-07T17:17:42Z",
+   "publish_pacific_date": "2026-12-07",
+   "seconds": 22,
+   "privacy": "public",
+   "window": [
+    "2026-12-07",
+    "2026-12-08"
+   ],
+   "views_d1d2": 11,
+   "day_views": {
+    "2026-12-07": 4,
+    "2026-12-08": 7
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "FKvS85_MFe4",
+   "title": "القطن المصري اسمه في السوق العالمية إيه؟",
+   "published": "2026-12-07T17:19:48Z",
+   "publish_pacific_date": "2026-12-07",
+   "seconds": 22,
+   "privacy": "public",
+   "window": [
+    "2026-12-07",
+    "2026-12-08"
+   ],
+   "views_d1d2": 1,
+   "day_views": {
+    "2026-12-07": 0,
+    "2026-12-08": 1
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "4qKNJXFo5wQ",
+   "title": "إيه الفرق بين البحر الأحمر والبحر المتوسط في الملوحة؟",
+   "published": "2026-12-07T17:26:54Z",
+   "publish_pacific_date": "2026-12-07",
+   "seconds": 21,
+   "privacy": "public",
+   "window": [
+    "2026-12-07",
+    "2026-12-08"
+   ],
+   "views_d1d2": 3,
+   "day_views": {
+    "2026-12-07": 0,
+    "2026-12-08": 3
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "timW27tckr8",
+   "title": "أعمق نقطة في البحر الأحمر كام متر؟",
+   "published": "2026-12-07T17:46:17Z",
+   "publish_pacific_date": "2026-12-07",
+   "seconds": 16,
+   "privacy": "public",
+   "window": [
+    "2026-12-07",
+    "2026-12-08"
+   ],
+   "views_d1d2": 7,
+   "day_views": {
+    "2026-12-07": 5,
+    "2026-12-08": 2
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "xSVWoFPYLSw",
+   "title": "ليه لون رمل الصحرا الغربية بيختلف عن الشرقية؟",
+   "published": "2026-12-07T17:46:19Z",
+   "publish_pacific_date": "2026-12-07",
+   "seconds": 20,
+   "privacy": "public",
+   "window": [
+    "2026-12-07",
+    "2026-12-08"
+   ],
+   "views_d1d2": 0,
+   "day_views": {
+    "2026-12-07": 0,
+    "2026-12-08": 0
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "KcWmqKH4ndQ",
+   "title": "ليه القمح بيتزرع في الشتاء في مصر؟",
+   "published": "2026-12-07T18:21:09Z",
+   "publish_pacific_date": "2026-12-07",
+   "seconds": 15,
+   "privacy": "public",
+   "window": [
+    "2026-12-07",
+    "2026-12-08"
+   ],
+   "views_d1d2": 4,
+   "day_views": {
+    "2026-12-07": 2,
+    "2026-12-08": 2
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "EseNXJ_PKhU",
+   "title": "فيه عيون مية حلوة في وسط الصحرا الغربية",
+   "published": "2026-12-07T18:21:13Z",
+   "publish_pacific_date": "2026-12-07",
+   "seconds": 16,
+   "privacy": "public",
+   "window": [
+    "2026-12-07",
+    "2026-12-08"
+   ],
+   "views_d1d2": 1,
+   "day_views": {
+    "2026-12-07": 1,
+    "2026-12-08": 0
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "Uzt3TCjXHX4",
+   "title": "ليه النيل بيفيض في سبتمبر؟ الحكاية بتبدأ في إثيوبيا",
+   "published": "2026-12-10T16:00:12Z",
+   "publish_pacific_date": "2026-12-10",
+   "seconds": 17,
+   "privacy": "public",
+   "window": [
+    "2026-12-10",
+    "2026-12-11"
+   ],
+   "views_d1d2": 109,
+   "day_views": {
+    "2026-12-10": 109,
+    "2026-12-11": 0
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "w3rQQKM8yL0",
+   "title": "راكوتيس: المدينة اللي الإسكندرية اتبنت فوقها",
+   "published": "2026-12-11T16:00:33Z",
+   "publish_pacific_date": "2026-12-11",
+   "seconds": 13,
+   "privacy": "public",
+   "window": [
+    "2026-12-11",
+    "2026-12-12"
+   ],
+   "views_d1d2": 146,
+   "day_views": {
+    "2026-12-11": 143,
+    "2026-12-12": 3
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "uMGohAveepc",
+   "title": "أسوان كان اسمها سييني",
+   "published": "2026-12-12T16:00:04Z",
+   "publish_pacific_date": "2026-12-12",
+   "seconds": 14,
+   "privacy": "public",
+   "window": [
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "views_d1d2": 131,
+   "day_views": {
+    "2026-12-12": 126,
+    "2026-12-13": 5
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "juPNZ4buP_8",
+   "title": "الواحة اللي فيها حديد",
+   "published": "2026-12-12T22:20:29Z",
+   "publish_pacific_date": "2026-12-12",
+   "seconds": 15,
+   "privacy": "public",
+   "window": [
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "views_d1d2": 117,
+   "day_views": {
+    "2026-12-12": 113,
+    "2026-12-13": 4
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "JlN4iIO7M2Y",
+   "title": "قناة السويس: صفر هويس",
+   "published": "2026-12-12T22:30:21Z",
+   "publish_pacific_date": "2026-12-12",
+   "seconds": 17,
+   "privacy": "public",
+   "window": [
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "views_d1d2": 233,
+   "day_views": {
+    "2026-12-12": 155,
+    "2026-12-13": 78
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "D8boD07Xh2I",
+   "title": "الكسوف مش كل شهر: السبب في ميل المدار",
+   "published": "2026-12-13T06:00:00Z",
+   "publish_pacific_date": "2026-12-12",
+   "seconds": 19,
+   "privacy": "public",
+   "window": [
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "views_d1d2": 258,
+   "day_views": {
+    "2026-12-12": 26,
+    "2026-12-13": 232
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "adQveV0JIAE",
+   "title": "دمياط ورشيد: فرعي النيل",
+   "published": "2026-12-13T08:00:22Z",
+   "publish_pacific_date": "2026-12-13",
+   "seconds": 15,
+   "privacy": "public",
+   "window": [
+    "2026-12-13",
+    "2026-12-14"
+   ],
+   "views_d1d2": 256,
+   "day_views": {
+    "2026-12-13": 253,
+    "2026-12-14": 3
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "zeqeJ7bfBXs",
+   "title": "جبل كاترين والتلج",
+   "published": "2026-12-13T10:00:23Z",
+   "publish_pacific_date": "2026-12-13",
+   "seconds": 15,
+   "privacy": "public",
+   "window": [
+    "2026-12-13",
+    "2026-12-14"
+   ],
+   "views_d1d2": 315,
+   "day_views": {
+    "2026-12-13": 309,
+    "2026-12-14": 6
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "5-CvqLMLq6U",
+   "title": "لون الرمل بيقول لك جاي من إيه",
+   "published": "2026-12-13T14:41:40Z",
+   "publish_pacific_date": "2026-12-13",
+   "seconds": 24,
+   "privacy": "public",
+   "window": [
+    "2026-12-13",
+    "2026-12-14"
+   ],
+   "views_d1d2": 816,
+   "day_views": {
+    "2026-12-13": 583,
+    "2026-12-14": 233
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "rnEQPw4N_JU",
+   "title": "الصحرا مش بحر رمل واحد",
+   "published": "2026-12-13T14:44:05Z",
+   "publish_pacific_date": "2026-12-13",
+   "seconds": 26,
+   "privacy": "public",
+   "window": [
+    "2026-12-13",
+    "2026-12-14"
+   ],
+   "views_d1d2": 212,
+   "day_views": {
+    "2026-12-13": 202,
+    "2026-12-14": 10
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "18X0Fp7_MiY",
+   "title": "اللي بتشوفه مش خشب، ده حجر",
+   "published": "2026-12-13T16:20:48Z",
+   "publish_pacific_date": "2026-12-13",
+   "seconds": 18,
+   "privacy": "public",
+   "window": [
+    "2026-12-13",
+    "2026-12-14"
+   ],
+   "views_d1d2": 687,
+   "day_views": {
+    "2026-12-13": 658,
+    "2026-12-14": 29
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "n-ZxaFD1RSE",
+   "title": "الليل في الصحرا ممكن يوصل للتجميد",
+   "published": "2026-12-13T16:22:17Z",
+   "publish_pacific_date": "2026-12-13",
+   "seconds": 18,
+   "privacy": "public",
+   "window": [
+    "2026-12-13",
+    "2026-12-14"
+   ],
+   "views_d1d2": 304,
+   "day_views": {
+    "2026-12-13": 303,
+    "2026-12-14": 1
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "byMhRa_cbcs",
+   "title": "الصخر كان أساس وخامة في نفس الوقت",
+   "published": "2026-12-13T16:28:22Z",
+   "publish_pacific_date": "2026-12-13",
+   "seconds": 22,
+   "privacy": "public",
+   "window": [
+    "2026-12-13",
+    "2026-12-14"
+   ],
+   "views_d1d2": 137,
+   "day_views": {
+    "2026-12-13": 136,
+    "2026-12-14": 1
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "VWu_h3oT7N8",
+   "title": "بحر الرمال العظيم مش بحر مية",
+   "published": "2026-12-13T16:32:04Z",
+   "publish_pacific_date": "2026-12-13",
+   "seconds": 24,
+   "privacy": "public",
+   "window": [
+    "2026-12-13",
+    "2026-12-14"
+   ],
+   "views_d1d2": 2,
+   "day_views": {
+    "2026-12-13": 1,
+    "2026-12-14": 1
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "UQfeqDmeZ0g",
+   "title": "الطريق مش بيتحرك، الرمل هو اللي بيزحف",
+   "published": "2026-12-13T17:44:57Z",
+   "publish_pacific_date": "2026-12-13",
+   "seconds": 20,
+   "privacy": "public",
+   "window": [
+    "2026-12-13",
+    "2026-12-14"
+   ],
+   "views_d1d2": 2,
+   "day_views": {
+    "2026-12-13": 1,
+    "2026-12-14": 1
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "67DoxKBi3rg",
+   "title": "إيه اللي بيعمل الرطوبة العالية في إسكندرية؟",
+   "published": "2026-12-14T18:10:29Z",
+   "publish_pacific_date": "2026-12-14",
+   "seconds": 19,
+   "privacy": "public",
+   "window": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "views_d1d2": 98,
+   "day_views": {
+    "2026-12-14": 98,
+    "2026-12-15": 0
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "GciDH7TiU80",
+   "title": "الفيضان مبقاش يوصل الأرض بنفس الشكل",
+   "published": "2026-12-14T18:22:45Z",
+   "publish_pacific_date": "2026-12-14",
+   "seconds": 29,
+   "privacy": "public",
+   "window": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "views_d1d2": 627,
+   "day_views": {
+    "2026-12-14": 608,
+    "2026-12-15": 19
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "-_Y-ee9EQCE",
+   "title": "مصر بتزرع القمح وبتستورد قمح كمان",
+   "published": "2026-12-14T18:26:21Z",
+   "publish_pacific_date": "2026-12-14",
+   "seconds": 16,
+   "privacy": "public",
+   "window": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "views_d1d2": 382,
+   "day_views": {
+    "2026-12-14": 380,
+    "2026-12-15": 2
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "kbkzQOMtUUU",
+   "title": "ليه دلتا النيل شكلها مثلث؟",
+   "published": "2026-12-14T18:35:43Z",
+   "publish_pacific_date": "2026-12-14",
+   "seconds": 29,
+   "privacy": "public",
+   "window": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "views_d1d2": 152,
+   "day_views": {
+    "2026-12-14": 152,
+    "2026-12-15": 0
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "C5IcekMxqgs",
+   "title": "المياه بترسم الخريطة",
+   "published": "2026-12-15T01:37:03Z",
+   "publish_pacific_date": "2026-12-14",
+   "seconds": 17,
+   "privacy": "public",
+   "window": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "views_d1d2": 118,
+   "day_views": {
+    "2026-12-14": 62,
+    "2026-12-15": 56
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "mniv1dcla64",
+   "title": "التمر بينضج في الصحرا إزاي؟",
+   "published": "2026-12-15T02:58:35Z",
+   "publish_pacific_date": "2026-12-14",
+   "seconds": 18,
+   "privacy": "public",
+   "window": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "views_d1d2": 75,
+   "day_views": {
+    "2026-12-14": 12,
+    "2026-12-15": 63
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "72hnHH6JfFk",
+   "title": "الملاحات على ساحل البحر المتوسط",
+   "published": "2026-12-15T04:28:34Z",
+   "publish_pacific_date": "2026-12-14",
+   "seconds": 17,
+   "privacy": "public",
+   "window": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "views_d1d2": 83,
+   "day_views": {
+    "2026-12-14": 5,
+    "2026-12-15": 78
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "jT6Ra6FkcUk",
+   "title": "ليه البحر المتوسط مالحة أكتر من المتوقع؟",
+   "published": "2026-12-15T15:02:10Z",
+   "publish_pacific_date": "2026-12-15",
+   "seconds": 16,
+   "privacy": "public",
+   "window": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "views_d1d2": 85,
+   "day_views": {
+    "2026-12-15": 85,
+    "2026-12-16": 0
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "hoVrBFCj2Ys",
+   "title": "الطين اللي في مية النيل جاي من إثيوبيا",
+   "published": "2026-12-16T00:02:12Z",
+   "publish_pacific_date": "2026-12-15",
+   "seconds": 18,
+   "privacy": "public",
+   "window": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "views_d1d2": 36,
+   "day_views": {
+    "2026-12-15": 27,
+    "2026-12-16": 9
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "5AaLn1FsgsU",
+   "title": "الخماسين: 140 كيلومتر في الساعة",
+   "published": "2026-12-16T04:42:20Z",
+   "publish_pacific_date": "2026-12-15",
+   "seconds": 14,
+   "privacy": "public",
+   "window": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "views_d1d2": 52,
+   "day_views": {
+    "2026-12-15": 29,
+    "2026-12-16": 23
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "rIyvfBz4OEY",
+   "title": "أطول كهف في مصر طوله 700 متر",
+   "published": "2026-12-16T10:52:28Z",
+   "publish_pacific_date": "2026-12-16",
+   "seconds": 15,
+   "privacy": "public",
+   "window": [
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "views_d1d2": 112,
+   "day_views": {
+    "2026-12-16": 112,
+    "2026-12-17": 0
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "bct32Gu6hSQ",
+   "title": "الحفر في الرمل: آثار مش حيوانات",
+   "published": "2026-12-16T15:12:28Z",
+   "publish_pacific_date": "2026-12-16",
+   "seconds": 14,
+   "privacy": "public",
+   "window": [
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "views_d1d2": 45,
+   "day_views": {
+    "2026-12-16": 45,
+    "2026-12-17": 0
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "hPmPnYi1AHM",
+   "title": "شجر بينمو على السواحل",
+   "published": "2026-12-16T22:40:09Z",
+   "publish_pacific_date": "2026-12-16",
+   "seconds": 18,
+   "privacy": "public",
+   "window": [
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "views_d1d2": 49,
+   "day_views": {
+    "2026-12-16": 33,
+    "2026-12-17": 16
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "mrwjYe5zBBc",
+   "title": "زلزال دهشور",
+   "published": "2026-12-17T06:04:09Z",
+   "publish_pacific_date": "2026-12-16",
+   "seconds": 16,
+   "privacy": "public",
+   "window": [
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "views_d1d2": 49,
+   "day_views": {
+    "2026-12-16": 9,
+    "2026-12-17": 40
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "8BASm0WU7pY",
+   "title": "حيتان في قلب الصحرا",
+   "published": "2026-12-17T07:45:17Z",
+   "publish_pacific_date": "2026-12-16",
+   "seconds": 17,
+   "privacy": "public",
+   "window": [
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "views_d1d2": 85,
+   "day_views": {
+    "2026-12-16": 0,
+    "2026-12-17": 85
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "zJo4gdp-4qs",
+   "title": "مونازايت في الرمل الأسود",
+   "published": "2026-12-17T10:50:25Z",
+   "publish_pacific_date": "2026-12-17",
+   "seconds": 15,
+   "privacy": "public",
+   "window": [
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "views_d1d2": 138,
+   "day_views": {
+    "2026-12-17": 138,
+    "2026-12-18": 0
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "6PJy5Pc5rJ4",
+   "title": "الأرض بتبرد بالليل",
+   "published": "2026-12-17T12:15:24Z",
+   "publish_pacific_date": "2026-12-17",
+   "seconds": 16,
+   "privacy": "public",
+   "window": [
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "views_d1d2": 90,
+   "day_views": {
+    "2026-12-17": 90,
+    "2026-12-18": 0
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "w-0Mm7xtYbA",
+   "title": "حوض تحت الأرض في حلوان",
+   "published": "2026-12-18T02:16:31Z",
+   "publish_pacific_date": "2026-12-17",
+   "seconds": 12,
+   "privacy": "public",
+   "window": [
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "views_d1d2": 2,
+   "day_views": {
+    "2026-12-17": 2,
+    "2026-12-18": 0
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "qKRrXRaKMb4",
+   "title": "بحيرة قارون تحت مستوى البحر",
+   "published": "2026-12-19T09:42:05Z",
+   "publish_pacific_date": "2026-12-19",
+   "seconds": 13,
+   "privacy": "public",
+   "window": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "views_d1d2": 237,
+   "day_views": {
+    "2026-12-19": 235,
+    "2026-12-20": 2
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "PbMY_znhYH4",
+   "title": "فيه براكين في مصر؟ أثر بركان مش بركان",
+   "published": "2026-12-19T12:17:32Z",
+   "publish_pacific_date": "2026-12-19",
+   "seconds": 13,
+   "privacy": "public",
+   "window": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "views_d1d2": 85,
+   "day_views": {
+    "2026-12-19": 83,
+    "2026-12-20": 2
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "zsdTCSDG8CU",
+   "title": "المقطم كان قاع بحر",
+   "published": "2026-12-19T15:18:50Z",
+   "publish_pacific_date": "2026-12-19",
+   "seconds": 18,
+   "privacy": "public",
+   "window": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "views_d1d2": 774,
+   "day_views": {
+    "2026-12-19": 774,
+    "2026-12-20": 0
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "gt54QX-QGuk",
+   "title": "سينا: 2,629 متر في الجنوب وسهول في الشمال",
+   "published": "2026-12-19T16:50:30Z",
+   "publish_pacific_date": "2026-12-19",
+   "seconds": 16,
+   "privacy": "public",
+   "window": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "views_d1d2": 61,
+   "day_views": {
+    "2026-12-19": 59,
+    "2026-12-20": 2
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "fBN5KH11nV0",
+   "title": "البحر الأحمر فيه أكتر من ألف نوع سمك",
+   "published": "2026-12-19T18:28:42Z",
+   "publish_pacific_date": "2026-12-19",
+   "seconds": 10,
+   "privacy": "public",
+   "window": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "views_d1d2": 762,
+   "day_views": {
+    "2026-12-19": 760,
+    "2026-12-20": 2
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "5kcCTcQ0U0w",
+   "title": "شلالات الريان: مياهها جاية منين؟",
+   "published": "2026-12-20T16:27:48Z",
+   "publish_pacific_date": "2026-12-20",
+   "seconds": 15,
+   "privacy": "public",
+   "window": [
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "views_d1d2": 111,
+   "day_views": {
+    "2026-12-20": 109,
+    "2026-12-21": 2
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "zDNyGKKvkC4",
+   "title": "ليه النيل بيلف غرب عند قنا؟",
+   "published": "2026-12-22T08:23:52Z",
+   "publish_pacific_date": "2026-12-22",
+   "seconds": 14,
+   "privacy": "public",
+   "window": [
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "views_d1d2": 52,
+   "day_views": {
+    "2026-12-22": 45,
+    "2026-12-23": 7
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "nUqI3QWgkMM",
+   "title": "السبخة مالحة ليه من غير بحر؟",
+   "published": "2026-12-23T05:18:18Z",
+   "publish_pacific_date": "2026-12-22",
+   "seconds": 16,
+   "privacy": "public",
+   "window": [
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "views_d1d2": 540,
+   "day_views": {
+    "2026-12-22": 59,
+    "2026-12-23": 481
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "mqVouTAC8no",
+   "title": "ليه عيون سيوة سخنة؟",
+   "published": "2026-12-24T16:00:21Z",
+   "publish_pacific_date": "2026-12-24",
+   "seconds": 17,
+   "privacy": "public",
+   "window": [
+    "2026-12-24",
+    "2026-12-25"
+   ],
+   "status": "PENDING",
+   "reason": "second Pacific day not in Analytics yet (last day 2026-12-23)"
+  }
+ ],
+ "excluded_not_served_as_short": [
+  {
+   "id": "UWSgc0ncSV0",
+   "shorts_status": 303,
+   "published": "2026-12-10T16:00:00+00:00",
+   "title": "ليه النيل بيفيض في سبتمبر مش في يوليو؟",
+   "seconds": 21
+  },
+  {
+   "id": "0lOF9ewiO3M",
+   "shorts_status": 303,
+   "published": "2026-12-11T16:00:36+00:00",
+   "title": "ليه بيقولوا إن الإسكندرية بتبني على مدينة تانية؟",
+   "seconds": 18
+  },
+  {
+   "id": "GvuB7vaK0WI",
+   "shorts_status": 303,
+   "published": "2026-12-12T16:00:19+00:00",
+   "title": "فيه مدن مصرية أسماؤها اتغيرت عبر الزمن",
+   "seconds": 20
+  },
+  {
+   "id": "LCoQ6s7cBDU",
+   "shorts_status": 303,
+   "published": "2026-12-12T22:52:15+00:00",
+   "title": "ليه الرمل بيصفر في الصحرا وبيبيض في الشط؟",
+   "seconds": 21
+  },
+  {
+   "id": "2a3tQawg5iY",
+   "shorts_status": 303,
+   "published": "2026-12-12T23:07:15+00:00",
+   "title": "فيه جبل في مصر بيغطيه تلج؟",
+   "seconds": 22
+  },
+  {
+   "id": "PBGY_QVBV0E",
+   "shorts_status": 303,
+   "published": "2026-12-12T23:17:11+00:00",
+   "title": "النيل بيصب في البحر المتوسط من فرعين",
+   "seconds": 21
+  },
+  {
+   "id": "qhabSPml5iU",
+   "shorts_status": 303,
+   "published": "2026-12-16T22:40:22+00:00",
+   "title": "المانجروف: الشجر اللي بينمو على السواحل",
+   "seconds": 35
+  },
+  {
+   "id": "nV9ABm8LI50",
+   "shorts_status": 303,
+   "published": "2026-12-17T06:04:14+00:00",
+   "title": "فيه زلازل في مصر؟",
+   "seconds": 30
+  },
+  {
+   "id": "cAJImvjiIvI",
+   "shorts_status": 303,
+   "published": "2026-12-17T07:45:26+00:00",
+   "title": "وادي الحيتان: حيتان في قلب الصحرا",
+   "seconds": 34
+  },
+  {
+   "id": "7E-xddodKy0",
+   "shorts_status": 303,
+   "published": "2026-12-17T10:50:00+00:00",
+   "title": "الرمل الأسود: فيه مونازايت وثوريوم",
+   "seconds": 32
+  },
+  {
+   "id": "wUiPLU2mHTY",
+   "shorts_status": 303,
+   "published": "2026-12-17T12:15:18+00:00",
+   "title": "الضباب على الدلتا في الشتا بيحصل ليه؟",
+   "seconds": 29
+  },
+  {
+   "id": "MpqaM1P1a2M",
+   "shorts_status": 303,
+   "published": "2026-12-18T02:16:26+00:00",
+   "title": "حوض تحت الأرض",
+   "seconds": 36
+  },
+  {
+   "id": "a_XljSDfNe0",
+   "shorts_status": 303,
+   "published": "2026-12-19T09:42:09+00:00",
+   "title": "تحت مستوى البحر",
+   "seconds": 36
+  },
+  {
+   "id": "HF82OkHjfos",
+   "shorts_status": 303,
+   "published": "2026-12-19T12:17:43+00:00",
+   "title": "فيه براكين في مصر؟",
+   "seconds": 30
+  },
+  {
+   "id": "JXCDk845jlE",
+   "shorts_status": 303,
+   "published": "2026-12-19T15:18:45+00:00",
+   "title": "المقطم كان قاع بحر",
+   "seconds": 28
+  },
+  {
+   "id": "KPP0N4fB4fY",
+   "shorts_status": 303,
+   "published": "2026-12-19T16:50:30+00:00",
+   "title": "ليه سينا فيها جبال عالية والباقي منبسط؟",
+   "seconds": 31
+  },
+  {
+   "id": "gzZ8yQijruU",
+   "shorts_status": 303,
+   "published": "2026-12-19T18:28:40+00:00",
+   "title": "شعاب البحر الأحمر مش حاجزية",
+   "seconds": 51
+  }
+ ]
+}

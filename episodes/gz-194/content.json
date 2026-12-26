@@ -1,0 +1,458 @@
+{
+ "template": "card_hold",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png",
+   "cards/06_{shape}.png",
+   "cards/07_{shape}.png",
+   "cards/08_{shape}.png",
+   "cards/09_{shape}.png",
+   "cards/10_{shape}.png",
+   "cards/11_{shape}.png",
+   "cards/12_{shape}.png",
+   "cards/13_{shape}.png",
+   "cards/14_{shape}.png",
+   "cards/15_{shape}.png",
+   "cards/16_{shape}.png",
+   "cards/17_{shape}.png",
+   "cards/18_{shape}.png",
+   "cards/19_{shape}.png",
+   "cards/20_{shape}.png",
+   "cards/21_{shape}.png",
+   "cards/22_{shape}.png",
+   "cards/23_{shape}.png",
+   "cards/24_{shape}.png",
+   "cards/25_{shape}.png",
+   "cards/26_{shape}.png",
+   "cards/27_{shape}.png",
+   "cards/28_{shape}.png",
+   "cards/29_{shape}.png",
+   "cards/30_{shape}.png",
+   "cards/31_{shape}.png",
+   "cards/32_{shape}.png",
+   "cards/33_{shape}.png",
+   "cards/34_{shape}.png",
+   "cards/35_{shape}.png",
+   "cards/36_{shape}.png",
+   "cards/37_{shape}.png",
+   "cards/38_{shape}.png",
+   "cards/39_{shape}.png",
+   "cards/40_{shape}.png",
+   "cards/41_{shape}.png",
+   "cards/42_{shape}.png",
+   "cards/43_{shape}.png",
+   "cards/44_{shape}.png",
+   "cards/45_{shape}.png",
+   "cards/46_{shape}.png",
+   "cards/47_{shape}.png",
+   "cards/48_{shape}.png",
+   "cards/49_{shape}.png",
+   "cards/50_{shape}.png",
+   "cards/51_{shape}.png",
+   "cards/52_{shape}.png",
+   "cards/53_{shape}.png",
+   "cards/54_{shape}.png",
+   "cards/55_{shape}.png",
+   "cards/56_{shape}.png",
+   "cards/57_{shape}.png",
+   "cards/58_{shape}.png",
+   "cards/59_{shape}.png",
+   "cards/60_{shape}.png",
+   "cards/61_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a",
+   "audio/51.m4a",
+   "audio/52.m4a",
+   "audio/53.m4a",
+   "audio/54.m4a",
+   "audio/55.m4a",
+   "audio/56.m4a",
+   "audio/57.m4a",
+   "audio/58.m4a",
+   "audio/59.m4a",
+   "audio/60.m4a",
+   "audio/61.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس السعة والفرق؟",
+    "bullets": [
+     "نفس البراند"
+    ]
+   },
+   {
+    "headline": "الاتنين غلاية فريش سعة لتر،",
+    "bullets": []
+   },
+   {
+    "headline": "السوداء",
+    "bullets": [
+     "839 جنيه"
+    ]
+   },
+   {
+    "headline": "الزجاج",
+    "bullets": [
+     "739 جنيه"
+    ]
+   },
+   {
+    "headline": "والفرق جنيه، وده حسابي أنا",
+    "bullets": []
+   },
+   {
+    "headline": "والأسعار اللي قبل الخصم: السوداء",
+    "bullets": []
+   },
+   {
+    "headline": "فالاتنين اتعمل عليهم خصم، بس",
+    "bullets": []
+   },
+   {
+    "headline": "تعالى على اللي كل صفحة",
+    "bullets": []
+   },
+   {
+    "headline": "الزجاج",
+    "bullets": [
+     "2200 واط",
+     "1.7 لتر"
+    ]
+   },
+   {
+    "headline": "والسوداء بتقول: سعة لتر، وضمان",
+    "bullets": []
+   },
+   {
+    "headline": "بس السوداء مش مكتوب في",
+    "bullets": []
+   },
+   {
+    "headline": "وده أول فرق حقيقي: الأرخص",
+    "bullets": []
+   },
+   {
+    "headline": "طبعًا ده مش معناه إن",
+    "bullets": []
+   },
+   {
+    "headline": "ومش هنخمّن رقم مش مكتوب،",
+    "bullets": []
+   },
+   {
+    "headline": "التقييمات: الزجاج من ، من",
+    "bullets": []
+   },
+   {
+    "headline": "والسوداء من ، من تقييم.",
+    "bullets": []
+   },
+   {
+    "headline": "يعني السوداء أعلى شوية في",
+    "bullets": []
+   },
+   {
+    "headline": "والفرق في المتوسط صغير، مش",
+    "bullets": []
+   },
+   {
+    "headline": "بس العينة بتاعت السوداء أكبر،",
+    "bullets": []
+   },
+   {
+    "headline": "والبايع واحد في الاتنين: المتجر",
+    "bullets": []
+   },
+   {
+    "headline": "المخزون: الزجاج مكتوب عليها كمية",
+    "bullets": []
+   },
+   {
+    "headline": "وده فرق تاني: الأرخص هي",
+    "bullets": []
+   },
+   {
+    "headline": "وفي حاجة على صفحة الزجاج:",
+    "bullets": []
+   },
+   {
+    "headline": "يعني السعر اللي شايفه دلوقتي",
+    "bullets": []
+   },
+   {
+    "headline": "وده سبب إننا بنقرا السعر",
+    "bullets": []
+   },
+   {
+    "headline": "والسوداء كمان عليها خصم، بس",
+    "bullets": []
+   },
+   {
+    "headline": "نخش على السؤال: بتدفع جنيه",
+    "bullets": []
+   },
+   {
+    "headline": "اللي بتاخده في السوداء: تقييمات",
+    "bullets": []
+   },
+   {
+    "headline": "واللي بتاخده في الزجاج: واط",
+    "bullets": []
+   },
+   {
+    "headline": "بس الاتنين نفس السعة، ونفس",
+    "bullets": []
+   },
+   {
+    "headline": "فالـ جنيه مش بيجيبوا سعة،",
+    "bullets": []
+   },
+   {
+    "headline": "بيجيبوا حاجة واحدة واضحة: إن",
+    "bullets": []
+   },
+   {
+    "headline": "وده مش رقم صغير، لأن",
+    "bullets": []
+   },
+   {
+    "headline": "لو بتشتري على كلام الناس،",
+    "bullets": []
+   },
+   {
+    "headline": "ولو بتشتري على الورق، الزجاج",
+    "bullets": []
+   },
+   {
+    "headline": "وفيه فرق في المادة: الزجاج",
+    "bullets": []
+   },
+   {
+    "headline": "والسوداء ستانلس أو بلاستيك، والصفحة",
+    "bullets": []
+   },
+   {
+    "headline": "ولو عندك أطفال، الزجاج ممكن",
+    "bullets": []
+   },
+   {
+    "headline": "بس ده مش مكتوب في",
+    "bullets": []
+   },
+   {
+    "headline": "ولو المياه عندك كلسها عالي،",
+    "bullets": []
+   },
+   {
+    "headline": "اللي نقدر نقوله من الصفحتين:",
+    "bullets": []
+   },
+   {
+    "headline": "والمتوسط بيفرق بجزء صغير، وعدد",
+    "bullets": []
+   },
+   {
+    "headline": "فلو الفرق في السعر مهم",
+    "bullets": []
+   },
+   {
+    "headline": "ولو عايز أعلى قاعدة تقييمات،",
+    "bullets": []
+   },
+   {
+    "headline": "وفيه سؤال مش قادرين نجاوبه:",
+    "bullets": []
+   },
+   {
+    "headline": "الصفحتين مش بيقولوا، ومش هنخترع",
+    "bullets": []
+   },
+   {
+    "headline": "الاحتمالات: مادة مختلفة، أو دفعة",
+    "bullets": []
+   },
+   {
+    "headline": "بس ده تخمين، والتخمين مش",
+    "bullets": []
+   },
+   {
+    "headline": "اللي بنعرفه: الأرخص مكتوب عليها",
+    "bullets": []
+   },
+   {
+    "headline": "وفيه حاجة تستاهل تتقال: الاتنين",
+    "bullets": []
+   },
+   {
+    "headline": "وده بيلغي احتمال إن الفرق",
+    "bullets": []
+   },
+   {
+    "headline": "يعني الاختيار هنا بين موديلين",
+    "bullets": []
+   },
+   {
+    "headline": "ولو لقيت موديل تالت من",
+    "bullets": []
+   },
+   {
+    "headline": "وكلهم من نفس المتجر الرسمي،",
+    "bullets": []
+   },
+   {
+    "headline": "والاتنين بيغلوا مياه، وده الشغل",
+    "bullets": []
+   },
+   {
+    "headline": "ولو السعة هي اللي بتفرق",
+    "bullets": []
+   },
+   {
+    "headline": "والتفاصيل اللي على الصفحة قليلة:",
+    "bullets": []
+   },
+   {
+    "headline": "مفيش على الصفحتين وزن، ومفيش",
+    "bullets": []
+   },
+   {
+    "headline": "ولو عايز تعرف استهلاك الكهربا",
+    "bullets": []
+   },
+   {
+    "headline": "فده سبب تاني إن الأرخص",
+    "bullets": []
+   },
+   {
+    "headline": "فالخلاصة: نفس البراند ونفس السعة،",
+    "bullets": []
+   },
+   {
+    "headline": "ولو مش مهم عندك، الزجاج",
+    "bullets": []
+   }
+  ]
+ }
+}

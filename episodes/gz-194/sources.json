@@ -1,0 +1,17 @@
+{
+ "gap": {
+  "url": "https://www.jumia.com.eg/ar/fresh-egk-17000-electric-glass-kettle-1.7-liter-transparent-and-black-2200watt-130320744.html",
+  "read_at": "2026-12-26T15:03:00+02:00",
+  "quote": "computed: black 839 - glass 739 = 100, both read on their own pages at 15:03 Cairo"
+ },
+ "black_price": {
+  "url": "https://www.jumia.com.eg/ar/fresh-epk17051p-1.7l-electric-kettle-black-130320739.html",
+  "read_at": "2026-12-26T15:03:00+02:00",
+  "quote": "EGP 839.00 / EGP 917.00 / In stock / 4.3 (226)"
+ },
+ "glass_price": {
+  "url": "https://www.jumia.com.eg/ar/fresh-egk-17000-electric-glass-kettle-1.7-liter-transparent-and-black-2200watt-130320744.html",
+  "read_at": "2026-12-26T15:03:00+02:00",
+  "quote": "EGP 739.00 / EGP 801.00 / Few units left / 4.2 (98) / 2200 واط"
+ }
+}

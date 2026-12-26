@@ -1,0 +1,63 @@
+{
+ "read_at": "2026-12-26T15:03:00+02:00",
+ "footer": "الأسعار يوم 26 ديسمبر 2026 الساعة 15:03 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/black.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "black",
+  "03": "glass"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "black",
+   "img": "img/black.jpg",
+   "store": "Jumia",
+   "price": 839,
+   "was": 917,
+   "host": "jumia.com.eg",
+   "brand": "Fresh",
+   "ratings_count": 226,
+   "capacity": 1.7,
+   "rating": 4.3,
+   "rating_out_of": 5,
+   "seller_rating": 100,
+   "stock": "In stock",
+   "model": "EPK17051P",
+   "warranty": "سنة",
+   "name": "Fresh EPK17051P — غلاية 1.7 لتر سوداء",
+   "url": "https://www.jumia.com.eg/ar/fresh-epk17051p-1.7l-electric-kettle-black-130320739.html",
+   "note": "قراءة 26 ديسمبر 2026 15:03 القاهرة: EGP 839.00 وكان EGP 917.00 (خصم 9%)، مكتوب In stock، 4.3 من 5 من 226 تقييم موثّق، المتجر الرسمي فريش وتقييمه 100%، الضمان 1 Years Manufacturer Warranty، سعة 1.7 لتر. الصفحة مش بتقول القوة بالواط."
+  },
+  {
+   "id": "glass",
+   "img": "img/glass.jpg",
+   "store": "Jumia",
+   "price": 739,
+   "was": 801,
+   "host": "jumia.com.eg",
+   "brand": "Fresh",
+   "ratings_count": 98,
+   "capacity": 1.7,
+   "rating": 4.2,
+   "rating_out_of": 5,
+   "seller_rating": 100,
+   "stock": "Few units left",
+   "model": "EGK-17000",
+   "watt": 2200,
+   "warranty": "سنة",
+   "name": "Fresh EGK-17000 — غلاية زجاج 1.7 لتر",
+   "url": "https://www.jumia.com.eg/ar/fresh-egk-17000-electric-glass-kettle-1.7-liter-transparent-and-black-2200watt-130320744.html",
+   "note": "قراءة 26 ديسمبر 2026 15:03 القاهرة: EGP 739.00 وكان EGP 801.00 (خصم 8%)، مكتوب Few units left، 4.2 من 5 من 98 تقييم، المتجر الرسمي وتقييمه 100%، الضمان 1 Years Manufacturer Warranty، سعة 1.7 لتر، 2200 واط، زجاج. الصفحة فيها فلاش سيل بيبدأ 30 ديسمبر 11:00، فالسعر الحالي مش سعر فلاش."
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "note": "كارت لكل سطر منطوق.",
+ "badge": "فريش 1.7 لتر",
+ "label": "مراجعة أسعار - مش تجربة عملية",
+ "footnote": "",
+ "cards": {
+  "00": {
+   "headline": "نفس السعة والفرق؟",
+   "bullets": [
+    "نفس البراند"
+   ],
+   "image": null
+  },
+  "01": {
+   "headline": "الاتنين غلاية فريش سعة لتر،",
+   "bullets": [],
+   "image": null
+  },
+  "02": {
+   "headline": "السوداء",
+   "bullets": [
+    "839 جنيه"
+   ],
+   "image": null
+  },
+  "03": {
+   "headline": "الزجاج",
+   "bullets": [
+    "739 جنيه"
+   ],
+   "image": null
+  },
+  "04": {
+   "headline": "والفرق جنيه، وده حسابي أنا",
+   "bullets": [],
+   "image": null
+  },
+  "05": {
+   "headline": "والأسعار اللي قبل الخصم: السوداء",
+   "bullets": [],
+   "image": null
+  },
+  "06": {
+   "headline": "فالاتنين اتعمل عليهم خصم، بس",
+   "bullets": [],
+   "image": null
+  },
+  "07": {
+   "headline": "تعالى على اللي كل صفحة",
+   "bullets": [],
+   "image": null
+  },
+  "08": {
+   "headline": "الزجاج",
+   "bullets": [
+    "2200 واط",
+    "1.7 لتر"
+   ],
+   "image": null
+  },
+  "09": {
+   "headline": "والسوداء بتقول: سعة لتر، وضمان",
+   "bullets": [],
+   "image": null
+  },
+  "10": {
+   "headline": "بس السوداء مش مكتوب في",
+   "bullets": [],
+   "image": null
+  },
+  "11": {
+   "headline": "وده أول فرق حقيقي: الأرخص",
+   "bullets": [],
+   "image": null
+  },
+  "12": {
+   "headline": "طبعًا ده مش معناه إن",
+   "bullets": [],
+   "image": null
+  },
+  "13": {
+   "headline": "ومش هنخمّن رقم مش مكتوب،",
+   "bullets": [],
+   "image": null
+  },
+  "14": {
+   "headline": "التقييمات: الزجاج من ، من",
+   "bullets": [],
+   "image": null
+  },
+  "15": {
+   "headline": "والسوداء من ، من تقييم.",
+   "bullets": [],
+   "image": null
+  },
+  "16": {
+   "headline": "يعني السوداء أعلى شوية في",
+   "bullets": [],
+   "image": null
+  },
+  "17": {
+   "headline": "والفرق في المتوسط صغير، مش",
+   "bullets": [],
+   "image": null
+  },
+  "18": {
+   "headline": "بس العينة بتاعت السوداء أكبر،",
+   "bullets": [],
+   "image": null
+  },
+  "19": {
+   "headline": "والبايع واحد في الاتنين: المتجر",
+   "bullets": [],
+   "image": null
+  },
+  "20": {
+   "headline": "المخزون: الزجاج مكتوب عليها كمية",
+   "bullets": [],
+   "image": null
+  },
+  "21": {
+   "headline": "وده فرق تاني: الأرخص هي",
+   "bullets": [],
+   "image": null
+  },
+  "22": {
+   "headline": "وفي حاجة على صفحة الزجاج:",
+   "bullets": [],
+   "image": null
+  },
+  "23": {
+   "headline": "يعني السعر اللي شايفه دلوقتي",
+   "bullets": [],
+   "image": null
+  },
+  "24": {
+   "headline": "وده سبب إننا بنقرا السعر",
+   "bullets": [],
+   "image": null
+  },
+  "25": {
+   "headline": "والسوداء كمان عليها خصم، بس",
+   "bullets": [],
+   "image": null
+  },
+  "26": {
+   "headline": "نخش على السؤال: بتدفع جنيه",
+   "bullets": [],
+   "image": null
+  },
+  "27": {
+   "headline": "اللي بتاخده في السوداء: تقييمات",
+   "bullets": [],
+   "image": null
+  },
+  "28": {
+   "headline": "واللي بتاخده في الزجاج: واط",
+   "bullets": [],
+   "image": null
+  },
+  "29": {
+   "headline": "بس الاتنين نفس السعة، ونفس",
+   "bullets": [],
+   "image": null
+  },
+  "30": {
+   "headline": "فالـ جنيه مش بيجيبوا سعة،",
+   "bullets": [],
+   "image": null
+  },
+  "31": {
+   "headline": "بيجيبوا حاجة واحدة واضحة: إن",
+   "bullets": [],
+   "image": null
+  },
+  "32": {
+   "headline": "وده مش رقم صغير، لأن",
+   "bullets": [],
+   "image": null
+  },
+  "33": {
+   "headline": "لو بتشتري على كلام الناس،",
+   "bullets": [],
+   "image": null
+  },
+  "34": {
+   "headline": "ولو بتشتري على الورق، الزجاج",
+   "bullets": [],
+   "image": null
+  },
+  "35": {
+   "headline": "وفيه فرق في المادة: الزجاج",
+   "bullets": [],
+   "image": null
+  },
+  "36": {
+   "headline": "والسوداء ستانلس أو بلاستيك، والصفحة",
+   "bullets": [],
+   "image": null
+  },
+  "37": {
+   "headline": "ولو عندك أطفال، الزجاج ممكن",
+   "bullets": [],
+   "image": null
+  },
+  "38": {
+   "headline": "بس ده مش مكتوب في",
+   "bullets": [],
+   "image": null
+  },
+  "39": {
+   "headline": "ولو المياه عندك كلسها عالي،",
+   "bullets": [],
+   "image": null
+  },
+  "40": {
+   "headline": "اللي نقدر نقوله من الصفحتين:",
+   "bullets": [],
+   "image": null
+  },
+  "41": {
+   "headline": "والمتوسط بيفرق بجزء صغير، وعدد",
+   "bullets": [],
+   "image": null
+  },
+  "42": {
+   "headline": "فلو الفرق في السعر مهم",
+   "bullets": [],
+   "image": null
+  },
+  "43": {
+   "headline": "ولو عايز أعلى قاعدة تقييمات،",
+   "bullets": [],
+   "image": null
+  },
+  "44": {
+   "headline": "وفيه سؤال مش قادرين نجاوبه:",
+   "bullets": [],
+   "image": null
+  },
+  "45": {
+   "headline": "الصفحتين مش بيقولوا، ومش هنخترع",
+   "bullets": [],
+   "image": null
+  },
+  "46": {
+   "headline": "الاحتمالات: مادة مختلفة، أو دفعة",
+   "bullets": [],
+   "image": null
+  },
+  "47": {
+   "headline": "بس ده تخمين، والتخمين مش",
+   "bullets": [],
+   "image": null
+  },
+  "48": {
+   "headline": "اللي بنعرفه: الأرخص مكتوب عليها",
+   "bullets": [],
+   "image": null
+  },
+  "49": {
+   "headline": "وفيه حاجة تستاهل تتقال: الاتنين",
+   "bullets": [],
+   "image": null
+  },
+  "50": {
+   "headline": "وده بيلغي احتمال إن الفرق",
+   "bullets": [],
+   "image": null
+  },
+  "51": {
+   "headline": "يعني الاختيار هنا بين موديلين",
+   "bullets": [],
+   "image": null
+  },
+  "52": {
+   "headline": "ولو لقيت موديل تالت من",
+   "bullets": [],
+   "image": null
+  },
+  "53": {
+   "headline": "وكلهم من نفس المتجر الرسمي،",
+   "bullets": [],
+   "image": null
+  },
+  "54": {
+   "headline": "والاتنين بيغلوا مياه، وده الشغل",
+   "bullets": [],
+   "image": null
+  },
+  "55": {
+   "headline": "ولو السعة هي اللي بتفرق",
+   "bullets": [],
+   "image": null
+  },
+  "56": {
+   "headline": "والتفاصيل اللي على الصفحة قليلة:",
+   "bullets": [],
+   "image": null
+  },
+  "57": {
+   "headline": "مفيش على الصفحتين وزن، ومفيش",
+   "bullets": [],
+   "image": null
+  },
+  "58": {
+   "headline": "ولو عايز تعرف استهلاك الكهربا",
+   "bullets": [],
+   "image": null
+  },
+  "59": {
+   "headline": "فده سبب تاني إن الأرخص",
+   "bullets": [],
+   "image": null
+  },
+  "60": {
+   "headline": "فالخلاصة: نفس البراند ونفس السعة،",
+   "bullets": [],
+   "image": null
+  },
+  "61": {
+   "headline": "ولو مش مهم عندك، الزجاج",
+   "bullets": [],
+   "image": null
+  }
+ }
+}

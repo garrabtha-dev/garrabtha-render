@@ -67,14 +67,30 @@ def token():
 
 def get_json(url, tok):
     req = urllib.request.Request(url, headers={"Authorization": "Bearer " + tok})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        return json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode("utf-8", "replace")[:400]
+        raise SystemExit("HTTP %s on %s\n%s" % (e.code, url.split("?")[0], detail))
+
+
+def uploads_playlist(tok):
+    """Ask the channel for its own uploads playlist instead of assuming UU+rest."""
+    q = {"part": "contentDetails", "id": CHANNEL}
+    body = get_json(API + "/channels?" + urllib.parse.urlencode(q), tok)
+    items = body.get("items") or []
+    if items:
+        return items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    return "UU" + CHANNEL[2:]
 
 
 def upload_ids(tok):
+    playlist = uploads_playlist(tok)
+    print("uploads playlist: %s" % playlist)
     ids, page = [], None
     while True:
-        p = {"part": "contentDetails", "playlistId": "UU" + CHANNEL[2:], "maxResults": 50}
+        p = {"part": "contentDetails", "playlistId": playlist, "maxResults": 50}
         if page:
             p["pageToken"] = page
         body = get_json(API + "/playlistItems?" + urllib.parse.urlencode(p), tok)

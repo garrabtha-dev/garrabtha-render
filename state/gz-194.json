@@ -1,18 +1,9 @@
 {
- "episode": "gz-194",
- "read_back": {
-  "videos": [
-   "19V_cJZalMU",
-   "SPywM_jYotQ"
-  ],
-  "shapes": {
-   "19V_cJZalMU": "16x9",
-   "SPywM_jYotQ": "short"
+  "episode": "gz-194",
+  "slot": "2026-12-26T18:00:00Z",
+  "ids": {
+    "16x9": "19V_cJZalMU",
+    "short": "SPywM_jYotQ"
   },
-  "run_id": "51977749526",
-  "privacy": "private",
-  "uploaded_at": "2026-12-26T16:54:47Z",
-  "voice_engine": "edge-tts",
-  "piper_clips": 0
- }
+  "published_at": null
 }

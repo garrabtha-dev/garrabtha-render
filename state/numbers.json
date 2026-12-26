@@ -1,143 +1,160 @@
 {
- "read_at": "2026-12-25T19:17:05Z",
- "date": "2026-12-25",
+ "read_at": "2026-12-26T19:14:01Z",
+ "date": "2026-12-26",
  "channels": {
   "ezaytekhtar": {
    "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
    "subscribers": 3,
-   "channel_views_cached": 7701,
-   "videos_total": 128,
-   "watch_date": "2026-12-24",
+   "channel_views_cached": 7907,
+   "videos_total": 130,
+   "watch_date": "2026-12-25",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 14.0,
-   "views_latest": 85,
+   "watch_minutes_latest": 25.0,
+   "views_latest": 77,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-22",
+   "watch_date_latest": "2026-12-23",
    "watch_window_7d": [
-    "2026-12-16",
-    "2026-12-22"
+    "2026-12-17",
+    "2026-12-23"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-22",
-   "watch_minutes_7d": 183.0,
-   "views_7d": 1324,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-23",
+   "watch_minutes_7d": 167.0,
+   "views_7d": 1045,
    "subs_gained_7d": 1,
-   "subs_per_1000_views_7d": 0.76,
-   "videos": 143,
-   "views_sum": 7835,
+   "subs_per_1000_views_7d": 0.96,
+   "videos": 145,
+   "views_sum": 7950,
    "today": [
     {
-     "id": "ce2_gt-EH0w",
+     "id": "NTB5RlXZpBU",
      "privacy": "public",
-     "views": 145,
-     "likes": 1,
-     "published": "2026-12-25T14:00:11Z",
-     "title": "غلاية استانلس ولا غلاية زجاج؟"
+     "views": 32,
+     "likes": 0,
+     "published": "2026-12-26T14:00:09Z",
+     "title": "الأغلى واط أقل: الفرق في إيه؟"
+    },
+    {
+     "id": "nN07Gf5lPtg",
+     "privacy": "public",
+     "views": 1,
+     "likes": 0,
+     "published": "2026-12-26T14:00:23Z",
+     "title": "مكواة فيليبس أغلى من تيفال وواطها أقل: بتدفع في إيه؟"
     }
    ]
   },
   "awelmarra-eg": {
    "channel_id": "UCXm8vdv9eljhySa9HjHPaOQ",
-   "subscribers": 2,
-   "channel_views_cached": 10103,
-   "videos_total": 75,
-   "watch_date": "2026-12-24",
+   "subscribers": 3,
+   "channel_views_cached": 10136,
+   "videos_total": 76,
+   "watch_date": "2026-12-25",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 5.0,
-   "views_latest": 120,
+   "watch_minutes_latest": 20.0,
+   "views_latest": 493,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-22",
+   "watch_date_latest": "2026-12-23",
    "watch_window_7d": [
-    "2026-12-16",
-    "2026-12-22"
+    "2026-12-17",
+    "2026-12-23"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-22",
-   "watch_minutes_7d": 100.0,
-   "views_7d": 2870,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-23",
+   "watch_minutes_7d": 113.0,
+   "views_7d": 3080,
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
-   "videos": 80,
-   "views_sum": 10129,
+   "videos": 81,
+   "views_sum": 10268,
    "today": [
     {
-     "id": "9QlSXpvlnQE",
+     "id": "DoNhyC58am0",
      "privacy": "public",
-     "views": 0,
-     "likes": 0,
-     "published": "2026-12-25T16:00:08Z",
-     "title": "إيه اللي بيعمل الندى على الرمل قبل الشمس؟"
-    },
-    {
-     "id": "2HU4NUJqLW8",
-     "privacy": "public",
-     "views": 36,
-     "likes": 0,
-     "published": "2026-12-25T16:00:11Z",
-     "title": "الندى على الرمل: المية جاية من الهوا"
+     "views": 128,
+     "likes": 1,
+     "published": "2026-12-26T16:00:33Z",
+     "title": "إزاي النوبارية بقت زراعة وهي صحرا؟"
     }
    ]
   },
   "ganyahziyada": {
    "channel_id": "UCUyFKrHzfTXHlo7dj-HFqjw",
    "subscribers": 0,
-   "channel_views_cached": 5059,
-   "videos_total": 66,
-   "watch_date": "2026-12-24",
+   "channel_views_cached": 5058,
+   "videos_total": 67,
+   "watch_date": "2026-12-25",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 6.0,
-   "views_latest": 124,
+   "watch_minutes_latest": 4.0,
+   "views_latest": 129,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-22",
+   "watch_date_latest": "2026-12-23",
    "watch_window_7d": [
-    "2026-12-16",
-    "2026-12-22"
+    "2026-12-17",
+    "2026-12-23"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-22",
-   "watch_minutes_7d": 50.0,
-   "views_7d": 1261,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-23",
+   "watch_minutes_7d": 47.0,
+   "views_7d": 1140,
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
-   "videos": 77,
-   "views_sum": 5044,
-   "today": []
+   "videos": 79,
+   "views_sum": 5072,
+   "today": [
+    {
+     "id": "SPywM_jYotQ",
+     "privacy": "public",
+     "views": 1,
+     "likes": 0,
+     "published": "2026-12-26T18:00:15Z",
+     "title": "نفس السعة والفرق؟"
+    },
+    {
+     "id": "19V_cJZalMU",
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-26T18:00:18Z",
+     "title": "نفس البراند ونفس السعة: الفرق في إيه؟"
+    }
+   ]
   },
   "sakina-egypt": {
    "channel_id": "UCxC-3g835bzMyIvTZ5Ba-Ag",
    "subscribers": 20,
-   "channel_views_cached": 6051,
-   "videos_total": 15,
-   "watch_date": "2026-12-24",
+   "channel_views_cached": 6052,
+   "videos_total": 16,
+   "watch_date": "2026-12-25",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 71.0,
-   "views_latest": 1422,
-   "subs_gained_latest": 2,
-   "watch_date_latest": "2026-12-22",
+   "watch_minutes_latest": 39.0,
+   "views_latest": 512,
+   "subs_gained_latest": 1,
+   "watch_date_latest": "2026-12-23",
    "watch_window_7d": [
-    "2026-12-16",
-    "2026-12-22"
+    "2026-12-17",
+    "2026-12-23"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-22",
-   "watch_minutes_7d": 225.0,
-   "views_7d": 3106,
-   "subs_gained_7d": 9,
-   "subs_per_1000_views_7d": 2.9,
-   "videos": 17,
-   "views_sum": 6048,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-23",
+   "watch_minutes_7d": 265.0,
+   "views_7d": 3603,
+   "subs_gained_7d": 10,
+   "subs_per_1000_views_7d": 2.78,
+   "videos": 19,
+   "views_sum": 6639,
    "today": [
     {
-     "id": "2nz_hVaBe7k",
+     "id": "JEhkLceQ-rw",
      "privacy": "private",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-25T07:49:57Z",
-     "title": "الذكر الكثير: إمتى بالظبط؟"
+     "published": "2026-12-26T10:12:38Z",
+     "title": "آل عمران 159: العفو الأول ولا المشورة الأول؟"
     },
     {
-     "id": "d-ISRwSy7Ck",
+     "id": "lIlcgN0HmTI",
      "privacy": "private",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-25T07:50:00Z",
-     "title": "الذكر الكثير إمتى؟"
+     "published": "2026-12-26T10:12:41Z",
+     "title": "العفو الأول ولا المشورة الأول؟"
     }
    ]
   }

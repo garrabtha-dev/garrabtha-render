@@ -1,0 +1,47 @@
+{
+ "philips_price": {
+  "url": "https://www.jumia.com.eg/ar/philips-dst3020-steam-iron-3000-series-2200-watt-35-gmin-continuous-steam-160-g-steam-boost-ceramic-built-in-calc-clean-slider-blue-103914038.html",
+  "read_at": "2026-12-26T07:38:00+02:00",
+  "quote": "EGP 3,299.00 / EGP 3,999.00 / 1 units left"
+ },
+ "tefal_price": {
+  "url": "https://www.jumia.com.eg/ar/steam-iron-express-steam-plus-2600-w-45gmin-auto-off-fv2869e2-tefal-mpg1153876.html",
+  "read_at": "2026-12-26T07:38:00+02:00",
+  "quote": "EGP 2,999.00 / EGP 3,999.00 / 2 units left"
+ },
+ "philips_spec": {
+  "url": "https://www.jumia.com.eg/ar/philips-dst3020-steam-iron-3000-series-2200-watt-35-gmin-continuous-steam-160-g-steam-boost-ceramic-built-in-calc-clean-slider-blue-103914038.html",
+  "read_at": "2026-12-26T07:38:00+02:00",
+  "quote": "2200 واط / بخار مستمر 35 جرام في الدقيقة / دفعة بخار 160 جرام / نظام تنظيف مدمج"
+ },
+ "tefal_spec": {
+  "url": "https://www.jumia.com.eg/ar/steam-iron-express-steam-plus-2600-w-45gmin-auto-off-fv2869e2-tefal-mpg1153876.html",
+  "read_at": "2026-12-26T07:38:00+02:00",
+  "quote": "2600 واط / 45 جرام في الدقيقة / 210 جرام دفعة / قاعدة سيراميك X-Glide / بخار عمودي / إيقاف تلقائي"
+ },
+ "warranty": {
+  "url": "https://www.jumia.com.eg/ar/steam-iron-express-steam-plus-2600-w-45gmin-auto-off-fv2869e2-tefal-mpg1153876.html",
+  "read_at": "2026-12-26T07:38:00+02:00",
+  "quote": "الضمان: 1 Year (الصفحتان)"
+ },
+ "ratings": {
+  "url": "https://www.jumia.com.eg/ar/steam-iron-express-steam-plus-2600-w-45gmin-auto-off-fv2869e2-tefal-mpg1153876.html",
+  "read_at": "2026-12-26T07:38:00+02:00",
+  "quote": "3.3 من 5 من 6 تقييمات موثقة / فيليبس 4.5 من 5 من تقييمين"
+ },
+ "gap": {
+  "url": "https://www.jumia.com.eg/ar/steam-iron-express-steam-plus-2600-w-45gmin-auto-off-fv2869e2-tefal-mpg1153876.html",
+  "read_at": "2026-12-26T07:38:00+02:00",
+  "quote": "computed: philips 3299 - tefal 2999 = 300, both read on their own pages at 07:38 Cairo"
+ },
+ "steam_diff": {
+  "url": "https://www.jumia.com.eg/ar/steam-iron-express-steam-plus-2600-w-45gmin-auto-off-fv2869e2-tefal-mpg1153876.html",
+  "read_at": "2026-12-26T07:38:00+02:00",
+  "quote": "computed: tefal 45 - philips 35 = 10 g/min"
+ },
+ "boost_diff": {
+  "url": "https://www.jumia.com.eg/ar/steam-iron-express-steam-plus-2600-w-45gmin-auto-off-fv2869e2-tefal-mpg1153876.html",
+  "read_at": "2026-12-26T07:38:00+02:00",
+  "quote": "computed: tefal 210 - philips 160 = 50 g"
+ }
+}

@@ -8,8 +8,8 @@
  "skip_clips": [],
  "groups": [],
  "clip_cards": {
-  "01": "philips",
-  "02": "tefal"
+  "05": "philips",
+  "06": "tefal"
  },
  "line_cards": {},
  "charts": {},
@@ -30,10 +30,16 @@
    "watt": 2200,
    "stock": "1 units left",
    "seller_rating": 84,
-   "warranty": "1 Year",
+   "warranty": "سنة",
    "name": "Philips DST3020 — مكواة بخار 2200 واط",
    "url": "https://www.jumia.com.eg/ar/philips-dst3020-steam-iron-3000-series-2200-watt-35-gmin-continuous-steam-160-g-steam-boost-ceramic-built-in-calc-clean-slider-blue-103914038.html",
-   "note": "قراءة 26 ديسمبر 2026 07:38 القاهرة: EGP 3,299.00 وكان EGP 3,999.00 (خصم 18%)، مكتوب 1 units left، 4.5 من 5 من تقييمين موثّقين، البايع تقييمه 84%، الضمان 1 Year. 2200 واط، بخار مستمر 35 جم/دقيقة، دفعة 160 جم، قاعدة سيراميك، ونظام تنظيف كلس مدمج (سلايدر)."
+   "note": "قراءة 26 ديسمبر 2026 07:38 القاهرة: EGP 3,299.00 وكان EGP 3,999.00 (خصم 18%)، مكتوب 1 units left، 4.5 من 5 من تقييمين موثّقين، البايع تقييمه 84%، الضمان 1 Year. 2200 واط، بخار مستمر 35 جم/دقيقة، دفعة 160 جم، قاعدة سيراميك، ونظام تنظيف كلس مدمج (سلايدر).",
+   "model": "DST3020",
+   "series": "سيريس",
+   "steam_g": 35,
+   "boost_g": 160,
+   "rating": 4.5,
+   "rating_out_of": 5
   },
   {
    "id": "tefal",
@@ -47,10 +53,17 @@
    "watt": 2600,
    "stock": "2 units left",
    "seller_rating": 84,
-   "warranty": "1 Year",
+   "warranty": "سنة",
    "name": "Tefal FV2869E2 — مكواة بخار 2600 واط",
    "url": "https://www.jumia.com.eg/ar/steam-iron-express-steam-plus-2600-w-45gmin-auto-off-fv2869e2-tefal-mpg1153876.html",
-   "note": "قراءة 26 ديسمبر 2026 07:38 القاهرة: EGP 2,999.00 وكان EGP 3,999.00 (خصم 25%)، مكتوب 2 units left، 3.3 من 5 من ست تقييمات موثّقة، البايع Miracle Trading تقييمه 84%، الضمان 1 Year. 2600 واط، بخار مستمر 45 جم/دقيقة، دفعة 210 جم، قاعدة سيراميك X-Glide، بخار عمودي، وإيقاف تلقائي."
+   "note": "قراءة 26 ديسمبر 2026 07:38 القاهرة: EGP 2,999.00 وكان EGP 3,999.00 (خصم 25%)، مكتوب 2 units left، 3.3 من 5 من ست تقييمات موثّقة، البايع Miracle Trading تقييمه 84%، الضمان 1 Year. 2600 واط، بخار مستمر 45 جم/دقيقة، دفعة 210 جم، قاعدة سيراميك X-Glide، بخار عمودي، وإيقاف تلقائي.",
+   "model": "FV2869E2",
+   "series": "إكسبريس ستيم بلس",
+   "steam_g": 45,
+   "boost_g": 210,
+   "rating": 3.3,
+   "rating_out_of": 5,
+   "boost_claim_pct": 20
   }
  ]
 }

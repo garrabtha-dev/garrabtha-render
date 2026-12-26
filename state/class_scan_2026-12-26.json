@@ -1,0 +1,19 @@
+{
+ "id": "class-scan-2026-12-26",
+ "read_at": "2026-12-26T07:35:00+02:00",
+ "why": "ez needs a 600-word long with two live product cards today, and the class must not be the one ez-152 used yesterday (kettles) - docs/topic-approval.md forbids the same product class back to back on one channel. This scan asks which classes can clear the listing gate at all.",
+ "gate": "tools/check_listings.py: every card needs a brand, ratings_count >= 50 and a stock word from its own page. The 50 is enforced in code with no known-brand exemption, although the docstring mentions one.",
+ "method": "Jumia Egypt category pages read in the cloud browser on config-h, 26 Dec 2026 07:32-07:35 Cairo, default sort (most popular), page 1. Rating counts are the ones the category card prints, then the product page is opened to confirm the listing's own count.",
+ "classes": [
+  {"class": "water dispensers", "url": "https://www.jumia.com.eg/ar/water-dispenser/", "products": 290, "max_ratings_seen": 24, "clears_50": false, "note": "Koldair 4.3 (24) is the deepest review base on page 1; the rest are 1-6."},
+  {"class": "irons", "url": "https://www.jumia.com.eg/ar/irons/", "products": 575, "max_ratings_seen": 21, "clears_50": false, "note": "Philips and Tefal are brands the gate would trust by name, but the code wants the count. Philips DST5040/86 4,100 (3 units left, no ratings, no warranty); Tefal FV2869E2 2,999 (2 units left, 3.3 from 6, 1 year warranty)."},
+  {"class": "blenders", "url": "https://www.jumia.com.eg/ar/blenders/", "products": null, "max_ratings_seen": 0, "clears_50": false, "note": "no card on page 1 with 50 or more"},
+  {"class": "canister vacuums", "url": "https://www.jumia.com.eg/ar/canister-vacuums/", "products": 464, "max_ratings_seen": 0, "clears_50": false, "note": "no card on page 1 with 50 or more"},
+  {"class": "hand blenders", "url": "https://www.jumia.com.eg/ar/hand-blenders/", "products": 710, "max_ratings_seen": 76, "clears_50": "one product only", "note": "Mienta Essential Plus HB111038A 1,799 (Few units left, 4.1 from 76 verified ratings) clears. Every Sokany SK-758 listing that carried 75 on the category card shows 0 or 27 on its own page: Jumia aggregates the model's reviews on the listing card and prints the listing's own count on the product page. So the class gives one valid card, not two."},
+  {"class": "kettles", "url": "https://www.jumia.com.eg/ar/electric-kettles/", "products": null, "max_ratings_seen": 5111, "clears_50": true, "note": "used yesterday (ez-152: Hoho 5111, Fresh 98). Back-to-back repeat is barred."},
+  {"class": "earbuds / audio", "url": "seen in episodes/ez-094/listings.json", "products": null, "max_ratings_seen": 105, "clears_50": true, "note": "ez-094 (24 Dec) had Soundcore R50i 105 and Earldom ET-BH75 87, both from their own pages. This is the only class that clears the gate today and is not a back-to-back repeat."}
+ ],
+ "finding": "Jumia Egypt's review bases are thin in every appliance class tried. Since the rule landed (23 Dec 16:30), only three builds have carried listings at all: ez-094 (audio: 105 and 87), ez-152 (kettles: 5111 and 98), and ez-083 (PC speakers, refused for having no count). Outside audio and kettles, nothing cleared.",
+ "decision_taken": "Today's ez long goes to the audio class (earbuds), a fresh pair not used in ez-094, read live before the render. No decision is needed from main for this; the class choice is the builder's, and the gate rules out everything else.",
+ "open_question_for_main": "The 50-ratings rule is enforced with no known-brand exemption, though tools/check_listings.py's own docstring quotes Marwan as saying a known brand OR 50 ratings, not both. As coded, a Philips or Tefal card with 6 ratings is refused. If the exemption is real, the code should say so; if not, the docstring should stop quoting it."
+}

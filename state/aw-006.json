@@ -1,0 +1,18 @@
+{
+ "episode": "aw-006",
+ "read_back": {
+  "videos": [
+   "HxwflmkPDdE",
+   "EncRmHXRrAM"
+  ],
+  "shapes": {
+   "HxwflmkPDdE": "16x9",
+   "EncRmHXRrAM": "short"
+  },
+  "run_id": "52064566057",
+  "privacy": "private",
+  "uploaded_at": "2026-12-27T05:54:06Z",
+  "voice_engine": "edge-tts",
+  "piper_clips": 0
+ }
+}

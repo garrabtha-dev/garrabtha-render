@@ -1,131 +1,139 @@
 {
- "read_at": "2026-12-26T19:14:01Z",
- "date": "2026-12-26",
+ "read_at": "2026-12-27T19:14:27Z",
+ "date": "2026-12-27",
  "channels": {
   "ezaytekhtar": {
    "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
    "subscribers": 3,
-   "channel_views_cached": 7907,
-   "videos_total": 130,
-   "watch_date": "2026-12-25",
+   "channel_views_cached": 7967,
+   "videos_total": 132,
+   "watch_date": "2026-12-26",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 25.0,
-   "views_latest": 77,
+   "watch_minutes_latest": 21.0,
+   "views_latest": 142,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-23",
+   "watch_date_latest": "2026-12-24",
    "watch_window_7d": [
-    "2026-12-17",
-    "2026-12-23"
+    "2026-12-18",
+    "2026-12-24"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-23",
-   "watch_minutes_7d": 167.0,
-   "views_7d": 1045,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-24",
+   "watch_minutes_7d": 155.0,
+   "views_7d": 839,
    "subs_gained_7d": 1,
-   "subs_per_1000_views_7d": 0.96,
-   "videos": 145,
-   "views_sum": 7950,
+   "subs_per_1000_views_7d": 1.19,
+   "videos": 147,
+   "views_sum": 8058,
    "today": [
     {
-     "id": "NTB5RlXZpBU",
-     "privacy": "public",
-     "views": 32,
-     "likes": 0,
-     "published": "2026-12-26T14:00:09Z",
-     "title": "الأغلى واط أقل: الفرق في إيه؟"
-    },
-    {
-     "id": "nN07Gf5lPtg",
+     "id": "PNptdVBiHvw",
      "privacy": "public",
      "views": 1,
      "likes": 0,
-     "published": "2026-12-26T14:00:23Z",
-     "title": "مكواة فيليبس أغلى من تيفال وواطها أقل: بتدفع في إيه؟"
+     "published": "2026-12-27T14:00:03Z",
+     "title": "دفاية 2200 واط أرخص من 1600: بتدفع في إيه؟"
+    },
+    {
+     "id": "Fxoq-iCXdaQ",
+     "privacy": "public",
+     "views": 70,
+     "likes": 0,
+     "published": "2026-12-27T14:00:24Z",
+     "title": "الأرخص واطه أعلى: بتدفع في إيه؟"
     }
    ]
   },
   "awelmarra-eg": {
    "channel_id": "UCXm8vdv9eljhySa9HjHPaOQ",
    "subscribers": 3,
-   "channel_views_cached": 10136,
-   "videos_total": 76,
-   "watch_date": "2026-12-25",
-   "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 20.0,
-   "views_latest": 493,
+   "channel_views_cached": 10335,
+   "videos_total": 78,
+   "watch_date": "2026-12-26",
+   "watch_minutes_error": "analytics 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"errors\": [\n      {\n        \"message\": \"Internal error encountered.\",\n        \"domain\": \"global\",\n        \"reason\": \"backendError\"\n      }\n    ],\n    \"status\": \"INTERNAL\"\n  }\n}\n",
+   "watch_minutes_latest": 6.0,
+   "views_latest": 134,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-23",
+   "watch_date_latest": "2026-12-24",
    "watch_window_7d": [
-    "2026-12-17",
-    "2026-12-23"
+    "2026-12-18",
+    "2026-12-24"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-23",
-   "watch_minutes_7d": 113.0,
-   "views_7d": 3080,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-24",
+   "watch_minutes_7d": 108.0,
+   "views_7d": 2819,
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
-   "videos": 81,
-   "views_sum": 10268,
+   "videos": 83,
+   "views_sum": 10496,
    "today": [
     {
-     "id": "DoNhyC58am0",
+     "id": "EncRmHXRrAM",
      "privacy": "public",
-     "views": 128,
+     "views": 156,
      "likes": 1,
-     "published": "2026-12-26T16:00:33Z",
-     "title": "إزاي النوبارية بقت زراعة وهي صحرا؟"
+     "published": "2026-12-27T16:00:00Z",
+     "title": "من مياه الأرض: قد إيه ينفع نشربه؟"
+    },
+    {
+     "id": "HxwflmkPDdE",
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-27T16:00:24Z",
+     "title": "من مياه الأرض: قد إيه ينفع نشربه؟"
     }
    ]
   },
   "ganyahziyada": {
    "channel_id": "UCUyFKrHzfTXHlo7dj-HFqjw",
    "subscribers": 0,
-   "channel_views_cached": 5058,
-   "videos_total": 67,
-   "watch_date": "2026-12-25",
+   "channel_views_cached": 5269,
+   "videos_total": 70,
+   "watch_date": "2026-12-26",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 4.0,
-   "views_latest": 129,
+   "watch_minutes_latest": 7.0,
+   "views_latest": 165,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-23",
+   "watch_date_latest": "2026-12-24",
    "watch_window_7d": [
-    "2026-12-17",
-    "2026-12-23"
+    "2026-12-18",
+    "2026-12-24"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-23",
-   "watch_minutes_7d": 47.0,
-   "views_7d": 1140,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-24",
+   "watch_minutes_7d": 46.0,
+   "views_7d": 1196,
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
-   "videos": 79,
-   "views_sum": 5072,
+   "videos": 81,
+   "views_sum": 5268,
    "today": [
     {
-     "id": "SPywM_jYotQ",
+     "id": "MR5VGP3zmYc",
      "privacy": "public",
-     "views": 1,
+     "views": 8,
      "likes": 0,
-     "published": "2026-12-26T18:00:15Z",
-     "title": "نفس السعة والفرق؟"
+     "published": "2026-12-27T18:00:03Z",
+     "title": "الكبيرة أوفر؟ الحساب بيقول لأ"
     },
     {
-     "id": "19V_cJZalMU",
+     "id": "fFZs_MCUnUs",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-26T18:00:18Z",
-     "title": "نفس البراند ونفس السعة: الفرق في إيه؟"
+     "published": "2026-12-27T18:00:05Z",
+     "title": "العبوة الكبيرة أوفر؟ الحساب بيقول حاجة تانية"
     }
    ]
   },
   "sakina-egypt": {
    "channel_id": "UCxC-3g835bzMyIvTZ5Ba-Ag",
    "subscribers": 20,
-   "channel_views_cached": 6052,
-   "videos_total": 16,
-   "watch_date": "2026-12-25",
+   "channel_views_cached": 6647,
+   "videos_total": 19,
+   "watch_date": "2026-12-26",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
    "watch_minutes_latest": 39.0,
-   "views_latest": 512,
+   "views_latest": 509,
    "subs_gained_latest": 1,
    "watch_date_latest": "2026-12-23",
    "watch_window_7d": [
@@ -134,27 +142,27 @@
    ],
    "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-23",
    "watch_minutes_7d": 265.0,
-   "views_7d": 3603,
+   "views_7d": 3600,
    "subs_gained_7d": 10,
    "subs_per_1000_views_7d": 2.78,
-   "videos": 19,
-   "views_sum": 6639,
+   "videos": 21,
+   "views_sum": 6834,
    "today": [
     {
-     "id": "JEhkLceQ-rw",
+     "id": "OdasUTC1sZA",
      "privacy": "private",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-26T10:12:38Z",
-     "title": "آل عمران 159: العفو الأول ولا المشورة الأول؟"
+     "published": "2026-12-27T07:30:05Z",
+     "title": "الدعاء محتاج واسطة؟ الآية بترد"
     },
     {
-     "id": "lIlcgN0HmTI",
+     "id": "NuNtmNdtpwM",
      "privacy": "private",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-26T10:12:41Z",
-     "title": "العفو الأول ولا المشورة الأول؟"
+     "published": "2026-12-27T07:30:08Z",
+     "title": "الدعاء محتاج واسطة؟"
     }
    ]
   }

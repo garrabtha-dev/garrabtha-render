@@ -1,0 +1,18 @@
+{
+ "episode": "gz-195",
+ "read_back": {
+  "videos": [
+   "fFZs_MCUnUs",
+   "MR5VGP3zmYc"
+  ],
+  "shapes": {
+   "fFZs_MCUnUs": "16x9",
+   "MR5VGP3zmYc": "short"
+  },
+  "run_id": "52092992982",
+  "privacy": "private",
+  "uploaded_at": "2026-12-27T10:19:58Z",
+  "voice_engine": "piper",
+  "piper_clips": 49
+ }
+}

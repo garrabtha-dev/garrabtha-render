@@ -1,8 +1,18 @@
 {
- "read_at": "2026-12-26T20:10:40+00:00",
- "days": 2,
+ "read_at": "2026-12-27T20:12:27+00:00",
+ "days": 3,
  "min_age_hours": 0,
  "videos": [
+  {
+   "channel": "awelmarra-eg",
+   "id": "HxwflmkPDdE",
+   "title": "من مياه الأرض: قد إيه ينفع نشربه؟",
+   "published": "2026-12-27T16:00:24Z",
+   "seconds": 354,
+   "views": 0,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/HxwflmkPDdE/maxresdefault.jpg"
+  },
   {
    "channel": "awelmarra-eg",
    "id": "9QlSXpvlnQE",
@@ -15,6 +25,16 @@
   },
   {
    "channel": "ganyahziyada",
+   "id": "fFZs_MCUnUs",
+   "title": "العبوة الكبيرة أوفر؟ الحساب بيقول حاجة تانية",
+   "published": "2026-12-27T18:00:05Z",
+   "seconds": 418,
+   "views": 0,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/fFZs_MCUnUs/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
    "id": "19V_cJZalMU",
    "title": "نفس البراند ونفس السعة: الفرق في إيه؟",
    "published": "2026-12-26T18:00:18Z",
@@ -22,6 +42,16 @@
    "views": 0,
    "type": "long",
    "thumb": "https://i.ytimg.com/vi/19V_cJZalMU/maxresdefault.jpg"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "OdasUTC1sZA",
+   "title": "الدعاء محتاج واسطة؟ الآية بترد",
+   "published": "2026-12-27T20:00:24Z",
+   "seconds": 332,
+   "views": 0,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/OdasUTC1sZA/maxresdefault.jpg"
   },
   {
    "channel": "sakina-egypt",
@@ -45,6 +75,16 @@
   },
   {
    "channel": "ezaytekhtar",
+   "id": "PNptdVBiHvw",
+   "title": "دفاية 2200 واط أرخص من 1600: بتدفع في إيه؟",
+   "published": "2026-12-27T14:00:03Z",
+   "seconds": 389,
+   "views": 1,
+   "type": "long",
+   "thumb": "https://i.ytimg.com/vi/PNptdVBiHvw/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
    "id": "nN07Gf5lPtg",
    "title": "مكواة فيليبس أغلى من تيفال وواطها أقل: بتدفع في إيه؟",
    "published": "2026-12-26T14:00:23Z",
@@ -55,13 +95,23 @@
   },
   {
    "channel": "sakina-egypt",
-   "id": "lIlcgN0HmTI",
-   "title": "العفو الأول ولا المشورة الأول؟",
-   "published": "2026-12-26T20:00:08Z",
-   "seconds": 19,
+   "id": "NuNtmNdtpwM",
+   "title": "الدعاء محتاج واسطة؟",
+   "published": "2026-12-27T20:00:08Z",
+   "seconds": 15,
    "views": 1,
    "type": "short",
-   "thumb": "https://i.ytimg.com/vi/lIlcgN0HmTI/maxresdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/NuNtmNdtpwM/maxresdefault.jpg"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "MR5VGP3zmYc",
+   "title": "الكبيرة أوفر؟ الحساب بيقول لأ",
+   "published": "2026-12-27T18:00:03Z",
+   "seconds": 19,
+   "views": 16,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/MR5VGP3zmYc/maxresdefault.jpg"
   },
   {
    "channel": "ezaytekhtar",
@@ -69,7 +119,7 @@
    "title": "الأغلى واط أقل: الفرق في إيه؟",
    "published": "2026-12-26T14:00:09Z",
    "seconds": 18,
-   "views": 34,
+   "views": 28,
    "type": "short",
    "thumb": "https://i.ytimg.com/vi/NTB5RlXZpBU/maxresdefault.jpg"
   },
@@ -85,23 +135,23 @@
   },
   {
    "channel": "ezaytekhtar",
+   "id": "Fxoq-iCXdaQ",
+   "title": "الأرخص واطه أعلى: بتدفع في إيه؟",
+   "published": "2026-12-27T14:00:24Z",
+   "seconds": 20,
+   "views": 70,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/Fxoq-iCXdaQ/maxresdefault.jpg"
+  },
+  {
+   "channel": "ezaytekhtar",
    "id": "ce2_gt-EH0w",
    "title": "غلاية استانلس ولا غلاية زجاج؟",
    "published": "2026-12-25T14:00:11Z",
    "seconds": 18,
-   "views": 125,
+   "views": 129,
    "type": "short",
    "thumb": "https://i.ytimg.com/vi/ce2_gt-EH0w/maxresdefault.jpg"
-  },
-  {
-   "channel": "awelmarra-eg",
-   "id": "DoNhyC58am0",
-   "title": "إزاي النوبارية بقت زراعة وهي صحرا؟",
-   "published": "2026-12-26T16:00:33Z",
-   "seconds": 19,
-   "views": 146,
-   "type": "short",
-   "thumb": "https://i.ytimg.com/vi/DoNhyC58am0/maxresdefault.jpg"
   },
   {
    "channel": "ganyahziyada",
@@ -109,9 +159,39 @@
    "title": "نفس السعة والفرق؟",
    "published": "2026-12-26T18:00:15Z",
    "seconds": 17,
-   "views": 180,
+   "views": 167,
    "type": "short",
    "thumb": "https://i.ytimg.com/vi/SPywM_jYotQ/maxresdefault.jpg"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "lIlcgN0HmTI",
+   "title": "العفو الأول ولا المشورة الأول؟",
+   "published": "2026-12-26T20:00:08Z",
+   "seconds": 19,
+   "views": 184,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/lIlcgN0HmTI/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "DoNhyC58am0",
+   "title": "إزاي النوبارية بقت زراعة وهي صحرا؟",
+   "published": "2026-12-26T16:00:33Z",
+   "seconds": 19,
+   "views": 186,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/DoNhyC58am0/maxresdefault.jpg"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "EncRmHXRrAM",
+   "title": "من مياه الأرض: قد إيه ينفع نشربه؟",
+   "published": "2026-12-27T16:00:00Z",
+   "seconds": 13,
+   "views": 242,
+   "type": "short",
+   "thumb": "https://i.ytimg.com/vi/EncRmHXRrAM/maxresdefault.jpg"
   },
   {
    "channel": "sakina-egypt",
@@ -119,7 +199,7 @@
    "title": "الذكر الكثير إمتى؟",
    "published": "2026-12-25T20:00:32Z",
    "seconds": 18,
-   "views": 585,
+   "views": 595,
    "type": "short",
    "thumb": "https://i.ytimg.com/vi/d-ISRwSy7Ck/maxresdefault.jpg"
   }

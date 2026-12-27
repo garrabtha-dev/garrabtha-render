@@ -1950,6 +1950,20 @@
    "allowed": "public",
    "run_id": "52074565369",
    "note": "declared by the upload step at public"
+  },
+  "fFZs_MCUnUs": {
+   "episode": "gz-195",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "52092992982",
+   "note": "declared by the upload step at public"
+  },
+  "MR5VGP3zmYc": {
+   "episode": "gz-195",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "52092992982",
+   "note": "declared by the upload step at public"
   }
  }
 }

@@ -1,0 +1,551 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/arion_{shape}.png",
+   "cards/grouhy_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a",
+   "audio/51.m4a",
+   "audio/52.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "الأرخص واطه أعلى",
+    "bullets": [
+     "الفرق في إيه؟"
+    ],
+    "image": null
+   },
+   {
+    "headline": "أريون ماكس برو",
+    "bullets": [
+     "1600 واط",
+     "كوارتز"
+    ],
+    "image": null
+   },
+   {
+    "headline": "قروحي",
+    "bullets": [
+     "2200 واط",
+     "كوارتز"
+    ],
+    "image": null
+   },
+   {
+    "headline": "نفس الكهرباء",
+    "bullets": [
+     "الفرق في القدرة والسعر"
+    ],
+    "image": null
+   },
+   null,
+   null,
+   {
+    "headline": "الأرخص أقوى",
+    "bullets": [
+     "عكس المتوقع"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الواط مش تدفئة",
+    "bullets": [
+     "الكوارتز بيسخن الهوا"
+    ],
+    "image": null
+   },
+   {
+    "headline": "قدرة أعلى",
+    "bullets": [
+     "تسخين أسرع",
+     "كهربا أكتر"
+    ],
+    "image": null
+   },
+   {
+    "headline": "كلام الصفحتين",
+    "bullets": [
+     "موفرة للطاقة",
+     "مستويات تسخين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مساحة الغرفة",
+    "bullets": [
+     "مش مكتوبة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "هتدفي أوضة قد إيه",
+    "bullets": [
+     "مفيش جواب على الصفحة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "تقييم الأريون",
+    "bullets": [
+     "4.5 من 5",
+     "من تقييمين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "تقييم القروحي",
+    "bullets": [
+     "4 من 5",
+     "من 60 تقييم"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مقارنة مش عادلة",
+    "bullets": [
+     "قاعدة تقييم مختلفة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "تقييمين مش حكم",
+    "bullets": [
+     "الأريون مش وحشة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "تجارب الناس",
+    "bullets": [
+     "كتير قصاد قليل"
+    ],
+    "image": null
+   },
+   {
+    "headline": "بائع الأريون",
+    "bullets": [
+     "Abou Seif Group Marketplace"
+    ],
+    "image": null
+   },
+   {
+    "headline": "بائع القروحي",
+    "bullets": [
+     "ElectronicHouse"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الاتنين فوق الحد",
+    "bullets": [
+     "مفيش قلق"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الضمان",
+    "bullets": [
+     "سنة للاتنين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "سطر في المواصفات",
+    "bullets": [
+     "عمر افتراضي سنتين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الضمان مش العمر",
+    "bullets": [
+     "التزام قصاد كلام"
+    ],
+    "image": null
+   },
+   {
+    "headline": "المخزون",
+    "bullets": [
+     "محدود في الاتنين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "قريبين من الخلاص",
+    "bullets": [
+     "القرار بسرعة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "بلد الصنع",
+    "bullets": [
+     "مصر مكتوبة",
+     "والأريون لأ"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الكوارتز",
+    "bullets": [
+     "يسخن بسرعة",
+     "ويريح بسرعة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "دفء مش مستمر",
+    "bullets": [
+     "مش زي الزيت"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مفتاح أمان",
+    "bullets": [
+     "لو اتقلبت"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مش مكتوب",
+    "bullets": [
+     "مش معناه مش موجود"
+    ],
+    "image": null
+   },
+   {
+    "headline": "قاعدة الحلقة",
+    "bullets": [
+     "اللي مش مكتوب مش موجود"
+    ],
+    "image": null
+   },
+   {
+    "headline": "التوصيل",
+    "bullets": [
+     "نفس المستودع تقريبًا"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الشحن على العنوان",
+    "bullets": [
+     "السعر النهائي مش في الكارت"
+    ],
+    "image": null
+   },
+   {
+    "headline": "السؤال الأول",
+    "bullets": [
+     "بتدفع في إيه؟"
+    ],
+    "image": null
+   },
+   {
+    "headline": "اللي بتدفعه أكتر",
+    "bullets": [
+     "ماركة",
+     "ضمان",
+     "بائع أعلى"
+    ],
+    "image": null
+   },
+   {
+    "headline": "اللي بتاخده أقل",
+    "bullets": [
+     "واط أعلى",
+     "تقييمات أكتر"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مش موجود في الاتنين",
+    "bullets": [
+     "مساحة الغرفة",
+     "استهلاك الساعة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "لو الأوضة صغيرة",
+    "bullets": [
+     "واط أعلى يسخن أسرع"
+    ],
+    "image": null
+   },
+   {
+    "headline": "لو بتدور على وكيل",
+    "bullets": [
+     "الأريون"
+    ],
+    "image": null
+   },
+   {
+    "headline": "لو بتقرا التجارب",
+    "bullets": [
+     "القروحي"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مش قادر أحسمه",
+    "bullets": [
+     "الصوت",
+     "الريحة",
+     "حرارة الشمعة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الحاجات دي",
+    "bullets": [
+     "في التقييمات المكتوبة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الخلاصة",
+    "bullets": [
+     "الفرق مش في الواط"
+    ],
+    "image": null
+   },
+   {
+    "headline": "قارن بنفسك",
+    "bullets": [
+     "الصفحتين في الوصف"
+    ],
+    "image": null
+   },
+   {
+    "headline": "القدرة الثابتة",
+    "bullets": [
+     "الحساب بالساعة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الاستخدام الطويل",
+    "bullets": [
+     "الفاتورة بتفرق"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الاستخدام القصير",
+    "bullets": [
+     "السعر بيفرق"
+    ],
+    "image": null
+   },
+   {
+    "headline": "السؤال الصح",
+    "bullets": [
+     "هتستخدمها إزاي"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الشمعات لوحدها",
+    "bullets": [
+     "مفيش كلام"
+    ],
+    "image": null
+   },
+   {
+    "headline": "لو شمعة باظت",
+    "bullets": [
+     "مش واضح"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الاستخدام الطويل",
+    "bullets": [
+     "فرق السعر مش أهم حاجة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "اللي أقدر أقوله",
+    "bullets": [
+     "كوارتز",
+     "ضمان سنة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الباقي",
+    "bullets": [
+     "محتاج تجربة مش صفحة"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "بتدفع في إيه",
+  "spec_label": "",
+  "spec_footnote": "المصدر: صفحة المنتج على جوميا، مقروءة 27 ديسمبر 2026"
+ }
+}

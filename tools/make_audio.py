@@ -116,7 +116,14 @@ def main():
     # local voice: waiting twelve attempts (about seven minutes) per clip on a service
     # that is already refusing is how a thirty-minute stall happened on 2026-12-21.
     forced = os.environ.get("TTS_ENGINE", "").strip().lower()
-    edge_attempts = int(os.environ.get("EDGE_ATTEMPTS", "4"))
+    edge_attempts = int(os.environ.get("EDGE_ATTEMPTS", "3"))
+    # A refusal after a run of requests is the endpoint rate-limiting the runner,
+    # not the text: sk-013 was refused on clip 01, then 05, then 09 across three
+    # runs, one of them with no harakat at all (main, 2026-12-27). Space the calls.
+    edge_gap = float(os.environ.get("EDGE_GAP", "8"))
+    clip_pause = float(os.environ.get("EDGE_CLIP_PAUSE", "0.6"))
+    cooldown = float(os.environ.get("EDGE_COOLDOWN", "90"))
+    allow_piper = os.environ.get("EDGE_ALLOW_PIPER", "").strip().lower() in ("1", "true", "yes")
     todo = keys if not args.only else [k for k in keys if k in set(args.only)]
     if not args.only:
         # Resume, don't restart. A second attempt used to begin again at clip 00 and
@@ -136,9 +143,11 @@ def main():
             r = subprocess.run(cmd, capture_output=True, text=True)
             if r.returncode == 0 and mp3.exists() and mp3.stat().st_size > 0:
                 return True
-            print("  edge retry %d (%s)"
-                  % (attempt + 1, (r.stderr or r.stdout).strip().splitlines()[-1][:90]))
-            time.sleep(min(45, 3 * (2 ** attempt)))
+            print("  edge retry %d/%d in %.0fs (%s)"
+                  % (attempt + 1, edge_attempts, edge_gap,
+                     (r.stderr or r.stdout).strip().splitlines()[-1][:90]))
+            if attempt + 1 < edge_attempts:
+                time.sleep(edge_gap)
         return False
 
     def probe_edge():
@@ -155,8 +164,15 @@ def main():
         engine = "piper"
     elif forced in ("edge-tts", "edge"):
         engine = "edge-tts"
-    else:
+    elif allow_piper:
         engine = "edge-tts" if probe_edge() else "piper"
+    else:
+        # The probe failing means the endpoint is refusing right now. Do not answer
+        # that by changing the channel's voice: fail the run and let the workflow
+        # pause and retry the batch (main, 2026-12-27).
+        if not probe_edge():
+            raise SystemExit("the voice service refused the probe; nothing was written")
+        engine = "edge-tts"
     print("voice: %s for the whole episode (%s)" % (engine, "forced" if forced else "probe"))
 
     def synth(k, engine):
@@ -188,8 +204,28 @@ def main():
         ok, _text = synth(k, engine)
         if ok:
             engine_by_clip[k] = engine
+            if engine == "edge-tts":
+                time.sleep(clip_pause)
             continue
-        if engine == "edge-tts" and not args.only:
+        if engine == "edge-tts":
+            # One clip must not cost the episode its voice. Cool down, try the same
+            # clip again, and if it still refuses, stop with the clips already made
+            # kept: a rerun resumes at this clip instead of starting over, and the
+            # channel keeps one voice (main, 2026-12-27).
+            print("edge-tts refused clip %s after %d tries: cooling down %.0fs"
+                  % (k, edge_attempts, cooldown))
+            time.sleep(cooldown)
+            ok, _text = synth(k, engine)
+            if ok:
+                engine_by_clip[k] = engine
+                continue
+            if not allow_piper:
+                raise SystemExit(
+                    "edge-tts still refused clip %s after %d tries and a %.0fs cooldown; "
+                    "the %d clip(s) already made are kept, rerun to resume here "
+                    "(EDGE_ALLOW_PIPER=1 accepts the local voice instead)"
+                    % (k, edge_attempts, cooldown, len(engine_by_clip)))
+            print("edge-tts refused clip %s: redoing the whole episode on piper" % k)
             # edge-tts died after the probe passed. One voice per episode matters more
             # than the clips already made, so the episode starts again on piper.
             print("edge-tts refused clip %s: redoing the whole episode on piper" % k)

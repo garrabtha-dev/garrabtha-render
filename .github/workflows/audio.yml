@@ -74,6 +74,11 @@ jobs:
             # pause costs wall clock, not money, and the job has an hour.
             ok=0
             for round in 1 2 3; do
+              # Rounds 1 and 2 keep the channel's voice: a refusal is the endpoint
+              # rate-limiting the runner, so pause and resume at the missing clip.
+              # Only the last round accepts the local voice rather than lose the day
+              # (main, 2026-12-27: a mixed voice on one channel is worse than a delay).
+              if [ "$round" = "3" ]; then export EDGE_ALLOW_PIPER=1; fi
               if python3 tools/make_audio.py --episode "$ep"; then ok=1; break; fi
               echo "::warning::$ep audio round $round failed, pausing ten minutes before trying again"
               [ "$round" = "3" ] && break

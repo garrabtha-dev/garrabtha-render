@@ -1,0 +1,27 @@
+{
+ "big_price": {
+  "url": "https://www.jumia.com.eg/ar/persil-automatic-deep-clean-plus-liquid-laundry-detergent-3.9l-44735614.html",
+  "read_at": "2026-12-27T10:40:00+02:00",
+  "quote": "EGP 393.00 / EGP 448.00 / Few units left / 4.7 out of 5 / 20 تقييمات موثقة / 3.9 لتر"
+ },
+ "small_price": {
+  "url": "https://www.jumia.com.eg/ar/persil-automatic-deep-clean-plus-liquid-laundry-detergent-3.l-44735613.html",
+  "read_at": "2026-12-27T10:40:00+02:00",
+  "quote": "EGP 273.00 / EGP 328.00 / Few units left / 4.9 out of 5 / 7 تقييمات موثقة / 3 لتر"
+ },
+ "per_liter_big": {
+  "url": "https://www.jumia.com.eg/ar/persil-automatic-deep-clean-plus-liquid-laundry-detergent-3.9l-44735614.html",
+  "read_at": "2026-12-27T10:40:00+02:00",
+  "quote": "393.00 جنيه على 3.9 لتر — الحساب: 393 ÷ 3.9 = 100.8 جنيه للتر"
+ },
+ "per_liter_small": {
+  "url": "https://www.jumia.com.eg/ar/persil-automatic-deep-clean-plus-liquid-laundry-detergent-3.l-44735613.html",
+  "read_at": "2026-12-27T10:40:00+02:00",
+  "quote": "273.00 جنيه على 3 لتر — الحساب: 273 ÷ 3 = 91.0 جنيه للتر"
+ },
+ "per_liter_gap": {
+  "url": "https://www.jumia.com.eg/ar/persil-automatic-deep-clean-plus-liquid-laundry-detergent-3.9l-44735614.html",
+  "read_at": "2026-12-27T10:40:00+02:00",
+  "quote": "الفرق بين 100.8 و91.0 = 9.8 جنيه في اللتر، محسوب من سعري الصفحتين"
+ }
+}

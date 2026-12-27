@@ -37,7 +37,7 @@
    "audio_run": "52171786453",
    "voice": "piper, all 43 clips, recorded in audio/voice.json (edge refused clips 01, 05, 09, 11, 14 across six runs)",
    "short_seconds": 13.76,
-   "morning": "محاولة edge واحدة الصبح (التشكيل بيتشال قبل TTS من 253522f)؛ لو رفض، الرندر بـPiper على رن 52169867796 من غير تأخير."
+   "morning": "مفيش محاولة edge — الصوت اتقفل. الرندر بـaudio_run=52171786453 (Piper، 43 مقطع) وpublish_at=2026-12-28T20:00:00Z."
   }
  },
  "carry_over": [
@@ -46,10 +46,17 @@
   "ez-019 محتاج نص 600 كلمة+ وسطور كروت جديدة"
  ],
  "voice_policy": {
-  "from": "main, 2026-12-27 22:51",
-  "instruction": "جرّب edge-tts مرة واحدة الصبح لـsk-013. لو فشل، انشر بـPiper ومتأخرش الحلقة. وبلّغ أنهي صوت نزلت بيه.",
-  "why": "الصوت لازم يبقى ثابت على القناة؛ التبديل اليومي بيضعف القناة. لو Piper بقى هو الثابت، يتحوّل الافتراضي لكل سكينة.",
-  "evidence": "sk-011 وsk-012 الاتنين narration.json بتاعهم edge-tts / ar-EG-ShakirNeural، فالصوت المستقر لسكينة هو edge، وPiper استثناء.",
-  "open_decision": "لو edge فشل بكرة كمان، القرار لمروان: يثبّت Piper لسكينة كلها ولا يفضل يحاول edge."
+  "from": "main, 2026-12-27 23:48",
+  "rule": "صوت واحد مثبّت لكل قناة في channels/<id>.json؛ البناء ما بيحاولش يبدّل كل يوم.",
+  "sakina": "piper مثبّت من 27 ديسمبر — sk-013 يترندر على رن 52171786453 من غير أي محاولة edge.",
+  "others": "ez وaw وgz على edge؛ اللي فيهم edge يرفضه 3 أيام ورا بعض يتحوّل piper نهائي.",
+  "timing": "البناء الصبح بيبدأ أبدر بـ30 دقيقة، وكل حلقة تبدأ قبل سلوتها بـ90 دقيقة على الأقل.",
+  "doc": "docs/voice-per-channel-2026-12-27.md"
+ },
+ "build_windows_cairo": {
+  "ezaytekhtar": "12:30-14:30",
+  "awelmarra-eg": "14:30-16:30",
+  "ganyahziyada": "16:30-18:30",
+  "sakina-egypt": "18:30-20:30"
  }
 }

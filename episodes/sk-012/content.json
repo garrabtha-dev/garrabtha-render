@@ -1,0 +1,410 @@
+{
+ "template": "card_hold",
+ "channel": "sakina-egypt",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png",
+   "cards/06_{shape}.png",
+   "cards/07_{shape}.png",
+   "cards/08_{shape}.png",
+   "cards/09_{shape}.png",
+   "cards/10_{shape}.png",
+   "cards/11_{shape}.png",
+   "cards/12_{shape}.png",
+   "cards/13_{shape}.png",
+   "cards/14_{shape}.png",
+   "cards/15_{shape}.png",
+   "cards/16_{shape}.png",
+   "cards/17_{shape}.png",
+   "cards/18_{shape}.png",
+   "cards/19_{shape}.png",
+   "cards/20_{shape}.png",
+   "cards/21_{shape}.png",
+   "cards/22_{shape}.png",
+   "cards/23_{shape}.png",
+   "cards/24_{shape}.png",
+   "cards/25_{shape}.png",
+   "cards/26_{shape}.png",
+   "cards/27_{shape}.png",
+   "cards/28_{shape}.png",
+   "cards/29_{shape}.png",
+   "cards/30_{shape}.png",
+   "cards/31_{shape}.png",
+   "cards/32_{shape}.png",
+   "cards/33_{shape}.png",
+   "cards/34_{shape}.png",
+   "cards/35_{shape}.png",
+   "cards/36_{shape}.png",
+   "cards/37_{shape}.png",
+   "cards/38_{shape}.png",
+   "cards/39_{shape}.png",
+   "cards/40_{shape}.png",
+   "cards/41_{shape}.png",
+   "cards/42_{shape}.png",
+   "cards/43_{shape}.png",
+   "cards/44_{shape}.png",
+   "cards/45_{shape}.png",
+   "cards/46_{shape}.png",
+   "cards/47_{shape}.png",
+   "cards/48_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "الدعاء محتاج واسطة؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الآية",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الآية في سورة البقرة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والسؤال اللي نزلت بسببه مسجل في التفسير: أعرابي",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "النبي ﷺ سكت",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ودي إجابة عن سؤال المكان: مش محتاج تسافر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الآية بتبدأ بـ«عِبَادِى»",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وبعدها «فَإِنِّى قَرِيبٌ» على طول",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وبعدها «أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ»: الشرط",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ابن كثير قال في معنى الآية: إنه تعالى",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وقال كمان إن في الآية ترغيب في الدعاء",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والآية مكملة: «فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى»",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "هو بيجيب، وإحنا بنستجيب، والآية ربطت الاتنين",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وبتقفل بـ«لَعَلَّهُمْ يَرْشُدُونَ»",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ودي نقطة مهمة: الآية مش بتوعد بشكل معين",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "اللي وعدت بيه إنه يسمع ويجيب",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والفرق بين الاتنين كبير: إن الطلب يتحقق زي",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والآية نفسها بتحط الاتجاه التاني: «وَلْيُؤْمِنُوا۟ بِى»",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وابن كثير لاحظ مكان الآية في السورة: جات",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وبيقول إن ده إرشاد للاجتهاد في الدعاء",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "يعني المكان نفسه في السورة مش اعتباطي",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو رجعنا للسؤال الأول: مفيش واسطة في النص",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "اللي في النص: إنك تدعي",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والدعاء في الآية مفتوح",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ودي حاجة بتريح ناس كتير: مش محتاج تحفظ",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "بس الآية كمان مش بتقول إن كل دعاء",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "اللي قالته: إنه قريب",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "واللي سكتت عنه: إمتى",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والسكوت عن حاجة في النص مش معناه إنها",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفي نفس صفحة التفسير آثار كتير عن النهي",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والاستعجال ده مش من الآية",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والآية بتحط الطمأنينة في مكان تاني: إنك بتدعي",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ودي حاجة بتغير شكل الدعاء نفسه: مش طلب",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وعشان كده الآية استخدمت «فَنُنَاجِيه» في السؤال",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والفرق بين المناجاة والنداء إن الأول سر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والآية ردت على الاتنين: قريب",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفي وسط الكلام عن الصيام",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "يعني الدعاء مش مربوط بشهر ولا بليلة معينة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وده اللي يخلي الآية مناسبة للذكر اليومي",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "واللي بيفضل: إنك تدعي وإنت مطمن",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والآية خلت اليقين ده جزء من الإيمان: «وَلْيُؤْمِنُوا۟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والرشد في آخر الآية هو اللي بيخلي الدعاء",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو الدعاء طريق",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والآية بتسيب الباب مفتوح: قريب",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "واللي عليك: تدعي",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "واللي عليه: يسمع",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والسؤال «الدعاء محتاج واسطة؟» جوابه في الآية: لأ.",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والآية مش بس قالت لأ",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وخلاص، ده اللي في الآية، والباقي تفسير",
+    "bullets": [],
+    "image": null
+   }
+  ],
+  "badge": "البقرة 186",
+  "spec_label": "تدبر - مش فتوى",
+  "spec_footnote": ""
+ }
+}

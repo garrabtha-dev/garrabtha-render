@@ -183,6 +183,18 @@ def main():
             audit = {}
         if audit:
             print("\nكومنت الأفلييت (فحص %s):" % (audit.get(next(iter(audit)), {}).get("read_at", "?")[:16]))
+            # One line, until 2026-12-28, saying what the 403s really were: the
+            # comment tool posted with ezaytekhtar's token on every channel, so the
+            # other three refused it. Fixed 2026-12-27 (commit 2ee1709); the first
+            # sakina comment went up and was read back from the API (main, 22:08).
+            note_path = ROOT / "state" / "comment_fix_note.json"
+            if note_path.exists():
+                try:
+                    note = json.loads(note_path.read_text(encoding="utf-8"))
+                except Exception:
+                    note = {}
+                if note and dt.date.today().isoformat() <= str(note.get("show_until", "")):
+                    print("   " + str(note.get("line", "")).strip())
             for ch, a in audit.items():
                 miss = a.get("missing") or []
                 unread = a.get("unreadable") or []

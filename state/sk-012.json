@@ -1,18 +1,9 @@
 {
- "episode": "sk-012",
- "read_back": {
-  "videos": [
-   "OdasUTC1sZA",
-   "NuNtmNdtpwM"
-  ],
-  "shapes": {
-   "OdasUTC1sZA": "16x9",
-   "NuNtmNdtpwM": "short"
+  "episode": "sk-012",
+  "slot": "2026-12-27T20:00:00Z",
+  "ids": {
+    "16x9": "OdasUTC1sZA",
+    "short": "NuNtmNdtpwM"
   },
-  "run_id": "52074565369",
-  "privacy": "private",
-  "uploaded_at": "2026-12-27T07:30:14Z",
-  "voice_engine": "edge-tts",
-  "piper_clips": 0
- }
+  "published_at": null
 }

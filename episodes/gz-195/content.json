@@ -1,0 +1,418 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/big_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/small_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "العبوة الكبيرة أوفر؟",
+    "bullets": [
+     "مش دايمًا"
+    ],
+    "image": null
+   },
+   {
+    "headline": "عبوتين برسيل",
+    "bullets": [
+     "3.9 لتر",
+     "3 لتر"
+    ],
+    "image": null
+   },
+   null,
+   {
+    "headline": "سعر اللتر",
+    "bullets": [
+     "100.8 جنيه",
+     "91 جنيه"
+    ],
+    "image": null
+   },
+   {
+    "headline": "يعني الصغيرة أرخص للتر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الفرق 9.8 جنيه للتر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "طيب إزاي ده يحصل؟ العبوة الكبيرة مش سعرها",
+    "bullets": [],
+    "image": null
+   },
+   null,
+   {
+    "headline": "الخصم على الصغيرة نسبة أكبر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "تقييم الكبيرة",
+    "bullets": [
+     "4.7 من 5",
+     "من 20 تقييم"
+    ],
+    "image": null
+   },
+   {
+    "headline": "تقييم الصغيرة",
+    "bullets": [
+     "4.9 من 5",
+     "من 7 تقييم"
+    ],
+    "image": null
+   },
+   {
+    "headline": "نفس البائع",
+    "bullets": [
+     "الاتنين من نفس المتجر"
+    ],
+    "image": null
+   },
+   {
+    "headline": "والمخزون محدود في الاتنين",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيه فرق تاني مش في السعر: عدد الغسلات",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الغسلة بتاخد جرعة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وصفحة المنتج مش كاتبة عدد الغسلات",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وده حد الحلقة: مقارنة سعر الوحدة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو عايز تكلفة الغسلة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيه حاجة كمان: الشحن. الاتنين تحت حد الشحن",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "يعني لو هتجيب عبوة واحدة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وعشان كده الحساب الصح مش سعر العلبة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيه سؤال تالت: العبوة الكبيرة بتخلص أبطأ",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو بتغسل قليل",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الخلاصة: الصغيرة أرخص للتر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والاختيار بيعتمد على حاجتك: سعر اللتر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وأنا مش بقول اشتري الصغيرة: بقول الحساب على",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيه حاجة بتتكرر في السوق: العرض بيتحط على",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والكبيرة بتتباع على أساس إنها أوفر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والحساب مش محتاج آلة: السعر على الحجم",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وعشان كده أنا بحسبها في الحلقة قدامك",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والفرق الصغير في سعر اللتر بيكبر مع الاستخدام:",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو بتشتري نفس المنتج كل شهر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وده اللي بيخلي سعر الوحدة أهم من سعر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والعكس صحيح في حاجات تانية: في منتجات العبوة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "يعني القاعدة مش ثابتة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والمنتج نفسه واحد: نفس الماركة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "فالفرق مش في الجودة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو الكبيرة كانت أرخص للتر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيه حاجة على الصفحتين: الاتنين مكتوب عليهم نفس",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ومفيش فرق في التركيز مكتوب",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو فيه فرق في التركيز",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وده مش مكتوب",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "واللي أقدر أقوله بثقة: السعر للتر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والباقي، زي تكلفة الغسلة، محتاج معلومة مش موجودة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والخلاصة اللي تستاهل تفتكرها: العبوة الأكبر مش أوفر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "لو عايز توفر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو مش عايز تحسب",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والقرار في الآخر ليك",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو عايز تشوف الحساب بنفسك",
+    "bullets": [],
+    "image": null
+   }
+  ],
+  "badge": "جنيه زيادة",
+  "spec_label": "",
+  "spec_footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير"
+ }
+}

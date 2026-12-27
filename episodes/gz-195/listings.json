@@ -1,0 +1,60 @@
+{
+ "read_at": "2026-12-27T10:40:00+02:00",
+ "footer": "الأسعار يوم 27 ديسمبر 2026 الساعة 10:40 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/big.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "big",
+  "07": "small"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مش متاح للقراءة، فمفيش أي ادعاء عن عرض أمازون للمنتج."
+ },
+ "cards": [
+  {
+   "id": "big",
+   "img": "img/big.jpg",
+   "store": "Jumia",
+   "price": 393,
+   "was": 448,
+   "host": "jumia.com.eg",
+   "brand": "Persil",
+   "name": "Persil سائل أوتوماتيك 3.9 لتر",
+   "size": "3.9",
+   "unit": "لتر",
+   "stock": "Few units left",
+   "seller_rating": 100,
+   "ratings_count": 20,
+   "rating": 4.7,
+   "rating_out_of": 5,
+   "url": "https://www.jumia.com.eg/ar/persil-automatic-deep-clean-plus-liquid-laundry-detergent-3.9l-44735614.html",
+   "note": "قراءة 27 ديسمبر 2026 10:40 القاهرة: EGP 393.00 وكان EGP 448.00، مكتوب Few units left، 4.7 من 5 من 20 تقييم موثق، تقييم البائع 100%، 3.9 لتر."
+  },
+  {
+   "id": "small",
+   "img": "img/small.jpg",
+   "store": "Jumia",
+   "price": 273,
+   "was": 328,
+   "host": "jumia.com.eg",
+   "brand": "Persil",
+   "name": "Persil سائل أوتوماتيك 3 لتر",
+   "size": "3",
+   "unit": "لتر",
+   "stock": "Few units left",
+   "seller_rating": 100,
+   "ratings_count": 7,
+   "rating": 4.9,
+   "rating_out_of": 5,
+   "url": "https://www.jumia.com.eg/ar/persil-automatic-deep-clean-plus-liquid-laundry-detergent-3.l-44735613.html",
+   "note": "قراءة 27 ديسمبر 2026 10:40 القاهرة: EGP 273.00 وكان EGP 328.00، مكتوب Few units left، 4.9 من 5 من 7 تقييم موثق، تقييم البائع 100%، 3 لتر."
+  }
+ ]
+}

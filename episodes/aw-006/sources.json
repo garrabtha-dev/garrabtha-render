@@ -1,29 +1,8 @@
 {
- "_note": "Every number on a card or in a line has to trace to one of these quotes. Read 2026-12-27 03:05 Cairo with web_fetch (research only; no prices in this episode, so no browser read is needed).",
- "fresh_percent": {
-  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
-  "read_at": "2026-12-27",
-  "quote": "only 2.5% of Earth's water is freshwater - the amount needed for life to survive"
- },
  "saline_percent": {
   "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
   "read_at": "2026-12-27",
   "quote": "of the world's total water supply of about 332.5 million cubic miles of water, over 96 percent is saline"
- },
- "ice_percent_of_fresh": {
-  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
-  "read_at": "2026-12-27",
-  "quote": "of the total freshwater, over 68 percent is locked up in ice and glaciers"
- },
- "ground_percent_of_fresh": {
-  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
-  "read_at": "2026-12-27",
-  "quote": "Another 30 percent of freshwater is in the ground"
- },
- "surface_percent_of_fresh": {
-  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
-  "read_at": "2026-12-27",
-  "quote": "Only a little more than 1.2% of all freshwater is surface water, which serves most of life's needs"
  },
  "rivers_lakes_share_of_total": {
   "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
@@ -49,5 +28,25 @@
   "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
   "read_at": "2026-12-27",
   "quote": "another 20.9% is found in lakes. Rivers make up 0.49% of surface freshwater"
+ },
+ "fresh_pct": {
+  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
+  "read_at": "2026-12-27",
+  "quote": "only 2.5% of Earth's water is freshwater - the amount needed for life to survive"
+ },
+ "ice_pct_of_fresh": {
+  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
+  "read_at": "2026-12-27",
+  "quote": "of the total freshwater, over 68 percent is locked up in ice and glaciers"
+ },
+ "ground_pct_of_fresh": {
+  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
+  "read_at": "2026-12-27",
+  "quote": "Another 30 percent of freshwater is in the ground"
+ },
+ "surface_pct_of_fresh": {
+  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
+  "read_at": "2026-12-27",
+  "quote": "Only a little more than 1.2% of all freshwater is surface water, which serves most of life's needs"
  }
 }

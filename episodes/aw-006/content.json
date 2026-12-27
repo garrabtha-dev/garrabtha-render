@@ -1,0 +1,404 @@
+{
+ "template": "card_hold",
+ "channel": "awelmarra-eg",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png",
+   "cards/06_{shape}.png",
+   "cards/07_{shape}.png",
+   "cards/08_{shape}.png",
+   "cards/09_{shape}.png",
+   "cards/10_{shape}.png",
+   "cards/11_{shape}.png",
+   "cards/12_{shape}.png",
+   "cards/13_{shape}.png",
+   "cards/14_{shape}.png",
+   "cards/15_{shape}.png",
+   "cards/16_{shape}.png",
+   "cards/17_{shape}.png",
+   "cards/18_{shape}.png",
+   "cards/19_{shape}.png",
+   "cards/20_{shape}.png",
+   "cards/21_{shape}.png",
+   "cards/22_{shape}.png",
+   "cards/23_{shape}.png",
+   "cards/24_{shape}.png",
+   "cards/25_{shape}.png",
+   "cards/26_{shape}.png",
+   "cards/27_{shape}.png",
+   "cards/28_{shape}.png",
+   "cards/29_{shape}.png",
+   "cards/30_{shape}.png",
+   "cards/31_{shape}.png",
+   "cards/32_{shape}.png",
+   "cards/33_{shape}.png",
+   "cards/34_{shape}.png",
+   "cards/35_{shape}.png",
+   "cards/36_{shape}.png",
+   "cards/37_{shape}.png",
+   "cards/38_{shape}.png",
+   "cards/39_{shape}.png",
+   "cards/40_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "من مياه الأرض، قد إيه ينفع نشربه؟",
+    "bullets": [],
+    "one_question": true
+   },
+   {
+    "headline": "أغلب السطح مياه",
+    "bullets": [
+     "والمحيطات شايلة النصيب الأكبر"
+    ]
+   },
+   {
+    "headline": "الملح أول عقبة",
+    "bullets": [
+     "مش الكمية"
+    ]
+   },
+   {
+    "headline": "السؤال الحقيقي",
+    "bullets": [
+     "كام عذب",
+     "وكام منه نوصلها"
+    ]
+   },
+   {
+    "headline": "العذب نسبة صغيرة",
+    "bullets": [
+     "من كل المياه",
+     "والباقي مالح"
+    ]
+   },
+   {
+    "headline": "أغلب العذب متجمد",
+    "bullets": [
+     "في الجليد",
+     "ومش متاح"
+    ]
+   },
+   {
+    "headline": "الجليد بعيد",
+    "bullets": [
+     "القطبين",
+     "وقمم الجبال"
+    ]
+   },
+   {
+    "headline": "وفي باطن الأرض",
+    "bullets": [
+     "المياه الجوفية",
+     "قطعة كبيرة من العذب"
+    ]
+   },
+   {
+    "headline": "الجوفية محتاجة حفر",
+    "bullets": [
+     "طلمبات",
+     "وبتتحرك ببطء"
+    ]
+   },
+   {
+    "headline": "اللي على السطح",
+    "bullets": [
+     "الأنهار والبحيرات",
+     "نسبة صغيرة من العذب"
+    ]
+   },
+   {
+    "headline": "نصيب صغير جدًا",
+    "bullets": [
+     "من إجمالي المياه"
+    ]
+   },
+   {
+    "headline": "ومنه بنشرب",
+    "bullets": [
+     "ونسقي الزرع"
+    ]
+   },
+   {
+    "headline": "البحيرات أكبر من الأنهار",
+    "bullets": [
+     "لكن الأنهار بتتجدد أسرع"
+    ]
+   },
+   {
+    "headline": "النهر مش مخزون",
+    "bullets": [
+     "مصدر بيتعبى كل سنة"
+    ]
+   },
+   {
+    "headline": "مصر والنيل",
+    "bullets": [
+     "نهر واحد",
+     "بيمد البلد بأغلب مياهها"
+    ]
+   },
+   {
+    "headline": "الحصة محسوبة",
+    "bullets": [
+     "باتفاقيات قديمة",
+     "بالسنة مش باليوم"
+    ]
+   },
+   {
+    "headline": "الزراعة أكبر مستهلك",
+    "bullets": [
+     "الجزء الأكبر من المياه"
+    ]
+   },
+   {
+    "headline": "النقص بيتحس في الطبق",
+    "bullets": [
+     "قبل الحنفية"
+    ]
+   },
+   {
+    "headline": "تحلية البحر",
+    "bullets": [
+     "الملح بيتشال",
+     "بمحطات كبيرة"
+    ]
+   },
+   {
+    "headline": "التحلية ليها تكلفة",
+    "bullets": [
+     "طاقة",
+     "والملح بيرجع البحر"
+    ]
+   },
+   {
+    "headline": "التحلية في الخليج أساسية",
+    "bullets": [
+     "وفي مصر محدودة"
+    ]
+   },
+   {
+    "headline": "إعادة الاستخدام",
+    "bullets": [
+     "بعد المعالجة",
+     "للزراعة أكتر من الشرب"
+    ]
+   },
+   {
+    "headline": "مياه الأمطار",
+    "bullets": [
+     "من السطوح",
+     "مصدر صغير"
+    ]
+   },
+   {
+    "headline": "الندى والشبورة",
+    "bullets": [
+     "هامشية",
+     "مش بتموّل مدينة"
+    ]
+   },
+   {
+    "headline": "مخزون الصحرا الغربية",
+    "bullets": [
+     "قديم",
+     "وبيتسحب أسرع من تجدده"
+    ]
+   },
+   {
+    "headline": "الحساب على الأجيال",
+    "bullets": [
+     "اللي بيتاخد مش بيرجع بكرة"
+    ]
+   },
+   {
+    "headline": "المشكلة في الملح والتوزيع",
+    "bullets": [
+     "مش في الكمية"
+    ]
+   },
+   {
+    "headline": "المياه موجودة",
+    "bullets": [
+     "بس مالح أو متجمد أو مدفون"
+    ]
+   },
+   {
+    "headline": "أزمة مياه معناها إيه",
+    "bullets": [
+     "أزمة في النسبة اللي نوصلها"
+    ]
+   },
+   {
+    "headline": "الخريطة بتوضح الفرق",
+    "bullets": [
+     "بلاد فيها أنهار",
+     "وبلاد فيها ثروات ومفيش مياه"
+    ]
+   },
+   {
+    "headline": "المياه الافتراضية",
+    "bullets": [
+     "المحاصيل بتستورد مياهها"
+    ]
+   },
+   {
+    "headline": "كوب الشاي",
+    "bullets": [
+     "فيه مياه من مكان تاني"
+    ]
+   },
+   {
+    "headline": "مصدر الأرقام",
+    "bullets": [
+     "مسح جيولوجي حكومي",
+     "مش تقديرات صحافة"
+    ]
+   },
+   {
+    "headline": "عذب مش معناها صالح",
+    "bullets": [
+     "ممكن يكون ملوث"
+    ]
+   },
+   {
+    "headline": "الصالح أقل من العذب",
+    "bullets": [
+     "والفرق معالجة"
+    ]
+   },
+   {
+    "headline": "المعالجة محتاجة محطات",
+    "bullets": [
+     "كهربا وصيانة وفنيين"
+    ]
+   },
+   {
+    "headline": "القرى البعيدة",
+    "bullets": [
+     "مسافة وطلمبة وموتور"
+    ]
+   },
+   {
+    "headline": "الخلاصة",
+    "bullets": [
+     "بنعتمد على النسبة الصغيرة",
+     "مش البحار ولا الجليد"
+    ]
+   },
+   {
+    "headline": "رحلة المياه",
+    "bullets": [
+     "من المصدر للكوب"
+    ]
+   },
+   {
+    "headline": "السؤال اللي يستاهل",
+    "bullets": [
+     "بنستخدم النسبة دي إزاي"
+    ]
+   },
+   {
+    "headline": "الرقم في الكارت",
+    "bullets": [
+     "أول خطوة"
+    ]
+   }
+  ],
+  "badge": "أول مرة أعرف",
+  "spec_label": "",
+  "spec_footnote": "المصدر: هيئة المسح الجيولوجي الأمريكية، USGS"
+ }
+}

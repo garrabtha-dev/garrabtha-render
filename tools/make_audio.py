@@ -35,6 +35,28 @@ from expand_lines import expand, load  # noqa: E402
 DEFAULT = {"engine": "edge-tts", "voice": "ar-EG-ShakirNeural", "rate": "+0%"}
 
 
+# The marks that are for the reader, not for the engine. edge-tts closed the
+# connection on the fully vocalised Uthmani verse in sk-013 twice, on two
+# different clips, so the diacritics come off the text handed to TTS and stay
+# everywhere a person reads it - the card, the description, religious.json
+# (main, 2026-12-27: "أي نص فيه تشكيل بيتشال قبل TTS بس").
+_TASHKEEL = (
+    (0x0610, 0x061A), (0x064B, 0x065F), (0x0670, 0x0670),
+    (0x06D6, 0x06ED), (0x08D3, 0x08E1), (0x0640, 0x0640),
+)
+
+
+def bare(text):
+    """The same words with the harakat taken off, for the voice only."""
+    out = []
+    for ch in str(text):
+        o = ord(ch)
+        if any(lo <= o <= hi for lo, hi in _TASHKEEL):
+            continue
+        out.append(ch)
+    return "".join(out)
+
+
 PIPER_MODEL = os.environ.get("PIPER_MODEL") or str(
     Path.home() / ".cache" / "piper" / "ar_JO-kareem-medium.onnx")
 
@@ -140,14 +162,15 @@ def main():
     def synth(k, engine):
         """Returns (ok, text). Writes audio/<k>.m4a."""
         text = expand(lines[k], narration, listings)
+        spoken = bare(text)
         with tempfile.TemporaryDirectory() as td:
             mp3 = Path(td) / "clip.mp3"
             rate = (narration.get("tts_rate_by_clip") or {}).get(k) or tts["rate"]
             if engine == "piper":
-                ok, why = piper_say(text, mp3, rate)
+                ok, why = piper_say(spoken, mp3, rate)
                 if not ok:
                     raise SystemExit("piper failed on clip %s: %s" % (k, why))
-            elif not edge_clip(text, rate, mp3):
+            elif not edge_clip(spoken, rate, mp3):
                 return False, text
             m4a = outdir / ("%s.m4a" % k)
             r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(mp3),

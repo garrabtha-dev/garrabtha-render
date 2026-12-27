@@ -8,13 +8,42 @@ Usage: python3 tools/yt_comment.py --video VIDEO_ID --text "..." [--dry-run]
 import argparse
 import json
 import os
+import pathlib
 import sys
 import urllib.error
 import urllib.parse
 import urllib.request
 
+ROOT = pathlib.Path(__file__).resolve().parents[1]
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 API = "https://www.googleapis.com/youtube/v3/commentThreads?part=snippet"
+
+
+def channel_of(slug):
+    """The channel an episode belongs to, so the comment is posted with that
+    channel's own grant. Without this every comment went out on the first
+    channel's token, which is why the other three answered 403 (main,
+    2026-12-27: one probe on sakina before deciding whether comments come back)."""
+    for name in ("content.json", "episode.json"):
+        p = ROOT / "episodes" / slug / name
+        if p.exists():
+            ch = json.loads(p.read_text(encoding="utf-8")).get("channel") or ""
+            if ch:
+                return ch
+    return "ezaytekhtar"
+
+
+def use_channel_secrets(channel):
+    path = ROOT / "channels" / ("%s.json" % channel)
+    prefix = "YT_"
+    if path.exists():
+        prefix = json.loads(path.read_text(encoding="utf-8")).get("upload", {}).get(
+            "secret_prefix", "YT_")
+    for k in ("CLIENT_ID", "CLIENT_SECRET", "REFRESH_TOKEN"):
+        v = os.environ.get(prefix + k, "").strip()
+        if v:
+            os.environ["YT_" + k] = v
+    return prefix
 
 
 def die(msg):
@@ -45,8 +74,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--video", required=True)
     ap.add_argument("--text", required=True)
+    ap.add_argument("--episode", default="", help="the episode, so the right channel's grant posts it")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
+    if args.episode:
+        print("channel: %s (secrets prefix %s)" % (
+            channel_of(args.episode), use_channel_secrets(channel_of(args.episode))))
 
     body = {"snippet": {"videoId": args.video,
                         "topLevelComment": {"snippet": {"textOriginal": args.text}}}}

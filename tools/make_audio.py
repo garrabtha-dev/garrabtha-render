@@ -98,10 +98,18 @@ def main():
     tts = {**DEFAULT, **(narration.get("tts") or {})}
     if tts["engine"] != "edge-tts":
         raise SystemExit("unknown tts engine %r" % tts["engine"])
-    if not shutil.which("edge-tts"):
-        raise SystemExit("edge-tts is not installed: python3 -m pip install edge-tts")
 
     content = json.loads((pkg / "content.json").read_text(encoding="utf-8"))
+    # The channel's voice is a property of the channel, not of the day. A channel
+    # whose endpoint keeps refusing is pinned to one engine in channels/<id>.json so
+    # the listener never hears two voices on the same channel (main, 2026-12-27).
+    channel = content.get("channel") or ""
+    ch_voice = {}
+    ch_file = ROOT / "channels" / ("%s.json" % channel) if channel else None
+    if ch_file is not None and ch_file.exists():
+        ch_voice = ((json.loads(ch_file.read_text(encoding="utf-8")).get("upload") or {})
+                    .get("voice") or {})
+    locked = (ch_voice.get("engine") or "").strip().lower()
     keys = clip_keys(content)
     lines = narration["lines"]
     missing = [k for k in keys if k not in lines]
@@ -164,6 +172,10 @@ def main():
         engine = "piper"
     elif forced in ("edge-tts", "edge"):
         engine = "edge-tts"
+    elif locked == "piper":
+        engine = "piper"
+        print("pinned: piper for %s, channels/%s.json (%s)"
+              % (channel, channel, ch_voice.get("reason") or "no reason recorded"))
     elif allow_piper:
         engine = "edge-tts" if probe_edge() else "piper"
     else:
@@ -173,7 +185,10 @@ def main():
         if not probe_edge():
             raise SystemExit("the voice service refused the probe; nothing was written")
         engine = "edge-tts"
-    print("voice: %s for the whole episode (%s)" % (engine, "forced" if forced else "probe"))
+    print("voice: %s for the whole episode (%s)"
+          % (engine, "forced" if forced else ("pinned" if locked == engine else "probe")))
+    if engine == "edge-tts" and not shutil.which("edge-tts"):
+        raise SystemExit("edge-tts is not installed: python3 -m pip install edge-tts")
 
     def synth(k, engine):
         """Returns (ok, text). Writes audio/<k>.m4a."""

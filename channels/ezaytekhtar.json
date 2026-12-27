@@ -26,6 +26,11 @@
       6,
       7
     ],
-    "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00)."
+    "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00).",
+    "voice": {
+      "engine": "edge-tts",
+      "since": "2026-12-27",
+      "policy": "edge while it works; a channel that edge refuses three days in a row moves to piper for good."
+    }
   }
 }

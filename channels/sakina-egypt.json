@@ -24,6 +24,11 @@
       7
     ],
     "publish_slot_utc": "20:00",
-    "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00)."
+    "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00).",
+    "voice": {
+      "engine": "piper",
+      "locked_at": "2026-12-27",
+      "reason": "edge-tts refused five different clips across six runs on 27 Dec while the channel was still on edge; main locked the channel to one voice (2026-12-27 23:48)."
+    }
   }
 }

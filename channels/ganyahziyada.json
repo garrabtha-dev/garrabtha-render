@@ -26,7 +26,12 @@
       6,
       7
     ],
-    "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00)."
+    "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00).",
+    "voice": {
+      "engine": "edge-tts",
+      "since": "2026-12-27",
+      "policy": "edge while it works; gz-195 fell back to piper on 27 Dec, that is one day, not three."
+    }
   },
   "_note": "Second real channel (created 2026-12-06): saving money on home and everyday products, direct short sentences. Its own look and its own grant (GZ_ prefix); it shares the render and publish code with ezaytekhtar."
 }

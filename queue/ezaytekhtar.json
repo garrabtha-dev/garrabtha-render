@@ -118,7 +118,8 @@
    },
    "check_urls": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html|https://btech.com/en/p/black-decker-digital-air-fryer-8l-1700w-black-saf80w-b5",
    "note": "rejected: rewrite must meet the dissenting condition exactly, then re-vote.",
-   "voted_at": "2026-12-07T23:05:00Z"
+   "voted_at": "2026-12-07T23:05:00Z",
+   "gate_note": "2026-12-27: رفّ 8 لتر على جوميا كله تقريبًا بدون تقييمات (Mienta وTornado وBlack&Becker وSokany وKieslect وRAF وWinning Star وJAMAKY كلهم «لا يتوفر تقييم»، وSano Home 5 تقييمات وSinbo واحد وبراندات مش معروفة). بوابة الـlisting بترفضهم، فالموضوع مؤجل لحد ما يظهر موديل 8 لتر عليه تقييم حقيقي. التفاصيل في episodes/ez-004/research_2026-12-27.md."
   },
   {
    "id": "ez-005",

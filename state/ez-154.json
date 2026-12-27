@@ -1,0 +1,18 @@
+{
+ "episode": "ez-154",
+ "read_back": {
+  "videos": [
+   "PNptdVBiHvw",
+   "Fxoq-iCXdaQ"
+  ],
+  "shapes": {
+   "PNptdVBiHvw": "16x9",
+   "Fxoq-iCXdaQ": "short"
+  },
+  "run_id": "52073530832",
+  "privacy": "private",
+  "uploaded_at": "2026-12-27T07:20:07Z",
+  "voice_engine": "edge-tts",
+  "piper_clips": 0
+ }
+}

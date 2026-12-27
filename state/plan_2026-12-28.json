@@ -34,9 +34,9 @@
    "ayah": "2:263",
    "note": "من الطابور الجديد (37 موضوع). المراجعة الدينية العادية وقت البناء. — النص والكروت والأوديو جاهزين (episodes/sk-013/build_note_2026-12-27.md)، بكرة رندر بس.",
    "status": "package ready 2026-12-27 22:51 Cairo",
-   "audio_run": "52169867796",
-   "voice": "piper (edge-tts refused clip 01, then 05, then 09 - not the tashkeel)",
-   "short_seconds": 13.79,
+   "audio_run": "52171786453",
+   "voice": "piper, all 43 clips, recorded in audio/voice.json (edge refused clips 01, 05, 09, 11, 14 across six runs)",
+   "short_seconds": 13.76,
    "morning": "محاولة edge واحدة الصبح (التشكيل بيتشال قبل TTS من 253522f)؛ لو رفض، الرندر بـPiper على رن 52169867796 من غير تأخير."
   }
  },

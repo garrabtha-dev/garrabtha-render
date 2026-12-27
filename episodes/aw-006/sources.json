@@ -1,0 +1,53 @@
+{
+ "_note": "Every number on a card or in a line has to trace to one of these quotes. Read 2026-12-27 03:05 Cairo with web_fetch (research only; no prices in this episode, so no browser read is needed).",
+ "fresh_percent": {
+  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
+  "read_at": "2026-12-27",
+  "quote": "only 2.5% of Earth's water is freshwater - the amount needed for life to survive"
+ },
+ "saline_percent": {
+  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
+  "read_at": "2026-12-27",
+  "quote": "of the world's total water supply of about 332.5 million cubic miles of water, over 96 percent is saline"
+ },
+ "ice_percent_of_fresh": {
+  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
+  "read_at": "2026-12-27",
+  "quote": "of the total freshwater, over 68 percent is locked up in ice and glaciers"
+ },
+ "ground_percent_of_fresh": {
+  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
+  "read_at": "2026-12-27",
+  "quote": "Another 30 percent of freshwater is in the ground"
+ },
+ "surface_percent_of_fresh": {
+  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
+  "read_at": "2026-12-27",
+  "quote": "Only a little more than 1.2% of all freshwater is surface water, which serves most of life's needs"
+ },
+ "rivers_lakes_share_of_total": {
+  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
+  "read_at": "2026-12-27",
+  "quote": "Fresh surface-water sources, such as rivers and lakes, only constitute about 22,300 cubic miles (93,100 cubic kilometers), which is about 1/150th of one percent of total water"
+ },
+ "rivers_lakes_volume_km3": {
+  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
+  "read_at": "2026-12-27",
+  "quote": "about 22,300 cubic miles (93,100 cubic kilometers)"
+ },
+ "total_water_km3": {
+  "url": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth",
+  "read_at": "2026-12-27",
+  "quote": "about 332,500,000 cubic miles (mi3) (1,386,000,000 cubic kilometers (km3))"
+ },
+ "surface_covered_percent": {
+  "url": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth",
+  "read_at": "2026-12-27",
+  "quote": "About 71 percent of the Earth's surface is water-covered, and the oceans hold about 96.5 percent of all Earth's water"
+ },
+ "lakes_share_of_surface": {
+  "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
+  "read_at": "2026-12-27",
+  "quote": "another 20.9% is found in lakes. Rivers make up 0.49% of surface freshwater"
+ }
+}

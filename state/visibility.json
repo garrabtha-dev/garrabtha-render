@@ -1908,6 +1908,20 @@
    "allowed": "public",
    "run_id": "51977749526",
    "note": "declared by the upload step at public"
+  },
+  "HxwflmkPDdE": {
+   "episode": "aw-006",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "52064566057",
+   "note": "declared by the upload step at public"
+  },
+  "EncRmHXRrAM": {
+   "episode": "aw-006",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "52064566057",
+   "note": "declared by the upload step at public"
   }
  }
 }

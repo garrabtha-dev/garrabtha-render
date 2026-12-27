@@ -16,7 +16,8 @@
    "fallback": "ez-006 (غلاية) أو أي فئة عليها تقييمات حقيقية، تُختار وقت البناء من الصفحة نفسها",
    "fallback_note": "الغلاية اتغطت جزئيًا في «غلاية استانلس ولا غلاية زجاج؟» — لو استخدمناها يبقى بزاوية السعر مش النوع.",
    "research_note": "episodes/ez-004/research_2026-12-27.md — رفعت الصفحات الحية 00:05 القاهرة: Mienta AF47634A (9,500، 8 لتر 1700 وات، ديجيتال) وTornado TFE-A1808MS1A (6,845، 8 لتر 1800 وات، ميكانيكي)، والاتنين صفحتهم بتقول «لا يتوفر تقييم» — بوابة الـlisting هترفضهم. رفّ 8 لتر كله تقريبًا بدون تقييمات، فالحل في البناء: يا إما موديل 8 لتر عليه تقييم حقيقي، يا إما فئة تانية بنفس الزاوية (تكلفة الحجم الكبير في الوات والمساحة). ممنوع تخفيف البوابة.",
-   "status": "blocked by the listing gate: no 8L model on Jumia has a real rating base (research_2026-12-27.md, second pass 04:35). Build a different category today with the same «بتدفع في إيه» angle, with a rated pair."
+   "status": "blocked by the listing gate: no 8L model on Jumia has a real rating base (research_2026-12-27.md, second pass 04:35). Build a different category today with the same «بتدفع في إيه» angle, with a rated pair.",
+   "progress": "ez-154 مبني: دفايتين (Grouhy 2200 واط 749 بـ60 تقييم، Arion 1600 واط 849 بتقييمين)، 53 سطر/723 كلمة، كل البوابات المحلية عدّت. أوديو رن 52067275696 شغال. الباقي: قراءة سعر تاني قبل 13:30 القاهرة ثم رندر بـpublish_at 14:00Z. التفاصيل في episodes/ez-154/build_notes.md."
   },
   "awelmarra-eg": {
    "primary": "aw-006",
@@ -36,7 +37,8 @@
    "primary": "sk-012",
    "title": "الدعاء محتاج واسطة؟",
    "why": "طابور سكينة اتبني من جديد 26 ديسمبر: 37 موضوع (docs/sakina-queue-2026-12-27.md). sk-012 أول واحد، آية واحدة (2:186).",
-   "fallback": "sk-013"
+   "fallback": "sk-013",
+   "progress": "episodes/sk-012/religious.json جاهز: آية 2:186 حرفية من references/quran.json + 3 اقتباسات تفسير ابن كثير بـURL. check_religious بيطلب youtube.json (credit Tanzil) عشان يعدي، فالباقي: narration + كروت + youtube.json ثم الأوديو."
   }
  },
  "checks_at_build": [

@@ -1936,6 +1936,20 @@
    "allowed": "public",
    "run_id": "52073530832",
    "note": "declared by the upload step at public"
+  },
+  "OdasUTC1sZA": {
+   "episode": "sk-012",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "52074565369",
+   "note": "declared by the upload step at public"
+  },
+  "NuNtmNdtpwM": {
+   "episode": "sk-012",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "52074565369",
+   "note": "declared by the upload step at public"
   }
  }
 }

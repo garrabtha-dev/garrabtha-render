@@ -1,7 +1,7 @@
 {
  "_note": "Main, 2026-12-26: «براند معروف أو 50 تقييم — مش الاتنين». The reason is not that a brand is nice: an unknown listing disappears in hours, a Philips with six reviews does not. tools/check_listings.py reads this file. A card whose brand is in this list needs real ratings on its own product page (any number above zero), a stock word, a price read from that page, and a seller rating of at least 75% when a better seller exists. A card whose brand is not here needs 50 verified ratings. Add a brand when it is one people in Egypt actually know and can find on a shelf or a store page; do not add a name just because it appears on Jumia.",
- "updated": "2026-12-27",
- "updated_by": "main's ruling, 2026-12-26 07:36 Cairo 2026-12-27: added persil — Henkel's detergent, on Egyptian supermarket shelves for decades, not a marketplace-only name.",
+ "updated": "2026-12-28",
+ "updated_by": "main's ruling, 2026-12-26 07:36 Cairo 2026-12-27: added persil — Henkel's detergent, on Egyptian supermarket shelves for decades, not a marketplace-only name. | 2026-12-28: added pril — Henkel's hand dishwashing liquid, on every Egyptian supermarket shelf (Bim, Carrefour, Spinneys) for years, not a marketplace-only name; its own product pages carry real verified ratings.",
  "brands": [
   "anker",
   "apple",
@@ -54,6 +54,7 @@
   "persil",
   "philips",
   "porodo",
+  "pril",
   "realme",
   "remax",
   "samsung",

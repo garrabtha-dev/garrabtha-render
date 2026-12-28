@@ -1,0 +1,62 @@
+{
+ "read_at": "2026-12-28T13:03:00+02:00",
+ "footer": "الأسعار من صفحات المنتج على جوميا، قراءة 28 ديسمبر 2026 الساعة 13:03 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/big.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "small",
+  "03": "big"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مش متاح للقراءة، فمفيش أي ادعاء عن عرض أمازون للمنتج."
+ },
+ "cards": [
+  {
+   "id": "small",
+   "img": "img/small.jpg",
+   "store": "Jumia",
+   "price": 46,
+   "was": 55.5,
+   "host": "jumia.com.eg",
+   "brand": "Pril",
+   "size": 0.6,
+   "unit": "لتر",
+   "per_liter": 77,
+   "ratings_count": 16,
+   "rating": 4.5,
+   "rating_out_of": 5,
+   "stock": "Few units left",
+   "name": "Pril سائل غسيل الأطباق 600 غرام — ليمون",
+   "url": "https://www.jumia.com.eg/ar/pril-dishwashing-liquid-detergent-600gm-lemon-44735623.html",
+   "note": "قراءة 28 ديسمبر 2026 13:05 القاهرة: EGP 46.00 وكان EGP 55.50، الصفحة بتقول Few units left، 4.5 من 5 من 16 تقييم موثق. الصفحة بتسميه 600 غرام، ورابط نفس المنتج بنكهة تانية على جوميا مكتوب فيه 600ml، فالحجم 0.6 لتر، وسعر اللتر 46 ÷ 0.6 = 76.7 جنيه، مقرّب لـ77."
+  },
+  {
+   "id": "big",
+   "img": "img/big.jpg",
+   "store": "Jumia",
+   "price": 129,
+   "was": 154,
+   "host": "jumia.com.eg",
+   "brand": "Pril",
+   "size": 2.5,
+   "unit": "لتر",
+   "per_liter": 52,
+   "ratings_count": 23,
+   "rating": 4.9,
+   "rating_out_of": 5,
+   "stock": "Few units left",
+   "name": "Pril بريل 2.5 لتر ليمون أخضر",
+   "url": "https://www.jumia.com.eg/ar/pril-dishwashing-liquid-detergent-2.55l-44735619.html",
+   "note": "قراءة 28 ديسمبر 2026 13:03 القاهرة: EGP 129.00 وكان EGP 154.00، الصفحة بتقول Few units left، 4.9 من 5 من 23 تقييم موثق. اسم المنتج على الصفحة 2.5 لتر (رابط الصفحة مكتوب فيه 2.55l)، وسعر اللتر 129 ÷ 2.5 = 51.6 جنيه، مقرّب لـ52."
+  }
+ ],
+ "featured": "big",
+ "featured_note": "المنتج المميز هو العبوة الكبيرة: صفحتها بتقول Few units left (مش رقم)، و23 تقييم. الصغيرة كمان Few units left. مفيش منتج في القسم ده بيعرض رقم مخزون النهاردة، فالقرار: المميز هو الأكبر مخزونًا وأكتر تقييمات، وبإعادة قراءة قبل النشر (main، 28 ديسمبر: المميز لازم 3 وحدات على الأقل)."
+}

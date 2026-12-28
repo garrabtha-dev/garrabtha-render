@@ -46,11 +46,29 @@ def api(path):
 
 
 def shapes():
+    """Which shape each video id is.
+
+    Two sources, because one of them lags: state/visibility.json is written when a
+    video flips public, and state/<ep>.json is written when it is uploaded. On
+    2026-12-28 the report read aw-009's two ids as "unknown shape" and printed
+    «مفيش لونج النهاردة» for a channel that had just published one, because the
+    visibility file had not caught up yet. The upload record is the older, safer
+    one, so it is read first and the visibility file fills in what it does not know.
+    """
     m = {}
+    for f in sorted((ROOT / "state").glob("*.json")):
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if isinstance(d, dict) and isinstance(d.get("ids"), dict):
+            for shape, vid in d["ids"].items():
+                if vid:
+                    m[str(vid)] = str(shape)
     vis = ROOT / "state" / "visibility.json"
     if vis.exists():
         for vid, rec in (json.loads(vis.read_text(encoding="utf-8")).get("videos") or {}).items():
-            m[vid] = (rec or {}).get("shape") or ""
+            m.setdefault(vid, (rec or {}).get("shape") or "")
     return m
 
 

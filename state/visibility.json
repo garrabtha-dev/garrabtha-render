@@ -1978,6 +1978,20 @@
    "allowed": "public",
    "run_id": "52237687897",
    "note": "declared by the upload step at public"
+  },
+  "SgHs_3vgVFI": {
+   "episode": "ez-016",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "52284034707",
+   "note": "declared by the upload step at public"
+  },
+  "qj_kpinuXG4": {
+   "episode": "ez-016",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "52284034707",
+   "note": "declared by the upload step at public"
   }
  }
 }

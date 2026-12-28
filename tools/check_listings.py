@@ -21,8 +21,20 @@ product page (any number above zero) and no 50; a brand that is not on that list
 needs the 50. The reason is that an unknown listing disappears in hours while a
 Philips with six reviews does not.
 
+Main, 2026-12-28, replacing the known-brand list as a gate: the list grew every
+day and lost its meaning. The rule is now the same for every card:
+
+  - the page must print a brand or a manufacturer;
+  - the page must show 10 real verified ratings or more;
+  - the product must be in stock.
+
+An unbranded listing is refused however many ratings it has, because that is the
+listing that disappears. data/known_brands.json stays as memory and reference,
+not as a way through.
+
   python3 tools/check_listings.py --episode ez-094
   python3 tools/check_listings.py --episode ez-094 --max-age-hours 3
+  python3 tools/check_listings.py --self-test
 """
 import argparse
 import datetime as dt
@@ -31,7 +43,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MIN_RATINGS = 50
+MIN_RATINGS = 10
 MIN_SELLER = 75
 BRANDS_FILE = ROOT / "data" / "known_brands.json"
 # A brand people already know carries its own trust, so it does not need a
@@ -83,9 +95,54 @@ def parse_when(value):
         return None
 
 
+def brand_and_ratings(card):
+    """The 2026-12-28 rule, for one card: a brand on the page and ten real ratings.
+
+    The same for a Philips and for a name nobody has heard of. What protects the
+    video is a named maker and a base of people who bought the thing, not a line
+    in a list we have to keep growing (main, 2026-12-28).
+    """
+    problems = []
+    cid = card.get("id") or "?"
+    brand = str(card.get("brand") or card.get("manufacturer") or "").strip()
+    if not brand:
+        problems.append("card %s (%s) has no brand or manufacturer on its page: an unbranded "
+                        "listing is the one that disappears, whatever its ratings"
+                        % (cid, card.get("name") or "?"))
+    ratings = card.get("ratings_count")
+    if not isinstance(ratings, int):
+        problems.append("card %s has no ratings_count: the review base is the one number that "
+                        "says people actually bought it" % cid)
+    elif ratings < MIN_RATINGS:
+        problems.append("card %s has %d verified ratings (minimum %d): too thin a base to stand "
+                        "a video on" % (cid, ratings, MIN_RATINGS))
+    return problems
+
+
+def self_test():
+    """The three cases main named on 2026-12-28, checked as cases."""
+    ok = {"id": "pril", "brand": "Pril", "ratings_count": 16}
+    unbranded = {"id": "x", "name": "منتج مجهول", "ratings_count": 80}
+    thin = {"id": "y", "brand": "Some Brand", "ratings_count": 3}
+    cases = [("a branded product with 16 ratings passes", ok, 0),
+             ("an unbranded product with 80 ratings is refused", unbranded, 1),
+             ("a branded product with 3 ratings is refused", thin, 1)]
+    bad = 0
+    for name, card, want in cases:
+        got = len(brand_and_ratings(card))
+        mark = "ok" if (got > 0) == bool(want) else "FAIL"
+        if mark == "FAIL":
+            bad += 1
+        print("%s self-test: %s" % (mark, name))
+    print("%s self-test: %d case(s) wrong" % ("ok" if not bad else "FAIL", bad))
+    return 1 if bad else 0
+
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--episode", required=True)
+    ap.add_argument("--episode", default=None)
+    ap.add_argument("--self-test", action="store_true")
     ap.add_argument("--max-age-hours", type=float, default=3.0,
                     help="how old the page read may be at this point (default 3h: "
                          "re-read minutes before a render, not hours before)")
@@ -93,6 +150,10 @@ def main():
     ap.add_argument("--rule-from", default=RULE_FROM,
                     help="reads older than this are reported, not refused")
     a = ap.parse_args()
+    if a.self_test:
+        return self_test()
+    if not a.episode:
+        ap.error("--episode is required (or --self-test)")
 
     pkg = ROOT / "episodes" / a.episode
     path = pkg / "listings.json"
@@ -130,26 +191,10 @@ def main():
     # the review-base and brand checks are the ones that do not travel backwards
     out = warnings if grandfathered else fails
 
-    known = known_brands()
     seller_notes = []
     for c in cards:
         cid = c.get("id") or "?"
-        brand = str(c.get("brand") or "").strip()
-        if not brand:
-            out.append("card %s (%s) has no brand: a no-name listing is what disappears in hours"
-                         % (cid, c.get("name") or "?"))
-        ratings = c.get("ratings_count")
-        is_known = brand.lower() in known
-        if not isinstance(ratings, int):
-            out.append("card %s has no ratings_count: the review base is the one number that "
-                         "says people actually bought it" % cid)
-        elif is_known and ratings < 1:
-            out.append("card %s is a known brand (%s) but its page shows no ratings at all: "
-                         "record the page's own count, and swap the listing if the page has none"
-                         % (cid, brand))
-        elif not is_known and ratings < MIN_RATINGS:
-            out.append("card %s has %d verified ratings (minimum %d): too few to stand on, and "
-                         "%r is not on data/known_brands.json" % (cid, ratings, MIN_RATINGS, brand))
+        out.extend(brand_and_ratings(c))
         seller = c.get("seller_rating")
         if isinstance(seller, (int, float)) and seller < MIN_SELLER:
             seller_notes.append("card %s (%s) is sold by a seller rated %s%% (under %d%%): swap it "
@@ -175,7 +220,7 @@ def main():
         for f in fails:
             print("FAIL %s: %s" % (a.episode, f))
         return 1
-    print("ok %s: %d listing(s), known brand or %d+ ratings, stock, read %s%s"
+    print("ok %s: %d listing(s), brand on the page, %d+ ratings, stock, read %s%s"
           % (a.episode, len(cards), MIN_RATINGS, data.get("read_at"),
              " (grandfathered)" if grandfathered else ""))
     return 0

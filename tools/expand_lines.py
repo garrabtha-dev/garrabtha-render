@@ -127,6 +127,35 @@ def expand(line, narration, listings):
     return REF.sub(lambda m: resolve(m.group(1).strip(), narration, listings), str(line))
 
 
+IDIOM_NUMBERS = {"واحد", "واحدة"}
+
+
+def is_number_word(tok):
+    """A whole number word, not a number hiding inside a longer word.
+
+    The old check split every token on «و» to catch compounds like «سبعة وتمانين»,
+    which made «يومية» a number because it splits into «» + «مية»: sk-013's line
+    «الحياة اليومية» was refused and the line had to be rewritten around the bug
+    (main, 2026-12-28: "صلّح البارسر نفسه، مش النص"). Now a token counts only when
+    the whole token is a number word, when it is one behind a leading «و», or when
+    every part of a «و» compound is a number word.
+    """
+    # «واحد» and «واحدة» are how the lines say "a single one" - «خط واحد», «ركن
+    # واحد», «نهر واحد». They are not a quantity typed by hand, and flagging them
+    # would push the writer to change good Arabic to please the checker, which is
+    # the thing main objected to (2026-12-28). No episode has ever carried a price
+    # of one pound.
+    if tok in IDIOM_NUMBERS:
+        return False
+    if tok in NUMBER_WORDS:
+        return True
+    core = tok[1:] if tok.startswith("و") and len(tok) > 1 else tok
+    if core in NUMBER_WORDS:
+        return True
+    parts = [p for p in tok.split("و") if p]
+    return len(parts) >= 2 and all(p in NUMBER_WORDS for p in parts)
+
+
 def literals(line):
     """Number words or digits left in the line once the references are taken out."""
     bare = REF.sub(" ", str(line))
@@ -134,19 +163,46 @@ def literals(line):
     for tok in re.findall(r"[^\s،.:؛!؟]+", bare):
         if re.search(r"\d", tok):
             found.append(tok)
-            continue
-        for part in tok.split("و"):
-            if part in NUMBER_WORDS:
-                found.append(tok)
-                break
+        elif is_number_word(tok):
+            found.append(tok)
     return found
+
+
+def self_test():
+    """The two cases main named, plus the compounds the old check existed for."""
+    cases = [
+        ("الحياة اليومية", 0),          # «مية» inside a word is not a number
+        ("مية جنيه", 1),                # a whole number word still stops the build
+        ("سبعة وتمانين", 2),   # two tokens, both numbers
+        ("ميةوتمانين", 1),
+        ("قيمة أعلى", 0),
+        ("أمة ومهمة", 0),
+        ("منمية", 0),
+        ("٢٥ جنيه", 1),                 # digits, Arabic-Indic
+        ("ميتين وخمسين", 2),
+        ("الكمية مش السعر", 0),
+        ("خط واحد بين الجبال والسهل", 0),   # idiom, not a quantity
+        ("نهر واحد", 0),
+    ]
+    bad = 0
+    for text, want in cases:
+        got = len(literals(text))
+        ok = got == want
+        print("%s %-22s -> %d%s" % ("ok  " if ok else "FAIL", text, got,
+                                    "" if ok else " (wanted %d)" % want))
+        bad += 0 if ok else 1
+    return 1 if bad else 0
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--episode", required=True)
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--self-test", action="store_true",
+                    help="check the number-word matcher and exit")
     args = ap.parse_args()
+    if args.self_test:
+        return self_test()
     pkg = ROOT / "episodes" / args.episode
     narration, listings = load(pkg)
     lines = narration["lines"]

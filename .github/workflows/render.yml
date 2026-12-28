@@ -336,6 +336,10 @@ jobs:
             echo "no narration.json for $slug: no spoken price to read back"
             exit 0
           fi
+          # The matcher's own test first: «يومية» was read as a number because it
+          # splits into «» + «مية», and a line was rewritten around the bug before
+          # the matcher was fixed (main, 2026-12-28).
+          python3 tools/expand_lines.py --episode "$slug" --self-test
           python3 tools/expand_lines.py --episode "$slug" --check
           python3 tools/check_sources.py --episode "$slug"
           python3 tools/check_prices.py --episode "$slug"

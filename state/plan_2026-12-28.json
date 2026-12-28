@@ -20,7 +20,13 @@
    "shape": "لونج + شورت بشكل السؤال الواحد",
    "primary": "aw-009",
    "title": "أعلى نقطة في مصر فين؟",
-   "fallback": "aw-010"
+   "fallback": "aw-010",
+   "status": "package + audio ready 2026-12-28 06:24 Cairo",
+   "audio_run": "52222287853",
+   "voice": "edge-tts (45 clips, pinned)",
+   "short_seconds": 14.93,
+   "publish_at": "2026-12-28T16:00:00Z",
+   "note": "45 سطر، 90 كارت، صورة مرخّصة على الغلاف والافتتاح (Gerd Eichmann, CC BY-SA 4.0). التفاصيل في episodes/aw-009/build_note.md."
   },
   "ganyahziyada": {
    "shape": "مقارنة داخل نفس المتجر (سعر الوحدة/الحجم الأكبر/النسختين)",

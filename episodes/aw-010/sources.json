@@ -1,0 +1,52 @@
+{
+ "depth": {
+  "url": "https://www.britannica.com/place/Qattara-Depression",
+  "read_at": "2026-12-29",
+  "quote": "it descends to 435 feet (133 metres) below sea level"
+ },
+ "avg_depth": {
+  "url": "https://en.wikipedia.org/wiki/Qattara_Depression",
+  "read_at": "2026-12-29",
+  "quote": "Average depth −60 m (−200 ft)"
+ },
+ "area_wiki": {
+  "url": "https://en.wikipedia.org/wiki/Qattara_Depression",
+  "read_at": "2026-12-29",
+  "quote": "Surface area 19,605 km2 (7,570 sq mi)"
+ },
+ "area_brit": {
+  "url": "https://www.britannica.com/place/Qattara-Depression",
+  "read_at": "2026-12-29",
+  "quote": "It covers about 7,000 square miles (18,100 square km)"
+ },
+ "area_gap": {
+  "url": "https://en.wikipedia.org/wiki/Qattara_Depression",
+  "read_at": "2026-12-29",
+  "quote": "calculated from the two sources: 19605 (Wikipedia) - 18100 (Britannica) = 1505"
+ },
+ "length": {
+  "url": "https://en.wikipedia.org/wiki/Qattara_Depression",
+  "read_at": "2026-12-29",
+  "quote": "Max. length 300 km (190 mi)"
+ },
+ "width": {
+  "url": "https://en.wikipedia.org/wiki/Qattara_Depression",
+  "read_at": "2026-12-29",
+  "quote": "Max. width 135 km (84 mi)"
+ },
+ "assal": {
+  "url": "https://en.wikipedia.org/wiki/Lake_Assal_(Djibouti)",
+  "read_at": "2026-12-29",
+  "quote": "Surface elevation −155 m (−509 ft)"
+ },
+ "peak": {
+  "url": "https://en.wikipedia.org/wiki/Mount_Catherine",
+  "read_at": "2026-12-29",
+  "quote": "Elevation 2,653 m (8,704 ft) — the episode says 2,629 as the CIA figure; here it is the Wikipedia figure used for the range, and both are named in aw-009"
+ },
+ "range": {
+  "url": "https://en.wikipedia.org/wiki/Mount_Catherine",
+  "read_at": "2026-12-29",
+  "quote": "calculated: 2629 (highest point, aw-009) + 133 (Qattara depth) = 2762"
+ }
+}

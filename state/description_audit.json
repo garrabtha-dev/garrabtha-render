@@ -1,33 +1,33 @@
 {
  "ezaytekhtar": {
   "channel": "ezaytekhtar",
-  "read_at": "2026-12-26T20:18:05+00:00",
-  "checked": 130,
-  "with_tag": 130,
+  "read_at": "2026-12-28T20:14:16+00:00",
+  "checked": 134,
+  "with_tag": 134,
   "missing": [],
   "fixed": []
  },
  "awelmarra-eg": {
   "channel": "awelmarra-eg",
-  "read_at": "2026-12-26T20:05:08+00:00",
-  "checked": 76,
-  "with_tag": 76,
+  "read_at": "2026-12-28T20:14:29+00:00",
+  "checked": 80,
+  "with_tag": 80,
   "missing": [],
   "fixed": []
  },
  "ganyahziyada": {
   "channel": "ganyahziyada",
-  "read_at": "2026-12-26T20:05:16+00:00",
-  "checked": 68,
-  "with_tag": 68,
+  "read_at": "2026-12-28T20:14:35+00:00",
+  "checked": 72,
+  "with_tag": 72,
   "missing": [],
   "fixed": []
  },
  "sakina-egypt": {
   "channel": "sakina-egypt",
-  "read_at": "2026-12-26T20:05:21+00:00",
-  "checked": 19,
-  "with_tag": 19,
+  "read_at": "2026-12-28T20:14:39+00:00",
+  "checked": 23,
+  "with_tag": 23,
   "missing": [],
   "fixed": []
  }

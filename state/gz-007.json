@@ -1,18 +1,9 @@
 {
- "episode": "gz-007",
- "read_back": {
-  "videos": [
-   "u-1nWiWeH1w",
-   "SxG-DHJvRIo"
-  ],
-  "shapes": {
-   "u-1nWiWeH1w": "16x9",
-   "SxG-DHJvRIo": "short"
+  "episode": "gz-007",
+  "slot": "2026-12-28T18:00:00Z",
+  "ids": {
+    "16x9": "u-1nWiWeH1w",
+    "short": "SxG-DHJvRIo"
   },
-  "run_id": "52292545101",
-  "privacy": "private",
-  "uploaded_at": "2026-12-28T12:18:57Z",
-  "voice_engine": "piper",
-  "piper_clips": 55
- }
+  "published_at": null
 }

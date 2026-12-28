@@ -1,0 +1,61 @@
+name: comment-after-publish
+
+# The affiliate comment goes up when the video is public, not when it is uploaded.
+# A comment on a private, scheduled video is answered with 403 forbidden even with
+# the channel's own grant: aw-009 was refused at 06:32Z on the AW_ token that
+# posted fine on a public video at 07:40Z (main, 2026-12-28).
+#
+# Five minutes after each channel's slot (ez 14:00Z, aw 16:00Z, gz 18:00Z,
+# sk 20:00Z): check the ids are public, check our comment is not there yet, post it.
+on:
+  schedule:
+    - cron: "5 14,16,18,20 * * *"
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "One episode, or empty for every episode whose slot just passed"
+        required: false
+        default: ""
+      within_minutes:
+        description: "How far back a slot may be for the episode to count"
+        required: false
+        default: "120"
+      dry_run:
+        description: "yes = say what would be posted, post nothing"
+        required: false
+        default: "no"
+
+permissions:
+  contents: write
+
+jobs:
+  comment:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Post the comment on whatever is public now
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
+          AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
+          AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
+          GZ_CLIENT_ID: ${{ secrets.GZ_CLIENT_ID }}
+          GZ_CLIENT_SECRET: ${{ secrets.GZ_CLIENT_SECRET }}
+          GZ_REFRESH_TOKEN: ${{ secrets.GZ_REFRESH_TOKEN }}
+          SK_CLIENT_ID: ${{ secrets.SK_CLIENT_ID }}
+          SK_CLIENT_SECRET: ${{ secrets.SK_CLIENT_SECRET }}
+          SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
+          EPISODE: ${{ github.event.inputs.episode }}
+          WITHIN: ${{ github.event.inputs.within_minutes }}
+          DRY: ${{ github.event.inputs.dry_run }}
+        run: |
+          set -uo pipefail
+          args=(--within-minutes "${WITHIN:-120}")
+          [ -n "${EPISODE:-}" ] && args+=(--episode "$EPISODE")
+          [ "${DRY:-no}" = "yes" ] && args+=(--dry-run)
+          python3 tools/comment_after_publish.py "${args[@]}"

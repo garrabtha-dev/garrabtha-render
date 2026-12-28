@@ -1,0 +1,18 @@
+{
+ "episode": "ez-016",
+ "read_back": {
+  "videos": [
+   "SgHs_3vgVFI",
+   "qj_kpinuXG4"
+  ],
+  "shapes": {
+   "SgHs_3vgVFI": "16x9",
+   "qj_kpinuXG4": "short"
+  },
+  "run_id": "52284034707",
+  "privacy": "private",
+  "uploaded_at": "2026-12-28T11:24:56Z",
+  "voice_engine": "edge-tts",
+  "piper_clips": 0
+ }
+}

@@ -77,6 +77,16 @@ def own_comment_count(video_id, episode):
     return None
 
 
+def description_only(channel):
+    """True when the channel's own record says its grant cannot comment."""
+    f = ROOT / "channels" / ("%s.json" % channel)
+    try:
+        d = json.loads(f.read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    return str((d.get("upload") or {}).get("comments") or "") == "description_only"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--episode", default="", help="one episode; empty = every episode whose slot just passed")
@@ -119,6 +129,13 @@ def main():
             if r.returncode == 0:
                 done.append((ep, shape, vid))
                 print("commented on %s %s %s" % (ep, shape, vid))
+            elif description_only(channel):
+                # gz's grant cannot create comments at all (403 on a public video,
+                # 2026-12-28). Its link lives in the description, so a refusal there
+                # is the expected answer, not a failure that should redden the cron
+                # every half hour.
+                skipped.append((ep, shape, vid, "channel is description-only"))
+                print("description-only channel, no comment: %s %s %s" % (ep, shape, vid))
             else:
                 failed.append((ep, "%s %s: %s" % (shape, vid, (r.stderr or "").strip()[-200:])))
                 print("::warning::comment refused on %s %s %s" % (ep, shape, vid))

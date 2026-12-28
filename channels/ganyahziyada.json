@@ -1,37 +1,39 @@
 {
-  "id": "ganyahziyada",
-  "version": 1,
-  "name": "جنيه زيادة",
-  "handle": "@ganyahziyada",
-  "look": {
-    "font": "Cairo-ExtraBold.ttf",
-    "cover_16x9": "episodes/ep2/covers/EP2_COVER_16x9.png",
-    "cover_9x16": "episodes/ep2/covers/EP2_COVER_9x16.png",
-    "default_template": "card_hold",
-    "default_character": "garrabtha_narrator"
+ "id": "ganyahziyada",
+ "version": 1,
+ "name": "جنيه زيادة",
+ "handle": "@ganyahziyada",
+ "look": {
+  "font": "Cairo-ExtraBold.ttf",
+  "cover_16x9": "episodes/ep2/covers/EP2_COVER_16x9.png",
+  "cover_9x16": "episodes/ep2/covers/EP2_COVER_9x16.png",
+  "default_template": "card_hold",
+  "default_character": "garrabtha_narrator"
+ },
+ "upload": {
+  "provider": "youtube",
+  "secret_prefix": "GZ_",
+  "privacy": "private",
+  "category_id": "22",
+  "default_language": "ar",
+  "publish_slot_utc": "18:00",
+  "publish_days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00).",
+  "voice": {
+   "engine": "edge-tts",
+   "since": "2026-12-27",
+   "policy": "edge while it works; gz-195 fell back to piper on 27 Dec, that is one day, not three."
   },
-  "upload": {
-    "provider": "youtube",
-    "secret_prefix": "GZ_",
-    "privacy": "private",
-    "category_id": "22",
-    "default_language": "ar",
-    "publish_slot_utc": "18:00",
-    "publish_days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-    ],
-    "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00).",
-    "voice": {
-      "engine": "edge-tts",
-      "since": "2026-12-27",
-      "policy": "edge while it works; gz-195 fell back to piper on 27 Dec, that is one day, not three."
-    }
-  },
-  "_note": "Second real channel (created 2026-12-06): saving money on home and everyday products, direct short sentences. Its own look and its own grant (GZ_ prefix); it shares the render and publish code with ezaytekhtar."
+  "comments": "description_only",
+  "comments_note": "28 ديسمبر 2026: gz بترفض إنشاء أي كومنت بصلاحيتها (403 على فيديو public، مش مسألة جدولة). اللينك والتصحيح بيتكتبوا في الوصف. tools/comment_after_publish.py بيقرا العلم ده ومابيعتبرش الرفض فشل."
+ },
+ "_note": "Second real channel (created 2026-12-06): saving money on home and everyday products, direct short sentences. Its own look and its own grant (GZ_ prefix); it shares the render and publish code with ezaytekhtar."
 }

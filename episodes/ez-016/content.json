@@ -1,0 +1,488 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/philips_{shape}.png",
+   "cards/hoho_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a",
+   "audio/51.m4a",
+   "audio/52.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "غلايتين ستانلس",
+    "bullets": [
+     "والفرق في السعر كبير"
+    ],
+    "image": null
+   },
+   {
+    "headline": "فيليبس",
+    "bullets": [
+     "1.7 لتر",
+     "2200 واط"
+    ],
+    "image": null
+   },
+   {
+    "headline": "هوهو",
+    "bullets": [
+     "1.8 لتر",
+     "1500 واط"
+    ],
+    "image": null
+   },
+   {
+    "headline": "التانية أكبر",
+    "bullets": [
+     "وأقل في الواط"
+    ],
+    "image": null
+   },
+   null,
+   null,
+   {
+    "headline": "الفرق 2,170 جنيه",
+    "bullets": [
+     "حسابي من السعرين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "السؤال مش الأرخص",
+    "bullets": [
+     "بتدفع في إيه؟"
+    ],
+    "image": null
+   },
+   {
+    "headline": "أول حاجة: الواط",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "2200 واط و1500 واط",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "مياه أسرع",
+    "bullets": [
+     "مش مياه أحسن"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الغلاية بتغلي وبس",
+    "bullets": [
+     "الفرق في الوقت"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الوقت بيتحس",
+    "bullets": [
+     "لو بتستنى كتير"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مرة واحدة",
+    "bullets": [
+     "مش هتفرق"
+    ],
+    "image": null
+   },
+   {
+    "headline": "تاني حاجة: السعة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "1.8 و1.7 لتر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "كوبايات أكتر",
+    "bullets": [
+     "في الغلوة الواحدة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "وزن ووقت",
+    "bullets": [
+     "لو المية كتير"
+    ],
+    "image": null
+   },
+   {
+    "headline": "تالت حاجة: المادة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الاتنين ستانلس",
+    "bullets": [
+     "وده الفرق عن الزجاج"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الستانلس يستحمل",
+    "bullets": [
+     "والزجاج بيوريك"
+    ],
+    "image": null
+   },
+   {
+    "headline": "تنضيف وترسبات",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "رابع حاجة: العلامة",
+    "bullets": [
+     "والضمان"
+    ],
+    "image": null
+   },
+   {
+    "headline": "فيليبس عالمية",
+    "bullets": [
+     "صيانة وقطع غيار"
+    ],
+    "image": null
+   },
+   {
+    "headline": "هوهو صناعة مصرية",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الضمان والصيانة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "خامس حاجة: التقييمات",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "10 و18 تقييم",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ناس اشترت فعلًا",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "سادس حاجة: السعر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الفرق مش صغير",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "العمر الطويل",
+    "bullets": [
+     "الفرق بيتوزع"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الفرق لازم يبان",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "نجاوب مباشرة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "عيلة كبيرة",
+    "bullets": [
+     "الواط والسعة يفرقوا"
+    ],
+    "image": null
+   },
+   {
+    "headline": "كوباية واحدة",
+    "bullets": [
+     "الأرخص تكفي"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الثقة في الضمان",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "بتتدفع مرة",
+    "bullets": [
+     "والفرق كبير"
+    ],
+    "image": null
+   },
+   {
+    "headline": "استهلاك الكهربا",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "أسرع بكهربا أكتر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "المجموع قريب",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الكهربا مش سبب",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "السبب: السعة والضمان",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "مالهاش علاقة بالسعر",
+    "bullets": [
+     "علاقة باحتياجك"
+    ],
+    "image": null
+   },
+   {
+    "headline": "غلاية عيلة ولا فرد؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "عيلة: السعر ليه معنى",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "فرد: الفرق في جيبك",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الاتنين ستانلس",
+    "bullets": [
+     "نفس الأمان"
+    ],
+    "image": null
+   },
+   {
+    "headline": "اللي مش موجود",
+    "bullets": [
+     "مؤشر حرارة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "محتاجه؟ دوّر تاني",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "من صفحة المنتج",
+    "bullets": [
+     "وقت البناء"
+    ],
+    "image": null
+   },
+   {
+    "headline": "بتتغير",
+    "bullets": [
+     "لحظة القراءة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الفرق 2,170 جنيه",
+    "bullets": [
+     "اللي دفعناه"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "بتدفع في إيه",
+  "spec_label": "",
+  "spec_footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير"
+ }
+}

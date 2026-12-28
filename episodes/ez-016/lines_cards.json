@@ -1,0 +1,331 @@
+{
+ "note": "كارت لكل سطر منطوق. كل كلمة هنا مأخوذة من السطر في narration.json.",
+ "badge": "بتدفع في إيه",
+ "label": "",
+ "footnote": "أرقام الصفحتين لحظة القراءة، والأسعار بتتغير",
+ "cards": {
+  "00": {
+   "headline": "غلايتين ستانلس",
+   "bullets": [
+    "والفرق في السعر كبير"
+   ],
+   "image": null
+  },
+  "01": {
+   "headline": "فيليبس",
+   "bullets": [
+    "1.7 لتر",
+    "2200 واط"
+   ],
+   "image": null
+  },
+  "02": {
+   "headline": "هوهو",
+   "bullets": [
+    "1.8 لتر",
+    "1500 واط"
+   ],
+   "image": null
+  },
+  "03": {
+   "headline": "التانية أكبر",
+   "bullets": [
+    "وأقل في الواط"
+   ],
+   "image": null
+  },
+  "04": {
+   "headline": "فيليبس 2,499 جنيه",
+   "bullets": [
+    "كانت 5,000"
+   ],
+   "image": null
+  },
+  "05": {
+   "headline": "هوهو 329 جنيه",
+   "bullets": [
+    "كانت 399"
+   ],
+   "image": null
+  },
+  "06": {
+   "headline": "الفرق 2,170 جنيه",
+   "bullets": [
+    "حسابي من السعرين"
+   ],
+   "image": null
+  },
+  "07": {
+   "headline": "السؤال مش الأرخص",
+   "bullets": [
+    "بتدفع في إيه؟"
+   ],
+   "image": null
+  },
+  "08": {
+   "headline": "أول حاجة: الواط",
+   "bullets": [],
+   "image": null
+  },
+  "09": {
+   "headline": "2200 واط و1500 واط",
+   "bullets": [],
+   "image": null
+  },
+  "10": {
+   "headline": "مياه أسرع",
+   "bullets": [
+    "مش مياه أحسن"
+   ],
+   "image": null
+  },
+  "11": {
+   "headline": "الغلاية بتغلي وبس",
+   "bullets": [
+    "الفرق في الوقت"
+   ],
+   "image": null
+  },
+  "12": {
+   "headline": "الوقت بيتحس",
+   "bullets": [
+    "لو بتستنى كتير"
+   ],
+   "image": null
+  },
+  "13": {
+   "headline": "مرة واحدة",
+   "bullets": [
+    "مش هتفرق"
+   ],
+   "image": null
+  },
+  "14": {
+   "headline": "تاني حاجة: السعة",
+   "bullets": [],
+   "image": null
+  },
+  "15": {
+   "headline": "1.8 و1.7 لتر",
+   "bullets": [],
+   "image": null
+  },
+  "16": {
+   "headline": "كوبايات أكتر",
+   "bullets": [
+    "في الغلوة الواحدة"
+   ],
+   "image": null
+  },
+  "17": {
+   "headline": "وزن ووقت",
+   "bullets": [
+    "لو المية كتير"
+   ],
+   "image": null
+  },
+  "18": {
+   "headline": "تالت حاجة: المادة",
+   "bullets": [],
+   "image": null
+  },
+  "19": {
+   "headline": "الاتنين ستانلس",
+   "bullets": [
+    "وده الفرق عن الزجاج"
+   ],
+   "image": null
+  },
+  "20": {
+   "headline": "الستانلس يستحمل",
+   "bullets": [
+    "والزجاج بيوريك"
+   ],
+   "image": null
+  },
+  "21": {
+   "headline": "تنضيف وترسبات",
+   "bullets": [],
+   "image": null
+  },
+  "22": {
+   "headline": "رابع حاجة: العلامة",
+   "bullets": [
+    "والضمان"
+   ],
+   "image": null
+  },
+  "23": {
+   "headline": "فيليبس عالمية",
+   "bullets": [
+    "صيانة وقطع غيار"
+   ],
+   "image": null
+  },
+  "24": {
+   "headline": "هوهو صناعة مصرية",
+   "bullets": [],
+   "image": null
+  },
+  "25": {
+   "headline": "الضمان والصيانة",
+   "bullets": [],
+   "image": null
+  },
+  "26": {
+   "headline": "خامس حاجة: التقييمات",
+   "bullets": [],
+   "image": null
+  },
+  "27": {
+   "headline": "10 و18 تقييم",
+   "bullets": [],
+   "image": null
+  },
+  "28": {
+   "headline": "ناس اشترت فعلًا",
+   "bullets": [],
+   "image": null
+  },
+  "29": {
+   "headline": "سادس حاجة: السعر",
+   "bullets": [],
+   "image": null
+  },
+  "30": {
+   "headline": "الفرق مش صغير",
+   "bullets": [],
+   "image": null
+  },
+  "31": {
+   "headline": "العمر الطويل",
+   "bullets": [
+    "الفرق بيتوزع"
+   ],
+   "image": null
+  },
+  "32": {
+   "headline": "الفرق لازم يبان",
+   "bullets": [],
+   "image": null
+  },
+  "33": {
+   "headline": "نجاوب مباشرة",
+   "bullets": [],
+   "image": null
+  },
+  "34": {
+   "headline": "عيلة كبيرة",
+   "bullets": [
+    "الواط والسعة يفرقوا"
+   ],
+   "image": null
+  },
+  "35": {
+   "headline": "كوباية واحدة",
+   "bullets": [
+    "الأرخص تكفي"
+   ],
+   "image": null
+  },
+  "36": {
+   "headline": "الثقة في الضمان",
+   "bullets": [],
+   "image": null
+  },
+  "37": {
+   "headline": "بتتدفع مرة",
+   "bullets": [
+    "والفرق كبير"
+   ],
+   "image": null
+  },
+  "38": {
+   "headline": "استهلاك الكهربا",
+   "bullets": [],
+   "image": null
+  },
+  "39": {
+   "headline": "أسرع بكهربا أكتر",
+   "bullets": [],
+   "image": null
+  },
+  "40": {
+   "headline": "المجموع قريب",
+   "bullets": [],
+   "image": null
+  },
+  "41": {
+   "headline": "الكهربا مش سبب",
+   "bullets": [],
+   "image": null
+  },
+  "42": {
+   "headline": "السبب: السعة والضمان",
+   "bullets": [],
+   "image": null
+  },
+  "43": {
+   "headline": "مالهاش علاقة بالسعر",
+   "bullets": [
+    "علاقة باحتياجك"
+   ],
+   "image": null
+  },
+  "44": {
+   "headline": "غلاية عيلة ولا فرد؟",
+   "bullets": [],
+   "image": null
+  },
+  "45": {
+   "headline": "عيلة: السعر ليه معنى",
+   "bullets": [],
+   "image": null
+  },
+  "46": {
+   "headline": "فرد: الفرق في جيبك",
+   "bullets": [],
+   "image": null
+  },
+  "47": {
+   "headline": "الاتنين ستانلس",
+   "bullets": [
+    "نفس الأمان"
+   ],
+   "image": null
+  },
+  "48": {
+   "headline": "اللي مش موجود",
+   "bullets": [
+    "مؤشر حرارة"
+   ],
+   "image": null
+  },
+  "49": {
+   "headline": "محتاجه؟ دوّر تاني",
+   "bullets": [],
+   "image": null
+  },
+  "50": {
+   "headline": "من صفحة المنتج",
+   "bullets": [
+    "وقت البناء"
+   ],
+   "image": null
+  },
+  "51": {
+   "headline": "بتتغير",
+   "bullets": [
+    "لحظة القراءة"
+   ],
+   "image": null
+  },
+  "52": {
+   "headline": "الفرق 2,170 جنيه",
+   "bullets": [
+    "اللي دفعناه"
+   ],
+   "image": null
+  }
+ }
+}

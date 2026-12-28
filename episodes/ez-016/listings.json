@@ -1,7 +1,7 @@
 {
  "read_at": "2026-12-28T12:46:00+02:00",
  "footer": "الأسعار من صفحات المنتج على جوميا، قراءة 28 ديسمبر 2026 الساعة 12:46 القاهرة — لحظة قراءة، وبتتغير",
- "hero": "img/philips.jpg",
+ "hero": "img/hoho.jpg",
  "channel": "ezaytekhtar",
  "template": "accessories_price_spread",
  "default_card": "product",
@@ -50,5 +50,7 @@
    "url": "https://www.jumia.com.eg/ar/hoho-stainless-steel-electric-kettle-1.8l-silver-ho-st1.8-130502589.html",
    "note": "قراءة 28 ديسمبر 2026 12:46 القاهرة: EGP 329.00 وكان EGP 399.00، الصفحة بتقول In stock، 18 تقييم موثق، تقييم البائع 96%، 1.8 لتر، 1500 واط، ستانلس ستيل، موديل HO-ST-1.8، بلد المنشأ مصر."
   }
- ]
+ ],
+ "featured": "hoho",
+ "featured_note": "المنتج المميز هوهو: الصفحة بتقول In stock. فيليبس عليها 1 units left، فهي في المقارنة بس ومش محور الحلقة (main، 28 ديسمبر)."
 }

@@ -1,0 +1,234 @@
+{
+ "note": "كارت لكل سطر منطوق. كل كلمة هنا مأخوذة من السطر في narration.json.",
+ "badge": "أول مرة أعرف",
+ "label": "",
+ "footnote": "",
+ "cards": {
+  "00": {
+   "headline": "أعلى نقطة في مصر فين؟",
+   "bullets": [],
+   "image": "img/peak.jpg",
+   "one_question": true
+  },
+  "01": {
+   "headline": "جبل كاترين، جنوب سيناء",
+   "bullets": [],
+   "image": null
+  },
+  "02": {
+   "headline": "الرقم المشهور",
+   "bullets": [],
+   "image": null
+  },
+  "03": {
+   "headline": "ومصادر بتقول رقم تاني",
+   "bullets": [],
+   "image": null
+  },
+  "04": {
+   "headline": "الفرق في القياس",
+   "bullets": [],
+   "image": null
+  },
+  "05": {
+   "headline": "رادار، وجهاز في المكان",
+   "bullets": [],
+   "image": null
+  },
+  "06": {
+   "headline": "الرقم بيتحرك، والقمة واحدة",
+   "bullets": [],
+   "image": null
+  },
+  "07": {
+   "headline": "جبل موسى",
+   "bullets": [],
+   "image": null
+  },
+  "08": {
+   "headline": "أقل من كاترين",
+   "bullets": [],
+   "image": null
+  },
+  "09": {
+   "headline": "ومع كده هو المشهور",
+   "bullets": [],
+   "image": null
+  },
+  "10": {
+   "headline": "الأقرب للدير، وأسهل",
+   "bullets": [],
+   "image": null
+  },
+  "11": {
+   "headline": "تاني أعلى قمة",
+   "bullets": [],
+   "image": null
+  },
+  "12": {
+   "headline": "وده طبيعي في الجبال",
+   "bullets": [],
+   "image": null
+  },
+  "13": {
+   "headline": "نفس الكتلة: جرانيت سيناء",
+   "bullets": [],
+   "image": null
+  },
+  "14": {
+   "headline": "أعلى مصر في ركن واحد",
+   "bullets": [],
+   "image": null
+  },
+  "15": {
+   "headline": "مش الصحرا الغربية ولا الدلتا",
+   "bullets": [],
+   "image": null
+  },
+  "16": {
+   "headline": "الطرف التاني",
+   "bullets": [],
+   "image": null
+  },
+  "17": {
+   "headline": "منخفض القطارة",
+   "bullets": [],
+   "image": null
+  },
+  "18": {
+   "headline": "من القاع للقمة",
+   "bullets": [],
+   "image": null
+  },
+  "19": {
+   "headline": "أكبر من ارتفاع أي جبل",
+   "bullets": [],
+   "image": null
+  },
+  "20": {
+   "headline": "مصر بين الرقمين",
+   "bullets": [],
+   "image": null
+  },
+  "21": {
+   "headline": "سيناء مش كلها جبال",
+   "bullets": [],
+   "image": null
+  },
+  "22": {
+   "headline": "شمال رملي وجنوب جرانيت",
+   "bullets": [],
+   "image": null
+  },
+  "23": {
+   "headline": "الجو بيفرق كمان",
+   "bullets": [],
+   "image": null
+  },
+  "24": {
+   "headline": "الجنوب أعلى، والجو أبرد",
+   "bullets": [],
+   "image": null
+  },
+  "25": {
+   "headline": "أبرد من القاهرة",
+   "bullets": [],
+   "image": null
+  },
+  "26": {
+   "headline": "دير سانت كاترين",
+   "bullets": [],
+   "image": null
+  },
+  "27": {
+   "headline": "محمية سانت كاترين",
+   "bullets": [],
+   "image": null
+  },
+  "28": {
+   "headline": "مشي طويل",
+   "bullets": [],
+   "image": null
+  },
+  "29": {
+   "headline": "الطلوع ساعات، والنزول أسرع",
+   "bullets": [],
+   "image": null
+  },
+  "30": {
+   "headline": "يشوف سيناء من فوق",
+   "bullets": [],
+   "image": null
+  },
+  "31": {
+   "headline": "خط واحد بين الجبال والسهل",
+   "bullets": [],
+   "image": null
+  },
+  "32": {
+   "headline": "الاسم بيلخبط الناس",
+   "bullets": [],
+   "image": null
+  },
+  "33": {
+   "headline": "تلات قمم في نفس المكان",
+   "bullets": [],
+   "image": null
+  },
+  "34": {
+   "headline": "الأعلى كاترين، والأشهر موسى",
+   "bullets": [],
+   "image": null
+  },
+  "35": {
+   "headline": "الشهرة مش بالارتفاع",
+   "bullets": [],
+   "image": null
+  },
+  "36": {
+   "headline": "الشهرة بالحكاية والطريق",
+   "bullets": [],
+   "image": null
+  },
+  "37": {
+   "headline": "الجواب: جبل كاترين",
+   "bullets": [],
+   "image": null
+  },
+  "38": {
+   "headline": "الرقم ومعاه مصدره",
+   "bullets": [],
+   "image": null
+  },
+  "39": {
+   "headline": "الأشهر ومصادر بتقول",
+   "bullets": [],
+   "image": null
+  },
+  "40": {
+   "headline": "الاتنين صح",
+   "bullets": [],
+   "image": null
+  },
+  "41": {
+   "headline": "جبل أعلى",
+   "bullets": [],
+   "image": null
+  },
+  "42": {
+   "headline": "ومنخفض تحت البحر",
+   "bullets": [],
+   "image": null
+  },
+  "43": {
+   "headline": "تحت وفوق",
+   "bullets": [],
+   "image": null
+  },
+  "44": {
+   "headline": "مدى بلد",
+   "bullets": [],
+   "image": null
+  }
+ }
+}

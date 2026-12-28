@@ -41,5 +41,15 @@
   "author": "Gerd Eichmann",
   "license": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Sinai-Mosesberg-168-Blick_zum_Katharinenberg-2009-gje.jpg"
+ },
+ "prot_area_km2": {
+  "url": "https://datazone.birdlife.org/site/factsheet/6211-st-katherine-protectorate",
+  "read_at": "2026-12-28",
+  "quote": "Area 4,713.277 km²"
+ },
+ "prominence_m": {
+  "url": "https://en.wikipedia.org/wiki/Mount_Catherine",
+  "read_at": "2026-12-28",
+  "quote": "Prominence 2,420 m (7,940 ft)"
  }
 }

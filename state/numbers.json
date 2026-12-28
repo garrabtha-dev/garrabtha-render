@@ -1,168 +1,172 @@
 {
- "read_at": "2026-12-27T19:14:27Z",
- "date": "2026-12-27",
+ "read_at": "2026-12-28T19:18:37Z",
+ "date": "2026-12-28",
  "channels": {
   "ezaytekhtar": {
    "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
    "subscribers": 3,
-   "channel_views_cached": 7967,
-   "videos_total": 132,
-   "watch_date": "2026-12-26",
+   "channel_views_cached": 8100,
+   "videos_total": 134,
+   "watch_date": "2026-12-27",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 21.0,
-   "views_latest": 142,
+   "watch_minutes_latest": 33.0,
+   "views_latest": 184,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-24",
+   "watch_date_latest": "2026-12-25",
    "watch_window_7d": [
-    "2026-12-18",
-    "2026-12-24"
+    "2026-12-19",
+    "2026-12-25"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-24",
-   "watch_minutes_7d": 155.0,
-   "views_7d": 839,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-25",
+   "watch_minutes_7d": 154.0,
+   "views_7d": 886,
    "subs_gained_7d": 1,
-   "subs_per_1000_views_7d": 1.19,
-   "videos": 147,
-   "views_sum": 8058,
+   "subs_per_1000_views_7d": 1.13,
+   "videos_all": 149,
+   "videos": 134,
+   "views_sum": 8173,
    "today": [
     {
-     "id": "PNptdVBiHvw",
+     "id": "SgHs_3vgVFI",
      "privacy": "public",
-     "views": 1,
+     "views": 3,
      "likes": 0,
-     "published": "2026-12-27T14:00:03Z",
-     "title": "دفاية 2200 واط أرخص من 1600: بتدفع في إيه؟"
+     "published": "2026-12-28T14:00:16Z",
+     "title": "غلايتين ستانلس: الفرق الكبير في السعر بيدفع في إيه؟"
     },
     {
-     "id": "Fxoq-iCXdaQ",
+     "id": "qj_kpinuXG4",
      "privacy": "public",
-     "views": 70,
+     "views": 56,
      "likes": 0,
-     "published": "2026-12-27T14:00:24Z",
-     "title": "الأرخص واطه أعلى: بتدفع في إيه؟"
+     "published": "2026-12-28T14:00:26Z",
+     "title": "فيليبس وهوهو: الفرق في إيه؟"
     }
    ]
   },
   "awelmarra-eg": {
    "channel_id": "UCXm8vdv9eljhySa9HjHPaOQ",
    "subscribers": 3,
-   "channel_views_cached": 10335,
-   "videos_total": 78,
-   "watch_date": "2026-12-26",
-   "watch_minutes_error": "analytics 500: {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"errors\": [\n      {\n        \"message\": \"Internal error encountered.\",\n        \"domain\": \"global\",\n        \"reason\": \"backendError\"\n      }\n    ],\n    \"status\": \"INTERNAL\"\n  }\n}\n",
-   "watch_minutes_latest": 6.0,
-   "views_latest": 134,
-   "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-24",
+   "channel_views_cached": 10696,
+   "videos_total": 80,
+   "watch_date": "2026-12-27",
+   "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
+   "watch_minutes_latest": 1.0,
+   "views_latest": 48,
+   "subs_gained_latest": 1,
+   "watch_date_latest": "2026-12-25",
    "watch_window_7d": [
-    "2026-12-18",
-    "2026-12-24"
+    "2026-12-19",
+    "2026-12-25"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-24",
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-25",
    "watch_minutes_7d": 108.0,
-   "views_7d": 2819,
-   "subs_gained_7d": 0,
-   "subs_per_1000_views_7d": 0.0,
-   "videos": 83,
-   "views_sum": 10496,
+   "views_7d": 2850,
+   "subs_gained_7d": 1,
+   "subs_per_1000_views_7d": 0.35,
+   "videos_all": 85,
+   "videos": 80,
+   "views_sum": 10859,
    "today": [
     {
-     "id": "EncRmHXRrAM",
+     "id": "aicbYKnDC5s",
      "privacy": "public",
-     "views": 156,
-     "likes": 1,
-     "published": "2026-12-27T16:00:00Z",
-     "title": "من مياه الأرض: قد إيه ينفع نشربه؟"
+     "views": 154,
+     "likes": 4,
+     "published": "2026-12-28T16:00:30Z",
+     "title": "أعلى نقطة في مصر مش الجبل المشهور"
     },
     {
-     "id": "HxwflmkPDdE",
+     "id": "pA3BzEe8Dnw",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-27T16:00:24Z",
-     "title": "من مياه الأرض: قد إيه ينفع نشربه؟"
+     "published": "2026-12-28T16:00:38Z",
+     "title": "أعلى نقطة في مصر مش الجبل المشهور"
     }
    ]
   },
   "ganyahziyada": {
    "channel_id": "UCUyFKrHzfTXHlo7dj-HFqjw",
    "subscribers": 0,
-   "channel_views_cached": 5269,
-   "videos_total": 70,
-   "watch_date": "2026-12-26",
+   "channel_views_cached": 5309,
+   "videos_total": 72,
+   "watch_date": "2026-12-27",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 7.0,
-   "views_latest": 165,
+   "watch_minutes_latest": 1.0,
+   "views_latest": 14,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-24",
+   "watch_date_latest": "2026-12-25",
    "watch_window_7d": [
-    "2026-12-18",
-    "2026-12-24"
+    "2026-12-19",
+    "2026-12-25"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-24",
-   "watch_minutes_7d": 46.0,
-   "views_7d": 1196,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-25",
+   "watch_minutes_7d": 45.0,
+   "views_7d": 1121,
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
-   "videos": 81,
-   "views_sum": 5268,
+   "videos_all": 83,
+   "videos": 72,
+   "views_sum": 5319,
    "today": [
     {
-     "id": "MR5VGP3zmYc",
-     "privacy": "public",
-     "views": 8,
-     "likes": 0,
-     "published": "2026-12-27T18:00:03Z",
-     "title": "الكبيرة أوفر؟ الحساب بيقول لأ"
-    },
-    {
-     "id": "fFZs_MCUnUs",
+     "id": "u-1nWiWeH1w",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-27T18:00:05Z",
-     "title": "العبوة الكبيرة أوفر؟ الحساب بيقول حاجة تانية"
+     "published": "2026-12-28T18:00:11Z",
+     "title": "نفس السائل، حجمين: مين أرخص في اللتر؟"
+    },
+    {
+     "id": "SxG-DHJvRIo",
+     "privacy": "public",
+     "views": 2,
+     "likes": 0,
+     "published": "2026-12-28T18:00:30Z",
+     "title": "الصغيرة ولا الكبيرة: مين أرخص في اللتر؟"
     }
    ]
   },
   "sakina-egypt": {
    "channel_id": "UCxC-3g835bzMyIvTZ5Ba-Ag",
-   "subscribers": 20,
-   "channel_views_cached": 6647,
-   "videos_total": 19,
-   "watch_date": "2026-12-26",
+   "subscribers": 22,
+   "channel_views_cached": 7258,
+   "videos_total": 21,
+   "watch_date": "2026-12-27",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 39.0,
-   "views_latest": 509,
-   "subs_gained_latest": 1,
-   "watch_date_latest": "2026-12-23",
+   "watch_minutes_latest": 49.0,
+   "views_latest": 604,
+   "subs_gained_latest": 0,
+   "watch_date_latest": "2026-12-25",
    "watch_window_7d": [
-    "2026-12-17",
-    "2026-12-23"
+    "2026-12-19",
+    "2026-12-25"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-23",
-   "watch_minutes_7d": 265.0,
-   "views_7d": 3600,
-   "subs_gained_7d": 10,
-   "subs_per_1000_views_7d": 2.78,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-25",
+   "watch_minutes_7d": 336.0,
+   "views_7d": 4705,
+   "subs_gained_7d": 13,
+   "subs_per_1000_views_7d": 2.76,
+   "videos_all": 23,
    "videos": 21,
-   "views_sum": 6834,
+   "views_sum": 7250,
    "today": [
     {
-     "id": "OdasUTC1sZA",
+     "id": "lbaNvgfqrUw",
      "privacy": "private",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-27T07:30:05Z",
-     "title": "الدعاء محتاج واسطة؟ الآية بترد"
+     "published": "2026-12-28T06:19:14Z",
+     "title": "كلمة طيبة ولا صدقة بجرح؟ الآية بتحكم"
     },
     {
-     "id": "NuNtmNdtpwM",
+     "id": "F8UWq6KPxwM",
      "privacy": "private",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-27T07:30:08Z",
-     "title": "الدعاء محتاج واسطة؟"
+     "published": "2026-12-28T06:19:17Z",
+     "title": "كلمة طيبة ولا صدقة بجرح؟"
     }
    ]
   }

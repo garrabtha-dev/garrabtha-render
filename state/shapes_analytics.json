@@ -5,6 +5,24 @@
   "to": "2026-12-28",
   "basis": "each video's own publication date to today, from YouTube Analytics; not lifetime, not a normalised 24h"
  },
+ "reach_reports": {
+  "ezaytekhtar": {
+   "state": "error",
+   "detail": "HTTP Error 403: Forbidden"
+  },
+  "awelmarra-eg": {
+   "state": "error",
+   "detail": "HTTP Error 403: Forbidden"
+  },
+  "ganyahziyada": {
+   "state": "error",
+   "detail": "HTTP Error 403: Forbidden"
+  },
+  "sakina-egypt": {
+   "state": "error",
+   "detail": "HTTP Error 403: Forbidden"
+  }
+ },
  "rows": [
   {
    "channel": "awelmarra-eg",
@@ -20,7 +38,13 @@
    "avg_view_percent": 43.9,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 5,
+    "SHORTS": 108
+   },
+   "views_from_surfaces": 5
   },
   {
    "channel": "awelmarra-eg",
@@ -36,7 +60,11 @@
    "avg_view_percent": 0.0,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0
+   },
+   "views_from_surfaces": 0
   },
   {
    "channel": "awelmarra-eg",
@@ -52,7 +80,11 @@
    "avg_view_percent": 0.0,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0
+   },
+   "views_from_surfaces": 0
   },
   {
    "channel": "awelmarra-eg",
@@ -68,7 +100,15 @@
    "avg_view_percent": 59.1,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 5,
+    "YT_OTHER_PAGE": 0,
+    "SHORTS": 46
+   },
+   "views_from_surfaces": 5
   },
   {
    "channel": "awelmarra-eg",
@@ -84,7 +124,11 @@
    "avg_view_percent": 0.0,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 1
+   },
+   "views_from_surfaces": 0
   },
   {
    "channel": "awelmarra-eg",
@@ -100,7 +144,14 @@
    "avg_view_percent": 61.6,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 13,
+    "YT_OTHER_PAGE": 1,
+    "SHORTS": 522
+   },
+   "views_from_surfaces": 13
   },
   {
    "channel": "awelmarra-eg",
@@ -116,7 +167,13 @@
    "avg_view_percent": 40.0,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 1,
+    "SHORTS": 110
+   },
+   "views_from_surfaces": 1
   },
   {
    "channel": "awelmarra-eg",
@@ -132,7 +189,11 @@
    "avg_view_percent": 0.0,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0
+   },
+   "views_from_surfaces": 0
   },
   {
    "channel": "awelmarra-eg",
@@ -148,7 +209,12 @@
    "avg_view_percent": 60.0,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "YT_SEARCH": 1,
+    "SHORTS": 36
+   },
+   "views_from_surfaces": 1
   },
   {
    "channel": "ezaytekhtar",
@@ -164,7 +230,12 @@
    "avg_view_percent": 10.5,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 2,
+    "YT_SEARCH": 2
+   },
+   "views_from_surfaces": 2
   },
   {
    "channel": "ezaytekhtar",
@@ -180,7 +251,14 @@
    "avg_view_percent": 94.7,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 4,
+    "YT_SEARCH": 2,
+    "EXT_URL": 2,
+    "SHORTS": 48
+   },
+   "views_from_surfaces": 2
   },
   {
    "channel": "ezaytekhtar",
@@ -196,7 +274,12 @@
    "avg_view_percent": 6.4,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 2,
+    "YT_SEARCH": 3
+   },
+   "views_from_surfaces": 3
   },
   {
    "channel": "ezaytekhtar",
@@ -212,7 +295,13 @@
    "avg_view_percent": 130.7,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 4,
+    "YT_SEARCH": 12,
+    "SHORTS": 22
+   },
+   "views_from_surfaces": 12
   },
   {
    "channel": "ezaytekhtar",
@@ -228,7 +317,13 @@
    "avg_view_percent": 74.1,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 2,
+    "YT_SEARCH": 8,
+    "SHORTS": 8
+   },
+   "views_from_surfaces": 8
   },
   {
    "channel": "ezaytekhtar",
@@ -244,7 +339,12 @@
    "avg_view_percent": 0.0,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 4
+   },
+   "views_from_surfaces": 4
   },
   {
    "channel": "ezaytekhtar",
@@ -260,7 +360,13 @@
    "avg_view_percent": 45.2,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 1,
+    "YT_SEARCH": 1,
+    "SHORTS": 9
+   },
+   "views_from_surfaces": 1
   },
   {
    "channel": "ezaytekhtar",
@@ -276,7 +382,11 @@
    "avg_view_percent": 1.7,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 1
+   },
+   "views_from_surfaces": 0
   },
   {
    "channel": "ezaytekhtar",
@@ -292,7 +402,13 @@
    "avg_view_percent": 57.7,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 6,
+    "SHORTS": 29
+   },
+   "views_from_surfaces": 6
   },
   {
    "channel": "ezaytekhtar",
@@ -308,7 +424,11 @@
    "avg_view_percent": 0.0,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0
+   },
+   "views_from_surfaces": 0
   },
   {
    "channel": "ezaytekhtar",
@@ -324,7 +444,12 @@
    "avg_view_percent": 93.3,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SHORTS": 49
+   },
+   "views_from_surfaces": 0
   },
   {
    "channel": "ezaytekhtar",
@@ -340,7 +465,11 @@
    "avg_view_percent": 0.0,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0
+   },
+   "views_from_surfaces": 0
   },
   {
    "channel": "ezaytekhtar",
@@ -356,7 +485,13 @@
    "avg_view_percent": 65.3,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 6,
+    "SHORTS": 118
+   },
+   "views_from_surfaces": 6
   },
   {
    "channel": "ganyahziyada",
@@ -372,7 +507,13 @@
    "avg_view_percent": 48.8,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 3,
+    "SHORTS": 64
+   },
+   "views_from_surfaces": 3
   },
   {
    "channel": "ganyahziyada",
@@ -388,7 +529,11 @@
    "avg_view_percent": 0.0,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0
+   },
+   "views_from_surfaces": 0
   },
   {
    "channel": "ganyahziyada",
@@ -404,7 +549,13 @@
    "avg_view_percent": 122.4,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 5,
+    "SHORTS": 153
+   },
+   "views_from_surfaces": 5
   },
   {
    "channel": "ganyahziyada",
@@ -420,7 +571,12 @@
    "avg_view_percent": 0.9,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "RELATED_VIDEO": 1
+   },
+   "views_from_surfaces": 1
   },
   {
    "channel": "ganyahziyada",
@@ -436,7 +592,14 @@
    "avg_view_percent": 54.4,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 1,
+    "YT_OTHER_PAGE": 0,
+    "SHORTS": 106
+   },
+   "views_from_surfaces": 1
   },
   {
    "channel": "ganyahziyada",
@@ -452,7 +615,12 @@
    "avg_view_percent": 0.0,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 1
+   },
+   "views_from_surfaces": 1
   },
   {
    "channel": "ganyahziyada",
@@ -468,7 +636,13 @@
    "avg_view_percent": 36.5,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 4,
+    "SHORTS": 108
+   },
+   "views_from_surfaces": 4
   },
   {
    "channel": "ganyahziyada",
@@ -484,7 +658,13 @@
    "avg_view_percent": 63.2,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 1,
+    "SHORTS": 145
+   },
+   "views_from_surfaces": 1
   },
   {
    "channel": "ganyahziyada",
@@ -500,7 +680,11 @@
    "avg_view_percent": 2.6,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "RELATED_VIDEO": 2
+   },
+   "views_from_surfaces": 2
   },
   {
    "channel": "sakina-egypt",
@@ -516,7 +700,12 @@
    "avg_view_percent": 2.9,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "RELATED_VIDEO": 3
+   },
+   "views_from_surfaces": 3
   },
   {
    "channel": "sakina-egypt",
@@ -532,7 +721,13 @@
    "avg_view_percent": 83.1,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 3,
+    "SHORTS": 232
+   },
+   "views_from_surfaces": 3
   },
   {
    "channel": "sakina-egypt",
@@ -548,7 +743,13 @@
    "avg_view_percent": 19.7,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 1,
+    "RELATED_VIDEO": 1
+   },
+   "views_from_surfaces": 1
   },
   {
    "channel": "sakina-egypt",
@@ -564,7 +765,13 @@
    "avg_view_percent": 145.2,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 17,
+    "SHORTS": 976
+   },
+   "views_from_surfaces": 17
   },
   {
    "channel": "sakina-egypt",
@@ -580,7 +787,14 @@
    "avg_view_percent": 73.5,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 15,
+    "YT_OTHER_PAGE": 2,
+    "SHORTS": 389
+   },
+   "views_from_surfaces": 15
   },
   {
    "channel": "sakina-egypt",
@@ -596,7 +810,12 @@
    "avg_view_percent": 6.4,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "RELATED_VIDEO": 2
+   },
+   "views_from_surfaces": 2
   },
   {
    "channel": "sakina-egypt",
@@ -612,7 +831,11 @@
    "avg_view_percent": 0.0,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0
+   },
+   "views_from_surfaces": 0
   },
   {
    "channel": "sakina-egypt",
@@ -628,7 +851,14 @@
    "avg_view_percent": 89.3,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 14,
+    "YT_OTHER_PAGE": 0,
+    "SHORTS": 499
+   },
+   "views_from_surfaces": 14
   },
   {
    "channel": "sakina-egypt",
@@ -644,7 +874,14 @@
    "avg_view_percent": 71.2,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 13,
+    "YT_OTHER_PAGE": 2,
+    "SHORTS": 501
+   },
+   "views_from_surfaces": 13
   },
   {
    "channel": "sakina-egypt",
@@ -660,7 +897,11 @@
    "avg_view_percent": 0.0,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0
+   },
+   "views_from_surfaces": 0
   },
   {
    "channel": "sakina-egypt",
@@ -676,7 +917,15 @@
    "avg_view_percent": 123.2,
    "impressions": 0,
    "impressions_ctr": 0.0,
-   "has_impressions_row": false
+   "has_impressions_row": false,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 1,
+    "YT_SEARCH": 7,
+    "YT_OTHER_PAGE": 1,
+    "SHORTS": 575
+   },
+   "views_from_surfaces": 8
   }
  ],
  "summary": {
@@ -879,5 +1128,5 @@
   }
  ],
  "errors": [],
- "read_at": "2026-12-28T19:12+00:00"
+ "read_at": "2026-12-28T19:14+00:00"
 }

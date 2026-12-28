@@ -1,0 +1,748 @@
+{
+ "window": {
+  "from": "2026-12-20",
+  "to": "2026-12-28",
+  "basis": "each video's own publication date to today, from YouTube Analytics; not lifetime, not a normalised 24h"
+ },
+ "rows": [
+  {
+   "channel": "awelmarra-eg",
+   "id": "5kcCTcQ0U0w",
+   "title": "شلالات الريان: مياهها جاية منين؟",
+   "published_at": "2026-12-20T16:27:48Z",
+   "seconds": 15,
+   "shape": "short",
+   "views": 113,
+   "minutes_watched": 3.0,
+   "hours_watched": 0.05,
+   "avg_view_seconds": 6.0,
+   "avg_view_percent": 43.9
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "uyOWy8pIq38",
+   "title": "شلالات الريان: مياهها جاية منين؟",
+   "published_at": "2026-12-20T16:27:48Z",
+   "seconds": 326,
+   "shape": "long",
+   "views": 0,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 0.0,
+   "avg_view_percent": 0.0
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "cAqNa4YkY_I",
+   "title": "ليه النيل بيلف غرب عند قنا؟",
+   "published_at": "2026-12-22T08:23:51Z",
+   "seconds": 363,
+   "shape": "long",
+   "views": 0,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 0.0,
+   "avg_view_percent": 0.0
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "zDNyGKKvkC4",
+   "title": "ليه النيل بيلف غرب عند قنا؟",
+   "published_at": "2026-12-22T08:23:52Z",
+   "seconds": 14,
+   "shape": "short",
+   "views": 52,
+   "minutes_watched": 1.0,
+   "hours_watched": 0.02,
+   "avg_view_seconds": 8.0,
+   "avg_view_percent": 59.1
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "KE6HCm62_io",
+   "title": "السبخة مالحة ليه من غير بحر؟",
+   "published_at": "2026-12-23T05:18:17Z",
+   "seconds": 356,
+   "shape": "long",
+   "views": 1,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 0.0,
+   "avg_view_percent": 0.0
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "nUqI3QWgkMM",
+   "title": "السبخة مالحة ليه من غير بحر؟",
+   "published_at": "2026-12-23T05:18:18Z",
+   "seconds": 16,
+   "shape": "short",
+   "views": 537,
+   "minutes_watched": 23.0,
+   "hours_watched": 0.38,
+   "avg_view_seconds": 9.0,
+   "avg_view_percent": 61.6
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "mqVouTAC8no",
+   "title": "ليه عيون سيوة سخنة؟",
+   "published_at": "2026-12-24T16:00:21Z",
+   "seconds": 17,
+   "shape": "short",
+   "views": 111,
+   "minutes_watched": 4.0,
+   "hours_watched": 0.07,
+   "avg_view_seconds": 6.0,
+   "avg_view_percent": 40.0
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "v8vzoYfvrFs",
+   "title": "ليه عيون سيوة سخنة؟",
+   "published_at": "2026-12-24T16:00:36Z",
+   "seconds": 349,
+   "shape": "long",
+   "views": 0,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 0.0,
+   "avg_view_percent": 0.0
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "2HU4NUJqLW8",
+   "title": "الندى على الرمل: المية جاية من الهوا",
+   "published_at": "2026-12-25T16:00:11Z",
+   "seconds": 14,
+   "shape": "short",
+   "views": 37,
+   "minutes_watched": 1.0,
+   "hours_watched": 0.02,
+   "avg_view_seconds": 8.0,
+   "avg_view_percent": 60.0
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "7KXfMXo-PD4",
+   "title": "دفاية 2300 وات لبيت بيستهلك 150 كيلو: حوالي 332 جنيه في الشهر",
+   "published_at": "2026-12-20T20:53:58Z",
+   "seconds": 320,
+   "shape": "long",
+   "views": 4,
+   "minutes_watched": 1.0,
+   "hours_watched": 0.02,
+   "avg_view_seconds": 33.0,
+   "avg_view_percent": 10.5
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "DELwJ7YquDk",
+   "title": "دفاية 2300 وات لبيت بيستهلك 150 كيلو: حوالي 332 جنيه في الشهر",
+   "published_at": "2026-12-20T20:54:26Z",
+   "seconds": 14,
+   "shape": "short",
+   "views": 56,
+   "minutes_watched": 3.0,
+   "hours_watched": 0.05,
+   "avg_view_seconds": 13.0,
+   "avg_view_percent": 94.7
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "TD397H2o454",
+   "title": "دفاية 2300 وات لبيت بيستهلك 150 كيلو: حوالي 332 جنيه في الشهر",
+   "published_at": "2026-12-21T06:01:53Z",
+   "seconds": 319,
+   "shape": "long",
+   "views": 5,
+   "minutes_watched": 1.0,
+   "hours_watched": 0.02,
+   "avg_view_seconds": 20.0,
+   "avg_view_percent": 6.4
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "_SWuOOig_ps",
+   "title": "دفاية 2300 وات لبيت بيستهلك 150 كيلو: حوالي 332 جنيه في الشهر",
+   "published_at": "2026-12-21T06:02:18Z",
+   "seconds": 14,
+   "shape": "short",
+   "views": 38,
+   "minutes_watched": 3.0,
+   "hours_watched": 0.05,
+   "avg_view_seconds": 18.0,
+   "avg_view_percent": 130.7
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "Q5O4gzzc9UI",
+   "title": "12 جيجا رام: 4 حقيقية و8 موسّعة",
+   "published_at": "2026-12-21T07:03:03Z",
+   "seconds": 16,
+   "shape": "short",
+   "views": 18,
+   "minutes_watched": 1.0,
+   "hours_watched": 0.02,
+   "avg_view_seconds": 11.0,
+   "avg_view_percent": 74.1
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "W2Wmg4HnoN4",
+   "title": "تابلت 10.1 بوصة بـ6,469 ولا 8.7 بوصة بـ7,660: بتدفع أكتر لشاشة أصغر",
+   "published_at": "2026-12-21T07:03:40Z",
+   "seconds": 384,
+   "shape": "long",
+   "views": 4,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 0.0,
+   "avg_view_percent": 0.0
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "PJnQJiiE8tk",
+   "title": "الفرق بين مروحتين وأربع مراوح",
+   "published_at": "2026-12-23T14:00:10Z",
+   "seconds": 19,
+   "shape": "short",
+   "views": 11,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 8.0,
+   "avg_view_percent": 45.2
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "kp602rcGI5o",
+   "title": "تبريد اللابتوب: كام مروحة تحتاج فعلاً؟",
+   "published_at": "2026-12-23T14:00:46Z",
+   "seconds": 406,
+   "shape": "long",
+   "views": 1,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 6.0,
+   "avg_view_percent": 1.7
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "WHLUc2PtrWI",
+   "title": "الفرق بين بلوتوث 5.3 و5.4",
+   "published_at": "2026-12-24T14:00:06Z",
+   "seconds": 18,
+   "shape": "short",
+   "views": 36,
+   "minutes_watched": 1.0,
+   "hours_watched": 0.02,
+   "avg_view_seconds": 10.0,
+   "avg_view_percent": 57.7
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "fKaOO1GiNnI",
+   "title": "الغالي بياخد إيه زيادة؟ سماعتين والفرق كبير",
+   "published_at": "2026-12-24T14:00:11Z",
+   "seconds": 437,
+   "shape": "long",
+   "views": 0,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 0.0,
+   "avg_view_percent": 0.0
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "DI6_cxdNGYM",
+   "title": "الفرق بينهم... تدفع زيادة ليه؟",
+   "published_at": "2026-12-24T14:00:12Z",
+   "seconds": 20,
+   "shape": "short",
+   "views": 49,
+   "minutes_watched": 3.0,
+   "hours_watched": 0.05,
+   "avg_view_seconds": 18.0,
+   "avg_view_percent": 93.3
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "5lVfg-rlrKU",
+   "title": "إيربودز 5.3 وإيربودز 5.4: الفرق في إيه؟",
+   "published_at": "2026-12-24T14:00:32Z",
+   "seconds": 385,
+   "shape": "long",
+   "views": 0,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 0.0,
+   "avg_view_percent": 0.0
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "ce2_gt-EH0w",
+   "title": "غلاية استانلس ولا غلاية زجاج؟",
+   "published_at": "2026-12-25T14:00:11Z",
+   "seconds": 18,
+   "shape": "short",
+   "views": 124,
+   "minutes_watched": 5.0,
+   "hours_watched": 0.08,
+   "avg_view_seconds": 11.0,
+   "avg_view_percent": 65.3
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "aMLSFNxvD28",
+   "title": "ليه الصغيرة أغلى للجرام؟",
+   "published_at": "2026-12-20T13:27:23Z",
+   "seconds": 19,
+   "shape": "short",
+   "views": 67,
+   "minutes_watched": 1.0,
+   "hours_watched": 0.02,
+   "avg_view_seconds": 9.0,
+   "avg_view_percent": 48.8
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "ryOI46jS0x4",
+   "title": "معجون سيجنال: العبوة الكبيرة ليه أرخص للجرام؟",
+   "published_at": "2026-12-20T13:27:31Z",
+   "seconds": 364,
+   "shape": "long",
+   "views": 0,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 0.0,
+   "avg_view_percent": 0.0
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "H9xG3plDsaQ",
+   "title": "نفس الكيس تلات أسعار: مين الأرخص؟",
+   "published_at": "2026-12-21T14:28:31Z",
+   "seconds": 15,
+   "shape": "short",
+   "views": 158,
+   "minutes_watched": 8.0,
+   "hours_watched": 0.13,
+   "avg_view_seconds": 18.0,
+   "avg_view_percent": 122.4
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "NsrNw0HjLSY",
+   "title": "نفس كيس النسكافيه تلات أسعار: مين اللي بيدفع أكتر؟",
+   "published_at": "2026-12-21T14:28:31Z",
+   "seconds": 331,
+   "shape": "long",
+   "views": 1,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 2.0,
+   "avg_view_percent": 0.9
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "zVwzIyHNHIc",
+   "title": "سعر اللتر بيقول الحقيقة، مش حجم العبوة",
+   "published_at": "2026-12-22T12:15:15Z",
+   "seconds": 20,
+   "shape": "short",
+   "views": 107,
+   "minutes_watched": 4.0,
+   "hours_watched": 0.07,
+   "avg_view_seconds": 10.0,
+   "avg_view_percent": 54.4
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "tAm0JFV3tEM",
+   "title": "نفس المقاس ونفس العدد: الفرق في إيه؟",
+   "published_at": "2026-12-23T18:00:16Z",
+   "seconds": 333,
+   "shape": "long",
+   "views": 1,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 0.0,
+   "avg_view_percent": 0.0
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "2kfifABiZFE",
+   "title": "الفرق في الخط، مش في المقاس أو العدد",
+   "published_at": "2026-12-23T18:00:27Z",
+   "seconds": 18,
+   "shape": "short",
+   "views": 112,
+   "minutes_watched": 2.0,
+   "hours_watched": 0.03,
+   "avg_view_seconds": 6.0,
+   "avg_view_percent": 36.5
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "nkwC3rXkMFY",
+   "title": "الكبيرة أرخص للتر",
+   "published_at": "2026-12-24T18:00:07Z",
+   "seconds": 16,
+   "shape": "short",
+   "views": 152,
+   "minutes_watched": 6.0,
+   "hours_watched": 0.1,
+   "avg_view_seconds": 10.0,
+   "avg_view_percent": 63.2
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "tWqrUXznUbg",
+   "title": "الكبيرة أرخص للتر؟ الفرق بين عبوتين شامبو",
+   "published_at": "2026-12-24T18:00:13Z",
+   "seconds": 380,
+   "shape": "long",
+   "views": 2,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 9.0,
+   "avg_view_percent": 2.6
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "HH7xeA1frmI",
+   "title": "القلب بيسكن بإيه؟ الآية بتقول حاجة واحدة",
+   "published_at": "2026-12-21T05:20:08Z",
+   "seconds": 443,
+   "shape": "long",
+   "views": 3,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 12.0,
+   "avg_view_percent": 2.9
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "B1lxjJrO_C0",
+   "title": "القلب بيسكن بإيه؟ الآية بتقول حاجة واحدة",
+   "published_at": "2026-12-21T05:20:38Z",
+   "seconds": 12,
+   "shape": "short",
+   "views": 235,
+   "minutes_watched": 12.0,
+   "hours_watched": 0.2,
+   "avg_view_seconds": 9.0,
+   "avg_view_percent": 83.1
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "fVo5trb9ocI",
+   "title": "العسر مرة واليسر مرتين",
+   "published_at": "2026-12-22T14:19:01Z",
+   "seconds": 329,
+   "shape": "long",
+   "views": 2,
+   "minutes_watched": 2.0,
+   "hours_watched": 0.03,
+   "avg_view_seconds": 64.0,
+   "avg_view_percent": 19.7
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "wuaLyJK6KNs",
+   "title": "العسر مرة واليسر مرتين",
+   "published_at": "2026-12-22T14:19:03Z",
+   "seconds": 7,
+   "shape": "short",
+   "views": 993,
+   "minutes_watched": 45.0,
+   "hours_watched": 0.75,
+   "avg_view_seconds": 10.0,
+   "avg_view_percent": 145.2
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "5TYGd3iSClo",
+   "title": "الآية ما قالت سامحه.. قالت: ادفع",
+   "published_at": "2026-12-22T20:32:59Z",
+   "seconds": 18,
+   "shape": "short",
+   "views": 406,
+   "minutes_watched": 23.0,
+   "hours_watched": 0.38,
+   "avg_view_seconds": 13.0,
+   "avg_view_percent": 73.5
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "xaGhNYvgPAs",
+   "title": "الآية ما قالت سامحه.. قالت: ادفع",
+   "published_at": "2026-12-22T20:33:04Z",
+   "seconds": 382,
+   "shape": "long",
+   "views": 2,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 24.0,
+   "avg_view_percent": 6.4
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "582kQ3YRJxQ",
+   "title": "يومك الوحش مش مخصوص ليك",
+   "published_at": "2026-12-23T20:00:30Z",
+   "seconds": 353,
+   "shape": "long",
+   "views": 0,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 0.0,
+   "avg_view_percent": 0.0
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "quk-infQyRY",
+   "title": "الآية نهت عن إيه؟",
+   "published_at": "2026-12-23T20:00:36Z",
+   "seconds": 19,
+   "shape": "short",
+   "views": 513,
+   "minutes_watched": 39.0,
+   "hours_watched": 0.65,
+   "avg_view_seconds": 16.0,
+   "avg_view_percent": 89.3
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "skMJvDf40jU",
+   "title": "الغرض إيه؟",
+   "published_at": "2026-12-24T20:00:09Z",
+   "seconds": 15,
+   "shape": "short",
+   "views": 530,
+   "minutes_watched": 22.0,
+   "hours_watched": 0.37,
+   "avg_view_seconds": 10.0,
+   "avg_view_percent": 71.2
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "RDaCLHJJaGg",
+   "title": "اختلافنا الغرض منه إيه؟",
+   "published_at": "2026-12-24T20:00:22Z",
+   "seconds": 340,
+   "shape": "long",
+   "views": 0,
+   "minutes_watched": 0.0,
+   "hours_watched": 0.0,
+   "avg_view_seconds": 0.0,
+   "avg_view_percent": 0.0
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "d-ISRwSy7Ck",
+   "title": "الذكر الكثير إمتى؟",
+   "published_at": "2026-12-25T20:00:32Z",
+   "seconds": 18,
+   "shape": "short",
+   "views": 584,
+   "minutes_watched": 49.0,
+   "hours_watched": 0.82,
+   "avg_view_seconds": 22.0,
+   "avg_view_percent": 123.2
+  }
+ ],
+ "summary": {
+  "long": {
+   "n": 19,
+   "views_median": 1,
+   "hours_median": 0.0,
+   "hours_total": 0.07,
+   "avg_view_seconds_median": 0.0,
+   "avg_view_percent_median": 0.0
+  },
+  "short": {
+   "n": 23,
+   "views_median": 112,
+   "hours_median": 0.07,
+   "hours_total": 4.33,
+   "avg_view_seconds_median": 10.0,
+   "avg_view_percent_median": 65.3
+  },
+  "mid": {
+   "n": 0
+  }
+ },
+ "pending": [
+  {
+   "channel": "ezaytekhtar",
+   "id": "qj_kpinuXG4",
+   "published_at": "2026-12-28T14:00:26Z",
+   "seconds": 20,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "SgHs_3vgVFI",
+   "published_at": "2026-12-28T14:00:16Z",
+   "seconds": 345,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "Fxoq-iCXdaQ",
+   "published_at": "2026-12-27T14:00:24Z",
+   "seconds": 20,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "PNptdVBiHvw",
+   "published_at": "2026-12-27T14:00:03Z",
+   "seconds": 389,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "nN07Gf5lPtg",
+   "published_at": "2026-12-26T14:00:23Z",
+   "seconds": 424,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "ezaytekhtar",
+   "id": "NTB5RlXZpBU",
+   "published_at": "2026-12-26T14:00:09Z",
+   "seconds": 18,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "pA3BzEe8Dnw",
+   "published_at": "2026-12-28T16:00:38Z",
+   "seconds": 325,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "aicbYKnDC5s",
+   "published_at": "2026-12-28T16:00:30Z",
+   "seconds": 15,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "HxwflmkPDdE",
+   "published_at": "2026-12-27T16:00:24Z",
+   "seconds": 354,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "EncRmHXRrAM",
+   "published_at": "2026-12-27T16:00:00Z",
+   "seconds": 13,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "DoNhyC58am0",
+   "published_at": "2026-12-26T16:00:33Z",
+   "seconds": 19,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "awelmarra-eg",
+   "id": "9QlSXpvlnQE",
+   "published_at": "2026-12-25T16:00:08Z",
+   "seconds": 387,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "SxG-DHJvRIo",
+   "published_at": "2026-12-28T18:00:30Z",
+   "seconds": 15,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "u-1nWiWeH1w",
+   "published_at": "2026-12-28T18:00:11Z",
+   "seconds": 309,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "fFZs_MCUnUs",
+   "published_at": "2026-12-27T18:00:05Z",
+   "seconds": 418,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "MR5VGP3zmYc",
+   "published_at": "2026-12-27T18:00:03Z",
+   "seconds": 19,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "19V_cJZalMU",
+   "published_at": "2026-12-26T18:00:18Z",
+   "seconds": 448,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "SPywM_jYotQ",
+   "published_at": "2026-12-26T18:00:15Z",
+   "seconds": 17,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "ganyahziyada",
+   "id": "wvMCp5SF8TY",
+   "published_at": "2026-12-22T12:15:15Z",
+   "seconds": 349,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "OdasUTC1sZA",
+   "published_at": "2026-12-27T20:00:24Z",
+   "seconds": 332,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "NuNtmNdtpwM",
+   "published_at": "2026-12-27T20:00:08Z",
+   "seconds": 15,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "JEhkLceQ-rw",
+   "published_at": "2026-12-26T20:00:35Z",
+   "seconds": 377,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "lIlcgN0HmTI",
+   "published_at": "2026-12-26T20:00:08Z",
+   "seconds": 19,
+   "why": "no Analytics row (not zero)"
+  },
+  {
+   "channel": "sakina-egypt",
+   "id": "2nz_hVaBe7k",
+   "published_at": "2026-12-25T20:00:32Z",
+   "seconds": 337,
+   "why": "no Analytics row (not zero)"
+  }
+ ],
+ "errors": [],
+ "read_at": "2026-12-28T19:09+00:00"
+}

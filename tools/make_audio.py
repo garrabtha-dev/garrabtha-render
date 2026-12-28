@@ -176,6 +176,14 @@ def main():
         engine = "piper"
         print("pinned: piper for %s, channels/%s.json (%s)"
               % (channel, channel, ch_voice.get("reason") or "no reason recorded"))
+    elif locked == "edge-tts":
+        # Pinned to edge: the last round's EDGE_ALLOW_PIPER does not apply here.
+        # A channel keeps one voice, so a bad day fails the run and is retried
+        # rather than shipping the other voice (main, 2026-12-27 23:48).
+        if not probe_edge():
+            raise SystemExit("edge-tts refused the probe and %s is pinned to edge; "
+                             "nothing was written, rerun when the service answers" % channel)
+        engine = "edge-tts"
     elif allow_piper:
         engine = "edge-tts" if probe_edge() else "piper"
     else:

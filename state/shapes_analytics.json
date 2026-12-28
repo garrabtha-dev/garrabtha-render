@@ -1,4 +1,5 @@
 {
+ "impressions_metric_used": [],
  "window": {
   "from": "2026-12-20",
   "to": "2026-12-28",
@@ -16,7 +17,10 @@
    "minutes_watched": 3.0,
    "hours_watched": 0.05,
    "avg_view_seconds": 6.0,
-   "avg_view_percent": 43.9
+   "avg_view_percent": 43.9,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "awelmarra-eg",
@@ -29,7 +33,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 0.0,
-   "avg_view_percent": 0.0
+   "avg_view_percent": 0.0,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "awelmarra-eg",
@@ -42,7 +49,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 0.0,
-   "avg_view_percent": 0.0
+   "avg_view_percent": 0.0,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "awelmarra-eg",
@@ -55,7 +65,10 @@
    "minutes_watched": 1.0,
    "hours_watched": 0.02,
    "avg_view_seconds": 8.0,
-   "avg_view_percent": 59.1
+   "avg_view_percent": 59.1,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "awelmarra-eg",
@@ -68,7 +81,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 0.0,
-   "avg_view_percent": 0.0
+   "avg_view_percent": 0.0,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "awelmarra-eg",
@@ -81,7 +97,10 @@
    "minutes_watched": 23.0,
    "hours_watched": 0.38,
    "avg_view_seconds": 9.0,
-   "avg_view_percent": 61.6
+   "avg_view_percent": 61.6,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "awelmarra-eg",
@@ -94,7 +113,10 @@
    "minutes_watched": 4.0,
    "hours_watched": 0.07,
    "avg_view_seconds": 6.0,
-   "avg_view_percent": 40.0
+   "avg_view_percent": 40.0,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "awelmarra-eg",
@@ -107,7 +129,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 0.0,
-   "avg_view_percent": 0.0
+   "avg_view_percent": 0.0,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "awelmarra-eg",
@@ -120,7 +145,10 @@
    "minutes_watched": 1.0,
    "hours_watched": 0.02,
    "avg_view_seconds": 8.0,
-   "avg_view_percent": 60.0
+   "avg_view_percent": 60.0,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ezaytekhtar",
@@ -133,7 +161,10 @@
    "minutes_watched": 1.0,
    "hours_watched": 0.02,
    "avg_view_seconds": 33.0,
-   "avg_view_percent": 10.5
+   "avg_view_percent": 10.5,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ezaytekhtar",
@@ -146,7 +177,10 @@
    "minutes_watched": 3.0,
    "hours_watched": 0.05,
    "avg_view_seconds": 13.0,
-   "avg_view_percent": 94.7
+   "avg_view_percent": 94.7,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ezaytekhtar",
@@ -159,7 +193,10 @@
    "minutes_watched": 1.0,
    "hours_watched": 0.02,
    "avg_view_seconds": 20.0,
-   "avg_view_percent": 6.4
+   "avg_view_percent": 6.4,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ezaytekhtar",
@@ -172,7 +209,10 @@
    "minutes_watched": 3.0,
    "hours_watched": 0.05,
    "avg_view_seconds": 18.0,
-   "avg_view_percent": 130.7
+   "avg_view_percent": 130.7,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ezaytekhtar",
@@ -185,7 +225,10 @@
    "minutes_watched": 1.0,
    "hours_watched": 0.02,
    "avg_view_seconds": 11.0,
-   "avg_view_percent": 74.1
+   "avg_view_percent": 74.1,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ezaytekhtar",
@@ -198,7 +241,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 0.0,
-   "avg_view_percent": 0.0
+   "avg_view_percent": 0.0,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ezaytekhtar",
@@ -211,7 +257,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 8.0,
-   "avg_view_percent": 45.2
+   "avg_view_percent": 45.2,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ezaytekhtar",
@@ -224,7 +273,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 6.0,
-   "avg_view_percent": 1.7
+   "avg_view_percent": 1.7,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ezaytekhtar",
@@ -237,7 +289,10 @@
    "minutes_watched": 1.0,
    "hours_watched": 0.02,
    "avg_view_seconds": 10.0,
-   "avg_view_percent": 57.7
+   "avg_view_percent": 57.7,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ezaytekhtar",
@@ -250,7 +305,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 0.0,
-   "avg_view_percent": 0.0
+   "avg_view_percent": 0.0,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ezaytekhtar",
@@ -263,7 +321,10 @@
    "minutes_watched": 3.0,
    "hours_watched": 0.05,
    "avg_view_seconds": 18.0,
-   "avg_view_percent": 93.3
+   "avg_view_percent": 93.3,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ezaytekhtar",
@@ -276,7 +337,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 0.0,
-   "avg_view_percent": 0.0
+   "avg_view_percent": 0.0,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ezaytekhtar",
@@ -289,7 +353,10 @@
    "minutes_watched": 5.0,
    "hours_watched": 0.08,
    "avg_view_seconds": 11.0,
-   "avg_view_percent": 65.3
+   "avg_view_percent": 65.3,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ganyahziyada",
@@ -302,7 +369,10 @@
    "minutes_watched": 1.0,
    "hours_watched": 0.02,
    "avg_view_seconds": 9.0,
-   "avg_view_percent": 48.8
+   "avg_view_percent": 48.8,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ganyahziyada",
@@ -315,7 +385,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 0.0,
-   "avg_view_percent": 0.0
+   "avg_view_percent": 0.0,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ganyahziyada",
@@ -328,7 +401,10 @@
    "minutes_watched": 8.0,
    "hours_watched": 0.13,
    "avg_view_seconds": 18.0,
-   "avg_view_percent": 122.4
+   "avg_view_percent": 122.4,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ganyahziyada",
@@ -341,7 +417,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 2.0,
-   "avg_view_percent": 0.9
+   "avg_view_percent": 0.9,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ganyahziyada",
@@ -354,7 +433,10 @@
    "minutes_watched": 4.0,
    "hours_watched": 0.07,
    "avg_view_seconds": 10.0,
-   "avg_view_percent": 54.4
+   "avg_view_percent": 54.4,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ganyahziyada",
@@ -367,7 +449,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 0.0,
-   "avg_view_percent": 0.0
+   "avg_view_percent": 0.0,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ganyahziyada",
@@ -380,7 +465,10 @@
    "minutes_watched": 2.0,
    "hours_watched": 0.03,
    "avg_view_seconds": 6.0,
-   "avg_view_percent": 36.5
+   "avg_view_percent": 36.5,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ganyahziyada",
@@ -393,7 +481,10 @@
    "minutes_watched": 6.0,
    "hours_watched": 0.1,
    "avg_view_seconds": 10.0,
-   "avg_view_percent": 63.2
+   "avg_view_percent": 63.2,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "ganyahziyada",
@@ -406,7 +497,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 9.0,
-   "avg_view_percent": 2.6
+   "avg_view_percent": 2.6,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "sakina-egypt",
@@ -419,7 +513,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 12.0,
-   "avg_view_percent": 2.9
+   "avg_view_percent": 2.9,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "sakina-egypt",
@@ -432,7 +529,10 @@
    "minutes_watched": 12.0,
    "hours_watched": 0.2,
    "avg_view_seconds": 9.0,
-   "avg_view_percent": 83.1
+   "avg_view_percent": 83.1,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "sakina-egypt",
@@ -445,7 +545,10 @@
    "minutes_watched": 2.0,
    "hours_watched": 0.03,
    "avg_view_seconds": 64.0,
-   "avg_view_percent": 19.7
+   "avg_view_percent": 19.7,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "sakina-egypt",
@@ -458,7 +561,10 @@
    "minutes_watched": 45.0,
    "hours_watched": 0.75,
    "avg_view_seconds": 10.0,
-   "avg_view_percent": 145.2
+   "avg_view_percent": 145.2,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "sakina-egypt",
@@ -471,7 +577,10 @@
    "minutes_watched": 23.0,
    "hours_watched": 0.38,
    "avg_view_seconds": 13.0,
-   "avg_view_percent": 73.5
+   "avg_view_percent": 73.5,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "sakina-egypt",
@@ -484,7 +593,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 24.0,
-   "avg_view_percent": 6.4
+   "avg_view_percent": 6.4,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "sakina-egypt",
@@ -497,7 +609,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 0.0,
-   "avg_view_percent": 0.0
+   "avg_view_percent": 0.0,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "sakina-egypt",
@@ -510,7 +625,10 @@
    "minutes_watched": 39.0,
    "hours_watched": 0.65,
    "avg_view_seconds": 16.0,
-   "avg_view_percent": 89.3
+   "avg_view_percent": 89.3,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "sakina-egypt",
@@ -523,7 +641,10 @@
    "minutes_watched": 22.0,
    "hours_watched": 0.37,
    "avg_view_seconds": 10.0,
-   "avg_view_percent": 71.2
+   "avg_view_percent": 71.2,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "sakina-egypt",
@@ -536,7 +657,10 @@
    "minutes_watched": 0.0,
    "hours_watched": 0.0,
    "avg_view_seconds": 0.0,
-   "avg_view_percent": 0.0
+   "avg_view_percent": 0.0,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   },
   {
    "channel": "sakina-egypt",
@@ -549,7 +673,10 @@
    "minutes_watched": 49.0,
    "hours_watched": 0.82,
    "avg_view_seconds": 22.0,
-   "avg_view_percent": 123.2
+   "avg_view_percent": 123.2,
+   "impressions": 0,
+   "impressions_ctr": 0.0,
+   "has_impressions_row": false
   }
  ],
  "summary": {
@@ -559,7 +686,11 @@
    "hours_median": 0.0,
    "hours_total": 0.07,
    "avg_view_seconds_median": 0.0,
-   "avg_view_percent_median": 0.0
+   "avg_view_percent_median": 0.0,
+   "impressions_median": 0,
+   "impressions_total": 0,
+   "ctr_median": 0.0,
+   "with_impressions_row": 0
   },
   "short": {
    "n": 23,
@@ -567,7 +698,11 @@
    "hours_median": 0.07,
    "hours_total": 4.33,
    "avg_view_seconds_median": 10.0,
-   "avg_view_percent_median": 65.3
+   "avg_view_percent_median": 65.3,
+   "impressions_median": 0,
+   "impressions_total": 0,
+   "ctr_median": 0.0,
+   "with_impressions_row": 0
   },
   "mid": {
    "n": 0
@@ -744,5 +879,5 @@
   }
  ],
  "errors": [],
- "read_at": "2026-12-28T19:09+00:00"
+ "read_at": "2026-12-28T19:12+00:00"
 }

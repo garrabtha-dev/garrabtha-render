@@ -5,11 +5,17 @@ name: comment-after-publish
 # the channel's own grant: aw-009 was refused at 06:32Z on the AW_ token that
 # posted fine on a public video at 07:40Z (main, 2026-12-28).
 #
-# Five minutes after each channel's slot (ez 14:00Z, aw 16:00Z, gz 18:00Z,
-# sk 20:00Z): check the ids are public, check our comment is not there yet, post it.
+# It runs every half hour rather than five minutes after each slot, because
+# GitHub's cron here is late by tens of minutes, not seconds: publish-slot's
+# 13:30Z run was observed starting at 14:25Z on 2026-12-28, and the four per-slot
+# crons this file first carried (5 14,16,18,20) never fired at all that day
+# (main, 2026-12-28: one scheduled thing that skips what is already posted beats
+# four that have to land on the minute). tools/comment_after_publish.py is
+# idempotent: it posts only on a public id that carries no comment of ours yet,
+# so the extra runs cost nothing and skip everything already done.
 on:
   schedule:
-    - cron: "5 14,16,18,20 * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
     inputs:
       episode:

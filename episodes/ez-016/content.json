@@ -56,6 +56,18 @@
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
    "cards/product_{shape}.png"
   ],
   "voice": [
@@ -111,9 +123,33 @@
    "audio/49.m4a",
    "audio/50.m4a",
    "audio/51.m4a",
-   "audio/52.m4a"
+   "audio/52.m4a",
+   "audio/53.m4a",
+   "audio/54.m4a",
+   "audio/55.m4a",
+   "audio/56.m4a",
+   "audio/57.m4a",
+   "audio/58.m4a",
+   "audio/59.m4a",
+   "audio/60.m4a",
+   "audio/61.m4a",
+   "audio/62.m4a",
+   "audio/63.m4a",
+   "audio/64.m4a"
   ],
   "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -478,6 +514,76 @@
     "bullets": [
      "اللي دفعناه"
     ],
+    "image": null
+   },
+   {
+    "headline": "صيانة الغلاية",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الترسبات",
+    "bullets": [
+     "بتقصّر العمر"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الخل والمياه",
+    "bullets": [
+     "من غير حك"
+    ],
+    "image": null
+   },
+   {
+    "headline": "متعبّيش فوق العلامة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "المياه الزيادة",
+    "bullets": [
+     "بتوصل للقاعدة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "قاعدة سلكية",
+    "bullets": [
+     "مش هتحتاج توصيلة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "كهربا ضعيفة",
+    "bullets": [
+     "القاطع بيفصل"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الواط مش دايمًا ميزة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الضمان مكتوب؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الضمان وقت العطل",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "اسأل البائع",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "قرار واحد",
+    "bullets": [],
     "image": null
    }
   ],

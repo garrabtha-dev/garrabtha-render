@@ -1,18 +1,9 @@
 {
- "episode": "sk-013",
- "read_back": {
-  "videos": [
-   "lbaNvgfqrUw",
-   "F8UWq6KPxwM"
-  ],
-  "shapes": {
-   "lbaNvgfqrUw": "16x9",
-   "F8UWq6KPxwM": "short"
+  "episode": "sk-013",
+  "slot": "2026-12-28T20:00:00Z",
+  "ids": {
+    "16x9": "lbaNvgfqrUw",
+    "short": "F8UWq6KPxwM"
   },
-  "run_id": "52237687897",
-  "privacy": "private",
-  "uploaded_at": "2026-12-28T06:19:23Z",
-  "voice_engine": "piper",
-  "piper_clips": 43
- }
+  "published_at": null
 }

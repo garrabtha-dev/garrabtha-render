@@ -1,50 +1,41 @@
 {
- "read_at": "2026-12-28T01:40:00+02:00",
- "facts": {
-  "peak_m": {
-   "value": 2629,
-   "source": "CIA World Factbook, Egypt, Elevation extremes: \"highest point: Mount Catherine 2,629 m\"",
-   "url": "https://gisdata.lib.ncsu.edu/fedgov/usgs/global/africa/DATABASE/DOCS/FACTBOOK/GEOS/eg.html"
-  },
-  "wiki_peak_m": {
-   "value": 2653,
-   "source": "Wikipedia (EN), Mount Catherine infobox: \"Elevation 2,653 m (8,704 ft)\"",
-   "url": "https://en.wikipedia.org/wiki/Mount_Catherine"
-  },
-  "sinai_m": {
-   "value": 2285,
-   "source": "Wikipedia (EN), Mount Sinai infobox: \"Elevation 2,285 m (7,497 ft)\"",
-   "url": "https://en.wikipedia.org/wiki/Mount_Sinai"
-  },
-  "second_m": {
-   "value": 2586,
-   "source": "Wikipedia (PL), Dżabal Umm Szaumar: \"2586 m n.p.m.\"; GeoNames lists 2578 m (SRTM3 2543, ASTER 2510)",
-   "url": "https://pl.wikipedia.org/wiki/Dżabal_Umm_Szaumar"
-  },
-  "qattara_depth_m": {
-   "value": 133,
-   "source": "CIA World Factbook, Egypt: \"lowest point: Qattara Depression -133 m\"",
-   "url": "https://gisdata.lib.ncsu.edu/fedgov/usgs/global/africa/DATABASE/DOCS/FACTBOOK/GEOS/eg.html"
-  },
-  "gap_sinai_m": {
-   "value": 344,
-   "source": "calculated: 2629 - 2285",
-   "url": ""
-  },
-  "range_m": {
-   "value": 2762,
-   "source": "calculated: 2629 + 133",
-   "url": ""
-  }
+ "peak_m": {
+  "url": "https://gisdata.lib.ncsu.edu/fedgov/usgs/global/africa/DATABASE/DOCS/FACTBOOK/GEOS/eg.html",
+  "read_at": "2026-12-28",
+  "quote": "highest point: Mount Catherine 2,629 m"
  },
- "also_read": [
-  "https://ar.wikipedia.org/wiki/جبل_كاترين",
-  "https://en.wikipedia.org/wiki/Qattara_Depression",
-  "https://datazone.birdlife.org/site/factsheet/6211-st-katherine-protectorate",
-  "https://www.geonames.org/346629"
- ],
- "note": "الرقم بيتحرك بين 2,629 و2,653 حسب المصدر، والحلقة بتقول الاتنين ومصدر كل واحد.",
- "image": {
+ "wiki_peak_m": {
+  "url": "https://en.wikipedia.org/wiki/Mount_Catherine",
+  "read_at": "2026-12-28",
+  "quote": "Elevation 2,653 m (8,704 ft)"
+ },
+ "sinai_m": {
+  "url": "https://en.wikipedia.org/wiki/Mount_Sinai",
+  "read_at": "2026-12-28",
+  "quote": "Elevation 2,285 m (7,497 ft)"
+ },
+ "second_m": {
+  "url": "https://pl.wikipedia.org/wiki/Dżabal_Umm_Szaumar",
+  "read_at": "2026-12-28",
+  "quote": "Wysokość 2586 m n.p.m."
+ },
+ "qattara_depth_m": {
+  "url": "https://gisdata.lib.ncsu.edu/fedgov/usgs/global/africa/DATABASE/DOCS/FACTBOOK/GEOS/eg.html",
+  "read_at": "2026-12-28",
+  "quote": "lowest point: Qattara Depression -133 m"
+ },
+ "gap_sinai_m": {
+  "url": "https://gisdata.lib.ncsu.edu/fedgov/usgs/global/africa/DATABASE/DOCS/FACTBOOK/GEOS/eg.html",
+  "read_at": "2026-12-28",
+  "quote": "calculated from the two CIA figures: 2629 - 2285 = 344"
+ },
+ "range_m": {
+  "url": "https://gisdata.lib.ncsu.edu/fedgov/usgs/global/africa/DATABASE/DOCS/FACTBOOK/GEOS/eg.html",
+  "read_at": "2026-12-28",
+  "quote": "calculated from the two CIA figures: 2629 + 133 = 2762"
+ },
+ "_note": "الرقم بيتحرك بين 2,629 (CIA) و2,653 (ويكيبيديا)، والحلقة بتقول الاتنين ومصدر كل واحد.",
+ "_image": {
   "file": "img/peak.jpg",
   "description": "Mount Catherine (left) as seen from the northeast. Taken from the top of Mount Sinai.",
   "author": "Gerd Eichmann",

@@ -65,12 +65,70 @@ def _video_count(channel):
         return None
 
 
+GUARD_PATH = ROOT / "state" / "video_count_guard.json"
+
+
+def count_guard(shown, playlist, recorded=None):
+    """Which number, if any, a report may call «عدد الفيديوهات».
+
+    Returns (number_or_None, why). The rule (main, 2026-12-28, third time this went
+    wrong): the count comes from channels.list statistics.videoCount - public videos
+    only. The uploads playlist also holds private and unlisted videos, and counting
+    it put 147/83/81/21 in front of Marawan on 2026-12-27 when the public counts were
+    132/78/70/19. A number bigger than the last recorded one refuses to print: a
+    count that jumped is a read of the wrong list, not growth.
+    """
+    if isinstance(shown, int):
+        # A channel adds one or two a day, so ten over the recorded count in one
+        # night is a read of the wrong list, not growth.
+        if isinstance(recorded, int) and shown > recorded + 10:
+            return None, ("اتمنع: %d أكبر من %d المسجّل بفارق مش طبيعي — الرقم ده عدد "
+                          "البلاي ليست مش عدد الفيديو العام" % (shown, recorded))
+        return shown, None
+    if isinstance(playlist, int):
+        return None, ("اتمنع: مفيش videoCount من channels.list، والبلاي ليست فيه %d "
+                      "فيديو (بينهم private وunlisted)" % playlist)
+    return None, "مفيش قراءة"
+
+
+def _recorded_counts():
+    try:
+        return json.loads(GUARD_PATH.read_text(encoding="utf-8")).get("counts") or {}
+    except Exception:
+        return {}
+
+
+def self_test():
+    """The guard has to stop the number that already reached Marawan twice."""
+    cases = [
+        ("public 132 with a 147 playlist", (132, 147, None), 132),
+        ("no videoCount, only the playlist", (None, 147, None), None),
+        ("jumped above the recorded count", (147, 147, 132), None),
+        ("normal growth since the record", (134, 149, 132), 134),
+        ("same as recorded", (132, 147, 132), 132),
+        ("nothing read", (None, None, None), None),
+    ]
+    bad = 0
+    for name, args, want in cases:
+        got, why = count_guard(*args)
+        ok = got == want
+        print("%s %s -> %s%s" % ("ok  " if ok else "FAIL", name, got,
+                                 "" if ok else " (wanted %s) %s" % (want, why)))
+        bad += 0 if ok else 1
+    return 1 if bad else 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=None, help="YYYY-MM-DD in Cairo, default today")
+    ap.add_argument("--self-test", action="store_true",
+                    help="check the video-count guard and exit")
     a = ap.parse_args()
+    if a.self_test:
+        return self_test()
     day = a.date or dt.datetime.now(CAIRO).strftime("%Y-%m-%d")
     shape = shapes()
+    recorded = _recorded_counts()
 
     print("تقرير %s (كل رقم من القناة أو من الـAPI)" % day)
     print("كل رقم هنا مقروء من القناة نفسها أو من الـAPI، مش من الكيو.")
@@ -88,9 +146,9 @@ def main():
         # just read, and main read it as the channel total on 2026-12-23 ("15 في
         # القناة" for a channel with 123 public videos). The total comes from
         # channels.list; the feed page is only the recent list.
-        total = _video_count(ch)
+        total, why = count_guard(_video_count(ch), None, recorded.get(ch))
         print("%s: %s في القناة (videoCount من الـAPI)، %d النهاردة"
-              % (ch, total if total is not None else "؟", len(today)))
+              % (ch, total if total is not None else "؟ (%s)" % why, len(today)))
         for v in today:
             print("   %s %s  %s  %s" % (v["published"][11:16], v["id"],
                                         shape.get(v["id"]) or "؟", v["title"][:52]))
@@ -132,10 +190,12 @@ def main():
             # public videoCount from the API, not the uploads playlist: the playlist
             # also holds private and unlisted videos (main, 2026-12-21: 121 public on
             # ezaytekhtar against 132 in the playlist).
-            if isinstance(rec.get("videos_total"), int):
-                bits.append("%d فيديو عام" % rec["videos_total"])
-            elif isinstance(rec.get("videos"), int):
-                bits.append("%d فيديو في البلاي ليست" % rec["videos"])
+            shown, why = count_guard(rec.get("videos_total"), rec.get("videos_all"),
+                                     recorded.get(ch))
+            if shown is not None:
+                bits.append("%d فيديو عام" % shown)
+            else:
+                bits.append("عدد الفيديوهات مش مطبوع (%s)" % why)
             if isinstance(rec.get("views_sum"), int):
                 bits.append("%d مشاهدة" % rec["views_sum"])
             if isinstance(rec.get("subscribers"), int):

@@ -203,14 +203,22 @@ def main():
                     vids.append(row)
                     if dt.datetime.fromisoformat(row["published"].replace("Z", "+00:00")).astimezone(CAIRO).strftime("%Y-%m-%d") == day:
                         todays.append(row)
-            rec["videos"] = len(vids)
+            # Two different things, and only one of them is "عدد الفيديوهات":
+            # the uploads playlist holds private and unlisted videos too, so it ran
+            # 15, 5, 11 and 2 higher than the public count on 2026-12-27 and those
+            # numbers reached Marawan (main, 2026-12-28). `videos` is the public
+            # count, the only one a report may say; `videos_all` is named for what
+            # it is and stays out of any spoken number.
+            rec["videos_all"] = len(vids)
+            rec["videos"] = sum(1 for v in vids if v["privacy"] == "public")
             rec["views_sum"] = sum(v["views"] for v in vids if v["privacy"] == "public")
             rec["today"] = sorted(todays, key=lambda r: r["published"])
         except Exception as e:
             rec["videos_error"] = str(e)
         out["channels"][name] = rec
-        print("%s: subs=%s views=%s videos=%s today=%s watch_min=%s%s" % (
+        print("%s: subs=%s views=%s videos_public=%s videos_all=%s today=%s watch_min=%s%s" % (
             name, rec.get("subscribers"), rec.get("views_sum"), rec.get("videos"),
+            rec.get("videos_all"),
             len(rec.get("today") or []), rec.get("watch_minutes_yesterday"),
             "" if not rec.get("watch_minutes_error") else " (%s)" % rec["watch_minutes_error"]))
         for v in rec.get("today") or []:

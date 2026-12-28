@@ -79,16 +79,52 @@ def count_guard(shown, playlist, recorded=None):
     count that jumped is a read of the wrong list, not growth.
     """
     if isinstance(shown, int):
-        # A channel adds one or two a day, so ten over the recorded count in one
-        # night is a read of the wrong list, not growth.
-        if isinstance(recorded, int) and shown > recorded + 10:
-            return None, ("اتمنع: %d أكبر من %d المسجّل بفارق مش طبيعي — الرقم ده عدد "
-                          "البلاي ليست مش عدد الفيديو العام" % (shown, recorded))
+        # The allowance grows with the channel: max(10, 5% of the last accepted
+        # count). A channel adds one or two a day, so +3 passes and +30 in one
+        # night is a read of the wrong list, not growth (main, 2026-12-28).
+        if isinstance(recorded, int) and recorded > 0:
+            allowance = max(10, int(recorded * 0.05))
+            if shown > recorded + allowance:
+                return None, ("اتمنع: %d أكبر من %d المسجّل بفارق %d (المسموح %d) — "
+                              "الرقم ده عدد البلاي ليست مش عدد الفيديو العام"
+                              % (shown, recorded, shown - recorded, allowance))
         return shown, None
     if isinstance(playlist, int):
         return None, ("اتمنع: مفيش videoCount من channels.list، والبلاي ليست فيه %d "
                       "فيديو (بينهم private وunlisted)" % playlist)
     return None, "مفيش قراءة"
+
+
+def _playlist_count(channel):
+    """The uploads-playlist count, when numbers.json carries it.
+
+    Only ever used as the second number count_guard compares against - never
+    printed as the channel's video count. A bare None here would let a later edit
+    believe the playlist is being checked when it is not (main, 2026-12-28).
+    """
+    try:
+        nums = json.loads((ROOT / "state" / "numbers.json").read_text(encoding="utf-8"))
+        v = ((nums.get("channels") or {}).get(channel) or {}).get("videos_all")
+        return int(v) if isinstance(v, int) else None
+    except Exception:
+        return None
+
+
+def _write_guard(counts):
+    """Record what was accepted tonight, so tomorrow's allowance starts from it."""
+    if not counts:
+        return
+    try:
+        old = _recorded_counts()
+        old.update(counts)
+        GUARD_PATH.write_text(json.dumps({
+            "note": ("آخر أعداد مقبولة للفيديوهات العامة (channels.list videoCount). "
+                     "بتتكتب تلقائيًا بعد كل تقرير ناجح، وأي رقم أعلى منها بفارق أكبر "
+                     "من max(10, 5%) بيترفض قبل ما يطبع."),
+            "written_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+            "counts": old}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    except Exception as e:
+        print("   (تعذّر تحديث state/video_count_guard.json: %s)" % e)
 
 
 def _recorded_counts():
@@ -105,6 +141,8 @@ def self_test():
         ("no videoCount, only the playlist", (None, 147, None), None),
         ("jumped above the recorded count", (147, 147, 132), None),
         ("normal growth since the record", (134, 149, 132), 134),
+        ("plus 3 in a day", (135, 149, 132), 135),
+        ("plus 30 in a day", (162, 175, 132), None),
         ("same as recorded", (132, 147, 132), 132),
         ("nothing read", (None, None, None), None),
     ]
@@ -129,6 +167,7 @@ def main():
     day = a.date or dt.datetime.now(CAIRO).strftime("%Y-%m-%d")
     shape = shapes()
     recorded = _recorded_counts()
+    accepted = {}
 
     print("تقرير %s (كل رقم من القناة أو من الـAPI)" % day)
     print("كل رقم هنا مقروء من القناة نفسها أو من الـAPI، مش من الكيو.")
@@ -146,7 +185,9 @@ def main():
         # just read, and main read it as the channel total on 2026-12-23 ("15 في
         # القناة" for a channel with 123 public videos). The total comes from
         # channels.list; the feed page is only the recent list.
-        total, why = count_guard(_video_count(ch), None, recorded.get(ch))
+        total, why = count_guard(_video_count(ch), _playlist_count(ch), recorded.get(ch))
+        if total is not None:
+            accepted[ch] = total
         print("%s: %s في القناة (videoCount من الـAPI)، %d النهاردة"
               % (ch, total if total is not None else "؟ (%s)" % why, len(today)))
         for v in today:
@@ -350,6 +391,7 @@ def main():
             print("   %-28s %d%s" % (name, n, ("  (%d فشل)" % f) if f else ""))
         for r in failed[:6]:
             print("   x %s #%d %s" % (r["name"], r["run_number"], r["html_url"]))
+    _write_guard(accepted)
     return 0
 
 

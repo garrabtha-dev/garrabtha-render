@@ -43,6 +43,25 @@ jobs:
         run: |
           set -uo pipefail
           python3 tools/nightly_report.py | tee report.txt
+      - name: Keep tonight's accepted counts
+        # The guard's baseline has to move with the channels, or in a week it is the
+        # outage it was written to prevent (main, 2026-12-28).
+        if: always()
+        run: |
+          set -uo pipefail
+          git config user.name "garrabtha-dev"
+          git config user.email "garrabtha@gmail.com"
+          git add state/video_count_guard.json
+          git diff --cached --quiet && { echo "no count change tonight"; exit 0; }
+          git commit -m "state: tonight's accepted video counts (run ${{ github.run_id }})"
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash -q origin main && git push -q origin HEAD:main; then
+              echo "counts pushed on attempt $attempt"; exit 0
+            fi
+            sleep 4
+          done
+          echo "::warning::could not push state/video_count_guard.json"
+
       - name: Keep it
         if: always()
         run: |

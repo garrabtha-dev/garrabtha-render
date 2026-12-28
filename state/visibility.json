@@ -1992,6 +1992,20 @@
    "allowed": "public",
    "run_id": "52284034707",
    "note": "declared by the upload step at public"
+  },
+  "u-1nWiWeH1w": {
+   "episode": "gz-007",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "52292545101",
+   "note": "declared by the upload step at public"
+  },
+  "SxG-DHJvRIo": {
+   "episode": "gz-007",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "52292545101",
+   "note": "declared by the upload step at public"
   }
  }
 }

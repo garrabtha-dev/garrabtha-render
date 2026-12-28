@@ -147,6 +147,45 @@ def analytics(tok, cid, since, today, ids):
     return out
 
 
+IMPRESSION_METRICS = [
+    ("impressions,impressionsClickThroughRate", "impressions", "impressionsClickThroughRate"),
+    ("videoThumbnailImpressions,videoThumbnailImpressionsClickRate",
+     "videoThumbnailImpressions", "videoThumbnailImpressionsClickRate"),
+]
+
+
+def impressions(tok, cid, since, today, ids):
+    """Impressions and click-through rate, whatever this API version calls them.
+
+    The two names have both been in the API at different times; asking for the
+    wrong one is an HTTP 400, not an empty answer, so the caller learns which
+    name worked instead of reading a silent zero (main, 2026-12-28: impressions
+    near zero means nobody was shown the video; impressions with a near-zero CTR
+    means the thumbnail and title are the problem).
+    """
+    if not ids:
+        return {}, None
+    for metrics, imp_key, ctr_key in IMPRESSION_METRICS:
+        q = urllib.parse.urlencode({
+            "ids": "channel==" + cid,
+            "startDate": since, "endDate": today,
+            "metrics": metrics, "dimensions": "video",
+            "filters": "video==" + ",".join(ids), "maxResults": 200,
+        })
+        try:
+            rep = call(AN + "?" + q, tok)
+        except Exception:
+            continue
+        cols = [c["name"] for c in rep.get("columnHeaders", [])]
+        out = {}
+        for row in rep.get("rows") or []:
+            d = dict(zip(cols, row))
+            out[d.get("video")] = {"impressions": int(d.get(imp_key) or 0),
+                                   "impressions_ctr": round(float(d.get(ctr_key) or 0), 2)}
+        return out, metrics
+    return {}, None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--since", default="2026-12-20")
@@ -154,6 +193,7 @@ def main():
     a = ap.parse_args()
     today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     rows, pending, errors = [], [], []
+    metric_names = set()
     for ch in CHANNELS:
         prefix = use_prefix(ch)
         try:
@@ -165,6 +205,9 @@ def main():
             cid = call(API + "/channels?part=id&mine=true", tok)["items"][0]["id"]
             public = {k: v for k, v in vids.items() if v["privacy"] == "public"}
             stats = analytics(tok, cid, a.since, today, list(public))
+            imps, imps_metric = impressions(tok, cid, a.since, today, list(public))
+            if imps_metric:
+                metric_names.add(imps_metric)
             for vid, v in public.items():
                 s = stats.get(vid)
                 if not s:
@@ -180,6 +223,9 @@ def main():
                     "minutes_watched": round(mins, 2), "hours_watched": round(mins / 60.0, 2),
                     "avg_view_seconds": round(float(s.get("averageViewDuration") or 0), 1),
                     "avg_view_percent": round(float(s.get("averageViewPercentage") or 0), 1),
+                    "impressions": (imps.get(vid) or {}).get("impressions", 0),
+                    "impressions_ctr": (imps.get(vid) or {}).get("impressions_ctr", 0.0),
+                    "has_impressions_row": vid in imps,
                 })
         except Exception as exc:
             errors.append("%s: %s: %s" % (ch, type(exc).__name__, exc))
@@ -198,8 +244,13 @@ def main():
             "hours_total": round(sum(r["hours_watched"] for r in sel), 2),
             "avg_view_seconds_median": statistics.median([r["avg_view_seconds"] for r in sel]),
             "avg_view_percent_median": statistics.median([r["avg_view_percent"] for r in sel]),
+            "impressions_median": statistics.median([r["impressions"] for r in sel]),
+            "impressions_total": sum(r["impressions"] for r in sel),
+            "ctr_median": round(statistics.median([r["impressions_ctr"] for r in sel]), 2),
+            "with_impressions_row": sum(1 for r in sel if r["has_impressions_row"]),
         }
-    payload = {"window": {"from": a.since, "to": today,
+    payload = {"impressions_metric_used": sorted(metric_names),
+               "window": {"from": a.since, "to": today,
                           "basis": "each video's own publication date to today, from YouTube Analytics; not lifetime, not a normalised 24h"},
                "rows": rows, "summary": summary, "pending": pending, "errors": errors,
                "read_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")}
@@ -209,11 +260,14 @@ def main():
         print(json.dumps(payload, ensure_ascii=False, indent=1))
         return 0
     print("window %s -> %s (%s)" % (a.since, today, payload["window"]["basis"]))
-    print("%-12s %-5s %-10s %6s %7s %7s %7s %7s" % ("channel", "shape", "published", "secs", "views", "hours", "avg_s", "avg_%"))
+    print("impressions metric: %s" % (", ".join(sorted(metric_names)) or "none answered"))
+    print("%-12s %-5s %-10s %6s %7s %7s %7s %7s %8s %7s" % (
+        "channel", "shape", "published", "secs", "views", "hours", "avg_s", "avg_%", "impr", "ctr%"))
     for r in rows:
-        print("%-12s %-5s %-10s %6d %7d %7.2f %7.1f %7.1f" % (
+        print("%-12s %-5s %-10s %6d %7d %7.2f %7.1f %7.1f %8d %7.2f" % (
             r["channel"], r["shape"], r["published_at"][:10], r["seconds"], r["views"],
-            r["hours_watched"], r["avg_view_seconds"], r["avg_view_percent"]))
+            r["hours_watched"], r["avg_view_seconds"], r["avg_view_percent"],
+            r["impressions"], r["impressions_ctr"]))
     print()
     for shape, s in summary.items():
         if s.get("n"):

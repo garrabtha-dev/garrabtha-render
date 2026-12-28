@@ -186,6 +186,73 @@ def impressions(tok, cid, since, today, ids):
     return {}, None
 
 
+REP = "https://youtubereporting.googleapis.com/v1"
+REACH_REPORT = "channel_reach_basic_a1"
+
+
+def traffic_by_source(tok, cid, since, today, ids):
+    """Where the views came from, per video.
+
+    The Analytics API has no impressions, so this is the closest honest answer to
+    "is YouTube showing the video at all": a video that is being surfaced gets
+    views from browse, suggested and search; a video nobody is shown gets only
+    channel-page and direct views. Dimensions: video + insightTrafficSourceType.
+    """
+    if not ids:
+        return {}
+    q = urllib.parse.urlencode({
+        "ids": "channel==" + cid, "startDate": since, "endDate": today,
+        "metrics": "views", "dimensions": "video,insightTrafficSourceType",
+        "filters": "video==" + ",".join(ids), "maxResults": 200,
+    })
+    try:
+        rep = call(AN + "?" + q, tok)
+    except Exception as exc:
+        return {"_error": str(exc)}
+    cols = [c["name"] for c in rep.get("columnHeaders", [])]
+    out = {}
+    for row in rep.get("rows") or []:
+        d = dict(zip(cols, row))
+        out.setdefault(d.get("video"), {})[d.get("insightTrafficSourceType") or "?"] = int(d.get("views") or 0)
+    return out
+
+
+def reach_job(tok):
+    """Make sure the Reporting API reach job exists, and say what it can give today.
+
+    Impressions and thumbnail click-through rate are not in the YouTube Analytics
+    API at all (reports.query rejects them), only in the Reporting API's reach
+    reports. A new job's first daily file can take up to 48 hours, so this records
+    the job and its state instead of pretending a number exists tonight.
+    """
+    try:
+        jobs = call(REP + "/jobs", tok).get("jobs", [])
+    except Exception as exc:
+        return {"state": "error", "detail": str(exc)}
+    job = next((j for j in jobs if j.get("reportTypeId") == REACH_REPORT), None)
+    created = False
+    if not job:
+        body = json.dumps({"reportTypeId": REACH_REPORT, "name": "reach basic"}).encode()
+        req = urllib.request.Request(REP + "/jobs", data=body,
+                                     headers={"Authorization": "Bearer " + tok,
+                                              "Content-Type": "application/json"})
+        try:
+            job = json.load(urllib.request.urlopen(req, timeout=60))
+            created = True
+        except Exception as exc:
+            return {"state": "error", "detail": "create failed: %s" % exc}
+    try:
+        reps = call(REP + "/jobs/%s/reports" % job["id"], tok).get("reports", [])
+    except Exception as exc:
+        return {"state": "job_exists", "job_id": job.get("id"), "created": created,
+                "detail": "no reports readable yet: %s" % exc}
+    return {"state": "reports" if reps else "job_exists", "job_id": job.get("id"),
+            "created": created, "reports": len(reps),
+            "latest": (reps[-1].get("startTime") if reps else None),
+            "note": "impressions and thumbnail CTR live here, not in the Analytics API; "
+                    "a new job's first daily file can take up to 48 hours"}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--since", default="2026-12-20")
@@ -194,6 +261,7 @@ def main():
     today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     rows, pending, errors = [], [], []
     metric_names = set()
+    reach = {}
     for ch in CHANNELS:
         prefix = use_prefix(ch)
         try:
@@ -206,6 +274,8 @@ def main():
             public = {k: v for k, v in vids.items() if v["privacy"] == "public"}
             stats = analytics(tok, cid, a.since, today, list(public))
             imps, imps_metric = impressions(tok, cid, a.since, today, list(public))
+            traffic = traffic_by_source(tok, cid, a.since, today, list(public))
+            reach[ch] = reach_job(tok)
             if imps_metric:
                 metric_names.add(imps_metric)
             for vid, v in public.items():
@@ -226,6 +296,11 @@ def main():
                     "impressions": (imps.get(vid) or {}).get("impressions", 0),
                     "impressions_ctr": (imps.get(vid) or {}).get("impressions_ctr", 0.0),
                     "has_impressions_row": vid in imps,
+                    "traffic": traffic.get(vid, {}),
+                    "views_from_surfaces": sum(v for k, v in (traffic.get(vid) or {}).items()
+                                               if k in ("YT_SEARCH", "RELATED_VIDEO", "BROWSE",
+                                                        "SHORTS_FEED", "SUGGESTED", "PLAYLIST",
+                                                        "NOTIFICATION", "SUBSCRIBER")),
                 })
         except Exception as exc:
             errors.append("%s: %s: %s" % (ch, type(exc).__name__, exc))
@@ -252,6 +327,7 @@ def main():
     payload = {"impressions_metric_used": sorted(metric_names),
                "window": {"from": a.since, "to": today,
                           "basis": "each video's own publication date to today, from YouTube Analytics; not lifetime, not a normalised 24h"},
+               "reach_reports": reach,
                "rows": rows, "summary": summary, "pending": pending, "errors": errors,
                "read_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")}
     STATE.parent.mkdir(parents=True, exist_ok=True)
@@ -278,6 +354,8 @@ def main():
             print("%s: no rows" % shape)
     for p in pending:
         print("PENDING %s %s (%s)" % (p["channel"], p["id"], p["why"]))
+    for ch, r in reach.items():
+        print("REACH %s: %s (job %s, reports %s)" % (ch, r.get("state"), r.get("job_id"), r.get("reports")))
     for e in errors:
         print("ERROR %s" % e)
     return 0

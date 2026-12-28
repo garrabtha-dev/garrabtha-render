@@ -1163,16 +1163,28 @@ def compose_cover(image_path, out_path, size=(1280, 720), font_path=FONT_DEFAULT
     except Exception:
         pass
 
-    # the three text lines, optically centred against the product tile
+    # the three text lines, optically centred against the product tile.
+    # A font's point size is not the height it draws: Arabic ascenders and the
+    # hamza below the line reach past it, and stepping y by f.size overlapped
+    # the big second line with the first (gz-007, 2026-12-28, «الكبيرة أرخص؟»
+    # sitting on «في اللتر بس»). Advance by the glyph box the line actually
+    # draws, and take the taller of that and the point size.
+    def advance(text, font):
+        box = d.textbbox((0, 0), shape(text), font=font, **DIR)
+        # the drawn box plus a little leading: two Arabic lines at these sizes
+        # touch without it
+        return int(max(font.size, box[3] - box[1]) * 1.15)
+
     gap1, gap2 = int(H * 0.034), int(H * 0.024)
-    block = f_name.size + gap1 + f_l1.size + gap2 + f_l2.size
+    h_name, h_l1, h_l2 = advance(product, f_name), advance(line1, f_l1), advance(line2, f_l2)
+    block = h_name + gap1 + h_l1 + gap2 + h_l2
     y = ty0 + max(0, (tile - block) // 2)
 
     xr = tx0 - int(W * 0.02)
     d.text((xr, y), shape(product), font=f_name, fill=(226, 232, 240), anchor="ra", **DIR)
-    y += f_name.size + gap1
+    y += h_name + gap1
     d.text((xr, y), shape(line1), font=f_l1, fill=WHITE, anchor="ra", **DIR)
-    y += f_l1.size + gap2
+    y += h_l1 + gap2
     d.text((xr, y), shape(line2), font=f_l2, fill=GREEN, anchor="ra", **DIR)
 
     # Marawan 2026-12-23: no sources line on a cover. Sources live in the description.

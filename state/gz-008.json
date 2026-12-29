@@ -1,18 +1,9 @@
 {
- "episode": "gz-008",
- "read_back": {
-  "videos": [
-   "6jLzBoD95cQ",
-   "Q2ai2kaDeYw"
-  ],
-  "shapes": {
-   "6jLzBoD95cQ": "16x9",
-   "Q2ai2kaDeYw": "short"
+  "episode": "gz-008",
+  "slot": "2026-12-29T18:00:00Z",
+  "ids": {
+    "16x9": "6jLzBoD95cQ",
+    "short": "Q2ai2kaDeYw"
   },
-  "run_id": "52520092626",
-  "privacy": "private",
-  "uploaded_at": "2026-12-29T12:32:15Z",
-  "voice_engine": "piper",
-  "piper_clips": 60
- }
+  "published_at": null
 }

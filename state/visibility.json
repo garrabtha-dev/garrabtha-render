@@ -2006,6 +2006,20 @@
    "allowed": "public",
    "run_id": "52292545101",
    "note": "declared by the upload step at public"
+  },
+  "fGcsFfoHDRo": {
+   "episode": "aw-010",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "52449439000",
+   "note": "declared by the upload step at public"
+  },
+  "codqFlczkJY": {
+   "episode": "aw-010",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "52449439000",
+   "note": "declared by the upload step at public"
   }
  }
 }

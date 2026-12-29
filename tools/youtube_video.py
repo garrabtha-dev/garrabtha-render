@@ -52,6 +52,7 @@ def read(token, vid):
     return {
         "id": it.get("id", vid),
         "title": it.get("snippet", {}).get("title", ""),
+        "description": it.get("snippet", {}).get("description", ""),
         "privacy": st.get("privacyStatus", ""),
         "uploadStatus": st.get("uploadStatus", ""),
         "publishAt": st.get("publishAt", ""),
@@ -62,6 +63,9 @@ def read(token, vid):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--state", default="")
+    p.add_argument("--describe", default="",
+                   help="print what the description actually says: its length, first line and last "
+                        "line, read from the API rather than from the package (main, 2026-12-29)")
     p.add_argument("--delete", default="")
     p.add_argument("--confirm", default="")
     p.add_argument("--force", action="store_true",
@@ -71,6 +75,23 @@ def main():
     token = access_token()
     if token is None:
         print("skipped: YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN not set")
+        return 0
+
+    if args.describe:
+        st, err = read(token, args.describe)
+        if err:
+            print("describe: %s %s" % (args.describe, err))
+            return 1
+        desc = st.get("description") or ""
+        lines = [ln for ln in desc.split("\n")]
+        print(json.dumps({
+            "id": args.describe,
+            "chars": len(desc),
+            "first": lines[0] if lines else "",
+            "last": next((ln for ln in reversed(lines) if ln.strip()), ""),
+            "link_first": "tag=1234560c6b-21" in (lines[0] if lines else ""),
+            "disclosure_last": "تسويق بالعمولة" in (next((ln for ln in reversed(lines) if ln.strip()), "")),
+        }, ensure_ascii=False))
         return 0
 
     if args.state:

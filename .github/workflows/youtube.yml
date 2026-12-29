@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "state, delete, meta (rewrite title/description), thumb (attach the cover) or comments (read the first comments)"
+        description: "state, desc (read the live description), delete, meta (rewrite title/description), thumb (attach the cover) or comments (read the first comments)"
         required: true
         default: "state"
       video_id:
@@ -64,6 +64,7 @@ jobs:
           set -euo pipefail
           case "$ACTION" in
             state)  python3 tools/youtube_video.py --state "$VIDEO_ID" ;;
+            desc)   python3 tools/youtube_video.py --describe "$VIDEO_ID" ;;
             delete) extra=""
                     [ "$FORCE" = "true" ] && extra="--force"
                     python3 tools/youtube_video.py --delete "$VIDEO_ID" --confirm "$CONFIRM" $extra ;;

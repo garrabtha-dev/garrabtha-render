@@ -1,0 +1,62 @@
+{
+ "_note": "تجربة هوك aw، أسبوع واحد، تبادل يوم بيوم بناءً على اعتراض Gemini وMeta في التصويت (main، 29 ديسمبر 02:28). اليوم الأول A (تصحيح اعتقاد) = aw-010. القياس لكل شورت من tools/subs_by_video.py، مش إجمالي القناة. ممنوع إيقاف التجربة بدري لو الاتجاه بان في نص الأسبوع.",
+ "channel": "awelmarra-eg",
+ "start": "2026-12-29",
+ "end": "2027-01-04",
+ "design": "alternating A/B by day",
+ "rules": {
+  "A_belief_correction": "أول سطر يصحّح اعتقاد بديهي عند المشاهد (مش في البحر، مش الجبل المشهور...)، والرقم يبقى على كارت الافتتاح عشان بوابة كارت الافتتاح.",
+  "B_curiosity_question": "أول سطر سؤال عن الطبيعة/الجغرافيا زي المعتاد على القناة.",
+  "same_everything_else": "شورت واحد في اليوم، نفس توزيع المواضيع (جغرافيا/علوم أرض)، نفس مدى الطول، نفس ميعاد النشر، ومفيش تغيير تاني على القناة في الأسبوع."
+ },
+ "days": [
+  {
+   "date": "2026-12-29",
+   "hook": "A",
+   "episode": "aw-010",
+   "status": "built"
+  },
+  {
+   "date": "2026-12-30",
+   "hook": "B",
+   "episode": "aw-011",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-31",
+   "hook": "A",
+   "episode": "aw-012",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-01",
+   "hook": "B",
+   "episode": "aw-013",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-02",
+   "hook": "A",
+   "episode": "aw-014",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-03",
+   "hook": "B",
+   "episode": "aw-015",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-04",
+   "hook": "A",
+   "episode": "aw-016",
+   "status": "pending"
+  }
+ ],
+ "measure": {
+  "tool": "tools/subs_by_video.py",
+  "metric": "subscribersGained / views per Short",
+  "baseline": "شورتات 22→28 ديسمبر (2,850 مشاهدة، مشترك واحد، 0.35 لكل 1000)",
+  "claim_cap": "اتجاهي: 2,850 مشاهدة مش كفاية لإثبات فرق إحصائي (Gemini/Meta)"
+ }
+}

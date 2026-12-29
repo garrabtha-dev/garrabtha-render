@@ -40,3 +40,28 @@ plan main gave, so it is main's call, not the gate's.
 The vote here is about whether the test can be read, not whether belief-correction hooks are
 better. Nothing in these verdicts says the hook is bad; they say a week of it cannot prove
 it. The channel change stands, the claim made from it is capped.
+
+## The design changed after the vote (recorded before any result)
+
+main, 2026-12-29 02:28: «خد التبادل… الخطة مش مقدسة». Gemini and Meta both named the same
+defect — a sequential week is confounded by day-to-day variance and by which topics landed
+that week — and alternating the two hooks day by day removes it without changing the content
+plan's size.
+
+So the test is: one Short a day on awelmarra-eg, hooks alternating by day (A belief
+correction, B curiosity question), same topic mix, same length band, same publish time,
+nothing else changed on the channel, measured per Short from `tools/subs_by_video.py`.
+
+| day | date | hook | episode |
+|---|---|---|---|
+| 1 | 2026-12-29 | A | aw-010 |
+| 2 | 2026-12-30 | B | aw-011 |
+| 3 | 2026-12-31 | A | aw-012 |
+| 4 | 2027-01-01 | B | aw-013 |
+| 5 | 2027-01-02 | A | aw-014 |
+| 6 | 2027-01-03 | B | aw-015 |
+| 7 | 2027-01-04 | A | aw-016 |
+
+The schedule lives in `state/aw_hook_test.json` so each morning's build reads the day's hook
+instead of remembering it. The run is not stopped early if a direction shows mid-week: a
+partial window is not the window the numbers are read on (main, 2026-12-29).

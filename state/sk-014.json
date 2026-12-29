@@ -1,0 +1,18 @@
+{
+ "episode": "sk-014",
+ "read_back": {
+  "videos": [
+   "hhuw-v7WrPw",
+   "r1pCjBj-iDU"
+  ],
+  "shapes": {
+   "hhuw-v7WrPw": "16x9",
+   "r1pCjBj-iDU": "short"
+  },
+  "run_id": "52450430263",
+  "privacy": "private",
+  "uploaded_at": "2026-12-29T04:46:52Z",
+  "voice_engine": "piper",
+  "piper_clips": 57
+ }
+}

@@ -234,9 +234,16 @@ def main():
                 wm_s = "ساعات المشاهدة مش مقروءة: %s" % rec.get("watch_minutes_error", "؟")
             if isinstance(w7, (int, float)):
                 wm_s += " / %s %.0f دقيقة" % (rec.get("watch_window_7d_label") or "7 أيام", w7)
-            print("   %-14s مشتركين=%s  مشاهدات=%s  النهاردة=%d  %s" % (
+            # main, 2026-12-29: subscribers per 1000 views sits next to the views,
+            # because it is the number that accumulates. It is the channel's own
+            # seven-day figure from numbers.json (subs gained / views in the same
+            # window), printed as it was read - no ratio recomputed here.
+            s1k = rec.get("subs_per_1000_views_7d")
+            s1k_s = (" / %.2f مشترك لكل 1000 مشاهدة (%s)" % (s1k, rec.get("watch_window_7d_label") or "7 أيام")
+                     if isinstance(s1k, (int, float)) else " / مشتركين لكل 1000 مشاهدة: مش مقروء")
+            print("   %-14s مشتركين=%s  مشاهدات=%s  النهاردة=%d  %s%s" % (
                 ch, rec.get("subscribers", "؟"), rec.get("views_sum", "؟"),
-                len(rec.get("today") or []), wm_s))
+                len(rec.get("today") or []), wm_s, s1k_s))
             for v in rec.get("today") or []:
                 print("      %s https://youtu.be/%s %d مشاهدة من ساعة النشر"
                       % (v["id"], v["id"], v["views"]))

@@ -1,9 +1,9 @@
 {
- "note": "المرجع النهائي هو الصوت. الآية من references/quran.json حرفيًا. التفسير بمصدره في religious.json.",
- "voice": "piper",
+ "note": "المرجع النهائي هو الصوت. الآية من references/quran.json حرفيًا. التفسير بمصدره في religious.json. | الصوت: القناة مثبتة على Piper في channels/sakina-egypt.json، فالمحرك بيتحدد من البين مش من الملف ده (make_audio بيرفض أي engine غير edge-tts في narration).",
+ "voice": "Achird",
  "tts": {
-  "engine": "piper",
-  "voice": "ar_JO-kareem-medium",
+  "engine": "edge-tts",
+  "voice": "ar-EG-ShakirNeural",
   "rate": "+0%"
  },
  "sample_rate": 48000,

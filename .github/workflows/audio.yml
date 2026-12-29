@@ -18,6 +18,10 @@ on:
         description: "Comma separated episode slugs (e.g. aw-002,aw-035)"
         required: true
         default: ""
+      engine:
+        description: "Optional per-episode voice override: piper. Empty uses the channel voice (edge first, Piper only if it refuses)."
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -57,6 +61,7 @@ jobs:
       - name: Synthesize each episode, one at a time
         env:
           EPISODES: ${{ github.event.inputs.episodes }}
+          TTS_ENGINE: ${{ github.event.inputs.engine }}
         run: |
           set -euo pipefail
           IFS=',' read -ra eps <<< "$EPISODES"

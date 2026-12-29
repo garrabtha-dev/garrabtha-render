@@ -1,0 +1,278 @@
+{
+ "note": "كارت لكل سطر منطوق. كل كلمة هنا مأخوذة من السطر في narration.json.",
+ "badge": "البقرة 216",
+ "label": "تدبر - مش فتوى",
+ "footnote": "",
+ "cards": {
+  "00": {
+   "headline": "الآية دي في وسط الكلام عن القتال؟",
+   "bullets": [],
+   "image": null
+  },
+  "01": {
+   "headline": "الآية",
+   "bullets": [
+    "كُتِبَ عَلَيْكُمُ ٱلْقِتَالُ وَهُوَ كُرْهٌ لَّكُمْ وَعَسَىٰٓ أَن تَكْرَهُوا۟ شَيْـًٔا وَهُوَ خَيْرٌ لَّكُمْ وَعَسَىٰٓ أَن تُحِبُّوا۟ شَيْـًٔا وَهُوَ شَرٌّ لَّكُمْ وَٱللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ"
+   ],
+   "image": null
+  },
+  "02": {
+   "headline": "سورة البقرة",
+   "bullets": [
+    "والكلام قبلها وبعدها عن القتال"
+   ],
+   "image": null
+  },
+  "03": {
+   "headline": "الكلام عن الحرب بس؟",
+   "bullets": [],
+   "image": null
+  },
+  "04": {
+   "headline": "ابن كثير وقف عند الحاجة دي",
+   "bullets": [],
+   "image": null
+  },
+  "05": {
+   "headline": "«وهو كره لكم»",
+   "bullets": [
+    "شديد عليكم ومشقة"
+   ],
+   "image": null
+  },
+  "06": {
+   "headline": "وصف لحال الإنسان وقت التكليف الصعب",
+   "bullets": [],
+   "image": null
+  },
+  "07": {
+   "headline": "«وعسى أن تكرهوا شيئًا وهو خير لكم»",
+   "bullets": [],
+   "image": null
+  },
+  "08": {
+   "headline": "القتال يعقبه النصر",
+   "bullets": [],
+   "image": null
+  },
+  "09": {
+   "headline": "النتيجة اللي مش شايفها",
+   "bullets": [
+    "هي اللي بتغيّر الحكم"
+   ],
+   "image": null
+  },
+  "10": {
+   "headline": "«وعسى أن تحبوا شيئًا وهو شر لكم»",
+   "bullets": [],
+   "image": null
+  },
+  "11": {
+   "headline": "«وهذا عام في الأمور كلها»",
+   "bullets": [],
+   "image": null
+  },
+  "12": {
+   "headline": "المبدأ مش محبوس في الحرب",
+   "bullets": [],
+   "image": null
+  },
+  "13": {
+   "headline": "قد يحب المرء شيئًا وليس له فيه خيرة",
+   "bullets": [],
+   "image": null
+  },
+  "14": {
+   "headline": "المحبة مش دليل إن الحاجة صح",
+   "bullets": [],
+   "image": null
+  },
+  "15": {
+   "headline": "والكره مش دليل إن الحاجة غلط",
+   "bullets": [],
+   "image": null
+  },
+  "16": {
+   "headline": "«والله يعلم وأنتم لا تعلمون»",
+   "bullets": [],
+   "image": null
+  },
+  "17": {
+   "headline": "هو أعلم بعواقب الأمور منكم",
+   "bullets": [],
+   "image": null
+  },
+  "18": {
+   "headline": "المشكلة في المعرفة مش في الإرادة",
+   "bullets": [],
+   "image": null
+  },
+  "19": {
+   "headline": "إنت شايف اللحظة، وهو شايف العاقبة",
+   "bullets": [],
+   "image": null
+  },
+  "20": {
+   "headline": "حاجة عمليّة",
+   "bullets": [],
+   "image": null
+  },
+  "21": {
+   "headline": "حاجة اتقفلت في وشك",
+   "bullets": [],
+   "image": null
+  },
+  "22": {
+   "headline": "وحاجة ربنا فتحها لك",
+   "bullets": [],
+   "image": null
+  },
+  "23": {
+   "headline": "ده مش وعد إن كل وحش هيبقى حلو",
+   "bullets": [],
+   "image": null
+  },
+  "24": {
+   "headline": "الآية مش بتوعد بالنتيجة اللي بتحبها",
+   "bullets": [],
+   "image": null
+  },
+  "25": {
+   "headline": "الآية بتقول: علمك ناقص",
+   "bullets": [],
+   "image": null
+  },
+  "26": {
+   "headline": "والنقص مش عيب فيك",
+   "bullets": [],
+   "image": null
+  },
+  "27": {
+   "headline": "متحكمش على حاجة وإنت في نصها",
+   "bullets": [],
+   "image": null
+  },
+  "28": {
+   "headline": "الحكم محتاج تشوف الآخر",
+   "bullets": [],
+   "image": null
+  },
+  "29": {
+   "headline": "والآخر مش دايمًا في إيدك",
+   "bullets": [],
+   "image": null
+  },
+  "30": {
+   "headline": "اختار على اللي ظاهر، وسيب النتيجة",
+   "bullets": [],
+   "image": null
+  },
+  "31": {
+   "headline": "وده اللي بيخفف الحمل",
+   "bullets": [],
+   "image": null
+  },
+  "32": {
+   "headline": "مش شايل النتيجة لوحدك",
+   "bullets": [],
+   "image": null
+  },
+  "33": {
+   "headline": "وفيه نقطة تانية: الترتيب",
+   "bullets": [],
+   "image": null
+  },
+  "34": {
+   "headline": "التكليف الأول، وبعده «وعسى»",
+   "bullets": [],
+   "image": null
+  },
+  "35": {
+   "headline": "الطمأنينة جت بعد الأمر",
+   "bullets": [],
+   "image": null
+  },
+  "36": {
+   "headline": "بنستنى الطمأنينة الأول",
+   "bullets": [],
+   "image": null
+  },
+  "37": {
+   "headline": "اعمل، وبعدين افهم",
+   "bullets": [],
+   "image": null
+  },
+  "38": {
+   "headline": "فرق كبير في الطريقة",
+   "bullets": [],
+   "image": null
+  },
+  "39": {
+   "headline": "وفيه نقطة تالتة: «شيئًا»",
+   "bullets": [],
+   "image": null
+  },
+  "40": {
+   "headline": "كلمة نكرة، يعني مش محدد",
+   "bullets": [],
+   "image": null
+  },
+  "41": {
+   "headline": "مش قال «الحرب»",
+   "bullets": [],
+   "image": null
+  },
+  "42": {
+   "headline": "«شيئًا»: أي حاجة",
+   "bullets": [],
+   "image": null
+  },
+  "43": {
+   "headline": "المبدأ واسع",
+   "bullets": [],
+   "image": null
+  },
+  "44": {
+   "headline": "الشغل اللي رفضته",
+   "bullets": [
+    "والسفر اللي اتأجل"
+   ],
+   "image": null
+  },
+  "45": {
+   "headline": "كلهم تحت «شيئًا»",
+   "bullets": [],
+   "image": null
+  },
+  "46": {
+   "headline": "الآية مش بتقولك متخططش",
+   "bullets": [],
+   "image": null
+  },
+  "47": {
+   "headline": "الأخذ بالأسباب مطلوب",
+   "bullets": [],
+   "image": null
+  },
+  "48": {
+   "headline": "اعمل اللي عليك، ومتشيلش النتيجة",
+   "bullets": [],
+   "image": null
+  },
+  "49": {
+   "headline": "«والله يعلم وأنتم لا تعلمون»",
+   "bullets": [],
+   "image": null
+  },
+  "50": {
+   "headline": "مش إنت اللي بتعرف",
+   "bullets": [],
+   "image": null
+  },
+  "51": {
+   "headline": "وده اللي يخلي الواحد يمشي",
+   "bullets": [],
+   "image": null
+  }
+ }
+}

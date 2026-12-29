@@ -56,12 +56,14 @@ label. That label is the platform's disclosure, not text of ours.
 
 ## Per-channel route, from 2026-12-13
 
-| channel | grant has youtube.force-ssl | route |
+| channel | route | what actually happened (checked 2026-12-29) |
 | --- | --- | --- |
-| ezaytekhtar | no | UI route in the cloud browser, text from `tools/first_comment.py` |
-| ganyahziyada | no | UI route in the cloud browser, text from `tools/first_comment.py` |
-| awelmarra | yes | `tools/yt_comment.py` with that channel's token |
-| سكينة | yes | `tools/yt_comment.py` with that channel's token |
+| ezaytekhtar | `comment-after-publish.yml` with the channel's token | **works.** ez-017 (JZzsuXKIDtI, jm0EluGa8BI) published 14:00Z and the cron posted both comments at 14:40Z; read back with `action=comments`: author @ezaytekhtar, text from `tools/first_comment.py` |
+| awelmarra | `comment-after-publish.yml` with the channel's token | **works.** aw-010 (fGcsFfoHDRo, codqFlczkJY) published 16:00Z, commented 16:39Z |
+| ganyahziyada | none by design | `channels/ganyahziyada.json` carries `upload.comments: description_only`, so `comment_after_publish.py` skips it on purpose and the affiliate link goes in the description only. Not a scope problem and not a failure |
+| سكينة | `tools/yt_comment.py` with that channel's token | unchanged |
+
+The table above used to say ezaytekhtar and ganyahziyada had no `youtube.force-ssl` and needed a browser UI route. That was wrong for ezaytekhtar on 2026-12-29: the API posted comments there with no UI step. The 403 seen at render time is the timing rule below, not a missing scope. Read the live state (`youtube.yml action=comments`) before trusting this table.
 
 **Timing rule (learned the hard way, 2026-12-13):** post the comment only after
 the video reads `public`. On a scheduled video (`privacyStatus: private` with a

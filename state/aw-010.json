@@ -5,5 +5,19 @@
     "16x9": "fGcsFfoHDRo",
     "short": "codqFlczkJY"
   },
-  "published_at": null
+  "last_flip": {
+    "at": "2026-12-29T18:36:37Z",
+    "results": {
+      "16x9": {
+        "id": "fGcsFfoHDRo",
+        "privacy": "public",
+        "synthetic": null
+      },
+      "short": {
+        "id": "codqFlczkJY",
+        "privacy": "public",
+        "synthetic": null
+      }
+    }
+  }
 }

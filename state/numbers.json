@@ -1,172 +1,172 @@
 {
- "read_at": "2026-12-28T19:24:10Z",
- "date": "2026-12-28",
+ "read_at": "2026-12-29T19:27:26Z",
+ "date": "2026-12-29",
  "channels": {
   "ezaytekhtar": {
    "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
    "subscribers": 3,
-   "channel_views_cached": 8100,
+   "channel_views_cached": 8184,
    "videos_total": 134,
-   "watch_date": "2026-12-27",
+   "watch_date": "2026-12-28",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 33.0,
-   "views_latest": 184,
+   "watch_minutes_latest": 26.0,
+   "views_latest": 77,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-25",
+   "watch_date_latest": "2026-12-26",
    "watch_window_7d": [
-    "2026-12-19",
-    "2026-12-25"
+    "2026-12-20",
+    "2026-12-26"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-25",
-   "watch_minutes_7d": 154.0,
-   "views_7d": 886,
-   "subs_gained_7d": 1,
-   "subs_per_1000_views_7d": 1.13,
-   "videos_all": 149,
-   "videos": 134,
-   "views_sum": 8172,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-26",
+   "watch_minutes_7d": 152.0,
+   "views_7d": 815,
+   "subs_gained_7d": 0,
+   "subs_per_1000_views_7d": 0.0,
+   "videos_all": 151,
+   "videos": 136,
+   "views_sum": 8330,
    "today": [
     {
-     "id": "SgHs_3vgVFI",
+     "id": "JZzsuXKIDtI",
      "privacy": "public",
-     "views": 2,
+     "views": 1,
      "likes": 0,
-     "published": "2026-12-28T14:00:16Z",
-     "title": "غلايتين ستانلس: الفرق الكبير في السعر بيدفع في إيه؟"
+     "published": "2026-12-29T14:00:27Z",
+     "title": "ميكروويف ولا فرن كهربائي؟ الأرخص أكبر والأغلى أسرع"
     },
     {
-     "id": "qj_kpinuXG4",
+     "id": "jm0EluGa8BI",
      "privacy": "public",
-     "views": 56,
+     "views": 92,
      "likes": 0,
-     "published": "2026-12-28T14:00:26Z",
-     "title": "فيليبس وهوهو: الفرق في إيه؟"
+     "published": "2026-12-29T14:00:44Z",
+     "title": "جاك وجروهي: الفرق في إيه؟"
     }
    ]
   },
   "awelmarra-eg": {
    "channel_id": "UCXm8vdv9eljhySa9HjHPaOQ",
    "subscribers": 3,
-   "channel_views_cached": 10696,
-   "videos_total": 80,
-   "watch_date": "2026-12-27",
+   "channel_views_cached": 10917,
+   "videos_total": 82,
+   "watch_date": "2026-12-28",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 1.0,
-   "views_latest": 48,
-   "subs_gained_latest": 1,
-   "watch_date_latest": "2026-12-25",
+   "watch_minutes_latest": 6.0,
+   "views_latest": 199,
+   "subs_gained_latest": 0,
+   "watch_date_latest": "2026-12-26",
    "watch_window_7d": [
-    "2026-12-19",
-    "2026-12-25"
+    "2026-12-20",
+    "2026-12-26"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-25",
-   "watch_minutes_7d": 108.0,
-   "views_7d": 2850,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-26",
+   "watch_minutes_7d": 47.0,
+   "views_7d": 1131,
    "subs_gained_7d": 1,
-   "subs_per_1000_views_7d": 0.35,
-   "videos_all": 85,
-   "videos": 80,
-   "views_sum": 10862,
+   "subs_per_1000_views_7d": 0.88,
+   "videos_all": 87,
+   "videos": 82,
+   "views_sum": 11053,
    "today": [
     {
-     "id": "aicbYKnDC5s",
+     "id": "codqFlczkJY",
      "privacy": "public",
-     "views": 157,
-     "likes": 4,
-     "published": "2026-12-28T16:00:30Z",
-     "title": "أعلى نقطة في مصر مش الجبل المشهور"
+     "views": 131,
+     "likes": 0,
+     "published": "2026-12-29T16:00:25Z",
+     "title": "أعمق نقطة في مصر مش في البحر"
     },
     {
-     "id": "pA3BzEe8Dnw",
+     "id": "fGcsFfoHDRo",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-28T16:00:38Z",
-     "title": "أعلى نقطة في مصر مش الجبل المشهور"
+     "published": "2026-12-29T16:00:35Z",
+     "title": "أعمق نقطة في مصر: حفرة جافة في الصحرا"
     }
    ]
   },
   "ganyahziyada": {
    "channel_id": "UCUyFKrHzfTXHlo7dj-HFqjw",
    "subscribers": 0,
-   "channel_views_cached": 5309,
-   "videos_total": 72,
-   "watch_date": "2026-12-27",
+   "channel_views_cached": 5436,
+   "videos_total": 74,
+   "watch_date": "2026-12-28",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 1.0,
-   "views_latest": 14,
+   "watch_minutes_latest": 11.0,
+   "views_latest": 203,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-25",
+   "watch_date_latest": "2026-12-26",
    "watch_window_7d": [
-    "2026-12-19",
-    "2026-12-25"
+    "2026-12-20",
+    "2026-12-26"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-25",
-   "watch_minutes_7d": 45.0,
-   "views_7d": 1121,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-26",
+   "watch_minutes_7d": 43.0,
+   "views_7d": 888,
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
-   "videos_all": 83,
-   "videos": 72,
-   "views_sum": 5320,
+   "videos_all": 85,
+   "videos": 74,
+   "views_sum": 5599,
    "today": [
     {
-     "id": "u-1nWiWeH1w",
+     "id": "6jLzBoD95cQ",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-28T18:00:11Z",
-     "title": "نفس السائل، حجمين: مين أرخص في اللتر؟"
+     "published": "2026-12-29T18:00:28Z",
+     "title": "العبوة الكبيرة من الحليب البودرة: بتوفر كام فعلاً؟"
     },
     {
-     "id": "SxG-DHJvRIo",
+     "id": "Q2ai2kaDeYw",
      "privacy": "public",
-     "views": 3,
+     "views": 166,
      "likes": 0,
-     "published": "2026-12-28T18:00:30Z",
-     "title": "الصغيرة ولا الكبيرة: مين أرخص في اللتر؟"
+     "published": "2026-12-29T18:00:34Z",
+     "title": "مورا: الصغيرة ولا الكبيرة؟"
     }
    ]
   },
   "sakina-egypt": {
    "channel_id": "UCxC-3g835bzMyIvTZ5Ba-Ag",
-   "subscribers": 22,
-   "channel_views_cached": 7258,
-   "videos_total": 21,
-   "watch_date": "2026-12-27",
+   "subscribers": 23,
+   "channel_views_cached": 7597,
+   "videos_total": 23,
+   "watch_date": "2026-12-28",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 49.0,
-   "views_latest": 604,
+   "watch_minutes_latest": 8.0,
+   "views_latest": 203,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-25",
+   "watch_date_latest": "2026-12-26",
    "watch_window_7d": [
-    "2026-12-19",
-    "2026-12-25"
+    "2026-12-20",
+    "2026-12-26"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-25",
-   "watch_minutes_7d": 336.0,
-   "views_7d": 4705,
-   "subs_gained_7d": 13,
-   "subs_per_1000_views_7d": 2.76,
-   "videos_all": 23,
-   "videos": 21,
-   "views_sum": 7250,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-26",
+   "watch_minutes_7d": 211.0,
+   "views_7d": 3514,
+   "subs_gained_7d": 7,
+   "subs_per_1000_views_7d": 1.99,
+   "videos_all": 25,
+   "videos": 23,
+   "views_sum": 7614,
    "today": [
     {
-     "id": "lbaNvgfqrUw",
+     "id": "hhuw-v7WrPw",
      "privacy": "private",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-28T06:19:14Z",
-     "title": "كلمة طيبة ولا صدقة بجرح؟ الآية بتحكم"
+     "published": "2026-12-29T04:46:43Z",
+     "title": "الآية دي في وسط الكلام عن القتال؟"
     },
     {
-     "id": "F8UWq6KPxwM",
+     "id": "r1pCjBj-iDU",
      "privacy": "private",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-28T06:19:17Z",
-     "title": "كلمة طيبة ولا صدقة بجرح؟"
+     "published": "2026-12-29T04:46:46Z",
+     "title": "الآية دي في وسط الكلام عن القتال؟"
     }
    ]
   }

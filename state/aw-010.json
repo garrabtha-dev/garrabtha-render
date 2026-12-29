@@ -1,18 +1,9 @@
 {
- "episode": "aw-010",
- "read_back": {
-  "videos": [
-   "fGcsFfoHDRo",
-   "codqFlczkJY"
-  ],
-  "shapes": {
-   "fGcsFfoHDRo": "16x9",
-   "codqFlczkJY": "short"
+  "episode": "aw-010",
+  "slot": "2026-12-29T16:00:00Z",
+  "ids": {
+    "16x9": "fGcsFfoHDRo",
+    "short": "codqFlczkJY"
   },
-  "run_id": "52449439000",
-  "privacy": "private",
-  "uploaded_at": "2026-12-29T04:37:42Z",
-  "voice_engine": "edge-tts",
-  "piper_clips": 0
- }
+  "published_at": null
 }

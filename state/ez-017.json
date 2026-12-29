@@ -1,18 +1,9 @@
 {
- "episode": "ez-017",
- "read_back": {
-  "videos": [
-   "JZzsuXKIDtI",
-   "jm0EluGa8BI"
-  ],
-  "shapes": {
-   "JZzsuXKIDtI": "16x9",
-   "jm0EluGa8BI": "short"
+  "episode": "ez-017",
+  "slot": "2026-12-29T14:00:00Z",
+  "ids": {
+    "16x9": "JZzsuXKIDtI",
+    "short": "jm0EluGa8BI"
   },
-  "run_id": "52471318340",
-  "privacy": "private",
-  "uploaded_at": "2026-12-29T07:25:13Z",
-  "voice_engine": "edge-tts",
-  "piper_clips": 0
- }
+  "published_at": null
 }

@@ -1,0 +1,18 @@
+{
+ "episode": "ez-017",
+ "read_back": {
+  "videos": [
+   "JZzsuXKIDtI",
+   "jm0EluGa8BI"
+  ],
+  "shapes": {
+   "JZzsuXKIDtI": "16x9",
+   "jm0EluGa8BI": "short"
+  },
+  "run_id": "52471318340",
+  "privacy": "private",
+  "uploaded_at": "2026-12-29T07:25:13Z",
+  "voice_engine": "edge-tts",
+  "piper_clips": 0
+ }
+}

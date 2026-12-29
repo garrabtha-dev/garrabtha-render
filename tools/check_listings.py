@@ -199,7 +199,7 @@ def main():
         if isinstance(seller, (int, float)) and seller < MIN_SELLER:
             seller_notes.append("card %s (%s) is sold by a seller rated %s%% (under %d%%): swap it "
                                 "if the same product has a better seller"
-                                % (cid, brand, seller, MIN_SELLER))
+                                % (cid, c.get("brand") or "?", seller, MIN_SELLER))
         stock = str(c.get("stock") or "").strip().lower()
         if not stock:
             out.append("card %s has no stock word from its page: read the page and record it" % cid)

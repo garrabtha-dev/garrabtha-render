@@ -1,0 +1,62 @@
+{
+ "read_at": "2026-12-29T07:46:00+02:00",
+ "footer": "الأسعار من صفحات المنتج على جوميا، قراءة 29 ديسمبر 2026 الساعة 07:46 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/jac.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "jac",
+  "03": "grouhy"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للجهازين."
+ },
+ "cards": [
+  {
+   "id": "jac",
+   "img": "img/jac.jpg",
+   "store": "Jumia",
+   "price": 3999,
+   "was": 4999,
+   "host": "jumia.com.eg",
+   "brand": "Jack",
+   "ratings_count": 28,
+   "cap": 20,
+   "seller_rating": 70,
+   "warranty_spec": 1,
+   "warranty_badge": 2,
+   "stock": "available — زرار إضافة للسلة ظاهر، ومفيش تحذير مخزون على الصفحة",
+   "name": "جاك — ميكروويف 20 لتر MW20-JA11AB",
+   "url": "https://www.jumia.com.eg/ar/jac-microwave-oven-20-liter-black-easy-control-high-heating-performance-model-mw20-ja11ab-1-year-warranty-134097312.html",
+   "note": "قراءة 29 ديسمبر 2026 07:46 القاهرة: EGP 3,999.00 وكان EGP 4,999.00، سعة 20 لتر، موديل MW20-JA11AB، الضمان في جدول المواصفات «عام واحد» والصورة عليها شارة «2 YEARS WARRANTY»، 28 تقييم موثق، تقييم البائع 70%، الصفحة مفيهاش واط، زرار إضافة للسلة ظاهر ومفيش تحذير مخزون."
+  },
+  {
+   "id": "grouhy",
+   "img": "img/grouhy.jpg",
+   "store": "Jumia",
+   "price": 2199,
+   "was": 2699,
+   "host": "jumia.com.eg",
+   "brand": "Grouhy",
+   "ratings_count": 22,
+   "cap": 48,
+   "watt_title": 2200,
+   "watt_table": 2000,
+   "timer_min": 60,
+   "temp_min": 100,
+   "temp_max": 250,
+   "seller_rating": 94,
+   "warranty_faq": 2,
+   "stock": "available — زرار إضافة للسلة ظاهر، ومفيش تحذير مخزون على الصفحة",
+   "name": "جروهي — فرن كهربائي 48 لتر مع شواية GVL480V2W",
+   "url": "https://www.jumia.com.eg/ar/grouhy-gvl480v2w-electric-oven-with-grill-48-liters-2200-watt-black-127371669.html",
+   "note": "قراءة 29 ديسمبر 2026 07:46 القاهرة: EGP 2,199.00 وكان EGP 2,699.00، سعة 48 لتر، عنوان الصفحة بيقول 2200 وات وجدول المواصفات بيقول 2000 وات، مؤقت 60 دقيقة، حرارة 100-250، شواية ومروحة، الضمان في الأسئلة الشائعة «سنتين»، 22 تقييم موثق، تقييم البائع 94%، زرار إضافة للسلة ظاهر ومفيش تحذير مخزون."
+  }
+ ]
+}

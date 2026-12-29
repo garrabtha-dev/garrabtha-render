@@ -1,10 +1,10 @@
 {
  "ezaytekhtar": {
   "channel": "ezaytekhtar",
-  "read_at": "2026-12-28T20:14:15+00:00",
-  "videos_in_window": 134,
-  "checked": 134,
-  "with_own_comment": 111,
+  "read_at": "2026-12-29T20:19:34+00:00",
+  "videos_in_window": 136,
+  "checked": 136,
+  "with_own_comment": 113,
   "missing": [
    {
     "id": "Fxoq-iCXdaQ",
@@ -150,10 +150,10 @@
  },
  "awelmarra-eg": {
   "channel": "awelmarra-eg",
-  "read_at": "2026-12-28T20:14:28+00:00",
-  "videos_in_window": 80,
-  "checked": 80,
-  "with_own_comment": 68,
+  "read_at": "2026-12-29T20:19:47+00:00",
+  "videos_in_window": 82,
+  "checked": 82,
+  "with_own_comment": 70,
   "missing": [
    {
     "id": "EncRmHXRrAM",
@@ -233,12 +233,22 @@
  },
  "ganyahziyada": {
   "channel": "ganyahziyada",
-  "read_at": "2026-12-28T20:14:34+00:00",
-  "videos_in_window": 72,
+  "read_at": "2026-12-29T20:19:53+00:00",
+  "videos_in_window": 74,
   "checked": 0,
   "with_own_comment": 0,
   "missing": [],
   "unreadable": [
+   {
+    "id": "Q2ai2kaDeYw",
+    "title": "مورا: الصغيرة ولا الكبيرة؟",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "6jLzBoD95cQ",
+    "title": "العبوة الكبيرة من الحليب البودرة: بتوفر كام فعلاً؟",
+    "why": "insufficientPermissions"
+   },
    {
     "id": "SxG-DHJvRIo",
     "title": "الصغيرة ولا الكبيرة: مين أرخص في اللتر؟",
@@ -604,21 +614,21 @@
  },
  "sakina-egypt": {
   "channel": "sakina-egypt",
-  "read_at": "2026-12-28T20:14:39+00:00",
-  "videos_in_window": 23,
-  "checked": 23,
-  "with_own_comment": 14,
+  "read_at": "2026-12-29T20:19:58+00:00",
+  "videos_in_window": 25,
+  "checked": 25,
+  "with_own_comment": 16,
   "missing": [
    {
-    "id": "lbaNvgfqrUw",
-    "title": "كلمة طيبة ولا صدقة بجرح؟ الآية بتحكم",
-    "published": "2026-12-28T20:00:30Z",
+    "id": "r1pCjBj-iDU",
+    "title": "الآية دي في وسط الكلام عن القتال؟",
+    "published": "2026-12-29T20:00:28Z",
     "threads_seen": 0
    },
    {
-    "id": "F8UWq6KPxwM",
-    "title": "كلمة طيبة ولا صدقة بجرح؟",
-    "published": "2026-12-28T20:00:04Z",
+    "id": "hhuw-v7WrPw",
+    "title": "الآية دي في وسط الكلام عن القتال؟",
+    "published": "2026-12-29T20:00:25Z",
     "threads_seen": 0
    },
    {

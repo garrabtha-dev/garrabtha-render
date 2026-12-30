@@ -1,0 +1,16 @@
+{
+ "episode": "aw-100",
+ "read_back": {
+  "videos": [
+   "KAsV7n031C8",
+   "gdUaqIWB4VY"
+  ],
+  "shapes": {
+   "KAsV7n031C8": "16x9",
+   "gdUaqIWB4VY": "short"
+  },
+  "run_id": "52757258401",
+  "privacy": "private",
+  "uploaded_at": "2026-12-30T13:21:46Z"
+ }
+}

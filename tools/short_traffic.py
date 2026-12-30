@@ -136,15 +136,46 @@ def parse(spec):
     return out
 
 
+def probe(vid, channel, token, start, end):
+    """Print the raw answer to three query shapes, so an empty table is explained."""
+    shapes = [
+        ("channel total, no filters", {"ids": "channel==" + channel, "startDate": start,
+                                       "endDate": end, "metrics": "views"}),
+        ("MINE total, no filters", {"ids": "channel==MINE", "startDate": start,
+                                    "endDate": end, "metrics": "views"}),
+        ("this video, views", {"ids": "channel==" + channel, "startDate": start,
+                               "endDate": end, "metrics": "views",
+                               "filters": "video==" + vid}),
+        ("this video, traffic", {"ids": "channel==" + channel, "startDate": start,
+                                 "endDate": end, "metrics": "views",
+                                 "dimensions": "insightTrafficSourceType",
+                                 "filters": "video==" + vid}),
+    ]
+    for label, q in shapes:
+        url = ANALYTICS + "?" + urllib.parse.urlencode(q)
+        try:
+            body = get(url, token)
+            print("   probe %-26s -> rows=%s %s" % (label, len(body.get("rows") or []),
+                                                    (body.get("rows") or [])[:3]))
+        except urllib.error.HTTPError as e:
+            print("   probe %-26s -> HTTP %s %s" % (label, e.code,
+                                                    e.read().decode()[:200]))
+        except Exception as e:
+            print("   probe %-26s -> %s" % (label, e))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--today", required=True, help="ez=ID,aw=ID,gz=ID,sk=ID")
     ap.add_argument("--yesterday", required=True)
+    ap.add_argument("--probe", action="store_true",
+                    help="print the raw Analytics answers for the first video of each day")
     a = ap.parse_args()
     today = dt.datetime.now(CAIRO).date()
     start = (today - dt.timedelta(days=14)).isoformat()
     end = today.isoformat()
     tokens = {}
+    probed = False
     for label, spec in (("today", parse(a.today)), ("yesterday", parse(a.yesterday))):
         for key, vid in spec.items():
             ch, channel_id, prefix = CHANNELS[key]
@@ -172,6 +203,9 @@ def main():
                 print("   analytics total: %s" % terr)
             else:
                 print("   analytics views %s..%s = %s" % (start, end, tv))
+            if a.probe and not probed:
+                probe(vid, channel_id, tok, start, end)
+                probed = True
             if trerr:
                 print("   traffic: %s" % trerr)
             elif not tr:

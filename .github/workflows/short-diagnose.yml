@@ -1,0 +1,39 @@
+name: short-diagnose
+
+# Why one Short travels and another does not: traffic sources and video status,
+# side by side for two days of Shorts (main, 2026-12-30). Read-only.
+on:
+  workflow_dispatch:
+    inputs:
+      today:
+        description: "ez=ID,aw=ID,gz=ID,sk=ID"
+        required: true
+      yesterday:
+        description: "ez=ID,aw=ID,gz=ID,sk=ID"
+        required: true
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Traffic and status for both days
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
+          AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
+          AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
+          GZ_CLIENT_ID: ${{ secrets.GZ_CLIENT_ID }}
+          GZ_CLIENT_SECRET: ${{ secrets.GZ_CLIENT_SECRET }}
+          GZ_REFRESH_TOKEN: ${{ secrets.GZ_REFRESH_TOKEN }}
+          SK_CLIENT_ID: ${{ secrets.SK_CLIENT_ID }}
+          SK_CLIENT_SECRET: ${{ secrets.SK_CLIENT_SECRET }}
+          SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
+        run: |
+          set -euo pipefail
+          python3 tools/short_traffic.py --today "${{ github.event.inputs.today }}" --yesterday "${{ github.event.inputs.yesterday }}"

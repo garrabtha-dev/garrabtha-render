@@ -1,10 +1,10 @@
 {
  "ezaytekhtar": {
   "channel": "ezaytekhtar",
-  "read_at": "2026-12-29T20:19:34+00:00",
-  "videos_in_window": 136,
-  "checked": 136,
-  "with_own_comment": 113,
+  "read_at": "2026-12-30T20:19:32+00:00",
+  "videos_in_window": 138,
+  "checked": 138,
+  "with_own_comment": 114,
   "missing": [
    {
     "id": "Fxoq-iCXdaQ",
@@ -143,6 +143,12 @@
     "title": "JBL GO 4 ضد Soundcore Select 4 Go #Shorts",
     "published": "2026-12-07T03:10:18Z",
     "threads_seen": 0
+   },
+   {
+    "id": "SWdNxr5W3Xs",
+    "title": "adidas Galaxy 7 | مراجعة مواصفات - مش تجربة عملية",
+    "published": "2026-12-07T03:10:29Z",
+    "threads_seen": 0
    }
   ],
   "unreadable": [],
@@ -150,10 +156,10 @@
  },
  "awelmarra-eg": {
   "channel": "awelmarra-eg",
-  "read_at": "2026-12-29T20:19:47+00:00",
-  "videos_in_window": 82,
-  "checked": 82,
-  "with_own_comment": 70,
+  "read_at": "2026-12-30T20:19:45+00:00",
+  "videos_in_window": 84,
+  "checked": 84,
+  "with_own_comment": 72,
   "missing": [
    {
     "id": "EncRmHXRrAM",
@@ -233,12 +239,22 @@
  },
  "ganyahziyada": {
   "channel": "ganyahziyada",
-  "read_at": "2026-12-29T20:19:53+00:00",
-  "videos_in_window": 74,
+  "read_at": "2026-12-30T20:19:51+00:00",
+  "videos_in_window": 76,
   "checked": 0,
   "with_own_comment": 0,
   "missing": [],
   "unreadable": [
+   {
+    "id": "24vbvrmWyc8",
+    "title": "الرول مش وحدة قياس",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "m80ko0le3Ns",
+    "title": "ليه الرول الواحد مش نفس السعر؟",
+    "why": "insufficientPermissions"
+   },
    {
     "id": "Q2ai2kaDeYw",
     "title": "مورا: الصغيرة ولا الكبيرة؟",
@@ -614,23 +630,11 @@
  },
  "sakina-egypt": {
   "channel": "sakina-egypt",
-  "read_at": "2026-12-29T20:19:58+00:00",
-  "videos_in_window": 25,
-  "checked": 25,
-  "with_own_comment": 16,
+  "read_at": "2026-12-30T20:19:56+00:00",
+  "videos_in_window": 27,
+  "checked": 27,
+  "with_own_comment": 20,
   "missing": [
-   {
-    "id": "r1pCjBj-iDU",
-    "title": "الآية دي في وسط الكلام عن القتال؟",
-    "published": "2026-12-29T20:00:28Z",
-    "threads_seen": 0
-   },
-   {
-    "id": "hhuw-v7WrPw",
-    "title": "الآية دي في وسط الكلام عن القتال؟",
-    "published": "2026-12-29T20:00:25Z",
-    "threads_seen": 0
-   },
    {
     "id": "NuNtmNdtpwM",
     "title": "الدعاء محتاج واسطة؟",

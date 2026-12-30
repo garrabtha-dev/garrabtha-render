@@ -16,8 +16,8 @@
 
 | المتجر | السعر | اللي على الصفحة | ملاحظة | الرابط |
 |---|---|---|---|---|
-| Jumia | 130.5 |  | EGP 130.50، كان EGP 188.00 بخصم 31%، 4.6 من 5 بـ317 verified rating، Few units left، Official Store، غير قابل للإرجاع. | https://www.jumia.com.eg/silky-softness-toilet-paper-10-2-roll-papia-mpg789076.html |
-| Jumia | 114 |  | EGP 114.00، كان EGP 168.00 بخصم 32%، 4.3 من 5 بـ183 verified rating، Few units left، Official Store. | https://www.jumia.com.eg/classic-toilet-rolls-2-ply-24-rolls-familia-mpg855980.html |
+| Jumia | 130.5 | كان 188 | EGP 130.50، كان EGP 188.00 بخصم 31%، 4.6 من 5 بـ317 verified rating، Few units left، Official Store، غير قابل للإرجاع. | https://www.jumia.com.eg/silky-softness-toilet-paper-10-2-roll-papia-mpg789076.html |
+| Jumia | 114 | كان 168 | EGP 114.00، كان EGP 168.00 بخصم 32%، 4.3 من 5 بـ183 verified rating، Few units left، Official Store. | https://www.jumia.com.eg/classic-toilet-rolls-2-ply-24-rolls-familia-mpg855980.html |
 
 ## السكريبت
 

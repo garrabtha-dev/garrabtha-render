@@ -61,6 +61,10 @@ GATES = [
     # render.yml, so a package missing those fields passed all 21 local gates and
     # died in the render (gz-196, 2026-12-30).
     ("listing gate", ["tools/check_listings.py", "--episode", "{ep}"]),
+    # script_draft.md is generated from narration.json, and render.yml refuses a
+    # package where the two disagree. gz-196 died in the render twice on this
+    # (2026-12-30) because the script was regenerated before a later listings edit.
+    ("script matches narration", ["tools/gen_script.py", "--episode", "{ep}", "--check"]),
 ]
 ADVISORY = [("card words", ["tools/check_card_words.py", "--episode", "{ep}"])]
 NEEDS_AUDIO = ["short length (--from-audio)", "long length (--from-audio)",

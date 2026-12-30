@@ -53,6 +53,10 @@ GATES = [
     # days is pinned to piper here, so the pin lands in the same commit as the
     # episode instead of drifting with whoever remembers (main, 2026-12-30).
     ("one voice per channel", ["tools/voice_stability.py", "--check"]),
+    # Two pages for one product is how gz-196 nearly shipped on a third-party price
+    # with no ratings (main, 2026-12-30): one product is priced once, and any other
+    # page is recorded as a seller price that no clip speaks.
+    ("one product, one price", ["tools/check_listing_pages.py", "--episode", "{ep}"]),
 ]
 ADVISORY = [("card words", ["tools/check_card_words.py", "--episode", "{ep}"])]
 NEEDS_AUDIO = ["short length (--from-audio)", "long length (--from-audio)",

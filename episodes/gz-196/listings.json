@@ -26,5 +26,15 @@
  "amazon": {
   "state": "amazon_not_checked",
   "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
- }
+ },
+ "alternates": [
+  {
+   "id": "papia_third_party",
+   "name": "Papia Silky Softness Toilet Paper 3 Ply 10 + 2 Rolls (بائع تالت)",
+   "price": 169.0,
+   "url": "https://www.jumia.com.eg/papia-silky-softness-toilet-paper-3-ply-10-2-rolls-135504750.html",
+   "reason": "سعر بديل من بائع تالت لنفس باكت بابيا: 169 جنيه، 4 units left، ومفيش أي تقييمات على الصفحة (No ratings available). مش سعر المنتج اللي في الحلقة: الحلقة بتستخدم صفحة الـOfficial Store بـ130.50 و317 تقييم.",
+   "read_at": "2026-12-30T15:32:00+02:00"
+  }
+ ]
 }

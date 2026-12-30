@@ -1,172 +1,172 @@
 {
- "read_at": "2026-12-29T19:27:26Z",
- "date": "2026-12-29",
+ "read_at": "2026-12-30T19:27:09Z",
+ "date": "2026-12-30",
  "channels": {
   "ezaytekhtar": {
    "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
-   "subscribers": 3,
-   "channel_views_cached": 8184,
-   "videos_total": 134,
-   "watch_date": "2026-12-28",
+   "subscribers": 4,
+   "channel_views_cached": 8356,
+   "videos_total": 137,
+   "watch_date": "2026-12-29",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 26.0,
-   "views_latest": 77,
+   "watch_minutes_latest": 36.0,
+   "views_latest": 141,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-26",
+   "watch_date_latest": "2026-12-27",
    "watch_window_7d": [
-    "2026-12-20",
-    "2026-12-26"
+    "2026-12-21",
+    "2026-12-27"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-26",
-   "watch_minutes_7d": 152.0,
-   "views_7d": 815,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-27",
+   "watch_minutes_7d": 172.0,
+   "views_7d": 795,
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
-   "videos_all": 151,
-   "videos": 136,
-   "views_sum": 8330,
+   "videos_all": 153,
+   "videos": 138,
+   "views_sum": 8455,
    "today": [
     {
-     "id": "JZzsuXKIDtI",
+     "id": "YGJtikVX_T8",
      "privacy": "public",
-     "views": 1,
+     "views": 57,
      "likes": 0,
-     "published": "2026-12-29T14:00:27Z",
-     "title": "ميكروويف ولا فرن كهربائي؟ الأرخص أكبر والأغلى أسرع"
+     "published": "2026-12-30T14:00:36Z",
+     "title": "فريش وسيلفر كريست: الفرق في إيه؟"
     },
     {
-     "id": "jm0EluGa8BI",
+     "id": "ER0_lqWxbyU",
      "privacy": "public",
-     "views": 92,
+     "views": 0,
      "likes": 0,
-     "published": "2026-12-29T14:00:44Z",
-     "title": "جاك وجروهي: الفرق في إيه؟"
+     "published": "2026-12-30T14:00:39Z",
+     "title": "قلايتين هوائيتين: بتدفع في إيه بالظبط؟"
     }
    ]
   },
   "awelmarra-eg": {
    "channel_id": "UCXm8vdv9eljhySa9HjHPaOQ",
    "subscribers": 3,
-   "channel_views_cached": 10917,
-   "videos_total": 82,
-   "watch_date": "2026-12-28",
+   "channel_views_cached": 11059,
+   "videos_total": 84,
+   "watch_date": "2026-12-29",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 6.0,
-   "views_latest": 199,
+   "watch_minutes_latest": 13.0,
+   "views_latest": 361,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-26",
+   "watch_date_latest": "2026-12-27",
    "watch_window_7d": [
-    "2026-12-20",
-    "2026-12-26"
+    "2026-12-21",
+    "2026-12-27"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-26",
-   "watch_minutes_7d": 47.0,
-   "views_7d": 1131,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-27",
+   "watch_minutes_7d": 55.0,
+   "views_7d": 1365,
    "subs_gained_7d": 1,
-   "subs_per_1000_views_7d": 0.88,
-   "videos_all": 87,
-   "videos": 82,
-   "views_sum": 11053,
+   "subs_per_1000_views_7d": 0.73,
+   "videos_all": 89,
+   "videos": 84,
+   "views_sum": 11108,
    "today": [
     {
-     "id": "codqFlczkJY",
+     "id": "gdUaqIWB4VY",
      "privacy": "public",
-     "views": 131,
-     "likes": 0,
-     "published": "2026-12-29T16:00:25Z",
-     "title": "أعمق نقطة في مصر مش في البحر"
+     "views": 46,
+     "likes": 1,
+     "published": "2026-12-30T16:00:15Z",
+     "title": "النيل ولا الأمازون: مين الأطول؟"
     },
     {
-     "id": "fGcsFfoHDRo",
+     "id": "KAsV7n031C8",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-29T16:00:35Z",
-     "title": "أعمق نقطة في مصر: حفرة جافة في الصحرا"
+     "published": "2026-12-30T16:00:28Z",
+     "title": "النيل أطول نهر في العالم؟ الرقم بيتغير حسب مين قاسه"
     }
    ]
   },
   "ganyahziyada": {
    "channel_id": "UCUyFKrHzfTXHlo7dj-HFqjw",
    "subscribers": 0,
-   "channel_views_cached": 5436,
-   "videos_total": 74,
-   "watch_date": "2026-12-28",
+   "channel_views_cached": 5613,
+   "videos_total": 76,
+   "watch_date": "2026-12-29",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 11.0,
-   "views_latest": 203,
+   "watch_minutes_latest": 3.0,
+   "views_latest": 56,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-26",
+   "watch_date_latest": "2026-12-27",
    "watch_window_7d": [
-    "2026-12-20",
-    "2026-12-26"
+    "2026-12-21",
+    "2026-12-27"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-26",
-   "watch_minutes_7d": 43.0,
-   "views_7d": 888,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-27",
+   "watch_minutes_7d": 44.0,
+   "views_7d": 853,
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
-   "videos_all": 85,
-   "videos": 74,
-   "views_sum": 5599,
+   "videos_all": 87,
+   "videos": 76,
+   "views_sum": 5589,
    "today": [
     {
-     "id": "6jLzBoD95cQ",
+     "id": "m80ko0le3Ns",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-29T18:00:28Z",
-     "title": "العبوة الكبيرة من الحليب البودرة: بتوفر كام فعلاً؟"
+     "published": "2026-12-30T18:00:26Z",
+     "title": "ليه الرول الواحد مش نفس السعر؟"
     },
     {
-     "id": "Q2ai2kaDeYw",
+     "id": "24vbvrmWyc8",
      "privacy": "public",
-     "views": 166,
+     "views": 1,
      "likes": 0,
-     "published": "2026-12-29T18:00:34Z",
-     "title": "مورا: الصغيرة ولا الكبيرة؟"
+     "published": "2026-12-30T18:00:36Z",
+     "title": "الرول مش وحدة قياس"
     }
    ]
   },
   "sakina-egypt": {
    "channel_id": "UCxC-3g835bzMyIvTZ5Ba-Ag",
-   "subscribers": 23,
-   "channel_views_cached": 7597,
-   "videos_total": 23,
-   "watch_date": "2026-12-28",
+   "subscribers": 24,
+   "channel_views_cached": 8091,
+   "videos_total": 24,
+   "watch_date": "2026-12-29",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 8.0,
-   "views_latest": 203,
-   "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-26",
+   "watch_minutes_latest": 15.0,
+   "views_latest": 430,
+   "subs_gained_latest": 3,
+   "watch_date_latest": "2026-12-27",
    "watch_window_7d": [
-    "2026-12-20",
-    "2026-12-26"
+    "2026-12-21",
+    "2026-12-27"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-26",
-   "watch_minutes_7d": 211.0,
-   "views_7d": 3514,
-   "subs_gained_7d": 7,
-   "subs_per_1000_views_7d": 1.99,
-   "videos_all": 25,
-   "videos": 23,
-   "views_sum": 7614,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-27",
+   "watch_minutes_7d": 214.0,
+   "views_7d": 3783,
+   "subs_gained_7d": 9,
+   "subs_per_1000_views_7d": 2.38,
+   "videos_all": 27,
+   "videos": 25,
+   "views_sum": 8106,
    "today": [
     {
-     "id": "hhuw-v7WrPw",
+     "id": "FtqSnspECb8",
      "privacy": "private",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-29T04:46:43Z",
-     "title": "الآية دي في وسط الكلام عن القتال؟"
+     "published": "2026-12-30T14:56:14Z",
+     "title": "البقرة 217: والفتنة أكبر من القتل"
     },
     {
-     "id": "r1pCjBj-iDU",
+     "id": "sQKfQNtywNk",
      "privacy": "private",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-29T04:46:46Z",
-     "title": "الآية دي في وسط الكلام عن القتال؟"
+     "published": "2026-12-30T14:56:17Z",
+     "title": "البقرة 217: والفتنة أكبر من القتل"
     }
    ]
   }

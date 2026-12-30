@@ -1,0 +1,38 @@
+name: declare-synthetic
+
+# Every video we publish is narrated by a synthetic voice, so YouTube's status
+# field containsSyntheticMedia has to read true. The upload sends it, but a video
+# whose flip is done by publishAt reads it back null (measured 2026-12-18, and
+# again on all eight videos of 2026-12-30). This runs the repair on a schedule so
+# it never depends on someone remembering: it skips private videos, skips videos
+# that already read true, and reads every change back.
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+jobs:
+  declare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Declare the synthetic media on every public video
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
+          AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
+          AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
+          GZ_CLIENT_ID: ${{ secrets.GZ_CLIENT_ID }}
+          GZ_CLIENT_SECRET: ${{ secrets.GZ_CLIENT_SECRET }}
+          GZ_REFRESH_TOKEN: ${{ secrets.GZ_REFRESH_TOKEN }}
+          SK_CLIENT_ID: ${{ secrets.SK_CLIENT_ID }}
+          SK_CLIENT_SECRET: ${{ secrets.SK_CLIENT_SECRET }}
+          SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
+        run: |
+          set -euo pipefail
+          python3 tools/declare_synthetic.py

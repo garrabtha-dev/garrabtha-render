@@ -399,6 +399,11 @@ def update_existing(token, vid, body, publish_at):
     status.setdefault("embeddable", True)
     status.setdefault("publicStatsViewable", True)
     status.setdefault("license", "youtube")
+    # part=status replaces the whole object: a field this call leaves out comes
+    # back false/null. The narration is synthetic, so the disclosure is resent on
+    # every metadata update instead of depending on what the caller passed
+    # (main, 2026-12-30: every video read back containsSyntheticMedia=None).
+    status["containsSyntheticMedia"] = True
     if publish_at:
         status["privacyStatus"] = "private"
         status["publishAt"] = publish_at

@@ -39,6 +39,8 @@ GATES = [
     ("short cards",         ["tools/check_short_cards.py", "--episode", "{ep}"]),
     ("payoff",              ["tools/check_payoff.py", "--episode", "{ep}"]),
     ("short title",         ["tools/check_short_title.py", "--episode", "{ep}"]),
+    # no numbers in any title, on any channel (main, 2026-12-30)
+    ("titles carry no numbers", ["tools/check_titles.py", "--episode", "{ep}"]),
     ("card basis",          ["tools/check_card_basis.py", "--episode", "{ep}"]),
     ("cover claim",         ["tools/check_cover_claim.py", "--episode", "{ep}"]),
     ("already released",    ["tools/check_released.py", "--episode", "{ep}"]),

@@ -22,6 +22,22 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DIGITS = re.compile(r"[0-9\u0660-\u0669\u06F0-\u06F9]")
+# The one exception main allowed (2026-12-30): a verse reference on سكينة, and only
+# in the shape «اسم سورة + رقم» - «آل عمران 159», «البقرة 216». The number has to sit
+# after a word and before a colon or the end of the title, so a price («بـ4,400 جنيه»)
+# or any other number still fails.
+VERSE_REF = re.compile(r"(?:^|\s)[\u0621-\u064A]{3,}\s+(\d{1,3})(?=\s*[:：]|\s*$)")
+SURAH_CHANNEL = "sakina-egypt"
+
+
+def channel_of(pkg):
+    cp = pkg / "content.json"
+    if cp.exists():
+        try:
+            return json.loads(cp.read_text(encoding="utf-8")).get("channel") or ""
+        except Exception:
+            return ""
+    return ""
 
 
 def titles(pkg):
@@ -42,19 +58,46 @@ def titles(pkg):
 
 
 def check(pkg):
+    sk = channel_of(pkg) == SURAH_CHANNEL
     bad = []
     for key, title in titles(pkg).items():
-        found = DIGITS.findall(title)
+        probe = title
+        if sk:
+            probe = VERSE_REF.sub(" ", probe)
+        found = DIGITS.findall(probe)
         if found:
             bad.append((key, title, "".join(found)))
     return bad
+
+
+def self_test():
+    cases = [
+        ("ez", "قلايتين هوائيتين: بتدفع في إيه بالظبط؟", 0),
+        ("ez", "قلاية بـ4,400 وقلاية بـ1,249", 8),
+        ("sk", "آل عمران 159: العفو الأول ولا المشورة الأول؟", 0),
+        ("sk", "البقرة 216: الآية دي في وسط الكلام عن القتال؟", 0),
+        ("sk", "آل عمران 159: فرق 1,469 جنيه", 4),
+        ("sk", "قلاية بـ4,400 جنيه", 4),
+    ]
+    bad = 0
+    for ch, title, want in cases:
+        probe = VERSE_REF.sub(" ", title) if ch == "sk" else title
+        got = len(DIGITS.findall(probe))
+        ok = got == want
+        print("%s %-52s -> %d%s" % ("ok  " if ok else "FAIL", title[:52], got,
+                                    "" if ok else " (wanted %d)" % want))
+        bad += 0 if ok else 1
+    return 1 if bad else 0
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--episode", default="")
     ap.add_argument("--all", action="store_true", help="report every package, exit 0")
+    ap.add_argument("--self-test", action="store_true")
     a = ap.parse_args()
+    if a.self_test:
+        return self_test()
     if a.all:
         total = bad_pkgs = 0
         for pkg in sorted((ROOT / "episodes").iterdir()):

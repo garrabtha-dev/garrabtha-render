@@ -29,9 +29,7 @@
    "engine": "piper",
    "locked_at": "2026-12-27",
    "reason": "edge-tts refused five different clips across six runs on 27 Dec while the channel was still on edge; main locked the channel to one voice (2026-12-27 23:48)."
-  },
-  "comments": "description_only"
+  }
  },
- "comments": "description_only",
- "comments_note": "30 ديسمبر 2026: كومنت sk-015 رجع HTTP 403 — صلاحية قناة سكينة مفيهاش scope للكومنتات. main قرر تسجيلها description_only لحد ما إعادة التفويض تحصل (تحتاج موافقة صاحب الحساب). اللينك والتصحيح بيتكتبوا في الوصف. tools/comment_after_publish.py بيقرا العلم ده ومابيعتبرش الرفض فشل."
+ "comments_note": "30 ديسمبر 2026: العلم اتشال. الـAPI أثبت إن توكن سكينة بيكتب كومنت على فيديو public: sk-012 (OdasUTC1sZA) عليه كومنت من @sakina-egypt بتاريخ 2026-12-27T20:06:22Z. الـ403 على sk-015 كان والفيديو لسه private بـpublishAt — مش مشكلة scope. كومنت سكينة بيتم بعد النشر من comment-after-publish زي ez وaw."
 }

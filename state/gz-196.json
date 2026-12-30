@@ -1,18 +1,9 @@
 {
- "episode": "gz-196",
- "read_back": {
-  "videos": [
-   "m80ko0le3Ns",
-   "24vbvrmWyc8"
-  ],
-  "shapes": {
-   "m80ko0le3Ns": "16x9",
-   "24vbvrmWyc8": "short"
+  "episode": "gz-196",
+  "slot": "2026-12-30T18:00:00Z",
+  "ids": {
+    "16x9": "m80ko0le3Ns",
+    "short": "24vbvrmWyc8"
   },
-  "run_id": "52780021465",
-  "privacy": "private",
-  "uploaded_at": "2026-12-30T15:33:02Z",
-  "voice_engine": "piper",
-  "piper_clips": 78
- }
+  "published_at": null
 }

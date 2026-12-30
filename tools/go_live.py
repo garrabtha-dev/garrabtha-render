@@ -30,6 +30,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import subprocess
 import sys
 import time
 import urllib.error
@@ -203,6 +204,34 @@ def declare_synthetic(token, vid, after):
         return None
     back = read_video(token, vid)
     return (back or {}).get("containsSyntheticMedia")
+
+
+def comments_disabled(channel):
+    """True when the channel's own record says its grant cannot comment.
+
+    gz and sakina both answer 403 to commentThreads.insert with their own correct
+    token, and their channels files say so. Posting anyway only writes a red
+    line in the log every slot (main, 2026-12-30: description_only).
+    """
+    p = ROOT / "channels" / ("%s.json" % channel)
+    if not p.exists():
+        return False
+    d = json.loads(p.read_text(encoding="utf-8"))
+    return str((d.get("upload") or {}).get("comments") or "") == "description_only"
+
+
+def own_comment_count(vid, ep):
+    """How many comments our channel already has on this video (None if unreadable)."""
+    r = subprocess.run([sys.executable, str(ROOT / "tools" / "list_comments.py"),
+                        "--episode", ep, "--video", vid, "--limit", "3"],
+                       capture_output=True, text=True)
+    for line in (r.stdout or "").splitlines():
+        if "comment threads returned" in line:
+            try:
+                return int(line.split(":")[-1].strip())
+            except Exception:
+                return None
+    return None
 
 
 def post_comment(token, vid, text):
@@ -381,14 +410,22 @@ def main():
             results[shape]["synthetic"] = True
             print("   url: https://youtu.be/%s" % vid)
             # the comment belongs after the flip, and the tag must never depend on
-            # somebody remembering it
-            if not args.dry_run and ctext:
-                cid = post_comment(token, vid, ctext)
-                if cid:
-                    print("   comment: %s" % cid)
-                    results[shape]["comment"] = cid
+            # somebody remembering it. Idempotent: a video that already carries our
+            # comment is left alone, and a description_only channel is not asked at
+            # all (main, 2026-12-30).
+            if not args.dry_run and ctext and not comments_disabled(ch):
+                have = own_comment_count(vid, ep)
+                if have:
+                    print("   comment: %s already has %d comment(s), left alone" % (vid, have))
                 else:
-                    print("   comment: NOT posted on %s" % vid)
+                    cid = post_comment(token, vid, ctext)
+                    if cid:
+                        print("   comment: %s" % cid)
+                        results[shape]["comment"] = cid
+                    else:
+                        print("   comment: NOT posted on %s" % vid)
+            elif not args.dry_run and ctext and comments_disabled(ch):
+                print("   comment: %s is description_only, nothing posted" % ch)
 
         if args.dry_run:
             print("== %s: dry run, nothing written" % ep)

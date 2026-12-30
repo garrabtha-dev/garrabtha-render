@@ -36,4 +36,4 @@ jobs:
           SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
         run: |
           set -euo pipefail
-          python3 tools/short_traffic.py --today "${{ github.event.inputs.today }}" --yesterday "${{ github.event.inputs.yesterday }}"
+          python3 tools/short_traffic.py --today "${{ github.event.inputs.today }}" --yesterday "${{ github.event.inputs.yesterday }}" --probe

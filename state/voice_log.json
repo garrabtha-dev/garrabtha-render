@@ -31,6 +31,14 @@
    "date": "2026-12-30",
    "run": "52762173523",
    "note": "edge refused clips 13, 20, 21 across three rounds; the episode was redone whole on piper - 78 clips"
+  },
+  {
+   "episode": "sk-015",
+   "channel": "sakina-egypt",
+   "engine": "piper",
+   "date": "2026-12-30",
+   "run": "52770765640",
+   "note": "pinned to piper since 27 Dec; 58 clips"
   }
  ]
 }

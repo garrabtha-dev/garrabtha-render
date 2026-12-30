@@ -1,18 +1,9 @@
 {
- "episode": "ez-155",
- "read_back": {
-  "videos": [
-   "ER0_lqWxbyU",
-   "YGJtikVX_T8"
-  ],
-  "shapes": {
-   "ER0_lqWxbyU": "16x9",
-   "YGJtikVX_T8": "short"
+  "episode": "ez-155",
+  "slot": "2026-12-30T14:00:00Z",
+  "ids": {
+    "16x9": "ER0_lqWxbyU",
+    "short": "YGJtikVX_T8"
   },
-  "run_id": "52736762874",
-  "privacy": "private",
-  "uploaded_at": "2026-12-30T11:12:33Z",
-  "voice_engine": "edge-tts",
-  "piper_clips": 0
- }
+  "published_at": null
 }

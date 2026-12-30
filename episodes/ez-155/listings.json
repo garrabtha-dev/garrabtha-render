@@ -1,0 +1,58 @@
+{
+ "read_at": "2026-12-30T06:20:00+02:00",
+ "footer": "الأسعار من صفحات المنتج على جوميا، قراءة 30 ديسمبر 2026 الساعة 06:20 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/fresh.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "02": "fresh",
+  "03": "crest"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للقلايتين."
+ },
+ "cards": [
+  {
+   "id": "fresh",
+   "img": "img/fresh.jpg",
+   "store": "Jumia",
+   "price": 4400,
+   "was": 6500,
+   "host": "jumia.com.eg",
+   "brand": "Fresh",
+   "cap_l": 7,
+   "watt": 1800,
+   "per_liter": 629,
+   "ratings_count": 34,
+   "seller_rating": 60,
+   "stock": "available — زرار إضافة للسلة ظاهر، ومفيش تحذير مخزون على الصفحة",
+   "name": "فريش — قلاية هوائية رقمية 7 لتر 1800 واط AFF-1800B",
+   "url": "https://www.jumia.com.eg/ar/fresh-digital-air-fryer-black-fresh-mpg3851272.html",
+   "note": "قراءة 30 ديسمبر 2026 06:20 القاهرة: EGP 4,400.00 وكان EGP 6,500.00، سعة 7 لتر، 1800 واط، موديل AFF-1800B، 34 تقييم موثق، تقييم البائع 60%، زرار إضافة للسلة ظاهر ومفيش تحذير مخزون."
+  },
+  {
+   "id": "crest",
+   "img": "img/crest.jpg",
+   "store": "Jumia",
+   "price": 1249,
+   "was": 2999,
+   "host": "jumia.com.eg",
+   "brand": "Silver Crest",
+   "cap_l": 6,
+   "watt": 2400,
+   "per_liter": 208,
+   "ratings_count": 19,
+   "seller_rating": 76,
+   "stock": "available — زرار إضافة للسلة ظاهر، ومفيش تحذير مخزون على الصفحة",
+   "name": "سيلفر كريست — قلاية هوائية 6 لتر 2400 واط بتحكم لمس",
+   "url": "https://www.jumia.com.eg/ar/silver-crest-air-fryer-6-litres-with-lcd-touch-control-2400w-134071464.html",
+   "note": "قراءة 30 ديسمبر 2026 06:20 القاهرة: EGP 1,249.00 وكان EGP 2,999.00، سعة 6 لتر، 2400 واط، تحكم لمس LCD، 19 تقييم موثق، تقييم البائع 76%، والصفحة بتقول «عمر افتراضي عام واحد غير مدرج على العبوة»، زرار إضافة للسلة ظاهر ومفيش تحذير مخزون."
+  }
+ ]
+}

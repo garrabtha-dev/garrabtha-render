@@ -2104,6 +2104,20 @@
    "allowed": "public",
    "run_id": "52773847274",
    "note": "declared by the upload step at public"
+  },
+  "m80ko0le3Ns": {
+   "episode": "gz-196",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "52780021465",
+   "note": "declared by the upload step at public"
+  },
+  "24vbvrmWyc8": {
+   "episode": "gz-196",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "52780021465",
+   "note": "declared by the upload step at public"
   }
  }
 }

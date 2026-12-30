@@ -10,8 +10,14 @@
    "price": 130.5,
    "host": "jumia.com.eg",
    "url": "https://www.jumia.com.eg/silky-softness-toilet-paper-10-2-roll-papia-mpg789076.html",
-   "name": "Papia Silky Softness 3 ply - 10 + 2 rolls",
-   "note": "EGP 130.50، كان EGP 188.00 بخصم 31%، 4.6 من 5 بـ317 verified rating، Few units left، Official Store، غير قابل للإرجاع."
+   "name": "Papia Silky Softness Toilet Paper 3 Ply 10 + 2 Rolls",
+   "note": "EGP 130.50، كان EGP 188.00 بخصم 31%، 4.6 من 5 بـ317 verified rating، Few units left، Official Store، غير قابل للإرجاع.",
+   "brand": "Papia",
+   "stock": "Few units left",
+   "ratings_count": 317,
+   "rating": 4.6,
+   "rating_out_of": 5,
+   "was": 188
   },
   {
    "id": "familia",
@@ -19,8 +25,14 @@
    "price": 114,
    "host": "jumia.com.eg",
    "url": "https://www.jumia.com.eg/classic-toilet-rolls-2-ply-24-rolls-familia-mpg855980.html",
-   "name": "Familia Classic 2 ply - 24 rolls",
-   "note": "EGP 114.00، كان EGP 168.00 بخصم 32%، 4.3 من 5 بـ183 verified rating، Few units left، Official Store."
+   "name": "Familia Classic Toilet Rolls - 2 Ply - 24 Rolls",
+   "note": "EGP 114.00، كان EGP 168.00 بخصم 32%، 4.3 من 5 بـ183 verified rating، Few units left، Official Store.",
+   "brand": "Familia",
+   "stock": "Few units left",
+   "ratings_count": 183,
+   "rating": 4.3,
+   "rating_out_of": 5,
+   "was": 168
   }
  ],
  "amazon": {

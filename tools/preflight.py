@@ -57,6 +57,10 @@ GATES = [
     # with no ratings (main, 2026-12-30): one product is priced once, and any other
     # page is recorded as a seller price that no clip speaks.
     ("one product, one price", ["tools/check_listing_pages.py", "--episode", "{ep}"]),
+    # The listing gate (brand, review base, stock word, fresh read) lived only in
+    # render.yml, so a package missing those fields passed all 21 local gates and
+    # died in the render (gz-196, 2026-12-30).
+    ("listing gate", ["tools/check_listings.py", "--episode", "{ep}"]),
 ]
 ADVISORY = [("card words", ["tools/check_card_words.py", "--episode", "{ep}"])]
 NEEDS_AUDIO = ["short length (--from-audio)", "long length (--from-audio)",

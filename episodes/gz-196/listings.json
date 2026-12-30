@@ -1,0 +1,30 @@
+{
+ "read_at": "2026-12-30T15:32:00+02:00",
+ "note": "باكتين ورق تواليت في جوميا: بابيا 12 رول 3 طبقات بـ130.50، وفاميليا 24 رول طبقتين بـ114. السعر والتقييمات والمخزون من الصفحتين الحيتين، قراءة 30 ديسمبر 2026 15:32 القاهرة.",
+ "footer": "الأسعار لحظة قراءة 30 ديسمبر 2026 الساعة 15:32 القاهرة، وبتتغير",
+ "build_cards": false,
+ "cards": [
+  {
+   "id": "papia",
+   "store": "Jumia",
+   "price": 130.5,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/silky-softness-toilet-paper-10-2-roll-papia-mpg789076.html",
+   "name": "Papia Silky Softness 3 ply - 10 + 2 rolls",
+   "note": "EGP 130.50، كان EGP 188.00 بخصم 31%، 4.6 من 5 بـ317 verified rating، Few units left، Official Store، غير قابل للإرجاع."
+  },
+  {
+   "id": "familia",
+   "store": "Jumia",
+   "price": 114,
+   "host": "jumia.com.eg",
+   "url": "https://www.jumia.com.eg/classic-toilet-rolls-2-ply-24-rolls-familia-mpg855980.html",
+   "name": "Familia Classic 2 ply - 24 rolls",
+   "note": "EGP 114.00، كان EGP 168.00 بخصم 32%، 4.3 من 5 بـ183 verified rating، Few units left، Official Store."
+  }
+ ],
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مكانش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للموديلين."
+ }
+}

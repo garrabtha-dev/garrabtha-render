@@ -20,6 +20,11 @@ ROOT = Path(__file__).resolve().parents[1]
 PY_ = sys.executable
 
 GATES = [
+    # First, before anything else reads the package: the number has to be a new
+    # one. aw-011 was built on 2026-12-30 under a number published on 10 Dec and
+    # wrote over that episode's package; this gate would have stopped it before
+    # the first file (main, 2026-12-30).
+    ("episode number is new", ["tools/next_episode.py", "--check-number", "{ep}"]),
     ("repo data",           ["tools/validate_repo.py"]),
     ("opening card",        ["tools/check_opening_card.py", "--episode", "{ep}"]),
     ("cards vs narration",  ["tools/check_cards.py", "--episode", "{ep}"]),

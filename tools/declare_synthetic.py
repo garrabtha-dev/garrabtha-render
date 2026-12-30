@@ -28,11 +28,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--episode", action="append", default=[])
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--days", type=int, default=3,
+                    help="only episodes whose slot is within this many days (0 = every "
+                         "state file). The default keeps the scheduled repair inside a "
+                         "few videos: on 2026-12-30 a full sweep of 258 videos spent the "
+                         "channel's whole daily quota and every update came back 403.")
     a = ap.parse_args()
 
     import glob
+    import datetime as dt
+    cutoff = None
+    if a.days:
+        cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=a.days)
     files = sorted(glob.glob(os.path.join(ROOT, "state", "*.json")))
-    tokens, fixed, already, failed, skipped = {}, 0, 0, 0, 0
+    tokens, fixed, already, failed, skipped, streak = {}, 0, 0, 0, 0, 0
     for path in files:
         try:
             entry = json.load(open(path, encoding="utf-8"))
@@ -52,6 +61,14 @@ def main():
                 ids.setdefault(shapes.get(vid) or "unknown", vid)
         if not ep or not ids:
             continue
+        if cutoff is not None:
+            stamp = entry.get("slot") or entry.get("published_at") or ""
+            try:
+                when = dt.datetime.fromisoformat(str(stamp).replace("Z", "+00:00"))
+            except ValueError:
+                when = None
+            if when is not None and when < cutoff:
+                continue
         if a.episode and ep not in a.episode:
             continue
         ch, prefix = go_live.channel_of(ep)
@@ -90,8 +107,16 @@ def main():
             print("%s %s %s: set -> %r" % (ep, shape, vid, val))
             if val is True:
                 fixed += 1
+                streak = 0
             else:
                 failed += 1
+                streak += 1
+                if streak >= 3:
+                    print("three updates in a row did not read back true: stopping here "
+                          "instead of spending the rest of the quota")
+                    print("done: %d set, %d already true, %d failed, %d skipped"
+                          % (fixed, already, failed, skipped))
+                    return 1
     print("done: %d set, %d already true, %d failed, %d skipped" % (fixed, already, failed, skipped))
     return 1 if failed else 0
 

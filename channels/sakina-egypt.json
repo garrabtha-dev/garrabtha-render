@@ -1,34 +1,36 @@
 {
-  "id": "sakina-egypt",
-  "version": 1,
-  "name": "سكينة",
-  "handle": "@sakina-egypt",
-  "look": {
-    "font": "Cairo-ExtraBold.ttf",
-    "default_template": "card_hold",
-    "default_character": "garrabtha_narrator"
-  },
-  "upload": {
-    "provider": "youtube",
-    "secret_prefix": "SK_",
-    "privacy": "private",
-    "category_id": "22",
-    "default_language": "ar",
-    "publish_days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-    ],
-    "publish_slot_utc": "20:00",
-    "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00).",
-    "voice": {
-      "engine": "piper",
-      "locked_at": "2026-12-27",
-      "reason": "edge-tts refused five different clips across six runs on 27 Dec while the channel was still on edge; main locked the channel to one voice (2026-12-27 23:48)."
-    }
+ "id": "sakina-egypt",
+ "version": 1,
+ "name": "سكينة",
+ "handle": "@sakina-egypt",
+ "look": {
+  "font": "Cairo-ExtraBold.ttf",
+  "default_template": "card_hold",
+  "default_character": "garrabtha_narrator"
+ },
+ "upload": {
+  "provider": "youtube",
+  "secret_prefix": "SK_",
+  "privacy": "private",
+  "category_id": "22",
+  "default_language": "ar",
+  "publish_days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "publish_slot_utc": "20:00",
+  "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00).",
+  "voice": {
+   "engine": "piper",
+   "locked_at": "2026-12-27",
+   "reason": "edge-tts refused five different clips across six runs on 27 Dec while the channel was still on edge; main locked the channel to one voice (2026-12-27 23:48)."
   }
+ },
+ "comments": "description_only",
+ "comments_note": "30 ديسمبر 2026: كومنت sk-015 رجع HTTP 403 — صلاحية قناة سكينة مفيهاش scope للكومنتات. main قرر تسجيلها description_only لحد ما إعادة التفويض تحصل (تحتاج موافقة صاحب الحساب). اللينك والتصحيح بيتكتبوا في الوصف. tools/comment_after_publish.py بيقرا العلم ده ومابيعتبرش الرفض فشل."
 }

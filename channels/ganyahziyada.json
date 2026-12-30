@@ -28,9 +28,11 @@
   ],
   "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00).",
   "voice": {
-   "engine": "edge-tts",
+   "engine": "piper",
    "since": "2026-12-27",
-   "policy": "one voice per channel: edge-tts while it works; two piper episodes in the last seven days pins the channel to piper for good (main, 2026-12-30). The count lives in state/voice_log.json and is read by tools/voice_stability.py; going back to edge needs a fixed technical cause and main hears about it first."
+   "policy": "one voice per channel: edge-tts while it works; two piper episodes in the last seven days pins the channel to piper for good (main, 2026-12-30). The count lives in state/voice_log.json and is read by tools/voice_stability.py; going back to edge needs a fixed technical cause and main hears about it first.",
+   "locked_at": "2026-12-30",
+   "reason": "2 piper episode(s) in the last 7 days (gz-008, gz-196) - pinned to one voice for the viewer (main, 2026-12-30)"
   },
   "comments": "description_only",
   "comments_note": "28 ديسمبر 2026: gz بترفض إنشاء أي كومنت بصلاحيتها (403 على فيديو public، مش مسألة جدولة). اللينك والتصحيح بيتكتبوا في الوصف. tools/comment_after_publish.py بيقرا العلم ده ومابيعتبرش الرفض فشل."

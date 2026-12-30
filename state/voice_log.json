@@ -23,6 +23,14 @@
    "date": "2026-12-30",
    "run": "52741555176",
    "note": "edge refused clips 09, 21, 31 across three rounds; the episode was redone whole on piper - 58 clips"
+  },
+  {
+   "episode": "gz-196",
+   "channel": "ganyahziyada",
+   "engine": "piper",
+   "date": "2026-12-30",
+   "run": "52762173523",
+   "note": "edge refused clips 13, 20, 21 across three rounds; the episode was redone whole on piper - 78 clips"
   }
  ]
 }

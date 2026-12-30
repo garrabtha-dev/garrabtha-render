@@ -1,0 +1,28 @@
+{
+ "_note": "one row per episode that went through audio.yml: which voice it actually shipped with. Read by tools/voice_stability.py, which pins a channel to piper after two piper episodes in seven days (main, 2026-12-30).",
+ "episodes": [
+  {
+   "episode": "gz-008",
+   "channel": "ganyahziyada",
+   "engine": "piper",
+   "date": "2026-12-29",
+   "run": "52519525229",
+   "note": "TTS_ENGINE=piper forced in the run: edge refused gz-008, audio run 52519525229 log says \"voice: piper for the whole episode (forced)\", 60 clips"
+  },
+  {
+   "episode": "sk-014",
+   "channel": "sakina-egypt",
+   "engine": "piper",
+   "date": "2026-12-29",
+   "note": "channel pinned to piper since 27 Dec"
+  },
+  {
+   "episode": "aw-011",
+   "channel": "awelmarra-eg",
+   "engine": "piper",
+   "date": "2026-12-30",
+   "run": "52741555176",
+   "note": "edge refused clips 09, 21, 31 across three rounds; the episode was redone whole on piper - 58 clips"
+  }
+ ]
+}

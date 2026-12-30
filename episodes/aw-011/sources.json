@@ -1,37 +1,12 @@
 {
- "brit": {
-  "url": "https://www.britannica.com/place/Nile-River",
-  "read_at": "2026-12-30T13:30:00+02:00",
-  "quote": "«It has a length of about 4,132 miles (6,650 kilometres)» — بريتانيكا، قراءة 30 ديسمبر 2026."
- },
- "wiki": {
+ "card_source": {
   "url": "https://en.wikipedia.org/wiki/Nile",
-  "read_at": "2026-12-30T13:30:00+02:00",
-  "quote": "إنفوبوكس ويكيبيديا: «Length 7,088 km (4,404 mi)» — قراءة 30 ديسمبر 2026."
+  "read_at": "2026-12-07",
+  "quote": "During the summer floods, the contributions to the main Nile are about 70% from the Blue Nile"
  },
- "amazon": {
-  "url": "https://en.wikipedia.org/wiki/Amazon_River",
-  "read_at": "2026-12-30T13:30:00+02:00",
-  "quote": "إنفوبوكس ويكيبيديا للأمازون: «Length 6,575 km (4,086 mi)» — قراءة 30 ديسمبر 2026."
- },
- "gap_sources": {
+ "blue": {
   "url": "https://en.wikipedia.org/wiki/Nile",
-  "read_at": "2026-12-30T13:30:00+02:00",
-  "quote": "7,088 − 6,650 = 438 كيلومتر، محسوب من رقمي ويكيبيديا وبريتانيكا."
- },
- "vs_brit": {
-  "url": "https://www.britannica.com/place/Nile-River",
-  "read_at": "2026-12-30T13:30:00+02:00",
-  "quote": "6,650 − 6,575 = 75 كيلومتر، محسوب من رقم بريتانيكا للنيل ورقم ويكيبيديا للأمازون."
- },
- "vs_wiki": {
-  "url": "https://en.wikipedia.org/wiki/Nile",
-  "read_at": "2026-12-30T13:30:00+02:00",
-  "quote": "7,088 − 6,575 = 513 كيلومتر، محسوب من رقمي ويكيبيديا للنيل والأمازون."
- },
- "hundred_miles": {
-  "url": "https://www.britannica.com/place/Nile-River",
-  "read_at": "2026-12-30T13:30:00+02:00",
-  "quote": "بريتانيكا: «According to the United States Geological Survey, the Nile is about 100 miles longer than the Amazon» — 100 ميل ≈ 161 كيلومتر."
+  "read_at": "2026-12-07",
+  "quote": "During the summer floods, the contributions to the main Nile are about 70% from the Blue Nile"
  }
 }

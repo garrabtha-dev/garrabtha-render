@@ -1,36 +1,36 @@
 {
-  "id": "ezaytekhtar",
-  "version": 1,
-  "name": "إزاي تختار",
-  "handle": "@ezaytekhtar",
-  "look": {
-    "font": "Cairo-ExtraBold.ttf",
-    "cover_16x9": "episodes/ep2/covers/EP2_COVER_16x9.png",
-    "cover_9x16": "episodes/ep2/covers/EP2_COVER_9x16.png",
-    "default_template": "card_hold",
-    "default_character": "garrabtha_narrator"
-  },
-  "upload": {
-    "provider": "youtube",
-    "secret_prefix": "YT_",
-    "privacy": "private",
-    "category_id": "22",
-    "default_language": "ar",
-    "publish_slot_utc": "14:00",
-    "publish_days": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-    ],
-    "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00).",
-    "voice": {
-      "engine": "edge-tts",
-      "since": "2026-12-27",
-      "policy": "edge while it works; a channel that edge refuses three days in a row moves to piper for good."
-    }
+ "id": "ezaytekhtar",
+ "version": 1,
+ "name": "إزاي تختار",
+ "handle": "@ezaytekhtar",
+ "look": {
+  "font": "Cairo-ExtraBold.ttf",
+  "cover_16x9": "episodes/ep2/covers/EP2_COVER_16x9.png",
+  "cover_9x16": "episodes/ep2/covers/EP2_COVER_9x16.png",
+  "default_template": "card_hold",
+  "default_character": "garrabtha_narrator"
+ },
+ "upload": {
+  "provider": "youtube",
+  "secret_prefix": "YT_",
+  "privacy": "private",
+  "category_id": "22",
+  "default_language": "ar",
+  "publish_slot_utc": "14:00",
+  "publish_days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "schedule_note": "daily, from Marwan's 2026-12-07 instruction: every channel publishes every day; each keeps its own minute so no two collide (Cairo: ezaytekhtar 16:00, awelmarra 18:00, ganyahziyada 20:00, sakina 22:00).",
+  "voice": {
+   "engine": "edge-tts",
+   "since": "2026-12-27",
+   "policy": "one voice per channel: edge-tts while it works; two piper episodes in the last seven days pins the channel to piper for good (main, 2026-12-30). The count lives in state/voice_log.json and is read by tools/voice_stability.py; going back to edge needs a fixed technical cause and main hears about it first."
   }
+ }
 }

@@ -44,6 +44,10 @@ GATES = [
     ("card basis",          ["tools/check_card_basis.py", "--episode", "{ep}"]),
     ("cover claim",         ["tools/check_cover_claim.py", "--episode", "{ep}"]),
     ("already released",    ["tools/check_released.py", "--episode", "{ep}"]),
+    # One voice per channel: a channel that reaches two piper episodes in seven
+    # days is pinned to piper here, so the pin lands in the same commit as the
+    # episode instead of drifting with whoever remembers (main, 2026-12-30).
+    ("one voice per channel", ["tools/voice_stability.py", "--check"]),
 ]
 ADVISORY = [("card words", ["tools/check_card_words.py", "--episode", "{ep}"])]
 NEEDS_AUDIO = ["short length (--from-audio)", "long length (--from-audio)",

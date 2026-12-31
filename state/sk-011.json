@@ -1,9 +1,13 @@
 {
-  "episode": "sk-011",
-  "slot": "2026-12-26T20:00:00Z",
-  "ids": {
-    "16x9": "JEhkLceQ-rw",
-    "short": "lIlcgN0HmTI"
-  },
-  "published_at": null
+ "episode": "sk-011",
+ "slot": "2026-12-26T20:00:00Z",
+ "ids": {
+  "16x9": "JEhkLceQ-rw",
+  "short": "lIlcgN0HmTI"
+ },
+ "published_at": null,
+ "retired": true,
+ "live": "sk-049",
+ "retired_at": "2026-12-31T13:54:00+02:00",
+ "retired_reason": "كارت الآية في sk-011 كان بيقول «الآية» بدل نص الآية. النسخة المصححة هي sk-049 (نفس العنوان والآية، الكارت فيه النص بخط Noto). القديمة unlisted ثم private، ومفيش مسح."
 }

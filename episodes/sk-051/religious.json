@@ -1,0 +1,49 @@
+{
+ "episode": "sk-051",
+ "quran": [
+  {
+   "line": "01",
+   "surah": 2,
+   "ayah": 216,
+   "text": "كُتِبَ عَلَيْكُمُ ٱلْقِتَالُ وَهُوَ كُرْهٌ لَّكُمْ وَعَسَىٰٓ أَن تَكْرَهُوا۟ شَيْـًٔا وَهُوَ خَيْرٌ لَّكُمْ وَعَسَىٰٓ أَن تُحِبُّوا۟ شَيْـًٔا وَهُوَ شَرٌّ لَّكُمْ وَٱللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  }
+ ],
+ "tafsir": [
+  {
+   "line": "05",
+   "work": "تفسير ابن كثير",
+   "surah": 2,
+   "ayah": 216,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya216.html",
+   "quote": "وقوله : ( وهو كره لكم ) أي : شديد عليكم ومشقة"
+  },
+  {
+   "line": "08",
+   "work": "تفسير ابن كثير",
+   "surah": 2,
+   "ayah": 216,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya216.html",
+   "quote": "ثم قال تعالى : ( وعسى أن تكرهوا شيئا وهو خير لكم ) أي : لأن القتال يعقبه النصر والظفر على الأعداء"
+  },
+  {
+   "line": "11",
+   "work": "تفسير ابن كثير",
+   "surah": 2,
+   "ayah": 216,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya216.html",
+   "quote": "( وعسى أن تحبوا شيئا وهو شر لكم ) وهذا عام في الأمور كلها ، قد يحب المرء شيئا ، وليس له فيه خيرة ولا مصلحة"
+  },
+  {
+   "line": "17",
+   "work": "تفسير ابن كثير",
+   "surah": 2,
+   "ayah": 216,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya216.html",
+   "quote": "ثم قال تعالى : ( والله يعلم وأنتم لا تعلمون ) أي : هو أعلم بعواقب الأمور منكم"
+  }
+ ],
+ "hadith": [],
+ "dates": [],
+ "unsure": []
+}

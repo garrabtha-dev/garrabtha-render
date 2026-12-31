@@ -2146,6 +2146,20 @@
    "allowed": "public",
    "run_id": "52932111140",
    "note": "declared by the upload step at public"
+  },
+  "nZnQGO15xJY": {
+   "episode": "ez-156",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "52940263937",
+   "note": "declared by the upload step at public"
+  },
+  "n3vmy-QXmCs": {
+   "episode": "ez-156",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "52940263937",
+   "note": "declared by the upload step at public"
   }
  }
 }

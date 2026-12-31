@@ -80,9 +80,18 @@ def main():
             print("%s: write refused (%s)" % (vid, reason))
             bad.append(vid)
             continue
-        # read it back: the write response is not the proof the user asked for
-        back = call(API + "?part=status,snippet&id=" + vid, token)
-        item = (back.get("items") or [{}])[0]
+        # read it back: the write response is not the proof the user asked for.
+        # videos.list lags a second or two behind videos.update, so an immediate
+        # read can answer the old privacy and turn a good write into a false
+        # "NOT CONFIRMED" (measured 2026-12-31 on sk-012 and sk-014). Retry.
+        import time as _time
+        back, item = {}, {}
+        for _attempt in range(5):
+            back = call(API + "?part=status,snippet&id=" + vid, token)
+            item = (back.get("items") or [{}])[0]
+            if item.get("status", {}).get("privacyStatus") == args.privacy:
+                break
+            _time.sleep(3)
         st = item.get("status", {})
         print("%s | %s | privacy=%s upload=%s embed=%s stats=%s" % (
             vid, (item.get("snippet", {}).get("title") or "")[:40],

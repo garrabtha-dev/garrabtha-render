@@ -242,6 +242,20 @@ def parse_numbers(text):
     return found
 
 
+def raw_words(text):
+    """Words with their glued prefix still on, so "و" can be seen (2026-12-31).
+
+    strip_prefix is right for reading a number, and wrong for telling a compound
+    number from two counts: «مية وخمسين» is one number (150) because the second
+    word carries «و», while «والاتنين تسعمية» is a count followed by a wattage.
+    """
+    for raw in str(text).split():
+        w = raw.strip("،.؟!:؛\"'()[]«»")
+        if not w:
+            continue
+        yield w, strip_prefix(w)
+
+
 def parse_wattages(text):
     """Every wattage the line says, as a set of ints.
 
@@ -250,22 +264,62 @@ def parse_wattages(text):
     against a card that says eighty-seven passes the number check on the eighty
     only if the card prints eighty too - which it never does - so the wattages
     are compared against the card's own wattages, not against the product.
+
+    How a run of number words is read (main, 2026-12-31): a run whose later words
+    carry a glued «و» is one compound number («مية وخمسين» is 150, «ألف وخمسمية»
+    is 1500); a run of separate numbers is a count followed by a value, and the
+    last one is the value («والاتنين تسعمية واط» is 900, not 902).
     """
-    text = ARTICLE_ONE.sub("", str(text))
     out = set()
     run = []
-    for w in words(text):
+    for raw, w in raw_words(str(text)):
         if w in WATT_UNITS:
-            v = parse_int(run)
-            if v is not None:
-                out.add(int(round(v)))
+            if run:
+                compound = any(r.startswith("و") and len(r) > 2 and strip_prefix(r) in NUMBER_WORDS
+                               for r, _ in run[1:])
+                if compound:
+                    v = parse_int([x for _, x in run if not isinstance(x, int)])
+                elif isinstance(run[-1][1], int):
+                    v = float(run[-1][1])
+                else:
+                    v = parse_int([run[-1][1]])
+                if v is None:
+                    v = parse_int([x for _, x in run])
+                if v is not None:
+                    out.add(int(round(v)))
             run = []
             continue
+        if re.fullmatch(r"\d+", w):
+            run.append((raw, int(w)))
+            continue
         if w in NUMBER_WORDS:
-            run.append(w)
+            run.append((raw, w))
             continue
         run = []
     return out
+
+
+def self_test():
+    """The cases main named, so a change to the run rule fails loudly."""
+    cases = [
+        ("والاتنين تسعمية واط، يعني نفس القدرة في التسخين.", {900}),
+        ("مية وخمسين واط", {150}),
+        ("تسعمية واط", {900}),
+        ("ألف وخمسمية واط", {1500}),
+        ("قدرتها 1200 واط والجريل 1000 واط", {1200, 1000}),
+        ("خمسمية وخمسين وات", {550}),
+    ]
+    bad = []
+    for text, want in cases:
+        got = parse_wattages(text)
+        if got != want:
+            bad.append((text, want, got))
+    if bad:
+        for text, want, got in bad:
+            print("SELF-TEST FAIL %r: want %s, got %s" % (text, want, got))
+        return 1
+    print("self-test ok: %d wattage cases" % len(cases))
+    return 0
 
 
 def card_wattages(spec):
@@ -324,8 +378,14 @@ def card_strings(spec):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--episode", required=True)
+    ap.add_argument("--episode", required=False)
+    ap.add_argument("--self-test", action="store_true",
+                    help="run the wattage-run cases main named on 2026-12-31 and exit")
     args = ap.parse_args()
+    if args.self_test:
+        return self_test()
+    if not args.episode:
+        ap.error("--episode is required unless --self-test is used")
 
     pkg = ROOT / "episodes" / args.episode
     content = json.loads((pkg / "content.json").read_text(encoding="utf-8"))

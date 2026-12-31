@@ -27,6 +27,9 @@ GATES = [
     ("episode number is new", ["tools/next_episode.py", "--check-number", "{ep}"]),
     ("repo data",           ["tools/validate_repo.py"]),
     ("opening card",        ["tools/check_opening_card.py", "--episode", "{ep}"]),
+    # The wattage reader has its own cases (main, 2026-12-31): a count before a
+    # wattage is not part of it. A broken reader here refuses sound episodes.
+    ("wattage reader cases", ["tools/check_cards.py", "--self-test"]),
     ("cards vs narration",  ["tools/check_cards.py", "--episode", "{ep}"]),
     ("sources",             ["tools/check_sources.py", "--episode", "{ep}"]),
     # A literal number typed into a line fails the build: prices must come from a

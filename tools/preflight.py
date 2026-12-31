@@ -38,6 +38,10 @@ GATES = [
     ("derived numbers",     ["tools/check_derived.py", "--episode", "{ep}"]),
     # religious.json is not a gate for every channel: render.yml runs it when the
     # package carries one, and refuses a sakina package that does not. Same rule here.
+    # A Quran line's card must carry the verse itself, in the font that keeps the
+    # Uthmani marks (main, 2026-12-31). sk-015 shipped «الآية كاملة» where the
+    # verse should be; this gate refuses that, and refuses the verse in `bullets`.
+    ("verse on the card",   ["tools/check_verse_card.py", "--episode", "{ep}"]),
     ("affiliate link",      ["tools/affiliate_link.py", "--episode", "{ep}", "--check"]),
     ("distinct",            ["tools/check_distinct.py", "--episode", "{ep}", "--hours", "24"]),
     ("second beat",         ["tools/check_second_beat.py", "--episode", "{ep}"]),

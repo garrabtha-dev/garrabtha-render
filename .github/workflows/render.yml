@@ -380,6 +380,9 @@ jobs:
             echo "::error::episodes/$slug is a سكينة episode with no religious.json: the religious gate cannot pass"
             exit 1
           fi
+          # The verse itself has to be on the Quran card, in the verse font.
+          # sk-015 shipped a card that said «الآية كاملة» instead (main, 2026-12-31).
+          python3 tools/check_verse_card.py --episode "$slug"
           # The distinctness gate only ran in publish-topic.yml, which is not the
           # path a direct dispatch takes. It now compares against what the channel
           # actually put public in the last 24 hours, read from the API with this

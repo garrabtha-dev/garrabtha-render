@@ -387,7 +387,9 @@
    "dates": [],
    "angle": "الآية بتحط نفسك أول من تشهد عليه.",
    "note": "Brief only: verses copied from references/quran.json at writing time. No hadith in this topic, so none has to be verified before build. Religious review runs at build (check_religious.py + tafsir URL and quote in episodes/<id>/religious.json).",
-   "package": null
+   "package": null,
+   "subject_waiver": "تصحيح sk-011: نفس الآية ونفس العنوان، والسبب إن كارت الآية كان فاضي من النص. main وافق 31 ديسمبر على رقم جديد وinsert صريح، والقديمة تتحول unlisted فprivate بعد التأكد.",
+   "replaces": "sk-011"
   },
   {
    "id": "sk-018",

@@ -6,11 +6,17 @@ on:
   workflow_dispatch:
     inputs:
       today:
-        description: "ez=ID,aw=ID,gz=ID,sk=ID"
-        required: true
+        description: "ez=ID,aw=ID,gz=ID,sk=ID (empty when only the control runs)"
+        required: false
+        default: ""
       yesterday:
-        description: "ez=ID,aw=ID,gz=ID,sk=ID"
-        required: true
+        description: "ez=ID,aw=ID,gz=ID,sk=ID (empty when only the control runs)"
+        required: false
+        default: ""
+      control:
+        description: "positive control: comma list of ez,aw,gz,sk"
+        required: false
+        default: ""
 
 jobs:
   diagnose:
@@ -36,4 +42,4 @@ jobs:
           SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
         run: |
           set -euo pipefail
-          python3 tools/short_traffic.py --today "${{ github.event.inputs.today }}" --yesterday "${{ github.event.inputs.yesterday }}" --probe
+          python3 tools/short_traffic.py --today "${{ github.event.inputs.today }}" --yesterday "${{ github.event.inputs.yesterday }}" --probe --control "${{ github.event.inputs.control }}"

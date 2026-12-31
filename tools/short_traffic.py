@@ -136,6 +136,48 @@ def parse(spec):
     return out
 
 
+def control(key, days=90):
+    """Positive control: pick the biggest video on a channel and ask the same question.
+
+    If a video with thousands of views also returns no traffic rows, then the
+    per-video traffic query is broken and every "zero from Shorts feed" read off
+    it is an artefact of the query, not a fact about distribution.
+    """
+    ch, channel_id, prefix = CHANNELS[key]
+    tok, err = channel_token(prefix)
+    if not tok:
+        print("control %s: %s" % (key, err))
+        return
+    end = dt.datetime.now(CAIRO).date()
+    start = end - dt.timedelta(days=days)
+    q = {"ids": "channel==" + channel_id, "startDate": start.isoformat(),
+         "endDate": end.isoformat(), "metrics": "views", "dimensions": "video",
+         "sort": "-views", "maxResults": 3}
+    try:
+        body = get(ANALYTICS + "?" + urllib.parse.urlencode(q), tok)
+    except urllib.error.HTTPError as e:
+        print("control %s: analytics HTTP %s" % (key, e.code))
+        return
+    rows = body.get("rows") or []
+    print("== control %s (%s..%s, top videos by views)" % (ch, start, end))
+    if not rows:
+        print("   no per-video rows at all on this channel")
+        return
+    for vid, views in rows:
+        st, _ = video_status(vid, tok)
+        print("   %s views=%s %s" % (vid, views, (st or {}).get("title", "")[:40]))
+        tr, trerr = traffic(vid, channel_id, tok, start.isoformat(), end.isoformat())
+        if trerr:
+            print("      traffic: %s" % trerr)
+        elif not tr:
+            print("      traffic: NO ROWS for a video with %s views" % views)
+        else:
+            tot = sum(tr.values()) or 1
+            print("      traffic: " + ", ".join(
+                "%s %d (%.0f%%)" % (k, v, 100.0 * v / tot)
+                for k, v in sorted(tr.items(), key=lambda kv: -kv[1])))
+
+
 def probe(vid, channel, token, start, end):
     """Print the raw answer to three query shapes, so an empty table is explained."""
     shapes = [
@@ -170,11 +212,20 @@ def probe(vid, channel, token, start, end):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--today", required=True, help="ez=ID,aw=ID,gz=ID,sk=ID")
-    ap.add_argument("--yesterday", required=True)
+    ap.add_argument("--today", default="", help="ez=ID,aw=ID,gz=ID,sk=ID")
+    ap.add_argument("--yesterday", default="")
+    ap.add_argument("--control", default="",
+                    help="comma list of channel keys to run the positive control on: ez,aw,gz,sk")
     ap.add_argument("--probe", action="store_true",
                     help="print the raw Analytics answers for the first video of each day")
     a = ap.parse_args()
+    if a.control:
+        for key in [k.strip() for k in a.control.split(",") if k.strip()]:
+            control(key)
+        if not (a.today or a.yesterday):
+            return
+    if not (a.today and a.yesterday):
+        ap.error("--today and --yesterday are both needed unless --control is used alone")
     today = dt.datetime.now(CAIRO).date()
     start = (today - dt.timedelta(days=14)).isoformat()
     end = today.isoformat()

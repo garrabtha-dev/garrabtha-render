@@ -217,6 +217,8 @@ def main():
     ap.add_argument("--probe-ids", default="",
                     help="key=ID pairs to run the raw probe on, e.g. ez=ID,sk=ID")
     ap.add_argument("--probe-days", type=int, default=30)
+    ap.add_argument("--mix", default="", help="channel-level traffic-source mix: comma list of ez,aw,gz,sk")
+    ap.add_argument("--mix-days", type=int, default=90)
     ap.add_argument("--control", default="",
                     help="comma list of channel keys to run the positive control on: ez,aw,gz,sk")
     ap.add_argument("--probe", action="store_true",
@@ -239,13 +241,38 @@ def main():
                 continue
             print("   %s %s (%s)" % (key, vid, ch))
             probe(vid, channel_id, tok, start.isoformat(), end.isoformat())
+    if a.mix:
+        end = dt.datetime.now(CAIRO).date()
+        start = end - dt.timedelta(days=a.mix_days)
+        print("== channel traffic mix %s..%s" % (start, end))
+        for key in [k.strip() for k in a.mix.split(",") if k.strip()]:
+            if key not in CHANNELS:
+                print("   %s: unknown channel key" % key)
+                continue
+            ch, channel_id, prefix = CHANNELS[key]
+            tok, err = channel_token(prefix)
+            if not tok:
+                print("   %s: %s" % (ch, err))
+                continue
+            q = {"ids": "channel==" + channel_id, "startDate": start.isoformat(),
+                 "endDate": end.isoformat(), "metrics": "views",
+                 "dimensions": "insightTrafficSourceType", "sort": "-views"}
+            try:
+                body = get(ANALYTICS + "?" + urllib.parse.urlencode(q), tok)
+            except urllib.error.HTTPError as e:
+                print("   %s: HTTP %s" % (ch, e.code))
+                continue
+            rows = body.get("rows") or []
+            tot = sum(r[1] for r in rows) or 1
+            print("   %-16s total=%d  %s" % (ch, tot, ", ".join(
+                "%s %d (%.1f%%)" % (r[0], r[1], 100.0 * r[1] / tot) for r in rows)))
     if a.control:
         for key in [k.strip() for k in a.control.split(",") if k.strip()]:
             control(key)
         if not (a.today or a.yesterday):
             return
     if not (a.today and a.yesterday):
-        if a.control or a.probe_ids:
+        if a.control or a.probe_ids or a.mix:
             return
         ap.error("--today and --yesterday are both needed unless --control/--probe-ids is used alone")
     today = dt.datetime.now(CAIRO).date()

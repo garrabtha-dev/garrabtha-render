@@ -13,6 +13,10 @@ on:
         description: "ez=ID,aw=ID,gz=ID,sk=ID (empty when only the control runs)"
         required: false
         default: ""
+      mix:
+        description: "channel-level traffic mix: comma list of ez,aw,gz,sk"
+        required: false
+        default: ""
       probe_ids:
         description: "raw probe on specific videos: key=ID,key=ID"
         required: false
@@ -46,4 +50,4 @@ jobs:
           SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
         run: |
           set -euo pipefail
-          python3 tools/short_traffic.py --today "${{ github.event.inputs.today }}" --yesterday "${{ github.event.inputs.yesterday }}" --probe --control "${{ github.event.inputs.control }}" --probe-ids "${{ github.event.inputs.probe_ids }}"
+          python3 tools/short_traffic.py --today "${{ github.event.inputs.today }}" --yesterday "${{ github.event.inputs.yesterday }}" --probe --control "${{ github.event.inputs.control }}" --probe-ids "${{ github.event.inputs.probe_ids }}" --mix "${{ github.event.inputs.mix }}"

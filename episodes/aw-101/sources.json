@@ -1,0 +1,52 @@
+{
+ "load120": {
+  "url": "https://pure.manchester.ac.uk/ws/files/170946668/Chapter_14_THE_NILE_FINAL.pdf",
+  "read_at": "2026-12-31T03:25:00+02:00",
+  "quote": "«Milliman and Syvitski (1992) quote a value of 120 million tonnes year−1 for the average annual pre-Aswan High Dam load» — قراءة 31 ديسمبر 2026، PDF ص. 14.7."
+ },
+ "load_low": {
+  "url": "https://pure.manchester.ac.uk/ws/files/170946668/Chapter_14_THE_NILE_FINAL.pdf",
+  "read_at": "2026-12-31T03:25:00+02:00",
+  "quote": "«According to Abu El-Ata (1978) the annual sediment load of the Nile at Aswan has varied between 50 and 228 million tonnes» — قراءة 31 ديسمبر 2026."
+ },
+ "load_high": {
+  "url": "https://pure.manchester.ac.uk/ws/files/170946668/Chapter_14_THE_NILE_FINAL.pdf",
+  "read_at": "2026-12-31T03:25:00+02:00",
+  "quote": "نفس الجملة: المدى بين 50 و228 مليون طن، قراءة 31 ديسمبر 2026."
+ },
+ "eth_share": {
+  "url": "https://pure.manchester.ac.uk/ws/files/170946668/Chapter_14_THE_NILE_FINAL.pdf",
+  "read_at": "2026-12-31T03:25:00+02:00",
+  "quote": "«the Blue Nile and Atbara contribute about 97 % of the Nile’s annual suspended sediment load and the White Nile the remaining 3.0 %» — قراءة 31 ديسمبر 2026."
+ },
+ "flood_mult": {
+  "url": "https://pure.manchester.ac.uk/ws/files/170946668/Chapter_14_THE_NILE_FINAL.pdf",
+  "read_at": "2026-12-31T03:25:00+02:00",
+  "quote": "«the Blue Nile can transport up to 1600 times more sediment during the summer floods than at the end of the dry season» — قراءة 31 ديسمبر 2026."
+ },
+ "reservoir_trap": {
+  "url": "https://pure.manchester.ac.uk/ws/files/170946668/Chapter_14_THE_NILE_FINAL.pdf",
+  "read_at": "2026-12-31T03:25:00+02:00",
+  "quote": "«because they form very effective sediment traps, these reservoirs form an important component of the suspended sediment budget of the Nile Basin» — قراءة 31 ديسمبر 2026."
+ },
+ "coastal_erosion": {
+  "url": "https://link.springer.com/article/10.1007/s11269-015-0916-z",
+  "read_at": "2026-12-31T03:25:00+02:00",
+  "quote": "«Coastal erosion is severe in some areas, especially at the Rosetta and Damietta promontories. Efforts to stop the overall coastline retreat have been largely unsuccessful.» — ملخص البحث، قراءة 31 ديسمبر 2026."
+ },
+ "soil_salt": {
+  "url": "https://link.springer.com/article/10.1007/s11269-015-0916-z",
+  "read_at": "2026-12-31T03:25:00+02:00",
+  "quote": "«Agricultural fields in the Nile Valley and Delta tend to waterlogged and since the water is not flushed out annually, the soils are saltier and so less fertile.» — ملخص البحث، قراءة 31 ديسمبر 2026."
+ },
+ "multi_crop": {
+  "url": "https://link.springer.com/article/10.1007/s11269-015-0916-z",
+  "read_at": "2026-12-31T03:25:00+02:00",
+  "quote": "«However, the AHD affords multi-cropping during the year» — ملخص البحث، قراءة 31 ديسمبر 2026."
+ },
+ "production_up": {
+  "url": "https://link.springer.com/article/10.1007/s11269-015-0916-z",
+  "read_at": "2026-12-31T03:25:00+02:00",
+  "quote": "«Overall, agricultural production in Egypt has increased.» — ملخص البحث، قراءة 31 ديسمبر 2026."
+ }
+}

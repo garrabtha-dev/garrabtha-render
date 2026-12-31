@@ -1,9 +1,9 @@
 {
- "note": "سكينة — البقرة 218. النص القرآني من references/quran.json (Tanzil)، والتفسير من تفسير ابن كثير على quran.ksu.edu.sa بكوته الحرفي. الآية قصيرة، والحلقة مبنية على سبب النزول اللي حكاه ابن كثير عن ابن إسحاق: سرية عبد الله بن جحش وسؤالهم عن الأجر.",
+ "note": "سكينة — البقرة 218. النص القرآني من references/quran.json (Tanzil)، والتفسير من تفسير ابن كثير على quran.ksu.edu.sa بكوته الحرفي. الآية قصيرة، والحلقة مبنية على سبب النزول اللي حكاه ابن كثير عن ابن إسحاق: سرية عبد الله بن جحش وسؤالهم عن الأجر. الصوت: edge هو الافتراضي في tts.engine، وقناة سكينة مثبتة على piper من channels/sakina-egypt.json — التثبيت بيتقرا من ملف القناة، مش من الحلقة.",
  "voice": "Achird",
  "tts": {
-  "engine": "piper",
-  "voice": "ar_JO-kareem-medium",
+  "engine": "edge-tts",
+  "voice": "ar-EG-ShakirNeural",
   "rate": "+0%"
  },
  "sample_rate": 48000,

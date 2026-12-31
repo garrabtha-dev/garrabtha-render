@@ -639,12 +639,33 @@ def check_episode(channel, episode, hours=24, subject_days=SUBJECT_DAYS):
     mytext = ""
     if nr.exists():
         mytext = " ".join(str(v) for v in (json.loads(nr.read_text(encoding="utf-8")).get("lines") or {}).values())
+    # A declared correction carries subject_waiver on its queue row: same verse,
+    # same words, by the owner's decision (main, 2026-12-31). Without that, an
+    # identical narration is one video cut twice and the gate refuses it. With
+    # it, the gate still prints every hit it waived, never silently.
+    waiver = ""
+    qp = ROOT / "queue" / ("%s.json" % channel)
+    if qp.exists():
+        try:
+            q = json.loads(qp.read_text(encoding="utf-8"))
+            t = next((x for x in q.get("topics") or [] if x.get("id") == episode), None)
+            waiver = str((t or {}).get("subject_waiver") or "").strip()
+        except Exception:
+            waiver = ""
     recent = [r for r in public_titles(channel, hours) if r[0] != episode]
     for ep, title, text in recent:
         if title and mine and title.strip() == mine.strip():
+            if waiver:
+                print("distinct: %s repeats the title of %s - waived on the topic: %s"
+                      % (episode, ep, waiver))
+                continue
             fail("%s uses the same title as %s, which is public: %r" % (episode, ep, title))
         ov = overlap(mytext, text)
         if ov > OVERLAP:
+            if waiver:
+                print("distinct: %s overlaps %s by %.0f%% - waived on the topic: %s"
+                      % (episode, ep, ov * 100, waiver))
+                continue
             fail("%s overlaps %s by %.0f%%: that is one video cut twice" % (episode, ep, ov * 100))
     print("distinct ok: %s checked against %d public episode(s) on %s in the last %dh"
           % (episode, len(recent), channel, hours))

@@ -1,18 +1,9 @@
 {
- "episode": "gz-197",
- "read_back": {
-  "videos": [
-   "SXiGc_Wpq_I",
-   "3Q1jfEMVCAk"
-  ],
-  "shapes": {
-   "SXiGc_Wpq_I": "16x9",
-   "3Q1jfEMVCAk": "short"
+  "episode": "gz-197",
+  "slot": "2026-12-31T18:00:00Z",
+  "ids": {
+    "16x9": "SXiGc_Wpq_I",
+    "short": "3Q1jfEMVCAk"
   },
-  "run_id": "52947307629",
-  "privacy": "private",
-  "uploaded_at": "2026-12-31T10:29:07Z",
-  "voice_engine": "piper",
-  "piper_clips": 62
- }
+  "published_at": null
 }

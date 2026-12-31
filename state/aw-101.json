@@ -1,0 +1,18 @@
+{
+ "episode": "aw-101",
+ "read_back": {
+  "videos": [
+   "i9z-7gCLRgU",
+   "zuf4hOpJkL8"
+  ],
+  "shapes": {
+   "i9z-7gCLRgU": "16x9",
+   "zuf4hOpJkL8": "short"
+  },
+  "run_id": "52932111140",
+  "privacy": "private",
+  "uploaded_at": "2026-12-31T08:40:07Z",
+  "voice_engine": "edge-tts",
+  "piper_clips": 0
+ }
+}

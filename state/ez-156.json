@@ -1,18 +1,9 @@
 {
- "episode": "ez-156",
- "read_back": {
-  "videos": [
-   "nZnQGO15xJY",
-   "n3vmy-QXmCs"
-  ],
-  "shapes": {
-   "nZnQGO15xJY": "16x9",
-   "n3vmy-QXmCs": "short"
+  "episode": "ez-156",
+  "slot": "2026-12-31T14:00:00Z",
+  "ids": {
+    "16x9": "nZnQGO15xJY",
+    "short": "n3vmy-QXmCs"
   },
-  "run_id": "52940263937",
-  "privacy": "private",
-  "uploaded_at": "2026-12-31T09:42:05Z",
-  "voice_engine": "piper",
-  "piper_clips": 77
- }
+  "published_at": null
 }

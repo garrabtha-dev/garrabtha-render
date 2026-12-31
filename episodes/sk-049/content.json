@@ -1,0 +1,451 @@
+{
+ "template": "card_hold",
+ "channel": "sakina-egypt",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/00_{shape}.png",
+   "cards/01_{shape}.png",
+   "cards/02_{shape}.png",
+   "cards/03_{shape}.png",
+   "cards/04_{shape}.png",
+   "cards/05_{shape}.png",
+   "cards/06_{shape}.png",
+   "cards/07_{shape}.png",
+   "cards/08_{shape}.png",
+   "cards/09_{shape}.png",
+   "cards/10_{shape}.png",
+   "cards/11_{shape}.png",
+   "cards/12_{shape}.png",
+   "cards/13_{shape}.png",
+   "cards/14_{shape}.png",
+   "cards/15_{shape}.png",
+   "cards/16_{shape}.png",
+   "cards/17_{shape}.png",
+   "cards/18_{shape}.png",
+   "cards/19_{shape}.png",
+   "cards/20_{shape}.png",
+   "cards/21_{shape}.png",
+   "cards/22_{shape}.png",
+   "cards/23_{shape}.png",
+   "cards/24_{shape}.png",
+   "cards/25_{shape}.png",
+   "cards/26_{shape}.png",
+   "cards/27_{shape}.png",
+   "cards/28_{shape}.png",
+   "cards/29_{shape}.png",
+   "cards/30_{shape}.png",
+   "cards/31_{shape}.png",
+   "cards/32_{shape}.png",
+   "cards/33_{shape}.png",
+   "cards/34_{shape}.png",
+   "cards/35_{shape}.png",
+   "cards/36_{shape}.png",
+   "cards/37_{shape}.png",
+   "cards/38_{shape}.png",
+   "cards/39_{shape}.png",
+   "cards/40_{shape}.png",
+   "cards/41_{shape}.png",
+   "cards/42_{shape}.png",
+   "cards/43_{shape}.png",
+   "cards/44_{shape}.png",
+   "cards/45_{shape}.png",
+   "cards/46_{shape}.png",
+   "cards/47_{shape}.png",
+   "cards/48_{shape}.png",
+   "cards/49_{shape}.png",
+   "cards/50_{shape}.png",
+   "cards/51_{shape}.png",
+   "cards/52_{shape}.png",
+   "cards/53_{shape}.png",
+   "cards/54_{shape}.png",
+   "cards/55_{shape}.png",
+   "cards/56_{shape}.png",
+   "cards/57_{shape}.png",
+   "cards/58_{shape}.png",
+   "cards/59_{shape}.png",
+   "cards/60_{shape}.png",
+   "cards/61_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a",
+   "audio/51.m4a",
+   "audio/52.m4a",
+   "audio/53.m4a",
+   "audio/54.m4a",
+   "audio/55.m4a",
+   "audio/56.m4a",
+   "audio/57.m4a",
+   "audio/58.m4a",
+   "audio/59.m4a",
+   "audio/60.m4a",
+   "audio/61.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "عفو، استغفار، مشورة؟",
+    "bullets": [
+     "الترتيب هو الحلقة"
+    ]
+   },
+   {
+    "headline": "الآية",
+    "bullets": []
+   },
+   {
+    "headline": "الآية في سورة آل عمران،",
+    "bullets": []
+   },
+   {
+    "headline": "وابتداها ربنا بالرحمة: فبما رحمة",
+    "bullets": []
+   },
+   {
+    "headline": "ابن كثير قال: أي شيء",
+    "bullets": []
+   },
+   {
+    "headline": "وقال قتادة: فبرحمة من الله",
+    "bullets": []
+   },
+   {
+    "headline": "وقال الحسن البصري: هذا خُلق",
+    "bullets": []
+   },
+   {
+    "headline": "وابن كثير شبّهها بآية التوبة:",
+    "bullets": []
+   },
+   {
+    "headline": "وفي المسند حديث أبي أمامة:",
+    "bullets": []
+   },
+   {
+    "headline": "وبعدها الشرط اللي بيوضح قيمة",
+    "bullets": []
+   },
+   {
+    "headline": "ابن كثير قال: الفظ هو",
+    "bullets": []
+   },
+   {
+    "headline": "يعني لو كنت سيئ الكلام",
+    "bullets": []
+   },
+   {
+    "headline": "وعبد الله بن عمرو وصف",
+    "bullets": []
+   },
+   {
+    "headline": "وقال: ولا يجزي بالسيئة السيئة،",
+    "bullets": []
+   },
+   {
+    "headline": "وفي حديث رواه الترمذي بسند",
+    "bullets": []
+   },
+   {
+    "headline": "وابن كثير قال عليه: حديث",
+    "bullets": []
+   },
+   {
+    "headline": "وهنا يبدأ الترتيب اللي الحلقة",
+    "bullets": []
+   },
+   {
+    "headline": "العفو أول أمر، وقبل أي",
+    "bullets": []
+   },
+   {
+    "headline": "وبعده: واستغفر لهم.",
+    "bullets": []
+   },
+   {
+    "headline": "يعني النبي ﷺ مأمور إنه",
+    "bullets": []
+   },
+   {
+    "headline": "وبعده: وشاورهم في الأمر.",
+    "bullets": []
+   },
+   {
+    "headline": "والآية مش قالت شاور غيرهم،",
+    "bullets": []
+   },
+   {
+    "headline": "ابن كثير قال: ولذلك كان",
+    "bullets": []
+   },
+   {
+    "headline": "والعجيب إن الأمر بالمشورة جاي",
+    "bullets": []
+   },
+   {
+    "headline": "وكلمة «في الأمر» عامة، تشمل",
+    "bullets": []
+   },
+   {
+    "headline": "وقال: ليكونوا فيما يفعلونه أنشط",
+    "bullets": []
+   },
+   {
+    "headline": "يعني المشورة مش مجاملة، دي",
+    "bullets": []
+   },
+   {
+    "headline": "وابن كثير ذكر أمثلة: شاورهم",
+    "bullets": []
+   },
+   {
+    "headline": "فقالوا: لو استعرضت بنا عرض",
+    "bullets": []
+   },
+   {
+    "headline": "وشاورهم أين يكون المنزل، فأشار",
+    "bullets": []
+   },
+   {
+    "headline": "وشاورهم يوم أُحد: يقعد في",
+    "bullets": []
+   },
+   {
+    "headline": "فأشار جمهورهم بالخروج، فخرج إليهم.",
+    "bullets": []
+   },
+   {
+    "headline": "وشاورهم يوم الخندق في مصالحة",
+    "bullets": []
+   },
+   {
+    "headline": "فرفض سعد بن معاذ وسعد",
+    "bullets": []
+   },
+   {
+    "headline": "وشاورهم يوم الحديبية، فقال له",
+    "bullets": []
+   },
+   {
+    "headline": "وفي قصة الإفك قال ﷺ:",
+    "bullets": []
+   },
+   {
+    "headline": "فكان ﷺ يشاورهم في الحروب",
+    "bullets": []
+   },
+   {
+    "headline": "وابن عباس قال في «وشاورهم",
+    "bullets": []
+   },
+   {
+    "headline": "والفقهاء اختلفوا: هل كانت المشورة",
+    "bullets": []
+   },
+   {
+    "headline": "وابن كثير ذكر القولين من",
+    "bullets": []
+   },
+   {
+    "headline": "وبعد المشورة: فإذا عزمت فتوكل",
+    "bullets": []
+   },
+   {
+    "headline": "يعني القرار بعد المشورة، والتوكل",
+    "bullets": []
+   },
+   {
+    "headline": "والآية ختمت: إن الله يحب",
+    "bullets": []
+   },
+   {
+    "headline": "فالترتيب كامل: رحمة ولين، فعفو،",
+    "bullets": []
+   },
+   {
+    "headline": "والغريب إن العفو جاي قبل",
+    "bullets": []
+   },
+   {
+    "headline": "يعني مش بتسامح عشان تشاور،",
+    "bullets": []
+   },
+   {
+    "headline": "وده اللي بيخلي المشورة حقيقية،",
+    "bullets": []
+   },
+   {
+    "headline": "وفيه فرق بين إنك تسمع",
+    "bullets": []
+   },
+   {
+    "headline": "ولو المشورة بقت شكل، الناس",
+    "bullets": []
+   },
+   {
+    "headline": "وفي البيت: اللي زعل حد",
+    "bullets": []
+   },
+   {
+    "headline": "وفي الشغل: الفريق اللي اختلف",
+    "bullets": []
+   },
+   {
+    "headline": "والآية مش بتقول سامح وانسى،",
+    "bullets": []
+   },
+   {
+    "headline": "والناس اللي اتشاورت بتحس إنها",
+    "bullets": []
+   },
+   {
+    "headline": "واللي اتسامح واتشاور بعد الغلط",
+    "bullets": []
+   },
+   {
+    "headline": "والاستغفار ليهم حاجة غريبة: إنت",
+    "bullets": []
+   },
+   {
+    "headline": "وابن كثير بيقول إن ده",
+    "bullets": []
+   },
+   {
+    "headline": "واللي نقدر نستفيده من غير",
+    "bullets": []
+   },
+   {
+    "headline": "العفو مش نهاية الخلاف، العفو",
+    "bullets": []
+   },
+   {
+    "headline": "والمشورة بعد العفو معناها إن",
+    "bullets": []
+   },
+   {
+    "headline": "فالآية مش نصيحة في الأخلاق",
+    "bullets": []
+   },
+   {
+    "headline": "ولو خدت الترتيب ده على",
+    "bullets": []
+   },
+   {
+    "headline": "والخلاصة: عفو، واستغفار للي غلط،",
+    "bullets": []
+   }
+  ]
+ }
+}

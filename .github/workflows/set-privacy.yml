@@ -1,0 +1,60 @@
+name: set-privacy
+
+# One job: set the privacy of named videos on one channel, with that channel's
+# own credential. Built for retiring a superseded cut (main, 2026-12-31: a
+# corrected rebuild goes up, and the old video goes private only after the new
+# one reads public). It never deletes anything and it never touches an id that
+# is not named here.
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "channel id (ezaytekhtar, awelmarra-eg, ganyahziyada, sakina-egypt)"
+        required: true
+      ids:
+        description: "comma separated video ids"
+        required: true
+      privacy:
+        description: "private or unlisted (public is publish-topic's job)"
+        required: true
+        default: "private"
+
+permissions:
+  contents: read
+
+jobs:
+  privacy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Set the privacy with the channel's own credential
+        env:
+          CH: ${{ github.event.inputs.channel }}
+          IDS: ${{ github.event.inputs.ids }}
+          PRIVACY: ${{ github.event.inputs.privacy }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
+          AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
+          AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
+          GZ_CLIENT_ID: ${{ secrets.GZ_CLIENT_ID }}
+          GZ_CLIENT_SECRET: ${{ secrets.GZ_CLIENT_SECRET }}
+          GZ_REFRESH_TOKEN: ${{ secrets.GZ_REFRESH_TOKEN }}
+          SK_CLIENT_ID: ${{ secrets.SK_CLIENT_ID }}
+          SK_CLIENT_SECRET: ${{ secrets.SK_CLIENT_SECRET }}
+          SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
+        run: |
+          set -euo pipefail
+          case "$PRIVACY" in private|unlisted) ;; *) echo "::error::privacy must be private or unlisted"; exit 1;; esac
+          prefix=$(python3 -c "import json;print(json.load(open('channels/$CH.json')).get('upload',{}).get('secret_prefix',''))")
+          [ -n "$prefix" ] || { echo "::error::channels/$CH.json names no secret_prefix"; exit 1; }
+          cid="${prefix}CLIENT_ID"; csec="${prefix}CLIENT_SECRET"; cref="${prefix}REFRESH_TOKEN"
+          [ -n "${!cid:-}" ] && [ -n "${!cref:-}" ] || { echo "::error::no credentials for prefix $prefix"; exit 1; }
+          export AW_CLIENT_ID="${!cid}" AW_CLIENT_SECRET="${!csec}" AW_REFRESH_TOKEN="${!cref}"
+          echo "channel $CH uses prefix $prefix"
+          python3 tools/flip_public.py --prefix AW_ --ids "$IDS" --privacy "$PRIVACY"

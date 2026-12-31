@@ -158,8 +158,14 @@ def main():
     print("comment %s on video %s by %s" % (args.comment_id, vid, author or "?"))
     print("text: %s" % text[:160].replace("\n", " | "))
 
-    if vid != args.video:
-        die("that comment belongs to %s, not to %s: refusing" % (vid, args.video))
+    # comments.list does not answer snippet.videoId for a top-level comment, so
+    # the video check is made the other way: the id has to appear among this
+    # video's own threads.
+    threads = comments_on(args.video, token)
+    ids_here = [(t.get("snippet", {}).get("topLevelComment") or {}).get("id", "") for t in threads]
+    if args.comment_id not in ids_here:
+        die("comment %s is not on %s (it carries %s): refusing" % (
+            args.comment_id, args.video, ", ".join(i for i in ids_here if i) or "no comments"))
     if author != mine:
         die("that comment was written by %s, not by this channel (%s): someone else's "
             "comment is not ours to delete" % (author or "an unknown author", mine))

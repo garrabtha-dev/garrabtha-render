@@ -15,9 +15,13 @@ on:
         description: "comma separated video ids"
         required: true
       privacy:
-        description: "private or unlisted (public is publish-topic's job)"
+        description: "private or unlisted; public only with confirm set to the same ids"
         required: true
         default: "private"
+      confirm:
+        description: "To restore a wrongly hidden video: paste the same ids again to allow public"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -36,6 +40,7 @@ jobs:
           CH: ${{ github.event.inputs.channel }}
           IDS: ${{ github.event.inputs.ids }}
           PRIVACY: ${{ github.event.inputs.privacy }}
+          CONFIRM: ${{ github.event.inputs.confirm }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -50,7 +55,21 @@ jobs:
           SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
         run: |
           set -euo pipefail
-          case "$PRIVACY" in private|unlisted) ;; *) echo "::error::privacy must be private or unlisted"; exit 1;; esac
+          case "$PRIVACY" in
+            private|unlisted) ;;
+            public)
+              # Restoring a video that was hidden by mistake (main, 2026-12-31:
+              # a Short was retired for a defect that was only in the long).
+              # Public still needs the ids typed a second time, so a slip cannot
+              # publish anything, and flip_public refuses to report a video
+              # public that the API did not read back as public.
+              if [ "${CONFIRM:-}" != "$IDS" ]; then
+                echo "::error::privacy=public needs confirm to repeat exactly these ids"
+                exit 1
+              fi
+              ;;
+            *) echo "::error::privacy must be private, unlisted, or public with confirm"; exit 1;;
+          esac
           prefix=$(python3 -c "import json;print(json.load(open('channels/$CH.json')).get('upload',{}).get('secret_prefix',''))")
           [ -n "$prefix" ] || { echo "::error::channels/$CH.json names no secret_prefix"; exit 1; }
           cid="${prefix}CLIENT_ID"; csec="${prefix}CLIENT_SECRET"; cref="${prefix}REFRESH_TOKEN"

@@ -87,7 +87,10 @@ def call(url, token, method="GET"):
                                  headers={"Authorization": "Bearer " + token})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
-            return json.load(r)
+            raw = r.read().decode("utf-8", "replace")
+            # comments.delete answers 204 with an empty body, so an empty body is
+            # a success here, not a parse error
+            return json.loads(raw) if raw.strip() else {}
     except urllib.error.HTTPError as e:
         return {"error": e.code, "body": e.read().decode("utf-8", "replace")[:400]}
 

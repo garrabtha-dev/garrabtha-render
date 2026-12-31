@@ -72,9 +72,33 @@ def numbers(prefix):
     return seen
 
 
-def next_free(prefix):
+def queued_numbers(channel, prefix):
+    """Numbers the channel's queue already names, planned or published.
+
+    A free package directory is not a free number: sk-017 was claimed on
+    2026-12-31 for a rebuild while queue/sakina-egypt.json already carried
+    sk-017 as a planned topic, which is the aw-011 mistake in a new dress.
+    """
+    out = set()
+    f = ROOT / "queue" / ("%s.json" % channel)
+    if not f.exists():
+        return out
+    try:
+        rows = json.loads(f.read_text(encoding="utf-8")).get("topics") or []
+    except Exception:
+        return out
+    pat = re.compile(r"^%s-(\d+)$" % re.escape(prefix))
+    for row in rows:
+        m = pat.match(str(row.get("id") or ""))
+        if m:
+            out.add(int(m.group(1)))
+    return out
+
+
+def next_free(prefix, channel=None):
     seen = numbers(prefix)
-    n = (max(seen) if seen else 0) + 1
+    reserved = queued_numbers(channel, prefix) if channel else set()
+    n = (max(set(seen) | reserved) if (seen or reserved) else 0) + 1
     return n, seen
 
 
@@ -135,7 +159,7 @@ def main():
         return 2
 
     prefix = prefix_for(a.channel)
-    n, seen = next_free(prefix)
+    n, seen = next_free(prefix, a.channel)
     ep = episode_name(prefix, n)
 
     if not a.claim:

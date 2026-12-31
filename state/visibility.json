@@ -2188,6 +2188,20 @@
    "allowed": "public",
    "run_id": "52957726281",
    "note": "declared by the upload step at public"
+  },
+  "Dc_DpQuTSa4": {
+   "episode": "sk-050",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "52973782754",
+   "note": "declared by the upload step at public"
+  },
+  "-MsVUoBHpbg": {
+   "episode": "sk-050",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "52973782754",
+   "note": "declared by the upload step at public"
   }
  }
 }

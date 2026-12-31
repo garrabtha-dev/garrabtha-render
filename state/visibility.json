@@ -2202,6 +2202,20 @@
    "allowed": "public",
    "run_id": "52973782754",
    "note": "declared by the upload step at public"
+  },
+  "vIKEyHUMSD4": {
+   "episode": "sk-051",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "52977534871",
+   "note": "declared by the upload step at public"
+  },
+  "cZwP2pPGeYM": {
+   "episode": "sk-051",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "52977534871",
+   "note": "declared by the upload step at public"
   }
  }
 }

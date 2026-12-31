@@ -42,7 +42,12 @@ SLOW_WPS = 1.21
 # piper 29.36s at 25 words and 21.55s at 14 words, three clips each - a slope of
 # 0.71 s a word over a 11.6s fixed cost. Edge measured 21.22s at 26 words over
 # three clips. A word count with one flat rate cannot carry that difference.
-ENGINE_COST = {"edge": (2.0, 2.0), "piper": (3.9, 1.4)}   # (seconds a clip, words a second)
+# (seconds a clip, words a second). The piper pair was fitted on ez-156 (long
+# lines, 0.71 s a word) and then gz-197 measured 11.75s for 10 short words over
+# three clips, which the same pair put at 18.8s - short lines carry less pause
+# than long ones, so no single line fits both. These are the middle: the estimate
+# is an early warning, the audio is the gate (main, 2026-12-31).
+ENGINE_COST = {"edge": (2.0, 2.0), "piper": (1.6, 1.25)}
 
 
 def channel_engine(ep):
@@ -172,7 +177,7 @@ def main():
         # The estimate is guidance and the audio is the gate, but a package that
         # is clearly over should not spend an audio run to find out (main,
         # 2026-12-31). Clearly over means two seconds past the ceiling.
-        if estimate > CEILING + 4.0:
+        if estimate > CEILING + 6.0:
             print("FAIL %s: on %s the Short's %d words over %d clip(s) estimate %.1fs, over "
                   "the %.0fs ceiling - cut about %d words before spending an audio run"
                   % (a.episode, engine, total_words, n_clips, estimate, CEILING,

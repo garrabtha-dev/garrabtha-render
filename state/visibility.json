@@ -2132,6 +2132,20 @@
    "allowed": "public",
    "run_id": "52929858066",
    "note": "declared by the upload step at public"
+  },
+  "i9z-7gCLRgU": {
+   "episode": "aw-101",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "52932111140",
+   "note": "declared by the upload step at public"
+  },
+  "zuf4hOpJkL8": {
+   "episode": "aw-101",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "52932111140",
+   "note": "declared by the upload step at public"
   }
  }
 }

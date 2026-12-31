@@ -1,0 +1,81 @@
+{
+ "episode": "sk-052",
+ "quran": [
+  {
+   "line": "01",
+   "surah": 2,
+   "ayah": 217,
+   "text": "يَسْـَٔلُونَكَ عَنِ ٱلشَّهْرِ ٱلْحَرَامِ قِتَالٍ فِيهِ قُلْ قِتَالٌ فِيهِ كَبِيرٌ وَصَدٌّ عَن سَبِيلِ ٱللَّهِ وَكُفْرٌۢ بِهِۦ وَٱلْمَسْجِدِ ٱلْحَرَامِ وَإِخْرَاجُ أَهْلِهِۦ مِنْهُ أَكْبَرُ عِندَ ٱللَّهِ وَٱلْفِتْنَةُ أَكْبَرُ مِنَ ٱلْقَتْلِ وَلَا يَزَالُونَ يُقَٰتِلُونَكُمْ حَتَّىٰ يَرُدُّوكُمْ عَن دِينِكُمْ إِنِ ٱسْتَطَٰعُوا۟ وَمَن يَرْتَدِدْ مِنكُمْ عَن دِينِهِۦ فَيَمُتْ وَهُوَ كَافِرٌ فَأُو۟لَٰٓئِكَ حَبِطَتْ أَعْمَٰلُهُمْ فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ وَأُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلنَّارِ هُمْ فِيهَا خَٰلِدُونَ",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  }
+ ],
+ "tafsir": [
+  {
+   "line": "08",
+   "work": "تفسير ابن كثير",
+   "surah": 2,
+   "ayah": 217,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya217.html",
+   "quote": "وما صنعتم أنتم يا معشر المشركين أكبر من القتل في الشهر الحرام"
+  },
+  {
+   "line": "09",
+   "work": "تفسير ابن كثير",
+   "surah": 2,
+   "ayah": 217,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya217.html",
+   "quote": "حين كفرتم بالله، وصددتم عنه محمدا صلى الله عليه وسلم وأصحابه"
+  },
+  {
+   "line": "11",
+   "work": "تفسير ابن كثير",
+   "surah": 2,
+   "ayah": 217,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya217.html",
+   "quote": "أكبر من القتل عند الله"
+  },
+  {
+   "line": "15",
+   "work": "تفسير ابن كثير",
+   "surah": 2,
+   "ayah": 217,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya217.html",
+   "quote": "قد كانوا يفتنون المسلم في دينه، حتى يردوه إلى الكفر بعد إيمانه"
+  },
+  {
+   "line": "16",
+   "work": "تفسير ابن كثير",
+   "surah": 2,
+   "ayah": 217,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya217.html",
+   "quote": "فذلك أكبر عند الله من القتل"
+  },
+  {
+   "line": "20",
+   "work": "تفسير ابن كثير",
+   "surah": 2,
+   "ayah": 217,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya217.html",
+   "quote": "أن رسول الله صلى الله عليه وسلم بعث رهطا، وبعث عليهم أبا عبيدة بن الجراح"
+  },
+  {
+   "line": "22",
+   "work": "تفسير ابن كثير",
+   "surah": 2,
+   "ayah": 217,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya217.html",
+   "quote": "فلما قرأ الكتاب استرجع، وقال: سمعا وطاعة لله ولرسوله"
+  },
+  {
+   "line": "25",
+   "work": "تفسير ابن كثير",
+   "surah": 2,
+   "ayah": 217,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya217.html",
+   "quote": "ولم يدروا أن ذلك اليوم من رجب أو من جمادى"
+  }
+ ],
+ "hadith": [],
+ "dates": [],
+ "unsure": []
+}

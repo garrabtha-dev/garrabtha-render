@@ -1,0 +1,484 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/a_{shape}.png",
+   "cards/b_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a",
+   "audio/51.m4a",
+   "audio/52.m4a",
+   "audio/53.m4a",
+   "audio/54.m4a",
+   "audio/55.m4a",
+   "audio/56.m4a",
+   "audio/57.m4a",
+   "audio/58.m4a",
+   "audio/59.m4a",
+   "audio/60.m4a",
+   "audio/61.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس العدد.. سعرين",
+    "bullets": [
+     "مين الأرخص للشريط؟"
+    ]
+   },
+   null,
+   null,
+   {
+    "headline": "الفرق في السعر",
+    "bullets": []
+   },
+   {
+    "headline": "سعر الشريط كام؟",
+    "bullets": []
+   },
+   {
+    "headline": "نحسبها بالشريط",
+    "bullets": []
+   },
+   {
+    "headline": "العلبة الأولى",
+    "bullets": [
+     "50 شريط"
+    ]
+   },
+   {
+    "headline": "كل عشر شرائط",
+    "bullets": []
+   },
+   {
+    "headline": "العلبة التانية",
+    "bullets": [
+     "50 شريط"
+    ]
+   },
+   {
+    "headline": "كل عشر شرائط",
+    "bullets": []
+   },
+   {
+    "headline": "الفرق في العشرة",
+    "bullets": []
+   },
+   {
+    "headline": "الفرق بيتراكم",
+    "bullets": []
+   },
+   {
+    "headline": "العلبة بتخلص",
+    "bullets": [
+     "أقل من شهرين"
+    ]
+   },
+   {
+    "headline": "الفرق بيتكرر",
+    "bullets": []
+   },
+   {
+    "headline": "ليه في فرق؟",
+    "bullets": []
+   },
+   {
+    "headline": "كل شريط لجهازه",
+    "bullets": []
+   },
+   {
+    "headline": "مش بيتبادلوا",
+    "bullets": []
+   },
+   {
+    "headline": "أول حاجة تعرفها",
+    "bullets": []
+   },
+   {
+    "headline": "مش اشتري الأرخص",
+    "bullets": [
+     "احسب الشرائط"
+    ]
+   },
+   {
+    "headline": "الجهاز مرة",
+    "bullets": [
+     "والشريط كل شهر"
+    ]
+   },
+   {
+    "headline": "التقييمات",
+    "bullets": []
+   },
+   {
+    "headline": "تقييمات كايرسنس",
+    "bullets": []
+   },
+   {
+    "headline": "تقييمات ون توچ",
+    "bullets": []
+   },
+   {
+    "headline": "مش حكم",
+    "bullets": []
+   },
+   {
+    "headline": "رقم أكبر",
+    "bullets": [
+     "مش تجربة أحسن"
+    ]
+   },
+   {
+    "headline": "متبنيش على واحد",
+    "bullets": []
+   },
+   {
+    "headline": "عندك جهاز؟",
+    "bullets": []
+   },
+   {
+    "headline": "لو عندك جهاز",
+    "bullets": [
+     "القرار محسوم"
+    ]
+   },
+   {
+    "headline": "لو بتشتري جهاز",
+    "bullets": [
+     "سعر الشريط هو القرار"
+    ]
+   },
+   {
+    "headline": "الجهاز رخيص",
+    "bullets": [
+     "والشريط بيدفع"
+    ]
+   },
+   {
+    "headline": "العلبة الأكبر",
+    "bullets": [
+     "غالبًا أرخص للشريط"
+    ]
+   },
+   {
+    "headline": "مش قاعدة",
+    "bullets": [
+     "بيتقاس"
+    ]
+   },
+   {
+    "headline": "بنحسب بالعشرة",
+    "bullets": []
+   },
+   {
+    "headline": "لأن العشرة ثابتة",
+    "bullets": []
+   },
+   {
+    "headline": "الصلاحية",
+    "bullets": []
+   },
+   {
+    "headline": "مكتوبة",
+    "bullets": [
+     "24 شهر من التصنيع"
+    ]
+   },
+   {
+    "headline": "ليه بتفرق",
+    "bullets": []
+   },
+   {
+    "headline": "كمية كبيرة",
+    "bullets": [
+     "خد بالك من الصلاحية"
+    ]
+   },
+   {
+    "headline": "نفس العدد",
+    "bullets": [
+     "سعرين"
+    ]
+   },
+   {
+    "headline": "الوحدة بتحكم",
+    "bullets": []
+   },
+   {
+    "headline": "السعر الكلي بيخدع",
+    "bullets": []
+   },
+   {
+    "headline": "اسأل: الوحدة بكام؟",
+    "bullets": []
+   },
+   {
+    "headline": "مش بس الشرائط",
+    "bullets": [
+     "اللتر والكيلو"
+    ]
+   },
+   {
+    "headline": "تشتريها مرة",
+    "bullets": [
+     "السعر الكلي"
+    ]
+   },
+   {
+    "headline": "تشتريها كل شهر",
+    "bullets": [
+     "سعر الوحدة"
+    ]
+   },
+   {
+    "headline": "توفير مرة",
+    "bullets": [
+     "ولا كل مرة"
+    ]
+   },
+   {
+    "headline": "",
+    "bullets": []
+   },
+   {
+    "headline": "",
+    "bullets": []
+   },
+   {
+    "headline": "",
+    "bullets": []
+   },
+   {
+    "headline": "",
+    "bullets": []
+   },
+   {
+    "headline": "",
+    "bullets": []
+   },
+   {
+    "headline": "",
+    "bullets": []
+   },
+   {
+    "headline": "",
+    "bullets": []
+   },
+   {
+    "headline": "",
+    "bullets": []
+   },
+   {
+    "headline": "",
+    "bullets": []
+   },
+   {
+    "headline": "",
+    "bullets": []
+   },
+   {
+    "headline": "",
+    "bullets": []
+   },
+   {
+    "headline": "",
+    "bullets": []
+   },
+   {
+    "headline": "",
+    "bullets": []
+   },
+   {
+    "headline": "",
+    "bullets": []
+   },
+   {
+    "headline": "",
+    "bullets": []
+   },
+   {
+    "headline": "",
+    "bullets": []
+   }
+  ],
+  "badge": "جوميا — 31 ديسمبر",
+  "spec_label": "",
+  "spec_footnote": "الأسعار قراءة 31 ديسمبر 2026 11:48 القاهرة، وبتتغير"
+ }
+}

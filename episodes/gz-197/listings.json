@@ -1,0 +1,58 @@
+{
+ "read_at": "2026-12-31T11:58:00+02:00",
+ "footer": "الأسعار من صفحات المنتج على جوميا، قراءة 31 ديسمبر 2026 الساعة 11:58 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "a",
+  "02": "b"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن عرض أمازون للشرائط."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 270,
+   "was": null,
+   "host": "jumia.com.eg",
+   "brand": "Caresens",
+   "model": "S Fit",
+   "strips": 50,
+   "per10": 54,
+   "ratings_count": 173,
+   "stock": "available — زرار Add to cart ظاهر على الصفحة، ومفيش تحذير مخزون",
+   "name": "كايرسنس — شرائط قياس",
+   "url": "https://www.jumia.com.eg/caresens-s-blood-glucose-test-strips-50-strips-44345233.html",
+   "note": "قراءة 31 ديسمبر 2026 11:48 القاهرة: EGP 270.00، 50 شريط في العلبة، 173 تقييم موثق، Add to cart، موديل S Fit.",
+   "shelf_months": 24
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 495,
+   "was": null,
+   "host": "jumia.com.eg",
+   "brand": "One Touch",
+   "model": "Select Plus",
+   "strips": 50,
+   "per10": 99,
+   "ratings_count": 20,
+   "stock": "available — زرار Add to cart ظاهر على الصفحة، ومفيش تحذير مخزون",
+   "name": "ون توچ — شرائط قياس",
+   "url": "https://www.jumia.com.eg/blood-glucose-test-strips-one-touch-select-plus-50-pcs-one-touch-mpg3798157.html",
+   "note": "قراءة 31 ديسمبر 2026 11:48 القاهرة: EGP 495.00، 50 شريط، 20 تقييم موثق، Add to cart، Select Plus.",
+   "shelf_months": 24
+  }
+ ]
+}

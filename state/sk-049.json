@@ -1,0 +1,18 @@
+{
+ "episode": "sk-049",
+ "read_back": {
+  "videos": [
+   "gUWdKJ60om4",
+   "qQ_C9FQp9uo"
+  ],
+  "shapes": {
+   "gUWdKJ60om4": "16x9",
+   "qQ_C9FQp9uo": "short"
+  },
+  "run_id": "52957726281",
+  "privacy": "public",
+  "uploaded_at": "2026-12-31T11:45:55Z",
+  "voice_engine": "piper",
+  "piper_clips": 62
+ }
+}

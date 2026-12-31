@@ -1,0 +1,18 @@
+{
+ "episode": "gz-197",
+ "read_back": {
+  "videos": [
+   "SXiGc_Wpq_I",
+   "3Q1jfEMVCAk"
+  ],
+  "shapes": {
+   "SXiGc_Wpq_I": "16x9",
+   "3Q1jfEMVCAk": "short"
+  },
+  "run_id": "52947307629",
+  "privacy": "private",
+  "uploaded_at": "2026-12-31T10:29:07Z",
+  "voice_engine": "piper",
+  "piper_clips": 62
+ }
+}

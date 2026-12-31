@@ -214,11 +214,31 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--today", default="", help="ez=ID,aw=ID,gz=ID,sk=ID")
     ap.add_argument("--yesterday", default="")
+    ap.add_argument("--probe-ids", default="",
+                    help="key=ID pairs to run the raw probe on, e.g. ez=ID,sk=ID")
+    ap.add_argument("--probe-days", type=int, default=30)
     ap.add_argument("--control", default="",
                     help="comma list of channel keys to run the positive control on: ez,aw,gz,sk")
     ap.add_argument("--probe", action="store_true",
                     help="print the raw Analytics answers for the first video of each day")
     a = ap.parse_args()
+    if a.probe_ids:
+        end = dt.datetime.now(CAIRO).date()
+        start = end - dt.timedelta(days=a.probe_days)
+        print("== probe window %s..%s" % (start, end))
+        for pair in [x.strip() for x in a.probe_ids.split(",") if x.strip()]:
+            key, _, vid = pair.partition("=")
+            key, vid = key.strip(), vid.strip()
+            if key not in CHANNELS:
+                print("   %s: unknown channel key" % key)
+                continue
+            ch, channel_id, prefix = CHANNELS[key]
+            tok, err = channel_token(prefix)
+            if not tok:
+                print("   %s %s: %s" % (key, vid, err))
+                continue
+            print("   %s %s (%s)" % (key, vid, ch))
+            probe(vid, channel_id, tok, start.isoformat(), end.isoformat())
     if a.control:
         for key in [k.strip() for k in a.control.split(",") if k.strip()]:
             control(key)

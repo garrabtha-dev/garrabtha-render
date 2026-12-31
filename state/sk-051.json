@@ -1,0 +1,18 @@
+{
+ "episode": "sk-051",
+ "read_back": {
+  "videos": [
+   "vIKEyHUMSD4",
+   "cZwP2pPGeYM"
+  ],
+  "shapes": {
+   "vIKEyHUMSD4": "16x9",
+   "cZwP2pPGeYM": "short"
+  },
+  "run_id": "52977534871",
+  "privacy": "public",
+  "uploaded_at": "2026-12-31T14:04:07Z",
+  "voice_engine": "piper",
+  "piper_clips": 57
+ }
+}

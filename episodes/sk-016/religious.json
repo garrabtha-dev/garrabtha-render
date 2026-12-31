@@ -1,0 +1,41 @@
+{
+ "episode": "sk-016",
+ "quran": [
+  {
+   "line": "01",
+   "surah": 2,
+   "ayah": 218,
+   "text": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَاجَرُوا۟ وَجَٰهَدُوا۟ فِى سَبِيلِ ٱللَّهِ أُو۟لَٰٓئِكَ يَرْجُونَ رَحْمَتَ ٱللَّهِ وَٱللَّهُ غَفُورٌ رَّحِيمٌ",
+   "source": "Tanzil Quran Text (Uthmani v1.1), references/quran.json"
+  }
+ ],
+ "tafsir": [
+  {
+   "line": "11",
+   "work": "تفسير ابن كثير",
+   "surah": 2,
+   "ayah": 218,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya218.html",
+   "quote": "فلما تجلى عن عبد الله بن جحش وأصحابه ما كانوا فيه حين نزل القرآن، طمعوا في الأجر"
+  },
+  {
+   "line": "14",
+   "work": "تفسير ابن كثير",
+   "surah": 2,
+   "ayah": 218,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya218.html",
+   "quote": "يا رسول الله، أنطمع أن تكون لنا غزوة نعطى فيها أجر المجاهدين"
+  },
+  {
+   "line": "17",
+   "work": "تفسير ابن كثير",
+   "surah": 2,
+   "ayah": 218,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya218.html",
+   "quote": "فوضعهم الله من ذلك على أعظم الرجاء"
+  }
+ ],
+ "hadith": [],
+ "dates": [],
+ "unsure": []
+}

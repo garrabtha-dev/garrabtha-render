@@ -1,172 +1,220 @@
 {
- "read_at": "2026-12-30T19:27:09Z",
- "date": "2026-12-30",
+ "read_at": "2026-12-31T19:17:59Z",
+ "date": "2026-12-31",
  "channels": {
   "ezaytekhtar": {
    "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
    "subscribers": 4,
-   "channel_views_cached": 8356,
-   "videos_total": 137,
-   "watch_date": "2026-12-29",
+   "channel_views_cached": 8456,
+   "videos_total": 140,
+   "watch_date": "2026-12-30",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 36.0,
-   "views_latest": 141,
+   "watch_minutes_latest": 22.0,
+   "views_latest": 104,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-27",
+   "watch_date_latest": "2026-12-28",
    "watch_window_7d": [
-    "2026-12-21",
-    "2026-12-27"
+    "2026-12-22",
+    "2026-12-28"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-27",
-   "watch_minutes_7d": 172.0,
-   "views_7d": 795,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-28",
+   "watch_minutes_7d": 180.0,
+   "views_7d": 806,
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
-   "videos_all": 153,
-   "videos": 138,
-   "views_sum": 8455,
+   "videos_all": 155,
+   "videos": 141,
+   "views_sum": 9249,
    "today": [
     {
-     "id": "YGJtikVX_T8",
-     "privacy": "public",
-     "views": 57,
-     "likes": 0,
-     "published": "2026-12-30T14:00:36Z",
-     "title": "فريش وسيلفر كريست: الفرق في إيه؟"
-    },
-    {
-     "id": "ER0_lqWxbyU",
+     "id": "nZnQGO15xJY",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-30T14:00:39Z",
-     "title": "قلايتين هوائيتين: بتدفع في إيه بالظبط؟"
+     "published": "2026-12-31T14:00:07Z",
+     "title": "الفرق في السعر.. ونفس المواصفات"
+    },
+    {
+     "id": "n3vmy-QXmCs",
+     "privacy": "public",
+     "views": 71,
+     "likes": 0,
+     "published": "2026-12-31T14:00:11Z",
+     "title": "الفرق في السعر.. ونفس المواصفات"
     }
    ]
   },
   "awelmarra-eg": {
    "channel_id": "UCXm8vdv9eljhySa9HjHPaOQ",
    "subscribers": 3,
-   "channel_views_cached": 11059,
-   "videos_total": 84,
-   "watch_date": "2026-12-29",
+   "channel_views_cached": 11116,
+   "videos_total": 86,
+   "watch_date": "2026-12-30",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 13.0,
-   "views_latest": 361,
+   "watch_minutes_latest": 10.0,
+   "views_latest": 226,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-27",
+   "watch_date_latest": "2026-12-28",
    "watch_window_7d": [
-    "2026-12-21",
-    "2026-12-27"
+    "2026-12-22",
+    "2026-12-28"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-27",
-   "watch_minutes_7d": 55.0,
-   "views_7d": 1365,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-28",
+   "watch_minutes_7d": 64.0,
+   "views_7d": 1556,
    "subs_gained_7d": 1,
-   "subs_per_1000_views_7d": 0.73,
-   "videos_all": 89,
-   "videos": 84,
-   "views_sum": 11108,
+   "subs_per_1000_views_7d": 0.64,
+   "videos_all": 91,
+   "videos": 86,
+   "views_sum": 11146,
    "today": [
     {
-     "id": "gdUaqIWB4VY",
-     "privacy": "public",
-     "views": 46,
-     "likes": 1,
-     "published": "2026-12-30T16:00:15Z",
-     "title": "النيل ولا الأمازون: مين الأطول؟"
-    },
-    {
-     "id": "KAsV7n031C8",
+     "id": "i9z-7gCLRgU",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-30T16:00:28Z",
-     "title": "النيل أطول نهر في العالم؟ الرقم بيتغير حسب مين قاسه"
+     "published": "2026-12-31T16:00:24Z",
+     "title": "الدلتا كانت بتكبر.. ليه وقفت؟"
+    },
+    {
+     "id": "zuf4hOpJkL8",
+     "privacy": "public",
+     "views": 29,
+     "likes": 0,
+     "published": "2026-12-31T16:00:35Z",
+     "title": "الدلتا كانت بتكبر.. ووقفت ليه؟"
     }
    ]
   },
   "ganyahziyada": {
    "channel_id": "UCUyFKrHzfTXHlo7dj-HFqjw",
    "subscribers": 0,
-   "channel_views_cached": 5613,
-   "videos_total": 76,
-   "watch_date": "2026-12-29",
+   "channel_views_cached": 5686,
+   "videos_total": 78,
+   "watch_date": "2026-12-30",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 3.0,
-   "views_latest": 56,
+   "watch_minutes_latest": 7.0,
+   "views_latest": 119,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-27",
+   "watch_date_latest": "2026-12-28",
    "watch_window_7d": [
-    "2026-12-21",
-    "2026-12-27"
+    "2026-12-22",
+    "2026-12-28"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-27",
-   "watch_minutes_7d": 44.0,
-   "views_7d": 853,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-28",
+   "watch_minutes_7d": 42.0,
+   "views_7d": 796,
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
-   "videos_all": 87,
-   "videos": 76,
-   "views_sum": 5589,
+   "videos_all": 89,
+   "videos": 78,
+   "views_sum": 5755,
    "today": [
     {
-     "id": "m80ko0le3Ns",
+     "id": "3Q1jfEMVCAk",
+     "privacy": "public",
+     "views": 76,
+     "likes": 0,
+     "published": "2026-12-31T18:00:05Z",
+     "title": "نفس العدد.. والفرق في العشرة"
+    },
+    {
+     "id": "SXiGc_Wpq_I",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-30T18:00:26Z",
-     "title": "ليه الرول الواحد مش نفس السعر؟"
-    },
-    {
-     "id": "24vbvrmWyc8",
-     "privacy": "public",
-     "views": 1,
-     "likes": 0,
-     "published": "2026-12-30T18:00:36Z",
-     "title": "الرول مش وحدة قياس"
+     "published": "2026-12-31T18:00:12Z",
+     "title": "نفس العدد.. والفرق في العشرة"
     }
    ]
   },
   "sakina-egypt": {
    "channel_id": "UCxC-3g835bzMyIvTZ5Ba-Ag",
-   "subscribers": 24,
-   "channel_views_cached": 8091,
-   "videos_total": 24,
-   "watch_date": "2026-12-29",
+   "subscribers": 25,
+   "channel_views_cached": 8254,
+   "videos_total": 27,
+   "watch_date": "2026-12-30",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 15.0,
-   "views_latest": 430,
-   "subs_gained_latest": 3,
-   "watch_date_latest": "2026-12-27",
+   "watch_minutes_latest": 10.0,
+   "views_latest": 340,
+   "subs_gained_latest": 1,
+   "watch_date_latest": "2026-12-28",
    "watch_window_7d": [
-    "2026-12-21",
-    "2026-12-27"
+    "2026-12-22",
+    "2026-12-28"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-27",
-   "watch_minutes_7d": 214.0,
-   "views_7d": 3783,
-   "subs_gained_7d": 9,
-   "subs_per_1000_views_7d": 2.38,
-   "videos_all": 27,
-   "videos": 25,
-   "views_sum": 8106,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-28",
+   "watch_minutes_7d": 217.0,
+   "views_7d": 3979,
+   "subs_gained_7d": 10,
+   "subs_per_1000_views_7d": 2.51,
+   "videos_all": 35,
+   "videos": 27,
+   "views_sum": 8252,
    "today": [
     {
-     "id": "FtqSnspECb8",
+     "id": "qEcQ7h4SM2M",
      "privacy": "private",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-30T14:56:14Z",
-     "title": "البقرة 217: والفتنة أكبر من القتل"
+     "published": "2026-12-31T08:23:33Z",
+     "title": "البقرة 218: بعد أشد آية، باب الرجاء"
     },
     {
-     "id": "sQKfQNtywNk",
+     "id": "EiVVlTCn3r0",
      "privacy": "private",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-30T14:56:17Z",
-     "title": "البقرة 217: والفتنة أكبر من القتل"
+     "published": "2026-12-31T08:23:37Z",
+     "title": "البقرة 218: بعد أشد آية، باب الرجاء"
+    },
+    {
+     "id": "qQ_C9FQp9uo",
+     "privacy": "unlisted",
+     "views": 180,
+     "likes": 19,
+     "published": "2026-12-31T11:46:08Z",
+     "title": "العفو الأول ولا المشورة الأول؟"
+    },
+    {
+     "id": "gUWdKJ60om4",
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-31T11:46:14Z",
+     "title": "آل عمران 159: العفو الأول ولا المشورة الأول؟"
+    },
+    {
+     "id": "Dc_DpQuTSa4",
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-31T13:39:18Z",
+     "title": "الدعاء محتاج واسطة؟ الآية بترد"
+    },
+    {
+     "id": "-MsVUoBHpbg",
+     "privacy": "unlisted",
+     "views": 3,
+     "likes": 0,
+     "published": "2026-12-31T13:39:19Z",
+     "title": "الدعاء محتاج واسطة؟"
+    },
+    {
+     "id": "cZwP2pPGeYM",
+     "privacy": "unlisted",
+     "views": 1,
+     "likes": 0,
+     "published": "2026-12-31T14:04:22Z",
+     "title": "الآية دي في وسط الكلام عن القتال؟"
+    },
+    {
+     "id": "vIKEyHUMSD4",
+     "privacy": "public",
+     "views": 0,
+     "likes": 0,
+     "published": "2026-12-31T14:04:31Z",
+     "title": "الآية دي في وسط الكلام عن القتال؟"
     }
    ]
   }

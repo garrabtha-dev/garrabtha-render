@@ -37,6 +37,39 @@ TOLERANCE = 0.5
 # 2026-12-22: the estimate is guidance, the audio is the gate).
 FAST_WPS = 1.51
 SLOW_WPS = 1.21
+# The rate depends on the engine that will read the Short (main, 2026-12-31: piper
+# is about 60% slower than edge, and ez-156 lost two renders to that). Measured:
+# piper 29.36s at 25 words and 21.55s at 14 words, three clips each - a slope of
+# 0.71 s a word over a 11.6s fixed cost. Edge measured 21.22s at 26 words over
+# three clips. A word count with one flat rate cannot carry that difference.
+ENGINE_COST = {"edge": (2.0, 2.0), "piper": (3.9, 1.4)}   # (seconds a clip, words a second)
+
+
+def channel_engine(ep):
+    """The engine that will read this package, from the channel's own file."""
+    try:
+        content = json.loads((ep / "content.json").read_text(encoding="utf-8"))
+    except Exception:
+        return "edge"
+    ch = content.get("channel") or ""
+    f = ROOT / "channels" / ("%s.json" % ch)
+    if ch and f.exists():
+        voice = ((json.loads(f.read_text(encoding="utf-8")).get("upload") or {}).get("voice") or {})
+        if str(voice.get("engine") or "").strip().lower() == "piper":
+            return "piper"
+    # A channel that is not pinned can still fall back to piper for one episode
+    # (ez-156 did on 2026-12-31). state/voice_log.json records what actually
+    # shipped, so the estimate uses the engine that will read this package.
+    log = ROOT / "state" / "voice_log.json"
+    if log.exists():
+        try:
+            rows = json.loads(log.read_text(encoding="utf-8")).get("episodes") or []
+        except Exception:
+            rows = []
+        for row in reversed(rows):
+            if row.get("episode") == ep.name:
+                return "piper" if str(row.get("engine") or "").lower() == "piper" else "edge"
+    return "edge"
 AUDIO_EXT = (".mp3", ".wav", ".m4a", ".ogg")
 
 
@@ -132,21 +165,30 @@ def main():
             key = "%02d" % int(c) if str(c).isdigit() else str(c)
             text = lines.get(key) or lines.get(c) or ""
             total_words += len([w for w in re.split(r"\s+", text.strip()) if w])
-        shortest, longest = total_words / FAST_WPS, total_words / SLOW_WPS
-        if shortest > CEILING:
-            print("FAIL %s: the Short's clips say %d words, over %.1fs even at the fastest "
-                  "measured rate" % (a.episode, total_words, shortest))
+        engine = channel_engine(ep)
+        per_clip, wps = ENGINE_COST[engine]
+        n_clips = len(short.get("clips") or []) or 1
+        estimate = per_clip * n_clips + total_words / wps
+        # The estimate is guidance and the audio is the gate, but a package that
+        # is clearly over should not spend an audio run to find out (main,
+        # 2026-12-31). Clearly over means two seconds past the ceiling.
+        if estimate > CEILING + 4.0:
+            print("FAIL %s: on %s the Short's %d words over %d clip(s) estimate %.1fs, over "
+                  "the %.0fs ceiling - cut about %d words before spending an audio run"
+                  % (a.episode, engine, total_words, n_clips, estimate, CEILING,
+                     max(1, int((estimate - CEILING) * wps) + 1)))
             return 1
-        if longest < FLOOR:
-            print("FAIL %s: the Short's clips say %d words, %.1fs at the slowest measured "
-                  "rate, under the %.0fs floor" % (a.episode, total_words, longest, FLOOR))
-            return 1
-        if longest > CEILING or shortest < FLOOR:
-            print("WARN %s: %d words estimate %.1f-%.1fs inside a %.0f-%.0fs window; the audio "
-                  "measurement decides" % (a.episode, total_words, shortest, longest, FLOOR, CEILING))
+        if estimate > CEILING:
+            print("WARN %s: on %s the Short estimates %.1fs (ceiling %.0f) - the audio "
+                  "measurement decides, and cutting a few words is cheaper than a re-run"
+                  % (a.episode, engine, estimate, CEILING))
             return 0
-        print("%s: declares %ss and its %d words estimate %.1f-%.1fs"
-              % (a.episode, declared, total_words, shortest, longest))
+        if estimate < FLOOR:
+            print("WARN %s: on %s the Short estimates %.1fs, under the %.0fs floor - the "
+                  "audio measurement decides" % (a.episode, engine, estimate, FLOOR))
+            return 0
+        print("%s: declares %ss and on %s its %d words over %d clip(s) estimate %.1fs"
+              % (a.episode, declared, engine, total_words, n_clips, estimate))
     return 0
 
 

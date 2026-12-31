@@ -1,0 +1,18 @@
+{
+ "episode": "sk-050",
+ "read_back": {
+  "videos": [
+   "Dc_DpQuTSa4",
+   "-MsVUoBHpbg"
+  ],
+  "shapes": {
+   "Dc_DpQuTSa4": "16x9",
+   "-MsVUoBHpbg": "short"
+  },
+  "run_id": "52973782754",
+  "privacy": "public",
+  "uploaded_at": "2026-12-31T13:39:02Z",
+  "voice_engine": "piper",
+  "piper_clips": 49
+ }
+}

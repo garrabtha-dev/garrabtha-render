@@ -245,7 +245,9 @@ def main():
         if not (a.today or a.yesterday):
             return
     if not (a.today and a.yesterday):
-        ap.error("--today and --yesterday are both needed unless --control is used alone")
+        if a.control or a.probe_ids:
+            return
+        ap.error("--today and --yesterday are both needed unless --control/--probe-ids is used alone")
     today = dt.datetime.now(CAIRO).date()
     start = (today - dt.timedelta(days=14)).isoformat()
     end = today.isoformat()

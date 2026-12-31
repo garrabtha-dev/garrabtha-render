@@ -2160,6 +2160,20 @@
    "allowed": "public",
    "run_id": "52940263937",
    "note": "declared by the upload step at public"
+  },
+  "SXiGc_Wpq_I": {
+   "episode": "gz-197",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "52947307629",
+   "note": "declared by the upload step at public"
+  },
+  "3Q1jfEMVCAk": {
+   "episode": "gz-197",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "52947307629",
+   "note": "declared by the upload step at public"
   }
  }
 }

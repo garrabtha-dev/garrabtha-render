@@ -43,7 +43,17 @@ def norm(name):
 
 
 def same_product(a, b):
-    """Two cards name the same product when their key or most of their words agree."""
+    """Two cards name the same product when their key or most of their words agree.
+
+    Two different models are two different products, even when the brand, the
+    capacity and the wattage are identical: ez-156 compares Sharp R-75MT(S) with
+    Sharp R-250MGR-BK2, and the word overlap of those two names is almost total
+    (2026-12-31). An explicit `model` on both cards settles it, and a card that
+    does not state a model still falls back to the words.
+    """
+    ma, mb = str(a.get("model") or "").strip(), str(b.get("model") or "").strip()
+    if ma and mb and ma != mb:
+        return False
     ka, kb = a.get("product"), b.get("product")
     if ka and kb:
         return str(ka) == str(kb)

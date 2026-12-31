@@ -1,0 +1,65 @@
+{
+ "read_at": "2026-12-31T09:24:00+02:00",
+ "footer": "الأسعار من صفحات المنتج على جوميا، قراءة 31 ديسمبر 2026 الساعة 09:24 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ezaytekhtar",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "a",
+  "02": "b"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن وجود أو عدم وجود عرض أمازون للميكروويفين."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 8575,
+   "was": null,
+   "host": "jumia.com.eg",
+   "brand": "Sharp",
+   "cap_l": 25,
+   "watt": 900,
+   "grill_w": 1000,
+   "ratings_count": 10,
+   "control": "digital keypad",
+   "country": "China",
+   "stock": "available — زرار Add to cart ظاهر على الصفحة، ومفيش تحذير مخزون",
+   "name": "شارب — ميكروويف جريل فضي 25 لتر",
+   "url": "https://www.jumia.com.eg/sharp-microwave-r-75mts-25-liters-with-grill-900-watt-48401507.html",
+   "note": "قراءة 31 ديسمبر 2026 09:24 القاهرة: EGP 8,575.00، 25 لتر، 900 واط، جريل 1000 واط، تحكم ديجيتال، صناعة الصين، 10 تقييمات موثقة، Add to cart.",
+   "model": "R-75MT(S)"
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 10302,
+   "was": null,
+   "host": "jumia.com.eg",
+   "brand": "Sharp",
+   "cap_l": 25,
+   "watt": 900,
+   "ratings_count": 10,
+   "control": "touch",
+   "country": "Egypt",
+   "menus": 8,
+   "stock": "available — زرار Add to cart ظاهر على الصفحة، ومفيش تحذير مخزون",
+   "name": "شارب — ميكروويف جريل أسود 25 لتر",
+   "url": "https://www.jumia.com.eg/microwave-grill-25-liter-900-watt-8-menus-black-r-250mgr-bk2-sharp-mpg3851500.html",
+   "note": "قراءة 31 ديسمبر 2026 09:24 القاهرة: EGP 10,302.00، 25 لتر، 900 واط، تحكم باللمس، 8 قوائم، صناعة مصر، 52×40×31 سم، 10 تقييمات موثقة، Add to cart. الصفحة مش ذاكرة قدرة الجريل برقم.",
+   "depth": 52,
+   "width": 40,
+   "height": 31,
+   "model": "R-250MGR-BK2"
+  }
+ ]
+}

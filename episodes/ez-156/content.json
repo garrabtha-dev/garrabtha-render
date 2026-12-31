@@ -1,0 +1,655 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/a_{shape}.png",
+   "cards/b_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a",
+   "audio/51.m4a",
+   "audio/52.m4a",
+   "audio/53.m4a",
+   "audio/54.m4a",
+   "audio/55.m4a",
+   "audio/56.m4a",
+   "audio/57.m4a",
+   "audio/58.m4a",
+   "audio/59.m4a",
+   "audio/60.m4a",
+   "audio/61.m4a",
+   "audio/62.m4a",
+   "audio/63.m4a",
+   "audio/64.m4a",
+   "audio/65.m4a",
+   "audio/66.m4a",
+   "audio/67.m4a",
+   "audio/68.m4a",
+   "audio/69.m4a",
+   "audio/70.m4a",
+   "audio/71.m4a",
+   "audio/72.m4a",
+   "audio/73.m4a",
+   "audio/74.m4a",
+   "audio/75.m4a",
+   "audio/76.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "نفس المواصفات.. سعرين",
+    "bullets": [
+     "مين بيدفع إيه؟"
+    ]
+   },
+   null,
+   null,
+   {
+    "headline": "الأسود — شارب",
+    "bullets": [
+     "صورة المنتج من جوميا"
+    ]
+   },
+   {
+    "headline": "الفرق في السعر",
+    "bullets": []
+   },
+   {
+    "headline": "بتدفع في إيه؟",
+    "bullets": []
+   },
+   {
+    "headline": "نفس البراند",
+    "bullets": [
+     "شارب في الاتنين"
+    ]
+   },
+   {
+    "headline": "نفس السعة",
+    "bullets": [
+     "25 لتر"
+    ]
+   },
+   {
+    "headline": "نفس القدرة",
+    "bullets": [
+     "900 واط"
+    ]
+   },
+   {
+    "headline": "والاتنين فيهم جريل",
+    "bullets": []
+   },
+   {
+    "headline": "على الورق",
+    "bullets": [
+     "الفرق مش في الأساسيات"
+    ]
+   },
+   {
+    "headline": "تعالى للحاجات المختلفة",
+    "bullets": []
+   },
+   {
+    "headline": "الجريل",
+    "bullets": [
+     "الفضي: 1000 واط مكتوبة"
+    ]
+   },
+   {
+    "headline": "الأسود",
+    "bullets": [
+     "قدرة الجريل مش مذكورة"
+    ]
+   },
+   {
+    "headline": "مش أقل",
+    "bullets": [
+     "بس مش عارفين الرقم"
+    ]
+   },
+   {
+    "headline": "لو الجريل مهم",
+    "bullets": [
+     "الفضي عنده رقم"
+    ]
+   },
+   {
+    "headline": "التحكم",
+    "bullets": [
+     "ديجيتال بأزرار"
+    ]
+   },
+   {
+    "headline": "الأسود",
+    "bullets": [
+     "تحكم باللمس"
+    ]
+   },
+   {
+    "headline": "فرق في الاستخدام",
+    "bullets": []
+   },
+   {
+    "headline": "اللمس",
+    "bullets": [
+     "أنضف في التنضيف"
+    ]
+   },
+   {
+    "headline": "الأزرار",
+    "bullets": [
+     "إحساس أوضح"
+    ]
+   },
+   {
+    "headline": "بلد الصناعة",
+    "bullets": [
+     "الفضي: الصين"
+    ]
+   },
+   {
+    "headline": "الأسود",
+    "bullets": [
+     "صناعة مصر"
+    ]
+   },
+   {
+    "headline": "معلومة على الصفحة",
+    "bullets": [
+     "مش حكم على الجودة"
+    ]
+   },
+   {
+    "headline": "المقاسات",
+    "bullets": [
+     "52 × 40 × 31 سم"
+    ]
+   },
+   {
+    "headline": "الفضي",
+    "bullets": [
+     "مش كاتب مقاساته"
+    ]
+   },
+   {
+    "headline": "لو المكان ضيق",
+    "bullets": [
+     "الأسود تقدر تقيسه"
+    ]
+   },
+   {
+    "headline": "التقييمات",
+    "bullets": []
+   },
+   {
+    "headline": "عشرة وعشرة",
+    "bullets": [
+     "تقييمات موثقة"
+    ]
+   },
+   {
+    "headline": "مفيش دليل تفضيل",
+    "bullets": []
+   },
+   {
+    "headline": "رقمين متساويين",
+    "bullets": [
+     "مش سلاح"
+    ]
+   },
+   {
+    "headline": "إيه اللي بيدفع الفرق؟",
+    "bullets": []
+   },
+   {
+    "headline": "مش السعة",
+    "bullets": [
+     "ومش الواط"
+    ]
+   },
+   {
+    "headline": "الفرق في التفاصيل",
+    "bullets": [
+     "اللمس، والبلد، والمقاس"
+    ]
+   },
+   {
+    "headline": "تستاهل الفرق؟",
+    "bullets": []
+   },
+   {
+    "headline": "لو الجريل مهم",
+    "bullets": [
+     "الفضي أرخص وأعلى رقم"
+    ]
+   },
+   {
+    "headline": "لو اللمس مهم",
+    "bullets": [
+     "الأسود"
+    ]
+   },
+   {
+    "headline": "لو المكان ضيق",
+    "bullets": [
+     "الأسود بمقاساته"
+    ]
+   },
+   {
+    "headline": "القرار",
+    "bullets": [
+     "حسب إنت عايز إيه"
+    ]
+   },
+   {
+    "headline": "السعر مش دايمًا جودة",
+    "bullets": []
+   },
+   {
+    "headline": "ساعات بيقيس حاجة صغيرة",
+    "bullets": [
+     "زي لوحة التحكم"
+    ]
+   },
+   {
+    "headline": "وساعات حاجة مش مكتوبة",
+    "bullets": []
+   },
+   {
+    "headline": "اقرا الصفحة الأول",
+    "bullets": [
+     "مش السعر"
+    ]
+   },
+   {
+    "headline": "الصفحة بتقول",
+    "bullets": [
+     "إيه موجود وإيه مش مذكور"
+    ]
+   },
+   {
+    "headline": "المش مذكور",
+    "bullets": [
+     "هو اللي بيضيّع الفلوس"
+    ]
+   },
+   {
+    "headline": "قارن نفس بنفس",
+    "bullets": []
+   },
+   {
+    "headline": "المقارنة عادلة",
+    "bullets": [
+     "نفس السعة ونفس الواط"
+    ]
+   },
+   {
+    "headline": "لو السعة مختلفة",
+    "bullets": [
+     "الحكاية تتغير"
+    ]
+   },
+   {
+    "headline": "التقييمات",
+    "bullets": [
+     "متساوية، متعملهاش سلاح"
+    ]
+   },
+   {
+    "headline": "متساوية",
+    "bullets": [
+     "ومش دليل"
+    ]
+   },
+   {
+    "headline": "الفرق مش عيب",
+    "bullets": []
+   },
+   {
+    "headline": "الغالي",
+    "bullets": [
+     "ممكن يكون لسبب"
+    ]
+   },
+   {
+    "headline": "شغلك",
+    "bullets": [
+     "تعرف السبب"
+    ]
+   },
+   {
+    "headline": "الصفحة مش كاملة",
+    "bullets": []
+   },
+   {
+    "headline": "صفحة مش كاتبة رقم",
+    "bullets": [
+     "مش صفحة بتقول رقم غلط"
+    ]
+   },
+   {
+    "headline": "الفرق بينهم",
+    "bullets": [
+     "تسأل ولا تغلط"
+    ]
+   },
+   {
+    "headline": "الخلاصة",
+    "bullets": [
+     "نفس البراند والحجم والقدرة"
+    ]
+   },
+   {
+    "headline": "الفرق في اللي مش مكتوب",
+    "bullets": []
+   },
+   {
+    "headline": "قبل ما تدفع",
+    "bullets": [
+     "بدفعهم في إيه؟"
+    ]
+   },
+   {
+    "headline": "لو لقيت إجابة",
+    "bullets": [
+     "ادفع"
+    ]
+   },
+   {
+    "headline": "الجريل",
+    "bullets": [
+     "تسخين من فوق"
+    ]
+   },
+   {
+    "headline": "تحمير الوش",
+    "bullets": [
+     "حاجة السادة ما بيعملهاش"
+    ]
+   },
+   {
+    "headline": "وقت وكهربا",
+    "bullets": [
+     "أكتر من التسخين"
+    ]
+   },
+   {
+    "headline": "تسخين بس؟",
+    "bullets": [
+     "الجريل مش أولوية"
+    ]
+   },
+   {
+    "headline": "لو بتحب التحمير",
+    "bullets": [
+     "هنا بيفرق"
+    ]
+   },
+   {
+    "headline": "الطبق الدوار",
+    "bullets": []
+   },
+   {
+    "headline": "قطر الطبق",
+    "bullets": [
+     "بيحدد اللي يدخل"
+    ]
+   },
+   {
+    "headline": "قيس قبل ما تشتري",
+    "bullets": []
+   },
+   {
+    "headline": "الضمان",
+    "bullets": []
+   },
+   {
+    "headline": "صيغتين مختلفتين",
+    "bullets": [
+     "ضمان، وعمر افتراضي"
+    ]
+   },
+   {
+    "headline": "كل واحدة بتقول حاجة",
+    "bullets": []
+   },
+   {
+    "headline": "اقراها قبل",
+    "bullets": []
+   },
+   {
+    "headline": "السعر بيتحرك",
+    "bullets": []
+   },
+   {
+    "headline": "القراءة ليها وقت",
+    "bullets": []
+   },
+   {
+    "headline": "الصفحة هي المرجع",
+    "bullets": []
+   },
+   {
+    "headline": "افتح الاتنين",
+    "bullets": [
+     "وقارن بنفسك"
+    ]
+   },
+   {
+    "headline": "مش واضح؟",
+    "bullets": [
+     "يبقى مش مستاهل"
+    ]
+   }
+  ],
+  "badge": "جوميا — 31 ديسمبر",
+  "spec_label": "",
+  "spec_footnote": "الأسعار قراءة 31 ديسمبر 2026 09:24 القاهرة، وبتتغير"
+ }
+}

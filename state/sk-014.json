@@ -1,9 +1,17 @@
 {
-  "episode": "sk-014",
-  "slot": "2026-12-29T20:00:00Z",
-  "ids": {
-    "16x9": "hhuw-v7WrPw",
-    "short": "r1pCjBj-iDU"
-  },
-  "published_at": null
+ "episode": "sk-014",
+ "slot": "2026-12-29T20:00:00Z",
+ "ids": {
+  "16x9": "hhuw-v7WrPw",
+  "short": "r1pCjBj-iDU"
+ },
+ "published_at": null,
+ "retired": true,
+ "retired_reason": "كارت الآية كان بيقول «الآية» وحاطط النص كـbullet بخط Cairo؛ اتصلحت في sk-051 بنص الآية بخط Noto على الكارت.",
+ "live": "sk-051",
+ "live_ids": {
+  "16x9": "vIKEyHUMSD4",
+  "short": "cZwP2pPGeYM"
+ },
+ "retired_at": "2026-12-31T14:06:00Z"
 }

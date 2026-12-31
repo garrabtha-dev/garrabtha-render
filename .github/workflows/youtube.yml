@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "state, desc (read the live description), delete, meta (rewrite title/description), thumb (attach the cover) or comments (read the first comments)"
+        description: "state, desc (read the live description), delete, meta (rewrite title/description), thumb (attach the cover), comments (read the first comments), comment-ids (list the comments with ids), delete-comment (remove one comment this channel wrote)"
         required: true
         default: "state"
       video_id:
@@ -22,6 +22,10 @@ on:
         description: "For delete: skip the pre-read (a token that can write but not read). Only for a known test upload."
         type: boolean
         default: false
+      comment_id:
+        description: "For delete-comment / comment-ids: the exact comment id"
+        required: false
+        default: ""
       episode:
         description: "For meta: the package whose youtube.json carries the right words"
         required: false
@@ -59,6 +63,7 @@ jobs:
           CONFIRM: ${{ github.event.inputs.confirm }}
           FORCE: ${{ github.event.inputs.force }}
           EPISODE: ${{ github.event.inputs.episode }}
+          COMMENT_ID: ${{ github.event.inputs.comment_id }}
           VARIANT: ${{ github.event.inputs.variant }}
         run: |
           set -euo pipefail
@@ -80,5 +85,10 @@ jobs:
                     python3 tools/yt_comment.py --video="$VIDEO_ID" --text "$text" --episode "$EPISODE" ;;
             comments) [ -n "$EPISODE" ] || { echo "::error::comments needs the episode (for the channel's grant)"; exit 1; }
                     python3 tools/list_comments.py --episode "$EPISODE" --video="$VIDEO_ID" --limit 3 ;;
+            comment-ids) [ -n "$EPISODE" ] || { echo "::error::comment-ids needs the episode"; exit 1; }
+                    python3 tools/delete_comment.py --episode "$EPISODE" --video="$VIDEO_ID" --list ;;
+            delete-comment) [ -n "$EPISODE" ] || { echo "::error::delete-comment needs the episode"; exit 1; }
+                    [ -n "$COMMENT_ID" ] || { echo "::error::delete-comment needs the exact comment id"; exit 1; }
+                    python3 tools/delete_comment.py --episode "$EPISODE" --video="$VIDEO_ID" --comment-id="$COMMENT_ID" ;;
             *) echo "::error::unknown action $ACTION"; exit 1 ;;
           esac

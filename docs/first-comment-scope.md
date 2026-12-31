@@ -221,3 +221,21 @@ All 40 were published 2026-12-06..12, the first week, before the comment became 
 gate. On ez and aw the comment reads work, so the zero is a real zero (`threads seen:
 0`), not an API false zero. They are recorded, not posted against: posting is a
 separate deliberate step.
+
+## الحذف: تعليقاتنا بس (main، 31 ديسمبر 2026)
+
+السبب: تعليق الأفلييت نزل مرتين على ez-156 في 31 ديسمبر — واحد من
+`comment-after-publish` بعد النشر وواحد من dispatch يدوي ما قراش التعليقات الأول.
+
+- **`action=comment` ترفض** تكتب لو الفيديو عليه أصلًا تعليق من حساب القناة نفسه.
+  الفحص جوه `tools/yt_comment.py` مش في انتباه اللي بيشغّل.
+- **`action=comment-ids`** تطبع التعليقات بأرقامها وهل هي من القناة ولا لأ.
+- **`action=delete-comment`** بتمسح تعليق واحد بالرقم بالظبط، وبالشروط دي:
+  التعليق على نفس الفيديو، و`authorChannelId` بتاعه هو نفس رقم القناة اللي
+  الـAPI بيرجعه لـ`channels.list(mine=true)` بنفس التوكن. أي تعليق لحد تاني
+  بيترفض ومكتوب السبب ورقم صاحبه. مفيش «امسح كل تعليقات الفيديو».
+- بعد الحذف الأداة بتقرا تعليقات الفيديو تاني وبتطبع اللي فاضل، عشان التأكيد
+  يبقى من الـAPI مش من نجاح الحذف.
+
+**تعليقات الناس مش بتاعتنا: ممنوع تتحذف** — لا بإيد agent ولا بأي أداة هنا.
+

@@ -70,6 +70,21 @@ def access_token():
     return payload["access_token"]
 
 
+def call_api(url, token):
+    req = urllib.request.Request(url, headers={"Authorization": "Bearer " + token})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        return {"error": e.code, "body": e.read().decode("utf-8", "replace")[:300]}
+
+
+def own_channel_id(token):
+    got = call_api("https://www.googleapis.com/youtube/v3/channels?part=id&mine=true", token)
+    items = got.get("items") or []
+    return items[0]["id"] if items else ""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--video", required=True)
@@ -87,6 +102,26 @@ def main():
         print(json.dumps(body, ensure_ascii=False, indent=1))
         return
     token = access_token()
+
+    # main, 2026-12-31: the affiliate comment went up twice on ez-156 because a
+    # manual dispatch did not read the comments first. The check belongs here,
+    # not in whoever is dispatching: a video that already carries a comment from
+    # this channel gets no second one.
+    mine = own_channel_id(token)
+    existing = call_api(API.replace("/commentThreads?part=snippet", "") +
+                        "/commentThreads?part=snippet&videoId=" + args.video +
+                        "&maxResults=20&order=time", token)
+    for it in (existing.get("items") or []):
+        s = it.get("snippet", {})
+        top = (s.get("topLevelComment") or {}).get("snippet", {})
+        author = (top.get("authorChannelId") or {}).get("value", "")
+        if author and author == mine:
+            print("REFUSED: %s already carries a comment from this channel (%s, %s)" % (
+                args.video, (s.get("topLevelComment") or {}).get("id", ""),
+                top.get("publishedAt", "")))
+            print("nothing posted. Read it with action=comments, and delete it with "
+                  "action=delete-comment if it is wrong.")
+            return
     req = urllib.request.Request(
         API, data=json.dumps(body).encode(),
         headers={"Authorization": "Bearer " + token,

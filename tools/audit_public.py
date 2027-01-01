@@ -182,10 +182,19 @@ def check(video, rules):
             return "PENDING", ("public %.1fh, the page has not been checked yet "
                                "(check it, then record it in state/label_verified.json)"
                                % age)
-        return "FINDING", ("public %s with no label check on the page and no "
-                           "containsSyntheticMedia=true (reads %r)"
-                           % ("%.1fh" % age if age is not None else "(unknown age)",
-                              video.get("containsSyntheticMedia"),))
+        # main, 2026-12-31 (docs/synthetic-disclosure-2026-12-31.md): the
+        # disclosure is NOT APPLICABLE to this content. It is drawn characters
+        # with a synthesized voice - no real person appears - and the decision
+        # was to leave the API and the UI alone rather than keep setting a field
+        # that is not required. So a null here is no longer a finding for this
+        # channel family; it is printed on every run instead, so nobody mistakes
+        # silence for a check. The LEGACY and label_verified paths above stay:
+        # if we ever publish real footage or a real face, the decision says it is
+        # marked by hand, and that record is still what clears this branch.
+        return "N/A", ("public %s, containsSyntheticMedia reads %r: not applicable "
+                       "to drawn content (docs/synthetic-disclosure-2026-12-31.md)"
+                       % ("%.1fh" % age if age is not None else "(unknown age)",
+                          video.get("containsSyntheticMedia")))
     publish_at = video.get("publishAt") or ""
     if rule is None:
         if privacy == "public":
@@ -282,7 +291,7 @@ def main():
                     verdict, why = "undeclared", why + " (older than %dh, not news)" % a.undeclared_hours
             if verdict == "LEGACY":
                 legacy += 1
-            elif verdict not in ("ok", "undeclared"):
+            elif verdict not in ("ok", "undeclared", "N/A"):
                 findings += 1
             print("  %-18s %s %-7s %s %s | %s" % (
                 verdict, v["id"], v.get("privacy", "?"), v.get("publishedAt", "")[:19],

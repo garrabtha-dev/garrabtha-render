@@ -25,6 +25,31 @@ def main():
     ep = ROOT / "episodes" / a.episode
     lc = json.loads((ep / "lines_cards.json").read_text(encoding="utf-8"))
     cards = lc["cards"]
+    # A card prints the words the voice says, never a field reference. aw-103's
+    # 9x16 card 15 went out as "{fact.below} متر" because this drawer copied the
+    # headline verbatim while the voice expanded the field (2027-01-02). Expand
+    # every {fact.x} here from narration.json, and refuse an unknown one.
+    nar = json.loads((ep / "narration.json").read_text(encoding="utf-8"))
+    facts = nar.get("facts") or {}
+
+    def expand(text):
+        if not isinstance(text, str) or "{" not in text:
+            return text
+        import re as _re
+        def sub(m):
+            key = m.group(1)
+            if key not in facts:
+                raise SystemExit("card carries {fact.%s} but narration.json has no such fact" % key)
+            return str(facts[key])
+        return _re.sub(r"\{fact\.([A-Za-z0-9_]+)\}", sub, text)
+
+    for _k, _c in cards.items():
+        if isinstance(_c, dict):
+            for _f in ("headline", "text"):
+                if _f in _c:
+                    _c[_f] = expand(_c[_f])
+            if isinstance(_c.get("bullets"), list):
+                _c["bullets"] = [expand(b) for b in _c["bullets"]]
     made = 0
     # the first image anywhere in the package, used as the scene behind a question
     # card when the opening line has no image of its own

@@ -45,6 +45,24 @@
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
    "cards/product_{shape}.png"
   ],
   "voice": [
@@ -89,9 +107,45 @@
    "audio/38.m4a",
    "audio/39.m4a",
    "audio/40.m4a",
-   "audio/41.m4a"
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a",
+   "audio/51.m4a",
+   "audio/52.m4a",
+   "audio/53.m4a",
+   "audio/54.m4a",
+   "audio/55.m4a",
+   "audio/56.m4a",
+   "audio/57.m4a",
+   "audio/58.m4a",
+   "audio/59.m4a"
   ],
   "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -395,6 +449,124 @@
     "headline": "اقرا اللي جوه العلبة",
     "bullets": [
      "قبل السعر"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الشرائط ليها صلاحية",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الكبيرة أرخص للشريط",
+    "bullets": [
+     "بس لو هتخلص قبل الصلاحية"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الجهاز بيتعاير",
+    "bullets": [
+     "كل جهاز بطريقته"
+    ],
+    "image": null
+   },
+   {
+    "headline": "هل معاه شرائط؟",
+    "bullets": [
+     "وهل بتتباع لوحدها؟"
+    ],
+    "image": null
+   },
+   {
+    "headline": "بتتخزن فين؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الحرارة والرطوبة",
+    "bullets": [
+     "المكتوب على العلبة هو المرجع"
+    ],
+    "image": null
+   },
+   {
+    "headline": "توفير جنيه",
+    "bullets": [
+     "مقابل قراءة غلط"
+    ],
+    "image": null
+   },
+   {
+    "headline": "نفس الشرائط.. سعرين",
+    "bullets": [
+     "على جوميا"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الفرق 380 جنيه",
+    "bullets": [
+     "وده محور الحلقة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "معاك جهاز؟",
+    "bullets": [
+     "الشرائط لوحدها"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مش معاك؟",
+    "bullets": [
+     "العلبة الكاملة بتوفر مشوار"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الأرخص مش دايمًا أوفر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الأوفر",
+    "bullets": [
+     "اللي بيغطي احتياجك"
+    ],
+    "image": null
+   },
+   {
+    "headline": "السعر من الصفحة",
+    "bullets": [
+     "مش من الذاكرة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "التقييمات",
+    "bullets": [
+     "ناس جربت، مش مناسبة ليك"
+    ],
+    "image": null
+   },
+   {
+    "headline": "القرار النهائي",
+    "bullets": [
+     "جهازك وتوافق الشرائط والاستخدام"
+    ],
+    "image": null
+   },
+   {
+    "headline": "وبعدهم السعر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "العلبة اللي تنفع",
+    "bullets": [
+     "مش الأرخص"
     ],
     "image": null
    }

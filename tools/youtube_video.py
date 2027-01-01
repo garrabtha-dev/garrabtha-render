@@ -60,6 +60,13 @@ def read(token, vid):
     shape = ""
     if w and h:
         shape = "16x9" if w > h else ("9x16" if h > w else "square")
+    th = (it.get("snippet", {}).get("thumbnails") or {})
+    tw = thh = 0
+    for key in ("maxres", "standard", "high", "medium", "default"):
+        t = th.get(key) or {}
+        if t.get("width") and t.get("height"):
+            tw, thh = t["width"], t["height"]
+            break
     return {
         "id": it.get("id", vid),
         "title": it.get("snippet", {}).get("title", ""),
@@ -72,6 +79,8 @@ def read(token, vid):
         "height": h,
         "shape": shape,
         "duration_secs": round(ms / 1000.0, 1) if ms else None,
+        "thumb": [tw, thh],
+        "thumb_shape": ("16x9" if tw > thh else ("9x16" if thh > tw else "")) if tw and thh else "",
     }, None
 
 

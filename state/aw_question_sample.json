@@ -1,0 +1,154 @@
+{
+ "id": "aw-question-sample",
+ "measured_at": "2027-01-01T22:06:51Z",
+ "channel": "awelmarra-eg",
+ "window_cairo": [
+  "2026-12-25T00:00:00+02:00",
+  "2027-01-01T00:00:00+02:00"
+ ],
+ "metric": "views_d1d2 = YouTube Analytics views on the publication Pacific date plus the next Pacific date (the frozen baseline's metric, unchanged)",
+ "baseline_file_untouched": "state/aw_question_baseline.json",
+ "sample_size_rule": "if the sample is about 14 Shorts this reading is directional, not conclusive",
+ "comparison": "share over 100 views AND median, both; the mean is not the measure",
+ "analytics_last_day": "2026-12-30",
+ "counts": {
+  "uploads_seen": 93,
+  "hidden_private_excluded": 5,
+  "candidates_in_window_60s_or_less": 7,
+  "vertical_shorts": 7,
+  "horizontal_or_not_served_as_short": 0,
+  "measured": 5,
+  "pending": 2
+ },
+ "summary": {
+  "n": 5,
+  "median": 196,
+  "over_100": 4,
+  "pct_over_100": 80.0,
+  "min": 37,
+  "max": 350,
+  "mean": 183.2
+ },
+ "rows": [
+  {
+   "id": "EncRmHXRrAM",
+   "title": "من مياه الأرض: قد إيه ينفع نشربه؟",
+   "published": "2026-12-27T16:00:00Z",
+   "publish_pacific_date": "2026-12-27",
+   "seconds": 13,
+   "privacy": "public",
+   "window": [
+    "2026-12-27",
+    "2026-12-28"
+   ],
+   "views_d1d2": 350,
+   "day_views": {
+    "2026-12-27": 330,
+    "2026-12-28": 20
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "aicbYKnDC5s",
+   "title": "أعلى نقطة في مصر مش الجبل المشهور",
+   "published": "2026-12-28T16:00:30Z",
+   "publish_pacific_date": "2026-12-28",
+   "seconds": 15,
+   "privacy": "public",
+   "window": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "views_d1d2": 206,
+   "day_views": {
+    "2026-12-28": 200,
+    "2026-12-29": 6
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "DoNhyC58am0",
+   "title": "إزاي النوبارية بقت زراعة وهي صحرا؟",
+   "published": "2026-12-26T16:00:33Z",
+   "publish_pacific_date": "2026-12-26",
+   "seconds": 19,
+   "privacy": "public",
+   "window": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "views_d1d2": 196,
+   "day_views": {
+    "2026-12-26": 181,
+    "2026-12-27": 15
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "codqFlczkJY",
+   "title": "أعمق نقطة في مصر مش في البحر",
+   "published": "2026-12-29T16:00:25Z",
+   "publish_pacific_date": "2026-12-29",
+   "seconds": 18,
+   "privacy": "public",
+   "window": [
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "views_d1d2": 127,
+   "day_views": {
+    "2026-12-29": 127,
+    "2026-12-30": 0
+   },
+   "status": "DONE"
+  },
+  {
+   "id": "2HU4NUJqLW8",
+   "title": "الندى على الرمل: المية جاية من الهوا",
+   "published": "2026-12-25T16:00:11Z",
+   "publish_pacific_date": "2026-12-25",
+   "seconds": 14,
+   "privacy": "public",
+   "window": [
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "views_d1d2": 37,
+   "day_views": {
+    "2026-12-25": 37,
+    "2026-12-26": 0
+   },
+   "status": "DONE"
+  }
+ ],
+ "pending_rows": [
+  {
+   "id": "gdUaqIWB4VY",
+   "title": "النيل ولا الأمازون: مين الأطول؟",
+   "published": "2026-12-30T16:00:15Z",
+   "publish_pacific_date": "2026-12-30",
+   "seconds": 16,
+   "privacy": "public",
+   "window": [
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "status": "PENDING",
+   "reason": "second Pacific day not in Analytics yet (last day 2026-12-30)"
+  },
+  {
+   "id": "zuf4hOpJkL8",
+   "title": "الدلتا كانت بتكبر.. ووقفت ليه؟",
+   "published": "2026-12-31T16:00:35Z",
+   "publish_pacific_date": "2026-12-31",
+   "seconds": 16,
+   "privacy": "public",
+   "window": [
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "status": "PENDING",
+   "reason": "second Pacific day not in Analytics yet (last day 2026-12-30)"
+  }
+ ]
+}

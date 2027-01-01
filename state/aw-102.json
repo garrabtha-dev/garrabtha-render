@@ -1,0 +1,18 @@
+{
+ "episode": "aw-102",
+ "read_back": {
+  "videos": [
+   "7jMx4a-nvQA",
+   "_01mkl_gqL8"
+  ],
+  "shapes": {
+   "7jMx4a-nvQA": "16x9",
+   "_01mkl_gqL8": "short"
+  },
+  "run_id": "53115910366",
+  "privacy": "private",
+  "uploaded_at": "2027-01-01T09:00:46Z",
+  "voice_engine": "edge-tts",
+  "piper_clips": 0
+ }
+}

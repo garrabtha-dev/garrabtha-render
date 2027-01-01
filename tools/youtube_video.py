@@ -53,7 +53,10 @@ def read(token, vid):
     vsd = fd.get("videoStreamingData", {}) or {}
     w = vsd.get("widthPixels") or 0
     h = vsd.get("heightPixels") or 0
-    ms = fd.get("durationMs")
+    try:
+        ms = int(fd.get("durationMs") or 0)
+    except (TypeError, ValueError):
+        ms = 0
     shape = ""
     if w and h:
         shape = "16x9" if w > h else ("9x16" if h > w else "square")

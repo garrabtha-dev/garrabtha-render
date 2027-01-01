@@ -1,10 +1,10 @@
 {
  "ezaytekhtar": {
   "channel": "ezaytekhtar",
-  "read_at": "2026-12-31T20:14:51+00:00",
+  "read_at": "2027-01-01T20:15:16+00:00",
   "videos_in_window": 141,
   "checked": 141,
-  "with_own_comment": 115,
+  "with_own_comment": 113,
   "missing": [
    {
     "id": "Fxoq-iCXdaQ",
@@ -157,9 +157,21 @@
     "threads_seen": 0
    },
    {
+    "id": "yfygkXLZRBE",
+    "title": "Soundcore R50i NC ضد Soundcore R60i NC #Shorts",
+    "published": "2026-12-07T03:10:28Z",
+    "threads_seen": 1
+   },
+   {
     "id": "zKgf51WRNXE",
     "title": "Soundcore R50i NC ضد Soundcore R60i NC | مراجعة مواصفات - مش تجربة عملية",
     "published": "2026-12-07T03:10:27Z",
+    "threads_seen": 0
+   },
+   {
+    "id": "p4ztX9UslqA",
+    "title": "oraimo Watch 5 Lite ضد Watch 6 Lite | مراجعة مواصفات - مش تجربة عملية",
+    "published": "2026-12-07T03:10:24Z",
     "threads_seen": 0
    }
   ],
@@ -168,10 +180,10 @@
  },
  "awelmarra-eg": {
   "channel": "awelmarra-eg",
-  "read_at": "2026-12-31T20:15:04+00:00",
-  "videos_in_window": 86,
-  "checked": 86,
-  "with_own_comment": 74,
+  "read_at": "2027-01-01T20:15:29+00:00",
+  "videos_in_window": 88,
+  "checked": 88,
+  "with_own_comment": 76,
   "missing": [
    {
     "id": "EncRmHXRrAM",
@@ -251,12 +263,22 @@
  },
  "ganyahziyada": {
   "channel": "ganyahziyada",
-  "read_at": "2026-12-31T20:15:10+00:00",
-  "videos_in_window": 78,
+  "read_at": "2027-01-01T20:15:34+00:00",
+  "videos_in_window": 80,
   "checked": 0,
   "with_own_comment": 0,
   "missing": [],
   "unreadable": [
+   {
+    "id": "_1PJ-LWvMIs",
+    "title": "نفس الشرائط.. والفرق في الجهاز",
+    "why": "insufficientPermissions"
+   },
+   {
+    "id": "pdBeGI1jb_w",
+    "title": "إنت بتدفع في إيه؟",
+    "why": "insufficientPermissions"
+   },
    {
     "id": "SXiGc_Wpq_I",
     "title": "نفس العدد.. والفرق في العشرة",
@@ -652,17 +674,11 @@
  },
  "sakina-egypt": {
   "channel": "sakina-egypt",
-  "read_at": "2026-12-31T20:15:15+00:00",
-  "videos_in_window": 29,
-  "checked": 29,
-  "with_own_comment": 22,
+  "read_at": "2027-01-01T20:15:39+00:00",
+  "videos_in_window": 31,
+  "checked": 31,
+  "with_own_comment": 25,
   "missing": [
-   {
-    "id": "EiVVlTCn3r0",
-    "title": "البقرة 218: بعد أشد آية، باب الرجاء",
-    "published": "2026-12-31T20:00:16Z",
-    "threads_seen": 0
-   },
    {
     "id": "NuNtmNdtpwM",
     "title": "الدعاء محتاج واسطة؟",

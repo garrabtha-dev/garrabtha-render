@@ -7010,6 +7010,82 @@
     "meta": null,
     "grok": "missing"
    }
+  },
+  {
+   "id": "aw-224",
+   "title": "وادي الريان: شلالات في الصحرا إزاي؟",
+   "hook": "أكبر شلالات في مصر مش على النيل، دي في صحرا الفيوم.",
+   "source_hint": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Wadi El Rayan Waterfalls are considered to be the largest waterfalls in Egypt.'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-225",
+   "title": "جبل كامل: حفرة نيزك في مصر؟",
+   "hook": "حفرة قطرها ٤٤.٨ متر، والحجر اللي عملها كان قطره متر ونص بس.",
+   "source_hint": "https://en.wikipedia.org/wiki/Gebel_Kamil",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Diameter | 44.8 m (147 ft) | Impactor diameter | one point three m (4 ft 3.2 in) | Age | < 5 Ka'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-226",
+   "title": "الدلتا: ليه ترابها أعمق من الصحرا؟",
+   "hook": "تراب الدلتا بيوصل عمقه ٢١ متر، وأكتر من نص أكل مصر بيطلع منها.",
+   "source_hint": "https://en.wikipedia.org/wiki/Nile_Delta",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Topsoil in the delta can be as much as 21 m (70 ft) in depth.' and 'The Nile Delta is also crucial to Egypt's food security, as more than half of the country's food production'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-227",
+   "title": "الفيوم: كان فيه وادي عمقه ٢٤٠٠ متر؟",
+   "hook": "تحت القاهرة كان فيه وادي بعمق ٢٤٠٠ متر، والفيوم كانت حفرة ناشفة جانبه.",
+   "source_hint": "https://en.wikipedia.org/wiki/Faiyum_Oasis",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Faiyum was also a dry hollow, and the Nile flowed past it at the bottom of a canyon, which was 8,000 feet (2,400 m) deep or more where Cairo is today.'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
   }
  ],
  "upload_cap": {

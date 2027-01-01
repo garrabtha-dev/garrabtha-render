@@ -1,9 +1,19 @@
 {
-  "episode": "sk-015",
-  "slot": "2026-12-30T20:00:00Z",
-  "ids": {
-    "16x9": "FtqSnspECb8",
-    "short": "sQKfQNtywNk"
-  },
-  "published_at": null
+ "episode": "sk-015",
+ "slot": "2026-12-30T20:00:00Z",
+ "ids": {
+  "16x9": "FtqSnspECb8",
+  "short": "sQKfQNtywNk"
+ },
+ "published_at": null,
+ "retired": {
+  "16x9": true
+ },
+ "retired_reason": "كارت الآية كان بيقول «الآية كاملة» من غير نص؛ اتصلح في sk-052 بنص البقرة 217 بخط Noto. الشورت سليم ومش داخل الاستبدال.",
+ "live": "sk-052",
+ "live_ids": {
+  "16x9": "yapng_AfrpQ"
+ },
+ "short_note": "الشورت sQKfQNtywNk سايب زي ما هو (public) — العيب كان في اللونج بس.",
+ "retired_at": "2027-01-01T08:40:00Z"
 }

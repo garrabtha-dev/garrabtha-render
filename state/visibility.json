@@ -1674,30 +1674,30 @@
   "odNUmLg-XAA": {
    "episode": "ez-093",
    "shape": "16x9",
-   "allowed": "public",
+   "allowed": "private",
    "run_id": "51211995387",
-   "note": "declared by the upload step at public"
+   "note": "retired 2026-12-23: superseded by kp602rcGI5o (state/ez-093.json); the first upload carried a price in the Short title (owner rule, commit f8bbd458); re-uploaded in run 51337643774"
   },
   "Nvd679mXPI4": {
    "episode": "ez-093",
    "shape": "short",
-   "allowed": "public",
+   "allowed": "private",
    "run_id": "51211995387",
-   "note": "declared by the upload step at public"
+   "note": "retired 2026-12-23: superseded by PJnQJiiE8tk (state/ez-093.json); the first upload carried a price in the Short title (owner rule, commit f8bbd458); re-uploaded in run 51337643774"
   },
   "ZGvLuUE6je4": {
    "episode": "gz-187",
    "shape": "16x9",
-   "allowed": "public",
+   "allowed": "private",
    "run_id": "51227714417",
-   "note": "declared by the upload step at public"
+   "note": "retired 2026-12-23: superseded by tAm0JFV3tEM (state/gz-187.json); the first upload carried the stale 800 price; the live page read 630.60 at 14:54 Cairo (commit 7052c1b5); re-uploaded in run 51338888157"
   },
   "l22f4i0LKCY": {
    "episode": "gz-187",
    "shape": "short",
-   "allowed": "public",
+   "allowed": "private",
    "run_id": "51227714417",
-   "note": "declared by the upload step at public"
+   "note": "retired 2026-12-23: superseded by 2kfifABiZFE (state/gz-187.json); the first upload carried the stale 800 price; the live page read 630.60 at 14:54 Cairo (commit 7052c1b5); re-uploaded in run 51338888157"
   },
   "KE6HCm62_io": {
    "episode": "aw-074",
@@ -1744,16 +1744,16 @@
   "hxT1N9FI5VI": {
    "episode": "ez-094",
    "shape": "16x9",
-   "allowed": "public",
+   "allowed": "private",
    "run_id": "51287183131",
-   "note": "declared by the upload step at public"
+   "note": "retired 2026-12-24: superseded by fKaOO1GiNnI (state/ez-094.json); the episode was rebuilt on live listings (Soundcore R50i vs Earldom ET-BH75, commit 5c016a47) and its Short went from 30.9s to 19.1s for the length gate (5d795e6f); re-uploaded in run 51545222065"
   },
   "9tN8hItw7JY": {
    "episode": "ez-094",
    "shape": "short",
-   "allowed": "public",
+   "allowed": "private",
    "run_id": "51287183131",
-   "note": "declared by the upload step at public"
+   "note": "retired 2026-12-24: superseded by DI6_cxdNGYM (state/ez-094.json); the episode was rebuilt on live listings (Soundcore R50i vs Earldom ET-BH75, commit 5c016a47) and its Short went from 30.9s to 19.1s for the length gate (5d795e6f); re-uploaded in run 51545222065"
   },
   "v8vzoYfvrFs": {
    "episode": "aw-079",
@@ -1779,9 +1779,9 @@
   "xeNiu9CBOlc": {
    "episode": "gz-187",
    "shape": "short",
-   "allowed": "public",
+   "allowed": "private",
    "run_id": "51325950487",
-   "note": "declared by the upload step at public"
+   "note": "retired 2026-12-23: superseded by 2kfifABiZFE (state/gz-187.json); the first upload carried the stale 800 price; the live page read 630.60 at 14:54 Cairo (commit 7052c1b5); re-uploaded in run 51338888157"
   },
   "kp602rcGI5o": {
    "episode": "ez-093",

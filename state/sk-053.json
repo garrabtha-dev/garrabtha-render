@@ -1,0 +1,18 @@
+{
+ "episode": "sk-053",
+ "read_back": {
+  "videos": [
+   "zJ1qYFZnpDc",
+   "1AKOcxErtbk"
+  ],
+  "shapes": {
+   "zJ1qYFZnpDc": "16x9",
+   "1AKOcxErtbk": "short"
+  },
+  "run_id": "53134937234",
+  "privacy": "private",
+  "uploaded_at": "2027-01-01T12:02:42Z",
+  "voice_engine": "piper",
+  "piper_clips": 63
+ }
+}

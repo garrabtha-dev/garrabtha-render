@@ -2279,6 +2279,42 @@
    "allowed": "public",
    "run_id": "53134937234",
    "note": "declared by the upload step at public"
+  },
+  "pA3BzEe8Dnw": {
+   "episode": "aw-009",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared 2027-01-01 from state/aw-009.json: the live upload of that slot was never written into this record when it published (the audit found it public and undeclared)"
+  },
+  "aicbYKnDC5s": {
+   "episode": "aw-009",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared 2027-01-01 from state/aw-009.json: the live upload of that slot was never written into this record when it published (the audit found it public and undeclared)"
+  },
+  "tWqrUXznUbg": {
+   "episode": "gz-176",
+   "shape": "16x9",
+   "allowed": "public",
+   "note": "declared 2027-01-01 from state/gz-176.json: the live upload of that slot was never written into this record when it published (the audit found it public and undeclared)"
+  },
+  "nkwC3rXkMFY": {
+   "episode": "gz-176",
+   "shape": "short",
+   "allowed": "public",
+   "note": "declared 2027-01-01 from state/gz-176.json: the live upload of that slot was never written into this record when it published (the audit found it public and undeclared)"
+  },
+  "5lVfg-rlrKU": {
+   "episode": "ez-094",
+   "shape": "16x9",
+   "allowed": "unlisted",
+   "note": "2027-01-01: a second public upload of ez-094 carrying the episode's earlier titles; the live copy is fKaOO1GiNnI/DI6_cxdNGYM (state/ez-094.json). Unlisted so two public copies do not compete"
+  },
+  "WHLUc2PtrWI": {
+   "episode": "ez-094",
+   "shape": "short",
+   "allowed": "unlisted",
+   "note": "2027-01-01: a second public upload of ez-094 carrying the episode's earlier titles; the live copy is fKaOO1GiNnI/DI6_cxdNGYM (state/ez-094.json). Unlisted so two public copies do not compete"
   }
  }
 }

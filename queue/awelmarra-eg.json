@@ -6858,6 +6858,82 @@
     "meta": null,
     "grok": "missing"
    }
+  },
+  {
+   "id": "aw-216",
+   "title": "معبد إدفو: ليه اتغطى بالرمل؟",
+   "hook": "معبد ارتفاعه ٣٦ متر وطوله ٧٩ متر، وقعد قرون تحت الرمل.",
+   "source_hint": "https://en.wikipedia.org/wiki/Edfu_Temple",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Construction material | Sandstone | Height | 36 meters | Width | 76 meters | Length | 79 meters'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-217",
+   "title": "الهرم المنحني: ليه اتقفل قبل ما يخلص؟",
+   "hook": "هرم ارتفاعه ١٠٤.٧ متر، ونصه العلوي بزاوية تانية خالص.",
+   "source_hint": "https://en.wikipedia.org/wiki/Bent_Pyramid",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Height | 104.71 metres (344 ft; 200 cu) 47.04 metres (154 ft; 90 cu) beneath bend 57.67 metres (189 ft; 110 cu) above bend'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-218",
+   "title": "الهرم الأحمر: ليه اسمه كده؟",
+   "hook": "ارتفاعه ١٠٥ متر وقاعدته ٢٢٠ متر، ولونه مش أحمر أصلاً.",
+   "source_hint": "https://en.wikipedia.org/wiki/Red_Pyramid",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Type | True pyramid | Material | Limestone | Height | 105 m (344 ft; 200 cu) | Base | 220 m (722 ft; 420 cu)'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-219",
+   "title": "أبيدوس: ليه فيها هرم واحد بس؟",
+   "hook": "أقدم موقع ديني في مصر، وفيه هرم واحد صغير فضل منه القليل.",
+   "source_hint": "https://en.wikipedia.org/wiki/Abydos,_Egypt",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='was also constructed at Abydos—the only pyramid in the area; very little of it remains today. Thutmose III built a far larger temple, about 130 ft × 200 ft (40 m × 61 m).'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
   }
  ],
  "upload_cap": {

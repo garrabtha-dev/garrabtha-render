@@ -195,7 +195,20 @@ def analytics_rows(tok, start, end, ids):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--write", action="store_true")
+    # The experiment sample is measured with the same code path as the baseline -
+    # same 200-on-/shorts filter, same <=60s rule, same d0+d1 Pacific metric - but
+    # over a window instead of "before the cutoff", and it never touches the frozen
+    # baseline file. main, 2027-01-01: read the sample, do not rewrite the baseline.
+    ap.add_argument("--sample", action="store_true",
+                    help="measure Shorts published in [--sample-start, --sample-end) with the "
+                         "baseline's metric, into state/aw_question_sample.json")
+    ap.add_argument("--sample-start", default="2026-12-25T00:00:00")
+    ap.add_argument("--sample-end", default="2027-01-01T00:00:00")
     a = ap.parse_args()
+    lo = (dt.datetime.fromisoformat(a.sample_start).replace(tzinfo=CAIRO) if a.sample
+          else CUTOFF)
+    hi = (dt.datetime.fromisoformat(a.sample_end).replace(tzinfo=CAIRO) if a.sample
+          else None)
 
     tok = token()
     ids = upload_ids(tok)
@@ -207,7 +220,9 @@ def main():
             hidden += 1
             continue
         pub = dt.datetime.fromisoformat(d["published"].replace("Z", "+00:00"))
-        if pub >= CUTOFF:
+        if pub < lo:
+            continue
+        if hi is not None and pub >= hi:
             continue
         if d["seconds"] > 60:
             continue
@@ -221,7 +236,8 @@ def main():
 
     served_ids = [r["id"] for r in served]
     if not served_ids:
-        print("no vertical Shorts before the cutoff - nothing to freeze")
+        print("no vertical Shorts in the %s window - nothing to measure"
+              % ("sample" if a.sample else "pre-cutoff"))
         return 1
 
     today_pt = dt.datetime.now(PT).date()
@@ -286,6 +302,42 @@ def main():
             if vid in book:
                 samples[vid] = {"views": book[vid].get("views"), "age_h": book[vid].get("age_h"),
                                 "at": book[vid].get("at")}
+
+    if a.sample:
+        sample_out = {
+            "id": "aw-question-sample",
+            "measured_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "channel": CHANNEL_NAME,
+            "window_cairo": [lo.isoformat(), hi.isoformat() if hi else None],
+            "metric": "views_d1d2 = YouTube Analytics views on the publication Pacific date plus the next Pacific date (the frozen baseline's metric, unchanged)",
+            "baseline_file_untouched": "state/aw_question_baseline.json",
+            "sample_size_rule": "if the sample is about 14 Shorts this reading is directional, not conclusive",
+            "comparison": "share over 100 views AND median, both; the mean is not the measure",
+            "analytics_last_day": last_day,
+            "counts": {
+                "uploads_seen": len(ids),
+                "hidden_private_excluded": hidden,
+                "candidates_in_window_60s_or_less": len(candidates),
+                "vertical_shorts": len(served),
+                "horizontal_or_not_served_as_short": len(horizontal),
+                "measured": len(done),
+                "pending": len(pending),
+            },
+            "summary": summary,
+            "rows": sorted(done, key=lambda r: r["views_d1d2"], reverse=True),
+            "pending_rows": pending,
+        }
+        path = ROOT / "state" / "aw_question_sample.json"
+        path.write_text(json.dumps(sample_out, ensure_ascii=False, indent=1) + "\n",
+                        encoding="utf-8")
+        print(json.dumps({"counts": sample_out["counts"], "summary": summary},
+                         ensure_ascii=False))
+        for r in sample_out["rows"]:
+            print("%-12s %4d  %s" % (r["id"], r["views_d1d2"], r["title"][:60]))
+        for r in pending:
+            print("%-12s PENDING %s" % (r["id"], r["title"][:50]))
+        print("wrote %s" % path)
+        return 0
 
     out = {
         "id": "aw-question-baseline-2026-12-26",

@@ -5,7 +5,20 @@ name: aw-question-baseline
 # and does nothing, because a baseline that can be rewritten is not a baseline.
 # It needs the channel's own grant (Analytics + Data API), which only the runner has.
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "freeze (write the baseline once) or sample (measure 25-31 Dec with the same metric; the baseline file is not touched)"
+        required: true
+        default: "freeze"
+      sample_start:
+        description: "sample mode: first publication date, Cairo"
+        required: false
+        default: "2026-12-25T00:00:00"
+      sample_end:
+        description: "sample mode: exclusive end, Cairo"
+        required: false
+        default: "2027-01-01T00:00:00"
 
 permissions:
   contents: write
@@ -17,7 +30,14 @@ jobs:
       - uses: actions/checkout@v4
       - name: Is it already frozen?
         id: gate
+        env:
+          MODE: ${{ github.event.inputs.mode }}
         run: |
+          if [ "$MODE" = "sample" ]; then
+            echo "sample mode: the baseline is not read or written"
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           if [ -f state/aw_question_baseline.json ]; then
             echo "state/aw_question_baseline.json already exists - not rewriting it"
             echo "run=false" >> "$GITHUB_OUTPUT"
@@ -34,13 +54,37 @@ jobs:
           AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
           AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
           AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
+          MODE: ${{ github.event.inputs.mode }}
+          SAMPLE_START: ${{ github.event.inputs.sample_start }}
+          SAMPLE_END: ${{ github.event.inputs.sample_end }}
         run: |
           set -euo pipefail
-          python3 tools/aw_question_baseline.py --write | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "$MODE" = "sample" ]; then
+            python3 tools/aw_question_baseline.py --sample \
+              --sample-start "$SAMPLE_START" --sample-end "$SAMPLE_END" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            python3 tools/aw_question_baseline.py --write | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Keep the baseline
         if: steps.gate.outputs.run == 'true'
+        env:
+          MODE: ${{ github.event.inputs.mode }}
         run: |
           set -euo pipefail
+          if [ "$MODE" = "sample" ]; then
+            git add state/aw_question_sample.json
+            if git diff --cached --quiet -- state/aw_question_sample.json; then echo "nothing changed"; exit 0; fi
+            git config user.name "garrabtha-dev"
+            git config user.email "garrabtha-dev@users.noreply.github.com"
+            git commit -m "state: aw one-question sample, same metric as the frozen baseline"
+            for attempt in 1 2 3; do
+              if git pull --rebase --autostash origin main && git push; then echo "pushed on attempt $attempt"; exit 0; fi
+              git rebase --abort 2>/dev/null || true
+              sleep 5
+            done
+            echo "::error::could not push state/aw_question_sample.json"
+            exit 1
+          fi
           git add state/aw_question_baseline.json
           if git diff --cached --quiet -- state/aw_question_baseline.json; then
             echo "nothing changed"

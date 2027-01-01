@@ -1,18 +1,9 @@
 {
- "episode": "gz-198",
- "read_back": {
-  "videos": [
-   "_1PJ-LWvMIs",
-   "pdBeGI1jb_w"
-  ],
-  "shapes": {
-   "_1PJ-LWvMIs": "16x9",
-   "pdBeGI1jb_w": "short"
+  "episode": "gz-198",
+  "slot": "2027-01-01T18:00:00Z",
+  "ids": {
+    "16x9": "_1PJ-LWvMIs",
+    "short": "pdBeGI1jb_w"
   },
-  "run_id": "53125367777",
-  "privacy": "private",
-  "uploaded_at": "2027-01-01T10:33:34Z",
-  "voice_engine": "piper",
-  "piper_clips": 60
- }
+  "published_at": null
 }

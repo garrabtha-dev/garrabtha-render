@@ -40,7 +40,7 @@ def call(token, url, method="GET"):
 
 
 def read(token, vid):
-    url = "%s?part=snippet,status,fileDetails&id=%s" % (API, urllib.parse.quote(vid))
+    url = "%s?part=snippet,status,fileDetails,statistics&id=%s" % (API, urllib.parse.quote(vid))
     data, err = call(token, url)
     if err:
         return None, "HTTP %s %s" % err
@@ -81,6 +81,8 @@ def read(token, vid):
         "duration_secs": round(ms / 1000.0, 1) if ms else None,
         "thumb": [tw, thh],
         "thumb_shape": ("16x9" if tw > thh else ("9x16" if thh > tw else "")) if tw and thh else "",
+        "views": (it.get("statistics") or {}).get("viewCount"),
+        "comments": (it.get("statistics") or {}).get("commentCount"),
     }, None
 
 

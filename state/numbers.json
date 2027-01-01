@@ -1,220 +1,180 @@
 {
- "read_at": "2026-12-31T19:17:59Z",
- "date": "2026-12-31",
+ "read_at": "2027-01-01T19:20:16Z",
+ "date": "2027-01-01",
  "channels": {
   "ezaytekhtar": {
    "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
    "subscribers": 4,
-   "channel_views_cached": 8456,
-   "videos_total": 140,
-   "watch_date": "2026-12-30",
+   "channel_views_cached": 8591,
+   "videos_total": 141,
+   "watch_date": "2026-12-31",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 22.0,
-   "views_latest": 104,
+   "watch_minutes_latest": 30.0,
+   "views_latest": 149,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-28",
+   "watch_date_latest": "2026-12-29",
    "watch_window_7d": [
-    "2026-12-22",
-    "2026-12-28"
+    "2026-12-23",
+    "2026-12-29"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-28",
-   "watch_minutes_7d": 180.0,
-   "views_7d": 806,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-29",
+   "watch_minutes_7d": 195.0,
+   "views_7d": 868,
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
-   "videos_all": 155,
+   "videos_all": 157,
    "videos": 141,
-   "views_sum": 9249,
+   "views_sum": 10334,
    "today": [
     {
-     "id": "nZnQGO15xJY",
+     "id": "07ax7D6yzjs",
+     "privacy": "public",
+     "views": 165,
+     "likes": 1,
+     "published": "2027-01-01T14:00:12Z",
+     "title": "أربع كلمات على علبة الشاشة"
+    },
+    {
+     "id": "50jXPFgAX20",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-31T14:00:07Z",
-     "title": "الفرق في السعر.. ونفس المواصفات"
-    },
-    {
-     "id": "n3vmy-QXmCs",
-     "privacy": "public",
-     "views": 71,
-     "likes": 0,
-     "published": "2026-12-31T14:00:11Z",
-     "title": "الفرق في السعر.. ونفس المواصفات"
+     "published": "2027-01-01T14:00:13Z",
+     "title": "إزاي تقرا مواصفات شاشة قبل ما تشتري؟"
     }
    ]
   },
   "awelmarra-eg": {
    "channel_id": "UCXm8vdv9eljhySa9HjHPaOQ",
    "subscribers": 3,
-   "channel_views_cached": 11116,
-   "videos_total": 86,
-   "watch_date": "2026-12-30",
+   "channel_views_cached": 11178,
+   "videos_total": 88,
+   "watch_date": "2026-12-31",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 10.0,
-   "views_latest": 226,
+   "watch_minutes_latest": 6.0,
+   "views_latest": 143,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-28",
+   "watch_date_latest": "2026-12-29",
    "watch_window_7d": [
-    "2026-12-22",
-    "2026-12-28"
+    "2026-12-23",
+    "2026-12-29"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-28",
-   "watch_minutes_7d": 64.0,
-   "views_7d": 1556,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-29",
+   "watch_minutes_7d": 65.0,
+   "views_7d": 1578,
    "subs_gained_7d": 1,
-   "subs_per_1000_views_7d": 0.64,
-   "videos_all": 91,
-   "videos": 86,
-   "views_sum": 11146,
+   "subs_per_1000_views_7d": 0.63,
+   "videos_all": 93,
+   "videos": 88,
+   "views_sum": 11265,
    "today": [
     {
-     "id": "i9z-7gCLRgU",
+     "id": "_01mkl_gqL8",
+     "privacy": "public",
+     "views": 85,
+     "likes": 2,
+     "published": "2027-01-01T16:00:08Z",
+     "title": "ليه الأهرامات على هضبة الجيزة؟"
+    },
+    {
+     "id": "7jMx4a-nvQA",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-31T16:00:24Z",
-     "title": "الدلتا كانت بتكبر.. ليه وقفت؟"
-    },
-    {
-     "id": "zuf4hOpJkL8",
-     "privacy": "public",
-     "views": 29,
-     "likes": 0,
-     "published": "2026-12-31T16:00:35Z",
-     "title": "الدلتا كانت بتكبر.. ووقفت ليه؟"
+     "published": "2027-01-01T16:00:20Z",
+     "title": "ليه الأهرامات على هضبة الجيزة بالتحديد؟"
     }
    ]
   },
   "ganyahziyada": {
    "channel_id": "UCUyFKrHzfTXHlo7dj-HFqjw",
    "subscribers": 0,
-   "channel_views_cached": 5686,
-   "videos_total": 78,
-   "watch_date": "2026-12-30",
+   "channel_views_cached": 5775,
+   "videos_total": 80,
+   "watch_date": "2026-12-31",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 7.0,
-   "views_latest": 119,
+   "watch_minutes_latest": 4.0,
+   "views_latest": 161,
    "subs_gained_latest": 0,
-   "watch_date_latest": "2026-12-28",
+   "watch_date_latest": "2026-12-29",
    "watch_window_7d": [
-    "2026-12-22",
-    "2026-12-28"
+    "2026-12-23",
+    "2026-12-29"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-28",
-   "watch_minutes_7d": 42.0,
-   "views_7d": 796,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-29",
+   "watch_minutes_7d": 40.0,
+   "views_7d": 827,
    "subs_gained_7d": 0,
    "subs_per_1000_views_7d": 0.0,
-   "videos_all": 89,
-   "videos": 78,
-   "views_sum": 5755,
+   "videos_all": 91,
+   "videos": 80,
+   "views_sum": 5900,
    "today": [
     {
-     "id": "3Q1jfEMVCAk",
+     "id": "pdBeGI1jb_w",
      "privacy": "public",
-     "views": 76,
-     "likes": 0,
-     "published": "2026-12-31T18:00:05Z",
-     "title": "نفس العدد.. والفرق في العشرة"
+     "views": 141,
+     "likes": 1,
+     "published": "2027-01-01T18:00:00Z",
+     "title": "إنت بتدفع في إيه؟"
     },
     {
-     "id": "SXiGc_Wpq_I",
+     "id": "_1PJ-LWvMIs",
      "privacy": "public",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-31T18:00:12Z",
-     "title": "نفس العدد.. والفرق في العشرة"
+     "published": "2027-01-01T18:00:09Z",
+     "title": "نفس الشرائط.. والفرق في الجهاز"
     }
    ]
   },
   "sakina-egypt": {
    "channel_id": "UCxC-3g835bzMyIvTZ5Ba-Ag",
-   "subscribers": 25,
-   "channel_views_cached": 8254,
-   "videos_total": 27,
-   "watch_date": "2026-12-30",
+   "subscribers": 27,
+   "channel_views_cached": 8673,
+   "videos_total": 29,
+   "watch_date": "2026-12-31",
    "watch_minutes_error": "no row for that window (Analytics lags a day or more)",
-   "watch_minutes_latest": 10.0,
-   "views_latest": 340,
+   "watch_minutes_latest": 25.0,
+   "views_latest": 485,
    "subs_gained_latest": 1,
-   "watch_date_latest": "2026-12-28",
+   "watch_date_latest": "2026-12-29",
    "watch_window_7d": [
-    "2026-12-22",
-    "2026-12-28"
+    "2026-12-23",
+    "2026-12-29"
    ],
-   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-28",
-   "watch_minutes_7d": 217.0,
-   "views_7d": 3979,
-   "subs_gained_7d": 10,
-   "subs_per_1000_views_7d": 2.51,
-   "videos_all": 35,
-   "videos": 27,
-   "views_sum": 8252,
+   "watch_window_7d_label": "7 أيام كاملة تنتهي 2026-12-29",
+   "watch_minutes_7d": 171.0,
+   "views_7d": 3053,
+   "subs_gained_7d": 9,
+   "subs_per_1000_views_7d": 2.95,
+   "videos_all": 38,
+   "videos": 29,
+   "views_sum": 8669,
    "today": [
     {
-     "id": "qEcQ7h4SM2M",
+     "id": "yapng_AfrpQ",
+     "privacy": "public",
+     "views": 2,
+     "likes": 0,
+     "published": "2027-01-01T08:29:04Z",
+     "title": "البقرة 217: والفتنة أكبر من القتل"
+    },
+    {
+     "id": "zJ1qYFZnpDc",
      "privacy": "private",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-31T08:23:33Z",
-     "title": "البقرة 218: بعد أشد آية، باب الرجاء"
+     "published": "2027-01-01T12:02:34Z",
+     "title": "التوكل: يعني تسيب الأسباب؟"
     },
     {
-     "id": "EiVVlTCn3r0",
+     "id": "1AKOcxErtbk",
      "privacy": "private",
      "views": 0,
      "likes": 0,
-     "published": "2026-12-31T08:23:37Z",
-     "title": "البقرة 218: بعد أشد آية، باب الرجاء"
-    },
-    {
-     "id": "qQ_C9FQp9uo",
-     "privacy": "unlisted",
-     "views": 180,
-     "likes": 19,
-     "published": "2026-12-31T11:46:08Z",
-     "title": "العفو الأول ولا المشورة الأول؟"
-    },
-    {
-     "id": "gUWdKJ60om4",
-     "privacy": "public",
-     "views": 0,
-     "likes": 0,
-     "published": "2026-12-31T11:46:14Z",
-     "title": "آل عمران 159: العفو الأول ولا المشورة الأول؟"
-    },
-    {
-     "id": "Dc_DpQuTSa4",
-     "privacy": "public",
-     "views": 0,
-     "likes": 0,
-     "published": "2026-12-31T13:39:18Z",
-     "title": "الدعاء محتاج واسطة؟ الآية بترد"
-    },
-    {
-     "id": "-MsVUoBHpbg",
-     "privacy": "unlisted",
-     "views": 3,
-     "likes": 0,
-     "published": "2026-12-31T13:39:19Z",
-     "title": "الدعاء محتاج واسطة؟"
-    },
-    {
-     "id": "cZwP2pPGeYM",
-     "privacy": "unlisted",
-     "views": 1,
-     "likes": 0,
-     "published": "2026-12-31T14:04:22Z",
-     "title": "الآية دي في وسط الكلام عن القتال؟"
-    },
-    {
-     "id": "vIKEyHUMSD4",
-     "privacy": "public",
-     "views": 0,
-     "likes": 0,
-     "published": "2026-12-31T14:04:31Z",
-     "title": "الآية دي في وسط الكلام عن القتال؟"
+     "published": "2027-01-01T12:02:37Z",
+     "title": "التوكل مش ترك الأسباب؟"
     }
    ]
   }

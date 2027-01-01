@@ -5167,10 +5167,10 @@
    "hook": "أسماك النيل اختفت من بحيرة قارون، والسبب مش الصيد.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/aw-103",
+   "status": "building",
    "source_hint": "مقروء لايف 2026-12-19: https://en.wikipedia.org/wiki/Lake_Qarun",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build | SOURCED 2026-12-19: quote='Its high salinity has led to most Nilotic freshwater fish species disappearing from the lake'",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build | SOURCED 2026-12-19: quote='Its high salinity has led to most Nilotic freshwater fish species disappearing from the lake' | 2027-01-02: built as aw-103 (the claim gives the next free number). Flips to published when the slot ships.",
    "vote": {
     "chatgpt": null,
     "gemini": null,
@@ -7074,6 +7074,44 @@
    "hook": "تحت القاهرة كان فيه وادي بعمق ٢٤٠٠ متر، والفيوم كانت حفرة ناشفة جانبه.",
    "source_hint": "https://en.wikipedia.org/wiki/Faiyum_Oasis",
    "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Faiyum was also a dry hollow, and the Nile flowed past it at the bottom of a canyon, which was 8,000 feet (2,400 m) deep or more where Cairo is today.'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-228",
+   "title": "مصر: قد إيه منها مياه؟",
+   "hook": "مساحة مصر مليون كيلومتر مربع، والمياه فيها أقل من واحد في المية.",
+   "source_hint": "https://en.wikipedia.org/wiki/Geography_of_Egypt",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Area | Ranked 30th | • Total | 1,010,408 km2 (390,121 sq mi) | • Land | 99.368% | • Water | 0.632% | Coastline | 2,450 km (1,520 mi)'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-229",
+   "title": "منخفض القطارة: أعمق نقطة في مصر؟",
+   "hook": "منخفض مساحته ١٩,٦٠٥ كيلومتر مربع، وأعمق نقطة فيه ١٣٣ متر تحت البحر.",
+   "source_hint": "https://en.wikipedia.org/wiki/Qattara_Depression",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Type | Endorheic basin | Primary inflows | Groundwater | Primary outflows | Evaporation | Max. length | 300 km (190 mi) | Max. width | 135 km (84 mi) | Surface area | 19,605 km2 (7,570 sq mi) | Average depth | −60 m (−200 ft) | Max. depth | −133 m (−436 ft)'",
    "day": null,
    "channel": "awelmarra-eg",
    "script": null,

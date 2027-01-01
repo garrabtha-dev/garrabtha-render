@@ -2315,6 +2315,20 @@
    "shape": "short",
    "allowed": "unlisted",
    "note": "2027-01-01: a second public upload of ez-094 carrying the episode's earlier titles; the live copy is fKaOO1GiNnI/DI6_cxdNGYM (state/ez-094.json). Unlisted so two public copies do not compete"
+  },
+  "oBvWtJeF2Qs": {
+   "episode": "aw-103",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "53218692323",
+   "note": "declared by the upload step at public"
+  },
+  "-11ieUuK0OY": {
+   "episode": "aw-103",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "53218692323",
+   "note": "declared by the upload step at public"
   }
  }
 }

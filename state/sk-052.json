@@ -1,0 +1,16 @@
+{
+ "episode": "sk-052",
+ "read_back": {
+  "videos": [
+   "yapng_AfrpQ"
+  ],
+  "shapes": {
+   "yapng_AfrpQ": "16x9"
+  },
+  "run_id": "53112468017",
+  "privacy": "public",
+  "uploaded_at": "2027-01-01T08:28:42Z",
+  "voice_engine": "piper",
+  "piper_clips": 58
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "quran": {
+  "url": "https://tanzil.net/docs/Text_License",
+  "read_at": "2027-01-02T01:45:00+02:00",
+  "quote": "نص القرآن من Tanzil Quran Text (Uthmani v1.1) — references/quran.json، ورخصة النص من tanzil.net/docs/Text_License"
+ },
+ "tafsir": {
+  "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura17-aya23.html",
+  "read_at": "2027-01-02T01:44:00+02:00",
+  "quote": "( ولا تنهرهما ) أي لا تنفض يدك على والديك ولما نهاه عن القول القبيح والفعل القبيح أمره بالقول الحسن"
+ },
+ "tafsir24": {
+  "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura17-aya24.html",
+  "read_at": "2027-01-02T01:44:00+02:00",
+  "quote": "( واخفض لهما جناح الذل من الرحمة ) أي تواضع لهما بفعلك ) وقل رب ارحمهما ) أي في كبرهما وعند وفاتهما ( كما ربياني صغيرا )"
+ }
+}

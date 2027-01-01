@@ -1,0 +1,56 @@
+{
+ "episode": "sk-054",
+ "quran": [
+  {
+   "line": "02",
+   "surah": 17,
+   "ayah": 23,
+   "text": "وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا",
+   "source": "Tanzil Quran Text (Uthmani v1.1) — references/quran.json"
+  },
+  {
+   "line": "23",
+   "surah": 17,
+   "ayah": 24,
+   "text": "وَٱخْفِضْ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحْمَةِ وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًا",
+   "source": "Tanzil Quran Text (Uthmani v1.1) — references/quran.json"
+  }
+ ],
+ "tafsir": [
+  {
+   "line": "12",
+   "work": "تفسير ابن كثير",
+   "surah": 17,
+   "ayah": 23,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura17-aya23.html",
+   "quote": "( إما يبلغن عندك الكبر أحدهما أو كلاهما فلا تقل لهما أف ) أي لا تسمعهما قولا سيئا حتى ولا التأفيف الذي هو أدنى مراتب القول السيئ"
+  },
+  {
+   "line": "17",
+   "work": "تفسير ابن كثير",
+   "surah": 17,
+   "ayah": 23,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura17-aya23.html",
+   "quote": "( ولا تنهرهما ) أي لا تنفض يدك على والديك"
+  },
+  {
+   "line": "26",
+   "work": "تفسير ابن كثير",
+   "surah": 17,
+   "ayah": 24,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura17-aya24.html",
+   "quote": "( واخفض لهما جناح الذل من الرحمة ) أي تواضع لهما بفعلك"
+  },
+  {
+   "line": "30",
+   "work": "تفسير ابن كثير",
+   "surah": 17,
+   "ayah": 24,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura17-aya24.html",
+   "quote": "( وقل رب ارحمهما ) أي في كبرهما وعند وفاتهما ( كما ربياني صغيرا )"
+  }
+ ],
+ "hadith": [],
+ "dates": [],
+ "unsure": []
+}

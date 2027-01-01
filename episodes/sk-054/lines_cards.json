@@ -1,0 +1,305 @@
+{
+ "note": "كارت لكل سطر. الآيتين على كروتهم بنص المصحف، والعناوين من كلمات السطر نفسه.",
+ "badge": "الإسراء 23-24",
+ "label": "تدبر - مش فتوى",
+ "footnote": "نص القرآن من مشروع تنزيل، والتفسير من تفسير ابن كثير",
+ "cards": {
+  "00": {
+   "headline": "كلمة صغيرة ممنوعة؟",
+   "bullets": [],
+   "image": null
+  },
+  "01": {
+   "headline": "دي مجرد نفَس",
+   "bullets": [],
+   "image": null
+  },
+  "02": {
+   "headline": "الإسراء 23",
+   "bullets": [],
+   "image": null,
+   "verse": "وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا"
+  },
+  "03": {
+   "headline": "التوحيد وبعده الوالدين",
+   "bullets": [],
+   "image": null
+  },
+  "04": {
+   "headline": "حقهم جنب أول حاجة",
+   "bullets": [],
+   "image": null
+  },
+  "05": {
+   "headline": "مش طاعة، إحسان",
+   "bullets": [],
+   "image": null
+  },
+  "06": {
+   "headline": "الإحسان فعل مش كلام",
+   "bullets": [],
+   "image": null
+  },
+  "07": {
+   "headline": "الحالة اللي الواحد بيتكسف منها",
+   "bullets": [],
+   "image": null
+  },
+  "08": {
+   "headline": "إما يبلغن عندك الكبر",
+   "bullets": [],
+   "image": null
+  },
+  "09": {
+   "headline": "كبروا وبقوا في بيتك",
+   "bullets": [],
+   "image": null
+  },
+  "10": {
+   "headline": "فلا تقل لهما أف",
+   "bullets": [],
+   "image": null
+  },
+  "11": {
+   "headline": "أقصر كلمة ممنوعة",
+   "bullets": [],
+   "image": null
+  },
+  "12": {
+   "headline": "«أدنى مراتب القول السيئ»",
+   "bullets": [],
+   "image": null
+  },
+  "13": {
+   "headline": "النهي بدأ من أقل درجة",
+   "bullets": [],
+   "image": null
+  },
+  "14": {
+   "headline": "الأقل ممنوع، اللي بعده أولى",
+   "bullets": [],
+   "image": null
+  },
+  "15": {
+   "headline": "ولا تنهرهما",
+   "bullets": [],
+   "image": null
+  },
+  "16": {
+   "headline": "النهر زعقة مش ضرب",
+   "bullets": [],
+   "image": null
+  },
+  "17": {
+   "headline": "«لا تنفض يدك على والديك»",
+   "bullets": [],
+   "image": null
+  },
+  "18": {
+   "headline": "قفل القول والفعل",
+   "bullets": [],
+   "image": null
+  },
+  "19": {
+   "headline": "وقل لهما قولًا كريمًا",
+   "bullets": [],
+   "image": null
+  },
+  "20": {
+   "headline": "كريم يعني فيه تكريم",
+   "bullets": [],
+   "image": null
+  },
+  "21": {
+   "headline": "الكلام اللي تحبه لنفسك",
+   "bullets": [],
+   "image": null
+  },
+  "22": {
+   "headline": "الآية اللي بعدها بترفع السقف",
+   "bullets": [],
+   "image": null
+  },
+  "23": {
+   "headline": "الإسراء 24",
+   "bullets": [],
+   "image": null,
+   "verse": "وَٱخْفِضْ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحْمَةِ وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًا"
+  },
+  "24": {
+   "headline": "واخفض لهما جناح الذل",
+   "bullets": [],
+   "image": null
+  },
+  "25": {
+   "headline": "صورة إنك بتحميهم",
+   "bullets": [],
+   "image": null
+  },
+  "26": {
+   "headline": "«تواضع لهما بفعلك»",
+   "bullets": [],
+   "image": null
+  },
+  "27": {
+   "headline": "التواضع حركة",
+   "bullets": [],
+   "image": null
+  },
+  "28": {
+   "headline": "وقل رب ارحمهما",
+   "bullets": [],
+   "image": null
+  },
+  "29": {
+   "headline": "الآية بتعلّمك تدعي إيه",
+   "bullets": [],
+   "image": null
+  },
+  "30": {
+   "headline": "«في كبرهما وعند وفاتهما»",
+   "bullets": [],
+   "image": null
+  },
+  "31": {
+   "headline": "الدعاء مش بس في حياتهم",
+   "bullets": [],
+   "image": null
+  },
+  "32": {
+   "headline": "كما ربياني صغيرًا",
+   "bullets": [],
+   "image": null
+  },
+  "33": {
+   "headline": "هما ربوك وإنت صغير",
+   "bullets": [],
+   "image": null
+  },
+  "34": {
+   "headline": "فعل بيفضل طول عمرك",
+   "bullets": [],
+   "image": null
+  },
+  "35": {
+   "headline": "وفي الآية ترتيب",
+   "bullets": [],
+   "image": null
+  },
+  "36": {
+   "headline": "التوحيد الأول",
+   "bullets": [],
+   "image": null
+  },
+  "37": {
+   "headline": "أول حاجة بعد الإيمان",
+   "bullets": [],
+   "image": null
+  },
+  "38": {
+   "headline": "نزلت في مكة",
+   "bullets": [],
+   "image": null
+  },
+  "39": {
+   "headline": "حق الوالدين فضل مذكور",
+   "bullets": [],
+   "image": null
+  },
+  "40": {
+   "headline": "مش أطعهم في كل حاجة",
+   "bullets": [],
+   "image": null
+  },
+  "41": {
+   "headline": "إحسان ونهي عن الإساءة ودعاء",
+   "bullets": [],
+   "image": null
+  },
+  "42": {
+   "headline": "الإحسان مش طاعة عمياء",
+   "bullets": [],
+   "image": null
+  },
+  "43": {
+   "headline": "الإساءة مالهاش باب",
+   "bullets": [],
+   "image": null
+  },
+  "44": {
+   "headline": "موضع تاني في القرآن",
+   "bullets": [],
+   "image": null
+  },
+  "45": {
+   "headline": "معاشرة بالمعروف",
+   "bullets": [],
+   "image": null
+  },
+  "46": {
+   "headline": "حد أدنى عالي",
+   "bullets": [],
+   "image": null
+  },
+  "47": {
+   "headline": "مش مثاليات",
+   "bullets": [],
+   "image": null
+  },
+  "48": {
+   "headline": "أقل حاجة: مجرد نفَس",
+   "bullets": [],
+   "image": null
+  },
+  "49": {
+   "headline": "قول كريم ثم تواضع ثم دعاء",
+   "bullets": [],
+   "image": null
+  },
+  "50": {
+   "headline": "كل درجة بترفع السقف",
+   "bullets": [],
+   "image": null
+  },
+  "51": {
+   "headline": "الدعاء أصعب من الكلام",
+   "bullets": [],
+   "image": null
+  },
+  "52": {
+   "headline": "الدعاء مش محتاج حضورهم",
+   "bullets": [],
+   "image": null
+  },
+  "53": {
+   "headline": "الكلمة الصغيرة لسه ممنوعة",
+   "bullets": [],
+   "image": null
+  },
+  "54": {
+   "headline": "محتاجة تسمعها وإنت متضايق",
+   "bullets": [],
+   "image": null
+  },
+  "55": {
+   "headline": "وقت الضيق",
+   "bullets": [],
+   "image": null
+  },
+  "56": {
+   "headline": "بدأت بأصغر كلمة",
+   "bullets": [],
+   "image": null
+  },
+  "57": {
+   "headline": "الكلمة الصغيرة بتفرق",
+   "bullets": [],
+   "image": null
+  },
+  "58": {
+   "headline": "البديل: قول كريم ودعاء",
+   "bullets": [],
+   "image": null
+  }
+ }
+}

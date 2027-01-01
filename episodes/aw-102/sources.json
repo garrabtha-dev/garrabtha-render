@@ -1,0 +1,52 @@
+{
+ "elev": {
+  "url": "https://en.wikipedia.org/wiki/Giza_Plateau",
+  "read_at": "2027-01-01T09:26:00+02:00",
+  "quote": "«The plateau is elevated approximately 60 metres (200 ft) above sea level.»"
+ },
+ "mokattam": {
+  "url": "https://en.wikipedia.org/wiki/Giza_Plateau",
+  "read_at": "2027-01-01T09:26:00+02:00",
+  "quote": "«The Plateau is composed of the Middle Eocene-aged limestones of the Mokattam Formation, which were used to later construct the pyramids.»"
+ },
+ "escarpment": {
+  "url": "https://en.wikipedia.org/wiki/Giza_Plateau",
+  "read_at": "2027-01-01T09:26:00+02:00",
+  "quote": "«The plateau's elevation over the surrounding region appears to originate from a major Early Pliocene-aged marine transgression potentially linked to the Zanclean flood, which eroded much of the surrounding rock and formed the steep escarpment.»"
+ },
+ "fields": {
+  "url": "https://en.wikipedia.org/wiki/Giza_Plateau",
+  "read_at": "2027-01-01T09:26:00+02:00",
+  "quote": "«It forms the northernmost part of the 160 km2 (62 sq mi) Pyramid Fields in the Western Desert edge of the Nile Valley»"
+ },
+ "base": {
+  "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+  "read_at": "2027-01-01T09:26:00+02:00",
+  "quote": "«Base 230.33 m (756 ft) or 440 cubits»"
+ },
+ "sphinx": {
+  "url": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+  "read_at": "2027-01-01T09:26:00+02:00",
+  "quote": "«The original shape of the Sphinx was cut from the bedrock ... It measures 73 m (240 ft) long from paw to tail, 20 m (66 ft) high»"
+ },
+ "west_bank": {
+  "url": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+  "read_at": "2027-01-01T09:26:00+02:00",
+  "quote": "«it was carved out of a low lying spur of the Giza Plateau on the west bank of the Nile in Giza»"
+ },
+ "harbours": {
+  "url": "https://en.wikipedia.org/wiki/Giza_Plateau",
+  "read_at": "2027-01-01T09:26:00+02:00",
+  "quote": "«a number of smaller satellite edifices, known as 'queens' pyramids, causeways pyramid temples, valley temples, harbours, three cemetery fields and a workers' town.»"
+ },
+ "sphinx_len": {
+  "url": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+  "read_at": "2027-01-01T09:26:00+02:00",
+  "quote": "«It measures 73 m (240 ft) long from paw to tail»"
+ },
+ "sphinx_h": {
+  "url": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+  "read_at": "2027-01-01T09:26:00+02:00",
+  "quote": "«20 m (66 ft) high from the base to the top of the head»"
+ }
+}

@@ -10,8 +10,8 @@
  "retired_reason": "كارت الآية كان بيقول «الآية» وحاطط النص كـbullet بخط Cairo؛ اتصلحت في sk-051 بنص الآية بخط Noto على الكارت.",
  "live": "sk-051",
  "live_ids": {
-  "16x9": "vIKEyHUMSD4",
-  "short": "cZwP2pPGeYM"
+  "16x9": "vIKEyHUMSD4"
  },
- "retired_at": "2026-12-31T14:06:00Z"
+ "retired_at": "2026-12-31T14:06:00Z",
+ "short_note": "الشورت r1pCjBj-iDU سايب زي ما هو (public) - العيب كان في اللونج بس. اتسجل 2027-01-02 من قراءة القناة: اللونج المصحح vIKEyHUMSD4 public."
 }

@@ -1067,39 +1067,59 @@
   {
    "id": "sk-049",
    "channel": "sakina-egypt",
-   "status": "approved",
+   "status": "published",
    "day": "2026-12-31",
    "title": "آل عمران 159: العفو الأول ولا المشورة الأول؟",
-   "note": "إعادة بناء sk-011: الكارت كان بيقول «الآية» بدل نص الآية، والنسخة دي بتحط النص بخط Noto.",
+   "note": "إعادة بناء sk-011: الكارت كان بيقول «الآية» بدل نص الآية، والنسخة دي بتحط النص بخط Noto. | 2027-01-02: rebuilt from sk-011 on 31 Dec (verse card showed the word instead of the verse); the long was replaced, the Short stayed. The number was claimed by the rebuild, so this row and the package share the id.",
    "subject_waiver": "تصحيح sk-011: نفس الآية ونفس العنوان، والسبب إن كارت الآية كان فاضي من النص. main وافق 31 ديسمبر على رقم جديد وinsert صريح، والقديمة تتحول unlisted فprivate بعد التأكد.",
-   "replaces": "sk-011"
+   "replaces": "sk-011",
+   "package": "episodes/sk-049",
+   "video_ids": [
+    "gUWdKJ60om4",
+    "lIlcgN0HmTI"
+   ]
   },
   {
    "id": "sk-050",
    "channel": "sakina-egypt",
-   "status": "approved",
+   "status": "published",
    "day": "2026-12-31",
    "title": "الدعاء محتاج واسطة؟",
-   "note": "إعادة بناء sk-012 (البقرة 186): الكارت كان بيقول «الآية» وحاطط النص كـbullet بخط Cairo، والنسخة دي بتحط نص الآية في كارت الآية بخط Noto.",
-   "subject_waiver": "تصحيح sk-012: نفس الآية ونفس العنوان، والسبب إن كارت الآية ماكانش بيحمل النص بخط الآية. main وافق 31 ديسمبر على رقم جديد وinsert صريح، والقديمة تتحول unlisted ثم private بعد ما المصححة تتأكد public+processed."
+   "note": "إعادة بناء sk-012 (البقرة 186): الكارت كان بيقول «الآية» وحاطط النص كـbullet بخط Cairo، والنسخة دي بتحط نص الآية في كارت الآية بخط Noto. | 2027-01-02: rebuilt from sk-012 on 31 Dec; the long was replaced, the Short stayed. The number was claimed by the rebuild, so this row and the package share the id.",
+   "subject_waiver": "تصحيح sk-012: نفس الآية ونفس العنوان، والسبب إن كارت الآية ماكانش بيحمل النص بخط الآية. main وافق 31 ديسمبر على رقم جديد وinsert صريح، والقديمة تتحول unlisted ثم private بعد ما المصححة تتأكد public+processed.",
+   "package": "episodes/sk-050",
+   "video_ids": [
+    "Dc_DpQuTSa4",
+    "NuNtmNdtpwM"
+   ]
   },
   {
    "id": "sk-051",
    "channel": "sakina-egypt",
-   "status": "approved",
+   "status": "published",
    "day": "2026-12-31",
    "title": "الآية دي في وسط الكلام عن القتال؟",
-   "note": "إعادة بناء sk-014 (البقرة 216): الكارت كان بيقول «الآية» وحاطط النص كـbullet بخط Cairo، والنسخة دي بتحط نص الآية في كارت الآية بخط Noto.",
-   "subject_waiver": "تصحيح sk-014: نفس الآية ونفس العنوان، والسبب إن كارت الآية ماكانش بيحمل النص بخط الآية. main وافق 31 ديسمبر على رقم جديد وinsert صريح، والقديمة تتحول unlisted ثم private بعد ما المصححة تتأكد public+processed."
+   "note": "إعادة بناء sk-014 (البقرة 216): الكارت كان بيقول «الآية» وحاطط النص كـbullet بخط Cairo، والنسخة دي بتحط نص الآية في كارت الآية بخط Noto. | 2027-01-02: rebuilt from sk-014 on 31 Dec; the long was replaced, the Short stayed. The number was claimed by the rebuild, so this row and the package share the id.",
+   "subject_waiver": "تصحيح sk-014: نفس الآية ونفس العنوان، والسبب إن كارت الآية ماكانش بيحمل النص بخط الآية. main وافق 31 ديسمبر على رقم جديد وinsert صريح، والقديمة تتحول unlisted ثم private بعد ما المصححة تتأكد public+processed.",
+   "package": "episodes/sk-051",
+   "video_ids": [
+    "vIKEyHUMSD4",
+    "r1pCjBj-iDU"
+   ]
   },
   {
    "id": "sk-052",
    "channel": "sakina-egypt",
-   "status": "approved",
+   "status": "published",
    "day": "2026-12-31",
    "title": "القتال في الشهر الحرام؟",
-   "note": "إعادة بناء لونج sk-015 (البقرة 217): كارت الآية كان بيقول «الآية كاملة» من غير نص. الشورت القديم سليم (كليبات 00,14) وبيفضل زي ما هو، والنسخة دي لونج بس.",
-   "subject_waiver": "تصحيح sk-015: نفس الآية ونفس العنوان. main وافق 31 ديسمبر على رقم جديد وinsert صريح، والقديمة تتحول unlisted ثم private بعد ما المصححة تتأكد public+processed. الشورت مش داخل الاستبدال."
+   "note": "إعادة بناء لونج sk-015 (البقرة 217): كارت الآية كان بيقول «الآية كاملة» من غير نص. الشورت القديم سليم (كليبات 00,14) وبيفضل زي ما هو، والنسخة دي لونج بس. | 2027-01-02: rebuilt from sk-015 on 31 Dec - the verse card now carries Quran 2:217 in Noto; the Short stayed (the defect was in the long only). The number was claimed by the rebuild, so this row and the package share the id.",
+   "subject_waiver": "تصحيح sk-015: نفس الآية ونفس العنوان. main وافق 31 ديسمبر على رقم جديد وinsert صريح، والقديمة تتحول unlisted ثم private بعد ما المصححة تتأكد public+processed. الشورت مش داخل الاستبدال.",
+   "package": "episodes/sk-052",
+   "video_ids": [
+    "yapng_AfrpQ",
+    "sQKfQNtywNk"
+   ]
   }
  ],
  "published": {

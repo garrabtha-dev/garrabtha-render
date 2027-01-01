@@ -10,8 +10,8 @@
  "retired_reason": "كارت الآية كان بيقول «الآية» وحاطط النص كـbullet بخط Cairo؛ اتصلحت في sk-050 بنص الآية بخط Noto على الكارت.",
  "live": "sk-050",
  "live_ids": {
-  "16x9": "Dc_DpQuTSa4",
-  "short": "-MsVUoBHpbg"
+  "16x9": "Dc_DpQuTSa4"
  },
- "retired_at": "2026-12-31T13:43:00Z"
+ "retired_at": "2026-12-31T13:43:00Z",
+ "short_note": "الشورت NuNtmNdtpwM سايب زي ما هو (public) - العيب كان في اللونج بس. اتسجل 2027-01-02 من قراءة القناة: اللونج المصحح Dc_DpQuTSa4 public."
 }

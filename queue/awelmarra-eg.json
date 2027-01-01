@@ -6687,6 +6687,101 @@
     "meta": null,
     "grok": "missing"
    }
+  },
+  {
+   "id": "aw-207",
+   "title": "معبد فيلة: اتنقل إزاي وهو على جزيرة؟",
+   "hook": "خمسة وتسعين مبنى اتفكّوا من جزيرتهم واتبنوا تاني على جزيرة تانية، أعلى من مكانهم.",
+   "source_hint": "https://en.wikipedia.org/wiki/Philae",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='which involved dismantling the ninety-five monumental structures on the island and reconstructing them at a higher site, 12.40 meters above the original location, by leveling the nearby islet of Agilkia.'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-208",
+   "title": "تمثالا ممنون: مين اللي كان بيكلم؟",
+   "hook": "تمثالين ارتفاعهم ١٨ متر، وكان فيه صوت بيطلع منهم الفجر.",
+   "source_hint": "https://en.wikipedia.org/wiki/Colossi_of_Memnon",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Height | 18 m (60 ft) | Completion date | 1350 BC | Dedicated to | Amenhotep III'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-209",
+   "title": "هرم زوسر: أول هرم في مصر ازاي؟",
+   "hook": "أول هرم حجري في العالم، وارتفاعه ٦٢.٥ متر، ومبني على شكل درج.",
+   "source_hint": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Type | Step pyramid | Material | Limestone | Height | 62.5 m (205 ft; 119 cu)'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-210",
+   "title": "عمود السواري: ليه اسمه كده؟",
+   "hook": "عمود من الجرانيت طوله ٢٦.٨٥ متر، واسمه مش من اللي بناه.",
+   "source_hint": "https://en.wikipedia.org/wiki/Pompey%27s_Pillar",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Height | c. 33.85 m (total original with 7 m statue) 26.85 m (present total) 20.75 m (monolithic granite column shaft) 6 m (granite socle)'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-211",
+   "title": "الصحرا البيضا: الطباشير دي جت منين؟",
+   "hook": "صحرا كلها طباشير أبيض، مساحتها ٣٠٠ كيلومتر مربع، وأعلى نقطة فيها ٣٥٣ متر.",
+   "source_hint": "https://en.wikipedia.org/wiki/White_Desert_National_Park",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='The National Park covers an area of 300 km2 (120 mi2). The highest point in the park is at El Qess Abu Said at 353 m (1,158 ft) above sea level, and the lowest is at Wadi Hennis at 32 m (105 ft).'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
   }
  ],
  "upload_cap": {

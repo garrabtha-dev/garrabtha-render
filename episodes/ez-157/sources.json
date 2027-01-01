@@ -1,0 +1,27 @@
+{
+ "ips": {
+  "url": "https://en.wikipedia.org/wiki/IPS_panel",
+  "read_at": "2027-01-01T11:00:00+02:00",
+  "quote": "«In IPS, liquid crystal molecules are sandwiched between, and aligned parallel to, two panels (planes) of glass substrate ... It was designed to remedy issues of poor viewing angle and color reproduction of the twisted nematic field effect (TN) matrix LCDs»"
+ },
+ "motion": {
+  "url": "https://en.wikipedia.org/wiki/IPS_panel",
+  "read_at": "2027-01-01T11:00:00+02:00",
+  "quote": "«had significant display motion blur due to poor response time. IPS and vertical alignment (VA) are designed to alleviate these issues.»"
+ },
+ "refresh": {
+  "url": "https://en.wikipedia.org/wiki/Refresh_rate",
+  "read_at": "2027-01-01T11:00:00+02:00",
+  "quote": "«the number of times per second that a raster-based display device displays a new image. This can be independent of frame rate»"
+ },
+ "density": {
+  "url": "https://en.wikipedia.org/wiki/Pixel_density",
+  "read_at": "2027-01-01T11:00:00+02:00",
+  "quote": "«Pixel density is not the same as resolution — where the former describes the amount of detail on a physical surface or device, the latter describes the amount of pixel information regardless of its scale.»"
+ },
+ "resolution": {
+  "url": "https://en.wikipedia.org/wiki/Display_resolution",
+  "read_at": "2027-01-01T11:00:00+02:00",
+  "quote": "«It is usually quoted as width × height, with the units in pixels»"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "episode": "sk-053",
+ "quran": [
+  {
+   "line": "01",
+   "surah": 65,
+   "ayah": 3,
+   "text": "وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُۥٓ إِنَّ ٱللَّهَ بَٰلِغُ أَمْرِهِۦ قَدْ جَعَلَ ٱللَّهُ لِكُلِّ شَىْءٍ قَدْرًا",
+   "source": "Tanzil Quran Text (Uthmani v1.1) — references/quran.json"
+  }
+ ],
+ "tafsir": [
+  {
+   "line": "10",
+   "work": "تفسير ابن كثير",
+   "surah": 65,
+   "ayah": 3,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura65-aya3.html",
+   "quote": "وقوله : ( ومن يتوكل على الله فهو حسبه )"
+  },
+  {
+   "line": "15",
+   "work": "تفسير ابن كثير",
+   "surah": 65,
+   "ayah": 3,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura65-aya3.html",
+   "quote": "وقوله : ( إن الله بالغ أمره ) أي : منفذ قضاياه ، وأحكامه في خلقه بما يريده ويشاؤه"
+  },
+  {
+   "line": "18",
+   "work": "تفسير ابن كثير",
+   "surah": 65,
+   "ayah": 3,
+   "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura65-aya3.html",
+   "quote": "( قد جعل الله لكل شيء قدرا ) كقوله : ( وكل شيء عنده بمقدار )"
+  }
+ ],
+ "hadith": [],
+ "dates": [],
+ "unsure": []
+}

@@ -1,0 +1,260 @@
+{
+ "note": "كارت لكل سطر. كارت الآية فيه نص الآية بخط Noto، مش كلمة «الآية».",
+ "badge": "الطلاق 3",
+ "label": "تدبر - مش فتوى",
+ "footnote": "نص القرآن من مشروع تنزيل، والتفسير من تفسير ابن كثير",
+ "cards": {
+  "00": {
+   "headline": "التوكل مش ترك الأسباب؟",
+   "bullets": [],
+   "image": null
+  },
+  "01": {
+   "headline": "الطلاق 3",
+   "bullets": [],
+   "verse": "وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُۥٓ إِنَّ ٱللَّهَ بَٰلِغُ أَمْرِهِۦ قَدْ جَعَلَ ٱللَّهُ لِكُلِّ شَىْءٍ قَدْرًا",
+   "image": null
+  },
+  "02": {
+   "headline": "سورة الطلاق",
+   "bullets": [
+    "في وسط كلام عن الرزق"
+   ],
+   "image": null
+  },
+  "03": {
+   "headline": "قبلها",
+   "bullets": [
+    "ومن يتق الله يجعل له مخرجا"
+   ],
+   "image": null
+  },
+  "04": {
+   "headline": "وبعدها",
+   "bullets": [
+    "ويرزقه من حيث لا يحتسب"
+   ],
+   "image": null
+  },
+  "05": {
+   "headline": "وبعدين",
+   "bullets": [
+    "ومن يتوكل على الله فهو حسبه"
+   ],
+   "image": null
+  },
+  "06": {
+   "headline": "الترتيب هو الحكاية",
+   "bullets": [],
+   "image": null
+  },
+  "07": {
+   "headline": "تقوى ومخرج ورزق",
+   "bullets": [
+    "وبعدهم التوكل"
+   ],
+   "image": null
+  },
+  "08": {
+   "headline": "التوكل آخر السلسلة",
+   "bullets": [
+    "مش أولها"
+   ],
+   "image": null
+  },
+  "09": {
+   "headline": "ابن كثير وقف هنا",
+   "bullets": [],
+   "image": null
+  },
+  "10": {
+   "headline": "«ومن يتوكل على الله فهو حسبه»",
+   "bullets": [],
+   "image": null
+  },
+  "11": {
+   "headline": "اللي ينزل حاجته بالله",
+   "bullets": [
+    "بيجيله رزق عاجل"
+   ],
+   "image": null
+  },
+  "12": {
+   "headline": "يسند أمره لله",
+   "bullets": [
+    "فالله كافيه"
+   ],
+   "image": null
+  },
+  "13": {
+   "headline": "«حسبه»",
+   "bullets": [
+    "يعني كافيه"
+   ],
+   "image": null
+  },
+  "14": {
+   "headline": "«إن الله بالغ أمره»",
+   "bullets": [],
+   "image": null
+  },
+  "15": {
+   "headline": "منفذ قضاياه",
+   "bullets": [
+    "وأحكامه في خلقه"
+   ],
+   "image": null
+  },
+  "16": {
+   "headline": "الأمر مش متعطل",
+   "bullets": [
+    "ده نافذ"
+   ],
+   "image": null
+  },
+  "17": {
+   "headline": "«لكل شيء قدرا»",
+   "bullets": [],
+   "image": null
+  },
+  "18": {
+   "headline": "لكل حاجة قدر",
+   "bullets": [
+    "وده اللي بيطمن"
+   ],
+   "image": null
+  },
+  "19": {
+   "headline": "وفين السعي؟",
+   "bullets": [],
+   "image": null
+  },
+  "20": {
+   "headline": "قبلها كلام عن التقوى",
+   "bullets": [
+    "والتقوى فعل"
+   ],
+   "image": null
+  },
+  "21": {
+   "headline": "فعل قبل التوكل",
+   "bullets": [],
+   "image": null
+  },
+  "22": {
+   "headline": "التوكل من غير سبب",
+   "bullets": [
+    "ده تواكل"
+   ],
+   "image": null
+  },
+  "23": {
+   "headline": "الفرق كبير",
+   "bullets": [],
+   "image": null
+  },
+  "24": {
+   "headline": "تعمل اللي عليك",
+   "bullets": [
+    "وتسند النتيجة لله"
+   ],
+   "image": null
+  },
+  "25": {
+   "headline": "تسيب اللي عليك",
+   "bullets": [
+    "وتستنى"
+   ],
+   "image": null
+  },
+  "26": {
+   "headline": "اعمل.. وبعدها اتوكل",
+   "bullets": [],
+   "image": null
+  },
+  "27": {
+   "headline": "النتيجة هتكون اللي عايزه؟",
+   "bullets": [],
+   "image": null
+  },
+  "28": {
+   "headline": "«فهو حسبه»",
+   "bullets": [
+    "مش «فهو يعطيه اللي طلبه»"
+   ],
+   "image": null
+  },
+  "29": {
+   "headline": "الكفاية",
+   "bullets": [
+    "مش بالضرورة نفس الطلب"
+   ],
+   "image": null
+  },
+  "30": {
+   "headline": "فرق مهم",
+   "bullets": [],
+   "image": null
+  },
+  "31": {
+   "headline": "ختم بـ«لكل شيء قدرا»",
+   "bullets": [],
+   "image": null
+  },
+  "32": {
+   "headline": "القدر مش عائق",
+   "bullets": [
+    "ده نظام"
+   ],
+   "image": null
+  },
+  "33": {
+   "headline": "سيب النتيجة",
+   "bullets": [
+    "ركز على اللي عليك"
+   ],
+   "image": null
+  },
+  "34": {
+   "headline": "ده اللي بيخفف الحمل",
+   "bullets": [],
+   "image": null
+  },
+  "35": {
+   "headline": "مش عن ترك الدنيا",
+   "bullets": [],
+   "image": null
+  },
+  "36": {
+   "headline": "ترتيب القلب",
+   "bullets": [
+    "مش تعطيل اليد"
+   ],
+   "image": null
+  },
+  "37": {
+   "headline": "القلب يسند",
+   "bullets": [
+    "واليد تشتغل"
+   ],
+   "image": null
+  },
+  "38": {
+   "headline": "الرزق قبل التوكل",
+   "bullets": [
+    "في نص الآية"
+   ],
+   "image": null
+  },
+  "39": {
+   "headline": "مش مكافأة على الجلوس",
+   "bullets": [],
+   "image": null
+  },
+  "40": {
+   "headline": "سبب.. وتوكل.. وكفاية",
+   "bullets": [],
+   "image": null
+  }
+ }
+}

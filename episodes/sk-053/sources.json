@@ -1,0 +1,12 @@
+{
+ "quran": {
+  "url": "https://tanzil.net/docs/Text_License",
+  "read_at": "2027-01-01T12:26:00+02:00",
+  "quote": "نص القرآن من Tanzil Quran Text (Uthmani v1.1) — references/quran.json، ورخصة النص من tanzil.net/docs/Text_License"
+ },
+ "tafsir": {
+  "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura65-aya3.html",
+  "read_at": "2027-01-01T12:25:00+02:00",
+  "quote": "وقوله : ( ومن يتوكل على الله فهو حسبه ) ... ( إن الله بالغ أمره ) أي : منفذ قضاياه ، وأحكامه في خلقه بما يريده ويشاؤه ( قد جعل الله لكل شيء قدرا )"
+ }
+}

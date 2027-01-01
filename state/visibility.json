@@ -1772,9 +1772,9 @@
   "ZTfXZV1xu68": {
    "episode": "gz-187",
    "shape": "16x9",
-   "allowed": "public",
+   "allowed": "private",
    "run_id": "51325950487",
-   "note": "declared by the upload step at public"
+   "note": "retired 2026-12-23: superseded by tAm0JFV3tEM (state/gz-187.json); the first upload carried the stale 800 price, the live page read 630.60 at 14:54 Cairo (commit 7052c1b5); re-uploaded in run 51338888157"
   },
   "xeNiu9CBOlc": {
    "episode": "gz-187",

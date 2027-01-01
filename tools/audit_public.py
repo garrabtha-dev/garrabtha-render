@@ -154,6 +154,12 @@ def check(video, rules):
     # A public video whose containsSyntheticMedia is not true is a finding whatever
     # its declared visibility says, because the platform policy applies to the
     # video itself, not to the pipeline's bookkeeping.
+    if rule is None and privacy == "public":
+        published = video.get("publishedAt") or ""
+        if before_legacy_cutoff(published):
+            return "LEGACY", "%s published %s, before the disclosure rule and before the visibility record" % (
+                vid, published[:10])
+        return "UNDECLARED-PUBLIC", "public with no declared visibility in state/visibility.json"
     if privacy == "public" and video.get("containsSyntheticMedia") is not True:
         # Anything published before the rule was set is a known legacy state (main,
         # 2026-12-18: record it, do not leave the audit permanently red on it).
@@ -215,6 +221,18 @@ def check(video, rules):
             return "LEAK", "%s (%s, %s) is private-only but carries publishAt %s" % (
                 rule.get("episode", "?"), rule.get("shape", "?"), what(rule), publish_at)
         return "ok", "private-only, reads %s" % (privacy or "?")
+    if allowed == "unlisted":
+        # A duplicate that must not compete with the live upload: it may stay up
+        # unlisted (2026-12-31, the three retired Shorts), so the record has to be
+        # able to say "unlisted" instead of calling it an unknown value.
+        if privacy == "public":
+            return "LEAK", "%s (%s, %s) must stay unlisted, reads public" % (
+                rule.get("episode", "?"), rule.get("shape", "?"), what(rule))
+        if privacy == "unlisted":
+            return "ok", "unlisted as declared"
+        if publish_at:
+            return "ok", "private, scheduled for %s" % publish_at
+        return "FINDING", "declared unlisted but reads %s with no publishAt" % (privacy or "?")
     if allowed == "public":
         if privacy == "public":
             return "ok", "public as declared"

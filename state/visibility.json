@@ -1870,9 +1870,9 @@
   "JEhkLceQ-rw": {
    "episode": "sk-011",
    "shape": "16x9",
-   "allowed": "public",
+   "allowed": "private",
    "run_id": "51932123286",
-   "note": "declared by the upload step at public"
+   "note": "retired after the verse-card fix; the live version is the rebuild of sk-011. Hidden, never deleted (main, 2026-12-06)."
   },
   "lIlcgN0HmTI": {
    "episode": "sk-011",
@@ -1940,9 +1940,9 @@
   "OdasUTC1sZA": {
    "episode": "sk-012",
    "shape": "16x9",
-   "allowed": "public",
+   "allowed": "private",
    "run_id": "52074565369",
-   "note": "declared by the upload step at public"
+   "note": "retired after the verse-card fix; the live version is the rebuild of sk-012. Hidden, never deleted (main, 2026-12-06)."
   },
   "NuNtmNdtpwM": {
    "episode": "sk-012",
@@ -2024,9 +2024,9 @@
   "hhuw-v7WrPw": {
    "episode": "sk-014",
    "shape": "16x9",
-   "allowed": "public",
+   "allowed": "private",
    "run_id": "52450430263",
-   "note": "declared by the upload step at public"
+   "note": "retired after the verse-card fix; the live version is the rebuild of sk-014. Hidden, never deleted (main, 2026-12-06)."
   },
   "r1pCjBj-iDU": {
    "episode": "sk-014",
@@ -2094,9 +2094,9 @@
   "FtqSnspECb8": {
    "episode": "sk-015",
    "shape": "16x9",
-   "allowed": "public",
+   "allowed": "private",
    "run_id": "52773847274",
-   "note": "declared by the upload step at public"
+   "note": "retired after the verse-card fix; the live version is the rebuild of sk-015. Hidden, never deleted (main, 2026-12-06)."
   },
   "sQKfQNtywNk": {
    "episode": "sk-015",
@@ -2185,9 +2185,9 @@
   "qQ_C9FQp9uo": {
    "episode": "sk-049",
    "shape": "short",
-   "allowed": "public",
+   "allowed": "unlisted",
    "run_id": "52957726281",
-   "note": "declared by the upload step at public"
+   "note": "the Short of the sk-049 rebuild duplicated the original Short, which carries the views; hidden to keep one Short per subject (main, 2026-12-31)."
   },
   "Dc_DpQuTSa4": {
    "episode": "sk-050",
@@ -2199,9 +2199,9 @@
   "-MsVUoBHpbg": {
    "episode": "sk-050",
    "shape": "short",
-   "allowed": "public",
+   "allowed": "unlisted",
    "run_id": "52973782754",
-   "note": "declared by the upload step at public"
+   "note": "the Short of the sk-050 rebuild duplicated the original Short, which carries the views; hidden to keep one Short per subject (main, 2026-12-31)."
   },
   "vIKEyHUMSD4": {
    "episode": "sk-051",
@@ -2213,9 +2213,9 @@
   "cZwP2pPGeYM": {
    "episode": "sk-051",
    "shape": "short",
-   "allowed": "public",
+   "allowed": "unlisted",
    "run_id": "52977534871",
-   "note": "declared by the upload step at public"
+   "note": "the Short of the sk-051 rebuild duplicated the original Short, which carries the views; hidden to keep one Short per subject (main, 2026-12-31)."
   },
   "yapng_AfrpQ": {
    "episode": "sk-052",

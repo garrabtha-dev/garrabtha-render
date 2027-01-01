@@ -40,7 +40,7 @@ def call(token, url, method="GET"):
 
 
 def read(token, vid):
-    url = "%s?part=snippet,status&id=%s" % (API, urllib.parse.quote(vid))
+    url = "%s?part=snippet,status,fileDetails&id=%s" % (API, urllib.parse.quote(vid))
     data, err = call(token, url)
     if err:
         return None, "HTTP %s %s" % err
@@ -49,6 +49,14 @@ def read(token, vid):
         return None, "not found"
     it = items[0]
     st = it.get("status", {})
+    fd = it.get("fileDetails", {}) or {}
+    vsd = fd.get("videoStreamingData", {}) or {}
+    w = vsd.get("widthPixels") or 0
+    h = vsd.get("heightPixels") or 0
+    ms = fd.get("durationMs")
+    shape = ""
+    if w and h:
+        shape = "16x9" if w > h else ("9x16" if h > w else "square")
     return {
         "id": it.get("id", vid),
         "title": it.get("snippet", {}).get("title", ""),
@@ -57,6 +65,10 @@ def read(token, vid):
         "uploadStatus": st.get("uploadStatus", ""),
         "publishAt": st.get("publishAt", ""),
         "madeForKids": st.get("selfDeclaredMadeForKids"),
+        "width": w,
+        "height": h,
+        "shape": shape,
+        "duration_secs": round(ms / 1000.0, 1) if ms else None,
     }, None
 
 
@@ -95,12 +107,16 @@ def main():
         return 0
 
     if args.state:
-        st, err = read(token, args.state)
-        if err:
-            print("state: %s %s" % (args.state, err))
-            return 1
-        print(json.dumps(st, ensure_ascii=False))
-        return 0
+        ids = [v.strip() for v in args.state.split(",") if v.strip()]
+        rc = 0
+        for vid in ids:
+            st, err = read(token, vid)
+            if err:
+                print("state: %s %s" % (vid, err))
+                rc = 1
+                continue
+            print(json.dumps(st, ensure_ascii=False))
+        return rc
 
     if not args.delete:
         print("ERROR: nothing to do; pass --state or --delete", file=sys.stderr)

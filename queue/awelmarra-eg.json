@@ -4707,16 +4707,21 @@
    "hook": "الحجر اللي اتبنت منه الأهرامات هو نفس الأرض اللي هي قايمة عليها.",
    "script": null,
    "cards": null,
-   "package": null,
-   "status": "approved",
+   "package": "episodes/aw-102",
+   "status": "published",
    "source_hint": "مقروء لايف 2026-12-19: https://en.wikipedia.org/wiki/Giza_Plateau",
-   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build | SOURCED 2026-12-19: quote='The Plateau is composed of the Middle Eocene-aged limestones of the Mokattam Formation, which were used to later construct the pyramids.'",
+   "note": "idea written 2026-12-13; needs a script block with a source quote per fact before it can build | SOURCED 2026-12-19: quote='The Plateau is composed of the Middle Eocene-aged limestones of the Mokattam Formation, which were used to later construct the pyramids.' | 2027-01-02: the topic was built and published under the number aw-102 (the claim gives the next free number, not the queue id) - video ids recorded here so the row cannot be picked again",
    "vote": {
     "chatgpt": null,
     "gemini": null,
     "meta": null,
     "grok": "missing"
-   }
+   },
+   "video_ids": [
+    "7jMx4a-nvQA",
+    "_01mkl_gqL8"
+   ],
+   "published_at": "2027-01-01T18:27:56Z"
   },
   {
    "id": "aw-072",

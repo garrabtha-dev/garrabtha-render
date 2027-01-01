@@ -1,0 +1,303 @@
+{
+ "note": "كارت لكل سطر. العنوان مأخوذ من كلمات السطر نفسه، والأرقام على الكروت هي نفس الأرقام اللي السطر بينطقها من facts.",
+ "badge": "أرقام بمصادرها",
+ "label": "",
+ "footnote": "الأرقام من المصادر المذكورة في الوصف، قراءة 2 يناير 2027",
+ "cards": {
+  "00": {
+   "headline": "ليه مفيش فتحة على البحر؟",
+   "bullets": [],
+   "image": null
+  },
+  "01": {
+   "headline": "مالهاش طريق تخرج منه",
+   "bullets": [],
+   "image": null
+  },
+  "02": {
+   "headline": "السما تاخد مياه وتسيّب الملح",
+   "bullets": [],
+   "image": null
+  },
+  "03": {
+   "headline": "حوض مقفول",
+   "bullets": [],
+   "image": null
+  },
+  "04": {
+   "headline": "ملحها زاد ليه",
+   "bullets": [],
+   "image": null
+  },
+  "05": {
+   "headline": "الفيوم، {fact.dist} كيلومتر من القاهرة",
+   "bullets": [],
+   "image": null
+  },
+  "06": {
+   "headline": "فاضل من بحيرة موريس",
+   "bullets": [],
+   "image": null
+  },
+  "07": {
+   "headline": "كانت بتتغذى من النيل",
+   "bullets": [],
+   "image": null
+  },
+  "08": {
+   "headline": "وبقى اسمها بحر يوسف",
+   "bullets": [],
+   "image": null
+  },
+  "09": {
+   "headline": "مياه عذبة وعلاقة بالنيل",
+   "bullets": [],
+   "image": null
+  },
+  "10": {
+   "headline": "سد على بحر يوسف",
+   "bullets": [],
+   "image": null
+  },
+  "11": {
+   "headline": "قطع الاتصال بالنيل",
+   "bullets": [],
+   "image": null
+  },
+  "12": {
+   "headline": "المياه بقت أقل والبخر بس",
+   "bullets": [],
+   "image": null
+  },
+  "13": {
+   "headline": "الملح قعد مكانه",
+   "bullets": [],
+   "image": null
+  },
+  "14": {
+   "headline": "مياه تقل، تركيز الملح يزيد",
+   "bullets": [],
+   "image": null
+  },
+  "15": {
+   "headline": "{fact.below} متر تحت البحر",
+   "bullets": [],
+   "image": null
+  },
+  "16": {
+   "headline": "{fact.area_now} كيلومتر مربع",
+   "bullets": [],
+   "image": null
+  },
+  "17": {
+   "headline": "بين {fact.area_low} و{fact.area_high} كيلومتر",
+   "bullets": [],
+   "image": null
+  },
+  "18": {
+   "headline": "أضعاف المساحة اللي فاضلة",
+   "bullets": [],
+   "image": null
+  },
+  "19": {
+   "headline": "أثر على اللي عايش في المياه",
+   "bullets": [],
+   "image": null
+  },
+  "20": {
+   "headline": "السمك النيلي اختفى",
+   "bullets": [],
+   "image": null
+  },
+  "21": {
+   "headline": "قشر بياض وبلطي النيل",
+   "bullets": [],
+   "image": null
+  },
+  "22": {
+   "headline": "البلطي أحمر البطن استحمل",
+   "bullets": [],
+   "image": null
+  },
+  "23": {
+   "headline": "أنواع بتستحمل الملوحة",
+   "bullets": [],
+   "image": null
+  },
+  "24": {
+   "headline": "ناعم كبير القشور وموسى",
+   "bullets": [],
+   "image": null
+  },
+  "25": {
+   "headline": "قاروص ودينيس",
+   "bullets": [],
+   "image": null
+  },
+  "26": {
+   "headline": "بوري وجمبري",
+   "bullets": [],
+   "image": null
+  },
+  "27": {
+   "headline": "أكبر صيد في البحيرة",
+   "bullets": [],
+   "image": null
+  },
+  "28": {
+   "headline": "بأنواع بتستحملها",
+   "bullets": [],
+   "image": null
+  },
+  "29": {
+   "headline": "حل مش جذر المشكلة",
+   "bullets": [],
+   "image": null
+  },
+  "30": {
+   "headline": "الصيد قلّ بشكل حاد",
+   "bullets": [],
+   "image": null
+  },
+  "31": {
+   "headline": "البخر لسه شغال",
+   "bullets": [],
+   "image": null
+  },
+  "32": {
+   "headline": "جريان الزراعة محمّل بأملاح",
+   "bullets": [],
+   "image": null
+  },
+  "33": {
+   "headline": "طفيل الإيزوبود",
+   "bullets": [],
+   "image": null
+  },
+  "34": {
+   "headline": "ملوحة وتلوث وكائن دخل",
+   "bullets": [],
+   "image": null
+  },
+  "35": {
+   "headline": "محطة للطيور المهاجرة",
+   "bullets": [],
+   "image": null
+  },
+  "36": {
+   "headline": "{fact.birds} نوع من الطيور",
+   "bullets": [],
+   "image": null
+  },
+  "37": {
+   "headline": "زقزاق وقطقاط وخطاف",
+   "bullets": [],
+   "image": null
+  },
+  "38": {
+   "headline": "بجع وبلشون وبط",
+   "bullets": [],
+   "image": null
+  },
+  "39": {
+   "headline": "محمياه بالقانون المصري",
+   "bullets": [],
+   "image": null
+  },
+  "40": {
+   "headline": "موقع رامسار",
+   "bullets": [],
+   "image": null
+  },
+  "41": {
+   "headline": "إضافة سمك مش الحل",
+   "bullets": [],
+   "image": null
+  },
+  "42": {
+   "headline": "مياه أكتر أو ملح يتشال",
+   "bullets": [],
+   "image": null
+  },
+  "43": {
+   "headline": "مياه من النيل",
+   "bullets": [],
+   "image": null
+  },
+  "44": {
+   "headline": "الملح مش في مكان واحد",
+   "bullets": [],
+   "image": null
+  },
+  "45": {
+   "headline": "قاع مش مسطح",
+   "bullets": [],
+   "image": null
+  },
+  "46": {
+   "headline": "الملوحة مش زي بعضها",
+   "bullets": [],
+   "image": null
+  },
+  "47": {
+   "headline": "الأسماك في الأقل ملوحة",
+   "bullets": [],
+   "image": null
+  },
+  "48": {
+   "headline": "مساحة العيش تقل",
+   "bullets": [],
+   "image": null
+  },
+  "49": {
+   "headline": "الملح بيفضل لما المياه تمشي",
+   "bullets": [],
+   "image": null
+  },
+  "50": {
+   "headline": "ملح بيزيد ومساحة بتصغر",
+   "bullets": [],
+   "image": null
+  },
+  "51": {
+   "headline": "كل سنة مياه تقل",
+   "bullets": [],
+   "image": null
+  },
+  "52": {
+   "headline": "ملحها مش جالها من بره",
+   "bullets": [],
+   "image": null
+  },
+  "53": {
+   "headline": "الملح اتراكم سنة ورا سنة",
+   "bullets": [],
+   "image": null
+  },
+  "54": {
+   "headline": "سد وقناة وتنظيم مياه",
+   "bullets": [],
+   "image": null
+  },
+  "55": {
+   "headline": "تدخّل بشري قديم",
+   "bullets": [],
+   "image": null
+  },
+  "56": {
+   "headline": "الصياد والسمك والطير",
+   "bullets": [],
+   "image": null
+  },
+  "57": {
+   "headline": "مياه مشيت وملح قعد",
+   "bullets": [],
+   "image": null
+  },
+  "58": {
+   "headline": "مسار مياه على مدى قرون",
+   "bullets": [],
+   "image": null
+  }
+ }
+}

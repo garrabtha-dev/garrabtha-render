@@ -6554,6 +6554,139 @@
     "a_XljSDfNe0",
     "qKRrXRaKMb4"
    ]
+  },
+  {
+   "id": "aw-200",
+   "title": "ليه معبد أبو سمبل اتنقل من مكانه؟",
+   "hook": "المعبد اللي كان محفور في الصخر اتقطّع واتبنى تاني على أرض أعلى، عشان السد ما يغرقوش.",
+   "source_hint": "https://en.wikipedia.org/wiki/Abu_Simbel_temples",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='The complex was relocated in its entirety in 1968 to higher ground to avoid it being submerged by Lake Nasser, the Aswan Dam reservoir.'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-201",
+   "title": "برج القاهرة: ليه شكله شبكية؟",
+   "hook": "أعلى مبنى في مصر ٣٧ سنة، وشكله مش أبراج ولا خرسانة مصمتة.",
+   "source_hint": "https://en.wikipedia.org/wiki/Cairo_Tower",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='At 187 m (614 ft), it was the tallest structure in Egypt for 37 years until 1998, when it was surpassed by the Suez Canal overhead powerline crossing.'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-202",
+   "title": "المسلة الناقصة: ليه سابوها في المحجر؟",
+   "hook": "مسلة اتقطعت في الجرانيت ومتكملتش، ووزنها فوق ألف طن، ولسه في مكانها.",
+   "source_hint": "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='The obelisk is 41.75 meters long and weighs approximately 1090 metric tons.'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-203",
+   "title": "وادي الملوك: كام مقبرة اتحفرت فيه؟",
+   "hook": "وادي صغير في الأقصر فيه أكتر من ستين مقبرة، واتحفر فيها لخمسمية سنة.",
+   "source_hint": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='It contains at least 63 tombs, beginning with Thutmose I (or possibly earlier, during the reign of Amenhotep I) and ending with Ramesses X or XI'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-204",
+   "title": "الهرم الأكبر: كام حجر فيه؟",
+   "hook": "٢.٣ مليون بلوك، وستة مليون طن، اترصّوا في هرم واحد.",
+   "source_hint": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='The Great Pyramid was built by quarrying an estimated 2.3 million large blocks, weighing 6 million tonnes in total.'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-205",
+   "title": "بحيرة ناصر: قد إيه كبيرة؟",
+   "hook": "بحيرة صناعية طولها ٥٥٠ كيلومتر، وأقصى عمق فيها ١٣٠ متر.",
+   "source_hint": "https://en.wikipedia.org/wiki/Lake_Nasser",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Max. length 550 km (340 mi) | Max. width 35 km (22 mi) | Surface area 5,250 km2 (2,030 sq mi) | Average depth 25.2 m (83 ft) | Max. depth 130 m (430 ft)'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-206",
+   "title": "قناة السويس: ليه مفيش فيها أقفال؟",
+   "hook": "قناة بين بحرين، ومفيش فيها ولا قفل واحد، والمية بتعدي لوحدها.",
+   "source_hint": "https://en.wikipedia.org/wiki/Suez_Canal",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='It was designed by Alois Negrelli without locks; seawater flows freely through it.'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
   }
  ],
  "upload_cap": {

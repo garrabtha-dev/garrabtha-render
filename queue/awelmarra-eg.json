@@ -6934,6 +6934,82 @@
     "meta": null,
     "grok": "missing"
    }
+  },
+  {
+   "id": "aw-220",
+   "title": "وادي الملكات: كام مقبرة فيه؟",
+   "hook": "وادي تاني جانب وادي الملوك، فيه ١١٠ مقبرة موزعة على فروع.",
+   "source_hint": "https://en.wikipedia.org/wiki/Valley_of_the_Queens",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='The main wadi contains 91 tombs and the subsidiary valleys add another 19 tombs. The burials in the subsidiary valleys all date to the 18th Dynasty.'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-221",
+   "title": "معبد الأقصر: كان مدفون تحت بيت؟",
+   "hook": "المعبد كان تحت تلة ارتفاعها ١٥ متر، وفوقها بيوت ناس عايشة.",
+   "source_hint": "https://en.wikipedia.org/wiki/Luxor_Temple",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='centuries of rubble had accumulated, to the point where there was an artificial hill some 14.5 to 15 metres (48 to 49 ft) in height.'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-222",
+   "title": "أبو الهول: قد إيه طوله؟",
+   "hook": "تمثال طوله ٧٣ متر وارتفاعه ٢٠ متر، منحوت في الصخر نفسه.",
+   "source_hint": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Material | Limestone | Height | 20 metres (66 ft) | Length | 73 metres (240 ft) | Width | 19 metres (62 ft)'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
+  },
+  {
+   "id": "aw-223",
+   "title": "سقارة: ليه كل الأهرامات قريبة منها؟",
+   "hook": "جبانة مساحتها ٧ كيلومتر في ١.٥، وفيها أقدم مبنى حجري كامل في العالم.",
+   "source_hint": "https://en.wikipedia.org/wiki/Saqqara",
+   "note": "idea written 2027-01-02; SOURCED 2027-01-02: quote='Located some 30 km (19 mi) south of modern-day Cairo, Saqqara covers an area of around 7 by 1.5 km (4.3 by 0.9 mi). Saqqara contains the oldest complete stone building complex'",
+   "day": null,
+   "channel": "awelmarra-eg",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
   }
  ],
  "upload_cap": {

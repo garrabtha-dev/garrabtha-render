@@ -1,0 +1,406 @@
+{
+ "template": "accessories_price_spread",
+ "channel": "ganyahziyada",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/a_{shape}.png",
+   "cards/b_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "إنت بتدفع في إيه؟",
+    "bullets": [
+     "نفس الشرائط.. علبتين"
+    ],
+    "image": null
+   },
+   null,
+   null,
+   {
+    "headline": "الفرق 380 جنيه",
+    "bullets": [
+     "بتدفع في إيه؟"
+    ],
+    "image": null
+   },
+   {
+    "headline": "معاك جهاز؟",
+    "bullets": [
+     "الفرق كله زيادة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "مش معاك جهاز؟",
+    "bullets": [
+     "الفرق هو سعر الجهاز"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الرقمين صح",
+    "bullets": [
+     "كل واحد ليه حالة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "نفكها بالتفصيل",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "269 جنيه",
+    "bullets": [
+     "50 شريط"
+    ],
+    "image": null
+   },
+   {
+    "headline": "السعر لكل شريط",
+    "bullets": [
+     "من 269 على 50 شريط"
+    ],
+    "image": null
+   },
+   {
+    "headline": "649 جنيه",
+    "bullets": [
+     "جهاز + 50 شريط"
+    ],
+    "image": null
+   },
+   {
+    "headline": "لو حسبتها شرائط بس",
+    "bullets": [
+     "الشريط هيطلع أغلى"
+    ],
+    "image": null
+   },
+   {
+    "headline": "بس الحسبة دي غلط",
+    "bullets": [
+     "في جهاز جوه العلبة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "649 ناقص 269",
+    "bullets": [
+     "يساوي 380"
+    ],
+    "image": null
+   },
+   {
+    "headline": "سعر الجهاز",
+    "bullets": [
+     "هو الفرق بين العلبتين"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الجهاز لوحده بكام؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "أجهزة لوحدها على جوميا",
+    "bullets": [
+     "بأسعار مختلفة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الحلقة بتقارن العلبتين",
+    "bullets": [
+     "مش الأجهزة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "عندك جهاز ولا لأ؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "معاك جهاز شغال",
+    "bullets": [
+     "اشتري الشرائط لوحدها"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الجهاز بايظ؟",
+    "bullets": [
+     "العلبة الكاملة ممكن توفر"
+    ],
+    "image": null
+   },
+   {
+    "headline": "خلّي بالك",
+    "bullets": [
+     "الشرائط مش بتشتغل على كل جهاز"
+    ],
+    "image": null
+   },
+   {
+    "headline": "كل جهاز ليه شرائطه",
+    "bullets": [
+     "مكتوب على العلبة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "أرخص مش معناها تنفع",
+    "bullets": [
+     "اتأكد من التوافق"
+    ],
+    "image": null
+   },
+   {
+    "headline": "ده أهم من السعر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "نرجع للأرقام",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "63 تقييم",
+    "bullets": [
+     "للشرائط لوحدها"
+    ],
+    "image": null
+   },
+   {
+    "headline": "57 تقييم",
+    "bullets": [
+     "للعلبة الكاملة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "الاتنين فوق العشرة",
+    "bullets": [
+     "ناس جربت فعلًا"
+    ],
+    "image": null
+   },
+   {
+    "headline": "متوفرين",
+    "bullets": [
+     "زرار الإضافة للسلة ظاهر"
+    ],
+    "image": null
+   },
+   {
+    "headline": "السعر لحظة قراءة",
+    "bullets": [
+     "وبيتغير"
+    ],
+    "image": null
+   },
+   {
+    "headline": "سعر النهاردة",
+    "bullets": [
+     "مش ضمان لبكرة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "شوف الصفحة قبل الدفع",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الفرق 380 جنيه",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "مش فرق بسيط",
+    "bullets": [
+     "على حاجة بتتكرر"
+    ],
+    "image": null
+   },
+   {
+    "headline": "القرار مش على السعر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "عندك جهاز؟ متوافق؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "أيوه للاتنين",
+    "bullets": [
+     "الشرائط لوحدها"
+    ],
+    "image": null
+   },
+   {
+    "headline": "لأ",
+    "bullets": [
+     "احسبها بالكامل"
+    ],
+    "image": null
+   },
+   {
+    "headline": "اسأل قبل ما تدفع",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "نفس الشرائط.. سعرين",
+    "bullets": [
+     "الفرق في اللي جوه العلبة"
+    ],
+    "image": null
+   },
+   {
+    "headline": "اقرا اللي جوه العلبة",
+    "bullets": [
+     "قبل السعر"
+    ],
+    "image": null
+   }
+  ],
+  "badge": "جوميا — 1 يناير",
+  "spec_label": "",
+  "spec_footnote": "الأسعار قراءة 1 يناير 2027 11:20 القاهرة، وبتتغير"
+ }
+}

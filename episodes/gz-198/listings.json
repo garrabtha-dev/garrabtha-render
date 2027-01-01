@@ -1,0 +1,59 @@
+{
+ "read_at": "2027-01-01T11:20:00+02:00",
+ "footer": "الأسعار من صفحات المنتج على جوميا، قراءة 1 يناير 2027 الساعة 11:20 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/b.jpg",
+ "channel": "ganyahziyada",
+ "template": "accessories_price_spread",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {
+  "01": "a",
+  "02": "b"
+ },
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن عرض أمازون للشرائط."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 269,
+   "was": 850,
+   "host": "jumia.com.eg",
+   "brand": "Caresens",
+   "model": "S",
+   "strips": 50,
+   "per10": 53.8,
+   "ratings_count": 63,
+   "stock": "available — زرار Add to cart ظاهر على الصفحة، ومفيش تحذير مخزون",
+   "name": "كايرسنس — 50 شريط لوحدهم",
+   "url": "https://www.jumia.com.eg/caresens-blood-glucose-test-strips-50-pcs-37202601.html",
+   "note": "قراءة 1 يناير 2027 11:17 القاهرة: EGP 269.00 (كان 850)، 50 شريط، 63 تقييم موثق، Add to cart.",
+   "shelf_months": 24
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 649,
+   "was": 1000,
+   "host": "jumia.com.eg",
+   "brand": "Caresens",
+   "model": "S meter bundle",
+   "strips": 50,
+   "per10": 129.8,
+   "ratings_count": 57,
+   "stock": "available — زرار Add to cart ظاهر على الصفحة، ومفيش تحذير مخزون",
+   "name": "كايرسنس — جهاز قياس معاه شرائط",
+   "url": "https://www.jumia.com.eg/caresens-blood-glucose-monitor-50-strips-27171781.html",
+   "note": "قراءة 1 يناير 2027 11:22 القاهرة: EGP 649.00 (كان 1,000)، جهاز قياس + 50 شريط، 57 تقييم موثق، Add to cart. العنوان على الصفحة: Blood Glucose Monitor + 50 Strips.",
+   "shelf_months": 24,
+   "kind": "bundle"
+  }
+ ]
+}

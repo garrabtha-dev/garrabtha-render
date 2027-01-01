@@ -1,0 +1,18 @@
+{
+ "a": {
+  "url": "https://www.jumia.com.eg/caresens-blood-glucose-test-strips-50-pcs-37202601.html",
+  "read_at": "2027-01-01T11:17:00+02:00",
+  "quote": "EGP 269.00 | (63 verified ratings) | Add to cart | Blood Glucose Test Strips - 50 Pcs - Caresens"
+ },
+ "b": {
+  "url": "https://www.jumia.com.eg/caresens-blood-glucose-monitor-50-strips-27171781.html",
+  "read_at": "2027-01-01T11:22:00+02:00",
+  "quote": "EGP 649.00 | (57 verified ratings) | Add to cart | Blood Glucose Monitor + 50 Strips - Caresens"
+ },
+ "gap": {
+  "expr": "listing.b.price - listing.a.price",
+  "url": "https://www.jumia.com.eg/caresens-blood-glucose-test-strips-50-pcs-37202601.html",
+  "read_at": "2027-01-01T11:20:00+02:00",
+  "quote": "EGP 649.00 ناقص EGP 269.00 = 380.00 — الحسبة من السعرين المقروئين على الصفحتين"
+ }
+}

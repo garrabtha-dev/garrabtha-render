@@ -2216,6 +2216,13 @@
    "allowed": "public",
    "run_id": "52977534871",
    "note": "declared by the upload step at public"
+  },
+  "yapng_AfrpQ": {
+   "episode": "sk-052",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "53112468017",
+   "note": "declared by the upload step at public"
   }
  }
 }

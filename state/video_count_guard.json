@@ -1,10 +1,10 @@
 {
  "note": "آخر أعداد مقبولة للفيديوهات العامة (channels.list videoCount). بتتكتب تلقائيًا بعد كل تقرير ناجح، وأي رقم أعلى منها بفارق أكبر من max(10, 5%) بيترفض قبل ما يطبع.",
- "written_at": "2026-12-31T20:30Z",
+ "written_at": "2027-01-01T20:10Z",
  "counts": {
-  "ezaytekhtar": 140,
-  "awelmarra-eg": 86,
-  "ganyahziyada": 78,
-  "sakina-egypt": 27
+  "ezaytekhtar": 141,
+  "awelmarra-eg": 88,
+  "ganyahziyada": 80,
+  "sakina-egypt": 29
  }
 }

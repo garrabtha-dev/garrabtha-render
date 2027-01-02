@@ -1,0 +1,18 @@
+{
+ "episode": "gz-199",
+ "read_back": {
+  "videos": [
+   "NUU6Dya9ml8",
+   "VewKXrgRklI"
+  ],
+  "shapes": {
+   "NUU6Dya9ml8": "16x9",
+   "VewKXrgRklI": "short"
+  },
+  "run_id": "53240833196",
+  "privacy": "private",
+  "uploaded_at": "2027-01-02T03:23:05Z",
+  "voice_engine": "piper",
+  "piper_clips": 62
+ }
+}

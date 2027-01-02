@@ -517,6 +517,830 @@
      "code": 303
     }
    ]
+  },
+  "ezaytekhtar": {
+   "channel": "ezaytekhtar",
+   "channel_id": "UCdu9fVNfhWCRkqsBrBGvefg",
+   "measured_at": "2027-01-02T01:04:42Z",
+   "metric": "views on the publication Pacific date plus the next Pacific date (the aw test's metric, unchanged)",
+   "cutoff_cairo": "2026-12-25T00:00:00+02:00",
+   "window_end_cairo": "2027-01-01T00:00:00+02:00",
+   "analytics_last_day": "2026-12-30",
+   "counts": {
+    "uploads_seen": 157,
+    "hidden_private": 14,
+    "candidates_60s_or_less": 101,
+    "vertical_shorts": 75,
+    "not_served_as_short": 26,
+    "before_cutoff_n": 67,
+    "after_cutoff_n": 5,
+    "before_pending": 0,
+    "after_pending": 2
+   },
+   "summary": {
+    "before_cutoff": {
+     "n": 67,
+     "median": 30,
+     "over_100": 6,
+     "pct_over_100": 9.0,
+     "min": 0,
+     "max": 908
+    },
+    "after_cutoff": {
+     "n": 5,
+     "median": 71,
+     "over_100": 1,
+     "pct_over_100": 20.0,
+     "min": 31,
+     "max": 125
+    }
+   },
+   "rows": {
+    "before_cutoff": [
+     {
+      "id": "BRhMhcto73Y",
+      "title": "Anker Zolo A110E ضد Oraimo PowerNova L21 | مراجعة مواصفات #Shorts",
+      "published": "2026-12-05T18:00:03Z",
+      "pacific_date": "2026-12-05",
+      "seconds": 59,
+      "views_d1d2": 17,
+      "status": "DONE"
+     },
+     {
+      "id": "IdL4eW9Llwg",
+      "title": "قلاية بلاك أند ديكر: من 5,403 لـ8,599 جنيه، والضمان كلامين",
+      "published": "2026-12-06T14:49:20Z",
+      "pacific_date": "2026-12-06",
+      "seconds": 53,
+      "views_d1d2": 59,
+      "status": "DONE"
+     },
+     {
+      "id": "GpooXzOETh4",
+      "title": "أرخص عرض مش كاتب رقم الموديل",
+      "published": "2026-12-06T20:12:09Z",
+      "pacific_date": "2026-12-06",
+      "seconds": 50,
+      "views_d1d2": 421,
+      "status": "DONE"
+     },
+     {
+      "id": "X6QFKHpKzP0",
+      "title": "قلاية بلاك أند ديكر: من 5,403 لـ8,599 جنيه، والضمان كلامين",
+      "published": "2026-12-06T20:14:07Z",
+      "pacific_date": "2026-12-06",
+      "seconds": 53,
+      "views_d1d2": 700,
+      "status": "DONE"
+     },
+     {
+      "id": "UhLiJTgobsk",
+      "title": "Anker Zolo 20K 45W ضد UGREEN Nexode 20K 100W #Shorts",
+      "published": "2026-12-07T03:10:11Z",
+      "pacific_date": "2026-12-06",
+      "seconds": 60,
+      "views_d1d2": 8,
+      "status": "DONE"
+     },
+     {
+      "id": "lNeSJyW4j9w",
+      "title": "Xiaomi Smart Scale S200 ضد Body Composition Scale S400 #Shorts",
+      "published": "2026-12-07T03:10:14Z",
+      "pacific_date": "2026-12-06",
+      "seconds": 52,
+      "views_d1d2": 10,
+      "status": "DONE"
+     },
+     {
+      "id": "nibaMMiCxdQ",
+      "title": "JBL GO 4 ضد Soundcore Select 4 Go #Shorts",
+      "published": "2026-12-07T03:10:18Z",
+      "pacific_date": "2026-12-06",
+      "seconds": 56,
+      "views_d1d2": 11,
+      "status": "DONE"
+     },
+     {
+      "id": "1gJ4UsvJYZo",
+      "title": "Anker Zolo 70W ضد Anker Zolo 1C #Shorts",
+      "published": "2026-12-07T03:10:19Z",
+      "pacific_date": "2026-12-06",
+      "seconds": 49,
+      "views_d1d2": 908,
+      "status": "DONE"
+     },
+     {
+      "id": "JFclDeQ7hd4",
+      "title": "Redmi Buds 8 Active ضد Redmi Buds 6 Play #Shorts",
+      "published": "2026-12-07T03:10:22Z",
+      "pacific_date": "2026-12-06",
+      "seconds": 52,
+      "views_d1d2": 837,
+      "status": "DONE"
+     },
+     {
+      "id": "yfygkXLZRBE",
+      "title": "Soundcore R50i NC ضد Soundcore R60i NC #Shorts",
+      "published": "2026-12-07T03:10:28Z",
+      "pacific_date": "2026-12-06",
+      "seconds": 57,
+      "views_d1d2": 865,
+      "status": "DONE"
+     },
+     {
+      "id": "JaQ6EAxlBNE",
+      "title": "نفس الغلاية بـ1,530 وبـ2,999 في نفس اليوم",
+      "published": "2026-12-07T14:16:47Z",
+      "pacific_date": "2026-12-07",
+      "seconds": 51,
+      "views_d1d2": 4,
+      "status": "DONE"
+     },
+     {
+      "id": "qfHBINUC_-8",
+      "title": "نفس الغلاية بـ1,530 وبـ2,999 في نفس اليوم",
+      "published": "2026-12-07T15:41:40Z",
+      "pacific_date": "2026-12-07",
+      "seconds": 51,
+      "views_d1d2": 0,
+      "status": "DONE"
+     },
+     {
+      "id": "7J03c1YceyE",
+      "title": "توستر 900 واط: براون ولا RAF؟",
+      "published": "2026-12-08T14:00:01Z",
+      "pacific_date": "2026-12-08",
+      "seconds": 47,
+      "views_d1d2": 27,
+      "status": "DONE"
+     },
+     {
+      "id": "cN0pB9YfREg",
+      "title": "مضرّبة 300 واط: كينوود ولا مينتا؟",
+      "published": "2026-12-10T14:00:34Z",
+      "pacific_date": "2026-12-10",
+      "seconds": 33,
+      "views_d1d2": 4,
+      "status": "DONE"
+     },
+     {
+      "id": "oU-8GolFsYY",
+      "title": "ميكروويف 25 لتر: الفرق 229 جنيه",
+      "published": "2026-12-11T14:00:35Z",
+      "pacific_date": "2026-12-11",
+      "seconds": 23,
+      "views_d1d2": 11,
+      "status": "DONE"
+     },
+     {
+      "id": "3NrhoyNP4Gk",
+      "title": "R50i ولا R50i NC: تدفع 444 زيادة ليه؟",
+      "published": "2026-12-12T14:00:19Z",
+      "pacific_date": "2026-12-12",
+      "seconds": 28,
+      "views_d1d2": 68,
+      "status": "DONE"
+     },
+     {
+      "id": "TdyfvvXck1U",
+      "title": "خلاطين بنفس القدرة: الفرق في السعر مش في الواط",
+      "published": "2026-12-12T22:13:16Z",
+      "pacific_date": "2026-12-12",
+      "seconds": 48,
+      "views_d1d2": 65,
+      "status": "DONE"
+     },
+     {
+      "id": "itgHMUex-OM",
+      "title": "Liberty 5 ولا Liberty 5 Pro: الزيادة مش في البطارية",
+      "published": "2026-12-12T23:25:36Z",
+      "pacific_date": "2026-12-12",
+      "seconds": 46,
+      "views_d1d2": 21,
+      "status": "DONE"
+     },
+     {
+      "id": "v28AezaLH9k",
+      "title": "R50i ولا Honor X7 Lite: الفرق 544 جنيه في السعر",
+      "published": "2026-12-13T01:30:08Z",
+      "pacific_date": "2026-12-12",
+      "seconds": 39,
+      "views_d1d2": 17,
+      "status": "DONE"
+     },
+     {
+      "id": "hmtr9deXh5k",
+      "title": "هيدسيت ألعاب: 875 ولا 1,681؟",
+      "published": "2026-12-13T10:20:49Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 27,
+      "views_d1d2": 67,
+      "status": "DONE"
+     },
+     {
+      "id": "Eo36uGiJaok",
+      "title": "شاشتين 24 بوصة: تدفع 1,069 زيادة ليه؟",
+      "published": "2026-12-13T14:00:22Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 27,
+      "views_d1d2": 30,
+      "status": "DONE"
+     },
+     {
+      "id": "EFxGdXOWmAE",
+      "title": "سماعتين من نفس الشركة: الفرق 3,591 جنيه",
+      "published": "2026-12-13T14:33:17Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 23,
+      "views_d1d2": 46,
+      "status": "DONE"
+     },
+     {
+      "id": "6o98aJALeHY",
+      "title": "إيربودز: جي بي إل وأورايمو، الفرق 291 جنيه",
+      "published": "2026-12-13T14:36:43Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 20,
+      "views_d1d2": 41,
+      "status": "DONE"
+     },
+     {
+      "id": "TCz0ZvjgRxQ",
+      "title": "فيليبس: عزل الضجيج بيفرق 2,751 جنيه",
+      "published": "2026-12-13T14:39:45Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 21,
+      "views_d1d2": 40,
+      "status": "DONE"
+     },
+     {
+      "id": "KGU-DDepEeE",
+      "title": "ساعتين كاردو: الفرق 1,080 جنيه",
+      "published": "2026-12-13T16:07:27Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 19,
+      "views_d1d2": 27,
+      "status": "DONE"
+     },
+     {
+      "id": "d8aiwLpBwAE",
+      "title": "ساعتين: الفرق 15,951 جنيه",
+      "published": "2026-12-13T16:15:40Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 24,
+      "views_d1d2": 38,
+      "status": "DONE"
+     },
+     {
+      "id": "p8RJNob_ccw",
+      "title": "ساعتين رخيصة: الفرق 861 جنيه",
+      "published": "2026-12-13T16:19:06Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 20,
+      "views_d1d2": 30,
+      "status": "DONE"
+     },
+     {
+      "id": "kpUTCcPz4Qo",
+      "title": "فيليبس أرخص من ساوندكور بـ150 جنيه",
+      "published": "2026-12-13T16:36:54Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 18,
+      "views_d1d2": 2,
+      "status": "DONE"
+     },
+     {
+      "id": "rzGF8nNNEDs",
+      "title": "فيوسونيك أرخص 555 جنيه من بنكيو",
+      "published": "2026-12-13T16:39:59Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 20,
+      "views_d1d2": 1,
+      "status": "DONE"
+     },
+     {
+      "id": "3HghGe4tYrs",
+      "title": "لوجيتك أغلى 99 جنيه من زرتك",
+      "published": "2026-12-13T17:55:36Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 17,
+      "views_d1d2": 8,
+      "status": "DONE"
+     },
+     {
+      "id": "eD193MnRo5k",
+      "title": "غلايتين بنفس السعة: 770 ولا 1,899؟",
+      "published": "2026-12-13T18:15:21Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 18,
+      "views_d1d2": 0,
+      "status": "DONE"
+     },
+     {
+      "id": "sTZI4dztzvY",
+      "title": "بـ1,999 ولا 2,899؟ الخزان الأكبر مع الأرخص",
+      "published": "2026-12-13T19:04:14Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 18,
+      "views_d1d2": 7,
+      "status": "DONE"
+     },
+     {
+      "id": "3-uBKarJyqA",
+      "title": "الأرخص 999 والأغلى 1,349: الواط مع الأرخص",
+      "published": "2026-12-13T20:35:00Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 16,
+      "views_d1d2": 2,
+      "status": "DONE"
+     },
+     {
+      "id": "mhmr0VB9h5I",
+      "title": "نفس السعة: 2,399 ولا 3,869؟",
+      "published": "2026-12-14T02:35:38Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 19,
+      "views_d1d2": 29,
+      "status": "DONE"
+     },
+     {
+      "id": "emajyyFsX0s",
+      "title": "نفس السعة: 4,999 ولا 6,099؟",
+      "published": "2026-12-14T05:36:30Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 19,
+      "views_d1d2": 9,
+      "status": "DONE"
+     },
+     {
+      "id": "hC805wtnD14",
+      "title": "تليفزيون 43 بوصة: 8,899 ولا 10,199؟",
+      "published": "2026-12-14T07:06:57Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 20,
+      "views_d1d2": 12,
+      "status": "DONE"
+     },
+     {
+      "id": "3maURg4AUjs",
+      "title": "قلاية 6 لتر: 3,888 ولا 10,000؟",
+      "published": "2026-12-14T11:38:26Z",
+      "pacific_date": "2026-12-14",
+      "seconds": 20,
+      "views_d1d2": 50,
+      "status": "DONE"
+     },
+     {
+      "id": "JtXtXC2EDPY",
+      "title": "شاشة 24 بوصة: 4,333 ولا 4,888؟",
+      "published": "2026-12-14T13:11:01Z",
+      "pacific_date": "2026-12-14",
+      "seconds": 27,
+      "views_d1d2": 36,
+      "status": "DONE"
+     },
+     {
+      "id": "bcL3TQ2yzFk",
+      "title": "باور بانك 10,000: 588 ولا 895؟",
+      "published": "2026-12-14T13:16:17Z",
+      "pacific_date": "2026-12-14",
+      "seconds": 24,
+      "views_d1d2": 53,
+      "status": "DONE"
+     },
+     {
+      "id": "O3XIt3DXLN4",
+      "title": "نفس السعة: 999 ولا 7,377؟",
+      "published": "2026-12-15T00:00:06Z",
+      "pacific_date": "2026-12-14",
+      "seconds": 27,
+      "views_d1d2": 19,
+      "status": "DONE"
+     },
+     {
+      "id": "hdX12MZ0vl4",
+      "title": "الاسم واحد والسعر مش: 6,001 جنيه فرق",
+      "published": "2026-12-15T00:15:09Z",
+      "pacific_date": "2026-12-14",
+      "seconds": 24,
+      "views_d1d2": 13,
+      "status": "DONE"
+     },
+     {
+      "id": "dYA4NssPgIM",
+      "title": "نفس البراند: 1,599 ولا 3,149؟",
+      "published": "2026-12-15T00:35:27Z",
+      "pacific_date": "2026-12-14",
+      "seconds": 23,
+      "views_d1d2": 17,
+      "status": "DONE"
+     },
+     {
+      "id": "vn2GWwqeoPc",
+      "title": "حنفيتين ولا تلاتة: الفرق 525 جنيه",
+      "published": "2026-12-15T01:05:27Z",
+      "pacific_date": "2026-12-14",
+      "seconds": 27,
+      "views_d1d2": 10,
+      "status": "DONE"
+     },
+     {
+      "id": "HkaxKT1XxkE",
+      "title": "نفس الوظيفة: 2,950 جنيه فرق",
+      "published": "2026-12-15T10:31:14Z",
+      "pacific_date": "2026-12-15",
+      "seconds": 19,
+      "views_d1d2": 61,
+      "status": "DONE"
+     },
+     {
+      "id": "UTVliZI6P_s",
+      "title": "نفس النوع: 9,001 جنيه فرق",
+      "published": "2026-12-15T12:01:07Z",
+      "pacific_date": "2026-12-15",
+      "seconds": 24,
+      "views_d1d2": 8,
+      "status": "DONE"
+     },
+     {
+      "id": "_VFmth3psHE",
+      "title": "الفرق 438 جنيه بين هيدفونين",
+      "published": "2026-12-15T13:26:01Z",
+      "pacific_date": "2026-12-15",
+      "seconds": 20,
+      "views_d1d2": 43,
+      "status": "DONE"
+     },
+     {
+      "id": "9wdp9gD_VPg",
+      "title": "نفس القدرة: الفرق 1,100 جنيه",
+      "published": "2026-12-15T22:33:21Z",
+      "pacific_date": "2026-12-15",
+      "seconds": 21,
+      "views_d1d2": 27,
+      "status": "DONE"
+     },
+     {
+      "id": "-9AdjZlp5wA",
+      "title": "700 جنيه فرق على نفس السعة",
+      "published": "2026-12-16T03:14:21Z",
+      "pacific_date": "2026-12-15",
+      "seconds": 13,
+      "views_d1d2": 40,
+      "status": "DONE"
+     },
+     {
+      "id": "SdDm8Roew2Q",
+      "title": "نفس المضرب: 200 جنيه فرق",
+      "published": "2026-12-16T07:38:03Z",
+      "pacific_date": "2026-12-15",
+      "seconds": 17,
+      "views_d1d2": 62,
+      "status": "DONE"
+     },
+     {
+      "id": "OZuhHDIRHM4",
+      "title": "نفس المكواة: 200 جنيه فرق",
+      "published": "2026-12-16T12:14:38Z",
+      "pacific_date": "2026-12-16",
+      "seconds": 19,
+      "views_d1d2": 69,
+      "status": "DONE"
+     },
+     {
+      "id": "Q_rvKdaIy_w",
+      "title": "قهوة لـ12 كوب: فرق 710 جنيه",
+      "published": "2026-12-16T21:14:30Z",
+      "pacific_date": "2026-12-16",
+      "seconds": 17,
+      "views_d1d2": 40,
+      "status": "DONE"
+     },
+     {
+      "id": "oa8_cHF5OiI",
+      "title": "فرق 2,500 جنيه في محضرة طعام",
+      "published": "2026-12-17T00:25:35Z",
+      "pacific_date": "2026-12-16",
+      "seconds": 19,
+      "views_d1d2": 37,
+      "status": "DONE"
+     },
+     {
+      "id": "n-MJ1LvX1H8",
+      "title": "2,000 جنيه بين عصارتين",
+      "published": "2026-12-17T04:45:30Z",
+      "pacific_date": "2026-12-16",
+      "seconds": 19,
+      "views_d1d2": 105,
+      "status": "DONE"
+     },
+     {
+      "id": "gMrPpnqgcTM",
+      "title": "6,322 جنيه بين ساعتين",
+      "published": "2026-12-17T09:25:27Z",
+      "pacific_date": "2026-12-17",
+      "seconds": 19,
+      "views_d1d2": 54,
+      "status": "DONE"
+     },
+     {
+      "id": "EQAzdAM7lYA",
+      "title": "الفرق بين إعلانين لنفس المكنسة",
+      "published": "2026-12-17T19:55:10Z",
+      "pacific_date": "2026-12-17",
+      "seconds": 20,
+      "views_d1d2": 60,
+      "status": "DONE"
+     },
+     {
+      "id": "ncIDFN8Fhv0",
+      "title": "نفس الساندوتش ميكر بـ1,979 ولا 2,699",
+      "published": "2026-12-17T22:50:25Z",
+      "pacific_date": "2026-12-17",
+      "seconds": 17,
+      "views_d1d2": 22,
+      "status": "DONE"
+     },
+     {
+      "id": "LxZhYQ4vvgs",
+      "title": "نفس حلة الضغط بـ6,399 ولا 11,999",
+      "published": "2026-12-18T00:20:13Z",
+      "pacific_date": "2026-12-17",
+      "seconds": 19,
+      "views_d1d2": 38,
+      "status": "DONE"
+     },
+     {
+      "id": "-6GKq_M550g",
+      "title": "نفس الممسحة بـ5,389 ولا 10,999",
+      "published": "2026-12-18T00:35:08Z",
+      "pacific_date": "2026-12-17",
+      "seconds": 19,
+      "views_d1d2": 18,
+      "status": "DONE"
+     },
+     {
+      "id": "x63Zn6XkwaA",
+      "title": "الغسالة نفسها: 29,499 ولا 35,999",
+      "published": "2026-12-18T01:05:16Z",
+      "pacific_date": "2026-12-17",
+      "seconds": 18,
+      "views_d1d2": 30,
+      "status": "DONE"
+     },
+     {
+      "id": "35tj7p2uAdc",
+      "title": "نفس المقاس وسعرين مختلفين: الفرق 950 جنيه",
+      "published": "2026-12-19T09:20:35Z",
+      "pacific_date": "2026-12-19",
+      "seconds": 20,
+      "views_d1d2": 17,
+      "status": "DONE"
+     },
+     {
+      "id": "I2pkoeK8-OM",
+      "title": "السعر: لينوفو 6499 ولا هونر 7499؟",
+      "published": "2026-12-19T22:05:34Z",
+      "pacific_date": "2026-12-19",
+      "seconds": 20,
+      "views_d1d2": 40,
+      "status": "DONE"
+     },
+     {
+      "id": "DELwJ7YquDk",
+      "title": "دفاية 2300 وات لبيت بيستهلك 150 كيلو: حوالي 332 جنيه في الشهر",
+      "published": "2026-12-20T20:54:26Z",
+      "pacific_date": "2026-12-20",
+      "seconds": 14,
+      "views_d1d2": 45,
+      "status": "DONE"
+     },
+     {
+      "id": "_SWuOOig_ps",
+      "title": "دفاية 2300 وات لبيت بيستهلك 150 كيلو: حوالي 332 جنيه في الشهر",
+      "published": "2026-12-21T06:02:18Z",
+      "pacific_date": "2026-12-20",
+      "seconds": 14,
+      "views_d1d2": 13,
+      "status": "DONE"
+     },
+     {
+      "id": "Q5O4gzzc9UI",
+      "title": "12 جيجا رام: 4 حقيقية و8 موسّعة",
+      "published": "2026-12-21T07:03:03Z",
+      "pacific_date": "2026-12-20",
+      "seconds": 16,
+      "views_d1d2": 8,
+      "status": "DONE"
+     },
+     {
+      "id": "PJnQJiiE8tk",
+      "title": "الفرق بين مروحتين وأربع مراوح",
+      "published": "2026-12-23T14:00:10Z",
+      "pacific_date": "2026-12-23",
+      "seconds": 19,
+      "views_d1d2": 10,
+      "status": "DONE"
+     },
+     {
+      "id": "WHLUc2PtrWI",
+      "title": "الفرق بين بلوتوث 5.3 و5.4",
+      "published": "2026-12-24T14:00:06Z",
+      "pacific_date": "2026-12-24",
+      "seconds": 18,
+      "views_d1d2": 35,
+      "status": "DONE"
+     },
+     {
+      "id": "DI6_cxdNGYM",
+      "title": "الفرق بينهم... تدفع زيادة ليه؟",
+      "published": "2026-12-24T14:00:12Z",
+      "pacific_date": "2026-12-24",
+      "seconds": 20,
+      "views_d1d2": 49,
+      "status": "DONE"
+     }
+    ],
+    "after_cutoff": [
+     {
+      "id": "ce2_gt-EH0w",
+      "title": "غلاية استانلس ولا غلاية زجاج؟",
+      "published": "2026-12-25T14:00:11Z",
+      "pacific_date": "2026-12-25",
+      "seconds": 18,
+      "views_d1d2": 125,
+      "status": "DONE"
+     },
+     {
+      "id": "NTB5RlXZpBU",
+      "title": "الأغلى واط أقل: الفرق في إيه؟",
+      "published": "2026-12-26T14:00:09Z",
+      "pacific_date": "2026-12-26",
+      "seconds": 18,
+      "views_d1d2": 31,
+      "status": "DONE"
+     },
+     {
+      "id": "Fxoq-iCXdaQ",
+      "title": "الأرخص واطه أعلى: بتدفع في إيه؟",
+      "published": "2026-12-27T14:00:24Z",
+      "pacific_date": "2026-12-27",
+      "seconds": 20,
+      "views_d1d2": 71,
+      "status": "DONE"
+     },
+     {
+      "id": "qj_kpinuXG4",
+      "title": "فيليبس وهوهو: الفرق في إيه؟",
+      "published": "2026-12-28T14:00:26Z",
+      "pacific_date": "2026-12-28",
+      "seconds": 20,
+      "views_d1d2": 57,
+      "status": "DONE"
+     },
+     {
+      "id": "jm0EluGa8BI",
+      "title": "جاك وجروهي: الفرق في إيه؟",
+      "published": "2026-12-29T14:00:44Z",
+      "pacific_date": "2026-12-29",
+      "seconds": 19,
+      "views_d1d2": 87,
+      "status": "DONE"
+     }
+    ]
+   },
+   "not_served": [
+    {
+     "id": "YLClbCz84R0",
+     "published": "2026-12-10T14:00:07+00:00",
+     "code": 303
+    },
+    {
+     "id": "cisIWIEUfIc",
+     "published": "2026-12-11T14:00:36+00:00",
+     "code": 303
+    },
+    {
+     "id": "HYIhQ6bEL-s",
+     "published": "2026-12-12T14:00:01+00:00",
+     "code": 303
+    },
+    {
+     "id": "BZN9oTtW16s",
+     "published": "2026-12-13T14:00:19+00:00",
+     "code": 303
+    },
+    {
+     "id": "23Q644gRJvg",
+     "published": "2026-12-13T18:15:22+00:00",
+     "code": 303
+    },
+    {
+     "id": "kEVJsd4eQ7g",
+     "published": "2026-12-13T19:04:10+00:00",
+     "code": 303
+    },
+    {
+     "id": "wm_3D03aCvE",
+     "published": "2026-12-13T20:35:10+00:00",
+     "code": 303
+    },
+    {
+     "id": "7RbLUXDpKtA",
+     "published": "2026-12-14T02:35:42+00:00",
+     "code": 303
+    },
+    {
+     "id": "BYvtmaR0s_c",
+     "published": "2026-12-14T05:36:35+00:00",
+     "code": 303
+    },
+    {
+     "id": "FR_OqYfs0DE",
+     "published": "2026-12-14T07:06:59+00:00",
+     "code": 303
+    },
+    {
+     "id": "pD2eNQP25Hg",
+     "published": "2026-12-14T11:38:21+00:00",
+     "code": 303
+    },
+    {
+     "id": "KdArimxo8lA",
+     "published": "2026-12-14T13:11:01+00:00",
+     "code": 303
+    },
+    {
+     "id": "AaBwZr5moDQ",
+     "published": "2026-12-14T13:16:14+00:00",
+     "code": 303
+    },
+    {
+     "id": "LC4V36IsyRU",
+     "published": "2026-12-15T00:00:19+00:00",
+     "code": 303
+    },
+    {
+     "id": "bOFnEhN7320",
+     "published": "2026-12-15T00:15:07+00:00",
+     "code": 303
+    },
+    {
+     "id": "pO7N178ZQNc",
+     "published": "2026-12-16T21:14:00+00:00",
+     "code": 303
+    },
+    {
+     "id": "9SB3DyMuGpk",
+     "published": "2026-12-17T00:25:05+00:00",
+     "code": 303
+    },
+    {
+     "id": "VrBSpWfR62U",
+     "published": "2026-12-17T04:45:12+00:00",
+     "code": 303
+    },
+    {
+     "id": "zBxsAH6fZB4",
+     "published": "2026-12-17T09:25:00+00:00",
+     "code": 303
+    },
+    {
+     "id": "1MPU01wFNL0",
+     "published": "2026-12-17T15:17:36+00:00",
+     "code": 303
+    },
+    {
+     "id": "3TcfiPIqUv0",
+     "published": "2026-12-17T19:55:31+00:00",
+     "code": 303
+    },
+    {
+     "id": "N4UNo1hEInw",
+     "published": "2026-12-17T22:50:36+00:00",
+     "code": 303
+    },
+    {
+     "id": "y90ADukzbvI",
+     "published": "2026-12-18T00:20:25+00:00",
+     "code": 303
+    },
+    {
+     "id": "RLsI6ZWH3mw",
+     "published": "2026-12-18T00:35:06+00:00",
+     "code": 303
+    },
+    {
+     "id": "2nVElwoIsoQ",
+     "published": "2026-12-18T01:05:05+00:00",
+     "code": 303
+    },
+    {
+     "id": "j9tXyG-WTkY",
+     "published": "2026-12-19T09:20:39+00:00",
+     "code": 303
+    }
+   ]
   }
  }
 }

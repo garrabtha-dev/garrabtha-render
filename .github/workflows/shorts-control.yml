@@ -1,0 +1,66 @@
+name: shorts-control
+
+# The control for the aw one-question test (main, 2027-01-02): run the same
+# measurement on a channel that did not change its Short package. Writes
+# state/shorts_control.json; never touches the aw baseline or sample files.
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "channel id as it appears in channels/<id>.json"
+        required: true
+      channel_id:
+        description: "YouTube channel id (UC...)"
+        required: true
+      prefix:
+        description: "secret prefix: YT_ or GZ_"
+        required: true
+        default: "YT_"
+
+permissions:
+  contents: write
+
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Measure
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GZ_CLIENT_ID: ${{ secrets.GZ_CLIENT_ID }}
+          GZ_CLIENT_SECRET: ${{ secrets.GZ_CLIENT_SECRET }}
+          GZ_REFRESH_TOKEN: ${{ secrets.GZ_REFRESH_TOKEN }}
+          AW_CLIENT_ID: ${{ secrets.AW_CLIENT_ID }}
+          AW_CLIENT_SECRET: ${{ secrets.AW_CLIENT_SECRET }}
+          AW_REFRESH_TOKEN: ${{ secrets.AW_REFRESH_TOKEN }}
+          SK_CLIENT_ID: ${{ secrets.SK_CLIENT_ID }}
+          SK_CLIENT_SECRET: ${{ secrets.SK_CLIENT_SECRET }}
+          SK_REFRESH_TOKEN: ${{ secrets.SK_REFRESH_TOKEN }}
+          CHANNEL: ${{ github.event.inputs.channel }}
+          CHANNEL_ID: ${{ github.event.inputs.channel_id }}
+          PREFIX: ${{ github.event.inputs.prefix }}
+        run: |
+          set -euo pipefail
+          python3 tools/shorts_control.py --channel "$CHANNEL" --channel-id "$CHANNEL_ID" \
+            --prefix "$PREFIX" --write | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Keep the control
+        run: |
+          set -euo pipefail
+          git add state/shorts_control.json
+          if git diff --cached --quiet -- state/shorts_control.json; then echo "nothing changed"; exit 0; fi
+          git config user.name "garrabtha-dev"
+          git config user.email "garrabtha-dev@users.noreply.github.com"
+          git commit -m "state: shorts control for the aw test ($CHANNEL)"
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push; then echo "pushed on attempt $attempt"; exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          echo "::error::could not push state/shorts_control.json"
+          exit 1

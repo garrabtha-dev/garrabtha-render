@@ -61,6 +61,11 @@
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
    "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
    "cards/product_{shape}.png"
   ],
   "voice": [
@@ -121,9 +126,19 @@
    "audio/54.m4a",
    "audio/55.m4a",
    "audio/56.m4a",
-   "audio/57.m4a"
+   "audio/57.m4a",
+   "audio/58.m4a",
+   "audio/59.m4a",
+   "audio/60.m4a",
+   "audio/61.m4a",
+   "audio/62.m4a"
   ],
   "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -446,6 +461,31 @@
    },
    {
     "headline": "الرقم الكبير مش قوة الجهاز",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "السعر نفسه محتاج وقفة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "4130 بقى 2000 و4000 بقى 3099",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الخصم بيخلي السعر يبان أرخص",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الخصم مش ميزة في الجهاز",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "السعر ممكن يتغير في الاتجاهين",
     "bullets": [],
     "image": null
    },

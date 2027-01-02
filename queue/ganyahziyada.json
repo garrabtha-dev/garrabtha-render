@@ -4634,6 +4634,25 @@
    ],
    "published": "2026-12-21",
    "published_at": "2026-12-21T14:28:10Z"
+  },
+  {
+   "id": "gz-250",
+   "day": null,
+   "channel": "ganyahziyada",
+   "title": "معجون سيجنال: نفس الحجم بـ59 و72 — الفرق في إيه؟",
+   "hook": "نفس العلبة 75 مل من نفس الشركة: كومبليت 8 بـ59، وجام كير بـ72. الفرق 13 جنيه في نفس الحجم.",
+   "script": null,
+   "cards": null,
+   "package": null,
+   "status": "approved",
+   "source_hint": "https://www.jumia.com.eg/signal-al-complete-8-original-toothpaste-with-zinc-mineral-75ml-24727048.html | https://www.jumia.com.eg/signal-al-gum-care-toothpaste-for-sensitive-teeth-75ml-24776875.html",
+   "note": "idea written 2027-01-02; READ 2027-01-02 from the Jumia listing (selection only; prices get a fresh read before the render): SIGNAL al Complete 8 Original 75ml 4.2 (113 ratings) at 59; SIGNAL al Gum Care 75ml 4.2 (29 ratings) at 72. The 120ml page in gz-185 has one rating, so it cannot carry the comparison.",
+   "vote": {
+    "chatgpt": null,
+    "gemini": null,
+    "meta": null,
+    "grok": "missing"
+   }
   }
  ]
 }

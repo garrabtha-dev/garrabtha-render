@@ -10,12 +10,12 @@
    "image": null
   },
   "01": {
-   "headline": "{fact.p_a} مقابل {fact.p_b}",
+   "headline": "59 مقابل 72",
    "bullets": [],
    "image": null
   },
   "02": {
-   "headline": "فرق {fact.gap} جنيه يعني {fact.pct}% من سعر الأصلي",
+   "headline": "فرق 13 جنيه يعني 22.03% من سعر الأصلي",
    "bullets": [],
    "image": null
   },
@@ -25,7 +25,7 @@
    "image": null
   },
   "04": {
-   "headline": "الاتنين {fact.size} مل",
+   "headline": "الاتنين 75 مل",
    "bullets": [],
    "image": null
   },
@@ -35,12 +35,12 @@
    "image": null
   },
   "06": {
-   "headline": "نفس التقييم {fact.score} من {fact.outof}",
+   "headline": "نفس التقييم 4.2 من 5",
    "bullets": [],
    "image": null
   },
   "07": {
-   "headline": "{fact.r_a} تقييم مقابل {fact.r_b}",
+   "headline": "113 تقييم مقابل 29",
    "bullets": [],
    "image": null
   },
@@ -125,7 +125,7 @@
    "image": null
   },
   "24": {
-   "headline": "{fact.cost_a} مقابل {fact.cost_b} لكل مل",
+   "headline": "0.787 مقابل 0.96 لكل مل",
    "bullets": [],
    "image": null
   },
@@ -140,7 +140,7 @@
    "image": null
   },
   "27": {
-   "headline": "{fact.gap} جنيه على شهر",
+   "headline": "13 جنيه على شهر",
    "bullets": [],
    "image": null
   },
@@ -210,7 +210,7 @@
    "image": null
   },
   "41": {
-   "headline": "{fact.p_a} مقابل {fact.p_b}",
+   "headline": "59 مقابل 72",
    "bullets": [],
    "image": null
   },
@@ -255,7 +255,7 @@
    "image": null
   },
   "50": {
-   "headline": "نفس العلامة وفرق {fact.gap}",
+   "headline": "نفس العلامة وفرق 13",
    "bullets": [],
    "image": null
   },

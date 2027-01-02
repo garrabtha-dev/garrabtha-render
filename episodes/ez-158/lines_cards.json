@@ -10,12 +10,12 @@
    "image": null
   },
   "01": {
-   "headline": "{fact.l_a} لتر بـ{fact.p_a} و{fact.l_b} لتر بـ{fact.p_b}",
+   "headline": "8 لتر بـ5299 و6.2 لتر بـ6199",
    "bullets": [],
    "image": null
   },
   "02": {
-   "headline": "الفرق {fact.gap} في الاتجاه الغلط",
+   "headline": "الفرق 900 في الاتجاه الغلط",
    "bullets": [],
    "image": null
   },
@@ -25,7 +25,7 @@
    "image": null
   },
   "04": {
-   "headline": "الاتنين {fact.w} واط",
+   "headline": "الاتنين 1700 واط",
    "bullets": [],
    "image": null
   },
@@ -45,7 +45,7 @@
    "image": null
   },
   "08": {
-   "headline": "{fact.l_a} لتر مقابل {fact.l_b} لتر",
+   "headline": "8 لتر مقابل 6.2 لتر",
    "bullets": [],
    "image": null
   },
@@ -100,7 +100,7 @@
    "image": null
   },
   "19": {
-   "headline": "{fact.progs_b} برامج بدل {fact.progs_a}",
+   "headline": "9 برامج بدل 7",
    "bullets": [],
    "image": null
   },
@@ -145,7 +145,7 @@
    "image": null
   },
   "28": {
-   "headline": "{fact.r_a} تقييم مقابل {fact.r_b}",
+   "headline": "71 تقييم مقابل 91",
    "bullets": [],
    "image": null
   },
@@ -165,7 +165,7 @@
    "image": null
   },
   "32": {
-   "headline": "كان بـ{fact.was_a} و{fact.was_b}",
+   "headline": "كان بـ6999 و8999",
    "bullets": [],
    "image": null
   },
@@ -275,7 +275,7 @@
    "image": null
   },
   "54": {
-   "headline": "نفس الواط وفرق {fact.gap}",
+   "headline": "نفس الواط وفرق 900",
    "bullets": [],
    "image": null
   },

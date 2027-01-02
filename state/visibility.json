@@ -2329,6 +2329,20 @@
    "allowed": "public",
    "run_id": "53218692323",
    "note": "declared by the upload step at public"
+  },
+  "tER4Y5ND0zE": {
+   "episode": "sk-054",
+   "shape": "16x9",
+   "allowed": "public",
+   "run_id": "53229556996",
+   "note": "declared by the upload step at public"
+  },
+  "06cwmphueUE": {
+   "episode": "sk-054",
+   "shape": "short",
+   "allowed": "public",
+   "run_id": "53229556996",
+   "note": "declared by the upload step at public"
   }
  }
 }

@@ -128,6 +128,18 @@ def main():
             for l in lines:
                 print("        %s" % l)
             continue
+        # check_cards reads the card text that build_cards writes into content.json,
+        # and render.yml runs build_cards before it checks. A package whose
+        # content.json still has null card_text passes here having examined nothing:
+        # gz-199's two rounded numbers (4 for 4.2, 0 for 0.787) reached the render
+        # that way on 2026-01-02. Zero cards checked is a failure, not a pass.
+        if label == "cards vs narration" and "across 0 cards" in out:
+            failures.append((label, ["checked 0 cards: content.json has no card_text yet",
+                                     "run: python3 tools/build_cards.py --episode %s" % ep]))
+            print("  FAIL  %s (checked 0 cards, so nothing was verified)" % label)
+            for l in failures[-1][1]:
+                print("        %s" % l)
+            continue
         if code == 0:
             if not a.quiet:
                 print("  PASS  %s" % label)

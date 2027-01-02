@@ -1,0 +1,67 @@
+{
+ "p_a": {
+  "url": "https://www.jumia.com.eg/signal-al-complete-8-original-toothpaste-with-zinc-mineral-75ml-24727048.html",
+  "read_at": "2027-01-02T03:41:00+02:00",
+  "quote": "«EGP 59.00 / EGP 65.00 / 9% / In stock / Official Store / 4.2 out of 5 (113 verified ratings)»"
+ },
+ "was_a": {
+  "url": "https://www.jumia.com.eg/signal-al-complete-8-original-toothpaste-with-zinc-mineral-75ml-24727048.html",
+  "read_at": "2027-01-02T03:41:00+02:00",
+  "quote": "«EGP 59.00 / EGP 65.00 / 9%»"
+ },
+ "size": {
+  "url": "https://www.jumia.com.eg/signal-al-complete-8-original-toothpaste-with-zinc-mineral-75ml-24727048.html",
+  "read_at": "2027-01-02T03:41:00+02:00",
+  "quote": "«SIGNAL al Complete 8 Original Toothpaste with Zinc Mineral - 75ml»"
+ },
+ "r_a": {
+  "url": "https://www.jumia.com.eg/signal-al-complete-8-original-toothpaste-with-zinc-mineral-75ml-24727048.html",
+  "read_at": "2027-01-02T03:41:00+02:00",
+  "quote": "«4.2 out of 5 (113 verified ratings)»"
+ },
+ "p_b": {
+  "url": "https://www.jumia.com.eg/signal-al-gum-care-toothpaste-for-sensitive-teeth-75ml-24776875.html",
+  "read_at": "2027-01-02T03:41:00+02:00",
+  "quote": "«EGP 72.00 / EGP 79.00 / 9% / Few units left / Non-Returnable / 4.2 out of 5 (29 verified ratings)»"
+ },
+ "was_b": {
+  "url": "https://www.jumia.com.eg/signal-al-gum-care-toothpaste-for-sensitive-teeth-75ml-24776875.html",
+  "read_at": "2027-01-02T03:41:00+02:00",
+  "quote": "«EGP 72.00 / EGP 79.00 / 9%»"
+ },
+ "r_b": {
+  "url": "https://www.jumia.com.eg/signal-al-gum-care-toothpaste-for-sensitive-teeth-75ml-24776875.html",
+  "read_at": "2027-01-02T03:41:00+02:00",
+  "quote": "«4.2 out of 5 (29 verified ratings)»"
+ },
+ "gap": {
+  "url": "https://www.jumia.com.eg/signal-al-gum-care-toothpaste-for-sensitive-teeth-75ml-24776875.html",
+  "read_at": "2027-01-02T03:41:00+02:00",
+  "quote": "derived: 72 - 59 = 13 from the two product pages read at the same moment"
+ },
+ "pct": {
+  "url": "https://www.jumia.com.eg/signal-al-gum-care-toothpaste-for-sensitive-teeth-75ml-24776875.html",
+  "read_at": "2027-01-02T03:41:00+02:00",
+  "quote": "derived: 13 / 59 = 22.0% from the two product pages read at the same moment"
+ },
+ "score": {
+  "url": "https://www.jumia.com.eg/signal-al-gum-care-toothpaste-for-sensitive-teeth-75ml-24776875.html",
+  "read_at": "2027-01-02T03:41:00+02:00",
+  "quote": "«4.2 out of 5» on both product pages"
+ },
+ "outof": {
+  "url": "https://www.jumia.com.eg/signal-al-gum-care-toothpaste-for-sensitive-teeth-75ml-24776875.html",
+  "read_at": "2027-01-02T03:41:00+02:00",
+  "quote": "«4.2 out of 5 (29 verified ratings)»"
+ },
+ "cost_a": {
+  "url": "https://www.jumia.com.eg/signal-al-complete-8-original-toothpaste-with-zinc-mineral-75ml-24727048.html",
+  "read_at": "2027-01-02T03:41:00+02:00",
+  "quote": "derived: 59 / 75 = 0.787 per ml"
+ },
+ "cost_b": {
+  "url": "https://www.jumia.com.eg/signal-al-gum-care-toothpaste-for-sensitive-teeth-75ml-24776875.html",
+  "read_at": "2027-01-02T03:41:00+02:00",
+  "quote": "derived: 72 / 75 = 0.96 per ml"
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "note": "كارت لكل سطر. الأرقام على الكروت هي نفس الأرقام اللي السطر بينطقها من facts.",
+ "badge": "أرقام من الصفحة",
+ "label": "",
+ "footnote": "الأسعار والتقييمات من صفحتي المنتج على جوميا، قراءة 2 يناير 2027",
+ "cards": {
+  "00": {
+   "headline": "نفس الشركة ونفس الحجم وسعرين؟",
+   "bullets": [],
+   "image": null
+  },
+  "01": {
+   "headline": "{fact.p_a} مقابل {fact.p_b}",
+   "bullets": [],
+   "image": null
+  },
+  "02": {
+   "headline": "فرق {fact.gap} جنيه يعني {fact.pct}% من سعر الأصلي",
+   "bullets": [],
+   "image": null
+  },
+  "03": {
+   "headline": "الزيادة بتشتري إيه؟",
+   "bullets": [],
+   "image": null
+  },
+  "04": {
+   "headline": "الاتنين {fact.size} مل",
+   "bullets": [],
+   "image": null
+  },
+  "05": {
+   "headline": "نفس المتجر الرسمي",
+   "bullets": [],
+   "image": null
+  },
+  "06": {
+   "headline": "نفس التقييم {fact.score} من {fact.outof}",
+   "bullets": [],
+   "image": null
+  },
+  "07": {
+   "headline": "{fact.r_a} تقييم مقابل {fact.r_b}",
+   "bullets": [],
+   "image": null
+  },
+  "08": {
+   "headline": "عدد أكبر مش أحسن",
+   "bullets": [],
+   "image": null
+  },
+  "09": {
+   "headline": "فكرة عن اللي بيتكرر شراؤه",
+   "bullets": [],
+   "image": null
+  },
+  "10": {
+   "headline": "الفرق في الوظيفة",
+   "bullets": [],
+   "image": null
+  },
+  "11": {
+   "headline": "حماية من التسوس وتقوية اللثة",
+   "bullets": [],
+   "image": null
+  },
+  "12": {
+   "headline": "من غير ترايكلوسان",
+   "bullets": [],
+   "image": null
+  },
+  "13": {
+   "headline": "وعد على العلبة مش قياس",
+   "bullets": [],
+   "image": null
+  },
+  "14": {
+   "headline": "الحساسة للأسنان الحساسة",
+   "bullets": [],
+   "image": null
+  },
+  "15": {
+   "headline": "الحساسية إحساس بالساقع والسخن",
+   "bullets": [],
+   "image": null
+  },
+  "16": {
+   "headline": "لو عندك حساسية مش رفاهية",
+   "bullets": [],
+   "image": null
+  },
+  "17": {
+   "headline": "لو مش عندك بتدفع في وظيفة",
+   "bullets": [],
+   "image": null
+  },
+  "18": {
+   "headline": "الحساسة مش بترجع",
+   "bullets": [],
+   "image": null
+  },
+  "19": {
+   "headline": "مش هتقدر ترجعها لو فتحتها",
+   "bullets": [],
+   "image": null
+  },
+  "20": {
+   "headline": "الأصلي متاح بكميات",
+   "bullets": [],
+   "image": null
+  },
+  "21": {
+   "headline": "الحساسة كمية قليلة",
+   "bullets": [],
+   "image": null
+  },
+  "22": {
+   "headline": "الكمية القليلة مش سبب تدفع",
+   "bullets": [],
+   "image": null
+  },
+  "23": {
+   "headline": "السعر لكل مل",
+   "bullets": [],
+   "image": null
+  },
+  "24": {
+   "headline": "{fact.cost_a} مقابل {fact.cost_b} لكل مل",
+   "bullets": [],
+   "image": null
+  },
+  "25": {
+   "headline": "الفرق مش كبير في اليوم",
+   "bullets": [],
+   "image": null
+  },
+  "26": {
+   "headline": "مرتين في اليوم",
+   "bullets": [],
+   "image": null
+  },
+  "27": {
+   "headline": "{fact.gap} جنيه على شهر",
+   "bullets": [],
+   "image": null
+  },
+  "28": {
+   "headline": "مبلغ صغير بس مش مجاني",
+   "bullets": [],
+   "image": null
+  },
+  "29": {
+   "headline": "هل الحساسة أحسن؟",
+   "bullets": [],
+   "image": null
+  },
+  "30": {
+   "headline": "مش هنقيس أثر على الأسنان",
+   "bullets": [],
+   "image": null
+  },
+  "31": {
+   "headline": "التركيبة مختلفة",
+   "bullets": [],
+   "image": null
+  },
+  "32": {
+   "headline": "الحساسة للاستخدام اليومي",
+   "bullets": [],
+   "image": null
+  },
+  "33": {
+   "headline": "الفرشاة",
+   "bullets": [],
+   "image": null
+  },
+  "34": {
+   "headline": "معجون حساسة مع فرشاة خشنة",
+   "bullets": [],
+   "image": null
+  },
+  "35": {
+   "headline": "فرشاة ناعمة مع معجون عادي",
+   "bullets": [],
+   "image": null
+  },
+  "36": {
+   "headline": "لو المشكلة في الفرشاة",
+   "bullets": [],
+   "image": null
+  },
+  "37": {
+   "headline": "الطبيب",
+   "bullets": [],
+   "image": null
+  },
+  "38": {
+   "headline": "حساسية مستمرة مش بمعجون",
+   "bullets": [],
+   "image": null
+  },
+  "39": {
+   "headline": "للعناية اليومية مش علاج",
+   "bullets": [],
+   "image": null
+  },
+  "40": {
+   "headline": "الألم المستمر سؤال لدكتور",
+   "bullets": [],
+   "image": null
+  },
+  "41": {
+   "headline": "{fact.p_a} مقابل {fact.p_b}",
+   "bullets": [],
+   "image": null
+  },
+  "42": {
+   "headline": "الأرخص تقييمات أكتر",
+   "bullets": [],
+   "image": null
+  },
+  "43": {
+   "headline": "فيه مناسب لحالة ومناسب للتانية",
+   "bullets": [],
+   "image": null
+  },
+  "44": {
+   "headline": "الأرخص للعناية اليومية",
+   "bullets": [],
+   "image": null
+  },
+  "45": {
+   "headline": "لو عندك حساسية الفرق صغير",
+   "bullets": [],
+   "image": null
+  },
+  "46": {
+   "headline": "شرط الإرجاع قبل ما تفتح",
+   "bullets": [],
+   "image": null
+  },
+  "47": {
+   "headline": "العبوة الكبيرة",
+   "bullets": [],
+   "image": null
+  },
+  "48": {
+   "headline": "سعر المل بيختلف",
+   "bullets": [],
+   "image": null
+  },
+  "49": {
+   "headline": "النهاردة نفس الحجم",
+   "bullets": [],
+   "image": null
+  },
+  "50": {
+   "headline": "نفس العلامة وفرق {fact.gap}",
+   "bullets": [],
+   "image": null
+  },
+  "51": {
+   "headline": "الزيادة تركيبة مش كمية",
+   "bullets": [],
+   "image": null
+  },
+  "52": {
+   "headline": "اختار على حسب حالة أسنانك",
+   "bullets": [],
+   "image": null
+  },
+  "53": {
+   "headline": "الخصم مش سبب للاختيار",
+   "bullets": [],
+   "image": null
+  },
+  "54": {
+   "headline": "التقييم متساوي",
+   "bullets": [],
+   "image": null
+  },
+  "55": {
+   "headline": "الوظيفة وحالة أسنانك والإرجاع",
+   "bullets": [],
+   "image": null
+  },
+  "56": {
+   "headline": "حسبة صغيرة بتوفر كل شهر",
+   "bullets": [],
+   "image": null
+  },
+  "57": {
+   "headline": "النكهة",
+   "bullets": [],
+   "image": null
+  },
+  "58": {
+   "headline": "الأصلي نعناع والحساسة أهدى",
+   "bullets": [],
+   "image": null
+  },
+  "59": {
+   "headline": "الطعم مش رفاهية",
+   "bullets": [],
+   "image": null
+  },
+  "60": {
+   "headline": "كمية المعجون على الفرشاة",
+   "bullets": [],
+   "image": null
+  },
+  "61": {
+   "headline": "حبة بحجم الفولة كفاية",
+   "bullets": [],
+   "image": null
+  }
+ }
+}

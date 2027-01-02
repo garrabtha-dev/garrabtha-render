@@ -1,0 +1,70 @@
+{
+ "_note": "معجونين من نفس الشركة ونفس الحجم. كل رقم مقروء من صفحة المنتج نفسها في المتصفح.",
+ "read_at": "2027-01-02T03:41:00+02:00",
+ "footer": "الأسعار يوم 2 يناير 2027 الساعة 03:41 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ganyahziyada",
+ "template": "card_hold",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {},
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن عرض أمازون للمنتجين."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 59.0,
+   "was": 65.0,
+   "host": "jumia.com.eg",
+   "brand": "SIGNAL",
+   "brand_known": true,
+   "model": "Complete 8 Original",
+   "ratings_count": 113,
+   "rating": 4.2,
+   "stock": "In stock",
+   "name": "Signal Complete 8 Original 75ml",
+   "size_ml": 75,
+   "official_store": true,
+   "url": "https://www.jumia.com.eg/signal-al-complete-8-original-toothpaste-with-zinc-mineral-75ml-24727048.html",
+   "note": "الصفحة (متصفح) 2 يناير 03:41 القاهرة: 59 وكان 65 (خصم 9%)، متاح، المتجر الرسمي، 4.2 من 5 (113 تقييم موثق)، 18 ساعة حماية، من غير ترايكلوسان."
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 72.0,
+   "was": 79.0,
+   "host": "jumia.com.eg",
+   "brand": "SIGNAL",
+   "brand_known": true,
+   "model": "Gum Care Sensitive",
+   "ratings_count": 29,
+   "rating": 4.2,
+   "stock": "Few units left",
+   "name": "Signal Gum Care for Sensitive Teeth 75ml",
+   "size_ml": 75,
+   "official_store": true,
+   "url": "https://www.jumia.com.eg/signal-al-gum-care-toothpaste-for-sensitive-teeth-75ml-24776875.html",
+   "note": "الصفحة (متصفح) 2 يناير 03:41 القاهرة: 72 وكان 79 (خصم 9%)، كمية قليلة، المتجر الرسمي، غير قابل للإرجاع، 4.2 من 5 (29 تقييم موثق)، للأسنان الحساسة."
+  }
+ ],
+ "facts": {
+  "size": 75,
+  "p_a": 59,
+  "p_b": 72,
+  "gap": 13,
+  "pct": 22,
+  "rate": 4.2,
+  "r_a": 113,
+  "r_b": 29,
+  "per_a": 0.787,
+  "per_b": 0.96
+ }
+}

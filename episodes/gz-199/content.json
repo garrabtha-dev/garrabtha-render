@@ -4,68 +4,68 @@
  "shape": "16x9",
  "slots": {
   "card": [
-   "cards/00_{shape}.png",
-   "cards/01_{shape}.png",
-   "cards/02_{shape}.png",
-   "cards/03_{shape}.png",
-   "cards/04_{shape}.png",
-   "cards/05_{shape}.png",
-   "cards/06_{shape}.png",
-   "cards/07_{shape}.png",
-   "cards/08_{shape}.png",
-   "cards/09_{shape}.png",
-   "cards/10_{shape}.png",
-   "cards/11_{shape}.png",
-   "cards/12_{shape}.png",
-   "cards/13_{shape}.png",
-   "cards/14_{shape}.png",
-   "cards/15_{shape}.png",
-   "cards/16_{shape}.png",
-   "cards/17_{shape}.png",
-   "cards/18_{shape}.png",
-   "cards/19_{shape}.png",
-   "cards/20_{shape}.png",
-   "cards/21_{shape}.png",
-   "cards/22_{shape}.png",
-   "cards/23_{shape}.png",
-   "cards/24_{shape}.png",
-   "cards/25_{shape}.png",
-   "cards/26_{shape}.png",
-   "cards/27_{shape}.png",
-   "cards/28_{shape}.png",
-   "cards/29_{shape}.png",
-   "cards/30_{shape}.png",
-   "cards/31_{shape}.png",
-   "cards/32_{shape}.png",
-   "cards/33_{shape}.png",
-   "cards/34_{shape}.png",
-   "cards/35_{shape}.png",
-   "cards/36_{shape}.png",
-   "cards/37_{shape}.png",
-   "cards/38_{shape}.png",
-   "cards/39_{shape}.png",
-   "cards/40_{shape}.png",
-   "cards/41_{shape}.png",
-   "cards/42_{shape}.png",
-   "cards/43_{shape}.png",
-   "cards/44_{shape}.png",
-   "cards/45_{shape}.png",
-   "cards/46_{shape}.png",
-   "cards/47_{shape}.png",
-   "cards/48_{shape}.png",
-   "cards/49_{shape}.png",
-   "cards/50_{shape}.png",
-   "cards/51_{shape}.png",
-   "cards/52_{shape}.png",
-   "cards/53_{shape}.png",
-   "cards/54_{shape}.png",
-   "cards/55_{shape}.png",
-   "cards/56_{shape}.png",
-   "cards/57_{shape}.png",
-   "cards/58_{shape}.png",
-   "cards/59_{shape}.png",
-   "cards/60_{shape}.png",
-   "cards/61_{shape}.png"
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
   ],
   "voice": [
    "audio/00.m4a",
@@ -196,71 +196,319 @@
    null
   ],
   "card_text": [
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
+   {
+    "headline": "نفس الحجم وسعرين؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الأصلي بـ59 جنيه",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الفرق 13 جنيه",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والسؤال",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "نبدأ بالحاجة اللي متساوية",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والاتنين من المتجر الرسمي على جوميا",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "تقييم الاتنين 4.2 من 5",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "لكن عدد التقييمات بيفرق",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "عدد التقييمات الأكبر معناه ناس أكتر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "بس ده بيدي فكرة عن اللي",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "تعالى على الفرق الحقيقي",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الأصلي بيقول",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وبيقول كمان إنه من غير مادة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وده وعد على العلبة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والحساسة بتقول",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الحساسية مش حاجة واحدة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "لو ده عندك",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو مش عندك",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيه حاجة تانية",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "يعني لو فتحتها ومش عاجبتك",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ده بيفرق في القرار لو بتجرب",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والأصلي متاح بكميات",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الكمية القليلة مش سبب تدفع",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "طيب الفرق في السعر لكل مل",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الأصلي بيطلع 0.787 لكل مل",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "يعني الفرق في الاستخدام اليومي مش",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "معجون الأسنان بيتستخدم مرتين في اليوم",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "فالفرق 13 جنيه بيتوزع على شهر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ده بيغير القراءة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والسؤال الحقيقي",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ده مش هنقوله",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "اللي نقدر نقوله إن التركيبة مختلفة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والحساسة مكتوب عليها للاستخدام اليومي برضه",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيه نقطة بتتنسى",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "معجون حساسة مع فرشاة خشنة مش",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والعكس",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "فلو المشكلة في الفرشاة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيه حاجة كمان",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "حساسية مستمرة مش حاجة تتحل بمعجون",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والمنتج نفسه مكتوب عليه إنه للعناية",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "فلو الألم مستمر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "نرجع للسعر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الأرخص بياخد تقييمات أكتر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "مفيش فيهم غلط",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو مش متأكد",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو عندك حساسية",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "بس خد بالك من شرط الإرجاع",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيه حاجة أخيرة في الحسبة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "نفس الشركة عندها أحجام تانية",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "بس ده موضوع حلقة تانية",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الخلاصة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الزيادة بتشتري تركيبة للحساسية",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "فاختار على حسب حالة أسنانك",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والخصم في الاتنين نفس النسبة تقريبًا",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والتقييم متساوي",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "اللي بيفرق",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ودي حسبة صغيرة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيه فرق تاني صغير",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الأصلي نعناع",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الطعم مش رفاهية لو بيمنعك تكمل",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيه حاجة بتتنسى",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "حبة بحجم حبة الفول كفاية",
+    "bullets": [],
+    "image": null
+   }
   ],
   "badge": "أرقام من الصفحة",
   "spec_label": "",
-  "spec_footnote": ""
+  "spec_footnote": "الأسعار والتقييمات من صفحتي المنتج على جوميا، قراءة 2 يناير 2027"
  }
 }

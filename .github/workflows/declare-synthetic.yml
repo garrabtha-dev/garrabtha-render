@@ -6,9 +6,13 @@ name: declare-synthetic
 # again on all eight videos of 2026-12-30). This runs the repair on a schedule so
 # it never depends on someone remembering: it skips private videos, skips videos
 # that already read true, and reads every change back.
+# 2 January 2027: the schedule is off. docs/synthetic-disclosure-2026-12-31.md
+# decided the field does not apply to these channels and that we stop trying to
+# set it. The cron kept running anyway and failed every half hour with "three
+# updates in a row did not read back true" - 48 red runs a day and API quota
+# spent on a field the API will not set. Dispatch it by hand only if that
+# decision is ever reversed.
 on:
-  schedule:
-    - cron: "*/30 * * * *"
   workflow_dispatch:
 
 jobs:

@@ -50,6 +50,8 @@ jobs:
           python3 tools/shorts_control.py --channel "$CHANNEL" --channel-id "$CHANNEL_ID" \
             --prefix "$PREFIX" --write | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Keep the control
+        env:
+          CHANNEL: ${{ github.event.inputs.channel }}
         run: |
           set -euo pipefail
           git add state/shorts_control.json

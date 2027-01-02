@@ -4,64 +4,64 @@
  "shape": "16x9",
  "slots": {
   "card": [
-   "cards/00_{shape}.png",
-   "cards/01_{shape}.png",
-   "cards/02_{shape}.png",
-   "cards/03_{shape}.png",
-   "cards/04_{shape}.png",
-   "cards/05_{shape}.png",
-   "cards/06_{shape}.png",
-   "cards/07_{shape}.png",
-   "cards/08_{shape}.png",
-   "cards/09_{shape}.png",
-   "cards/10_{shape}.png",
-   "cards/11_{shape}.png",
-   "cards/12_{shape}.png",
-   "cards/13_{shape}.png",
-   "cards/14_{shape}.png",
-   "cards/15_{shape}.png",
-   "cards/16_{shape}.png",
-   "cards/17_{shape}.png",
-   "cards/18_{shape}.png",
-   "cards/19_{shape}.png",
-   "cards/20_{shape}.png",
-   "cards/21_{shape}.png",
-   "cards/22_{shape}.png",
-   "cards/23_{shape}.png",
-   "cards/24_{shape}.png",
-   "cards/25_{shape}.png",
-   "cards/26_{shape}.png",
-   "cards/27_{shape}.png",
-   "cards/28_{shape}.png",
-   "cards/29_{shape}.png",
-   "cards/30_{shape}.png",
-   "cards/31_{shape}.png",
-   "cards/32_{shape}.png",
-   "cards/33_{shape}.png",
-   "cards/34_{shape}.png",
-   "cards/35_{shape}.png",
-   "cards/36_{shape}.png",
-   "cards/37_{shape}.png",
-   "cards/38_{shape}.png",
-   "cards/39_{shape}.png",
-   "cards/40_{shape}.png",
-   "cards/41_{shape}.png",
-   "cards/42_{shape}.png",
-   "cards/43_{shape}.png",
-   "cards/44_{shape}.png",
-   "cards/45_{shape}.png",
-   "cards/46_{shape}.png",
-   "cards/47_{shape}.png",
-   "cards/48_{shape}.png",
-   "cards/49_{shape}.png",
-   "cards/50_{shape}.png",
-   "cards/51_{shape}.png",
-   "cards/52_{shape}.png",
-   "cards/53_{shape}.png",
-   "cards/54_{shape}.png",
-   "cards/55_{shape}.png",
-   "cards/56_{shape}.png",
-   "cards/57_{shape}.png"
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
   ],
   "voice": [
    "audio/00.m4a",
@@ -184,67 +184,299 @@
    null
   ],
   "card_text": [
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
+   {
+    "headline": "نفس الواط والأكبر أرخص؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "واحدة 8 لتر بـ5299 جنيه",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الفرق 900 جنيه في الاتجاه الغلط",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "فالسؤال مش مين أحسن",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "قوة التسخين 1700 واط",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "يعني قوة التسخين واحدة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والاتنين قلاية هوائية بنفس الفكرة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "فالفرق مش في السرعة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الحجم الأول",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الـ8 لتر معناها سلة تشيل أكتر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو حسبت السعر لكل لتر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الحجم الكبير كمان معناه إنك بتقلي",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وده بيفرق في الوقت مش في",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "بس الحجم الكبير ليه حساب تاني",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والتنضيف بياخد وقت أطول",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "فلو البيت صغير",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "نروح للتفاصيل اللي في القلاية الأغلى",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "فيها نافذة شفافة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفتح السلة بيطلّع حرارة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيها 9 برامج جاهزة بدل 7",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والبرامج دي اختصارات",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والبرنامج الزيادة بيفرق لو بتعمل نفس",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيها تقنية توزيع هوا باسم تجاري",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "اللي مش مقاس هنا هو اللي",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيه حاجة بتتنسى",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "البراند الكبير عادة عنده خدمة أقرب",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "بس ده كلام عام",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "اللي على الصفحة أرقام",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الأكبر عنده 71 تقييم",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الاتنين بنفس التقييم تقريبًا",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "يعني مش هتقدر تقول إن واحدة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والسعر القديم كمان بيفرق في القراءة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الأكبر كان بـ6999",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الخصم على التانية أكبر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الخصم بيتحسب من سعر قديم",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "اللي بتدفعه هو الرقم اللي على",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيه فرق في المخزون",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الكمية القليلة معناها إن السعر مش",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "فلو هتشتري",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "طيب إمتى الأغلى يستاهل؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "لو النافذة الشفافة بتفرق معاك",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو البرامج الجاهزة بتوفر عليك وقت",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو البراند والضمان بيديك راحة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وإمتى الأرخص يكسب؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "لو الأكل بيحتاج سلة كبيرة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو بتقلي مرة واحدة في اليوم",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ولو المكان على الرخامة ضيق",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "في الحالتين",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الحجم هو أول حاجة تقيسها",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "والسعر لكل لتر رقم مفيد",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "لأنك مش بتشتري لتر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وفيه حاجة أخيرة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "قلاية أكبر بتاخد وقت أطول تسخن",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "بس دفعة واحدة بتوفر وقت وكهربا",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "فالحسبة مش في السعر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الخلاصة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الأكبر أرخص وأوسع",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "مش كل زيادة سعر معناها أداء",
+    "bullets": [],
+    "image": null
+   }
   ],
   "badge": "أرقام من الصفحة",
   "spec_label": "",
-  "spec_footnote": ""
+  "spec_footnote": "الأسعار والتقييمات من صفحتي المنتج على جوميا، قراءة 2 يناير 2027"
  }
 }

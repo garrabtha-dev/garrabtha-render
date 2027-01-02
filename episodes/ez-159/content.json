@@ -1,0 +1,482 @@
+{
+ "template": "card_hold",
+ "channel": "ezaytekhtar",
+ "shape": "16x9",
+ "slots": {
+  "card": [
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png",
+   "cards/product_{shape}.png"
+  ],
+  "voice": [
+   "audio/00.m4a",
+   "audio/01.m4a",
+   "audio/02.m4a",
+   "audio/03.m4a",
+   "audio/04.m4a",
+   "audio/05.m4a",
+   "audio/06.m4a",
+   "audio/07.m4a",
+   "audio/08.m4a",
+   "audio/09.m4a",
+   "audio/10.m4a",
+   "audio/11.m4a",
+   "audio/12.m4a",
+   "audio/13.m4a",
+   "audio/14.m4a",
+   "audio/15.m4a",
+   "audio/16.m4a",
+   "audio/17.m4a",
+   "audio/18.m4a",
+   "audio/19.m4a",
+   "audio/20.m4a",
+   "audio/21.m4a",
+   "audio/22.m4a",
+   "audio/23.m4a",
+   "audio/24.m4a",
+   "audio/25.m4a",
+   "audio/26.m4a",
+   "audio/27.m4a",
+   "audio/28.m4a",
+   "audio/29.m4a",
+   "audio/30.m4a",
+   "audio/31.m4a",
+   "audio/32.m4a",
+   "audio/33.m4a",
+   "audio/34.m4a",
+   "audio/35.m4a",
+   "audio/36.m4a",
+   "audio/37.m4a",
+   "audio/38.m4a",
+   "audio/39.m4a",
+   "audio/40.m4a",
+   "audio/41.m4a",
+   "audio/42.m4a",
+   "audio/43.m4a",
+   "audio/44.m4a",
+   "audio/45.m4a",
+   "audio/46.m4a",
+   "audio/47.m4a",
+   "audio/48.m4a",
+   "audio/49.m4a",
+   "audio/50.m4a",
+   "audio/51.m4a",
+   "audio/52.m4a",
+   "audio/53.m4a",
+   "audio/54.m4a",
+   "audio/55.m4a",
+   "audio/56.m4a",
+   "audio/57.m4a"
+  ],
+  "chart_data": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "card_text": [
+   {
+    "headline": "بلندرين على جوميا: الفرق كبير ليه؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "2000 جنيه و3099 جنيه",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الفرق 1099 جنيه",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الزيادة بتشتري إيه؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "6000 واط مقابل 1000 واط",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ستة أضعاف الواط بسعر أقل",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الرقم ده محتاج وقفة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "6000 ÷ 220 = 27 أمبير",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "القاطع في البيت 16 أمبير",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "المقبس متقنن 16 أمبير",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "16 × 220 = 3520 واط",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "أكبر من قدرة الدايرة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "سحب مستمر كان فصل القاطع",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الصفحة مش بتقول إزاي اتقاس",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "لحظي أو تسويقي",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "المهم القدرة المستمرة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "واط ÷ فولت = أمبير",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "نروح للتقييمات",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "171 تقييم مقابل 13",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "العدد مش دليل",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "التقييمات مش متكافئة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "4.2 من 5 و4.4 من 5",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الفرق صغير بينهم",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "المقارنة مش عادلة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "نروح للسعة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "2.5 لتر مقابل 2 لتر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "نص لتر زيادة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "إيه اللي بيدفع في الزيادة؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "أول حاجة: الضمان",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ضمان سنة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "التاني من غير ضمان",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "مش تفصيلة صغيرة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "تاني حاجة: البائع",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "تقييم البائع 98 من 100 مقابل 64 من 100",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "بائع الرخيص: جودة ضعيفة جدا",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "كلام عن البائع مش الجهاز",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "تالت حاجة: الماركة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "كينوود معروفة وسوكاني أقل",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الماركة بتفسر جزء من السعر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "رابع حاجة: التفاصيل",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "2 سرعات مقابل 9",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ستانلس وسعة أكبر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "السعة بتفرق في الدفعة",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "طيب المخزون؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "2 وحدات مقابل 5",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "المخزون مش سبب تدفع أكتر",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "إمتى الغالي يستاهل؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "لو الماركة والسمعة مريحينك",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "بائع ضعيف مش مريح",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "وإمتى الرخيص يكسب؟",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "لو السعة والسرعات بتفرق",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "لو السعر هو الحد",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "الرقم الكبير مش قوة الجهاز",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "2000 مقابل 3099 والفرق 1099",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "أكبر سعة وتقييمات أكتر وضمان",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "ماركة وبائع قوي ومن غير ضمان",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "اقسم على فولت الكهربا",
+    "bullets": [],
+    "image": null
+   },
+   {
+    "headline": "التقييمات مش دليل والضمان ليه تمن",
+    "bullets": [],
+    "image": null
+   }
+  ],
+  "badge": "أرقام من الصفحة",
+  "spec_label": "",
+  "spec_footnote": "الأسعار والتقييمات من صفحتي المنتج على جوميا، قراءة 2 يناير 2027"
+ }
+}

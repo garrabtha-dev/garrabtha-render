@@ -1,0 +1,142 @@
+{
+ "p_a": {
+  "url": "https://www.jumia.com.eg/sokany-blender-2.5-liters-6000-watts-sk-999n-53975579.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«EGP 2,000.00 / EGP 4,130.00 / 52%»"
+ },
+ "was_a": {
+  "url": "https://www.jumia.com.eg/sokany-blender-2.5-liters-6000-watts-sk-999n-53975579.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«EGP 4,130.00» (السعر القديم على نفس الصفحة)"
+ },
+ "p_b": {
+  "url": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«EGP 3,099.00 / EGP 4,000.00 / 23%»"
+ },
+ "was_b": {
+  "url": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«EGP 4,000.00» (السعر القديم على نفس الصفحة)"
+ },
+ "gap": {
+  "url": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "derived: 3099 - 2000 = 1099 from the two product pages read at the same moment"
+ },
+ "w_a": {
+  "url": "https://www.jumia.com.eg/sokany-blender-2.5-liters-6000-watts-sk-999n-53975579.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«Sokany Blender 2.5 Liters 6000 Watts (SK-999N)» — الرقم مكتوب في عنوان الصفحة وفي وصفها"
+ },
+ "w_b": {
+  "url": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«Power: 1000 watts» في قسم Key Features"
+ },
+ "volt": {
+  "url": "https://gilaelectric.com.eg/ar/amp/universal-socket-miluz-e-16a-250v-2-pin-1-module-white.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«بريزة 16 أمبير 250 فولت … تيار مقنن 16 أمبير وجهد تشغيل مقنن 250 فولت» — والشبكة المنزلية في مصر 220 فولت"
+ },
+ "amps": {
+  "url": "https://www.jumia.com.eg/sokany-blender-2.5-liters-6000-watts-sk-999n-53975579.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "derived: 6000 / 220 = 27.3 A, spoken as about 27 (rounded down)"
+ },
+ "breaker": {
+  "url": "https://tawredaat.com/en-eg/blogs/news/breaker-amps-apartment-guide",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«As a guide for Egyptian apartments: lighting 10 A … general sockets 16 A on 2.5 mm²»"
+ },
+ "socket": {
+  "url": "https://gilaelectric.com.eg/ar/amp/universal-socket-miluz-e-16a-250v-2-pin-1-module-white.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«تيار مقنن 16 أمبير وجهد تشغيل مقنن 250 فولت»"
+ },
+ "cap_w": {
+  "url": "https://tawredaat.com/en-eg/blogs/news/breaker-amps-apartment-guide",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "derived: 16 A breaker x 220 V = 3520 W, the most that circuit carries continuously"
+ },
+ "r_a": {
+  "url": "https://www.jumia.com.eg/sokany-blender-2.5-liters-6000-watts-sk-999n-53975579.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«4.2 out of 5 (171 verified ratings)»"
+ },
+ "r_b": {
+  "url": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«4.4 out of 5 (13 verified ratings)»"
+ },
+ "s_a": {
+  "url": "https://www.jumia.com.eg/sokany-blender-2.5-liters-6000-watts-sk-999n-53975579.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«4.2 out of 5»"
+ },
+ "s_b": {
+  "url": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«4.4 out of 5»"
+ },
+ "outof": {
+  "url": "https://www.jumia.com.eg/sokany-blender-2.5-liters-6000-watts-sk-999n-53975579.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«4.2 out of 5» — التقييم من 5 على الصفحتين"
+ },
+ "l_a": {
+  "url": "https://www.jumia.com.eg/sokany-blender-2.5-liters-6000-watts-sk-999n-53975579.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«2500 ml Capacity»"
+ },
+ "l_b": {
+  "url": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«Capacity: 2 liters»"
+ },
+ "warr": {
+  "url": "https://www.jumia.com.eg/sokany-blender-2.5-liters-6000-watts-sk-999n-53975579.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«Warranty 1 Year»"
+ },
+ "seller_a": {
+  "url": "https://www.jumia.com.eg/sokany-blender-2.5-liters-6000-watts-sk-999n-53975579.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«AL-MAS / 64% Seller Score / Quality Score: Very Poor»"
+ },
+ "seller_b": {
+  "url": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«the future home appliance / 98% Seller Score»"
+ },
+ "sp_a": {
+  "url": "https://www.jumia.com.eg/sokany-blender-2.5-liters-6000-watts-sk-999n-53975579.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«9 Speed Settings»"
+ },
+ "sp_b": {
+  "url": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«Speed Settings: 2 speeds + pulse function»"
+ },
+ "st_a": {
+  "url": "https://www.jumia.com.eg/sokany-blender-2.5-liters-6000-watts-sk-999n-53975579.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«5 units left»"
+ },
+ "st_b": {
+  "url": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«2 units left»"
+ },
+ "ratio": {
+  "url": "https://www.jumia.com.eg/sokany-blender-2.5-liters-6000-watts-sk-999n-53975579.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "derived: 6000 / 1000 = 6, the two printed wattages divided"
+ },
+ "hundred": {
+  "url": "https://www.jumia.com.eg/sokany-blender-2.5-liters-6000-watts-sk-999n-53975579.html",
+  "read_at": "2027-01-02T05:58:00+02:00",
+  "quote": "«64% Seller Score» / «98% Seller Score» — التقييم نسبة من مية"
+ }
+}

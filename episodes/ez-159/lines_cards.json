@@ -1,0 +1,298 @@
+{
+ "note": "كارت لكل سطر: العنوان من كلمات السطر نفسه، والأرقام مطابقة للرقم المنطوق.",
+ "badge": "أرقام من الصفحة",
+ "label": "",
+ "footnote": "الأسعار والتقييمات من صفحتي المنتج على جوميا، قراءة 2 يناير 2027",
+ "cards": {
+  "00": {
+   "headline": "بلندرين على جوميا: الفرق كبير ليه؟",
+   "bullets": [],
+   "image": null
+  },
+  "01": {
+   "headline": "2000 جنيه و3099 جنيه",
+   "bullets": [],
+   "image": null
+  },
+  "02": {
+   "headline": "الفرق 1099 جنيه",
+   "bullets": [],
+   "image": null
+  },
+  "03": {
+   "headline": "الزيادة بتشتري إيه؟",
+   "bullets": [],
+   "image": null
+  },
+  "04": {
+   "headline": "6000 واط مقابل 1000 واط",
+   "bullets": [],
+   "image": null
+  },
+  "05": {
+   "headline": "ستة أضعاف الواط بسعر أقل",
+   "bullets": [],
+   "image": null
+  },
+  "06": {
+   "headline": "الرقم ده محتاج وقفة",
+   "bullets": [],
+   "image": null
+  },
+  "07": {
+   "headline": "6000 ÷ 220 = 27 أمبير",
+   "bullets": [],
+   "image": null
+  },
+  "08": {
+   "headline": "القاطع في البيت 16 أمبير",
+   "bullets": [],
+   "image": null
+  },
+  "09": {
+   "headline": "المقبس متقنن 16 أمبير",
+   "bullets": [],
+   "image": null
+  },
+  "10": {
+   "headline": "16 × 220 = 3520 واط",
+   "bullets": [],
+   "image": null
+  },
+  "11": {
+   "headline": "أكبر من قدرة الدايرة",
+   "bullets": [],
+   "image": null
+  },
+  "12": {
+   "headline": "سحب مستمر كان فصل القاطع",
+   "bullets": [],
+   "image": null
+  },
+  "13": {
+   "headline": "الصفحة مش بتقول إزاي اتقاس",
+   "bullets": [],
+   "image": null
+  },
+  "14": {
+   "headline": "لحظي أو تسويقي",
+   "bullets": [],
+   "image": null
+  },
+  "15": {
+   "headline": "المهم القدرة المستمرة",
+   "bullets": [],
+   "image": null
+  },
+  "16": {
+   "headline": "واط ÷ فولت = أمبير",
+   "bullets": [],
+   "image": null
+  },
+  "17": {
+   "headline": "نروح للتقييمات",
+   "bullets": [],
+   "image": null
+  },
+  "18": {
+   "headline": "171 تقييم مقابل 13",
+   "bullets": [],
+   "image": null
+  },
+  "19": {
+   "headline": "العدد مش دليل",
+   "bullets": [],
+   "image": null
+  },
+  "20": {
+   "headline": "التقييمات مش متكافئة",
+   "bullets": [],
+   "image": null
+  },
+  "21": {
+   "headline": "4.2 من 5 و4.4 من 5",
+   "bullets": [],
+   "image": null
+  },
+  "22": {
+   "headline": "الفرق صغير بينهم",
+   "bullets": [],
+   "image": null
+  },
+  "23": {
+   "headline": "المقارنة مش عادلة",
+   "bullets": [],
+   "image": null
+  },
+  "24": {
+   "headline": "نروح للسعة",
+   "bullets": [],
+   "image": null
+  },
+  "25": {
+   "headline": "2.5 لتر مقابل 2 لتر",
+   "bullets": [],
+   "image": null
+  },
+  "26": {
+   "headline": "نص لتر زيادة",
+   "bullets": [],
+   "image": null
+  },
+  "27": {
+   "headline": "إيه اللي بيدفع في الزيادة؟",
+   "bullets": [],
+   "image": null
+  },
+  "28": {
+   "headline": "أول حاجة: الضمان",
+   "bullets": [],
+   "image": null
+  },
+  "29": {
+   "headline": "ضمان سنة",
+   "bullets": [],
+   "image": null
+  },
+  "30": {
+   "headline": "التاني من غير ضمان",
+   "bullets": [],
+   "image": null
+  },
+  "31": {
+   "headline": "مش تفصيلة صغيرة",
+   "bullets": [],
+   "image": null
+  },
+  "32": {
+   "headline": "تاني حاجة: البائع",
+   "bullets": [],
+   "image": null
+  },
+  "33": {
+   "headline": "تقييم البائع 98 من 100 مقابل 64 من 100",
+   "bullets": [],
+   "image": null
+  },
+  "34": {
+   "headline": "بائع الرخيص: جودة ضعيفة جدا",
+   "bullets": [],
+   "image": null
+  },
+  "35": {
+   "headline": "كلام عن البائع مش الجهاز",
+   "bullets": [],
+   "image": null
+  },
+  "36": {
+   "headline": "تالت حاجة: الماركة",
+   "bullets": [],
+   "image": null
+  },
+  "37": {
+   "headline": "كينوود معروفة وسوكاني أقل",
+   "bullets": [],
+   "image": null
+  },
+  "38": {
+   "headline": "الماركة بتفسر جزء من السعر",
+   "bullets": [],
+   "image": null
+  },
+  "39": {
+   "headline": "رابع حاجة: التفاصيل",
+   "bullets": [],
+   "image": null
+  },
+  "40": {
+   "headline": "2 سرعات مقابل 9",
+   "bullets": [],
+   "image": null
+  },
+  "41": {
+   "headline": "ستانلس وسعة أكبر",
+   "bullets": [],
+   "image": null
+  },
+  "42": {
+   "headline": "السعة بتفرق في الدفعة",
+   "bullets": [],
+   "image": null
+  },
+  "43": {
+   "headline": "طيب المخزون؟",
+   "bullets": [],
+   "image": null
+  },
+  "44": {
+   "headline": "2 وحدات مقابل 5",
+   "bullets": [],
+   "image": null
+  },
+  "45": {
+   "headline": "المخزون مش سبب تدفع أكتر",
+   "bullets": [],
+   "image": null
+  },
+  "46": {
+   "headline": "إمتى الغالي يستاهل؟",
+   "bullets": [],
+   "image": null
+  },
+  "47": {
+   "headline": "لو الماركة والسمعة مريحينك",
+   "bullets": [],
+   "image": null
+  },
+  "48": {
+   "headline": "بائع ضعيف مش مريح",
+   "bullets": [],
+   "image": null
+  },
+  "49": {
+   "headline": "وإمتى الرخيص يكسب؟",
+   "bullets": [],
+   "image": null
+  },
+  "50": {
+   "headline": "لو السعة والسرعات بتفرق",
+   "bullets": [],
+   "image": null
+  },
+  "51": {
+   "headline": "لو السعر هو الحد",
+   "bullets": [],
+   "image": null
+  },
+  "52": {
+   "headline": "الرقم الكبير مش قوة الجهاز",
+   "bullets": [],
+   "image": null
+  },
+  "53": {
+   "headline": "2000 مقابل 3099 والفرق 1099",
+   "bullets": [],
+   "image": null
+  },
+  "54": {
+   "headline": "أكبر سعة وتقييمات أكتر وضمان",
+   "bullets": [],
+   "image": null
+  },
+  "55": {
+   "headline": "ماركة وبائع قوي ومن غير ضمان",
+   "bullets": [],
+   "image": null
+  },
+  "56": {
+   "headline": "اقسم على فولت الكهربا",
+   "bullets": [],
+   "image": null
+  },
+  "57": {
+   "headline": "التقييمات مش دليل والضمان ليه تمن",
+   "bullets": [],
+   "image": null
+  }
+ }
+}

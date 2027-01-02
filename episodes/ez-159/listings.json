@@ -1,0 +1,60 @@
+{
+ "_note": "بلندرين على جوميا: سوكاني SK-999N وكينوود BLM45.240SS. كل رقم مقروء من صفحة المنتج نفسها في المتصفح.",
+ "read_at": "2027-01-02T05:58:00+02:00",
+ "footer": "الأسعار يوم 2 يناير 2027 الساعة 05:58 القاهرة — لحظة قراءة، وبتتغير",
+ "hero": "img/a.jpg",
+ "channel": "ezaytekhtar",
+ "template": "card_hold",
+ "default_card": "product",
+ "skip_clips": [],
+ "groups": [],
+ "clip_cards": {},
+ "line_cards": {},
+ "charts": {},
+ "amazon": {
+  "state": "amazon_not_checked",
+  "note": "أمازون مصر مش متاح للقراءة وقت بناء الفيديو، فمفيش أي ادعاء عن عرض أمازون للموديلين."
+ },
+ "cards": [
+  {
+   "id": "a",
+   "img": "img/a.jpg",
+   "store": "Jumia",
+   "price": 2000.0,
+   "was": 4130.0,
+   "host": "jumia.com.eg",
+   "brand": "Sokany",
+   "brand_known": false,
+   "model": "SK-999N",
+   "ratings_count": 171,
+   "rating": 4.2,
+   "stock": "5 units left",
+   "name": "Sokany Blender 2.5 Liters 6000 Watts (SK-999N)",
+   "litres": 2.5,
+   "watts": 6000,
+   "speeds": 9,
+   "url": "https://www.jumia.com.eg/sokany-blender-2.5-liters-6000-watts-sk-999n-53975579.html",
+   "note": "الصفحة (متصفح) 2 يناير 05:58 القاهرة: 2,000 وكان 4,130 (خصم 52%)، 5 وحدات، 4.2 من 5 (171 تقييم موثق)، 2.5 لتر، مكتوب 6000 واط، 9 سرعات، شفرات ستانلس، ضمان سنة، بائع AL-MAS تقييمه 64% وجودته «Very Poor»."
+  },
+  {
+   "id": "b",
+   "img": "img/b.jpg",
+   "store": "Jumia",
+   "price": 3099.0,
+   "was": 4000.0,
+   "host": "jumia.com.eg",
+   "brand": "Kenwood",
+   "brand_known": true,
+   "model": "BLM45.240SS",
+   "ratings_count": 13,
+   "rating": 4.4,
+   "stock": "2 units left",
+   "name": "Kenwood Blender with Jar and Grinder 1000W 2L BLM45.240SS",
+   "litres": 2,
+   "watts": 1000,
+   "speeds": 2,
+   "url": "https://www.jumia.com.eg/kenwood-blender-with-jar-and-grinder-1000w-2l-capacity-black-and-metallic-model-blm45.240ss-133390136.html",
+   "note": "الصفحة (متصفح) 2 يناير 05:58 القاهرة: 3,099 وكان 4,000 (خصم 23%)، وحدتين، 4.4 من 5 (13 تقييم موثق)، 2 لتر، 1000 واط، سرعتين + Pulse، مطحنة، الضمان مكتوب «no warranty»، بائع the future home appliance تقييمه 98%."
+  }
+ ]
+}

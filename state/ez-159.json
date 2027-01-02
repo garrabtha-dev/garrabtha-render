@@ -1,0 +1,18 @@
+{
+ "episode": "ez-159",
+ "read_back": {
+  "videos": [
+   "4xmHVHf0Uak",
+   "AQnMOTBKnVM"
+  ],
+  "shapes": {
+   "4xmHVHf0Uak": "16x9",
+   "AQnMOTBKnVM": "short"
+  },
+  "run_id": "53250854603",
+  "privacy": "private",
+  "uploaded_at": "2027-01-02T05:00:29Z",
+  "voice_engine": "edge-tts",
+  "piper_clips": 0
+ }
+}

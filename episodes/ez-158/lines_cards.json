@@ -1,5 +1,5 @@
 {
- "note": "كارت لكل سطر. الأرقام على الكروت هي نفس الأرقام اللي السطر بينطقها من facts.",
+ "note": "كارت لكل سطر: العنوان من كلمات السطر نفسه، والأرقام مطابقة للرقم المنطوق.",
  "badge": "أرقام من الصفحة",
  "label": "",
  "footnote": "الأسعار والتقييمات من صفحتي المنتج على جوميا، قراءة 2 يناير 2027",
@@ -10,287 +10,287 @@
    "image": null
   },
   "01": {
-   "headline": "8 لتر بـ5299 و6.2 لتر بـ6199",
+   "headline": "واحدة 8 لتر بـ5299 جنيه",
    "bullets": [],
    "image": null
   },
   "02": {
-   "headline": "الفرق 900 في الاتجاه الغلط",
+   "headline": "الفرق 900 جنيه في الاتجاه الغلط",
    "bullets": [],
    "image": null
   },
   "03": {
-   "headline": "بتدفع الزيادة في إيه؟",
+   "headline": "فالسؤال مش مين أحسن",
    "bullets": [],
    "image": null
   },
   "04": {
-   "headline": "الاتنين 1700 واط",
+   "headline": "نبدأ بالحاجة اللي مش مختلفة",
    "bullets": [],
    "image": null
   },
   "05": {
-   "headline": "قوة التسخين واحدة",
+   "headline": "يعني قوة التسخين واحدة",
    "bullets": [],
    "image": null
   },
   "06": {
-   "headline": "نفس الفكرة: هوا سخن بدون زيت",
+   "headline": "والاتنين قلاية هوائية بنفس الفكرة",
    "bullets": [],
    "image": null
   },
   "07": {
-   "headline": "الفرق في الحجم والتفاصيل",
+   "headline": "فالفرق مش في السرعة",
    "bullets": [],
    "image": null
   },
   "08": {
-   "headline": "8 لتر مقابل 6.2 لتر",
+   "headline": "الحجم الأول",
    "bullets": [],
    "image": null
   },
   "09": {
-   "headline": "سلة تشيل أكتر",
+   "headline": "الـ8 لتر معناها سلة تشيل أكتر",
    "bullets": [],
    "image": null
   },
   "10": {
-   "headline": "الأكبر أرخص لكل لتر",
+   "headline": "ولو حسبت السعر لكل لتر",
    "bullets": [],
    "image": null
   },
   "11": {
-   "headline": "دفعة واحدة بدل دفعتين",
+   "headline": "الحجم الكبير كمان معناه إنك بتقلي",
    "bullets": [],
    "image": null
   },
   "12": {
-   "headline": "دفعة واحدة أوفر في الكهربا",
+   "headline": "وده بيفرق في الوقت مش في",
    "bullets": [],
    "image": null
   },
   "13": {
-   "headline": "الحجم الكبير ليه حساب تاني",
+   "headline": "بس الحجم الكبير ليه حساب تاني",
    "bullets": [],
    "image": null
   },
   "14": {
-   "headline": "تنضيف أطول",
+   "headline": "والتنضيف بياخد وقت أطول",
    "bullets": [],
    "image": null
   },
   "15": {
-   "headline": "في بيت صغير الحجم عبء",
+   "headline": "فلو البيت صغير",
    "bullets": [],
    "image": null
   },
   "16": {
-   "headline": "تفاصيل القلاية الأغلى",
+   "headline": "نروح للتفاصيل اللي في القلاية الأغلى",
    "bullets": [],
    "image": null
   },
   "17": {
-   "headline": "نافذة شفافة",
+   "headline": "فيها نافذة شفافة",
    "bullets": [],
    "image": null
   },
   "18": {
-   "headline": "فتح السلة بيطلّع حرارة",
+   "headline": "وفتح السلة بيطلّع حرارة",
    "bullets": [],
    "image": null
   },
   "19": {
-   "headline": "9 برامج بدل 7",
+   "headline": "وفيها 9 برامج جاهزة بدل 7",
    "bullets": [],
    "image": null
   },
   "20": {
-   "headline": "برامج اختصارات مش قدرات",
+   "headline": "والبرامج دي اختصارات",
    "bullets": [],
    "image": null
   },
   "21": {
-   "headline": "البرنامج الزيادة بيفرق لو بتكرر نفس الأكل",
+   "headline": "والبرنامج الزيادة بيفرق لو بتعمل نفس",
    "bullets": [],
    "image": null
   },
   "22": {
-   "headline": "توزيع هوا باسم تجاري",
+   "headline": "وفيها تقنية توزيع هوا باسم تجاري",
    "bullets": [],
    "image": null
   },
   "23": {
-   "headline": "السرعة دي كلام تسويق مش مقاس",
+   "headline": "اللي مش مقاس هنا هو اللي",
    "bullets": [],
    "image": null
   },
   "24": {
-   "headline": "الضمان وقطع الغيار",
+   "headline": "وفيه حاجة بتتنسى",
    "bullets": [],
    "image": null
   },
   "25": {
-   "headline": "خدمة أقرب جزء من الفرق",
+   "headline": "البراند الكبير عادة عنده خدمة أقرب",
    "bullets": [],
    "image": null
   },
   "26": {
-   "headline": "كلام عام مش مواصفة",
+   "headline": "بس ده كلام عام",
    "bullets": [],
    "image": null
   },
   "27": {
-   "headline": "التقييمات على الصفحة",
+   "headline": "اللي على الصفحة أرقام",
    "bullets": [],
    "image": null
   },
   "28": {
-   "headline": "71 تقييم مقابل 91",
+   "headline": "الأكبر عنده 71 تقييم",
    "bullets": [],
    "image": null
   },
   "29": {
-   "headline": "نفس التقييم تقريبًا",
+   "headline": "الاتنين بنفس التقييم تقريبًا",
    "bullets": [],
    "image": null
   },
   "30": {
-   "headline": "التقييم مش بيفرّق",
+   "headline": "يعني مش هتقدر تقول إن واحدة",
    "bullets": [],
    "image": null
   },
   "31": {
-   "headline": "السعر القديم بيفرق في القراءة",
+   "headline": "والسعر القديم كمان بيفرق في القراءة",
    "bullets": [],
    "image": null
   },
   "32": {
-   "headline": "كان بـ6999 و8999",
+   "headline": "الأكبر كان بـ6999",
    "bullets": [],
    "image": null
   },
   "33": {
-   "headline": "الخصم الأكبر مش صفقة أحسن",
+   "headline": "الخصم على التانية أكبر",
    "bullets": [],
    "image": null
   },
   "34": {
-   "headline": "الخصم من سعر قديم",
+   "headline": "الخصم بيتحسب من سعر قديم",
    "bullets": [],
    "image": null
   },
   "35": {
-   "headline": "اللي بتدفعه على الشاشة",
+   "headline": "اللي بتدفعه هو الرقم اللي على",
    "bullets": [],
    "image": null
   },
   "36": {
-   "headline": "كمية محدودة",
+   "headline": "وفيه فرق في المخزون",
    "bullets": [],
    "image": null
   },
   "37": {
-   "headline": "المخزون جزء من القرار",
+   "headline": "الكمية القليلة معناها إن السعر مش",
    "bullets": [],
    "image": null
   },
   "38": {
-   "headline": "إمتى الأغلى يستاهل؟",
+   "headline": "فلو هتشتري",
    "bullets": [],
    "image": null
   },
   "39": {
-   "headline": "لو النافذة بتفرق معاك",
+   "headline": "طيب إمتى الأغلى يستاهل؟",
    "bullets": [],
    "image": null
   },
   "40": {
-   "headline": "ولو البرامج بتوفر وقتك",
+   "headline": "لو النافذة الشفافة بتفرق معاك",
    "bullets": [],
    "image": null
   },
   "41": {
-   "headline": "ولو البراند بيديك راحة",
+   "headline": "ولو البرامج الجاهزة بتوفر عليك وقت",
    "bullets": [],
    "image": null
   },
   "42": {
-   "headline": "وإمتى الأرخص يكسب؟",
+   "headline": "ولو البراند والضمان بيديك راحة",
    "bullets": [],
    "image": null
   },
   "43": {
-   "headline": "لو البيت أكتر من فردين",
+   "headline": "وإمتى الأرخص يكسب؟",
    "bullets": [],
    "image": null
   },
   "44": {
-   "headline": "ولو بتقلي لكل الأكل مرة واحدة",
+   "headline": "لو الأكل بيحتاج سلة كبيرة",
    "bullets": [],
    "image": null
   },
   "45": {
-   "headline": "ولو المكان ضيق",
+   "headline": "ولو بتقلي مرة واحدة في اليوم",
    "bullets": [],
    "image": null
   },
   "46": {
-   "headline": "الواط مش سبب للاختيار",
+   "headline": "ولو المكان على الرخامة ضيق",
    "bullets": [],
    "image": null
   },
   "47": {
-   "headline": "الحجم أول حاجة تقيسها",
+   "headline": "في الحالتين",
    "bullets": [],
    "image": null
   },
   "48": {
-   "headline": "السعر لكل لتر مش الحكم",
+   "headline": "الحجم هو أول حاجة تقيسها",
    "bullets": [],
    "image": null
   },
   "49": {
-   "headline": "إنت بتشتري تجربة طبخ",
+   "headline": "والسعر لكل لتر رقم مفيد",
    "bullets": [],
    "image": null
   },
   "50": {
-   "headline": "الاستهلاك",
+   "headline": "لأنك مش بتشتري لتر",
    "bullets": [],
    "image": null
   },
   "51": {
-   "headline": "قلاية أكبر بتسخن أطول",
+   "headline": "وفيه حاجة أخيرة",
    "bullets": [],
    "image": null
   },
   "52": {
-   "headline": "دفعة واحدة توفر وقت وكهربا",
+   "headline": "قلاية أكبر بتاخد وقت أطول تسخن",
    "bullets": [],
    "image": null
   },
   "53": {
-   "headline": "دفعة واحدة توفر وقت وكهربا",
+   "headline": "بس دفعة واحدة بتوفر وقت وكهربا",
    "bullets": [],
    "image": null
   },
   "54": {
-   "headline": "نفس الواط وفرق 900",
+   "headline": "فالحسبة مش في السعر",
    "bullets": [],
    "image": null
   },
   "55": {
-   "headline": "الأكبر أرخص وأوسع",
+   "headline": "الخلاصة",
    "bullets": [],
    "image": null
   },
   "56": {
-   "headline": "مش كل زيادة سعر أداء أحسن",
+   "headline": "الأكبر أرخص وأوسع",
    "bullets": [],
    "image": null
   },
   "57": {
-   "headline": "بعض الزيادة بتدفع في الراحة",
+   "headline": "مش كل زيادة سعر معناها أداء",
    "bullets": [],
    "image": null
   }

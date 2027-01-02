@@ -1,116 +1,116 @@
 {
- "note": "كارت لكل سطر. الأرقام على الكروت هي نفس الأرقام اللي السطر بينطقها من facts.",
+ "note": "كارت لكل سطر: العنوان من كلمات السطر نفسه، والأرقام مطابقة للرقم المنطوق.",
  "badge": "أرقام من الصفحة",
  "label": "",
  "footnote": "الأسعار والتقييمات من صفحتي المنتج على جوميا، قراءة 2 يناير 2027",
  "cards": {
   "00": {
-   "headline": "نفس الشركة ونفس الحجم وسعرين؟",
+   "headline": "نفس الحجم وسعرين؟",
    "bullets": [],
    "image": null
   },
   "01": {
-   "headline": "59 مقابل 72",
+   "headline": "الأصلي بـ59 جنيه",
    "bullets": [],
    "image": null
   },
   "02": {
-   "headline": "فرق 13 جنيه يعني 22.03% من سعر الأصلي",
+   "headline": "الفرق 13 جنيه",
    "bullets": [],
    "image": null
   },
   "03": {
-   "headline": "الزيادة بتشتري إيه؟",
+   "headline": "والسؤال",
    "bullets": [],
    "image": null
   },
   "04": {
-   "headline": "الاتنين 75 مل",
+   "headline": "نبدأ بالحاجة اللي متساوية",
    "bullets": [],
    "image": null
   },
   "05": {
-   "headline": "نفس المتجر الرسمي",
+   "headline": "والاتنين من المتجر الرسمي على جوميا",
    "bullets": [],
    "image": null
   },
   "06": {
-   "headline": "نفس التقييم 4.2 من 5",
+   "headline": "والاتنين تقييمهم 4",
    "bullets": [],
    "image": null
   },
   "07": {
-   "headline": "113 تقييم مقابل 29",
+   "headline": "لكن عدد التقييمات بيفرق",
    "bullets": [],
    "image": null
   },
   "08": {
-   "headline": "عدد أكبر مش أحسن",
+   "headline": "عدد التقييمات الأكبر معناه ناس أكتر",
    "bullets": [],
    "image": null
   },
   "09": {
-   "headline": "فكرة عن اللي بيتكرر شراؤه",
+   "headline": "بس ده بيدي فكرة عن اللي",
    "bullets": [],
    "image": null
   },
   "10": {
-   "headline": "الفرق في الوظيفة",
+   "headline": "تعالى على الفرق الحقيقي",
    "bullets": [],
    "image": null
   },
   "11": {
-   "headline": "حماية من التسوس وتقوية اللثة",
+   "headline": "الأصلي بيقول",
    "bullets": [],
    "image": null
   },
   "12": {
-   "headline": "من غير ترايكلوسان",
+   "headline": "وبيقول كمان إنه من غير مادة",
    "bullets": [],
    "image": null
   },
   "13": {
-   "headline": "وعد على العلبة مش قياس",
+   "headline": "وده وعد على العلبة",
    "bullets": [],
    "image": null
   },
   "14": {
-   "headline": "الحساسة للأسنان الحساسة",
+   "headline": "والحساسة بتقول",
    "bullets": [],
    "image": null
   },
   "15": {
-   "headline": "الحساسية إحساس بالساقع والسخن",
+   "headline": "الحساسية مش حاجة واحدة",
    "bullets": [],
    "image": null
   },
   "16": {
-   "headline": "لو عندك حساسية مش رفاهية",
+   "headline": "لو ده عندك",
    "bullets": [],
    "image": null
   },
   "17": {
-   "headline": "لو مش عندك بتدفع في وظيفة",
+   "headline": "ولو مش عندك",
    "bullets": [],
    "image": null
   },
   "18": {
-   "headline": "الحساسة مش بترجع",
+   "headline": "وفيه حاجة تانية",
    "bullets": [],
    "image": null
   },
   "19": {
-   "headline": "مش هتقدر ترجعها لو فتحتها",
+   "headline": "يعني لو فتحتها ومش عاجبتك",
    "bullets": [],
    "image": null
   },
   "20": {
-   "headline": "الأصلي متاح بكميات",
+   "headline": "ده بيفرق في القرار لو بتجرب",
    "bullets": [],
    "image": null
   },
   "21": {
-   "headline": "الحساسة كمية قليلة",
+   "headline": "والأصلي متاح بكميات",
    "bullets": [],
    "image": null
   },
@@ -120,197 +120,197 @@
    "image": null
   },
   "23": {
-   "headline": "السعر لكل مل",
+   "headline": "طيب الفرق في السعر لكل مل",
    "bullets": [],
    "image": null
   },
   "24": {
-   "headline": "0.787 مقابل 0.96 لكل مل",
+   "headline": "الأصلي بيطلع 0",
    "bullets": [],
    "image": null
   },
   "25": {
-   "headline": "الفرق مش كبير في اليوم",
+   "headline": "يعني الفرق في الاستخدام اليومي مش",
    "bullets": [],
    "image": null
   },
   "26": {
-   "headline": "مرتين في اليوم",
+   "headline": "معجون الأسنان بيتستخدم مرتين في اليوم",
    "bullets": [],
    "image": null
   },
   "27": {
-   "headline": "13 جنيه على شهر",
+   "headline": "فالفرق 13 جنيه بيتوزع على شهر",
    "bullets": [],
    "image": null
   },
   "28": {
-   "headline": "مبلغ صغير بس مش مجاني",
+   "headline": "ده بيغير القراءة",
    "bullets": [],
    "image": null
   },
   "29": {
-   "headline": "هل الحساسة أحسن؟",
+   "headline": "والسؤال الحقيقي",
    "bullets": [],
    "image": null
   },
   "30": {
-   "headline": "مش هنقيس أثر على الأسنان",
+   "headline": "ده مش هنقوله",
    "bullets": [],
    "image": null
   },
   "31": {
-   "headline": "التركيبة مختلفة",
+   "headline": "اللي نقدر نقوله إن التركيبة مختلفة",
    "bullets": [],
    "image": null
   },
   "32": {
-   "headline": "الحساسة للاستخدام اليومي",
+   "headline": "والحساسة مكتوب عليها للاستخدام اليومي برضه",
    "bullets": [],
    "image": null
   },
   "33": {
-   "headline": "الفرشاة",
+   "headline": "وفيه نقطة بتتنسى",
    "bullets": [],
    "image": null
   },
   "34": {
-   "headline": "معجون حساسة مع فرشاة خشنة",
+   "headline": "معجون حساسة مع فرشاة خشنة مش",
    "bullets": [],
    "image": null
   },
   "35": {
-   "headline": "فرشاة ناعمة مع معجون عادي",
+   "headline": "والعكس",
    "bullets": [],
    "image": null
   },
   "36": {
-   "headline": "لو المشكلة في الفرشاة",
+   "headline": "فلو المشكلة في الفرشاة",
    "bullets": [],
    "image": null
   },
   "37": {
-   "headline": "الطبيب",
+   "headline": "وفيه حاجة كمان",
    "bullets": [],
    "image": null
   },
   "38": {
-   "headline": "حساسية مستمرة مش بمعجون",
+   "headline": "حساسية مستمرة مش حاجة تتحل بمعجون",
    "bullets": [],
    "image": null
   },
   "39": {
-   "headline": "للعناية اليومية مش علاج",
+   "headline": "والمنتج نفسه مكتوب عليه إنه للعناية",
    "bullets": [],
    "image": null
   },
   "40": {
-   "headline": "الألم المستمر سؤال لدكتور",
+   "headline": "فلو الألم مستمر",
    "bullets": [],
    "image": null
   },
   "41": {
-   "headline": "59 مقابل 72",
+   "headline": "نرجع للسعر",
    "bullets": [],
    "image": null
   },
   "42": {
-   "headline": "الأرخص تقييمات أكتر",
+   "headline": "الأرخص بياخد تقييمات أكتر",
    "bullets": [],
    "image": null
   },
   "43": {
-   "headline": "فيه مناسب لحالة ومناسب للتانية",
+   "headline": "مفيش فيهم غلط",
    "bullets": [],
    "image": null
   },
   "44": {
-   "headline": "الأرخص للعناية اليومية",
+   "headline": "ولو مش متأكد",
    "bullets": [],
    "image": null
   },
   "45": {
-   "headline": "لو عندك حساسية الفرق صغير",
+   "headline": "ولو عندك حساسية",
    "bullets": [],
    "image": null
   },
   "46": {
-   "headline": "شرط الإرجاع قبل ما تفتح",
+   "headline": "بس خد بالك من شرط الإرجاع",
    "bullets": [],
    "image": null
   },
   "47": {
-   "headline": "العبوة الكبيرة",
+   "headline": "وفيه حاجة أخيرة في الحسبة",
    "bullets": [],
    "image": null
   },
   "48": {
-   "headline": "سعر المل بيختلف",
+   "headline": "نفس الشركة عندها أحجام تانية",
    "bullets": [],
    "image": null
   },
   "49": {
-   "headline": "النهاردة نفس الحجم",
+   "headline": "بس ده موضوع حلقة تانية",
    "bullets": [],
    "image": null
   },
   "50": {
-   "headline": "نفس العلامة وفرق 13",
+   "headline": "الخلاصة",
    "bullets": [],
    "image": null
   },
   "51": {
-   "headline": "الزيادة تركيبة مش كمية",
+   "headline": "الزيادة بتشتري تركيبة للحساسية",
    "bullets": [],
    "image": null
   },
   "52": {
-   "headline": "اختار على حسب حالة أسنانك",
+   "headline": "فاختار على حسب حالة أسنانك",
    "bullets": [],
    "image": null
   },
   "53": {
-   "headline": "الخصم مش سبب للاختيار",
+   "headline": "والخصم في الاتنين نفس النسبة تقريبًا",
    "bullets": [],
    "image": null
   },
   "54": {
-   "headline": "التقييم متساوي",
+   "headline": "والتقييم متساوي",
    "bullets": [],
    "image": null
   },
   "55": {
-   "headline": "الوظيفة وحالة أسنانك والإرجاع",
+   "headline": "اللي بيفرق",
    "bullets": [],
    "image": null
   },
   "56": {
-   "headline": "حسبة صغيرة بتوفر كل شهر",
+   "headline": "ودي حسبة صغيرة",
    "bullets": [],
    "image": null
   },
   "57": {
-   "headline": "النكهة",
+   "headline": "وفيه فرق تاني صغير",
    "bullets": [],
    "image": null
   },
   "58": {
-   "headline": "الأصلي نعناع والحساسة أهدى",
+   "headline": "الأصلي نعناع",
    "bullets": [],
    "image": null
   },
   "59": {
-   "headline": "الطعم مش رفاهية",
+   "headline": "الطعم مش رفاهية لو بيمنعك تكمل",
    "bullets": [],
    "image": null
   },
   "60": {
-   "headline": "كمية المعجون على الفرشاة",
+   "headline": "وفيه حاجة بتتنسى",
    "bullets": [],
    "image": null
   },
   "61": {
-   "headline": "حبة بحجم الفولة كفاية",
+   "headline": "حبة بحجم حبة الفول كفاية",
    "bullets": [],
    "image": null
   }

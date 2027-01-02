@@ -1,0 +1,522 @@
+{
+ "_note": "The control for the aw one-question test (main, 2027-01-02): the same metric on channels that did not change their Short package.",
+ "channels": {
+  "ganyahziyada": {
+   "channel": "ganyahziyada",
+   "channel_id": "UCUyFKrHzfTXHlo7dj-HFqjw",
+   "measured_at": "2027-01-02T01:03:09Z",
+   "metric": "views on the publication Pacific date plus the next Pacific date (the aw test's metric, unchanged)",
+   "cutoff_cairo": "2026-12-25T00:00:00+02:00",
+   "window_end_cairo": "2027-01-01T00:00:00+02:00",
+   "analytics_last_day": "2026-12-30",
+   "counts": {
+    "uploads_seen": 91,
+    "hidden_private": 11,
+    "candidates_60s_or_less": 62,
+    "vertical_shorts": 47,
+    "not_served_as_short": 15,
+    "before_cutoff_n": 40,
+    "after_cutoff_n": 4,
+    "before_pending": 0,
+    "after_pending": 2
+   },
+   "summary": {
+    "before_cutoff": {
+     "n": 40,
+     "median": 109.5,
+     "over_100": 21,
+     "pct_over_100": 52.5,
+     "min": 0,
+     "max": 272
+    },
+    "after_cutoff": {
+     "n": 4,
+     "median": 116.5,
+     "over_100": 2,
+     "pct_over_100": 50.0,
+     "min": 35,
+     "max": 167
+    }
+   },
+   "rows": {
+    "before_cutoff": [
+     {
+      "id": "FsA-gizeYWk",
+      "title": "الكيلو بـ57 ولا 88؟ نفس المسحوق",
+      "published": "2026-12-06T20:12:33Z",
+      "pacific_date": "2026-12-06",
+      "seconds": 36,
+      "views_d1d2": 210,
+      "status": "DONE"
+     },
+     {
+      "id": "XyHAa4i8rcs",
+      "title": "نفس العبوة بـ92.96 وبـ175 جنيه",
+      "published": "2026-12-07T18:00:04Z",
+      "pacific_date": "2026-12-07",
+      "seconds": 35,
+      "views_d1d2": 254,
+      "status": "DONE"
+     },
+     {
+      "id": "TDe4y_AEaYY",
+      "title": "نفس مكواة تيفال: 1,699 ولا 1,759؟",
+      "published": "2026-12-08T18:00:16Z",
+      "pacific_date": "2026-12-08",
+      "seconds": 30,
+      "views_d1d2": 218,
+      "status": "DONE"
+     },
+     {
+      "id": "x5GE8vJtCWU",
+      "title": "نفس الغلاية: 2,459 ولا 1,899؟",
+      "published": "2026-12-10T18:00:02Z",
+      "pacific_date": "2026-12-10",
+      "seconds": 37,
+      "views_d1d2": 220,
+      "status": "DONE"
+     },
+     {
+      "id": "fscLBaTDQFQ",
+      "title": "نفس الباور بانك: 2,379 ولا 2,389؟",
+      "published": "2026-12-11T18:00:01Z",
+      "pacific_date": "2026-12-11",
+      "seconds": 45,
+      "views_d1d2": 229,
+      "status": "DONE"
+     },
+     {
+      "id": "hMtLAtyYN_c",
+      "title": "R50i: فرق 131 جنيه بين متجرين",
+      "published": "2026-12-12T18:00:38Z",
+      "pacific_date": "2026-12-12",
+      "seconds": 37,
+      "views_d1d2": 200,
+      "status": "DONE"
+     },
+     {
+      "id": "TZbmfCs_-b4",
+      "title": "مكنسة برميل: بوش ولا باناسونيك؟ الفرق مش في الواط",
+      "published": "2026-12-12T22:12:32Z",
+      "pacific_date": "2026-12-12",
+      "seconds": 54,
+      "views_d1d2": 221,
+      "status": "DONE"
+     },
+     {
+      "id": "y6amFaOyEh4",
+      "title": "غسالتين 7 كيلو: الفرق 5,745 جنيه في السعر",
+      "published": "2026-12-13T01:05:36Z",
+      "pacific_date": "2026-12-12",
+      "seconds": 40,
+      "views_d1d2": 177,
+      "status": "DONE"
+     },
+     {
+      "id": "XWwKA_Bn_jo",
+      "title": "نفس المكواة: 1,371 ولا 1,499؟",
+      "published": "2026-12-13T11:15:44Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 24,
+      "views_d1d2": 272,
+      "status": "DONE"
+     },
+     {
+      "id": "3VrTx0sLE_E",
+      "title": "المروحة نفسها: الريموت بـ200 جنيه",
+      "published": "2026-12-13T11:33:15Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 22,
+      "views_d1d2": 223,
+      "status": "DONE"
+     },
+     {
+      "id": "EVvD_Tigmbs",
+      "title": "سخان 50 لتر: 710 جنيه بين الشركتين",
+      "published": "2026-12-13T13:07:54Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 19,
+      "views_d1d2": 11,
+      "status": "DONE"
+     },
+     {
+      "id": "16WoHBVa-xo",
+      "title": "قلايتين هوائية: الفرق 3,860 جنيه",
+      "published": "2026-12-13T14:54:48Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 22,
+      "views_d1d2": 4,
+      "status": "DONE"
+     },
+     {
+      "id": "xXNPA6JP0-M",
+      "title": "غلايتين ماية: الفرق 991 جنيه",
+      "published": "2026-12-13T14:59:05Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 20,
+      "views_d1d2": 1,
+      "status": "DONE"
+     },
+     {
+      "id": "k2fp92q6P2c",
+      "title": "نفس القلاية على جوميا: 196 جنيه فرق",
+      "published": "2026-12-13T15:04:17Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 22,
+      "views_d1d2": 1,
+      "status": "DONE"
+     },
+     {
+      "id": "qnt6hoJkYps",
+      "title": "نفس قلاية فريش: 263 جنيه بين عرضين",
+      "published": "2026-12-13T15:08:58Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 18,
+      "views_d1d2": 1,
+      "status": "DONE"
+     },
+     {
+      "id": "RRHrDo3DSkQ",
+      "title": "بلندر ولا هاند بلندر: الفرق 975 جنيه",
+      "published": "2026-12-13T15:14:31Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 21,
+      "views_d1d2": 1,
+      "status": "DONE"
+     },
+     {
+      "id": "-76lEt91YxU",
+      "title": "بلندر محمول ولا كبير: الفرق 2,800 جنيه",
+      "published": "2026-12-13T15:18:37Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 20,
+      "views_d1d2": 1,
+      "status": "DONE"
+     },
+     {
+      "id": "O7lFx2ZWD3Y",
+      "title": "بلندرين: الفرق بينهم 499 جنيه",
+      "published": "2026-12-13T16:03:15Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 21,
+      "views_d1d2": 1,
+      "status": "DONE"
+     },
+     {
+      "id": "ig6js486OJI",
+      "title": "نص لتر بـ8,350 جنيه فرق؟",
+      "published": "2026-12-13T18:00:33Z",
+      "pacific_date": "2026-12-13",
+      "seconds": 26,
+      "views_d1d2": 1,
+      "status": "DONE"
+     },
+     {
+      "id": "x5pSfDj6MSs",
+      "title": "هاند بلندر: الفرق 2,000 جنيه",
+      "published": "2026-12-14T16:42:32Z",
+      "pacific_date": "2026-12-14",
+      "seconds": 19,
+      "views_d1d2": 200,
+      "status": "DONE"
+     },
+     {
+      "id": "H3ixcr8gsKo",
+      "title": "نفس المقاس: 899 ولا 1,069؟",
+      "published": "2026-12-14T16:47:23Z",
+      "pacific_date": "2026-12-14",
+      "seconds": 17,
+      "views_d1d2": 207,
+      "status": "DONE"
+     },
+     {
+      "id": "EjEbpMDYbOc",
+      "title": "بلندرين من كينوود: 2,099 ولا 3,479؟",
+      "published": "2026-12-14T16:51:18Z",
+      "pacific_date": "2026-12-14",
+      "seconds": 18,
+      "views_d1d2": 198,
+      "status": "DONE"
+     },
+     {
+      "id": "7IcYvrxRrvY",
+      "title": "نفس الـ30 لتر: الفرق 5,091 جنيه",
+      "published": "2026-12-14T23:15:32Z",
+      "pacific_date": "2026-12-14",
+      "seconds": 28,
+      "views_d1d2": 0,
+      "status": "DONE"
+     },
+     {
+      "id": "FgBjXXWcQDY",
+      "title": "نفس اللتر: الفرق 1,800 جنيه",
+      "published": "2026-12-15T06:04:25Z",
+      "pacific_date": "2026-12-14",
+      "seconds": 27,
+      "views_d1d2": 207,
+      "status": "DONE"
+     },
+     {
+      "id": "r0WZnQDrtzU",
+      "title": "نفس المفرمة: 1,200 جنيه فرق بين إعلانين",
+      "published": "2026-12-16T09:34:38Z",
+      "pacific_date": "2026-12-16",
+      "seconds": 20,
+      "views_d1d2": 183,
+      "status": "DONE"
+     },
+     {
+      "id": "Zkw943noyco",
+      "title": "نفس الواط: فرق 1,000 جنيه",
+      "published": "2026-12-16T13:44:04Z",
+      "pacific_date": "2026-12-16",
+      "seconds": 19,
+      "views_d1d2": 1,
+      "status": "DONE"
+     },
+     {
+      "id": "Y0kpNAZ3jv4",
+      "title": "الفرق 525 جنيه وحنفية زيادة",
+      "published": "2026-12-16T16:45:21Z",
+      "pacific_date": "2026-12-16",
+      "seconds": 18,
+      "views_d1d2": 1,
+      "status": "DONE"
+     },
+     {
+      "id": "ROPztpngVGM",
+      "title": "200 جنيه بس بين خلاطين",
+      "published": "2026-12-17T00:50:07Z",
+      "pacific_date": "2026-12-16",
+      "seconds": 19,
+      "views_d1d2": 35,
+      "status": "DONE"
+     },
+     {
+      "id": "ILQxxtBrqVc",
+      "title": "2,584 جنيه فرق بين فرنين",
+      "published": "2026-12-17T03:15:02Z",
+      "pacific_date": "2026-12-16",
+      "seconds": 19,
+      "views_d1d2": 27,
+      "status": "DONE"
+     },
+     {
+      "id": "4czPMjzBV7k",
+      "title": "نفس الجهاز بـ5,549 ولا 6,999",
+      "published": "2026-12-18T02:34:19Z",
+      "pacific_date": "2026-12-17",
+      "seconds": 20,
+      "views_d1d2": 60,
+      "status": "DONE"
+     },
+     {
+      "id": "Wm4faFGw3L0",
+      "title": "نفس المحضرة بـ1,999 ولا 2,639",
+      "published": "2026-12-18T04:11:49Z",
+      "pacific_date": "2026-12-17",
+      "seconds": 20,
+      "views_d1d2": 31,
+      "status": "DONE"
+     },
+     {
+      "id": "3WOU20ebjis",
+      "title": "سطح طبخ: إنفراريد 2,465 ولا إندكشن 2,249",
+      "published": "2026-12-18T04:46:00Z",
+      "pacific_date": "2026-12-17",
+      "seconds": 18,
+      "views_d1d2": 41,
+      "status": "DONE"
+     },
+     {
+      "id": "Uet8x0QuJ0A",
+      "title": "حلة ضغط: 5,399 ولا 5,499",
+      "published": "2026-12-19T08:43:43Z",
+      "pacific_date": "2026-12-19",
+      "seconds": 18,
+      "views_d1d2": 71,
+      "status": "DONE"
+     },
+     {
+      "id": "u-4om7zwjJ8",
+      "title": "تليفزيون 55 بوصة: 15,299 ولا 21,899",
+      "published": "2026-12-19T13:48:36Z",
+      "pacific_date": "2026-12-19",
+      "seconds": 18,
+      "views_d1d2": 159,
+      "status": "DONE"
+     },
+     {
+      "id": "BOdq1oCbU7s",
+      "title": "مكوتين باناسونيك: 1,349 ولا 1,499؟",
+      "published": "2026-12-19T19:52:21Z",
+      "pacific_date": "2026-12-19",
+      "seconds": 19,
+      "views_d1d2": 190,
+      "status": "DONE"
+     },
+     {
+      "id": "aMLSFNxvD28",
+      "title": "ليه الصغيرة أغلى للجرام؟",
+      "published": "2026-12-20T13:27:23Z",
+      "pacific_date": "2026-12-20",
+      "seconds": 19,
+      "views_d1d2": 67,
+      "status": "DONE"
+     },
+     {
+      "id": "H9xG3plDsaQ",
+      "title": "نفس الكيس تلات أسعار: مين الأرخص؟",
+      "published": "2026-12-21T14:28:31Z",
+      "pacific_date": "2026-12-21",
+      "seconds": 15,
+      "views_d1d2": 158,
+      "status": "DONE"
+     },
+     {
+      "id": "zVwzIyHNHIc",
+      "title": "سعر اللتر بيقول الحقيقة، مش حجم العبوة",
+      "published": "2026-12-22T12:15:15Z",
+      "pacific_date": "2026-12-22",
+      "seconds": 20,
+      "views_d1d2": 107,
+      "status": "DONE"
+     },
+     {
+      "id": "2kfifABiZFE",
+      "title": "الفرق في الخط، مش في المقاس أو العدد",
+      "published": "2026-12-23T18:00:27Z",
+      "pacific_date": "2026-12-23",
+      "seconds": 18,
+      "views_d1d2": 112,
+      "status": "DONE"
+     },
+     {
+      "id": "nkwC3rXkMFY",
+      "title": "الكبيرة أرخص للتر",
+      "published": "2026-12-24T18:00:07Z",
+      "pacific_date": "2026-12-24",
+      "seconds": 16,
+      "views_d1d2": 146,
+      "status": "DONE"
+     }
+    ],
+    "after_cutoff": [
+     {
+      "id": "SPywM_jYotQ",
+      "title": "نفس السعة والفرق؟",
+      "published": "2026-12-26T18:00:15Z",
+      "pacific_date": "2026-12-26",
+      "seconds": 17,
+      "views_d1d2": 167,
+      "status": "DONE"
+     },
+     {
+      "id": "MR5VGP3zmYc",
+      "title": "الكبيرة أوفر؟ الحساب بيقول لأ",
+      "published": "2026-12-27T18:00:03Z",
+      "pacific_date": "2026-12-27",
+      "seconds": 19,
+      "views_d1d2": 35,
+      "status": "DONE"
+     },
+     {
+      "id": "SxG-DHJvRIo",
+      "title": "الصغيرة ولا الكبيرة: مين أرخص في اللتر؟",
+      "published": "2026-12-28T18:00:30Z",
+      "pacific_date": "2026-12-28",
+      "seconds": 15,
+      "views_d1d2": 92,
+      "status": "DONE"
+     },
+     {
+      "id": "Q2ai2kaDeYw",
+      "title": "مورا: الصغيرة ولا الكبيرة؟",
+      "published": "2026-12-29T18:00:34Z",
+      "pacific_date": "2026-12-29",
+      "seconds": 20,
+      "views_d1d2": 141,
+      "status": "DONE"
+     }
+    ]
+   },
+   "not_served": [
+    {
+     "id": "y63YOdDxg-w",
+     "published": "2026-12-08T18:00:01+00:00",
+     "code": 303
+    },
+    {
+     "id": "vgj-7TF-ftw",
+     "published": "2026-12-10T18:00:17+00:00",
+     "code": 303
+    },
+    {
+     "id": "08u-HhdJmHA",
+     "published": "2026-12-12T18:00:33+00:00",
+     "code": 303
+    },
+    {
+     "id": "Ka1i1J1IVEo",
+     "published": "2026-12-13T18:00:33+00:00",
+     "code": 303
+    },
+    {
+     "id": "FICQ7ecE7uc",
+     "published": "2026-12-14T16:42:24+00:00",
+     "code": 303
+    },
+    {
+     "id": "MZXtR2ro6N0",
+     "published": "2026-12-14T16:47:24+00:00",
+     "code": 303
+    },
+    {
+     "id": "QyqRNMfQQdE",
+     "published": "2026-12-14T16:51:16+00:00",
+     "code": 303
+    },
+    {
+     "id": "l4rVGt7W1TI",
+     "published": "2026-12-17T00:50:00+00:00",
+     "code": 303
+    },
+    {
+     "id": "5qxyqMSWY2Q",
+     "published": "2026-12-17T03:15:02+00:00",
+     "code": 303
+    },
+    {
+     "id": "5uEhkzjMV5w",
+     "published": "2026-12-18T02:34:22+00:00",
+     "code": 303
+    },
+    {
+     "id": "S8pV7iTYG04",
+     "published": "2026-12-18T04:11:47+00:00",
+     "code": 303
+    },
+    {
+     "id": "t9g3XKepdO4",
+     "published": "2026-12-18T04:46:21+00:00",
+     "code": 303
+    },
+    {
+     "id": "AgPKY4TcpkU",
+     "published": "2026-12-19T08:43:45+00:00",
+     "code": 303
+    },
+    {
+     "id": "pZgKl9s80XY",
+     "published": "2026-12-19T13:48:39+00:00",
+     "code": 303
+    },
+    {
+     "id": "62mPABaKtOs",
+     "published": "2026-12-19T19:52:11+00:00",
+     "code": 303
+    }
+   ]
+  }
+ }
+}
